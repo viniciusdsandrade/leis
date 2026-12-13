@@ -5973,7 +5973,7 @@ Cidade: Caucaia - CE;
 
 Prazo de Captação: 01/01/2024 à 28/02/2024
 
-222688 - PATATI PATATÃ? CIRCO SHOW - MUSICAL
+222688 - PATATI PATATÁ CIRCO SHOW - MUSICAL
 
 TRES16 ENTRETENIMENTO LTDA
 
@@ -25993,7 +25993,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230375 - WALDIR AZEVEDO â€" 100 ANOS DE CHORO
+230375 - WALDIR AZEVEDO – 100 ANOS DE CHORO
 
 CLUBE DO CHORO DE BRASILIA
 
@@ -26209,7 +26209,7 @@ Cidade: Florianópolis - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230549 - 6o Sonido - MuÌ?sica Instrumental e Experimental
+230549 - 6o Sonido - Música Instrumental e Experimental
 
 Associação Cultural Amazônia Independente
 
@@ -26349,7 +26349,7 @@ Cidade: Rio Claro - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230672 - Música para todos â€" Oficinas
+230672 - Música para todos – Oficinas
 
 ASSOCIACAO PIRAJOVEM
 
@@ -37171,7 +37171,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222087 - FESTIVAL RECICLÃÂ"
+222087 - FESTIVAL RECICLÔ
 
 FLAVIA M S VIANNA
 
@@ -37681,7 +37681,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-223582 - DONA FULÃÂ" E OUTRAS JOIAS NEGRAS
+223582 - DONA FULÔ E OUTRAS JOIAS NEGRAS
 
 Daiana Castilho Dias ME
 
@@ -37911,7 +37911,7 @@ Cidade: Florianópolis - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 0264 - Frida Kahlo â€" A Vida de um Ã?cone - BH
+23 0264 - Frida Kahlo – A Vida de um Ícone - BH
 
 SORRIA PUBLICIDADE E EVENTOS LTDA EPP
 
@@ -45157,7 +45157,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231637 - PLANO ANUAL 2023 DE REPASSE CULTURAL POR MEIO DA CAPOEIRAGEM - ASSOCIAÇÃO NAGÃÂ"AS DE CAPOEIRA TRADICIONAL
+231637 - PLANO ANUAL 2023 DE REPASSE CULTURAL POR MEIO DA CAPOEIRAGEM - ASSOCIAÇÃO NAGÔAS DE CAPOEIRA TRADICIONAL
 
 ASSOCIACAO NAGOAS DE CAPOEIRA TRADICIONAL
 
@@ -48797,7 +48797,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 15/12/2024
 
-223213 - Curitiba â€" Território de Vida e Sonho
+223213 - Curitiba – Território de Vida e Sonho
 
 MARIA CELESTE FERNANDEZ CORREA
 
@@ -49605,7 +49605,7 @@ Cidade: Camaçari - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230439 - Espírito Santo â€" Roteiros Culturais & Turísticos
+230439 - Espírito Santo – Roteiros Culturais & Turísticos
 
 ANDERSON MARTA VALFRE
 
@@ -49845,7 +49845,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230895 - OTROPORTO â€" REDE DE ECONOMIA CRIATIVA - 2023
+230895 - OTROPORTO – REDE DE ECONOMIA CRIATIVA - 2023
 
 ASSOCIACAO OTROPORTO INDUSTRIA CRIATIVA
 
@@ -49865,7 +49865,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230901 - CONDÃÂ" CULTURAL - PLANO ANUAL 2023
+230901 - CONDÔ CULTURAL - PLANO ANUAL 2023
 
 INSTITUTO CULTURAL MUNDO NOVO
 
@@ -53519,7 +53519,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 1577 - LIVRO - CAIO E A BICLETA MÃ?GICA
+23 1577 - LIVRO - CAIO E A BICLETA MÁGICA
 
 LUCAS SILVA LIMA 41077485883
 
@@ -55711,7 +55711,7 @@ Cidade: Recife - PE;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-222068 - HISTÓRIA DO JUDAÃ?SMO EM SÃO PAULO II
+222068 - HISTÓRIA DO JUDAÍSMO EM SÃO PAULO II
 
 INSTITUTO EDUCACIONAL, BENEFICENTE, ISRAELITA - BRASILEIRO, RELIGIOSO - ORTODOXO BEIT YAKOV
 
