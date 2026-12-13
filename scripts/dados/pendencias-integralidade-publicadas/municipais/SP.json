@@ -27,6 +27,22 @@
       }
     },
     {
+      "path": "municipais/SP/campinas/decretos/2012/decretos-17589-2012-sapl-36512.md",
+      "sha256_md": "f09df781f14e6072b9ebf40807bd13f95d0eeb0b5e5d4054cdd65c9046e20a4c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Os formulários dos modelos I, VI e VII, do anexo, saíram como imagem na edição do Diário Oficial; o arquivo traz os títulos deles, sem o conteúdo.",
+      "evidencia": {
+        "fonte": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/518475058.pdf",
+        "ficha_sapl": "https://sapl.campinas.sp.leg.br/norma/36512",
+        "paginas": [
+          6,
+          7
+        ],
+        "regra": "leitura da edição, páginas 6 e 7, três imagens",
+        "detectado_por": "scripts/baixar_dom_campinas.py, trava do anexo depois das assinaturas, 2026-12-12"
+      }
+    },
+    {
       "path": "municipais/SP/sao-paulo/decretos/2026/decreto-65022-2026.md",
       "sha256_md": "6abe0ec742ee207fe09e1982571871971aec792f0ef96ce2fe39aa6142e90d1f",
       "estado": "anexo_em_arquivo_sem_transcricao",
