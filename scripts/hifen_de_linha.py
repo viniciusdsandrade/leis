@@ -2,11 +2,10 @@
 
 `unir` serve aos conversores, que sabem onde a linha quebra. `juntar` corrige o texto já publicado, em que a quebra virou um espaço
 ("publi- cação"): como ali "II- a" e "Campinas- continuação" têm a mesma cara, só junta o que o vocabulário do acervo conhece."""
-import functools
-import os
 import re
 
-COMPOSTAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "palavras-compostas.txt")
+from palavras_compostas import COMPOSTAS
+
 LETRA = r"[^\W\d_ºª¹²³]"
 ENCLISE = {"se", "lhe", "lhes", "lo", "la", "los", "las", "me", "nos", "vos"}
 LIGACAO = {"a", "o", "e", "as", "os", "de", "da", "do", "das", "dos", "em", "na", "no", "nas", "nos", "que", "ou", "para", "com", "por", "à", "ao", "às", "aos", "se"}
@@ -21,13 +20,6 @@ _INTEIRA = re.compile(rf"(?<![\w/@.&=-])({LETRA}{{2,20}})-([a-zà-ú]{{2,20}})(?
 _BLOCO = re.compile(r"(?ms)^```.*?^```[ \t]*$|^---\n.*?^---\n")
 
 
-@functools.lru_cache(maxsize=1)
-def compostas():
-    """As palavras com hífen do acervo que não têm forma corrente sem ele."""
-    with open(COMPOSTAS, encoding="utf-8") as f:
-        return frozenset(f.read().split())
-
-
 def _enclise(a, b):
     b = b.lower()
     return len(a) >= 3 and b in ENCLISE and bool(VERBO.search(a)) and (b in ("se", "lhe", "lhes", "me") or a[-1].lower() in "áéíóúâêô")
@@ -38,7 +30,7 @@ def unir(linha, proxima):
     m, p = _ABERTA.search(linha), re.match(rf"{LETRA}+", proxima)
     if not m or not p or ITEM.match(m[1]):
         return f"{linha} {proxima}"
-    if f"{m[1]}-{p[0]}".lower() in compostas() or p[0].islower() and _enclise(m[1], p[0]):
+    if f"{m[1]}-{p[0]}".lower() in COMPOSTAS or p[0].islower() and _enclise(m[1], p[0]):
         return linha + proxima
     if p[0][0].isupper() and not (m[1].isupper() and p[0].isupper()):
         return f"{linha} {proxima}"
