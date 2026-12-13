@@ -60,7 +60,7 @@ def limpar(texto, traco_visivel=False, vocabulario=None, compostos=None):
     vocabulario, compostos = vocabulario or {}, compostos or {}
     if not _OUTRO_CONTROLE.search(texto):  # com outros códigos por perto, é fonte sem mapa de caracteres, e não hífen
         texto = re.sub(f"(?<={_PALAVRA}){OPCIONAL_DO_WORD}(?={_PALAVRA})", HIFEN, texto)
-        texto = re.sub(rf"(?<={_PALAVRA}{{3}}){OPCIONAL_DO_WORD}(?=\d)", "-", texto)  # "COVID-19"
+        texto = re.sub(rf"(?<={_PALAVRA}{{2}}){OPCIONAL_DO_WORD}(?=\d)", "-", texto)  # "COVID-19", "CC-08"
     texto = re.sub(f"({_PALAVRA}*[a-zà-ú])[{LARGURA_ZERO}]+(?=[A-ZÀ-Ú])", r"\1 ", texto)
     texto = re.sub(f"[{LARGURA_ZERO}]+", "", texto)
     texto = re.sub("(?m)[ \t]*[  ]+[ \t]*$|^[ \t]*[  ]+[ \t]*", "", texto)
