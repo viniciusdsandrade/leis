@@ -32,15 +32,15 @@ II - no Anexo 10 - Fatores de Ponderação de Exposição: alteração da descri
 
 III - no Anexo 11 - Mitigadores de Risco:
 
-inclusão dos códigos 101 a 113, 115, 116, 118, 119, 121 a 124, 126 a 135, 137 a 147, 149, 151, 153, 154, 156 a 160, 162, 164, 166 a 168, 170 e 171, 173 a 176, 178, 180, 182, 183, 185, 186, 188, 189, 191, 192, 196 a 198;
+a. inclusão dos códigos 101 a 113, 115, 116, 118, 119, 121 a 124, 126 a 135, 137 a 147, 149, 151, 153, 154, 156 a 160, 162, 164, 166 a 168, 170 e 171, 173 a 176, 178, 180, 182, 183, 185, 186, 188, 189, 191, 192, 196 a 198;
 
-exclusão dos códigos 02, 03, 04, 05, 06, 08, 09, 10, 11, 13, 14, 15, 16, 17, 18, 19, 23 e 31;
+b. exclusão dos códigos 02, 03, 04, 05, 06, 08, 09, 10, 11, 13, 14, 15, 16, 17, 18, 19, 23 e 31;
 
 IV - no anexo 24 - Elemento Tipo para Reconciliação Contábil e Elementos Contábeis não Caracterizados com Exposição:
 
-inclusão dos códigos 37, 38 e 39;
+a. inclusão dos códigos 37, 38 e 39;
 
-exclusão do código 32;
+b. exclusão do código 32;
 
 V - Inclusão do Anexo 30 - Código da Abordagem para Utilização de Mitigador de Risco;
 
@@ -56,9 +56,9 @@ III - Orientações específicas - alteração de redação no capítulo IV, ite
 
 IV - na Tabela 003 - Contas:
 
-inclusão de informação em citação de base normativa: 530.12, 530.13, 530.14 e 530.15;
+a. inclusão de informação em citação de base normativa: 530.12, 530.13, 530.14 e 530.15;
 
-alteração da descrição da função: 871.10.00, 872, 872.10.02, 872.10.03, 872.10.05, 872.10.07, 872.10.08, 872.10.09, 872.10.10, 872.10.11, 872.10.12, 872.10.21, 872.10.22, 873, 873.10.01, 873.10.05, 873.10.13, 873.10.21, 873.10.22, 146.02.01 e 146.02.03;
+b. alteração da descrição da função: 871.10.00, 872, 872.10.02, 872.10.03, 872.10.05, 872.10.07, 872.10.08, 872.10.09, 872.10.10, 872.10.11, 872.10.12, 872.10.21, 872.10.22, 873, 873.10.01, 873.10.05, 873.10.13, 873.10.21, 873.10.22, 146.02.01 e 146.02.03;
 
 V - na tabela 004 - Código do elemento: alteração da descrição dos códigos 11, 12, 13, 14, 15, 16, 17, 18 e 19;
 
@@ -68,15 +68,15 @@ VII - na tabela 010 - Fatores de ponderação de exposições: alteração da de
 
 VIII - na tabela 011 - Mitigadores de risco:
 
-exclusão dos códigos 02, 03, 04, 05, 06, 08, 09, 10, 11, 13, 14, 15, 16, 17, 18, 19, 23 e 31;
+a. exclusão dos códigos 02, 03, 04, 05, 06, 08, 09, 10, 11, 13, 14, 15, 16, 17, 18, 19, 23 e 31;
 
-inclusão dos códigos 101 a 113, 115, 116, 118, 119, 121 a 124, 126 a 135, 137 a 147, 149, 151, 153, 154, 156 a 160, 162, 164, 166 a 168, 170, 171, 173 a 176, 178, 180, 182, 183, 185, 186, 188, 189, 191, 192, 196, 197 e 198;
+b. inclusão dos códigos 101 a 113, 115, 116, 118, 119, 121 a 124, 126 a 135, 137 a 147, 149, 151, 153, 154, 156 a 160, 162, 164, 166 a 168, 170, 171, 173 a 176, 178, 180, 182, 183, 185, 186, 188, 189, 191, 192, 196, 197 e 198;
 
 IX - na tabela 024 - Elemento Tipo para reconciliação contábil e elementos contábeis não caracterizados com exposição:
 
-inclusão dos códigos 37, 38 e 39;
+a. inclusão dos códigos 37, 38 e 39;
 
-exclusão do código 32.
+b. exclusão do código 32.
 
 X – inclusão das Tabelas 030 – Código da abordagem para utilização de mitigador de risco e 031 – Fatores de ajuste padronizado para a abordagem abrangente.
 

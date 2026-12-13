@@ -59,7 +59,7 @@ II. Déficit de Forragem Cumulativo: As variações sazonais e interanuais na pr
 
 Equação 1. Cálculo do Déficit de Forragem Cumulativo.
 
-DCF t+€ DELTAREPLACE t = (DCF t +( Dt - P t ) \*Δ t, 0),
+DCF t+Δ t = (DCF t +( Dt - P t ) \*Δ t, 0),
 
 Onde, DCF t+Δ t representa o déficit cumulativo da forragem em determinado tempo (kg ha -1 ), Pt é a taxa média de acúmulo diário no tempo t (kg ha -1 dia -1 ), Dt representa a demanda média diária de forragem pelos animais no tempo t (ingestão mais perdas, kg ha -1 dia -1 ) e Δ t é o tempo (dias).
 

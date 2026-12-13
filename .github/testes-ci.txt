@@ -61,6 +61,7 @@ test_estatisticas.py
 test_gates_reguladores_cache.py
 test_gates_textos_articulados_sapl.py
 test_granularidade_sapl.py
+test_html2md_listas.py
 test_html2md_posicoes.py
 test_identidade_decreto.py
 test_identidade_decreto_revisao.py

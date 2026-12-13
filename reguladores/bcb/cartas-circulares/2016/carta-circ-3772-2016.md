@@ -28,21 +28,21 @@ RESOLVE:
 
 I - no Anexo 3 – Código da Conta:
 
-inclusão das contas 142.05.03 e 535.03;
+a. inclusão das contas 142.05.03 e 535.03;
 
-exclusão da conta 530.19;
+b. exclusão da conta 530.19;
 
 II - no Anexo 4 – Código do Elemento:
 
-alteração do nome do código 5;
+a. alteração do nome do código 5;
 
-inclusão do código 8;
+b. inclusão do código 8;
 
 III - no Anexo 10 – Código do Fator de Ponderação de Exposição:
 
-inclusão dos códigos 047, 048, 066, 067, 068, 069, 072, 073, 076, 077, 078, 079, 082, 083, 088, 089, 102 e 103;
+a. inclusão dos códigos 047, 048, 066, 067, 068, 069, 072, 073, 076, 077, 078, 079, 082, 083, 088, 089, 102 e 103;
 
-exclusão dos códigos 056, 057, 062, 064, 071, 081 e 101;
+b. exclusão dos códigos 056, 057, 062, 064, 071, 081 e 101;
 
 IV - inclusão do Anexo 27 – Código de País.
 
@@ -52,31 +52,31 @@ I - nas Orientações Gerais: alteração de citação normativa no Capítulo II
 
 II - na tabela 003 – Contas:
 
-inclusão da descrição da função das contas 142.05.03 e 535.03;
+a. inclusão da descrição da função das contas 142.05.03 e 535.03;
 
-exclusão da conta 530.19;
+b. exclusão da conta 530.19;
 
-alteração da descrição da função das contas 111.94.02.01.90.93, 111.94.03.02, 111.94.04.01.01.04, 111.94.04.01.01.06, 111.94.04.01.01.07, 112.91, 120.91, 142.02.01, 142.05, 142.06.01, 142.07.01, 142.10, 146.01.03, 510.01, 510.03, 535, 590.10, 650.03, 660.03, 943, 943.01 e 943.02;
+c. alteração da descrição da função das contas 111.94.02.01.90.93, 111.94.03.02, 111.94.04.01.01.04, 111.94.04.01.01.06, 111.94.04.01.01.07, 112.91, 120.91, 142.02.01, 142.05, 142.06.01, 142.07.01, 142.10, 146.01.03, 510.01, 510.03, 535, 590.10, 650.03, 660.03, 943, 943.01 e 943.02;
 
-alteração da base normativa da conta 111.94.02.01.90.93;
+d. alteração da base normativa da conta 111.94.02.01.90.93;
 
-alteração dos nomes das contas 535 e 941;
+e. alteração dos nomes das contas 535 e 941;
 
-alteração da descrição dos itens 1 e 4 do tópico “E) Detalhamento RWA&lt;sub>OPAD&lt;/sub>”;
+f. alteração da descrição dos itens 1 e 4 do tópico “E) Detalhamento RWA&lt;sub>OPAD&lt;/sub>”;
 
 III - na tabela 004 – Código do Elemento:
 
-inclusão do código 8;
+a. inclusão do código 8;
 
-alteração do nome do código 5;
+b. alteração do nome do código 5;
 
-alteração da descrição dos códigos 5, 11, 12, 13, 14, 15, 16, 17, 18 e 19;
+c. alteração da descrição dos códigos 5, 11, 12, 13, 14, 15, 16, 17, 18 e 19;
 
 IV - na tabela 010 – Fatores de Ponderação de Exposições:
 
-inclusão dos códigos 047, 048, 066, 067, 068, 069, 072, 073, 076, 077, 078, 079, 082, 083, 088, 089, 102 e 103;
+a. inclusão dos códigos 047, 048, 066, 067, 068, 069, 072, 073, 076, 077, 078, 079, 082, 083, 088, 089, 102 e 103;
 
-alteração da descrição dos códigos 056, 057, 062, 064, 071, 081 e 101;
+b. alteração da descrição dos códigos 056, 057, 062, 064, 071, 081 e 101;
 
 V - inclusão da Tabela 027 – Código de País.
 

@@ -70,25 +70,25 @@ Instituições obrigadas à remessa do DRM: Todas as instituições financeiras 
 
 I - alteração:
 
-do objetivo na Seção I e nos itens 4 e 7;
+a. do objetivo na Seção I e nos itens 4 e 7;
 
-na referência de normativo nos itens 1, 4, 5, 8, 9, 12, 13, 14, 15, 20, 21, 28, 29 e 40;
+b. na referência de normativo nos itens 1, 4, 5, 8, 9, 12, 13, 14, 15, 20, 21, 28, 29 e 40;
 
-no mapeamento nos fatores de risco DI e Selic nos itens 14 e 15;
+c. no mapeamento nos fatores de risco DI e Selic nos itens 14 e 15;
 
-na redação do item 17, com retirada de texto redundante;
+d. na redação do item 17, com retirada de texto redundante;
 
-na instrução para inclusão das operações de leasing operacional no item 19;
+e. na instrução para inclusão das operações de leasing operacional no item 19;
 
-na redação nos itens 25 e 26;
+f. na redação nos itens 25 e 26;
 
-no exemplo do item 32 e nos exemplos de contratos futuros e swaps (itens a e b) na instrução sobre contratos de opções de taxas de juros/contratos futuros (item d) no item 29;
+g. no exemplo do item 32 e nos exemplos de contratos futuros e swaps (itens a e b) na instrução sobre contratos de opções de taxas de juros/contratos futuros (item d) no item 29;
 
-na instrução de fundos não sujeitos à consolidação das demonstrações contábeis do conglomerado prudencial, nos termos do art. 4º da Resolução nº 4.280, de 31 de outubro de 2013, nos itens 33 e 34;
+h. na instrução de fundos não sujeitos à consolidação das demonstrações contábeis do conglomerado prudencial, nos termos do art. 4º da Resolução nº 4.280, de 31 de outubro de 2013, nos itens 33 e 34;
 
-na instrução sobre AFC relativo às parcelas RWAjur2, RWAjur3 e RWAjur4 para inclusão do fator de risco JI3 (Cupom de TLP) no item 36;
+i. na instrução sobre AFC relativo às parcelas RWAjur2, RWAjur3 e RWAjur4 para inclusão do fator de risco JI3 (Cupom de TLP) no item 36;
 
-na redação nos itens 37 e 38;
+j. na redação nos itens 37 e 38;
 
 II - exclusão dos itens 2 e 11;
 
@@ -96,23 +96,23 @@ III - renumeração dos itens 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 1
 
 IV - inclusão de novos itens:
 
-item 9: mapeamento de operações com data de verificação (**fixing**) diferente da data de vencimento/data de liquidação;
+a. item 9: mapeamento de operações com data de verificação (**fixing**) diferente da data de vencimento/data de liquidação;
 
-item 16: registro de operações de crédito;
+b. item 16: registro de operações de crédito;
 
-itens 20, 21 e 22: registro de operações de venda ou de transferência de ativos financeiros;
+c. itens 20, 21 e 22: registro de operações de venda ou de transferência de ativos financeiros;
 
-itens 23, 24 e 25: registro de instrumentos elegíveis a capital;
+d. itens 23, 24 e 25: registro de instrumentos elegíveis a capital;
 
-item 39: inclusão de subitem;
+e. item 39: inclusão de subitem;
 
-item 41: fundos sujeitos à consolidação das demonstrações contábeis do conglomerado prudencial, nos termos do art. 4º da Resolução nº 4.280, de 31 de outubro de 2013;
+f. item 41: fundos sujeitos à consolidação das demonstrações contábeis do conglomerado prudencial, nos termos do art. 4º da Resolução nº 4.280, de 31 de outubro de 2013;
 
-item 44: AFC relativo à parcela RWAjur3 (alocação do fator de risco JI3 - Cupom de TLP);
+g. item 44: AFC relativo à parcela RWAjur3 (alocação do fator de risco JI3 - Cupom de TLP);
 
-itens 49 a 56: AFC relativo à parcela RWAACS;
+h. itens 49 a 56: AFC relativo à parcela RWAACS;
 
-itens 57 a 62: AFC relativo à parcela RWACOM;
+i. itens 57 a 62: AFC relativo à parcela RWACOM;
 
 **§ 2º** Nas Tabelas anexas às Instruções de Preenchimento:
 
@@ -120,19 +120,19 @@ I - alteração do nome das Tabelas 010, 013 e 015, da descrição das Tabelas 0
 
 II - inclusão:
 
-na Tabela 010, do código P50, referente aos Instrumentos de Dívidas Elegíveis a Capital;
+a. na Tabela 010, do código P50, referente aos Instrumentos de Dívidas Elegíveis a Capital;
 
-na Tabela 011, dos códigos:
+b. na Tabela 011, dos códigos:
 
-JI3, referente ao Cupom de índice de preços - TLP;
+1\. JI3, referente ao Cupom de índice de preços - TLP;
 
-JP1, referente à taxa DI;
+2\. JP1, referente à taxa DI;
 
-JP2, referente à taxa Selic;
+3\. JP2, referente à taxa Selic;
 
-AA6, referente ao Índice de Ações - Emissores no Brasil; e
+4\. AA6, referente ao Índice de Ações - Emissores no Brasil; e
 
-AA7, referente ao Índice de Ações - Emissores no Exterior.
+5\. AA7, referente ao Índice de Ações - Emissores no Exterior.
 
 **Art. 3º** Ficam revogados a Carta Circular nº 3.628, de 27 de dezembro de 2013, o inciso II do art. 16 da Carta Circular nº 3.687, de 26 de dezembro de 2014, e a tabela “Origem do Documento” do Anexo à Carta Circular nº 3.687, de 2014.
 

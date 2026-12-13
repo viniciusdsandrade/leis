@@ -129,6 +129,45 @@ class TableParser(HTMLParser):
         return f"<{tag}{attrs}>" if tag in self.VOID else f"<{tag}{attrs}>{content}</{tag}>"
 
 
+ESTILO_DE_LISTA = {"1": "1", "decimal": "1", "a": "a", "lower-alpha": "a", "lower-latin": "a", "A": "A", "upper-alpha": "A",
+                   "upper-latin": "A", "i": "i", "lower-roman": "i", "I": "I", "upper-roman": "I"}
+
+
+JA_NUMERADO = re.compile(r"(?:\d{1,4}|[a-zA-Z]|[IVXLCDMivxlcdm]{1,7})(?:\s*[).:º°ª]|\s+[-–—])\s|[•·▪◦○●■□➢✓-]\s")
+
+
+def romano(n):
+    s = ""
+    for v, r in ((1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"),
+                 (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            s, n = s + r, n - v
+    return s
+
+
+def marca_do_item(estilo, n):
+    """O número do item como o navegador o mostra: "3.", "c.", "iii.", "C.", "III."."""
+    if estilo in ("a", "A") and 1 <= n <= 26:
+        m = chr(ord("a") + n - 1)
+    elif estilo in ("i", "I") and n >= 1:
+        m = romano(n).lower()
+    else:
+        m = str(n)
+    return (m.upper() if estilo.isupper() else m) + "."
+
+
+def estilo_da_lista(attrs, herdado="1"):
+    a = dict(attrs)
+    css = re.search(r"list-style-type\s*:\s*([\w-]+)", a.get("style") or "", re.I)
+    if css and css[1].lower() == "none":
+        return None
+    return ESTILO_DE_LISTA.get(css[1].lower() if css else (a.get("type") or "").strip(), herdado)
+
+
+def inteiro(v):
+    return int(v) if re.fullmatch(r"\s*-?\d{1,6}\s*", v or "") else None
+
+
 class Parser(HTMLParser):
     def __init__(self, exclude_struck=False):
         super().__init__(convert_charrefs=True)
@@ -142,6 +181,8 @@ class Parser(HTMLParser):
         self.source = ""
         self.line_offsets = [0]
         self.table_depth = 0
+        self.listas = []  # pilha de [estilo, próximo número]; None em <ul>
+        self.marca = None  # o número do item aberto, que vai à frente do primeiro texto dele
 
     def feed(self, data):
         inicio = len(self.source)
@@ -175,6 +216,18 @@ class Parser(HTMLParser):
             return
         if tag == "img":
             return
+        if tag == "ol":
+            self.listas.append([estilo_da_lista(attrs), inteiro(dict(attrs).get("start")) or 1])
+        elif tag == "ul":
+            self.listas.append(None)
+        elif tag == "li" and self.listas and self.listas[-1] and self.listas[-1][0]:
+            lista = self.listas[-1]
+            valor = inteiro(dict(attrs).get("value"))
+            if valor is not None:
+                lista[1] = valor
+            self.flush()
+            self.marca = marca_do_item(lista[0], lista[1])
+            lista[1] += 1
         flags = style_flags(attrs)
         if tag in ("b", "strong"):
             flags["b"] = True
@@ -202,6 +255,8 @@ class Parser(HTMLParser):
         if tag in SKIP_TAGS:
             self.skip = max(0, self.skip - 1)
             return
+        if tag in ("ol", "ul") and self.listas:
+            self.listas.pop()
         # desempilha até a tag correspondente
         for k in range(len(self.fmt) - 1, -1, -1):
             if self.fmt[k][0] == tag:
@@ -209,6 +264,8 @@ class Parser(HTMLParser):
                 break
         if tag in BLOCK_TAGS:
             self.flush()
+        if tag in ("li", "ol"):
+            self.marca = None  # item vazio: o número não passa ao parágrafo seguinte
 
     def handle_data(self, data):
         if self.skip or self.table_depth:
@@ -224,6 +281,9 @@ class Parser(HTMLParser):
         runs = [r for r in self.runs if not r[3]] if self.exclude_struck else self.runs
         text = render_runs(runs)
         self.runs = []
+        if text and self.marca:
+            # o Word põe às vezes o número no próprio texto do item ("1) armas"): não repete
+            text, self.marca = (text if JA_NUMERADO.match(strip_md(text)) else f"{self.marca} {text}"), None
         if text:
             self.emitir((self.block_tag or "p", text, self.block_center))
 

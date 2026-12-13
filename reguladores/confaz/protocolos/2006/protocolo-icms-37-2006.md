@@ -25,7 +25,7 @@ baixado_em: 2026-11-23
 
 neste ato representados pelos seus Secretários de Fazenda, Finanças e Tributação, considerando o disposto nos artigos 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
 
-P R O T O C O L O
+1\. P R O T O C O L O
 
 Cláusula primeira Fica o Estado do Paraná excluído das disposições previstas no Protocolo ICMS 18/85 , de 25 de julho de 1985.
 

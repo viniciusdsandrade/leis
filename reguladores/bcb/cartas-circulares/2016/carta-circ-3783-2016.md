@@ -31,9 +31,9 @@ I - no Anexo 6 (“Variação Cambial”) do Leiaute do Documento 3040: inclusã
 
 II - no Anexo 12 (“Garantias”) do Leiaute do Documento 3040:
 
-inclusão, no domínio 04, do subdomínio 28, com descrição “Bens e direitos integrantes de patrimônio de afetação”;
+a. inclusão, no domínio 04, do subdomínio 28, com descrição “Bens e direitos integrantes de patrimônio de afetação”;
 
-inclusão, no domínio 05, do subdomínio 65, com descrição “Primeiro grau – bens e direitos integrantes de patrimônio de afetação”.
+b. inclusão, no domínio 05, do subdomínio 65, com descrição “Primeiro grau – bens e direitos integrantes de patrimônio de afetação”.
 
 III - nas Instruções de Preenchimento do Documento 3040: inclusão do valor “2” no campo “Ident” da informação adicional de tipo 0401 para detalhar as operações de financiamento para aquisição de veículos automotores efetuadas sem garantia dos veículos ou cujas garantias não estejam mais a elas atreladas.
 

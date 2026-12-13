@@ -56,17 +56,17 @@ IX - “Instruções de preenchimento - Anexo 3”, com alteração do Exemplo d
 
 X – “Modelo de cálculo” e “Modelo de cálculo – exemplo”, com os seguintes ajustes:
 
-inclusão do campo “País” nas contas 5.2.1.1 a 5.2.1.2, 5.2.4.1.1 a 5.2.4.2.2, 5.2.5.1.1 a 5.2.5.4.5 e 5.2.6.1 a 5.2.6.2;
+a. inclusão do campo “País” nas contas 5.2.1.1 a 5.2.1.2, 5.2.4.1.1 a 5.2.4.2.2, 5.2.5.1.1 a 5.2.5.4.5 e 5.2.6.1 a 5.2.6.2;
 
-exclusão do campo “País” nas contas 5.1.3.1.1 a 5.1.3.3.8 e 5.1.5.1 a 5.1.5.8;
+b. exclusão do campo “País” nas contas 5.1.3.1.1 a 5.1.3.3.8 e 5.1.5.1 a 5.1.5.8;
 
-exclusão do campo “Ind. de Moeda Local” na conta 5.1.9.
+c. exclusão do campo “Ind. de Moeda Local” na conta 5.1.9.
 
 XI – “Leiaute”, com exclusão do:
 
-domínio 14 do Anexo 9 – “Faixas de saldo”; e
+a. domínio 14 do Anexo 9 – “Faixas de saldo”; e
 
-domínio 8 do Anexo 10 – “Faixas de vencimento”.
+b. domínio 8 do Anexo 10 – “Faixas de vencimento”.
 
 **Art. 3º** Foram incluídos na página “Leiaute do documento DRL 2160” os arquivos:
 

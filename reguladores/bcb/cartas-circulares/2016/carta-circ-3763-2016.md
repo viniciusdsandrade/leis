@@ -46,9 +46,9 @@ III - no Manual de Restrições Legais e Administrativas: inclusão de instruç�
 
 **§ 2º** As informações relativas aos clientes que em 1º de abril de 2016 estejam em processo de recuperação judicial, extrajudicial ou de falência, devem ser registradas conforme o seguinte cronograma:
 
-para os processos iniciados durante o ano de 2016, o registro deve ser efetivado até 31 de maio de 2016; e
+a. para os processos iniciados durante o ano de 2016, o registro deve ser efetivado até 31 de maio de 2016; e
 
-para os processos iniciados antes de 1º de janeiro de 2016, o registro deve ser efetivado até 30 de junho de 2016.
+b. para os processos iniciados antes de 1º de janeiro de 2016, o registro deve ser efetivado até 30 de junho de 2016.
 
 **§ 3º** Os registros relativos a clientes que se enquadram na alínea “b” do § 2º deste artigo, podem, alternativamente, ser realizados por meio do envio de arquivo, incluindo necessariamente a etapa mais recente do processo e sua respectiva data, cujo leiaute está disponível no endereço eletrônico mencionado no art. 1º desta Carta Circular.
 

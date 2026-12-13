@@ -75,19 +75,19 @@ As atividades previstas neste Ato serão coordenadas por um Coordenador Geral, p
 
 **§ 1º** Compete ao Coordenador Geral:
 
-receber os pedidos de análise funcional do fabricante ou importador de ECF;
+I. receber os pedidos de análise funcional do fabricante ou importador de ECF;
 
-instruir o fabricante ou importador sobre os procedimentos previstos neste Ato e informar a documentação e material a ser apresentada para análise funcional;
+II. instruir o fabricante ou importador sobre os procedimentos previstos neste Ato e informar a documentação e material a ser apresentada para análise funcional;
 
-organizar e distribuir os pedidos entre as equipes de análise funcional;
+III. organizar e distribuir os pedidos entre as equipes de análise funcional;
 
-convocar as equipes responsáveis pela execução da análise funcional estabelecendo local e período de realização;
+IV. convocar as equipes responsáveis pela execução da análise funcional estabelecendo local e período de realização;
 
-prestar orientação à equipe de análise funcional, quando solicitado;
+V. prestar orientação à equipe de análise funcional, quando solicitado;
 
-encaminhar, para as unidades federadas signatárias do Protocolo ICMS 16/04, o Termo Descritivo Funcional a que se refere o inciso V do § 3º desta cláusula, e o relatório da análise funcional;
+VI. encaminhar, para as unidades federadas signatárias do Protocolo ICMS 16/04, o Termo Descritivo Funcional a que se refere o inciso V do § 3º desta cláusula, e o relatório da análise funcional;
 
-substituir o Coordenador Geral Adjunto no caso em que este represente a unidade federada signatária denunciante em processo de suspeita de irregularidade no funcionamento de ECF .
+VII. substituir o Coordenador Geral Adjunto no caso em que este represente a unidade federada signatária denunciante em processo de suspeita de irregularidade no funcionamento de ECF .
 
 **§ 2º** Compete ao Coordenador Geral Adjunto:
 
@@ -95,23 +95,23 @@ I- praticar os atos pertinentes às atribuições que lhe forem outorgadas ou de
 
 II- receber as denúncias de irregularidade relativas ao funcionamento do ECF;
 
-avaliar a admissibilidade de denúncia de irregularidade;
+I. avaliar a admissibilidade de denúncia de irregularidade;
 
-indicar os membros da comissão processante.
+II. indicar os membros da comissão processante.
 
-aplicar a sanção com base no relatório da comissão processante.
+III. aplicar a sanção com base no relatório da comissão processante.
 
 **§ 3º** Compete ao Coordenador Operacional:
 
-disponibilizar infra-estrutura para a realização da análise funcional;
+I. disponibilizar infra-estrutura para a realização da análise funcional;
 
-participar das atividades de análise funcional;
+II. participar das atividades de análise funcional;
 
-conduzir o processo de escolha do supervisor da análise funcional;
+III. conduzir o processo de escolha do supervisor da análise funcional;
 
-remeter, no final do período de análise funcional, o relatório das atividades realizadas ao Coordenador Geral;
+IV. remeter, no final do período de análise funcional, o relatório das atividades realizadas ao Coordenador Geral;
 
-remeter, após concluída a análise funcional do ECF, desde que não constatada discrepância com a legislação pertinente, Termo Descritivo Funcional do ECF ao Coordenador Geral.
+V. remeter, após concluída a análise funcional do ECF, desde que não constatada discrepância com a legislação pertinente, Termo Descritivo Funcional do ECF ao Coordenador Geral.
 
 **§ 4º** A coordenação geral e a adjunta serão exercidas por representante de unidades federadas distintas, pelo prazo de um ano, prorrogável uma única vez por igual período e escolhidos por maioria dos votos dos representantes das unidades federadas signatárias do Protocolo, com a presença de no mínimo dois terços de seus integrantes.
 

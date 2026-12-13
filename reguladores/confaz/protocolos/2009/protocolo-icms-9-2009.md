@@ -504,7 +504,7 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 09/09, c
 
 Os representantes das unidades federadas signatárias do Protocolo ICMS 09/09, com base no relatório conclusivo da Comissão Nacional para Apuração de Irregularidades no Processo Administrativo Nº .............., resolvem CASSAR o Termo Descritivo Funcional do equipamento ECF abaixo identificado, de acordo com o disposto no inciso II da cláusula sexta do Protocolo ICMS XX/08.
 
-PARECER TÉCNICO DE CASSAÇÃO:
+1\. PARECER TÉCNICO DE CASSAÇÃO:
 
 <table><tbody><tr><td> <p>NÚMERO</p> </td> <td> <p>DATA DA EMISSÃO</p> </td> <td colspan="2"> <p>TERMO DESCRITIVO FUNCIONAL CASSADO</p> </td> </tr><tr><td rowspan="2"> <p> </p> </td> <td rowspan="2"> <p> </p> </td> <td> <p>NÚMERO</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
 

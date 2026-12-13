@@ -30,11 +30,11 @@ I - nas Orientações Gerais: alteração da redação do item 12;
 
 II - na Tabela 003 - Contas:
 
-alteração da base normativa das contas: 530.07, 530.08, 530.16, 530.17, 530.18, 530.19, 535.02, 540.07, 550.12, 550.13, 570.05, 570.07, 570.10, 600.05, 605.05, 620.06, 620.07, 640.01, 640.02, 640.03, 650.01, 650.03, 660.01 e 660.03;
+a. alteração da base normativa das contas: 530.07, 530.08, 530.16, 530.17, 530.18, 530.19, 535.02, 540.07, 550.12, 550.13, 570.05, 570.07, 570.10, 600.05, 605.05, 620.06, 620.07, 640.01, 640.02, 640.03, 650.01, 650.03, 660.01 e 660.03;
 
-alteração da descrição da função das contas: 145.03 e 590.10;
+b. alteração da descrição da função das contas: 145.03 e 590.10;
 
-alteração da descrição da função e da base normativa da conta: 695;
+c. alteração da descrição da função e da base normativa da conta: 695;
 
 d) inclusão da conta: 145.03.05;
 
@@ -48,9 +48,9 @@ c) exclusão do domínio: 042;
 
 IV - na Tabela 024 - Elemento tipo para reconciliação contábil e elementos contábeis não caracterizados como exposição:
 
-exclusão dos domínios: 1, 2, 3, 4 e 5;
+a. exclusão dos domínios: 1, 2, 3, 4 e 5;
 
-alteração da descrição dos domínios: 11, 21, 31, 32, 33, 34, 35, 36, 41, 42, 43, 44 e 51.
+b. alteração da descrição dos domínios: 11, 21, 31, 32, 33, 34, 35, 36, 41, 42, 43, 44 e 51.
 
 **Art. 3º** Passa a vigorar, a partir da data-base de março de 2016, a nova versão das Instruções de preenchimento dos documentos 2061 e 2071, disponível no endereço eletrônico citado no art. 1º, contemplando:
 

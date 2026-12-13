@@ -28,9 +28,9 @@ RESOLVE:
 
 I – alteração:
 
-da redação do item 7.2-g no Capítulo IV - Orientações Específicas;
+a. da redação do item 7.2-g no Capítulo IV - Orientações Específicas;
 
-da descrição da função das contas 111.92.12, 172.01, 172.02, 173.01, 173.02, 173.03, 173.04, 174, 175, 176 e 177 na Tabela 003 – Contas;
+b. da descrição da função das contas 111.92.12, 172.01, 172.02, 173.01, 173.02, 173.03, 173.04, 174, 175, 176 e 177 na Tabela 003 – Contas;
 
 II – inclusão das contas 111.92.12.01 e 111.92.12.02 na Tabela 003 – Contas.
 

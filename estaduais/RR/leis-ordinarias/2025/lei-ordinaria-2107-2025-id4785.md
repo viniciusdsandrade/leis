@@ -1185,7 +1185,7 @@ META: .Construção de Unidade Básica de Saúde - UBS no Comunidade Indígena d
 
 Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços de saúde prestados à população do município de Uiramutã, através de recursos orçamentários de
 
-Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da .Cons tuição Estadual do Estado de Roraima
+Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da .Constituição Estadual do Estado de Roraima
 
 SAMPAIO:683SANTOS SAMPAIO:68371764200
 
@@ -2687,7 +2687,7 @@ TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Cons tuição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
 SAMPAIO:683SANTOS SAMPAIO:68371764200
 
@@ -5449,9 +5449,9 @@ Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
-META: Atender despesa com serviço de limpeza, remoção de entulhos e galhadas, demolições, melhorias de acesso e estacionamentos de terrenos de órgãos públicos. do Governo, arruamento de sedes e vilas dos municípios, serviços de caminhão guindauto, plataforma e guincho e demais demandas da SEINF, com u lização de equipamentos leves e pesados, incluindo: mão de obra, combus vel, manutenção preven va e corre va e demais demandas necessárias para o completo e .bom desempenho dos trabalho
+META: Atender despesa com serviço de limpeza, remoção de entulhos e galhadas, demolições, melhorias de acesso e estacionamentos de terrenos de órgãos públicos. do Governo, arruamento de sedes e vilas dos municípios, serviços de caminhão guindauto, plataforma e guincho e demais demandas da SEINF, com utilização de equipamentos leves e pesados, incluindo: mão de obra, combustível, manutenção preventiva e corretiva e demais demandas necessárias para o completo e .bom desempenho dos trabalho
 
-Justificativa: Garan r recursos obje vando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada, através de .Emenda Parlamentar Cole va Imposi va, de acordo com o previsto no art. 113, § 6º da Cons tuição do Estado de Roraima
+Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada, através de .Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
 SAMPAIO:683SANTOS SAMPAIO:68371764200
 

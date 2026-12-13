@@ -26,9 +26,9 @@ RESOLVE:
 
 I - a partir da data-base de julho de 2015:
 
-alteração na descrição da função da conta 550.12 - FINANCIAMENTO EM MOEDAS ESTRANGEIRAS/IMPORTAÇÃO FINANCIADA - CÂMBIO CONTRATADO, na Tabela 003 - Contas; e
+a. alteração na descrição da função da conta 550.12 - FINANCIAMENTO EM MOEDAS ESTRANGEIRAS/IMPORTAÇÃO FINANCIADA - CÂMBIO CONTRATADO, na Tabela 003 - Contas; e
 
-alteração nas descrições dos elementos de conta de códigos 11 a 19 da Tabela 004 - Código do Elemento, em virtude dos procedimentos específicos definidos no art. 12-A da Circular nº 3.640, de 4 de março de 2013, incluído pela Circular nº 3.739 de 17 de dezembro de 2014, como forma de cálculo do RWA&lt;sub>OPAD&lt;/sub>
+b. alteração nas descrições dos elementos de conta de códigos 11 a 19 da Tabela 004 - Código do Elemento, em virtude dos procedimentos específicos definidos no art. 12-A da Circular nº 3.640, de 4 de março de 2013, incluído pela Circular nº 3.739 de 17 de dezembro de 2014, como forma de cálculo do RWA&lt;sub>OPAD&lt;/sub>
 
 II - a partir da data-base de outubro de 2015, na Tabela 003 - Contas:
 

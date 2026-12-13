@@ -36,13 +36,13 @@ I - do título “Registro de bens móveis”, com a inclusão do termo “e ser
 
 II - de alguns dos códigos e textos presentes nos campos da coluna “Descrição”, principalmente com a substituição dos termos:
 
-“desistente” por “excluído”;
+a. “desistente” por “excluído”;
 
-“participante” por “consorciado”;
+b. “participante” por “consorciado”;
 
-“taxa de manutenção” por “taxa de permanência”;
+c. “taxa de manutenção” por “taxa de permanência”;
 
-“Renda/faturamento mensal comprovada na data de aprovação do crédito” por “Renda/faturamento mensal atualizado”.
+d. “Renda/faturamento mensal comprovada na data de aprovação do crédito” por “Renda/faturamento mensal atualizado”.
 
 **Art.4º** Foram excluídos da coluna “Atributos”:
 

@@ -44,7 +44,7 @@ a) na Tabela 003 - Contas:
 
 II -no Leiaute:
 
-na Tabela 003 - Contas:
+a. na Tabela 003 - Contas:
 
 1\. exclusão das contas 111.92.02.01, 111.92.02.02, 111.92.06.01, 111.92.06.01.01, 111.92.06.01.02, 111.92.06.01.02.01, 111.92.06.02, 111.94.03.01, 111.94.04.01.01.04, 111.94.04.01.01.06;
 
@@ -52,7 +52,7 @@ na Tabela 003 - Contas:
 
 3\. alteração do nome das contas 890.50.01 e 890.50.02;
 
-na Tabela 005 - Percentuais aplicáveis ao capital:
+b. na Tabela 005 - Percentuais aplicáveis ao capital:
 
 1\. exclusão do código 98.
 
