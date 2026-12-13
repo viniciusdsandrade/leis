@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4842"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4842/4842_texto_integral.pdf"
 sha256_fonte: "87d8c84f98107e15315fbf541258fc2605f5a471502d6184f2b4dc396f86b9b6"
-sha256_texto: "b4bda85180f9d52cd226797ff8676b1d4d77a97c95e7ac0210c3862c9472f7da"
+sha256_texto: "2261cac0addf2c0701c3199649a9563e1d2236a5d6c6087e607b66ffcac56ec5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº. 12.021 DE 02 DE JULHO DE 2004 AUTORIZA O MUNICÍPIO DE CAMPINAS A RECEB
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica o Executivo Municipal autorizado a:
+**Art. 1º** - Fica o Executivo Municipal autorizado a:
 
 I – receber, através de repasse efetuado pelo Governo do Estado de São Paulo, recursos financeiros a fundo perdido, procedentes do Tesouro do Estado;
 
@@ -33,8 +33,8 @@ III – abrir crédito adicional especial para fazer face às despesas com a exe
 
 **Parágrafo único** – A cobertura do crédito autorizado no inciso III será efetuado mediante a utilização dos recursos a serem repassados.
 
-**Art. 2º** ­ Os recursos financeiros mencionados no artigo anterior destinar­se­ão a construção de Passarela na Avenida Rui Rodrigues.
+**Art. 2º** - Os recursos financeiros mencionados no artigo anterior destinar-se-ão a construção de Passarela na Avenida Rui Rodrigues.
 
-**Art. 3º** ­ Os encargos que a prefeitura vier a assumir no referido convênio correrão por conta de verbas próprias constantes no orçamento vigente, suplementadas se necessário.
+**Art. 3º** - Os encargos que a prefeitura vier a assumir no referido convênio correrão por conta de verbas próprias constantes no orçamento vigente, suplementadas se necessário.
 
-**Art. 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de julho de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2858 Autoria: Prefeitura Municipal de Campinas.
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de julho de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2858 Autoria: Prefeitura Municipal de Campinas.

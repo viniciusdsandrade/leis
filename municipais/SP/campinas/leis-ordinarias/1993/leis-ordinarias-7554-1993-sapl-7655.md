@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7655"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7655/7655_texto_integral.pdf"
 sha256_fonte: "32d977debda1c3638d1d000b480265cdef5d91d3e88160493aa3161cf99a769b"
-sha256_texto: "c75417ab2fad803d4d2148179bde6a8071501bef3f843ed816eeeda0a9f9e4fa"
+sha256_texto: "3f7fdbaef52926a7391d4405e935740e1ee6b7f5749b051dea71df06281b4540"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA O EXECUTIVO A CEDER À UNIÃO CAMPINEIRA DOS ESTUDANTES SECUNDÁRIOS IN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Poder Executivo autorizado a ceder instalações imobiliárias à União Campineira dos Estudantes Secundários, em imóvel de propriedade municipal ou tomado em locação.
+**Artigo 1º** - Fica o Poder Executivo autorizado a ceder instalações imobiliárias à União Campineira dos Estudantes Secundários, em imóvel de propriedade municipal ou tomado em locação.
 
-**Artigo 2º** ­ As despesas decorrentes da execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessário.
+**Artigo 2º** - As despesas decorrentes da execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessário.
 
-**Artigo 3º** ­ Está lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Está lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 DE JULHO DE 1993
 

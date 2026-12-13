@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4136"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4136/4136_texto_integral.pdf"
 sha256_fonte: "d355025bee603dee0439df44fc032cf469c64b41372ee4ade67277d186a6537c"
-sha256_texto: "36a1ff8816bc303d5a2d0eb3942d78165c07a7481e2cc91098f75b6c28d108a0"
+sha256_texto: "3636282ae564b55c56abe742cce59d6bdd59788d9aef1a41131d290455cb1ec9"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.937 DE 07 DE ABRIL DE 2004 DENOMINA PRAÇA FRANCISCO EMILIO DOS SANT
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Francisco Emílio dos Santos, formada pela confluência das Ruas Erasmo Braga e Vicente Gigliardi no Jardim Chapadão.
+**Art. 1º** - Fica denominada Praça Francisco Emílio dos Santos, formada pela confluência das Ruas Erasmo Braga e Vicente Gigliardi no Jardim Chapadão.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1327 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1327 Autoria: Vereador Campos Filho

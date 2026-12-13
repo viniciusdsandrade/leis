@@ -31,7 +31,7 @@ AIU:. ZQ - O acompanha11te. a que. 1.>e. tte.6eJt.e. o Â"-Vgo a.n te\_,'!..i e 
 
 Pattágtta6o Ün.i.eo - Na Jmpo1.>1.>JbJ.j>Jdade. da companh..i a da mae, e ,1cc111f',111/1<111tl' l·'<'<Ít'1<Í ll'lt a ~vã, Tia, Mad!t.inha, pa1te.11te. pttÕx.imo ou pe.1.>1.>oa de.1.>ig11~ d,1 f'l'(,1 ~,11?1~(<,1, •,1t1afmc11tc e. 11a 601Una de.vida eJte.de.ncJ.ada pe.fo ho1.>p;.ta.t.
 
-Attt. 3Q - 1- ptte.6 e.nca da mae. paJt.tJ.cJpan,te. 6 e.Jtá peNrv'.t.i da 1w qwrntc, e1t~c'U11t~t•a, u.11idade. de. te.JtapJa i11te.Jt111.>i.va, l.>afa de. tte.cu.pvw.çáo' wv.dade. de l{UC 1 n1acil·~, excctci 110-6 c.a.-~o~ em que\_ a ptte.J.>e.rtc;a. do aeompanha.>l-te po1.>1.>a. di ~icu..l­ t<n a ,1,\_,r;c,1çã,, ctíicie11te de. p11.ãtica.6 te.Jtape.u.U.ca.6 e. ho1.>p.i,t:a.f.aJte.1.>.
+Attt. 3Q - 1- ptte.6 e.nca da mae. paJt.tJ.cJpan,te. 6 e.Jtá peNrv'.t.i da 1w qwrntc, e1t~c'U11t~t•a, u.11idade. de. te.JtapJa i11te.Jt111.>i.va, l.>afa de. tte.cu.pvw.çáo' wv.dade. de l{UC 1 n1acil·~, excctci 110-6 c.a.-~o~ em que\_ a ptte.J.>e.rtc;a. do aeompanha.>l-te po1.>1.>a. di ~icu..lt<n a ,1,\_,r;c,1çã,, ctíicie11te de. p11.ãtica.6 te.Jtape.u.U.ca.6 e. ho1.>p.i,t:a.f.aJte.1.>.
 
 Pai.lleaflo Dl6rie Ofllclal DJl,STA DATA e:ra, //?r /{?-;.51\_/ ? a 1>1tQ\oil4aG.~.
 

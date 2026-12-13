@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2248"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2179/text"
 sha256_fonte: "8ff8ba2dd16efe60dcc87e4d46e9766d24e385818966da3fe3a3840307c96342"
-sha256_texto: "0d5fed098d0149aef4a5573942e491c5953c4d725c16cf0b59958e1280cbd543"
+sha256_texto: "6d62f41db202a5ae781b1fb1fedc2b34f16c87e648df0d62b89092a2862cad95"
 capturado_em_fonte: "2026-10-27T21:51:57.943944-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -48,17 +48,17 @@ Compete ao Conselho Municipal de Cultura:
 
 I –
 
-Assessorar a Secretaria de Cultura, Lazer e Desportos no que se referem às diretrizes da Política Cultural do Município emitindo pareceres, pronuncia­mentos e exercendo consultorias;
+Assessorar a Secretaria de Cultura, Lazer e Desportos no que se referem às diretrizes da Política Cultural do Município emitindo pareceres, pronunciamentos e exercendo consultorias;
 
 
 II –
 
-Analisar, discutir e assessorar a Secretaria de Cultura, Lazer e Desportos nos estudos e elaboração dos projetos das atividades culturais nas áreas de lite­ratura, artes plásticas e cênicas, música, cultura popular, abrangendo teatro, dança, circo, ópera e patrimônio histórico;
+Analisar, discutir e assessorar a Secretaria de Cultura, Lazer e Desportos nos estudos e elaboração dos projetos das atividades culturais nas áreas de literatura, artes plásticas e cênicas, música, cultura popular, abrangendo teatro, dança, circo, ópera e patrimônio histórico;
 
 
 III –
 
-Acompanhar o desenvolvimento cultural do município, atentando para a de­fesa, apoio e preservação do Patrimônio Cultural do Cabo de Santo Agosti­nho, propondo e discutindo a legislação específica, comprometida com os in­teresses culturais da comunidade;
+Acompanhar o desenvolvimento cultural do município, atentando para a defesa, apoio e preservação do Patrimônio Cultural do Cabo de Santo Agostinho, propondo e discutindo a legislação específica, comprometida com os interesses culturais da comunidade;
 
 
 IV –
@@ -88,12 +88,12 @@ Articular-se com os demais órgãos da cultura federais, estaduais e municipais,
 
 IX –
 
-Opinar sobre concessão de auxílios ou subvenções por parte da Prefeitura do Cabo, através da Secretaria de Cultura, Lazer e Desportos, destinados a institui­ções culturais oficiais e particulares de utilidade pública;
+Opinar sobre concessão de auxílios ou subvenções por parte da Prefeitura do Cabo, através da Secretaria de Cultura, Lazer e Desportos, destinados a instituições culturais oficiais e particulares de utilidade pública;
 
 
 X –
 
-Assessorar e incentivar a realização de ações culturais, espetáculos, conferênci­as, debates, oficinas, projeções cinematográficas e assemelhadas, como forma de apoio as atividades de iniciativa da comunidade;
+Assessorar e incentivar a realização de ações culturais, espetáculos, conferências, debates, oficinas, projeções cinematográficas e assemelhadas, como forma de apoio as atividades de iniciativa da comunidade;
 
 
 XI –
@@ -129,7 +129,7 @@ f) Patrimônio Histórico.
 
 Art. 4º.
 
-Cada um dos referidos segmentos indicará por escrito ao Secretário de Cultura, Lazer e Desportos os nomes dos seus representantes no Conselho Munici­pal de Cultura, devendo haver para cada membro um suplente.
+Cada um dos referidos segmentos indicará por escrito ao Secretário de Cultura, Lazer e Desportos os nomes dos seus representantes no Conselho Municipal de Cultura, devendo haver para cada membro um suplente.
 
 
 ##### Seção IV — Da Nomeação
@@ -137,7 +137,7 @@ Cada um dos referidos segmentos indicará por escrito ao Secretário de Cultura,
 
 Art. 5º.
 
-A nomeação dos membros do Conselho Municipal de Cultura, deve obe­decer o seguinte:
+A nomeação dos membros do Conselho Municipal de Cultura, deve obedecer o seguinte:
 
 
 I –
@@ -182,7 +182,7 @@ Ao Conselho Municipal de Cultura é facultado formar comissões provisórias ou 
 
 Art. 7º.
 
-Esta lei entrará em vigor na data de sua publicação revogando-se as dispo­sições em contrário.
+Esta lei entrará em vigor na data de sua publicação revogando-se as disposições em contrário.
 
 
 Palácio Conde da Boa Vista, 09 de dezembro de 1998.  

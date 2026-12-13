@@ -17,7 +17,7 @@ ESTADO DA PAftABA ASSB/fBLBA LEGISLATIVA CASA DE EP1TACIO PESSOA
 
 DECRETO LEGISLATIVO N° 32/93
 
-Estende o reajuste concedido aos Deputados Estaduais ãs remunera­ ções que especifica.
+Estende o reajuste concedido aos Deputados Estaduais ãs remunerações que especifica.
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA
 

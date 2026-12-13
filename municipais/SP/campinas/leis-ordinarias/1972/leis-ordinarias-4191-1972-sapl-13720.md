@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 28222 , PLO 10
 fonte: "https://sapl.campinas.sp.leg.br/norma/13720"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13720/13720_texto_integral.pdf"
 sha256_fonte: "6c22f8b8bf130f0ecb3da255dd2032d96b40851b53518d1a32c79eb6a5769070"
-sha256_texto: "d436da60b676ec5df80b91bd15fdf1e372ef6116989875386319b6901647d9de"
+sha256_texto: "51c6b0343642024a394be2546ad2296266e509ab5a8f5fe5a3ee9403e228b7e6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA O EXECUTIVO A CONCEDER AUXÍLIO AO CENTRO CULTURAL “LOUIS BRAILLE” 
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica o Executivo Municipal autorizado a conceder um auxilio no valor de Cr$ 5.400,00 (cinco mil e quatrocentos cruzeiros), ao CENTRO CULTURAL “LOUIS BRAILLE” desta cidade, e destinado ao pagamento da locação do imóvel onde funciona a entidade referida.
+Artigo 1º- Fica o Executivo Municipal autorizado a conceder um auxilio no valor de Cr$ 5.400,00 (cinco mil e quatrocentos cruzeiros), ao CENTRO CULTURAL “LOUIS BRAILLE” desta cidade, e destinado ao pagamento da locação do imóvel onde funciona a entidade referida.
 
-Artigo 2º­ As despesas de que trata o artigo anterior serão cobertas pela dotação própria, codificada sob nº 9.1/3140 Encargos Diversos, da Secretaria de promoção Social.
+Artigo 2º- As despesas de que trata o artigo anterior serão cobertas pela dotação própria, codificada sob nº 9.1/3140 Encargos Diversos, da Secretaria de promoção Social.
 
-Artigo 3º­ Os orçamentos próximos consignarão dotações especificas para cumprimento do disposto nos artigos anteriores.
+Artigo 3º- Os orçamentos próximos consignarão dotações especificas para cumprimento do disposto nos artigos anteriores.
 
-Artigo 4º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 20 de outubro de 1.972
 

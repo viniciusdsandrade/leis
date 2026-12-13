@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6565"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6565/6565_texto_integral.pdf"
 sha256_fonte: "d24c91642562a6312bca1efd19adaedd99dc5c7e51197612bd34062f55cfd864"
-sha256_texto: "f915cf2e41642c4aca19988d24be3489b6a70b3fd8c045c30f1aba603253f6d1"
+sha256_texto: "e30799bc0dcb354f6e0e4c1c3df298a90d6a64f19316490b87c615a70b2cbe11"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA FAUSTINA FALSETTI CAPELLINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Faustina Falsetti Capellini, a Rua 25 do Conjunto Habitacional DIC V, com início na Rua 27 e término na Rua 28.
+**Artigo 1º** - Fica denominada Rua Faustina Falsetti Capellini, a Rua 25 do Conjunto Habitacional DIC V, com início na Rua 27 e término na Rua 28.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

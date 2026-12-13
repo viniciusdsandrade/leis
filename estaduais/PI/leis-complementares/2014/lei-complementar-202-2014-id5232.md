@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo · decreta
 
 "Art. 11-A. Fica criada a Escola Judiciária do Estado do Piauí (EJUD-PI), como órgão auxiliar do Poder Judiciário, mantida e administrada pelo Tribunal de Justiça, constituída como unidade gestora responsável, com competência para ordenação de despesa, com a finalidade de promover o treinamento, a capacitação, a formação, o aperfeiçoamento e a especialização de servidores e magistrados, conforme dispuser o Regimento Interno da EJUD-PI.
 
-**§ 1º** A Escola Judiciária do Estado do Piauí (EJUD-PI) será dirigida pelo Diretor­ Geral da Escola e por um Vice-Diretor, eleitos dentre os desembargadores, ativos ou inativos, com mandato correspondente ao biênio da Diretoria Administrativa do Tribunal de Justiça.
+**§ 1º** A Escola Judiciária do Estado do Piauí (EJUD-PI) será dirigida pelo Diretor-Geral da Escola e por um Vice-Diretor, eleitos dentre os desembargadores, ativos ou inativos, com mandato correspondente ao biênio da Diretoria Administrativa do Tribunal de Justiça.
 
 **§ 2°** A Escola Judiciária do Estado do Piauí (EJUD-PI) terá um Conselho Consultivo composto por, no mínimo, 05 (cinco) servidores e magistrados, escolhidos pelo Diretor-Geral da Escola.
 

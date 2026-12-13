@@ -37,4 +37,4 @@ f k~· f ANTONIO MARQUES DA S;;VA MARIZ GOVERNADOR 1
 
 CAE/vls
 
-iário Ofia.»~­ Publicado D T>. PJ".STA DA /\_9;5 Em,~/ 0 3 G ab in et e C iv il d o Governud~~
+iário Ofia.»~- Publicado D T>. PJ".STA DA /\_9;5 Em,~/ 0 3 G ab in et e C iv il d o Governud~~

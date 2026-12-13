@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12768"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12768/12768_texto_integral.pdf"
 sha256_fonte: "0ab04d4b22b8d6cb1abd2bdec36d8bab0b136b3fefe2a82d85237fa65f864f44"
-sha256_texto: "d93cc3c7b9742fe9a9112f5ec7ba3c404f997facb0195e4478316cecc70a0612"
+sha256_texto: "f864c611574c6ead86c52079b8d272a38cf59afb947a8f295016411a5c555297"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA ELEN JANE DE CAMARGO PERES”, a rua 2 do Parque das Industrias, com inicio na rua 9, e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA ELEN JANE DE CAMARGO PERES”, a rua 2 do Parque das Industrias, com inicio na rua 9, e término na divisa do mesmo loteamento.
 
-Antigo 2º­ Esta lei entra em vigor na data de sua publicação, revogadas disposições em contrário.
+Antigo 2º- Esta lei entra em vigor na data de sua publicação, revogadas disposições em contrário.
 
 PAÇO MUNICIPAL, 18 de junho de 1990
 

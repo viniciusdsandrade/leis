@@ -29,7 +29,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >&nbsp;NOME DO PRODUTO E MARCA</p>
   <p class="dou-paragraph" >&nbsp;NUMERO DE PROCESSO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
   <p class="dou-paragraph" >_________________________________________________________________</p>
-  <p class="dou-paragraph" >ABN BEAUTY TERCEIRIZACAO LTDA ­- EPP/ 2.08984-8</p>
+  <p class="dou-paragraph" >ABN BEAUTY TERCEIRIZACAO LTDA - EPP/ 2.08984-8</p>
   <p class="dou-paragraph" >ÁLCOOL GEL- JHOR'S COSMÉTICOS</p>
   <p class="dou-paragraph" >25351.198459/2020-37</p>
   <p class="dou-paragraph" >--------------------------------------</p>

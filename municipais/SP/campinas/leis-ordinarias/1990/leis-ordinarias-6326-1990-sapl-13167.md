@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13167"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13167/13167_texto_integral.pdf"
 sha256_fonte: "b0a3001aa0e4d9adea2f6b63e3122467fbd08f217d1384a7a1439c8405c14564"
-sha256_texto: "7c99377a78aef135efa03d7a28608e9caaa796ed51d1bb8023421a6865cabd8e"
+sha256_texto: "50c426def8b72f2f32d799afe23e4f498e6e21a95797e4b105042d41a2532b85"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,25 +23,25 @@ AUTORIZA O PODER EXECUTIVO A FIRMAR CONVÊNIOS COM ENTIDADES DESCENTRALIZADAS DA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Fica o Poder Executivo autorizado a firmar convênios com entidades descentralizadas da Prefeitura Municipal de São Paulo, visando:
+**Artigo 1°** - Fica o Poder Executivo autorizado a firmar convênios com entidades descentralizadas da Prefeitura Municipal de São Paulo, visando:
 
-I – intercâmbio de apoio técnico mediante co­participação de recursos humanos de seus quadros de pessoal;
+I – intercâmbio de apoio técnico mediante co-participação de recursos humanos de seus quadros de pessoal;
 
 II – prestação de serviços e fornecimento de bens e equipamentos, com reembolso mensal dos custos operacionais;
 
 III – tratamento e incineração de lixo, com reembolso mensal dos custos operacionais.
 
-**Artigo 2°** ­ Para a concretização dos objetivos de cada convênio que venha a ser celebrado, serão adotadas pelas partes convenentes as medidas necessárias à sua operacionalização.
+**Artigo 2°** - Para a concretização dos objetivos de cada convênio que venha a ser celebrado, serão adotadas pelas partes convenentes as medidas necessárias à sua operacionalização.
 
-**Artigo 3°** ­ Nos termos do inciso I doa artigo 1° desta lei, a Prefeitura responsabilizar­se­á pelo custeio de empregados colocados à sua disposição, mediante reembolso mensal à entidade convenente empregadora, das despesas decorrentes dos respectivos contratos individuais de trabalho.
+**Artigo 3°** - Nos termos do inciso I doa artigo 1° desta lei, a Prefeitura responsabilizar-se-á pelo custeio de empregados colocados à sua disposição, mediante reembolso mensal à entidade convenente empregadora, das despesas decorrentes dos respectivos contratos individuais de trabalho.
 
-**Artigo 4°** ­ A entidade convenente responsabilizar­se­á pela remuneração dos servidores colocados à sua disposição pela Prefeitura, sem ônus para os cofres municipais, obrigando­se a efetuar a retenção na fonte do Imposto sobre a Renda, bem como o recolhimento dos encargos sociais devidos.
+**Artigo 4°** - A entidade convenente responsabilizar-se-á pela remuneração dos servidores colocados à sua disposição pela Prefeitura, sem ônus para os cofres municipais, obrigando-se a efetuar a retenção na fonte do Imposto sobre a Renda, bem como o recolhimento dos encargos sociais devidos.
 
-**Artigo 5°** ­ Os convênios terão prazo de duração indeterminado, podendo ser denunciados pelas partes a qualquer tempo, com a antecedência mínima de 30 (trinta) dias, observadas as formalidades legais.
+**Artigo 5°** - Os convênios terão prazo de duração indeterminado, podendo ser denunciados pelas partes a qualquer tempo, com a antecedência mínima de 30 (trinta) dias, observadas as formalidades legais.
 
-**Artigo 6°** ­ As despesas decorrentes da execução desta Lei, correrão por conta de verba própria prevista para o exercício em curso, nos termos da Lei n° 6.169, de 25 de janeiro de 1.990, suplementada se necessário.
+**Artigo 6°** - As despesas decorrentes da execução desta Lei, correrão por conta de verba própria prevista para o exercício em curso, nos termos da Lei n° 6.169, de 25 de janeiro de 1.990, suplementada se necessário.
 
-**Artigo 7°** ­ Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 7°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 12 de Dezembro de 1.990
 

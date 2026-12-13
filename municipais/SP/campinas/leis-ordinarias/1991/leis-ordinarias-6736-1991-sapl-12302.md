@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12302"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12302/12302_texto_integral.pdf"
 sha256_fonte: "63f518beb3e6680c11eee18cb6af751a10f4eed665d1122e5cf74ce501ca88a1"
-sha256_texto: "42dfd55d5780e2645f1a639c635c19cb5e99d9a4fe1c58abd3e13dfd9ae02d89"
+sha256_texto: "1c15f1501eceb1e50cc465ba21ac102d8e9a66295c9534b94b7278c593081593"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA ANNA THEREZA MOLOGNI” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA ANNA THEREZA MOLOGNI”, a Rua 2 do Jardim Adhemar de Barros, com início na Rua 8 e término na Rua 11 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA ANNA THEREZA MOLOGNI”, a Rua 2 do Jardim Adhemar de Barros, com início na Rua 8 e término na Rua 11 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1991
 

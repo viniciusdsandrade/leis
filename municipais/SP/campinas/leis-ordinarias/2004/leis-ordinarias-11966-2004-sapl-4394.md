@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/4394"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4394/4394_texto_integral.pdf"
 sha256_fonte: "591c09437f25ce48eace4834cb68c8eaf133d269c3781e79dfc98bfc5f5bb814"
-sha256_texto: "6859d1b45d30f064ea99b1861834b6c72666ececc6f9a604b5584aaae8041382"
+sha256_texto: "3aa0c451eaaa27a56ec44b0416bb44903de1ee6acdf12f59216c9e0ad30062c7"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.966 DE 30 DE ABRIL DE 2004 DISPÕE SOBRE A PRORROGAÇÃO DO PRAZO ES
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica prorrogado por mais 02 (dois) anos, contados a partir da publicação desta lei, o prazo a que se refere o artigo 3º da Lei nº. 7.395, de 28 de dezembro de 1992, alterado pela Lei nº. 10.076 de 29 de abril de 1999.
+**Art. 1º** - Fica prorrogado por mais 02 (dois) anos, contados a partir da publicação desta lei, o prazo a que se refere o artigo 3º da Lei nº. 7.395, de 28 de dezembro de 1992, alterado pela Lei nº. 10.076 de 29 de abril de 1999.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 2004/08/1559 Autoria: Vereador Roberto Frati
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 2004/08/1559 Autoria: Vereador Roberto Frati

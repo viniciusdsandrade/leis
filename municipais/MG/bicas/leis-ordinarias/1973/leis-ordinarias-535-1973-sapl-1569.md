@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1569"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/563/text"
 sha256_fonte: "2e0508743007629763b7a41f2f6ea8c303ace1a93b59200e45c1ac1715e0f7d5"
-sha256_texto: "ca2dafbb9f10f96b91c8961a6ac5ba1d6c3e78c5adf35673448c252425aa27cf"
+sha256_texto: "4af50b8419b3538e4e245bede1f9982add363f7266ce8a5028e25848af4b27f9"
 capturado_em_fonte: "2026-10-27T17:23:24.560110-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,8 +37,8 @@ Art. 2º.
 Esta lei entrará em vigor na data de sua publicação ficando revogada as disposições em contrário.
 
 
-Sala das Sessões, 25 de outubro de 1973.   
+Sala das Sessões, 25 de outubro de 1973.
   
 Manoel Pires Pereira  
-O Prefeito Municipal .
+O Prefeito Municipal .
 

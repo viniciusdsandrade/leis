@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3381"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3381/3381_texto_integral.pdf"
 sha256_fonte: "5e1fb7d0114af9b601bd03408e46250c80144f242b429b90d74f7ba245536c8c"
-sha256_texto: "b29670d6fce9ef2bb93512e33886693f891c549180f0e8edc5f2dc07b2ed0428"
+sha256_texto: "e521fbd7cf69f7a06655708b8e3df3f4486f2baf24f7aac470550ed1a9513587"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.887 DE 13 DE JANEIRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA M
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a Sociedade Beneficente Amigos do Núcleo Jardim Paranapanema.
+**Art. 1º** - Fica declarado Órgão de Utilidade Pública Municipal a Sociedade Beneficente Amigos do Núcleo Jardim Paranapanema.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5395 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5395 Autoria: Vereador Dário Saadi

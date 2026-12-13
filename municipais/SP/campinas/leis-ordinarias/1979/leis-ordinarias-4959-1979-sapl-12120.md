@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12120"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12120/12120_texto_integral.pdf"
 sha256_fonte: "e6899b61e6f67475ac6535b1d8c4ea6cb0f244333864c2080dec0e61dd0dab8d"
-sha256_texto: "06f26367e0e8922d22b23c9b9dec7e006c99762057c036c70766062f332d2c63"
+sha256_texto: "4eb36a2c7420ec3e1ef0f3071072f41346417cf529ed734a115a773ad21cfc83"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISCIPLINA A EXECUÇÃO DOS SERVIÇOS DE TRANSPORTE COLETIVO DE ESCOLARES, INDUS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O transporte coletivo de escolares, industriários, comerciários e de profissionais de outras categorias será executado no município sob regime de permissão.
+**Artigo 1º** - O transporte coletivo de escolares, industriários, comerciários e de profissionais de outras categorias será executado no município sob regime de permissão.
 
-**Artigo 2º** ­ A permissão, sempre a titulo precário, será outorgada por decreto, formalizada através de Certificado de Permissão, nas condições estabelecidas nesta lei e demais atos normativos a serem expedidos pelo Executivo.
+**Artigo 2º** - A permissão, sempre a titulo precário, será outorgada por decreto, formalizada através de Certificado de Permissão, nas condições estabelecidas nesta lei e demais atos normativos a serem expedidos pelo Executivo.
 
-**Artigo 3º** ­ A permissão para exploração dos serviços de transporte coletivo de que trata esta lei será outorgada a pessoa física, motorista profissional autônomo ou empresa de transportes coletivos, previamente inscritos no Cadastro Municipal de Condutores de Transportes Coletivos, devendo o condutor do veiculo observar as seguintes exigências:
+**Artigo 3º** - A permissão para exploração dos serviços de transporte coletivo de que trata esta lei será outorgada a pessoa física, motorista profissional autônomo ou empresa de transportes coletivos, previamente inscritos no Cadastro Municipal de Condutores de Transportes Coletivos, devendo o condutor do veiculo observar as seguintes exigências:
 
 I – Ser maior de 21 (vinte e um) anos, habilitado na categoria profissional, classe CPF 2 e ter, no mínimo, 2 (dois) anos de efetivo exercício na profissão;
 
@@ -55,9 +55,9 @@ XII – Estar inscrito no Cadastro Municipal de Condutores de Transportes Coleti
 
 XIII – Apresentar certificado de conclusão da Escola Municipal de Condutores de Veículos (motoristas novos);
 
-**Artigo 4º** ­ Os veículos utilizados no transporte a que se refere esta lei deverão respeitar as seguintes condições:
+**Artigo 4º** - Os veículos utilizados no transporte a que se refere esta lei deverão respeitar as seguintes condições:
 
-I – Enquadrar­se na categoria ônibus ou microônibus, nos termos do disposto no inciso II do artigo 77 do Regulamento do Código Nacional de Trânsito;
+I – Enquadrar-se na categoria ônibus ou microônibus, nos termos do disposto no inciso II do artigo 77 do Regulamento do Código Nacional de Trânsito;
 
 II – Possuir, alem dos equipamentos obrigatórios, tacógrafo, devendo o condutor apresentar o disco utilizado ao órgão fiscalizador, sempre que solicitado;
 
@@ -69,19 +69,19 @@ V – Obedecer rigorosamente à capacidade de lotação do veículo, observando 
 
 VI – Apresentar, semestralmente, comprovante de vistoria geral realizada pelo órgão municipal competente ou por firma de idoneidade comprovada, atestando o perfeito funcionamento de todos os equipamentos necessários.
 
-**Artigo 5º** ­ O proprietário não poderá negociar o veículo incluindo a permissão, dado o seu caráter precário, devendo, neste caso, devolvê­la à Prefeitura para nova distribuição.
+**Artigo 5º** - O proprietário não poderá negociar o veículo incluindo a permissão, dado o seu caráter precário, devendo, neste caso, devolvê-la à Prefeitura para nova distribuição.
 
-**Artigo 6º** ­ A permissão fica condicionada, ainda, aos seguintes requisitos:
+**Artigo 6º** - A permissão fica condicionada, ainda, aos seguintes requisitos:
 
 I – A não infringência pelo proprietário ou condutor dos dispositivos contidos no Código Nacional de Trânsito e seu Regulamento;
 
 II – A não condenação do proprietário ou condutor em processo cível ou criminal por prática de acidente de trânsito.
 
-**Artigo 7º** ­ O certificado de permissão é o documento hábil pelo qual se autoriza a utilização do veículo no transporte coletivo referido nesta lei, devendo ficar afixado em local bem visível no veículo.
+**Artigo 7º** - O certificado de permissão é o documento hábil pelo qual se autoriza a utilização do veículo no transporte coletivo referido nesta lei, devendo ficar afixado em local bem visível no veículo.
 
-**Artigo 8º** ­ Fica instituído o Cadastro Municipal de Condutores de Transportes Coletivos – COTAC – sendo obrigatória à inscrição do permissionário e dos condutores.
+**Artigo 8º** - Fica instituído o Cadastro Municipal de Condutores de Transportes Coletivos – COTAC – sendo obrigatória à inscrição do permissionário e dos condutores.
 
-**Artigo 9º** ­ Os permissionários ficarão sujeitos aos seguintes preços públicos:
+**Artigo 9º** - Os permissionários ficarão sujeitos aos seguintes preços públicos:
 
 I – Para os microônibus:
 
@@ -107,7 +107,7 @@ d) Inscrição ou revalidação no Cadastro Municipal de Condutores de Transport
 
 e) Vistoria semestral – 20% (vinte por cento) do valor de referência vigente;
 
-**Artigo 10º** ­ A inobservância das obrigações estatuídas na presente lei e nos demais atos exigidos para a sua regulamentação, sujeitará o infrator as seguintes penalidades aplicadas separadas ou cumulativamente, de acordo com a gravidade da infração:
+**Artigo 10º** - A inobservância das obrigações estatuídas na presente lei e nos demais atos exigidos para a sua regulamentação, sujeitará o infrator as seguintes penalidades aplicadas separadas ou cumulativamente, de acordo com a gravidade da infração:
 
 a) Advertência;
 
@@ -129,15 +129,15 @@ Parágrafo terceiro – As penas de natureza pecuniária serão aplicadas soment
 
 Parágrafo quarto – As penas de suspensão do registro de condutor e suspensão de permissão acarretarão a apreensão dos respectivos documentos durante o prazo de duração das penas.
 
-**Artigo 11º** ­ A pena de cassação de permissão será aplicada através de Decreto do Executivo.
+**Artigo 11º** - A pena de cassação de permissão será aplicada através de Decreto do Executivo.
 
-**Parágrafo único** – A aplicação das demais penalidades e multas será procedida pelo órgão competente, fixando­as, quando variáveis, cabendo ao Prefeito decidir em grau de recurso.
+**Parágrafo único** – A aplicação das demais penalidades e multas será procedida pelo órgão competente, fixando-as, quando variáveis, cabendo ao Prefeito decidir em grau de recurso.
 
-**Artigo 12º** ­ Em se tratando de transporte coletivo de escolares fica fazendo parte integrante desta lei a Resolução nº 35/72 do Conselho Estadual de Trânsito do Estado de São Paulo – CETRAN.
+**Artigo 12º** - Em se tratando de transporte coletivo de escolares fica fazendo parte integrante desta lei a Resolução nº 35/72 do Conselho Estadual de Trânsito do Estado de São Paulo – CETRAN.
 
-**Artigo 13º** ­ Esta lei será regulamentada pelo Poder Executivo no prazo de 60 (sessenta) dias a partir da data de sua publicação.
+**Artigo 13º** - Esta lei será regulamentada pelo Poder Executivo no prazo de 60 (sessenta) dias a partir da data de sua publicação.
 
-**Artigo 14º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 14º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 06 de dezembro de 1979.
 
@@ -145,5 +145,5 @@ Dr. JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal em Exercício
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe do Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe do Gabinete do Prefeito
 

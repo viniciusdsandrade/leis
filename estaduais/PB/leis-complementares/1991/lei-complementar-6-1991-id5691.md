@@ -31,7 +31,7 @@ PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 199
 
 r . .l ---------- c·L.- .\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
-Anto~J:l'io~~s~~s~c7o~r~e'.t-.--­ Secretário Chefe do Gabinete
+Anto~J:l'io~~s~~s~c7o~r~e'.t-.-- Secretário Chefe do Gabinete
 
 Jovani Paulo Neto Secretário da Administração
 

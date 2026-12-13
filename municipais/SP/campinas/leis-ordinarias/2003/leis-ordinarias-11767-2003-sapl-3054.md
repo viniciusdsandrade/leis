@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3054"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3054/3054_texto_integral.pdf"
 sha256_fonte: "227db5dde95e6c74e6c45383e0135eb564e7e09c2de0ef9340ddada43e79bcdc"
-sha256_texto: "478b6d02432920ba2f6232fea3f83b6a49c8bfe005861c42b1757c3145a60e90"
+sha256_texto: "d4b1bff3a72c039419a9458a6085f7079cab6a7a3fb65b5f5f07e1a60f53bbba"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.767 DE 26 DE NOVEMBRO DE 2003 DENOMINA RUA CICERO DE MELO ARAUJO UMA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Cicero de Melo Araujo, a Rua 16 do loteamento e arruamento Terras do Barão, com início na Rua 13 e término na Rua 01 do mesmo loteamento.
+**Art. 1º** - Fica denominada Rua Cicero de Melo Araujo, a Rua 16 do loteamento e arruamento Terras do Barão, com início na Rua 13 e término na Rua 01 do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 10752/00 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 10752/00 Autoria: Vereador Romeu Santini

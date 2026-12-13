@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 846 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Willian Guimarães Santos de Carvalho​.
+DECRETO LEGISLATIVO Nº 846 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Willian Guimarães Santos de Carvalho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do dispositivo no art. 27, inciso V, “g” do Regimento da Assembleia Legislativa do estado do Piauí e Resolução nº 417, de 17 de novembro de 2008, aprovou e eu, em obediência ao contido no art. 19, inciso VI, alínea “j” do mesmo Regimento, promulgo o seguinte:
 

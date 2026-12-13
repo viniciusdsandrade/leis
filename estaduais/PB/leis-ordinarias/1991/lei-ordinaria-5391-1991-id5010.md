@@ -47,7 +47,7 @@ Lei aqueles que prestam serviço em caráter temporário ao Estado da Paraíba, 
 
 **Art. 4o** - A partir do termo inicial de vigênci~ des- ta Lei, o Serviço Civil da Administraçã o Direta do Poder Executi- vo compreende os seguintes Quadros:
 
-I - PERMANENTE, organizado em planos de ca.rreira, que abrigará os servidores submetidos ao regime desta Lei, e constituído dos cargos de prov~men­ to efetivo e os em comissão distribuídos p~las Categorias Funcionais dos Grupos Ocupacionais do Plano de Classificaçã o de Cargos do Serviço Ci~ vil do Poder Executivo, bem como pelos cargos fixados em Lei especial para a Procuradoria -Geral do Estado; Procuradoria -Geral da Defensoria Pú- blica e Procuradoria -Geral da Justiça.
+I - PERMANENTE, organizado em planos de ca.rreira, que abrigará os servidores submetidos ao regime desta Lei, e constituído dos cargos de prov~mento efetivo e os em comissão distribuídos p~las Categorias Funcionais dos Grupos Ocupacionais do Plano de Classificaçã o de Cargos do Serviço Ci~ vil do Poder Executivo, bem como pelos cargos fixados em Lei especial para a Procuradoria -Geral do Estado; Procuradoria -Geral da Defensoria Pú- blica e Procuradoria -Geral da Justiça.
 
 II - SUPLEMENTAR, composto pelos servidores que não lograrem integração no Quadro Permanente, ou não a requererem, na forma desta Lei, cujos cargos serão considerados automaticame nte extintos à me dida em que forem vagando.
 

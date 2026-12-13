@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27003 , PLO 41
 fonte: "https://sapl.campinas.sp.leg.br/norma/13517"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13517/13517_texto_integral.pdf"
 sha256_fonte: "642abe8ff7aaa73d5529a5539be9622d940c079b884e81c374eee51142da6c40"
-sha256_texto: "ded42ac77d954f571a4a016534029f849e4a4b7c690d2deeab1c1aca8e8e3f59"
+sha256_texto: "f8d0f403220aa632ba9f35caa5530063ac2995e900035fcbb7bcb9ebc053adc0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ ALTERA A REDAÇÃO DO ÍTEM III, DO ARTIGO 215, DA LEI Nº 3838, DE 30 DE DEZEMB
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ O item III, do artigo 215, da lei nº 3838, de 30 de dezembro de 1969, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O item III, do artigo 215, da lei nº 3838, de 30 de dezembro de 1969, passa a vigorar com a seguinte redação:
 
 “Artigo 215 – São isentos de taxa de licença para o exercício do comércio eventual e ambulante”:
 
 III – os engraxates, ambulantes ou fixados nas vias e logradouros públicos”.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 6 de julho de 1.971
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12474"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12474/12474_texto_integral.pdf"
 sha256_fonte: "0d08a660e4303f0570c282fcc2d179d3dd438c9241d7cb4e21a92a108e37179e"
-sha256_texto: "945e453d0aac5f24486c64ebf29048915454e336f3640b9c55c6f6c72731d5ba"
+sha256_texto: "19b1e40d4c775b92834958f8dbb87a8bb0af57d7146f9ad129540393dad9c0b3"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,15 +25,15 @@ DISPÕE SOBRE O REGIME JURIDICO ÚNICO DOS SERVIDORES DA ADMINIDTRAÇÃO DIRETA,
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ o regime jurídico único dos servidores da Administração Publica Direta, Autárquica e Fundacional é o estatuário, nos termos do disposto no artigo 130 e
+**Artigo 1º** - o regime jurídico único dos servidores da Administração Publica Direta, Autárquica e Fundacional é o estatuário, nos termos do disposto no artigo 130 e
 
 **Parágrafo único** da Lei Orgânica do Município e disciplinado na Lei Municipal nº 1.399, de 08 de novembro de 1955 e legislação posterior pertinente.
 
-**Artigo 2º** ­ A investidura em cargo publico depende de aprovação prévia em concurso publico de provas ou de provas e títulos, ressalvadas as nomeações para cargos em comissão livre, nomeação e exoneração, assim declarados em lei.
+**Artigo 2º** - A investidura em cargo publico depende de aprovação prévia em concurso publico de provas ou de provas e títulos, ressalvadas as nomeações para cargos em comissão livre, nomeação e exoneração, assim declarados em lei.
 
 ARTIGO 3º, § ÚNICO E INCISO III – DEC. 10730 – DETERMINA O NÃO CUMPRIMENTO
 
-**Artigo 3º** ­ Os atuais servidores da administração Publica Direta, Autárquica e Fundacional ficam submetidos ao regime estatuário de que trata o artigo 1º desta lei, desde que:
+**Artigo 3º** - Os atuais servidores da administração Publica Direta, Autárquica e Fundacional ficam submetidos ao regime estatuário de que trata o artigo 1º desta lei, desde que:
 
 I – o ingresso no serviço publico tenha ocorrido mediante concurso publico;
 
@@ -43,13 +43,13 @@ II – tenham sido contabilizados por força do disposto no artigo 19 do ADCT, e
 
 III – VETADO
 
-**Artigo 4º** ­ Os servidores não estáveis e não concurssados somente ingressarão no regime estatuário mediante aprovação em concurso publico de provas ou de provas e títulos.
+**Artigo 4º** - Os servidores não estáveis e não concurssados somente ingressarão no regime estatuário mediante aprovação em concurso publico de provas ou de provas e títulos.
 
-**Artigo 5º** ­ Os casos de contratação por tempo determinado, para atender a necessidade temporária de excepcional interesse publico, são os estabelecidos em lei própria.
+**Artigo 5º** - Os casos de contratação por tempo determinado, para atender a necessidade temporária de excepcional interesse publico, são os estabelecidos em lei própria.
 
-**Artigo 6º** ­ As despesas com a execução desta lei correrão por conta de dotações próprias, previstas para o exercício em curso, nos termos da Lei nº6.169, de 25 de janeiro de 1990, suplementada pela Lei nº6.214, de 09 de maio de 1990.
+**Artigo 6º** - As despesas com a execução desta lei correrão por conta de dotações próprias, previstas para o exercício em curso, nos termos da Lei nº6.169, de 25 de janeiro de 1990, suplementada pela Lei nº6.214, de 09 de maio de 1990.
 
-**Artigo 7º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário.
+**Artigo 7º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de Dezembro de 1.991.
 

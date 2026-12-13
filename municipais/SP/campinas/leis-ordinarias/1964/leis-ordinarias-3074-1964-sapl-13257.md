@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 103/64 PROCESSO 186
 fonte: "https://sapl.campinas.sp.leg.br/norma/13257"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13257/13257_texto_integral.pdf"
 sha256_fonte: "ed5fce99e0314dd4319c8dcb6bbcc20aaa0dabd37c36e4dd9bdee54870c4e995"
-sha256_texto: "0d462717b34c9f37a2fb7c87f6fe01528d70338033a0e6b12c66465c38f2dda5"
+sha256_texto: "e650d179a5d518673d22f76d19eaaf83a0d45122d2ab5257db226a0c6e4796ca"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ CRIA FUNDO ESPECIAL DE MELHORAMENTOS PÚBLICOS, ABRE CRÉDITO ESPECIAL E DÁ OUT
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo1°** ­ Fica constituído o Fundo Especial de Melhoramentos Públicos, destinado a atender, no Município, à execução dos serviços abaixo especificados:
+**Artigo1°** - Fica constituído o Fundo Especial de Melhoramentos Públicos, destinado a atender, no Município, à execução dos serviços abaixo especificados:
 
-ÁGUA: Cr$ Cr$ Castelo de água, linha de recalque a bombas do Jardim São 90.000.00 Vicente. 0,00 Idem ­ Vila Georgina.......................... 70.000.000,00 160.000.000,00
+ÁGUA: Cr$ Cr$ Castelo de água, linha de recalque a bombas do Jardim São 90.000.00 Vicente. 0,00 Idem - Vila Georgina.......................... 70.000.000,00 160.000.000,00
 
 ESGOTO:
 
@@ -33,9 +33,9 @@ Parque Industrial................................ 50.000.000,00 Jardim Bela Vist
 
 PASSAGENS:
 
-Sob as linhas da Mogiana ­ Paula 30.000.000,0
+Sob as linhas da Mogiana - Paula 30.000.000,0
 
-Bueno................................................. 0 Sobre as linhas da Paulista ­ 70.000.000,0 100.000.000,0 Joaquim Villac.................................... 0 0
+Bueno................................................. 0 Sobre as linhas da Paulista - 70.000.000,0 100.000.000,0 Joaquim Villac.................................... 0 0
 
 GALERIAS:
 
@@ -45,9 +45,9 @@ ILUMINAÇÃO: Pública e domiciliar 174.215.000,00
 
 TOTAL............................................. 574.215.000,00
 
-**Artigo 2°** ­ Além da prestação ou tomada de contas anual, poderá haver, a qualquer tempo, levantamento, prestação ou tomada de contas de Fundo Especial de Melhoramentos Públicos.
+**Artigo 2°** - Além da prestação ou tomada de contas anual, poderá haver, a qualquer tempo, levantamento, prestação ou tomada de contas de Fundo Especial de Melhoramentos Públicos.
 
-**Artigo 3°** ­ Ao Fundo Especial de Melhoramentos Públicos será vinculada a receita de capital, constituída pela venda dos seguintes imóveis, que o Executivo fica autorizado a alienar, em concorrência pública, por preço não inferior às avaliações:
+**Artigo 3°** - Ao Fundo Especial de Melhoramentos Públicos será vinculada a receita de capital, constituída pela venda dos seguintes imóveis, que o Executivo fica autorizado a alienar, em concorrência pública, por preço não inferior às avaliações:
 
 “Um terreno situado à rua Um, lote 22 da quadra E do loteamento dos terrenos de propriedade da Prefeitura Municipal de Campinas, à Avenida Governador Pedro de Toledo, esquina com a Rua Pereira Lima, com 1.000,00m2 de área, medindo 20,00m de frente pelo alinhamento da Rua 1; 50,00m de cada lado, onde divisa à direita com o lote n° 23 e à esquerda terrenos de propriedade do Jockey Clube Campineiro e 20,00m aos fundos onde divisa com os fundos do lote n° 10; imóvel esse visto e avaliado em Cr$ 9.000.000,00 (nove milhões de cruzeiros)”.
 
@@ -151,17 +151,17 @@ direita com o lote n° 19; e 20,00m nos fundos onde divisa com os fundos do lote
 
 B, vistas e avaliadas em Cr$ 134.725.000,00 (cento e trinta e quatro milhões, setecentos e vinte e cinco mil cruzeiros)”.
 
-§ Único ­ Além da recita de que trata este artigo, sempre que julgar conveniente, o Executivo poderá vincular outros recursos ao Fundo Especial de Melhoramentos Públicos, através de lei especial.
+§ Único - Além da recita de que trata este artigo, sempre que julgar conveniente, o Executivo poderá vincular outros recursos ao Fundo Especial de Melhoramentos Públicos, através de lei especial.
 
-**Artigo 4°** ­ Os terrenos e glebas constantes do artigo 3° poderão ser vendidos no todo ou em parte, a critério da Administração, respeitadas as respectivas avaliações. Artigo 5° ­ O pagamento poderá ser à vista ou em prestações que não ultrapassarão o prazo máximo de 24 (vinte e quatro meses, a partir da lavratura da escritura, ficando o Executivo autorizado a receber notas promissórias de emissão dos compradores, dos mesmos valores e vencimentos das prestações.
+**Artigo 4°** - Os terrenos e glebas constantes do artigo 3° poderão ser vendidos no todo ou em parte, a critério da Administração, respeitadas as respectivas avaliações. Artigo 5° - O pagamento poderá ser à vista ou em prestações que não ultrapassarão o prazo máximo de 24 (vinte e quatro meses, a partir da lavratura da escritura, ficando o Executivo autorizado a receber notas promissórias de emissão dos compradores, dos mesmos valores e vencimentos das prestações.
 
-**Artigo 6°** ­ Para a venda de que trata esta lei será publicado edital regulamentar, com o prazo de 15 (quinze) dias.
+**Artigo 6°** - Para a venda de que trata esta lei será publicado edital regulamentar, com o prazo de 15 (quinze) dias.
 
-**Artigo 7°** ­ Fica aberto, na Contadoria Municipal, um Crédito Especial de Cr$ 574.215.000,00 (quinhentos e setenta e quatro milhões, duzentos e quinze mil cruzeiros), com vigência até 31­12­1966, destinado a custear as despesas com o Fundo Especial de Melhoramentos Públicos.
+**Artigo 7°** - Fica aberto, na Contadoria Municipal, um Crédito Especial de Cr$ 574.215.000,00 (quinhentos e setenta e quatro milhões, duzentos e quinze mil cruzeiros), com vigência até 31-12-1966, destinado a custear as despesas com o Fundo Especial de Melhoramentos Públicos.
 
-§ Único ­ O valor do presente crédito será coberto com o produto de operações de crédito que o Prefeito fica autorizado a realizar.
+§ Único - O valor do presente crédito será coberto com o produto de operações de crédito que o Prefeito fica autorizado a realizar.
 
-Artigo 8°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei n° 1.689, de 20 de dezembro de 1956.
+Artigo 8°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei n° 1.689, de 20 de dezembro de 1956.
 
 Paço Municipal de Campinas, aos 15 de julho de 1964.
 

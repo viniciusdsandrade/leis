@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 137/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/12971"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12971/12971_texto_integral.pdf"
 sha256_fonte: "51ea79e9087fc8cc05df266ffc596094d9adedd67e55866242cd1e25d18f754b"
-sha256_texto: "35617bffd3647751fe2aaebad10db8032596983be81a82e9e8a794999ef92635"
+sha256_texto: "20286ce233074821ced49fa1a7cf1a2c0357fe352c13d469d6c3b56779d8f0e3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA PERMUTA DE TERRENO COM O SR. SIDNEY SERRA.
 
 Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica a Prefeitura Municipal autorizada a permutar um terreno de sua propriedade com um terreno de propriedade do Sr. Sidney Serra ou sucessores, este necessário ao alargamento da Avenida Monte Castelo, nesta cidade, a saber:
+**Artigo 1°** - Fica a Prefeitura Municipal autorizada a permutar um terreno de sua propriedade com um terreno de propriedade do Sr. Sidney Serra ou sucessores, este necessário ao alargamento da Avenida Monte Castelo, nesta cidade, a saber:
 
 TERRENO PERTENCENTE A PREFEITURA MUNICIPAL. “Um terreno situado à Rua Luiz Dalincourt, formado pelos lotes 11 e 12, quadra C, da Vila Isabel, com 280,00m2 (duzentos e oitenta metros quadrados) de área, medindo 18,01(dezoito metros e um centímetro) pela Rua Luiz Dalincourt, 26,50m (vinte e seis metros e cinqüenta centímetros) lateralmente à direita onde divisa com Pedro Pires, 6,40m (seis metros e quarenta centímetros) lateralmente à esquerda, onde divia com Luiz Araújo Lima, 26,60m (vinte e seis metros e sessenta centímetros) nos fundos, onde divisa com Osório France Lino, Nelson dos Santos, Marcelino Roque, Benedito Eliseo”.
 
 TERRENO DE PROPRIEDADE DO SR. SIDNEY SERRA. “UM terreno de forma irregular, situado à Av. Monte Castelo, lote17, Quadra A do Jardim Proença, com 390,00m2 (trezentos e noventa metros quadrados)de área, medindo 15,45m (quinze metros e quarenta e cinco centímetros) pela Rua 1, 13,35m (treze metros e trinta e cinco centímetros) pela Avenida Monte Castelo, 27,50m (vinte e sete metros e cinqüenta centímetros) lateralmente à direita, onde divisa com Eduardo G. Bacelo, 30,00m (trinta metros) lateralmente à esquerda , onde divisa com o lote 18 “.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 192/63 PROCESSO 178
 fonte: "https://sapl.campinas.sp.leg.br/norma/12919"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12919/12919_texto_integral.pdf"
 sha256_fonte: "44503504929758c87216a90787a6058645afeff821472e9936902d1cfe650b58"
-sha256_texto: "313d0243a697e4791828083fd9fec8d8ab688faf3f6872d6727965ecbf1d7d44"
+sha256_texto: "1904017e39cd4cb0952bf95558beb543fdbb0b03b87ba0c187b8cbb3094fa067"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ CONCEDE AUXÍLIO DE CR$ 200.000,00 (DUZENTOS MIL CRUZEIROS) A CONGRESSO DE PEDAG
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica aberto, na Contadoria Municipal, o crédito Especial de Cr$ 200.000,00 (duzentos mil cruzeiros), como auxílio ao congresso de Pedagogia, a efetuar­se em Campinas dias 9 e 10 de novembro de 1963.
+Artigo 1°- Fica aberto, na Contadoria Municipal, o crédito Especial de Cr$ 200.000,00 (duzentos mil cruzeiros), como auxílio ao congresso de Pedagogia, a efetuar-se em Campinas dias 9 e 10 de novembro de 1963.
 
-Artigo 2°­ Para atender as despesas decorrentes da execução desta lei, fica o Prefeito autorizado a efetuar a necessária operação de crédito.
+Artigo 2°- Para atender as despesas decorrentes da execução desta lei, fica o Prefeito autorizado a efetuar a necessária operação de crédito.
 
-Artigo 3°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 6 de novembro de 1963.
 

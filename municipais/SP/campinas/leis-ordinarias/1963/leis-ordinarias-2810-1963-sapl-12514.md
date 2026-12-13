@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 266/62 PROCESSO 170
 fonte: "https://sapl.campinas.sp.leg.br/norma/12514"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12514/12514_texto_integral.pdf"
 sha256_fonte: "cc3337bf98377548f1a6a33e5672920b37b2ee5d01700fe5b199e4ede603244e"
-sha256_texto: "47869db98f02424a0530e1a9e1fd3a428657f3eccde2ddb073b3c643d49066ac"
+sha256_texto: "e3d3175c0f9e9ca411f5cba81ad820ba25a0222fc4d11c9915806dfc4050aaea"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ NOME AO NOVO VIADUTO SOBRE OS TRILHOS DA COMPANHIA PAULISTA DE ESTRADAS DE F
 
 A Câmara Municipal de Campinas decreta e eu, Dr. Laerte de Moraes, na qualidade de seu Presidente, promulgo, nos termos do § 3º do artigo 38, da lei Orgânica dos Municípios e item XIX do artigo 15 do regimento interno, a seguinte lei:
 
-**Artigo 1º** ­ Fica denominado "Miguel Vicente Cury" o novo Viaduto que está sendo construído sobre as linhas da Companhia Paulista de Estradas de Ferro.
+**Artigo 1º** - Fica denominado "Miguel Vicente Cury" o novo Viaduto que está sendo construído sobre as linhas da Companhia Paulista de Estradas de Ferro.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 14 de Janeiro de 1963.
 

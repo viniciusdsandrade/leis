@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7773"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7773/7773_texto_integral.pdf"
 sha256_fonte: "34a8eb21d8c4f2ee9d4836fa90f1e075c59efdbe8f2825f4ba0eca6d01bcdf41"
-sha256_texto: "616a5b19751c2dfe2988dc50aa5b71523658544394716ccf294d4bf4bdb7f3fc"
+sha256_texto: "24ea599c8b032397d5be0ea776ee2d3a8dae1aa4605591df909489899bd01928"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “PRAÇA MARIA DO CARMO THEREZA MARINHO MASSAIOLI”, UMA PRAÇA PÚBL
 
 A Câmara Municipal de Campinas a aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Praça Maria do Carmo Thereza Marinho Massaioli”, a praça 28 do Bairro das Palmeiras, contornada pela Avenida Papa João Paulo I, Rua Ernesto Ziggiatti, Rua Raul Teixeira Penteado, trecho sem designação – junto ao acostamento da Rodovia Heitor Penteado e Rua Dr. Carlos Peres Aydar.
+**Artigo 1º** - Fica denominada “Praça Maria do Carmo Thereza Marinho Massaioli”, a praça 28 do Bairro das Palmeiras, contornada pela Avenida Papa João Paulo I, Rua Ernesto Ziggiatti, Rua Raul Teixeira Penteado, trecho sem designação – junto ao acostamento da Rodovia Heitor Penteado e Rua Dr. Carlos Peres Aydar.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL,
 

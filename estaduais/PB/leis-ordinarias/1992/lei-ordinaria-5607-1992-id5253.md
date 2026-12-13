@@ -387,7 +387,7 @@ Note. 01
 
 AGE NTE pE SER VTC OS GER AI·S
 
-Servi cos de segur anca ou vigilâ ncia, diurn a ou notur na, para prese rvaçã o do patrim ônio do TC, defes a dos seus servi ços e ins- talaç ões, proteç ão da segur ança indiv idual dos seus membros e servi dores , no âmbit o do TC ou onde este determ inar. das Execu ção de eerviç oe de limpe za, higie nizac ão e conee rvacã octivoo depen dênci as exter nas e intern as do TC. bem como doe respe móve is, equip ament os, instal ações , apare lhos, utens 1lios , ele- mento s decor ativo s e outro s bens simil ares. transp or- Execu cão de taref as intern as e exter nas de aquis icão, exped te. guard a, manus eio e distri buiçã o de mater ial de iente, bem como trami tação fieica de docum entos e proce ssos entre as v6ria s depen dênci as do TC ou entre estas e entid ades exter nas. ~eran­ Execu ção de serviç os de distri buiçã o de água, café, rsfri tee e simil ares a servid ores do TC e visita ntes da instit uição . Postag em, circu lação ou manus eio de carta s, ofici os, telegr amas, telex , fax e outra s forma s de comun icação eecri ta. - continu~ à pág. 2 -
+Servi cos de segur anca ou vigilâ ncia, diurn a ou notur na, para prese rvaçã o do patrim ônio do TC, defes a dos seus servi ços e ins- talaç ões, proteç ão da segur ança indiv idual dos seus membros e servi dores , no âmbit o do TC ou onde este determ inar. das Execu ção de eerviç oe de limpe za, higie nizac ão e conee rvacã octivoo depen dênci as exter nas e intern as do TC. bem como doe respe móve is, equip ament os, instal ações , apare lhos, utens 1lios , ele- mento s decor ativo s e outro s bens simil ares. transp or- Execu cão de taref as intern as e exter nas de aquis icão, exped te. guard a, manus eio e distri buiçã o de mater ial de iente, bem como trami tação fieica de docum entos e proce ssos entre as v6ria s depen dênci as do TC ou entre estas e entid ades exter nas. ~eran- Execu ção de serviç os de distri buiçã o de água, café, rsfri tee e simil ares a servid ores do TC e visita ntes da instit uição . Postag em, circu lação ou manus eio de carta s, ofici os, telegr amas, telex , fax e outra s forma s de comun icação eecri ta. - continu~ à pág. 2 -
 
 - 2 -
 
@@ -557,7 +557,7 @@ Oo~p~o~on~i é O Gr~po P em n o QP traneformaclop :A RE S EA S J: CO S" . "S ER 
 
 N. o. ta O 1; ; AG EN TE A D M IN IS TR A TI V O U- go tra nsf orm ado . Co rre spo nde rá, no QP , a "AGENTE DE DOC - Car MENTACAO".
 
-Note 02; AI JX TL IA R· AG EN TE AD M TN Tq TR A' ."" rT VO P~OTO­ nde ra, no QP , a AGENTE DE -Ca rgo tra nsf orm ado . Co rre spo COLO E TRAHITACAO
+Note 02; AI JX TL IA R· AG EN TE AD M TN Tq TR A' ."" rT VO P~OTO- nde ra, no QP , a AGENTE DE -Ca rgo tra nsf orm ado . Co rre spo COLO E TRAHITACAO
 
 Nota O S: CO ND tJT OR DE VE 'I CI JT ,O S; AG EN TE . - Ca rgo tra nsp ost o par a o QP
 

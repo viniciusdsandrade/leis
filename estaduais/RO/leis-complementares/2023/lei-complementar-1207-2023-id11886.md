@@ -43,7 +43,7 @@ ANEXO ÚNICO
 
 “ANEXO III TABELA DE VENCIMENTOS
 
-## PARTE I TABELA DE NÍVEL SUPERIOR​ Vencimento em Vencimento em Vencimento em Cargo Símbolo Classe Nível janeiro de 2024 janeiro de 2025 janeiro de 2026
+## PARTE I TABELA DE NÍVEL SUPERIOR Vencimento em Vencimento em Vencimento em Cargo Símbolo Classe Nível janeiro de 2024 janeiro de 2025 janeiro de 2026
 
 I R$ 16.003,20 R$ 16.601,77 R$ 17.200,00 1ª II R$ 16.483,30 R$ 17.099,82 R$ 17.500,00 III R$ 16.977,79 R$ 17.612,82 R$ 17.900,00 I R$ 17.487,13 R$ 18.141,20 R$ 18.250,00 2ª II R$ 18.011,74 R$ 18.685,44 R$ 18.700,00 PTC - Perito III R$ 18.788,80 R$ 18.894,43 R$ 19.000,00 Perito Técnico- Criminal I R$ 20.291,90 R$ 20.783,87 R$ 21.850,00 Científico 3ª II R$ 21.915,26 R$ 22.862,26 R$ 25.000,00 III R$ 23.889,60 R$ 27.445,81 R$ 31.000,00 I R$ 25.800,77 R$ 29.641,47 R$ 33.500,00 Especial II R$ 27.864,83 R$ 32.012,79 R$ 36.000,00 III R$ 29.144,00 R$ 34.073,40 R$ 39.000,00
 

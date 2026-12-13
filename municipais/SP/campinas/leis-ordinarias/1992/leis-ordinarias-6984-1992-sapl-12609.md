@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12609"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12609/12609_texto_integral.pdf"
 sha256_fonte: "9f10cbf9d01c4d53c15108f0a0128a6566579b97504c77ab389010b3f3fc1ee8"
-sha256_texto: "b175d227e767b79c7eee415f170c448e36711d2c84e4407c8eca787e635f7ab5"
+sha256_texto: "199dd7aeb601bca51eb3265ac575a5e4e0d013172dbe18484a4046d65ed40c18"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PROFESSOR ROBERTO JOÃO FORSTER UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Professor Roberto João Forster a rua 20 do jardim Florence, com início na Rua 38 e término na Rua 15 do esmo loteamento. (Alterado pela Lei nº 10714)
+**Artigo 1º** - Fica denominada Rua Professor Roberto João Forster a rua 20 do jardim Florence, com início na Rua 38 e término na Rua 15 do esmo loteamento. (Alterado pela Lei nº 10714)
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Maio de 1992
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12226"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12226/12226_texto_integral.pdf"
 sha256_fonte: "8fe3265ee529cf7e16afd754a4ec8b444847e5a39cdb10c24aa01c196fc3b69d"
-sha256_texto: "dc46c0b2a4165ebedec67343f3d39bccbc387003397f5ee27b22dd769ee006cc"
+sha256_texto: "f293158213a508ee1a0ed529ec2d7a1c6436073f545d1dba937a621e8477e35e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 5782 DE 14 DE ABRIL DE 1987.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Todos os veículos empregados nas linhas de transporte coletivo de passageiros, no Município de Campinas, deverão ter os quatro primeiros lugares da sua parte dianteira, reservados para uso de gestantes, mulheres portando crianças de colo e por idosos e deficientes físicos.
+**Artigo 1º** - Todos os veículos empregados nas linhas de transporte coletivo de passageiros, no Município de Campinas, deverão ter os quatro primeiros lugares da sua parte dianteira, reservados para uso de gestantes, mulheres portando crianças de colo e por idosos e deficientes físicos.
 
-**Artigo 2º** ­ Tais lugares serão marcados com placa indicativa com os seguintes dizeres: “Assento reservado para uso de gestantes, mulheres portando crianças de colo e de idosos e deficientes físicos. Ausentes pessoas nessas condições, o uso é livre”.
+**Artigo 2º** - Tais lugares serão marcados com placa indicativa com os seguintes dizeres: “Assento reservado para uso de gestantes, mulheres portando crianças de colo e de idosos e deficientes físicos. Ausentes pessoas nessas condições, o uso é livre”.
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especificamente a lei n° 5.249, de 10 de maio de 1.982.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especificamente a lei n° 5.249, de 10 de maio de 1.982.
 
 Paço Municipal, 14 de abril de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 

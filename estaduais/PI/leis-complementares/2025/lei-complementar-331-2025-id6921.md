@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 331, DE 29 DE DEZEMBRO DE 2025
 
-Altera a Lei Complementar nº 61, de 20 de dezembro de 2005, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos docentes da Universidade Estadual do Piauí – UESPI​.
+Altera a Lei Complementar nº 61, de 20 de dezembro de 2005, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos docentes da Universidade Estadual do Piauí – UESPI.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

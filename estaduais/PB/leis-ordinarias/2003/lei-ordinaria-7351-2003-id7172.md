@@ -51,4 +51,4 @@ Art .. 1º - Fica a Companhia Estadual de Habitação - CEHAP, autorizada a redu
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de junho de 2003; 114° da Proclamação da República.
 
-()r 1 1,, 1 \...,.cÁSSIO~l-IA-LIMA-­ Governador
+()r 1 1,, 1 \...,.cÁSSIO~l-IA-LIMA- Governador

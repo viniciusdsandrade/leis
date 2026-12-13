@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ROM
 fonte: "https://sapl.campinas.sp.leg.br/norma/6600"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6600/6600_texto_integral.pdf"
 sha256_fonte: "ff8a3cd945bce4672938dc346d28786a86796004f8243add8ae3f31576ccd38a"
-sha256_texto: "78fe389683f91b6ffa2078299a7d623ce3b35677821686a219cf1e10f011a12c"
+sha256_texto: "d8915070cf12e49214540ee15c95dc29a31fcb0db0d77f49f099f835fe1460ae"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ INSTITUI NO MUNICÍPIO O DIA DOS CLUBES SOCIAIS, ESPORTIVOS E CULTURAIS E DÁ OU
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 
-**Artigo 1º** ­ Fica instituído no Município de Campinas o Dia dos Clubes Sociais, Esportivos e Culturais da Cidade, a ser comemorado anualmente, na semana do dia 7 de fevereiro.
+**Artigo 1º** - Fica instituído no Município de Campinas o Dia dos Clubes Sociais, Esportivos e Culturais da Cidade, a ser comemorado anualmente, na semana do dia 7 de fevereiro.
 
-**Parágrafo único** ­ A data de que trata o caput deste artigo integrará o calendário oficial do Município de Campinas.
+**Parágrafo único** - A data de que trata o caput deste artigo integrará o calendário oficial do Município de Campinas.
 
-**Artigo 2o** ­ As despesas decorrentes da execução da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Artigo 2o** - As despesas decorrentes da execução da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Artigo 3o­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3o- Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

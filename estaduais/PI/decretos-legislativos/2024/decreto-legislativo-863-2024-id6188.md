@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de junho de 2024.
 
-DECRETO LEGISLATIVO Nº 863 DE 28 DE MAIO DE 2024 Dispõe sobre a atribuição do Título de Cidadão Piauiense a empresária Jane Lúcia Silva Moraes​.
+DECRETO LEGISLATIVO Nº 863 DE 28 DE MAIO DE 2024 Dispõe sobre a atribuição do Título de Cidadão Piauiense a empresária Jane Lúcia Silva Moraes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 

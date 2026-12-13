@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12325"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12325/12325_texto_integral.pdf"
 sha256_fonte: "739e63bd8a7f02549bac296d225ea3df42453e3b46f03dc8f4bfa78b0e9a07ac"
-sha256_texto: "86e78f5a0aecb6c6feb5680a0658d73b3ec4ab4ab88331a525afd3deeebd6611"
+sha256_texto: "5a76c71752a26aad732acc0f6af22a8328050c625fcede4602e8e6d06a47d21c"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ CRIA O FUNDO MUNICIPAL DE SAÚDE, E DÁ OUTRAS PROVIDÊNCIAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica criado o Fundo Municipal de Saúde como instrumento de suporte financeiro para desenvolvimento das ações de atenção integral à saúde no Sistema Municipal de Saúde de Campinas.
+**Artigo 1º** - Fica criado o Fundo Municipal de Saúde como instrumento de suporte financeiro para desenvolvimento das ações de atenção integral à saúde no Sistema Municipal de Saúde de Campinas.
 
-**§ 1º** ­ As ações de atenção integral à saúde compreendem:
+**§ 1º** - As ações de atenção integral à saúde compreendem:
 
-I – a assistência médico­sanitária e odontológica realizada em hospitais, centros de saúde com apoio diagnóstico terapêutico;
+I – a assistência médico-sanitária e odontológica realizada em hospitais, centros de saúde com apoio diagnóstico terapêutico;
 
 II – a vigilância epidemiológico e sanitária;
 
@@ -39,11 +39,11 @@ IV – implantação de Sistema Único, descentralizado e hierarquizado de servi
 
 V – outras ações pertinentes à atenção integral à saúde da população de Campinas.
 
-**§ 2º** ­ As ações de atenção integral à saúde desenvolvidas pelas unidades de saúdes do Sistema Municipal de Saúde, deverão ser objeto de planejamento e programação adequada e com os recursos humanos necessários à sua realização.
+**§ 2º** - As ações de atenção integral à saúde desenvolvidas pelas unidades de saúdes do Sistema Municipal de Saúde, deverão ser objeto de planejamento e programação adequada e com os recursos humanos necessários à sua realização.
 
-**Artigo 2º** ­ O fundo municipal de Saúde, subordinado ao gabinete do Secretário de Saúde, será administrado pela Secretaria Municipal de Saúde e fiscalizado pelo Conselho Municipal de Saúde, conforme diretrizes emanadas da Conferência Municipal de Saúde.
+**Artigo 2º** - O fundo municipal de Saúde, subordinado ao gabinete do Secretário de Saúde, será administrado pela Secretaria Municipal de Saúde e fiscalizado pelo Conselho Municipal de Saúde, conforme diretrizes emanadas da Conferência Municipal de Saúde.
 
-**Artigo 3º** ­ Constituirão receitas do Fundo Municipal de Saúde: (LEI 7579)
+**Artigo 3º** - Constituirão receitas do Fundo Municipal de Saúde: (LEI 7579)
 
 I – recursos provenientes do Sistema Único de Saúde pelos serviços prestados;
 
@@ -57,7 +57,7 @@ V – outras receitas.
 
 Parágrafo Único – Os recursos financeiros provenientes do Sistema Único de Saúde deverão ser repassados ao Fundo Municipal de Saúde, no prazo máximo de 05 (cinco) dias a contar da data de entrada como receita na Secretaria Municipal de Finanças.
 
-**Artigo 4º** ­ Os recursos do Fundo Municipal de Saúde serão aplicados:
+**Artigo 4º** - Os recursos do Fundo Municipal de Saúde serão aplicados:
 
 I – no financiamento total ou parcial de programas integrados de saúde desenvolvidos pela Secretaria Municipal de Saúde ou por instituições conveniadas, contratadas;
 
@@ -69,19 +69,19 @@ IV – na aquisição de material permanente e de consumo, de medicamentos e ali
 
 V – na construção, reforma, ampliação, aquisição e locação de imóveis e outros estabelecimentos de prestação de serviços de saúde.
 
-**Artigo 5º** ­ Os recursos financeiros do Fundo deverão ser administrados segundo o plano de aplicação aprovado pelo Conselho Municipal de Saúde, e Lei de Diretrizes Orçamentárias.
+**Artigo 5º** - Os recursos financeiros do Fundo deverão ser administrados segundo o plano de aplicação aprovado pelo Conselho Municipal de Saúde, e Lei de Diretrizes Orçamentárias.
 
 Parágrafo Único – A contabilidade deverá ser explicitada no regulamento do Fundo Municipal de Saúde, podendo haver dispêndio de recurso financeiro especifico para esta finalidade.
 
-**Artigo 6º** ­ Respeitado o principio de unidade de tesouraria de que trata o artigo 56 da Lei nº 4.320/64, segundo o plano de aplicação, os recursos poderão ser alocados nas unidades para execução de suas atividades conforme programação aprovada.
+**Artigo 6º** - Respeitado o principio de unidade de tesouraria de que trata o artigo 56 da Lei nº 4.320/64, segundo o plano de aplicação, os recursos poderão ser alocados nas unidades para execução de suas atividades conforme programação aprovada.
 
-**Artigo 7º** ­ Os critérios de remuneração de serviços e os parâmetros de cobertura deverão obedecer ao Sistema Único de Saúde – SUS e quando não estiverem explicitados, deverão sê­lo pelo Conselho Municipal de Saúde.
+**Artigo 7º** - Os critérios de remuneração de serviços e os parâmetros de cobertura deverão obedecer ao Sistema Único de Saúde – SUS e quando não estiverem explicitados, deverão sê-lo pelo Conselho Municipal de Saúde.
 
-**Artigo 8º** ­ Para atender as despesas com a execução desta lei, fica o Executivo autorizado a abrir, na Secretaria das Finanças, crédito adicional especial no valor de Cr$ 200.000.000,00, (duzentos milhões de cruzeiros).
+**Artigo 8º** - Para atender as despesas com a execução desta lei, fica o Executivo autorizado a abrir, na Secretaria das Finanças, crédito adicional especial no valor de Cr$ 200.000.000,00, (duzentos milhões de cruzeiros).
 
-**Artigo 9º** ­ O Executivo fixará em regulamento, por proposição das Secretarias Municipais de Finanças e de Saúde, ouvido o Conselho Municipal de Saúde, as normas de funcionamento do Fundo.
+**Artigo 9º** - O Executivo fixará em regulamento, por proposição das Secretarias Municipais de Finanças e de Saúde, ouvido o Conselho Municipal de Saúde, as normas de funcionamento do Fundo.
 
-**Artigo 10** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 10** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1991
 

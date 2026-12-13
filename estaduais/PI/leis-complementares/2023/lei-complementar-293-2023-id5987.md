@@ -17,7 +17,7 @@ LEI COMPLEMENTAR Nº 290, DE 20 DE DEZEMBRO DE 2023
 
 Altera os arts. 6º, 8º, 9º, 11, 12, 13, 16, 24, 25, 39, 41, 63, 83, 86-B, 88, 88-A, 89, 97, 107, 112, 116 e 133 da
 
-Lei Complementar nº 12, de 18 de dezembro de 1993, que institui a Lei Orgânica do Ministério Público do estado do Piauí, acrescentado o art. 5º-A à Lei Complementar nº 36, de 09 de janeiro de 2004​.
+Lei Complementar nº 12, de 18 de dezembro de 1993, que institui a Lei Orgânica do Ministério Público do estado do Piauí, acrescentado o art. 5º-A à Lei Complementar nº 36, de 09 de janeiro de 2004.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

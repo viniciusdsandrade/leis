@@ -22,7 +22,7 @@ Ratificação Nacional no DOU de 03.08.11, pelo Ato Declaratório 11/11.
 
 Convalida procedimentos, prorroga o prazo para entrega de relatórios previstos § 7º da cláusula vigésima quinta do Convênio ICMS 110/07 e dispensa a cobrança de acréscimos legais referente à correção das informações sobre as operações ocorridas em abril de 2011.
 
-**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua ­­­142ª reunião ordinária, realizada em Curitiba, PR, no dia 8 de julho de 2011, tendo em vista o disposto no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua ---142ª reunião ordinária, realizada em Curitiba, PR, no dia 8 de julho de 2011, tendo em vista o disposto no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 
 C O N V Ê N I O
 

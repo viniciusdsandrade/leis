@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOAO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6342"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6342/6342_texto_integral.pdf"
 sha256_fonte: "704a398228a754abce6806b3cbf43c43a7dd822e89edb2957e98070e8e3162e4"
-sha256_texto: "0d599f213fd007f8ea378e4d66a054bd5be3596f57260bcced960f712aa23ecb"
+sha256_texto: "3bacc7e6e38b77bb33e5dc155f55338de2c8b7e68c86abb33aceb080f6b2a14b"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2o** – O beneficio aludido nesta lei será regulamentado por decreto.
 
-**Artigo 3o** ­ As despesas decorrentes da aplicação desta Lei correrão por conta de dotação orçamentária especifica.
+**Artigo 3o** - As despesas decorrentes da aplicação desta Lei correrão por conta de dotação orçamentária especifica.
 
-**Artigo 4o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 05 de julho de 1995
 

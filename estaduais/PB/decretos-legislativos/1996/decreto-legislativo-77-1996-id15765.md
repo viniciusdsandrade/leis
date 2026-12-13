@@ -27,7 +27,7 @@ DECRETO LEGISLATIVO
 
 **Art. 12** - F ica aprovada a Intervenção Estadual do Municipio de S0- a
 
-LANEA, neste Estado, nos termos do Decreto N2 18.366, de rilho de 1996, do Governa­ dor do Estado.
+LANEA, neste Estado, nos termos do Decreto N2 18.366, de rilho de 1996, do Governador do Estado.
 
 **Art. 22** Este Decreto Legislativo entra em vigor na data de sua pu- blicaçao. is \* A
 

@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "bd0cf9803a51a23c20bd2a4452cef97b989166fa20b185e2930b91b9c726631f"
-sha256_texto: "8459632bbbd0b6f9e355018153b9e5bee72af8f0eb00e264a0901ee5320b27b4"
+sha256_texto: "f6e4e4bf4b2d83d2e55768b2ce122a3df4cee427c1421dd7b7570344d727152e"
 publicacao: "DOM nº 6748 de 29/12/2016"
 data_publicacao: 2016-12-29
 codigo_identificador: "DOM-6748-LO-9186"
@@ -52,7 +52,7 @@ V - o Escritório Salvador Cidade-Global.
 
 **Art. 5º** Ficam criadas as seguintes Secretarias e Órgãos Municipais:
 
-I -a Secretaria Municipal do Trabalho, Esportes e Lazer ­ - SEMTEL, com a finalidade de coordenar, executar e acompanhar as atividades voltadas à geração de emprego e renda, às políticas de apoio ao trabalhador e às micro e pequenas empresas, bem como desempenhar as funções do Município em matéria de esportes e lazer;
+I -a Secretaria Municipal do Trabalho, Esportes e Lazer  - SEMTEL, com a finalidade de coordenar, executar e acompanhar as atividades voltadas à geração de emprego e renda, às políticas de apoio ao trabalhador e às micro e pequenas empresas, bem como desempenhar as funções do Município em matéria de esportes e lazer;
 
 II -a Secretaria Municipal de Políticas para Mulheres, Infância e Juventude - SPMJ, com a finalidade de desenvolver e acompanhar políticas públicas, apoiar ações relacionadas à mulher e à juventude bem como promover e defender os direitos da criança e do adolescente;
 

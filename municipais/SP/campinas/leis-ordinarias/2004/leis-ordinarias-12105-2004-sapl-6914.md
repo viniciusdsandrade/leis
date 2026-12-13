@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6914"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6914/6914_texto_integral.pdf"
 sha256_fonte: "44612ceb86d8c2e65a76916b59e19b28db20674e26c2e7fff4b1bf8505f479da"
-sha256_texto: "a47c7a3e72ad98acddbf8205e12562ff14d9aba901b1e261baaff2b435019f6b"
+sha256_texto: "46a3bed8c1e7ab7ef9a31b494870f0d1034aca7cf4c4169f1d047276733ae236"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.105 DE 08 DE OUTUBRO DE 2004 DENOMINA RUA MANOEL LINO SIMÃO UMA VIA
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Manoel Lino Simão, a viela de passagem de pedestres Caminho nº. 01 do Núcleo Parque das Indústrias, favela codificada sob nº. 102 – COHAB, com início na Rua Nehme Antônio Haddad e término na divida indefinida do mesmo núcleo.
+**Art. 1º** - Fica denominada Rua Manoel Lino Simão, a viela de passagem de pedestres Caminho nº. 01 do Núcleo Parque das Indústrias, favela codificada sob nº. 102 – COHAB, com início na Rua Nehme Antônio Haddad e término na divida indefinida do mesmo núcleo.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas 08 de outubro de 2004. IZALENE TIENE
 

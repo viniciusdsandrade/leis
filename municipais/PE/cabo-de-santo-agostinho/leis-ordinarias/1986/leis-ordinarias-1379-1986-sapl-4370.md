@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4370"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4411/text"
 sha256_fonte: "23a6cb1b30a0c305ec4a24625c91046a50be2fa96a41b5781a788baeeac90721"
-sha256_texto: "477eb3135fbba9df80d0bcec39816258a274dde86964180d9df3ccd9c7bbbc55"
+sha256_texto: "c82775036768d11a46e60461084be44f03773410375ffdcce1982a1258f54f6f"
 capturado_em_fonte: "2026-10-27T22:04:50.321349-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 DENOMINA DE RUA ABÍLIO SERAFIM CORREIA, A ATUAL RUA 3, NA VILA COHAB, NESTA CIDADE.
 
 
-O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PERNAMBU­CO, SR. ELIAS GOMES DA SILVA, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, FAÇO SABER que o Poder Legislativo Municipal aprovou e eu sanciono a seguinte Lei:
+O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PERNAMBUCO, SR. ELIAS GOMES DA SILVA, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, FAÇO SABER que o Poder Legislativo Municipal aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.

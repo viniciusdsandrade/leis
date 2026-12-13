@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8176"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8176/8176_texto_integral.pdf"
 sha256_fonte: "07c2569b5eed35058c55b98010333821f22fbcaa99a9f195aacfb911bcdd08be"
-sha256_texto: "1f089197f89e88596dbf853ad6c211dc188c81e23739faf0ad34ab3c2bf33404"
+sha256_texto: "a248a8ac66573ab6222b3dc2cdce4ac38cb37955b86de9aa80565703b5e8a841"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.284 DE 31 DE MAIO DE 2005 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Sociedade Amigos do Bairro Bosque e Adjacências.
+**Art. 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Sociedade Amigos do Bairro Bosque e Adjacências.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 31 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/04439
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 31 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/04439

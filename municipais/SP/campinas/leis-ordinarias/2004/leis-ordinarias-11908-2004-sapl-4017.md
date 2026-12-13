@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/4017"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4017/4017_texto_integral.pdf"
 sha256_fonte: "5734915782bfd5bb33132d9fcf9cc79f7b2ab89b0e17cff5b477aed16460a265"
-sha256_texto: "4fb3e22b11fb41deff794d0e6be83a2e4b8e69d69d15f5709dc295ff1502ba5b"
+sha256_texto: "cc8d0e7e1af41dd1748a686f9f549a9577a60848c40052250a9e752291fa55c5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.908 DE 23 DE MARÇO DE 2004 DENOMINA PRAÇA LEONÍDIA CABRAL LUZ UMA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Leonídia Cabral Luz, a praça sem designação do Arruamento e Loteamento Arboreto Jequitibás no Distrito de Sousas, perimetrada pelas: Avenida Noé Vincie e Rua Engº Heitor de Castro Aguiar; testada dos lotes 01 e 28 do Qt. 11.287.
+**Art. 1º** - Fica denominada Praça Leonídia Cabral Luz, a praça sem designação do Arruamento e Loteamento Arboreto Jequitibás no Distrito de Sousas, perimetrada pelas: Avenida Noé Vincie e Rua Engº Heitor de Castro Aguiar; testada dos lotes 01 e 28 do Qt. 11.287.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4585 Autoria: Vereador Antonio Flôres
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4585 Autoria: Vereador Antonio Flôres

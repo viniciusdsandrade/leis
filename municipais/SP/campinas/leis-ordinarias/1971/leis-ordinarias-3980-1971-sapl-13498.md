@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 21766 , PLO 10
 fonte: "https://sapl.campinas.sp.leg.br/norma/13498"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13498/13498_texto_integral.pdf"
 sha256_fonte: "2abb5c5d9c92ee4943a8c49a156c3062b0b6e64ac9948d0e76300700a25637c9"
-sha256_texto: "aaf6e7595064460050e9796da4f7d833d3ed0ab4f6f3c7262af1e45ddf682fc1"
+sha256_texto: "1b73e801cbcde3e66e579bf12de33ea82cb1f99129027e3ddddef2acfe49a75c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA EM SEU INTEIRO TEOR A LEI Nº 3564, DE 21 DE FEVEREIRO DE 1967, QUE AUTOR
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica revogada em seu inteiro teor a lei nº 3564, de 21 de fevereiro de 1967, que autorizou o Prefeito Municipal a receber em doação pura e simples áreas da gleba que era de propriedade de Raul Garcia e Espólio de Odilon Garcia Nascimento e que, de acordo com o projeto de arruamento e lotemanto, constituiriam ruas, avenidas, praças, passagens de pedestres e outros logradouros.
+Artigo 1º- Fica revogada em seu inteiro teor a lei nº 3564, de 21 de fevereiro de 1967, que autorizou o Prefeito Municipal a receber em doação pura e simples áreas da gleba que era de propriedade de Raul Garcia e Espólio de Odilon Garcia Nascimento e que, de acordo com o projeto de arruamento e lotemanto, constituiriam ruas, avenidas, praças, passagens de pedestres e outros logradouros.
 
-Artigo 2º­Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º-Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 26 de abril de 1971.
 

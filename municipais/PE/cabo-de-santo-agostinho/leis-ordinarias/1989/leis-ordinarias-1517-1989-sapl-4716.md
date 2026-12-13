@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4716"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4792/text"
 sha256_fonte: "d09c10e6b69b3d16b693de8e40c55e8db696b6e2dbdc076e9dad9308120340ec"
-sha256_texto: "02d48a04c7478b3f8cfb353c2ea3c71af4d23bc43f650de505d0a2be703e2c3d"
+sha256_texto: "26225ddb0efc316a74b91ed53d4e0aee5c0f732a6ad84ad362116bc264cf7420"
 capturado_em_fonte: "2026-10-27T21:59:38.934327-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -354,7 +354,7 @@ O valor dos bens imóveis, inscritos ou não no cadastro Imobiliário Municipal,
 
 § 1º
 
-A Comissão Permanente de Avaliações Imobiliárias, será composta de 01 (bum) Engenheiro Civil e 02 (dois) Agentes de Tributos pertencen­tes ao quadro de Pessoal da Prefeitura, nomeados pelo Prefeito, por indicação respectivamente dos Secretários de Obras e Finanças.
+A Comissão Permanente de Avaliações Imobiliárias, será composta de 01 (bum) Engenheiro Civil e 02 (dois) Agentes de Tributos pertencentes ao quadro de Pessoal da Prefeitura, nomeados pelo Prefeito, por indicação respectivamente dos Secretários de Obras e Finanças.
 
 
 § 2º

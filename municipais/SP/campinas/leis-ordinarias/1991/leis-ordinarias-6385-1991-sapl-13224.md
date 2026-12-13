@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13224"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/13224/13224_texto_integral.pdf"
 sha256_fonte: "49b626c7f0c1626dca308bd92d7b332f5f4f5479d34d774324b7a4736b5a554b"
-sha256_texto: "35037fea39bcdb4b8681aabc1555a461be18389bd8c6fa0d6b74529387c31130"
+sha256_texto: "2b3aaa4b07b9ea84ee88cde5cff0279af9ccaa11355228d8199899e47d240482"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ PRORROGA A VIGÊNCIA DA LEI Nº 6.337, DE 21 DE DEZEMBRO DE 1990, QUE AUTORIZA O
 
 A Câmara Municipal de Campinas a aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica prorrogada até o dia 31 de março de 1991, que autoriza o Poder Executivo a celebrar convênio com a Fundação Centro Brasileiro para a Infância e Adolescência, visando o desenvolvimento dos projetos culturais “Desvendando o Fazer”, “Iniciação Profissional do Jovem Trabalhador” e “ Núcleo Comunitário de Vivência”.
+**Artigo 1º** - Fica prorrogada até o dia 31 de março de 1991, que autoriza o Poder Executivo a celebrar convênio com a Fundação Centro Brasileiro para a Infância e Adolescência, visando o desenvolvimento dos projetos culturais “Desvendando o Fazer”, “Iniciação Profissional do Jovem Trabalhador” e “ Núcleo Comunitário de Vivência”.
 
-**Artigo 2°** ­ As eventuais despesas para a Prefeitura em função da prorrogação mencionada no artigo anterior correrão por conta das dotações próprias consignadas no Orçamento vigente, suplementadas se necessário.
+**Artigo 2°** - As eventuais despesas para a Prefeitura em função da prorrogação mencionada no artigo anterior correrão por conta das dotações próprias consignadas no Orçamento vigente, suplementadas se necessário.
 
 **Artigo 3°** – Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

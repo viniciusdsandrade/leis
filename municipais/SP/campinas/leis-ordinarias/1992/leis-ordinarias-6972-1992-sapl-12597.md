@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12597"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12597/12597_texto_integral.pdf"
 sha256_fonte: "0b491555a0ae6d29eb14399553aa7e249a4836b44be82378419bfa34684825b4"
-sha256_texto: "a819d2552eec9f60327517c2534131335e56609ceea054aafa758200abe917fe"
+sha256_texto: "f3ad2bc2021f55b1ed4d1e643007df5600a5bb76adfbead5e7b06c1a7107fd7a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE A CRIAÇÃO DE CARGOS PÚBLICOS NA PREFEITURA MUNICIPAL DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Poder Executivo autorizado a criar 1.575 (um mil quinhentos e setenta e cinco) cargos de provimento efetivo para a Secretária Municipal de Saúde e Hospital Municipal Dr. Mário Gatti a seguir discriminados:
+**Artigo 1º** - Fica o Poder Executivo autorizado a criar 1.575 (um mil quinhentos e setenta e cinco) cargos de provimento efetivo para a Secretária Municipal de Saúde e Hospital Municipal Dr. Mário Gatti a seguir discriminados:
 
 I – Família Ocupacional Operacional Denominação Quantidade Ajudante Ser. Gerais 101 Ajudante de Cozinheiro 13 Costureiro 1 Ascensorista 20 Guarda 39 Servente 58 Ajudante de Veterinário 9 Motorista 8 Motorista de Ambulância 68 Mecânico Manut. de Equip. Med. e Odont. 4 Pedreiro ½ Oficial 1 Encanador 3 Eletricista 3 Pintor de Obras 1
 
@@ -33,23 +33,23 @@ III – Família Ocupacional Universitária Denominação Quantidade Administrad
 
 Arquiteto 1 Engenheiro 7 Analista Clínico 31 Médico Veterinário 2 Sociólogo 1 Enfermeiro 63 Médico 163 Médico Sanitarista 21 Dentista 56 Farmacêutico 2 Fisioterapeuta 21 Terapeuta Ocupacional 5 Assistente Social 7 Nutricionista 5
 
-**§ 1º** ­ Os cargos ora criados serão providos prioritariamente pelos aprovados em concursos públicos realizados pelo Executivo e ainda válidos, desde que sejam de mesma denominação, atribuições e referências.
+**§ 1º** - Os cargos ora criados serão providos prioritariamente pelos aprovados em concursos públicos realizados pelo Executivo e ainda válidos, desde que sejam de mesma denominação, atribuições e referências.
 
-**§ 2º** ­ Os cargos acima discriminados, serão lotados conforme o constante no anexo único integrante desta lei.
+**§ 2º** - Os cargos acima discriminados, serão lotados conforme o constante no anexo único integrante desta lei.
 
-**Artigo 2º** ­ Os cargos públicos relacionados no artigo anterior, serão providos mediante concurso, observadas as normas constitucionais e legais vigentes e, em especial:
+**Artigo 2º** - Os cargos públicos relacionados no artigo anterior, serão providos mediante concurso, observadas as normas constitucionais e legais vigentes e, em especial:
 
 I – Concurso público para provimento dos cargos legalmente considerados iniciais de carreira;
 
 II – Concurso interno para os demais cargos.
 
-Parágrafo Único – Na hipótese de não haver candidatos ao concurso interno, ou não sendo os mesmo, aprovados, far­se­á concurso público para preenchimento das vagas.
+Parágrafo Único – Na hipótese de não haver candidatos ao concurso interno, ou não sendo os mesmo, aprovados, far-se-á concurso público para preenchimento das vagas.
 
-**Artigo 3º** ­ O vencimento padrão, a jornada de trabalho, as atribuições dos cargos ora criados, e o que mais couber, são os constantes da Lei Municipal nº 6767, de 20 de novembro de 1991 e da legislação pertinente.
+**Artigo 3º** - O vencimento padrão, a jornada de trabalho, as atribuições dos cargos ora criados, e o que mais couber, são os constantes da Lei Municipal nº 6767, de 20 de novembro de 1991 e da legislação pertinente.
 
-**Artigo 4º** ­ As despesas com a execução desta lei correrão por conta de dotação própria consignada nos orçamentos anuais a partir de 1992.
+**Artigo 4º** - As despesas com a execução desta lei correrão por conta de dotação própria consignada nos orçamentos anuais a partir de 1992.
 
-**Artigo 5º** ­ Esta lei entra em vigor na data de sua publicação.
+**Artigo 5º** - Esta lei entra em vigor na data de sua publicação.
 
 PAÇO MUNICIPAL, 29 de Abril de 1992
 
@@ -85,9 +85,9 @@ Seção Masculina I 1
 
 Seção Mascul. II 1
 
-Seção Feminina 1 Aux. Enfermagem Área Intern/Cent. Cirurg./UTI Pediatria 160 Área Pronto Socorro 160 Aux. Técnico em Fat. Clinica Serv. Laborat. Patol. Clínica 7 Aux. Arquivo Serv. de S.A.M.E. 16 Aux. Farmácia Serv. Farmácia 11 Op. Frota Ambulância Serv. Remoção Urgência/Emerg. 3 Recepcionista Recepção internação 10 Recepção Pronto Socorro 14 Recepção Apoio Diagnos. Terapeut. 10 (Lab. Raios­X, Radioterapia, Banco de. Sangue, Endoscopia e ECG) Técnico em Enfermagem Área Internação 24 Área de Pronto Socorro 6 Técnico em Patologia Clínica Serv. Patologia Clínica 6 Técnico em Radiologia Serv. Radiologia 23
+Seção Feminina 1 Aux. Enfermagem Área Intern/Cent. Cirurg./UTI Pediatria 160 Área Pronto Socorro 160 Aux. Técnico em Fat. Clinica Serv. Laborat. Patol. Clínica 7 Aux. Arquivo Serv. de S.A.M.E. 16 Aux. Farmácia Serv. Farmácia 11 Op. Frota Ambulância Serv. Remoção Urgência/Emerg. 3 Recepcionista Recepção internação 10 Recepção Pronto Socorro 14 Recepção Apoio Diagnos. Terapeut. 10 (Lab. Raios-X, Radioterapia, Banco de. Sangue, Endoscopia e ECG) Técnico em Enfermagem Área Internação 24 Área de Pronto Socorro 6 Técnico em Patologia Clínica Serv. Patologia Clínica 6 Técnico em Radiologia Serv. Radiologia 23
 
 Digitador Serv. Almoxarifado/Farmácia 1 Serv. Compras 1 Serv. Tesouraria 1 Serv. Faturamento 1 Serv. Pessoal 1 Aux. Contabilidade Serv. Contabilidade 1 Administrador Div. Administrativa 2 Assistente Social Serv. Social 7 Dentista Serv. Buco 10 Economista Div. Apoio Administ. 1 Enfermeiro Área de Internação 1 (Centro Cirúrgico/UTI) Coord. Enfermagem Noturna 10 Área Pronto Socorro 10 Farmacêutico Serv. Farmácia 1 Serv. Almoxarifado 1 Nutricionista Serv. Nutrição e Dietético 5 Arquiteto Serv. Manutenção 2 Engenheiro Serv. Manutenção 2 Fisioterapeuta Serv. Fisioterapia 20 Estatística Serv. S.A.M.E. 1 Analista de Sistemas Serv. S.A. M.E. 1 Médico Serv. UTI 10 Serv. Pronto Socorro 10 Serv. Clínica Médica 10 Serv. Clínica Cirúrgica 10 Serv. Anestesia 7 Serv. Pediatria 6 Serv. Patologia Clínica 1
 
-Serv. Hematologia 1 Serv. Radioterapia 1 Serv. Ultra­sonografia 2 Serv. Fisiatra 1 Serv. Plantão Enfermarias 38
+Serv. Hematologia 1 Serv. Radioterapia 1 Serv. Ultra-sonografia 2 Serv. Fisiatra 1 Serv. Plantão Enfermarias 38
 

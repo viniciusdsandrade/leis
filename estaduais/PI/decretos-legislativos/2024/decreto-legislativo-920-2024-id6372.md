@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 24 de outubro de 2024.
 
-DECRETO LEGISLATIVO Nº 920 DE 22 DE OUTUBRO DE 2024 Dispõe sobre a concessão de Título de Cidadania Piauiense a Sra. Luziana do Vale Campos Soares da Fonseca​.
+DECRETO LEGISLATIVO Nº 920 DE 22 DE OUTUBRO DE 2024 Dispõe sobre a concessão de Título de Cidadania Piauiense a Sra. Luziana do Vale Campos Soares da Fonseca.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
 

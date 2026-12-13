@@ -53,7 +53,7 @@ DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM 50.000,00 E TRANSPORTES - DER EFETU
 
 Cria Ação na Lei n° 5.246, de 10 de janeiro de 2022, e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019.
 
-Unidade Orçamentária: 11025​ - Departamento Estadual de Estradas de Rodagem e Transportes - DER.
+Unidade Orçamentária: 11025 - Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 Função: Transporte (26).
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2205"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2141/text"
 sha256_fonte: "b71a91be3732c9ba786876e8d86a4d292ad064f5cf09beb296a60d6d1e630326"
-sha256_texto: "b6c49e41be24c3e1024b9b75bcada87e6a3bc98dee39af4b869dbbf4ea7102a7"
+sha256_texto: "3c494b61f526c2bbbb9ce878085c6bf4fb08056eaca1742f79dc2473f5833085"
 capturado_em_fonte: "2026-10-27T21:50:47.188587-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.880, de 04 de janeiro de 2000
 
-ALTERA A LEI Nº 1775/97 E DÁ OU­TRAS PROVIDÊNCIAS.
+ALTERA A LEI Nº 1775/97 E DÁ OUTRAS PROVIDÊNCIAS.
 
 
 O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, FAÇO SABER QUE A CÂMARA DECRETA E EU SANCIONO A SEGUINTE LEI:
@@ -34,7 +34,7 @@ Fica instituído, junto a Secretaria da Promoção Social e Cidadania, o Conselh
 
 I –
 
-formular a política de defesa dos direitos, promoção e proteção integral da cri­ança e do adolescente.
+formular a política de defesa dos direitos, promoção e proteção integral da criança e do adolescente.
 
 
 II –
@@ -44,22 +44,22 @@ proceder registros, inscrições e alterações dos programas socioeducativos e 
 
 III –
 
-Exercer a fiscalização, controle e coordenação da política municipal dos di­reitos da criança e do adolescente;
+Exercer a fiscalização, controle e coordenação da política municipal dos direitos da criança e do adolescente;
 
 
 IV –
 
-Manter intercâmbio com entidades federais, estaduais, municipais e congê­neres que atuem na promoção dos direitos da criança e do adolescente;
+Manter intercâmbio com entidades federais, estaduais, municipais e congêneres que atuem na promoção dos direitos da criança e do adolescente;
 
 
 V –
 
-Estabelecer critérios para o ingresso, permanência, aperfeiçoamento e pro­moção de servidores públicos municipais com exercício em órgão e entidades gover­namentais que trabalham para o atendimento a promoção e defesa dos direitos da criança e do adolescente;
+Estabelecer critérios para o ingresso, permanência, aperfeiçoamento e promoção de servidores públicos municipais com exercício em órgão e entidades governamentais que trabalham para o atendimento a promoção e defesa dos direitos da criança e do adolescente;
 
 
 VI –
 
-Fiscalizar a aplicação dos recursos orçamentários estabelecidos no pará­grafo único do art. 227 da Constituição do Estado de Pernambuco, no plano plurianual, na Lei de Diretrizes Orçamentárias, aprovada pelo Poder Legislativo Municipal;
+Fiscalizar a aplicação dos recursos orçamentários estabelecidos no parágrafo único do art. 227 da Constituição do Estado de Pernambuco, no plano plurianual, na Lei de Diretrizes Orçamentárias, aprovada pelo Poder Legislativo Municipal;
 
 
 VII –
@@ -79,7 +79,7 @@ Regulamentar, organizar, coordenar, bom como adotar providências cabíveis para
 
 X –
 
-Dar posse aos membros dos Conselhos Tutelares e conceder licença, nos termos do respectivo regulamento, bem como declarar vago o cargo por perda do man­dato, nas hipóteses previstas nesta lei.
+Dar posse aos membros dos Conselhos Tutelares e conceder licença, nos termos do respectivo regulamento, bem como declarar vago o cargo por perda do mandato, nas hipóteses previstas nesta lei.
 
 
 XI –
@@ -89,12 +89,12 @@ Zelar pela execução dessa política, atendidas as peculiaridades das crianças
 
 Parágrafo único
 
-O Conselho Municipal dos Direitos da Criança e do Adoles­cente, será dotado de recursos humanos, materiais e financeiros necessários ao seu funcionamento pela Secretaria Municipal da Promoção Social e da Cidadania a qual está vinculado;
+O Conselho Municipal dos Direitos da Criança e do Adolescente, será dotado de recursos humanos, materiais e financeiros necessários ao seu funcionamento pela Secretaria Municipal da Promoção Social e da Cidadania a qual está vinculado;
 
 
 Art. 2º.
 
-O Conselho Municipal de Defesa dos Direitos da Criança e do Adoles­cente do Cabo de Santo Agostinho será Integrado por 08 (oito) membros efetivos e res­pectivos suplentes, sendo:
+O Conselho Municipal de Defesa dos Direitos da Criança e do Adolescente do Cabo de Santo Agostinho será Integrado por 08 (oito) membros efetivos e respectivos suplentes, sendo:
 
 
 I –
@@ -104,12 +104,12 @@ Quatro (04) representantes do Poder Executivo Municipal, de livre indicação do
 
 II –
 
-Quatro (04) representantes de organizações populares legalmente constituí­das;
+Quatro (04) representantes de organizações populares legalmente constituídas;
 
 
 § 1º
 
-As entidades representativas os sociedade civil serão eleitas pelas organizações não governamentais legalmente constituídas, em assembleia convocada pelo Conselho Municipal com antecedência mínima de 120 (cento e vinte) dias do final do mandato, devendo as escolhidas indicarem ao Conselho Municipal de Defesa dos Di­reitos da Criança e do Adolescente os seus representantes titulares e suplentes.
+As entidades representativas os sociedade civil serão eleitas pelas organizações não governamentais legalmente constituídas, em assembleia convocada pelo Conselho Municipal com antecedência mínima de 120 (cento e vinte) dias do final do mandato, devendo as escolhidas indicarem ao Conselho Municipal de Defesa dos Direitos da Criança e do Adolescente os seus representantes titulares e suplentes.
 
 
 § 2º
@@ -119,22 +119,22 @@ Os membros governamentais e da sociedade civil indicado, serão nomeados pelo Pr
 
 § 3º
 
-A participação no Conselho, não remunerada a qualquer título, será consi­derada função pública relevante.
+A participação no Conselho, não remunerada a qualquer título, será considerada função pública relevante.
 
 
 Art. 3º.
 
-O Conselho Municipal de Defesa dos Direitos da Criança e do Adoles­cente do Cabo de Santo Agostinho terá uma Secretaria Executiva, para desenvolvi­mento das atividades técnicas e administrativas necessárias ao seu funcionamento.
+O Conselho Municipal de Defesa dos Direitos da Criança e do Adolescente do Cabo de Santo Agostinho terá uma Secretaria Executiva, para desenvolvimento das atividades técnicas e administrativas necessárias ao seu funcionamento.
 
 
 Parágrafo único
 
-Fica criado para chefiar a Secretaria Executiva, o cargo comissionado de Secretário Executivo, nível CC-4, a ser ocupado por nomeação do Pre­feito, após indicação do Conselho Municipal.
+Fica criado para chefiar a Secretaria Executiva, o cargo comissionado de Secretário Executivo, nível CC-4, a ser ocupado por nomeação do Prefeito, após indicação do Conselho Municipal.
 
 
 Art. 4º.
 
-O funcionamento do Conselho Municipal de Defesa dos Direitos das Cri­anças e do Adolescente do Cabo de Santo Agostinho e de sua Secretaria Executiva será disciplinado em regulamento, aprovado por Decreto do Poder Executivo, no prazo de 60 (sessenta) dias contados da publicação desta Lei.
+O funcionamento do Conselho Municipal de Defesa dos Direitos das Crianças e do Adolescente do Cabo de Santo Agostinho e de sua Secretaria Executiva será disciplinado em regulamento, aprovado por Decreto do Poder Executivo, no prazo de 60 (sessenta) dias contados da publicação desta Lei.
 
 
 Art. 5º.

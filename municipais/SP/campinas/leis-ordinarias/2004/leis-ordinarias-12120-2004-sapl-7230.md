@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7230"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7230/7230_texto_integral.pdf"
 sha256_fonte: "ed62255952000255a516848db48c6b3ef720a6cc727b3996de764d161e26798b"
-sha256_texto: "b6a96d79acad3be44fc38c95d17815502821aadaae0c4aa57b823f8b25ec5582"
+sha256_texto: "efad7bdd3d3fbc4ca77c03b9e53b1cdaf554202018ce9b7c2c7204f5f5c7353d"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.120 DE 25 DE OUTUBRO DE 2004 DENOMINA PRAÇA DE ESPORTES CARLOS ALBE
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça de Esportes Carlos Alberto Amadei Júnior, a praça esportiva localizada no Jardim 01 do arruamento e loteamento Bairro das Palmeiras, perimetrada pelas Avenida Oswaldo Von Zuben, Rua Conselheiro Leôncio de Carvalho e outras vias projetadas que contornam a citada.
+**Art. 1º** - Fica denominada Praça de Esportes Carlos Alberto Amadei Júnior, a praça esportiva localizada no Jardim 01 do arruamento e loteamento Bairro das Palmeiras, perimetrada pelas Avenida Oswaldo Von Zuben, Rua Conselheiro Leôncio de Carvalho e outras vias projetadas que contornam a citada.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 25 de Outubro de 2004 IZALENE TIENE
 

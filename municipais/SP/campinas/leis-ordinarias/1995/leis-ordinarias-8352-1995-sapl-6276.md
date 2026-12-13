@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/6276"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6276/6276_texto_integral.pdf"
 sha256_fonte: "dc4c3f0b2c1f9b873448474dbad2c3b35f342a26b7a9576b201a7c7ff3160899"
-sha256_texto: "ebf8f38ef9fc10a02d05af38f2c1e68d84716d0be685110933e7e24814eadba3"
+sha256_texto: "123707012db8a06ceea7faa9f2292865eb9bb4f5287d05b2774bf60d1cfaa267"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 Parágrafo Único – Cada curso corresponderá a uma carga horária mínima Mil (1.000) horas, compreendendo, no mínimo, novecentas (900) horas – aula, cem (100) horas – estágio.
 
-**Artigo 3o** – Constituem obrigações básicas comuns da prefeitura Municipal de Campinas, por meio da Secretaria de Recursos Humanos e da Fundação Prefeito Faria Lima – Centro de Estudos e Pesquisas de Administração Municipal – CEPAM: I ­ Proporcionar os meio para a necessária divulgação, regular instalação e o satisfatório desenvolvimento do curso a que se refere o artigo 2o desta lei;
+**Artigo 3o** – Constituem obrigações básicas comuns da prefeitura Municipal de Campinas, por meio da Secretaria de Recursos Humanos e da Fundação Prefeito Faria Lima – Centro de Estudos e Pesquisas de Administração Municipal – CEPAM: I - Proporcionar os meio para a necessária divulgação, regular instalação e o satisfatório desenvolvimento do curso a que se refere o artigo 2o desta lei;
 
 II – acompanhar e supervisionar todos os trabalhos, ações e procedimentos que se relacionem com o objetivo do convênio autorizado desta lei.
 
@@ -37,7 +37,7 @@ II – acompanhar e supervisionar todos os trabalhos, ações e procedimentos qu
 
 I – oferecer os instrumentos legais e regulamentares correlacionados à experiência pedagógica levada a efeito sob a forma de supletivo profissionalizante de segundo grau, consubstanciado no curso descrito no artigo 2o desta lei;
 
-II – definir critérios e prestar consultoria técnico­pedagógica em relação aos procedimentos para a seleção de coordenador local e de docentes, tanto quanto ao número, como quanto à qualificação;
+II – definir critérios e prestar consultoria técnico-pedagógica em relação aos procedimentos para a seleção de coordenador local e de docentes, tanto quanto ao número, como quanto à qualificação;
 
 III – treinar docentes, acompanhar e, periodicamente, avaliar seu desempenho;
 
@@ -69,7 +69,7 @@ Parágrafo Único – o credito a que se refere este artigo será coberto com re
 
 **Artigo 10** – As despesas com a execução desta lei correrão por conta de credito adicional especial previsto no artigo anterior, no exercício de 1995, devendo onerar dotações próprias, consignadas em orçamento, suplementadas se necessário, nos exercícios subseqüentes.
 
-**Artigo 11** ­ Esta lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 22 de maio de 1995, revogadas as disposições em contrário.
+**Artigo 11** - Esta lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 22 de maio de 1995, revogadas as disposições em contrário.
 
 Paço Municipal, 05 de junho de 1995
 

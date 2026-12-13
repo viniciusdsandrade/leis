@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.524, de 07 de maio de 2008
 
-Ce rtifico, pa ra os devidos fin::;, que esta LE foi pu blic.§da no DOE, nosta Data Ãl 0- . { r ::--7~~~QUi::~~-\_. ­ Gerênci a Executiva de Registro de Ato~ r: • L,'~:lslar,,~ 0 da Casa Civil do Governado' ESTADO DA PARAIBA' .
+Ce rtifico, pa ra os devidos fin::;, que esta LE foi pu blic.§da no DOE, nosta Data Ãl 0- . { r ::--7~~~QUi::~~-\_. - Gerênci a Executiva de Registro de Ato~ r: • L,'~:lslar,,~ 0 da Casa Civil do Governado' ESTADO DA PARAIBA' .
 
 8.5 24 , DE 07 DE MAIO DE 2008
 

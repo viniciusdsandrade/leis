@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 150/62, PROCESSO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13827"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13827/13827_texto_integral.pdf"
 sha256_fonte: "3a1809810cbf181d53cf35a032ac40689a901d993748c3d888ed3443e5f49692"
-sha256_texto: "fb76564090052ecb34795ea9ca72656f1877bf240888617363c49bdff6e3a93a"
+sha256_texto: "0a6991ae38e0ccdc54a01bbef943afc27225b571b8f78154c8f7ac661c9f3f6a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ABRE CREDITO ESPECIAL DE CR$ 40.000,00 PARA AUXILIAR AS DESPESAS DA 33ª ZONA EL
 
 A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICIPIO DE CAMPINAS, PROMULGO Á SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica aberto, na Contadoria Municipal, o credito especial de CR$ 40.000,00 (quarenta mil cruzeiros) para auxiliar as despesas da 33ª zona eleitoral no fornecimento de alimentação a todos quantos forem designados par serviços no pleito eleitoral de 1962.
+**Artigo 1º** - Fica aberto, na Contadoria Municipal, o credito especial de CR$ 40.000,00 (quarenta mil cruzeiros) para auxiliar as despesas da 33ª zona eleitoral no fornecimento de alimentação a todos quantos forem designados par serviços no pleito eleitoral de 1962.
 
-**Artigo 2º** ­ As despesas com execução desta Lei correrão por contas de operação de credito, que o Prefeito fica autorizando a realizar.
+**Artigo 2º** - As despesas com execução desta Lei correrão por contas de operação de credito, que o Prefeito fica autorizando a realizar.
 
-Artigo 3º­ As despesas com execução desta Lei correrão por conta de verba própria do orçamento vigente.
+Artigo 3º- As despesas com execução desta Lei correrão por conta de verba própria do orçamento vigente.
 
 Paço Municipal de Campinas, aos 2 de outubro de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

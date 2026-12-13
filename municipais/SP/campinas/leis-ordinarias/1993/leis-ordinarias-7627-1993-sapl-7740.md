@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7740"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7740/7740_texto_integral.pdf"
 sha256_fonte: "d01a01ee48d00383f3c1414dbb34eab04c471462119e47a9e84e3e85dbb5f5be"
-sha256_texto: "3a9fb3cec8e8d8362e072ebee5e261d129631d858524e221dd6eb027060dce3e"
+sha256_texto: "c86d1bb0ceb2dfe77268255725951955d986936f91cc710b27b313d2141d7794"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ANTONIO PÁDUA CARLOS ALMEIDA UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Antonio Pádua Carlos Almeida a Rua 18 do Parque Valença­ continuação – 1º parte, com início na Rua 4 e término na Rua 6 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Antonio Pádua Carlos Almeida a Rua 18 do Parque Valença- continuação – 1º parte, com início na Rua 4 e término na Rua 6 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de setembro de 1993
 

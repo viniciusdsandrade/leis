@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 338, DE 04 DE AGOSTO DE 2026
 
-Dispõe sobre a alteração da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, para reestruturar a carreira de Técnico Judiciário do Poder Judiciário do Estado do Piauí, retirar a condição de cargo em extinção, promover a unificação dos cargos da carreira e estabelecer novas regras para ingresso e exercício do cargo e outras providências​.
+Dispõe sobre a alteração da Lei Complementar Estadual nº 230, de 29 de novembro de 2017, para reestruturar a carreira de Técnico Judiciário do Poder Judiciário do Estado do Piauí, retirar a condição de cargo em extinção, promover a unificação dos cargos da carreira e estabelecer novas regras para ingresso e exercício do cargo e outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, SEVERO MARIA EULÁLIO NETO , Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte Lei Complementar:
 

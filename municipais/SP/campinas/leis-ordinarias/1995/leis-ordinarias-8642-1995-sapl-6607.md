@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/6607"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6607/6607_texto_integral.pdf"
 sha256_fonte: "e71f0d54cde86a02a6b9e5bbcad941d4144dcd12083ea18502f83f9c08128cd3"
-sha256_texto: "99f49eccafbe9a46a8639b69e9a7ca385f153beffdcd0dacadbd81ecae386321"
+sha256_texto: "ce584c3dbb7d6682d18a2cb8db93f7fffb081da7bdd967894588aa02920e2e1b"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,15 +19,15 @@ baixado_em: "2026-10-30"
 
 LEI N0 8642 DE 13 DE DEZEMBRO DE 1995
 
-ALTERA O INCISO I DO ARTIGO 3O DA LEI Nº 6.796, DE 4 DE DEZEMBRO DE 1991, QUE “AUTORIZA O PODER EXECUTIVO A CELEBRAR CONVÊNIO COM A SETEC ­ SERVIÇOS TÉCNICOS GERAIS, VISANDO CONCEDER AUXÍLIO FUNERAL AO SERVIDOR PÚBLICO MUNICIPAL E AOS SEUS DEPENDENTES E DÁ OUTRAS PROVIDÊNCIAS”
+ALTERA O INCISO I DO ARTIGO 3O DA LEI Nº 6.796, DE 4 DE DEZEMBRO DE 1991, QUE “AUTORIZA O PODER EXECUTIVO A CELEBRAR CONVÊNIO COM A SETEC - SERVIÇOS TÉCNICOS GERAIS, VISANDO CONCEDER AUXÍLIO FUNERAL AO SERVIDOR PÚBLICO MUNICIPAL E AOS SEUS DEPENDENTES E DÁ OUTRAS PROVIDÊNCIAS”
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1o** ­ 0 inciso I do artigo 3o da Lei n. 6.796, de 4 de dezembro de 1991 passa a viger com a seguinte redação:
+**Artigo 1o** - 0 inciso I do artigo 3o da Lei n. 6.796, de 4 de dezembro de 1991 passa a viger com a seguinte redação:
 
-"Artigo 3o­.................... I ­ ser servidor municipal ativo ou inativo."
+"Artigo 3o-.................... I - ser servidor municipal ativo ou inativo."
 
-**Artigo 2o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 13 de dezembro de 1995.
 

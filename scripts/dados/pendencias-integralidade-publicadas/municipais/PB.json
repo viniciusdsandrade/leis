@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "municipais/PB/montadas/lei-organica/1990/lei-organica-217-1990-sapl-35.md",
-      "sha256_md": "5bea18ab1f0dab43dfd7e08ba1754b7efa605a4280b223ff116f7f03e2bd9bad",
+      "sha256_md": "e4b74b681439ff3cf940e05d7b3d82b9e1c96ab2cf2aaa0854a3e4ef1c3f9d06",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 122 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

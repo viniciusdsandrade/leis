@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6436"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6436/6436_texto_integral.pdf"
 sha256_fonte: "96fdc8b55e24bc5c2a60cf731fa1642165cbc1d968253b72d98db3fa8f22218e"
-sha256_texto: "6128cfc893f23f05cec8250c52ce30a42a971fccb8dd89fb52eb6a24861f9bc8"
+sha256_texto: "a93ea21cbe25fde33e470acd51d03c0c71f0b3b46d57a04b040f58984677cb80"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA “DR. MATHIAS JOSÉ DE BARROS PONIKWAR” VIA PÚBLICA DO MUNICÍP
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Dr. Mathias José de Barros Ponikwar as Ruas 4 do Jardim Campo Belo , 2ª Gleba e D do Jardim Campo Belo, com início na Rua 10 do Primeiro e término na avenida sem designação do segundo.
+**Artigo 1º** - Fica denominada Rua Dr. Mathias José de Barros Ponikwar as Ruas 4 do Jardim Campo Belo , 2ª Gleba e D do Jardim Campo Belo, com início na Rua 10 do Primeiro e término na avenida sem designação do segundo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 10 de outubro de 1995
 

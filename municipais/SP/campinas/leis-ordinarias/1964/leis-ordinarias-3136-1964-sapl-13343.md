@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 83/64 PROCESSO 1844
 fonte: "https://sapl.campinas.sp.leg.br/norma/13343"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13343/13343_texto_integral.pdf"
 sha256_fonte: "38628566efab7412261b979c761681186100ec7364ce41e882bd00c07f632b6a"
-sha256_texto: "dd92879921a58e0bc50d9e92b727957420d8de4779a9f00755448301d68d3044"
+sha256_texto: "75b8c68f108e07d9da3f8e42299748d22580da5e620a64abd2cf6104f19decef"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL À DONA MARIA CHIAVEGATTO VALVEZON.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Maria Chiavegatto Valvezon, viúva do ex­servidor municipal sr. Francisco Valvezon.
+Artigo 1°- Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Maria Chiavegatto Valvezon, viúva do ex-servidor municipal sr. Francisco Valvezon.
 
-§ Único­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único- A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-Artigo 2°­ As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementadas se necessário.
+Artigo 2°- As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementadas se necessário.
 
-Artigo 3°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de novembro de 1964.
 

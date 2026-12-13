@@ -4462,7 +4462,7 @@ Art. 242. As atividades dos órgãos e entidades jurisdicionadas ao
 Tribunal serão acompanhadas de forma seletiva e concomitante,
 mediante informações obtidas:
 
-I – pela publicação nos órgãos of﻿iciais e mediante consulta a siste-
+I – pela publicação nos órgãos oficiais e mediante consulta a siste-
 mas informatizados adotados pela administração pública federal:
 a) da lei relativa ao plano plurianual, da lei de diretrizes orçamentá-
 rias, da lei orçamentária anual e da abertura de créditos adicionais;

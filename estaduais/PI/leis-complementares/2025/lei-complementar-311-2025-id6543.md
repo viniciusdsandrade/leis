@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 311, DE 02 DE ABRIL DE 2025
 
-Altera a Lei Complementar nº 266, de 20 de setembro de 2022, que dispõe sobre a Organização, Divisão e Administração do Poder Judiciário do estado do Piauí​.
+Altera a Lei Complementar nº 266, de 20 de setembro de 2022, que dispõe sobre a Organização, Divisão e Administração do Poder Judiciário do estado do Piauí.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

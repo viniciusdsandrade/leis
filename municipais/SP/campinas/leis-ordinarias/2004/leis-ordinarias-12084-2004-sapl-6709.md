@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6709"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6709/6709_texto_integral.pdf"
 sha256_fonte: "14296d21395b7909451ca79cfa1f22eac3de50e822b75556a7ff4407b09cec06"
-sha256_texto: "a5b690aecda1cfa88f2d7e3ae60b585a62e64af8fef5adcd25d4b0cab49e3686"
+sha256_texto: "33a84db9a9d09d870ad62c137b39874ad30436721c309dd050672dc8f3652008"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.084 DE 21 DE SETEMBRO DE 2004 DENOMINA RUA SEBASTIÃO POLO, UMA VIA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Sebastião Polo, os caminhos 04, os caminhos de servidão, Rua 04 e futuras vias a serem cadastradas nos prolongamentos naturais das mesmas, conforme consta das plantas do Qt. 38.011 (PRC­3164­CCs. 1444­ 1474 e futuros) no Distrito de Nova Aparecida.
+**Art. 1º** - Fica denominada Rua Sebastião Polo, os caminhos 04, os caminhos de servidão, Rua 04 e futuras vias a serem cadastradas nos prolongamentos naturais das mesmas, conforme consta das plantas do Qt. 38.011 (PRC-3164-CCs. 1444- 1474 e futuros) no Distrito de Nova Aparecida.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3662 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3662 Autoria: Vereador Campos Filho

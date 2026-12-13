@@ -571,7 +571,7 @@ Igualment e às razões apresentad as no tópico anterior, o interesse público 
 
 ''InQlõo II, do A4tlgo BQ
 
-Ao Senvldon do Quadno Penmanente do Ea~a­ do que ae enQontna a~aatado do aeu Qango noa tenmoõ do ant. 28, UnlQo, da Lel n9 3.625/70, é a66egunado o netonno ao Qango de onlgem;"
+Ao Senvldon do Quadno Penmanente do Ea~ado que ae enQontna a~aatado do aeu Qango noa tenmoõ do ant. 28, UnlQo, da Lel n9 3.625/70, é a66egunado o netonno ao Qango de onlgem;"
 
 O inciso acrescenta do mostra-se clarament e
 

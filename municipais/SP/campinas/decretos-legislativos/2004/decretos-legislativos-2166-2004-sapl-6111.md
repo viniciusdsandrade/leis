@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6111"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6111/6111_texto_integral.pdf"
 sha256_fonte: "23b52dbb88dffda5600c40e80a696c052e4e48f79a2dbe39987c664b97187866"
-sha256_texto: "888229eedd70f2c791da50e5e9e25d792a24c53104ccd69f91aa977160d42895"
+sha256_texto: "90fed4122f3abad74896f4745eaa4e35e492774b8388be1781be15a7a2707fe6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,12 +23,12 @@ DECRETO LEGISLATIVO Nº. 2.166 DE 27 DE AGOSTO DE 2004 CONCEDE O DIPLOMA DE MÉR
 
 A Câmara Municipal aprovou e eu, Carlos Francisco Signorelli, seu Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º.** ­ Fica concedido o Diploma de Mérito Educacional “Prof. Darcy Ribeiro” aos ilustres Professores Gilberto Baltazar, Wilson Lisboa, Armênio Jaccobucci e Sabino Ferreira Affonso, pelos relevantes serviços prestados a Campinas, no campo da educação.
+**Art. 1º.** - Fica concedido o Diploma de Mérito Educacional “Prof. Darcy Ribeiro” aos ilustres Professores Gilberto Baltazar, Wilson Lisboa, Armênio Jaccobucci e Sabino Ferreira Affonso, pelos relevantes serviços prestados a Campinas, no campo da educação.
 
-**Art. 2º.** ­ Às personalidades homenageadas será entregue um diploma em conformidade com o artigo 17 da Resolução nº. 717, de 17 de dezembro de 1999.
+**Art. 2º.** - Às personalidades homenageadas será entregue um diploma em conformidade com o artigo 17 da Resolução nº. 717, de 17 de dezembro de 1999.
 
-**Art. 3º.** ­ As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de dotações próprias da Secretaria da Câmara Municipal de Campinas, consignadas no orçamento vigente, suplementadas se necessário.
+**Art. 3º.** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de dotações próprias da Secretaria da Câmara Municipal de Campinas, consignadas no orçamento vigente, suplementadas se necessário.
 
-**Art. 4º.** ­ Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de agosto de 2004 CARLOS FRANCISCO SIGNORELLI Presidente autor: Vereador Romeu Santini.
+**Art. 4º.** - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de agosto de 2004 CARLOS FRANCISCO SIGNORELLI Presidente autor: Vereador Romeu Santini.
 
 Publicado na Secretaria da Câmara Municipal de Campinas, aos 27 de agosto de 2004. TADEU EXPEDITO FIGUEIREDO Diretor Geral

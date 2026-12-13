@@ -32,7 +32,7 @@ Considerando o interesse manifestado pela comunidade quilombola e o dever da Adm
 
 resolve:
 
-**Art. 1º** Determinar o prosseguimento dos autos administrativos, para fins de regularização fundiária da área remanescente de 3,1633‬ ha (três hectares, dezesseis ares e trinta e três centiares), cujas características, limites e confrontações constam do memorial disponível no processo administrativo n.º 54170.001373/2006-79.
+**Art. 1º** Determinar o prosseguimento dos autos administrativos, para fins de regularização fundiária da área remanescente de 3,1633 ha (três hectares, dezesseis ares e trinta e três centiares), cujas características, limites e confrontações constam do memorial disponível no processo administrativo n.º 54170.001373/2006-79.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

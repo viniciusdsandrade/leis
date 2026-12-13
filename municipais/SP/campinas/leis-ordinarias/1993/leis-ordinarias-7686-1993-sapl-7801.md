@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7801"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7801/7801_texto_integral.pdf"
 sha256_fonte: "f5ce0d6c9d1f9bdd50e00bba10699a9bba6f2a7e1232572ade1ef24dc3fa2d85"
-sha256_texto: "b0292d353cab609fb2812932636830aa738d4ccf99dd360be7b5790d9ade5cbc"
+sha256_texto: "653134a78ba773b0fcb6d896990342acac53a8b058a4eb49af017d100c130eb4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA WALMIR JOSÉ PEREZ UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Walmir José Perez a rua 1 do Parque Camburiú, com início na rua 9 do parque Camburiú e término na Rua Miguel João Jorge.
+**Artigo 1º** - Fica denominada Rua Walmir José Perez a rua 1 do Parque Camburiú, com início na rua 9 do parque Camburiú e término na Rua Miguel João Jorge.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1993.
 

@@ -17,13 +17,13 @@ C^âtado d a jp a r a d a Assembléia Legislativa aáa daL eââoa
 
 DECRETO LEGISLATIVO NQ 72 /96.
 
-Nega ao Tolbunal de Ju stiç a do Estado cuito- nlzação paoa Pooccssao. Colmlnalmente o Depu­ tado SEBASTIÃO GOMES PEREIRA.
+Nega ao Tolbunal de Ju stiç a do Estado cuito- nlzação paoa Pooccssao. Colmlnalmente o Deputado SEBASTIÃO GOMES PEREIRA.
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA:
 
 Ant. 1Q - Elca negada autonlzação ao Tolbunal de Ju stiç a do Estado da Paoalba paoa Ptiocessaa Colmlnalmente o Deputado SEBASTIÃO GOMES PEREIRA, na Ação Penal nQ 91.001194-1, oalgJjiÕAla e concennete ã denúncia loomulada pelo oepacsen tante do M lnlsteolo Público Estadual.
 
-Ant. 2Q - Este DecJieto Legislativo entoa em vlgoo. na data de sua pu­ blicação .
+Ant. 2Q - Este DecJieto Legislativo entoa em vlgoo. na data de sua publicação .
 
 Aot. 32 - Revogam-se as disposições em conpváolo.
 

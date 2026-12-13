@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4087"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4137/text"
 sha256_fonte: "2ce588d681170c82c6cfa93114bcda26f08a413d84e9ac3d0b3d6db9f70ddc2e"
-sha256_texto: "310b713b5a102837c1f6e0d543cea1df8c04148813d9a7db2913e8d21a318586"
+sha256_texto: "01dbd7777aef06236c034d2fa5e869c5de48dbad5b32703fe8136667970d77c7"
 capturado_em_fonte: "2026-10-27T22:08:22.700441-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ ALBERTO DE LIM
 
 Art. 1º.
 
-Fica o Chefe do Poder executivo Municipal autorizado a conceder "gratificação de representação" de 1/3 (um terço) pa­ra os cargos de Chefe de Divisão, de Coordenação do Progra­mas de Saúde e Programas Educacionais.
+Fica o Chefe do Poder executivo Municipal autorizado a conceder "gratificação de representação" de 1/3 (um terço) para os cargos de Chefe de Divisão, de Coordenação do Programas de Saúde e Programas Educacionais.
 
 
 Art. 2º.

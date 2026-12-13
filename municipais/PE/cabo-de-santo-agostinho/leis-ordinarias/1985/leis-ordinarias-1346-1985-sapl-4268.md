@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4268"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4314/text"
 sha256_fonte: "6c4d655d5ca98e23100cfa1bb6254144db90f989f249621ac07b23a5a269de9c"
-sha256_texto: "7e61fcd68399f66ee1216c63fb51652c3d1e1c9493f4783d11d0772affb7e0d3"
+sha256_texto: "0c12241e156985a553b2abee00734105947473df8249ed17afb84852f73b450b"
 capturado_em_fonte: "2026-10-27T22:06:02.062604-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -52,7 +52,7 @@ um representante do ensino estadual, indicado pelo Secretario de Educação do E
 
 d)
 
-um representante da comunidade escolar municipal, preferenci­almente um pai de aluno da rede municipal de ensino;
+um representante da comunidade escolar municipal, preferencialmente um pai de aluno da rede municipal de ensino;
 
 
 e)
@@ -160,12 +160,12 @@ promover estudos e trabalhos sobre temas educacionais;
 
 VIII –
 
-propor iniciativas e oferecer sugestões visando ao aperfei­çoamento das atividades do ensino na área municipal;
+propor iniciativas e oferecer sugestões visando ao aperfeiçoamento das atividades do ensino na área municipal;
 
 
 IX –
 
-manter íntima articulação com o Conselho Estadual de Educa­ção, comunicando-lhe suas decisões;
+manter íntima articulação com o Conselho Estadual de Educação, comunicando-lhe suas decisões;
 
 
 X –
@@ -258,12 +258,12 @@ leitura, discussão e aprovação da ata da reunião anterior;
 
 II –
 
-Período do Expediente: destinado ao registro dos processos recebidos e à distribuição daqueles susceptíveis de apre­ciação pelo Conselho;
+Período do Expediente: destinado ao registro dos processos recebidos e à distribuição daqueles susceptíveis de apreciação pelo Conselho;
 
 
 III –
 
-Ordem-do-Dia: destinada à apreciação de Pareceres, Resolu­ções e Indicações, apresentados à discussão e deliberação do Plenário pelo respectivo Relator;
+Ordem-do-Dia: destinada à apreciação de Pareceres, Resoluções e Indicações, apresentados à discussão e deliberação do Plenário pelo respectivo Relator;
 
 
 IV –
@@ -278,12 +278,12 @@ A distribuição dos processos far-se-á a critério do Presidência.
 
 Parágrafo único
 
-Os processos, cuja apreciação implique o exercício de atribuições delegadas pelo Conselho Estadual de Educação, serão obrigatoriamente distribuídos entre os Conselheiros repre­sentantes do ensino municipal, do ensino particular e do ensino estadual.
+Os processos, cuja apreciação implique o exercício de atribuições delegadas pelo Conselho Estadual de Educação, serão obrigatoriamente distribuídos entre os Conselheiros representantes do ensino municipal, do ensino particular e do ensino estadual.
 
 
 Art. 11.
 
-Após ser relatado, o processo será submetido à discussão, facul­tando-se a palavra aos Conselheiros cujas intervenções serão disciplinadas e coordenadas pela Presidência.
+Após ser relatado, o processo será submetido à discussão, facultando-se a palavra aos Conselheiros cujas intervenções serão disciplinadas e coordenadas pela Presidência.
 
 
 § 1º
@@ -303,7 +303,7 @@ As deliberações serão tomadas por maioria simples dos Conselheiros presentes.
 
 § 1º
 
-Na votação, as emendas terão preferência sobre a propo­sição a que se referem.
+Na votação, as emendas terão preferência sobre a proposição a que se referem.
 
 
 § 2º
@@ -313,7 +313,7 @@ Vencido o Relator, o Presidente designará outro Conselheiro para redigir as con
 
 Art. 13.
 
-Serão convertidos em Resolução os pareceres favoráveis à autorização de funcionamento de estabelecimento de ensino, bem como aque­les que envolvam matéria normativa.
+Serão convertidos em Resolução os pareceres favoráveis à autorização de funcionamento de estabelecimento de ensino, bem como aqueles que envolvam matéria normativa.
 
 
 Art. 14.
@@ -323,7 +323,7 @@ Serão obrigatoriamente comunicadas ao Departamento Regional de Educação as de
 
 Parágrafo único
 
-Das decisões acerca da regularização de vida colar caberá recurso ao Conselho Estadual de Educação, a ser in­terposto no prazo de trinta dias, a contar da ciência da decisão.
+Das decisões acerca da regularização de vida colar caberá recurso ao Conselho Estadual de Educação, a ser interposto no prazo de trinta dias, a contar da ciência da decisão.
 
 
 ### TÍTULO IV — DA PRESIDÊNCIA
@@ -331,7 +331,7 @@ Das decisões acerca da regularização de vida colar caberá recurso ao Conselh
 
 Art. 15.
 
-O Presidente e Vice-Presidente do CONSELHO MUNICIPAL DE EDUCA­ÇÃO, serão eleitos dentre e pelos Conselheiros em votação secreta.
+O Presidente e Vice-Presidente do CONSELHO MUNICIPAL DE EDUCAÇÃO, serão eleitos dentre e pelos Conselheiros em votação secreta.
 
 
 § 1º
@@ -341,7 +341,7 @@ O Vice-Presidente substitui o Presidente, senão substituído pelo Conselheiro m
 
 § 2º
 
-O mandato do Presidente e Vice-Presidente terá a du­ração de um ano.
+O mandato do Presidente e Vice-Presidente terá a duração de um ano.
 
 
 Art. 16.
@@ -502,7 +502,7 @@ controlar a execução orçamentária do Conselho, efetuando as respectivas pres
 
 Art. 21.
 
-Quando da constituição inicial do Conselho, os Conselheiros representantes do ensino particular e do ensino estadual terão mandato de um ano, de modo a que, de dois em dois anos, ocorra a renovação de parte do Conse­lho.
+Quando da constituição inicial do Conselho, os Conselheiros representantes do ensino particular e do ensino estadual terão mandato de um ano, de modo a que, de dois em dois anos, ocorra a renovação de parte do Conselho.
 
 
 Art. 22.

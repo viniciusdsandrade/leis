@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27577 , PLO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13635"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13635/13635_texto_integral.pdf"
 sha256_fonte: "cd895fdff137599616e0b12f6601b27d66f48f74e510280df07ab05a8ffb0db4"
-sha256_texto: "f23986d505e268a74f871f0e686fe1d65f5165b50b37cdd33f951f2153072a35"
+sha256_texto: "6e13392af2a5e2ced52c52b086d953b297c44ece541abace86a220d4c1cead54"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL, O “ CENTRO ESPÍRITA DOS IRM�
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica declarado órgão de utilidade pública municipal “ Centro Espírita dos Irmãos”, com sede nesta cidade, no Jardim Ouro Branco..
+Artigo 1º- Fica declarado órgão de utilidade pública municipal “ Centro Espírita dos Irmãos”, com sede nesta cidade, no Jardim Ouro Branco..
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 2 de maio de 1972.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 
-Número de toques ­ 659
+Número de toques - 659
 

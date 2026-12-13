@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12654"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12654/12654_texto_integral.pdf"
 sha256_fonte: "a226b46e9ac5ca9344adb9defe835999413de50376d38f81ef0ed391da2aa805"
-sha256_texto: "f26eb210391391ab316e2b6acbb6ed0e172bab4c67eab3e22ce06a94755aebe9"
+sha256_texto: "2ba47f87e909b19a22b203b3b009015fd7435eec7890fbac1e5ff382cbbbe0b3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “ERNESTINA XAVIER DE ABREU” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Ernestina Xavier de Abreu” a Rua 6 do Jardim Rossin, com início na Rua Gertrudes Moro Rossin e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Ernestina Xavier de Abreu” a Rua 6 do Jardim Rossin, com início na Rua Gertrudes Moro Rossin e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 05 de Junho de 1992
 

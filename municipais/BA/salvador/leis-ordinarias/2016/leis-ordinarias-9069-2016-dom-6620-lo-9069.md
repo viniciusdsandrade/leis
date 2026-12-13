@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "6cf26a689176938aded93d511088d1ee5f3f7649bff3f48b48677400a7c635a2"
-sha256_texto: "aab02c0bb71bc588121aafdd391fd8d1e13348f40c61b9dd724ce05f368c8307"
+sha256_texto: "7f16f23c4ed24bbd658b6680421bf3b3c5d8a8e3c0e5c9b52f1af5acb32c9b8c"
 publicacao: "DOM nº 6620 de 30/06/2016"
 data_publicacao: 2016-06-30
 codigo_identificador: "DOM-6620-LO-9069"
@@ -2478,7 +2478,7 @@ III - ZPR-3, de alta densidade construtiva e demográfica, compreendendo edifica
 
 ##### Seção IV Das Zonas Especiais de Interesse Social (ZEIS)
 
-**Art. 166.** As ZEIS são destinadas à regularização fundiária ­ - urbanística e jurídico-legal - e à produção, manutenção ou qualificação da Habitação de Interesse Social (HIS) e Habitação de Mercado Popular (HMP), atendendo às diretrizes estabelecidas no Capítulo III do Título VI desta Lei, sendo classificadas em:
+**Art. 166.** As ZEIS são destinadas à regularização fundiária  - urbanística e jurídico-legal - e à produção, manutenção ou qualificação da Habitação de Interesse Social (HIS) e Habitação de Mercado Popular (HMP), atendendo às diretrizes estabelecidas no Capítulo III do Título VI desta Lei, sendo classificadas em:
 
 I - ZEIS-1: correspondente aos assentamentos precários - favelas, loteamentos irregulares e conjuntos habitacionais irregulares - habitados predominantemente por população de baixa renda e situados em terrenos de propriedade pública ou privada, nos quais haja interesse público em promover a regularização fundiária e produzir HIS e HMP;
 

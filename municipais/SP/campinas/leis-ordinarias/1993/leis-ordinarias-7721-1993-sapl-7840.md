@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7840"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7840/7840_texto_integral.pdf"
 sha256_fonte: "d34d016946ac8b326c1d3e408a8c98d4affaa6adbd8bbefaeaa9578c96c5ebfd"
-sha256_texto: "d75a849254c252696938dd15fd9b116cb5af4c5bffb24251eda7e4f2ab571856"
+sha256_texto: "83f6709dadc079bc1951320dfeaf44e62060e54eb1332536a30c1c16cdedfc9e"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ I – Órgãos Colegiados de Aconselhamento
 
 II – Órgãos de Assessoramento e Planejamento
 
-III ­ Órgãos de Natureza Meio
+III - Órgãos de Natureza Meio
 
 IV – Órgãos de natureza fim
 
@@ -51,7 +51,7 @@ V – Órgãos Auxiliar
 
 **Parágrafo único** – Integram ainda a Administração Direta os Conselhos Consultivos, criados e estabelecidos na forma da legislação específica.
 
-**Artigo 5º** ­ A Administração Indireta compreende as entidades tipificadas na legislação, a saber:
+**Artigo 5º** - A Administração Indireta compreende as entidades tipificadas na legislação, a saber:
 
 I – Autarquias
 
@@ -63,7 +63,7 @@ IV – Empresas Municipais
 
 CAPÍTULOS II – ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL.
 
-**Artigo 6º** ­ A ADMINISTRAÇÃO DIRETA é composta pelos seguintes órgãos:
+**Artigo 6º** - A ADMINISTRAÇÃO DIRETA é composta pelos seguintes órgãos:
 
 I – ÓRGÃOS COLEGIADOS DE ACONSELHAMENTO: a. Conselho de Governo
 
@@ -129,13 +129,13 @@ IV – ÓRGÃO AUXILIAR:
 
 a) Ouvidoria Pública
 
-**Artigo 7º** ­ Além dos órgãos referidos no artigo anterior, o Prefeito Municipal poderá, mediante decreto, instalar até 2 (duas) Secretarias Municipais Especiais de natureza extraordinária, para tratar de assuntos, programas ou projetos de relevante importância.
+**Artigo 7º** - Além dos órgãos referidos no artigo anterior, o Prefeito Municipal poderá, mediante decreto, instalar até 2 (duas) Secretarias Municipais Especiais de natureza extraordinária, para tratar de assuntos, programas ou projetos de relevante importância.
 
 **Parágrafo único** – O ato da instalação da secretaria Especial indicará a missão a ser cumprida, os meios administrativos a serem usados e, conforme o caso, a duração estimada e as unidades administrativas que devam, temporariamente, ser vinculadas ao referido órgão.
 
-**Artigo 8º** ­ Integra também a estrutura básica da Administração Municipal de Campinas, a Coordenadoria do Gabinete do Prefeito, que presta assistência direta e imediata ao Prefeito, no atendimento do Público em geral e na recepção de visitantes oficiais do Governo Municipal.
+**Artigo 8º** - Integra também a estrutura básica da Administração Municipal de Campinas, a Coordenadoria do Gabinete do Prefeito, que presta assistência direta e imediata ao Prefeito, no atendimento do Público em geral e na recepção de visitantes oficiais do Governo Municipal.
 
-**Artigo 9º** ­ A ADMINISTRAÇÃO INDIRETA e composta pelas seguintes entidades:
+**Artigo 9º** - A ADMINISTRAÇÃO INDIRETA e composta pelas seguintes entidades:
 
 I – AUTARQUIAS:
 
@@ -165,9 +165,9 @@ e. Centrais de abastecimento de Campinas S.A. – CEASA
 
 f. Companhia de Desenvolvimento do Pólo de Alta Tecnologia de Campinas – CIATEC
 
-Parágrafo 1º ­ Os secretários Municipais de Transporte e de Habilitação acumulam respectivamente as presidências das empresas municipais EMDEC e COHAB.
+Parágrafo 1º - Os secretários Municipais de Transporte e de Habilitação acumulam respectivamente as presidências das empresas municipais EMDEC e COHAB.
 
-Parágrafo 2º ­ O Secretário Municipal de Educação acumula, nos Termos da legislação em vigor, a presidência da Fundação Municipal para Educação Comunitária – FUMEC.
+Parágrafo 2º - O Secretário Municipal de Educação acumula, nos Termos da legislação em vigor, a presidência da Fundação Municipal para Educação Comunitária – FUMEC.
 
 **Artigo 10** – A representação gráfica dos órgãos integrantes da Administração Pública de Campinas e a constante do Anexo I desta lei.
 
@@ -181,7 +181,7 @@ a. UNIDADE DEPARTAMENTAL: representada por Departamentos e Assessorias de Planej
 
 b. UNIDADE TÉCNICO/ADMINISTRATIVA: representada por Coordenadorias e Supervisões, com funções básicas de organizar e operacionalizar os processos de trabalho e/ou atividades de natureza técnico/administrativa inerentes à sua área de atuação.
 
-c. UNIDADE FÍSICA: representada por coordenadorias e supervisões, com as funções básicas de organizar e operacionar com autonomia, as atividades específicas de prestação de serviços públicos diretos e/ou indiretos, respeitadas as normas e padrões pré ­ estabelecidos para as unidades autônomas e/ou externas.
+c. UNIDADE FÍSICA: representada por coordenadorias e supervisões, com as funções básicas de organizar e operacionar com autonomia, as atividades específicas de prestação de serviços públicos diretos e/ou indiretos, respeitadas as normas e padrões pré - estabelecidos para as unidades autônomas e/ou externas.
 
 d. ATIVIDADE DE ASSESSORAMENTO E APOIO: representada pelas Assessorias Técnicas e Departamental, Assessorias de Apoio Técnico/Administrativo e Assistência de Secretário e Diretor, com as funções básicas de coletar subsídios e elementos auxiliares para o desenvolvimento das atividades dos órgãos e/ou desenvolver estudos específicos não estruturais ou permanentes dos órgãos.
 
@@ -201,9 +201,9 @@ b. ASSESSORAMENTO E APOIO:
 
 2. De Apoio Técnico: exercido pelos Assessores Técnicos Departamentais, Assessores de Apoio Técnico/Administrativo/Coordenadores de Projetos/Programas, Assistentes de Secretário e Assistentes de Diretor.
 
-**§ 1º** ­ Integram a estrutura administrativa das Secretarias de Ação Regional, as Respectivas Coordenadorias Regionais.
+**§ 1º** - Integram a estrutura administrativa das Secretarias de Ação Regional, as Respectivas Coordenadorias Regionais.
 
-**§ 2º** ­ Integram a estrutura administrativa do Gabinete do Prefeito as Sub Prefeituras.
+**§ 2º** - Integram a estrutura administrativa do Gabinete do Prefeito as Sub Prefeituras.
 
 **Artigo 12** – A estrutura organizacional, com as unidades funcionais e/ou atividades mencionadas no artigo anterior, é exercida por titulares de Cargos em Comissão ou servidores designados para Funções Gratificadas, na forma que se segue:
 
@@ -231,11 +231,11 @@ e. Assistente de Diretor: Função Gratificada de Assistente, de Nível II;
 
 f. Coordenador de Projetos/Programas: Função Gratificada de Coordenador, de Nível III ou IV.
 
-Parágrafo 1º ­ Os cargos em Comissão mencionados neste artigo são de livre nomeação e exoneração, nos ermos da legislação em vigor.
+Parágrafo 1º - Os cargos em Comissão mencionados neste artigo são de livre nomeação e exoneração, nos ermos da legislação em vigor.
 
-Parágrafo 2º ­ As funções gratificadas mencionadas neste artigo são de ocupação privativa de servidor público e de livre designação e destituição pela Administração, respeitadas as disposições legais em vigor, especialmente os pré­ requisitos fixados pelas Leis nºs 6767/91 e 7017/92.
+Parágrafo 2º - As funções gratificadas mencionadas neste artigo são de ocupação privativa de servidor público e de livre designação e destituição pela Administração, respeitadas as disposições legais em vigor, especialmente os pré-requisitos fixados pelas Leis nºs 6767/91 e 7017/92.
 
-Parágrafo 3º ­ As coordenadorias Regionais são exercidas por titulares de Cargo em Comissão denominado Coordenador Regional e as Sub ­ Prefeituras por titulares de Cargo em/Comissão denominado.
+Parágrafo 3º - As coordenadorias Regionais são exercidas por titulares de Cargo em Comissão denominado Coordenador Regional e as Sub - Prefeituras por titulares de Cargo em/Comissão denominado.
 
 **Artigo 13** – O nível da unidade funcional e/ou atividade que determina a Função Gratificada a ser atribuída na nomeação de Coordenadores, Supervisores e
 
@@ -243,7 +243,7 @@ Assessores de Apoio Técnico/Administrativo, é fixado com base nos seguintes cr
 
 I. gravidade de decisão;
 
-II. complexidade das inter­relações;
+II. complexidade das inter-relações;
 
 III. grau de rotina dos trabalhos;
 
@@ -347,7 +347,7 @@ VI. garantir a execução de prioridades e metas fixadas para a região, de acor
 
 I. Secretaria Municipal de Finanças – formular e executar a política tributária, econômica e financeira do município;
 
-II. Secretaria Municipal de Administração ­ formular e executar e/ou coordenar a política de suprimentos, transportes internos, controle patrimonial e serviços de apoio;
+II. Secretaria Municipal de Administração - formular e executar e/ou coordenar a política de suprimentos, transportes internos, controle patrimonial e serviços de apoio;
 
 III. Secretaria Municipal de Recursos Humanos – formular e executar e/ou coordenar a política de Recursos Humanos e promover o desenvolvimento organizacional; IV. Secretaria Municipal de Negócios jurídicos representar e defender os interesses do Município, judicial ou extra – judicialmente, em qualquer instância ou foro, bem como desenvolver as atividades técnicos delegadas pelo Prefeito.
 
@@ -367,9 +367,9 @@ V. Secretaria Municipal de Saúde – definir e implementar, em conjunto com out
 
 VI. Secretaria Municipal da Família, da Criança, do Adolescente e Ação Social – definir e implementar a política social do Município nas áreas da família, criança, adolescente, idoso, deficiente, desempregado, migrante e mendicante. VII. Secretaria Municipal de Transportes – planejar gerenciar e operar o sistema de transito e transportes públicos do Município, de forma direta ou através de órgãos da Administração Indireta:
 
-VIII. Secretaria Municipal de Habilitação – formular diretrizes e a polícia municipal de habilitação, bem como operacionalizá­las de forma ou através de órgãos da Administração Indireta.
+VIII. Secretaria Municipal de Habilitação – formular diretrizes e a polícia municipal de habilitação, bem como operacionalizá-las de forma ou através de órgãos da Administração Indireta.
 
-IX. Secretaria Municipal de Agricultura – formular diretrizes e a política municipal de agricultura e abastecimento, bem como operacionalizá­las de forma direta ou através da Administração Indireta.
+IX. Secretaria Municipal de Agricultura – formular diretrizes e a política municipal de agricultura e abastecimento, bem como operacionalizá-las de forma direta ou através da Administração Indireta.
 
 #### CAPÍTULO VIII – MISSÃO DOS ÓRGÃOS DECENTRALIZADOS
 
@@ -385,7 +385,7 @@ I. Secretarias Municipais de Ação Regional – planejar e gerenciar a operacio
 
 obediência às regras da legalidade e moralidade e escopo de proteção do patrimônio público.
 
-**Parágrafo único** ­ Á Ouvidoria Pública, órgão de natureza auxiliar, integra, para fins orçamentários, a Secretaria Municipal de Negócios Jurídico.
+**Parágrafo único** - Á Ouvidoria Pública, órgão de natureza auxiliar, integra, para fins orçamentários, a Secretaria Municipal de Negócios Jurídico.
 
 ### TÍTULO IV – DISPOSIÇÕES GERAIS
 
@@ -415,13 +415,13 @@ I – 08 (oito) Cargos em Comissão de Assessor Técnico Superior, e
 
 II – 16 (dezesseis) Cargos em Comissão de Diretor de Assessoramento de Planejamento e Gestão.
 
-Parágrafo 1º ­ A remuneração dos Cargos em Comissão denominados Assessor Técnico Superior, dos Cargos em Comissão denominados Assessor Técnico Superior, podendo ser de Nível I e VI, é constante do Anexo IV desta lei, que têm como mês de referência setembro de 1993.
+Parágrafo 1º - A remuneração dos Cargos em Comissão denominados Assessor Técnico Superior, dos Cargos em Comissão denominados Assessor Técnico Superior, podendo ser de Nível I e VI, é constante do Anexo IV desta lei, que têm como mês de referência setembro de 1993.
 
-Parágrafo 2º ­ A remuneração dos cargos em Comissão de Diretor de Assessoria de Planejamento e Gestão é equivalente à do cargo de Diretor de Departamento.
+Parágrafo 2º - A remuneração dos cargos em Comissão de Diretor de Assessoria de Planejamento e Gestão é equivalente à do cargo de Diretor de Departamento.
 
-**Artigo 35** – Os valores estabelecidos para os cargos em Comissão denominados Assessor Técnico Departamental e Assessor Técnico Superior, referem­se à jornada de 40 horas semanais, devendo ser proporcionalmente em caso de jornada inferior. (VER DEC. 11.411)
+**Artigo 35** – Os valores estabelecidos para os cargos em Comissão denominados Assessor Técnico Departamental e Assessor Técnico Superior, referem-se à jornada de 40 horas semanais, devendo ser proporcionalmente em caso de jornada inferior. (VER DEC. 11.411)
 
-**Artigo 36** ­ Os cargos em Comissão de Assessor Técnico Superior, num total de 30(trinta) ficam lotados nos órgãos da Administração Direta como segue:
+**Artigo 36** - Os cargos em Comissão de Assessor Técnico Superior, num total de 30(trinta) ficam lotados nos órgãos da Administração Direta como segue:
 
 I – 01 Cargo em cada um dos seguintes órgãos: Secretaria Municipal de Planejamento e Meio Ambiente: Secretaria Municipal de Negócios Jurídicos: Secretaria Municipal de Recursos Humanos: Secretaria Municipal de Administração: Secretaria Municipal de Finanças: Secretaria Municipal de Obras: Secretaria Municipal de Serviços Públicos: Secretaria Municipal de Transportes; Secretaria Municipal de Habitação; Secretaria Municipal da Cultura, Esportes e Turismo; Secretaria Municipal da Família, da criança, do Adolescente e Ação Social ;Secretaria Municipal de Ação Regional Norte;
 
@@ -433,21 +433,21 @@ III – 03 Cargos: na Secretaria Municipal do Governo;
 
 IV – 06 Cargos de Bancos de Vagas da Secretaria Municipal de Recursos Humanos á disposição do Prefeito, para lotação posterior , de acordo com as necessidades de Administração.
 
-**Artigo 37** ­ A remuneração do Cargo de Secretario municipal, de Diretor Departamento ou de cargos a estes legalmente equiparados, passa ser a seguinte: (REV. P/ LEI 8676)
+**Artigo 37** - A remuneração do Cargo de Secretario municipal, de Diretor Departamento ou de cargos a estes legalmente equiparados, passa ser a seguinte: (REV. P/ LEI 8676)
 
 I – Secretario Municipal/Equiparados: CR$ 290.000,00 (duzentos e noventa mil cruzeiros reais), acrescido adicional de forma prevista no $ 2º deste artigo;
 
 II – Diretor de Departamento/Equiparado: CR$ 242.000,00 (duzentos e quarenta e dois mil cruzeiros reais), acrescido adicional de forma prevista nº $ 2º deste artigo;
 
-$ 1º ­ Os valores estabelecidos neste artigo tem como mês de referencia setembro de 1993, devendo ser corrigidos até a data de publicação desta lei, com bases nos índices aplicáveis aos reajustes, antecipações e recomposições salariais concedidos aos funcionários no período.
+$ 1º - Os valores estabelecidos neste artigo tem como mês de referencia setembro de 1993, devendo ser corrigidos até a data de publicação desta lei, com bases nos índices aplicáveis aos reajustes, antecipações e recomposições salariais concedidos aos funcionários no período.
 
-$ 2º ­ Fica o Poder Executivo autorizado a pagar , a titulo de adicional de função a diferença entre o valor estabelecido no Inciso I e o valor correspondente a 75%(setenta e cinco Poe cento) de remuneração do Prefeito Municipal para Secretario/Equiparado e a diferença entre o valor estabelecido no inciso II e o valor correspondente a 60% (sessenta por cento) da remuneração do Prefeito Municipal, para Diretor de Departamento/Equiparado enquanto no exercício dos respectivos cargos.
+$ 2º - Fica o Poder Executivo autorizado a pagar , a titulo de adicional de função a diferença entre o valor estabelecido no Inciso I e o valor correspondente a 75%(setenta e cinco Poe cento) de remuneração do Prefeito Municipal para Secretario/Equiparado e a diferença entre o valor estabelecido no inciso II e o valor correspondente a 60% (sessenta por cento) da remuneração do Prefeito Municipal, para Diretor de Departamento/Equiparado enquanto no exercício dos respectivos cargos.
 
-**Artigo 38** ­ o servidos dos Planos de Cargos, Empregos e Carreiras, nomeado para o cargo de Secretario Municipal, de Diretor de Departamento ou outro a este legalmente equiparado de Assessor Técnico Superior ou Assessor Técnico Departamental percebera a diferença entre a sua situação estipendiária e a decorrente do exercício do cargo em comissão para o qual foi nomeado
+**Artigo 38** - o servidos dos Planos de Cargos, Empregos e Carreiras, nomeado para o cargo de Secretario Municipal, de Diretor de Departamento ou outro a este legalmente equiparado de Assessor Técnico Superior ou Assessor Técnico Departamental percebera a diferença entre a sua situação estipendiária e a decorrente do exercício do cargo em comissão para o qual foi nomeado
 
-**Parágrafo único** – Para o efeito do disposto no “caput” deste artigo, entende­se por situação estipendiária do servidor, somatória das parcelas que integram a sua remuneração excluídas aquelas mencionadas no artigo 23 da lei n° 5.767./87, as relativas ao pagamento da sexta­feira premio produtividade e das demais não incorporadas .
+**Parágrafo único** – Para o efeito do disposto no “caput” deste artigo, entende-se por situação estipendiária do servidor, somatória das parcelas que integram a sua remuneração excluídas aquelas mencionadas no artigo 23 da lei n° 5.767./87, as relativas ao pagamento da sexta-feira premio produtividade e das demais não incorporadas .
 
-**Artigo 39** ­ O ocupante de cargo de provimento em comissão cedido a Prefeitura Municipal de Campinas por Órgão da Administração Direta e Indireta da união, Estados ou Municípios, com remuneração paga pelo órgão de origem mesmo que ressarcida pela Municipalidade, percebera a titulo de complementação, o maior valor entre as hipóteses seguintes:
+**Artigo 39** - O ocupante de cargo de provimento em comissão cedido a Prefeitura Municipal de Campinas por Órgão da Administração Direta e Indireta da união, Estados ou Municípios, com remuneração paga pelo órgão de origem mesmo que ressarcida pela Municipalidade, percebera a titulo de complementação, o maior valor entre as hipóteses seguintes:
 
 I – a diferença entre a remuneração paga pelo órgão de origem e aquela própria do cargo para o qual foi designado ;
 
@@ -455,33 +455,33 @@ II – o valor corresponde á 50%(cinqüenta por cento) da remuneração devida 
 
 Parágrafo Único – Em nenhuma hipótese a somatória da remuneração paga pelo órgão de origem e da complementação de que trata os incisos I e II deste artigo, poderá exercer o teto legal vigente no Município.
 
-**Artigo 40** ­ Fica fixado em CR$ 121.000,00 (cento e vinte e um mil cruzeiros reais) o padrão salarial dos cargos de Coordenador Regional e sub­ Prefeito no mês de setembro de 1993, devendo ser corrigido até a data da publicação desta lei com base nos índices aplicáveis aos reajustes, antecipações e recomposições salariais concedidos ao funcionalismo no período.
+**Artigo 40** - Fica fixado em CR$ 121.000,00 (cento e vinte e um mil cruzeiros reais) o padrão salarial dos cargos de Coordenador Regional e sub- Prefeito no mês de setembro de 1993, devendo ser corrigido até a data da publicação desta lei com base nos índices aplicáveis aos reajustes, antecipações e recomposições salariais concedidos ao funcionalismo no período.
 
-**Artigo 41** ­ Fica o Poder Executivo autorizado, no prazo de 360 (Trezentos e sessenta) dias contados na publicação desta lei, a conduzir o processo de transição para a nova estrutura, dispondo dos Cargos e Comissão e Funções Gratificada , dentro do limite quantitativo legalmente existente podendo remanejar e alterar suas denominações e atribuições por Decreto, sem aumento de despesa. (REGULAMENTADA PELO DEC. 11.411)
+**Artigo 41** - Fica o Poder Executivo autorizado, no prazo de 360 (Trezentos e sessenta) dias contados na publicação desta lei, a conduzir o processo de transição para a nova estrutura, dispondo dos Cargos e Comissão e Funções Gratificada , dentro do limite quantitativo legalmente existente podendo remanejar e alterar suas denominações e atribuições por Decreto, sem aumento de despesa. (REGULAMENTADA PELO DEC. 11.411)
 
-**Artigo 42** ­ Fica vedada a acumulação remunerada de Cargos em Comissão e/ ou Funções Gratificadas
+**Artigo 42** - Fica vedada a acumulação remunerada de Cargos em Comissão e/ ou Funções Gratificadas
 
-**Artigo 43** ­ Fica o Poder Executivo autorizado a criar a Secretaria de Agricultura.
+**Artigo 43** - Fica o Poder Executivo autorizado a criar a Secretaria de Agricultura.
 
-**Artigo 44** ­ Fica o Poder Executivo autorizado a criar duas Diretorias, uma para Prótese odontologia e outra para Loteamento irregulares ou clandestinos.
+**Artigo 44** - Fica o Poder Executivo autorizado a criar duas Diretorias, uma para Prótese odontologia e outra para Loteamento irregulares ou clandestinos.
 
-**Artigo 45** ­ A regulamentação dos Órgãos Colegiados de Aconselhamento de que trata o inciso I do artigo 6° será estabelecida por Decreto num prazo de 90(noventa) dias da publicação desta lei.
+**Artigo 45** - A regulamentação dos Órgãos Colegiados de Aconselhamento de que trata o inciso I do artigo 6° será estabelecida por Decreto num prazo de 90(noventa) dias da publicação desta lei.
 
-**Artigo 46** ­ O gerenciamento operacional, nos termos a serem regulamentados das unidades descentralizadas de saúde será exercido pela Secretaria Municipal de saúde por um período de 01(um) ano, durante o qual será transferido progressivamente ás Secretarias Municipais de Ação Regional
+**Artigo 46** - O gerenciamento operacional, nos termos a serem regulamentados das unidades descentralizadas de saúde será exercido pela Secretaria Municipal de saúde por um período de 01(um) ano, durante o qual será transferido progressivamente ás Secretarias Municipais de Ação Regional
 
-$ 1º ­ Durante o período de transição estabelecido no “caput” deste Artigo serão implantados os mecanismos institucionais necessário á manutenção do Sistema Único de Saúde nos ermos da legislação em vigor e do modelo de descentralização adotado pela Prefeitura Municipal de Campinas.
+$ 1º - Durante o período de transição estabelecido no “caput” deste Artigo serão implantados os mecanismos institucionais necessário á manutenção do Sistema Único de Saúde nos ermos da legislação em vigor e do modelo de descentralização adotado pela Prefeitura Municipal de Campinas.
 
-$ 2º ­ Fica assegurada, também durante o período de transição a que se refere o Parágrafo 1º, a aplicação percentual de 17% do Orçamento na área de Saúde , conforme determina o Parágrafo 2º do Artigo 209 da Lei Orgânica do município.
+$ 2º - Fica assegurada, também durante o período de transição a que se refere o Parágrafo 1º, a aplicação percentual de 17% do Orçamento na área de Saúde , conforme determina o Parágrafo 2º do Artigo 209 da Lei Orgânica do município.
 
-**Artigo 47** ­ A partir da publicação desta lei o fundo de Apoio á População de Sub­ Habitação Urbana – FUNDAP cujas atribuições não devem ultrapassa as que foram próprias de órgãos semelhantes federais ou estaduais , fica sob a responsabilidade da Secretaria Municipal de Habitação
+**Artigo 47** - A partir da publicação desta lei o fundo de Apoio á População de Sub-Habitação Urbana – FUNDAP cujas atribuições não devem ultrapassa as que foram próprias de órgãos semelhantes federais ou estaduais , fica sob a responsabilidade da Secretaria Municipal de Habitação
 
-**Artigo 48** ­ As despesas com a execução desta lei correrão por conta de dotação próprias consignadas no orçamento suplementadas se necessário.
+**Artigo 48** - As despesas com a execução desta lei correrão por conta de dotação próprias consignadas no orçamento suplementadas se necessário.
 
-Parágrafo Único – O disposto nesta lei aplica­se, nas mesmas bases e condições, aos inativos e pensionistas, bem com aos servidores das Autarquias e Fundações Publicas Municipais
+Parágrafo Único – O disposto nesta lei aplica-se, nas mesmas bases e condições, aos inativos e pensionistas, bem com aos servidores das Autarquias e Fundações Publicas Municipais
 
-**Artigo 49** ­ Fica o Poder Executivo autorizado a transposição orçamentária ara compatibilizar a execução do orçamento com a estrutura administrativa prevista nesta lei, criando, se necessário, rubricas especificas.
+**Artigo 49** - Fica o Poder Executivo autorizado a transposição orçamentária ara compatibilizar a execução do orçamento com a estrutura administrativa prevista nesta lei, criando, se necessário, rubricas especificas.
 
-**Artigo 50** ­ Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrario, especialmente o artigo 1º da Lei nº 4.985, de 08 de maio de 1980, os artigos 14, 15 e 16 da lei nº 6.767 de 20 de novembro de 1991 e a alínea “a” do parágrafo 1º do artigo 36 da lei nº 7.510 de 28 de maio de 1993
+**Artigo 50** - Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrario, especialmente o artigo 1º da Lei nº 4.985, de 08 de maio de 1980, os artigos 14, 15 e 16 da lei nº 6.767 de 20 de novembro de 1991 e a alínea “a” do parágrafo 1º do artigo 36 da lei nº 7.510 de 28 de maio de 1993
 
 PAÇO MUNICIPAL, 15 de dezembro de 1993
 

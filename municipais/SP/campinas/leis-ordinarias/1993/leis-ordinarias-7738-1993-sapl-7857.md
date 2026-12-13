@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7857"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7857/7857_texto_integral.pdf"
 sha256_fonte: "63110499caa21e3020d1c01e7d01c4378c7a11ba6e54c93db1936de007737772"
-sha256_texto: "406bd8acf13503e2d790ce5eecebc10d96dd4573ff4b76e0ceeff2c8cc649ebb"
+sha256_texto: "4e311023f9c68acfed54b819e999361ad7d6a7d9823c38b7481de4a1a631925c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ CRIA O FUNDO DE APOIO AO TURISMO E DÁ OUTRAS PROVIDÊNCIAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ fica criado a secretaria Municipal de Cultura, Esportes e turismo, o fundo de apoio ao turismo.
+**Artigo 1°** - fica criado a secretaria Municipal de Cultura, Esportes e turismo, o fundo de apoio ao turismo.
 
-**Artigo 2°** ­ O fundo será constituído dos seguintes recursos:
+**Artigo 2°** - O fundo será constituído dos seguintes recursos:
 
 I – produto de arrecadação de preços públicos, cobrados pelo uso de próprio municipais, ou de outros que não sejam de propriedade do município, mas utilizados e administrados pelo Departamento de Turismo da Secretaria Municipal de Cultura, Esportes e Turismo.
 
@@ -37,7 +37,7 @@ IV – saldos dos exercícios anteriores.
 
 V – qualquer outro que lhe possam ser legalmente incorporados.
 
-**Artigo 3°** ­ O material permanente adquirido com os recursos do fundo será incorporado ao patrimônio do Município, sob a administração do departamento de Turismo da Secretaria Municipal de Cultura, Esporte e Turismo. Artigo 4° ­ Os recursos serão destinados a:
+**Artigo 3°** - O material permanente adquirido com os recursos do fundo será incorporado ao patrimônio do Município, sob a administração do departamento de Turismo da Secretaria Municipal de Cultura, Esporte e Turismo. Artigo 4° - Os recursos serão destinados a:
 
 I – desenvolver, incentivar e contribuir para a manutenção das atividades e eventos turísticos no município ;
 
@@ -59,9 +59,9 @@ VIII – construir ou reformar imóveis para a concretização de seus objetivos
 
 IX – vender ou ceder materiais ou equipamentos, moveis ou imóveis, nos termos da lei.
 
-**Artigo 5°** ­ O fundo será administrado por um conselho diretor , interligado por 07 (sete) membros, designados pelo Prefeito Municipal .
+**Artigo 5°** - O fundo será administrado por um conselho diretor , interligado por 07 (sete) membros, designados pelo Prefeito Municipal .
 
-**Artigo 6°** ­ integração o conselho Diretor.
+**Artigo 6°** - integração o conselho Diretor.
 
 I – o Secretario Municipal de Cultura, Esporte e Turismo, como Presidente Executivo;
 
@@ -75,11 +75,11 @@ V – dois servidores municipais , indicados em lista de 04 (quatro) pelo Secret
 
 VI – um vereador, representado o Poder legislativo, indicado pelo Presidente da Câmara Municipal
 
-# 1° ­ Os Conselheiros mencionados no inciso IV e VI deste artigo exercerão suas funções pelo prazo de 2 (dois) anos podendo ser reduzido.
+# 1° - Os Conselheiros mencionados no inciso IV e VI deste artigo exercerão suas funções pelo prazo de 2 (dois) anos podendo ser reduzido.
 
-# 2° ­ Os conselheiros mencionados no presente artigo exercerão suas funções de forma absolutamente gratuita , sem nada auferir ou perceber dos cofres públicos pelas mesmas, direta ou indiretamente.
+# 2° - Os conselheiros mencionados no presente artigo exercerão suas funções de forma absolutamente gratuita , sem nada auferir ou perceber dos cofres públicos pelas mesmas, direta ou indiretamente.
 
-**Artigo 7°** ­ Compete ao conselho diretor
+**Artigo 7°** - Compete ao conselho diretor
 
 I – administrar e promover o desenvolvimento e o cumprimento das finalidades e objetivos do fundo.
 
@@ -99,23 +99,23 @@ VIII – opinar quanto ao mérito, nas aceitações de doação de bens moveis e
 
 IX – elaborar o seu regimento interno.
 
-**Parágrafo único** – Fica o Presidente do Conselho diretor autorizado a despender, mensalmente, sem autorização do Conselho ,até a importância equivalente a 2.208,00 (duas mil, duzentas e oito) Unidades Fiscais do Município de Campinas ( UFMC’s). Artigo 8° ­ Fica criada a Secretaria Executiva do Fundo de Apoio ao Turismo.
+**Parágrafo único** – Fica o Presidente do Conselho diretor autorizado a despender, mensalmente, sem autorização do Conselho ,até a importância equivalente a 2.208,00 (duas mil, duzentas e oito) Unidades Fiscais do Município de Campinas ( UFMC’s). Artigo 8° - Fica criada a Secretaria Executiva do Fundo de Apoio ao Turismo.
 
 Parágrafo Único – Entre os funcionários do Departamento de Turismo, o Diretor designara o Secretario e os que prestarão serviço junto á ?Secretaria , que de forma alguma serão remunerados pelos mesmos.
 
-**Artigo 9°** ­ Compete á Secretaria Executiva do fundo.
+**Artigo 9°** - Compete á Secretaria Executiva do fundo.
 
 I – executar os serviços administrativos do fundo.
 
-II ­ executar os serviços e movimentação e controle dos recursos referidos no artigo 2°
+II - executar os serviços e movimentação e controle dos recursos referidos no artigo 2°
 
 III – organizar e encaminhar, observadas as normas legais,a prestação de contas do fundo á Secretaria Municipal de Finanças.
 
-**Artigo 10°** ­ Na forma do disposto nos artigos 42 e 43 da Lei Federal n° 4320, de 17 de março de 1964, poder Executivo fica autorizado a abrir um credito adicional especial, no valor de CR$ 10.000,00 (dez mil cruzeiros reais) destinado a atender as despesas com a execução da presente lei.
+**Artigo 10°** - Na forma do disposto nos artigos 42 e 43 da Lei Federal n° 4320, de 17 de março de 1964, poder Executivo fica autorizado a abrir um credito adicional especial, no valor de CR$ 10.000,00 (dez mil cruzeiros reais) destinado a atender as despesas com a execução da presente lei.
 
-Parágrafo Único ­ O credito a que se refere o presente artigo será coberto com os recursos provenientes da anulação parcial da dotação codificada sob o n° 1001.11.65.363.2160.4120.00.00, própria do orçamento vigente da secretaria de cultura, Esporte e Turismo, suplementada se necessário.
+Parágrafo Único - O credito a que se refere o presente artigo será coberto com os recursos provenientes da anulação parcial da dotação codificada sob o n° 1001.11.65.363.2160.4120.00.00, própria do orçamento vigente da secretaria de cultura, Esporte e Turismo, suplementada se necessário.
 
-**Artigo 11°** ­ Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrario.
+**Artigo 11°** - Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrario.
 
 PAÇO MUNICIPAL
 

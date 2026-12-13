@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13750"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13750/13750_texto_integral.pdf"
 sha256_fonte: "37be1239756b954bfb4826ea18c96d5bae84de92eff62103b8a261afad54be3b"
-sha256_texto: "40288aa15ad614afb76ba2221101eeb8b7b0c8332239876de827ae9f6656d355"
+sha256_texto: "de63a02535bf1a7507b67cf6e194af7e68507ae45e7ae6f70309545424343b57"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA A CONCESSÃO DE UM AUXÍLIO ANUAL NO VALOR DE CR$ 200.000,00 (DUZENTOS 
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica o Executivo autorizado a conceder um auxilio anual, no exercício de 1.973, no valor de cr$ 200.000,00 (duzentos mil cruzeiros), à Sociedade campineira de Educação e Instrução, mantenedora da Pontifica universidade Católica de Campinas, e destinado às obras da construção do “CAMPUS”, daquela Pontifica Universidade.
+Artigo 1º- Fica o Executivo autorizado a conceder um auxilio anual, no exercício de 1.973, no valor de cr$ 200.000,00 (duzentos mil cruzeiros), à Sociedade campineira de Educação e Instrução, mantenedora da Pontifica universidade Católica de Campinas, e destinado às obras da construção do “CAMPUS”, daquela Pontifica Universidade.
 
-Artigo 2º­As despesas decorrentes da execução desta lei, correrão por conta de dotação própria, a ser consignada no orçamento futuro.
+Artigo 2º-As despesas decorrentes da execução desta lei, correrão por conta de dotação própria, a ser consignada no orçamento futuro.
 
-Artigo 3º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 19 de dezembro de 1972
 

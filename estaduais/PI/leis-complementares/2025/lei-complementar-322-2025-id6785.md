@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 322, DE 16 DE SETEMBRO DE 2025
 
-Altera a Lei Complementar nº 37, de 09 de março de 2004 ​.
+Altera a Lei Complementar nº 37, de 09 de março de 2004 .
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

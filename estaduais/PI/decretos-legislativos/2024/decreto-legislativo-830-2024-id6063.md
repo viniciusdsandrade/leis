@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 10 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 830 DE 02 DE ABRIL DE 2024 Dispõe sobre a Concessão da Medalha José de Moraes Correia ao empresário Manuel Arrey Oliver​.
+DECRETO LEGISLATIVO Nº 830 DE 02 DE ABRIL DE 2024 Dispõe sobre a Concessão da Medalha José de Moraes Correia ao empresário Manuel Arrey Oliver.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, em conformidade com o disposto no art. 27, inciso V, “g”, do seu Regimento Interno aprovou e eu, em observância ao previsto no art. 19, inciso VI, “j”, do mesmo Regimento, promulgo o seguinte:
 

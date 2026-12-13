@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Cnrtificc , pnré.! 0$ d:::vidos tin:; , q Ut) .~sta L.J~O' ruy"c:aua n DOE. "esla Oa(a :....-.\_·J:?7-\~1~" " .1
 
-G~rênci;::- Exeo;;utiv :J de Hr;glstro o0/\tos ~~­ L ''''!,:>l :'l;;;;'O d ::J Cnsa Civi l do Govcrr'ac!::.r ESTAOO D A PARAíBA
+G~rênci;::- Exeo;;utiv :J de Hr;glstro o0/\tos ~~- L ''''!,:>l :'l;;;;'O d ::J Cnsa Civi l do Govcrr'ac!::.r ESTAOO D A PARAíBA
 
 L EI N"s . 694 , \) E J.'/ DE NO VI': MIlIW DE 2008
 

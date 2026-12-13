@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1776"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/523/text"
 sha256_fonte: "0a379ecaadb42aff5eb277ed3df9daa795bf7a4cbc0710e42712058282e47d7a"
-sha256_texto: "10d5014e59f10ebe2d49fa78609062d9640153de753febd493288ce4011d4784"
+sha256_texto: "d08e47b48f9ed58c3bb7a4c2b85a54ff702d352187b85445f7f95fc659605f60"
 capturado_em_fonte: "2026-10-27T17:24:32.691319-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,5 +42,5 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 02 de junho de 1971.  Ass.Homero José Mattos de Souza.
+Prefeitura Municipal de Bicas, 02 de junho de 1971. Ass.Homero José Mattos de Souza.
 

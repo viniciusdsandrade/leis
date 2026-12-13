@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANGEL
 fonte: "https://sapl.campinas.sp.leg.br/norma/4574"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4574/4574_texto_integral.pdf"
 sha256_fonte: "c023e25b06d382dfb98018b1ee482cca6f3a8fa4b9c12d5630e7df71a0e9717a"
-sha256_texto: "83fedac65aeeb014c0ac20e5ac00be532d90a717674269c53742772fef16d9f6"
+sha256_texto: "431470ef7d0a6908d2b54dcb7e49f4b93dff5304251f9d43ba44e9673558da2d"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.987 DE 31 DE MAIO DE 2004 DENOMINA PRAÇA DA ÁRVORE UMA PRAÇA PÚB
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça da Árvore, a praça localizada no cruzamento da Av. Mário Trevenzolli com Av. Fernando Paolieri, no Jardim Planalto de Viracopos.
+**Art. 1º** - Fica denominada Praça da Árvore, a praça localizada no cruzamento da Av. Mário Trevenzolli com Av. Fernando Paolieri, no Jardim Planalto de Viracopos.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 31 de maio de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/2141 Autoria: Vereador Ângelo Barreto
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 31 de maio de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/2141 Autoria: Vereador Ângelo Barreto

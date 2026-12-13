@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7720"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7720/7720_texto_integral.pdf"
 sha256_fonte: "cdb40285754684d710e32d08a51ae39a0d555b234e1af31db741e288d1f549f4"
-sha256_texto: "a841c9bc462cdc4c4e7d2b6ce8640acb62fd1be18d341123bb86b4789393807b"
+sha256_texto: "b119bbda371d09b99c88e63c891688a4814907abc26c55792c966388650559b9"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DENOMINA RUA ALCIDES DE FREITAS LEITÃO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Alcides de Freitas Leitão a Rua 4 do Parque Valença, continuação ­ 1º parte, com início na divisa do loteamento com Gleba de Nero de Abreu ou Sucessores e término na Rua 1.
+**Artigo 1º** - Fica denominada Rua Alcides de Freitas Leitão a Rua 4 do Parque Valença, continuação - 1º parte, com início na divisa do loteamento com Gleba de Nero de Abreu ou Sucessores e término na Rua 1.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR OLIVE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6449"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6449/6449_texto_integral.pdf"
 sha256_fonte: "f2ee0f8a6c883af2251d3310d176718bddd61a050bfa3d62d5da3084f5774345"
-sha256_texto: "2cfa73a026f99332d3c43d8eae3f2de85fcfb922c2bfda7864f403cbcb5744ca"
+sha256_texto: "32c638c792ff2d282e3508e440c6e545286fcde74a07b190e8163519b55ba5ff"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA AVENIDA DR. MÚCIO DRUMOND MURGEL UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Avenida Múcio Drumond Murgel as Avenidas 4, 3 e 3 A do loteamento Village Campinas, no distrito de Barão Geraldo, com início na confluência da Avenida 1 e Rua 3, com parte terminando na Praça 7 e parte terminando na divisa do loteamento.
+**Artigo 1º** - Fica denominada Avenida Múcio Drumond Murgel as Avenidas 4, 3 e 3 A do loteamento Village Campinas, no distrito de Barão Geraldo, com início na confluência da Avenida 1 e Rua 3, com parte terminando na Praça 7 e parte terminando na divisa do loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 16 de outubro de 1995
 

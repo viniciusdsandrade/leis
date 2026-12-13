@@ -19,17 +19,17 @@ Ementa: CRIA empregos e dá outras providências.
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de de­zembro de 1980 ­ Regimento Interno ­, faz saber aos que a presente virem que promulga a seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** ­ Ficam criados no Quadro de Pessoal Permanente da Assembléia Legislativa, os empregos constantes no
+**Art. 1º** - Ficam criados no Quadro de Pessoal Permanente da Assembléia Legislativa, os empregos constantes no
 
 Anexo I.
 
 **Parágrafo único** – Os empregos a que se refere o “caput” deste artigo, terão o salário fixado no Anexo II.
 
-**Art. 2º** ­ Revogadas as disposições em contrário, esta Resolução Legislativa entrará em vigor na data de sua publicação.
+**Art. 2º** - Revogadas as disposições em contrário, esta Resolução Legislativa entrará em vigor na data de sua publicação.
 
 ## ANEXO I
 

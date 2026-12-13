@@ -1263,7 +1263,7 @@ n) o acompanhamento e a avaliação do próprio Plano Estadual de Educação, at
 
 -1
 
-tributária que seja resultante de impostos) e no Esta oi(I AI l ~· do~ ~o JRM eldq lp~­ Ouro, parcela da dívida ativa tributária que seja res l~nt e~m t~)~ 5. Integrar programa nacional de apoio financeiro e té n c -a in st 1·v1: ~ate·~l oferta, preferencialmente no~ Municí~ios mais pob s d . d c ç o e J v n e A u t arp r a população de 15 anos e ma1s, que nao teve acesso o E SI F n a n I. e I n o um programa es.tadual. 6. Promover a eqüidade entre os alunos dos sistema$ de en$inp e dasl escdla$ oerterlcentes la um mesmo sistema de ensino.
+tributária que seja resultante de impostos) e no Esta oi(I AI l ~· do~ ~o JRM eldq lp~- Ouro, parcela da dívida ativa tributária que seja res l~nt e~m t~)~ 5. Integrar programa nacional de apoio financeiro e té n c -a in st 1·v1: ~ate·~l oferta, preferencialmente no~ Municí~ios mais pob s d . d c ç o e J v n e A u t arp r a população de 15 anos e ma1s, que nao teve acesso o E SI F n a n I. e I n o um programa es.tadual. 6. Promover a eqüidade entre os alunos dos sistema$ de en$inp e dasl escdla$ oerterlcentes la um mesmo sistema de ensino.
 
 :~t::~:::i~v~~:n~=~~g~~:r e:c~~:n;:~~s~::~~~:je~ta~ptd~ft~1é~~o~!~j~~d~dft+~~ medi~t~ repa~se~ de recursos, diretamente aos e~b I i nt sl p ' bl c s ~ e. si o {P4Ut r de cnténos objetivos, para uso em pequenas deSJ>CIS e ter'Ç o e pn n ~e l st proposta pedagógica.
 

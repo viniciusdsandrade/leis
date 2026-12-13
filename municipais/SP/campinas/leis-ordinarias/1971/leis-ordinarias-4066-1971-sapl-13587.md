@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27392 , PLO 11
 fonte: "https://sapl.campinas.sp.leg.br/norma/13587"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13587/13587_texto_integral.pdf"
 sha256_fonte: "05766c2475a22dca05a1b29f9454f32fefb06cbbd9cc2a091c3c61bbb6d7a548"
-sha256_texto: "36c38a75b1ba9cbb5e4163f88f4aac08811d3f644c5cbf92a723d0edb92e766d"
+sha256_texto: "7e8cda4880b442cc430c8bbb0f4fea8ef3178f1746566359227b9811552cb7fa"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE MUNICIPAL PÚBLICA MUNICIPAL A IRMANDADE DE MISERIC
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Irmandade de Misericórdia de Campinas (santa Casa) com sede nesta cidade.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Irmandade de Misericórdia de Campinas (santa Casa) com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 13 de dezembro de 1.971
 

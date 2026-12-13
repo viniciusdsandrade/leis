@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 40/63 PROCESSO 1684
 fonte: "https://sapl.campinas.sp.leg.br/norma/12536"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12536/12536_texto_integral.pdf"
 sha256_fonte: "f160817adb33ab1d23567056ad15e4be5d047c303fa42959bfc71f086ccd6553"
-sha256_texto: "5fce8d7926843e4ced8c1ddfa173487cf22289a53455a79c7bb07f7d24cb50ee"
+sha256_texto: "96080b259dd763e283583eee74712a0ac19b2161df49f715527f8c36ae84c128"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE TIRO DE GUERRA 176 A UMA PRAÇA DA CIDADE
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Tiro de Guerra 176 a Praça 3 do Jardim Chapadão, situada na confluência da Rua Bento da Silva Leite e Avenidas Pio XII, Luiz Smânio e Andrade Neves.
+**Artigo 1º** - Fica denominada Tiro de Guerra 176 a Praça 3 do Jardim Chapadão, situada na confluência da Rua Bento da Silva Leite e Avenidas Pio XII, Luiz Smânio e Andrade Neves.
 
-**Artigo 2º** ­ Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 20 de maio de 1963.
 

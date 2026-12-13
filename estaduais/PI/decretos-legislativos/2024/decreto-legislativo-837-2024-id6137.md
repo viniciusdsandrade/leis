@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 02 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 837 DE 23 DE ABRIL DE 2024 Dispõe sobre a atribuição de Título de Cidadania Piauiense ao Sr. Jorge Rodrigo Araújo Messias​.
+DECRETO LEGISLATIVO Nº 837 DE 23 DE ABRIL DE 2024 Dispõe sobre a atribuição de Título de Cidadania Piauiense ao Sr. Jorge Rodrigo Araújo Messias.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 
@@ -25,7 +25,7 @@ art. 27, inciso V, “g”, do Regimento Interno da Assembleia Legislativa do es
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Fica concedido o Título de Cidadão Piauiense ao Sr. Jorge Rodrigo Araújo Messias, natura de Pernambuco​.
+**Art. 1º** Fica concedido o Título de Cidadão Piauiense ao Sr. Jorge Rodrigo Araújo Messias, natura de Pernambuco.
 
 **Art. 2º** A entrega da honraria será feita em Sessão da Assembleia Legislativa do estado do Piauí.
 

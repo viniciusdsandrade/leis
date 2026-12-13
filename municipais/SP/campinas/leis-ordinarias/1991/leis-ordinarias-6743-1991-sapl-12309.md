@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12309"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12309/12309_texto_integral.pdf"
 sha256_fonte: "1e38fc6dab1560985bc95f1b03dc1ae2100ed9ca7fe767dcfa00c9998e6cd0df"
-sha256_texto: "85d28eabbc859c6facdbb181670a57399dc7f38975fea4a14780eaec54b9a65d"
+sha256_texto: "7cb6d98510157dbc2e0a6b20a819231d48f9305279818a31e5b1f7d70ef4f0b4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DEFINE ÁREAS ESPECIAIS DE PROTEÇÃO PERMANENTE NO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam as áreas de preservação permanente abaixo descritas, de propriedade da Municipalidade, definidas como de proteção especial:
+**Artigo 1º** - Ficam as áreas de preservação permanente abaixo descritas, de propriedade da Municipalidade, definidas como de proteção especial:
 
 I – Praça 2, localizada no quarteirão 8.812 do cadastro municipal, do loteamento Parque Xangrilá, com 81.805,79m de área e as seguintes medidas: 395,50m + 69,60m + 69,30m onde confronta com a Rua 1 do loteamento Parque Xangrilá; 24,66m em curva entre os alinhamentos das Ruas 1 e 2 do loteamento Parque Xangrilá; 163,00m + 125,00m + 132,00m onde confronta com a Rua 2 do loteamento Parque Xangrilá, 14,13m em curva entre os alinhamentos das Ruas 2 e 7 do mesmo loteamento; 144,00m + 104,70m + 7,50m onde confronta com a Rua 7 do mesmo loteamento; 14,13m em curva entre os alinhamentos das Ruas 7 e 6 do mesmo alinhamento; 114,00m onde confronta com a Rua 6 do mesmo loteamento;15,70m em curva entre os alinhamentos das Ruas 6 e 1 do mesmo loteamento.
 
@@ -47,11 +47,11 @@ VIII – Praça 1, localizada no quarteirão 10.198 do cadastro municipal, do lo
 
 **Parágrafo único** – As restrições ao uso e ocupação das áreas descritas neste artigo, bem como as penalidades aos seus infratores, serão estabelecidas em lei.
 
-**Artigo 2º** ­ As áreas de proteção permanente visam proteger a flora, a fauna e a paisagem natural do Município.
+**Artigo 2º** - As áreas de proteção permanente visam proteger a flora, a fauna e a paisagem natural do Município.
 
-**Artigo 3º** ­ As despesas com a execução desta lei correrão por conta de dotação própria consignada no orçamento, suplementada, se necessário.
+**Artigo 3º** - As despesas com a execução desta lei correrão por conta de dotação própria consignada no orçamento, suplementada, se necessário.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1.991.
 

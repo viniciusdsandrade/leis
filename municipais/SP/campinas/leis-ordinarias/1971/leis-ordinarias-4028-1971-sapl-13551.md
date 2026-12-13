@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27259 , PLO 82
 fonte: "https://sapl.campinas.sp.leg.br/norma/13551"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13551/13551_texto_integral.pdf"
 sha256_fonte: "a50ed44ff502ec326f1d72910af0dac285807639328b86ac1ab69f3f5cab1dd4"
-sha256_texto: "293dec44a5fe2262bfde4436053c06b623493a2993f6496a7de9b6f34bd0e678"
+sha256_texto: "029719438e90d3a66fb2f4ca2b7b5014a364c3dc6c46e9c7bd811cdef48fa7b1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ISENTA O ASILO DE INVÁLIDOS DE CAMPINAS DO PAGAMENTO DA TAXA DE LICENÇA PARA E
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, DE ACORDO OM O DECRETO – LEI ESTADUAL COMPLEMENTAR Nº 9, DE 31 DE DEZEMBRO DE 1969, ARTIGO 30, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica o Asilo de Inválidos de Campinas isento do pagamento da taxa de licença para execução de obras particulares, e da taxa de exame de projetos para execução de obras particulares, relativas aos projetos à construção das instalações da referida entidade.
+**Artigo 1º** - Fica o Asilo de Inválidos de Campinas isento do pagamento da taxa de licença para execução de obras particulares, e da taxa de exame de projetos para execução de obras particulares, relativas aos projetos à construção das instalações da referida entidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 28 de setembro de 1.971.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 42/63 PROCESSO 1690
 fonte: "https://sapl.campinas.sp.leg.br/norma/12527"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12527/12527_texto_integral.pdf"
 sha256_fonte: "718b45890cd6530b216423e50c5416403a372edf641eef8f1b6762291552e687"
-sha256_texto: "eaf73c119ac57de0087e4969f805d1f8c6f265d5f725c3e1ce64b56c2c57c2bd"
+sha256_texto: "9215b5a1866b2e2ab4ec4f2c83f0a3bfdf5acc7795bc6d26c98d0dd3d90d8081"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DÁ O NOME DE ARTUR TEIXEIRA DE CAMARGO A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Artur Teixeira de Camargo a Rua 9 do Parque do Taquaral, que tem início na Rua Padre Manuel Bernardes e término na divisa do loteamento.
+**Artigo 1º** - Fica denominada Artur Teixeira de Camargo a Rua 9 do Parque do Taquaral, que tem início na Rua Padre Manuel Bernardes e término na divisa do loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 25 de abril de 1963.
 

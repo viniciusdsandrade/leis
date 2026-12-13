@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 139/64 PROCESSO 182
 fonte: "https://sapl.campinas.sp.leg.br/norma/13251"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13251/13251_texto_integral.pdf"
 sha256_fonte: "a057cd39cd2b57c42319f77bcf83d98739aed38d2866d9caedec9d4186a5d6a6"
-sha256_texto: "f52128c830f9eaba549ba9b4f5dcc32777ff8ba10d8a658a678f4ef86b01b0b0"
+sha256_texto: "9d0c985730c93862a6ef87e477f8ef50da5df9b74ada021cd33998bd18d14f5f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE ALICE DE OLIVEIRA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Alice de Oliveira, a Rua sem denominação da Vila Marieta e que tem início na Rua Ibis e término na Rua Iporanga.
+**Artigo 1°** - Fica denominada Alice de Oliveira, a Rua sem denominação da Vila Marieta e que tem início na Rua Ibis e término na Rua Iporanga.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 14 de julho de 1964.
 

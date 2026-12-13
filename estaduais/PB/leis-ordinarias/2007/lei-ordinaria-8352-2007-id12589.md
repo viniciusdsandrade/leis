@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.352, de 19 de outubro de 2007
 
-Certifico, para os dEWfdos fins, que ~ .o'­
+Certifico, para os dEWfdos fins, que ~ .o'-
 
 LEI foi pUbifada n DOE, nesta Dali.
 

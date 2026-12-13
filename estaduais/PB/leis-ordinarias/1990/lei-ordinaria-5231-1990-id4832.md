@@ -33,4 +33,4 @@ José c"lorais de Souto Secretário da Justiça
 
 /nvs
 
-PVIUCAOO NO D. OFICIAL DESTA DAT A r.. ..?/ / v/ 1 19~­ Gf}l~RNADOR
+PVIUCAOO NO D. OFICIAL DESTA DAT A r.. ..?/ / v/ 1 19~- Gf}l~RNADOR

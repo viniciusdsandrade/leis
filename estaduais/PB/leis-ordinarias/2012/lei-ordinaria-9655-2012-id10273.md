@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico, para os devidos fins, que .~a
 
-LEI foi publicada no DO:.:, Ne •• apa.a, ~:rl1LL?Q~\_2\_ n \ -g 0\ :!6J <'.J c~ .,,~í..!\­ Gerência Executiva de Registro de Ato" e ESTADO DA PARAíBA Legislação da Casa Civil do Go .... ernador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+LEI foi publicada no DO:.:, Ne •• apa.a, ~:rl1LL?Q~\_2\_ n \ -g 0\ :!6J <'.J c~ .,,~í..!\- Gerência Executiva de Registro de Ato" e ESTADO DA PARAíBA Legislação da Casa Civil do Go .... ernador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N' 9.655, DE 05 DE JANEIRO DE 2012 AUTORIA: DO DEPUTADO JANDUHY CARNEIRO
 

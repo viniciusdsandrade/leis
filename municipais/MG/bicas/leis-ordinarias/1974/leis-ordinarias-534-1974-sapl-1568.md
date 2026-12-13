@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1568"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/562/text"
 sha256_fonte: "aa8ea09774515125c917f7976cfbc9e09785b744b4f8027525dc2a6190b67dd3"
-sha256_texto: "bd137867a242b28b1df4a494b7b12576b5b39ef00ffc56b712d3b410fbdcd4f1"
+sha256_texto: "37504fa6d43e4f616d1bc24b643c6d587112a4bd013275f4f7e07a4a19d170b8"
 capturado_em_fonte: "2026-10-27T17:23:16.814434-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,8 +37,8 @@ Art. 2º.
 Revogadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
 
 
-Sala das Sessões da Câmara Municipal de Bicas, 10 de janeiro de 1974.    
+Sala das Sessões da Câmara Municipal de Bicas, 10 de janeiro de 1974.
   
 Manoel Pires Pereira  
-O Prefeito Municipal  .
+O Prefeito Municipal .
 

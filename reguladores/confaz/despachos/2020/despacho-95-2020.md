@@ -67,7 +67,7 @@ ELGIN - Termo de Verificação Funcional nº 0003/2020/CE.
 
 2\. Identificação do fabricante/importador do MFE-CFe
 
-2.1. Fabricante ou Importador: ­­­­ELGIN
+2.1. Fabricante ou Importador: ----ELGIN
 
 2.2. Razão social: ELGIN INDUSTRIAL DA AMAZÔNIA LTDA
 

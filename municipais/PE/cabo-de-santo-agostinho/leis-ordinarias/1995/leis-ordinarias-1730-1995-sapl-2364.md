@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2364"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2263/text"
 sha256_fonte: "c93b0c2610e35ef6d492054f2a215803c1bdcaa4483bdefea2be8d9ed654ad3f"
-sha256_texto: "5e203a03c1416b6ba1be8f9154f8a79a7579b7202feae57d5571f29d00eb2b54"
+sha256_texto: "0e7cea01b236165cbea1b3ef02f702adce139d4a2e7565b8d8d6cb26319f7267"
 capturado_em_fonte: "2026-10-27T21:56:10.255907-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, SR. J
 
 Art. 1º.
 
-Fica o Poder Executivo autorizado a doar a Igreja Evangélica Assembleia de Deus, o Lote 5A1, com área de 864,00 M2, localizado na Quadra AB, Gleba 1, do Loteamento Engenho Ilha, no distrito de Ponte dos Carvalhos, neste muni­cípio, e que se destinara a construção de um Templo Evangéli­co.
+Fica o Poder Executivo autorizado a doar a Igreja Evangélica Assembleia de Deus, o Lote 5A1, com área de 864,00 M2, localizado na Quadra AB, Gleba 1, do Loteamento Engenho Ilha, no distrito de Ponte dos Carvalhos, neste município, e que se destinara a construção de um Templo Evangélico.
 
 
 § 1º

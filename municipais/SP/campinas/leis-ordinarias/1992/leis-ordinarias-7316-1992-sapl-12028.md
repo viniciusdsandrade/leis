@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12028"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12028/12028_texto_integral.pdf"
 sha256_fonte: "a81e67625884914c5b2c9a92142b93d0c231c01b7bb5730f67d130ff25ca3be4"
-sha256_texto: "2f40920c6b5d2929afd5d77276cada598ae80f694e77ad10f9066df33ce1901b"
+sha256_texto: "e82736c6994d459db0591d81cdf4a734d2a2015115c8764b8b5c3ed115957c1b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA GUILHERME FRAGOSO FERRÃO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Guilherme Fragoso Ferrão a Rua 22 do Jardim Florence, com início na Rua Heloísa Prato Galbiatti e término na Rua Dr. Luiz Henrique Giovanetti.
+**Artigo 1º** - Fica denominada Rua Guilherme Fragoso Ferrão a Rua 22 do Jardim Florence, com início na Rua Heloísa Prato Galbiatti e término na Rua Dr. Luiz Henrique Giovanetti.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 24 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

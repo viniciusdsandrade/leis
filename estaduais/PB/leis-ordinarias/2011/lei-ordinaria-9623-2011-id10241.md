@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico, para os devidos fins, que esta
 
-LEI foi p"blicada no DOE, Nesta Dal~' '::t\_.L!hÇJ.L{ /. -. ... ri /' /' ...>(., v \ l - , \ CA'-' c:.~ Gerência Executiva de RegIstro de A~,>-e­ legislação da Casa Civil do Go .... ernador
+LEI foi p"blicada no DOE, Nesta Dal~' '::t\_.L!hÇJ.L{ /. -. ... ri /' /' ...>(., v \ l - , \ CA'-' c:.~ Gerência Executiva de RegIstro de A~,>-e- legislação da Casa Civil do Go .... ernador
 
 ESTADO DA PARAiBA
 

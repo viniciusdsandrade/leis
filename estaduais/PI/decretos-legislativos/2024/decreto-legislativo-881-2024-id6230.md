@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 20 de junho de
 
-DECRETO LEGISLATIVO Nº 881 DE 18 DE JUNHO DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Cel. José Arimatéia Rêgo de Araújo​.
+DECRETO LEGISLATIVO Nº 881 DE 18 DE JUNHO DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Cel. José Arimatéia Rêgo de Araújo.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do estado do Piauí, nos termos da Resolução nº175/1991, aprovou e eu, promulgo o seguinte:
 

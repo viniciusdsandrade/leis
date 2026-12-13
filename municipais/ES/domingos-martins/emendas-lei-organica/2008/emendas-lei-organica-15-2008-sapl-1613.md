@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Autoria: Poder Executiv
 fonte: "https://sapl.domingosmartins.es.leg.br/norma/1613"
 fonte_texto: "https://sapl.domingosmartins.es.leg.br/media/sapl/public/normajuridica/2008/1613/1613_texto_integral.pdf"
 sha256_fonte: "09bfeb96030b5d11ddc364c80d4c35f3c655d698e29e3df4f048b16eea4b9b74"
-sha256_texto: "c7cb94bf08e0cf7aa9b00cdb8d1beeb91d3c0349563009b5eedb861c9be75645"
+sha256_texto: "a227ed0daf6d8ae0052d278cd3ea7d0d47b88811727832acf79219e79d933825"
 baixado_em: "2026-10-16"
 ---
 
 # Emenda a Lei Orgânica Municipal nº 15, de 15 de agosto de 2008
 
-Câmara Municipal de Domingos Martins Estado do Espírito Santo Avenida Kurt Lewin n° 60 – Domingos Martins – ES – CEP: 29260­000 Caixa Postal 47 – Telefax: (27)3268­1123 Telefone: (27) 3268­1158/3268­2396 Site: www.camaradomingosmartins.es.gov.br e­mail: cmdmartins@camaradomingosmartins.es.gov.br
+Câmara Municipal de Domingos Martins Estado do Espírito Santo Avenida Kurt Lewin n° 60 – Domingos Martins – ES – CEP: 29260-000 Caixa Postal 47 – Telefax: (27)3268-1123 Telefone: (27) 3268-1158/3268-2396 Site: www.camaradomingosmartins.es.gov.br email: cmdmartins@camaradomingosmartins.es.gov.br
 
 EMENDA Nº 15, DE 15 DE AGOSTO DE 2008, À LEI ORGÂNICA MUNICIPAL
 
@@ -33,7 +33,7 @@ I – a fonte de água mineral na Praça Domingos José Martins;”
 
 Câmara Municipal de Domingos Martins, 15 de agosto de 2008.
 
-PEDRINHO RAUL HOPPE RICARDO SALEME Vice­Presidente Presidente
+PEDRINHO RAUL HOPPE RICARDO SALEME Vice-Presidente Presidente
 
 MANOEL DE OLIVEIRA BARCELOS JÚNIOR 1º Secretário
 

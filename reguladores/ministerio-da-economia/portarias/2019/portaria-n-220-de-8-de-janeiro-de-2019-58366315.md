@@ -27,7 +27,7 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, admitidos por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos e requisitados, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os que estão licenciados por doença, acidente de trabalho ou quaisquer outros motivos de licenças e afastamentos.
 
-**Parágrafo único.** Ficam contabilizados também, os empregados disponibilizados para a subsidiária Eletrobras Participações S.A. - Eletropa​r.
+**Parágrafo único.** Ficam contabilizados também, os empregados disponibilizados para a subsidiária Eletrobras Participações S.A. - Eletropar.
 
 **Art. 3º** As vagas destinadas aos empregados readmitidos sob a condição de anistiados, cujos quantitativos estão especificados nesta Portaria, deverão ser extintas ao término dos contratos de trabalho de seus atuais ocupantes.
 

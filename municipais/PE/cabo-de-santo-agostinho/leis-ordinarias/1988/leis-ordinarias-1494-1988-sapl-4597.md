@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4597"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4639/text"
 sha256_fonte: "cb78e74001aeb41a02efb1d0ea7e26ed60d28e70256e08657fd089ecd343ba94"
-sha256_texto: "c2e33a0f7972cda9106a286bf3f918833b726c3c5446253facecd0197c5c6e9a"
+sha256_texto: "60831d03e387fcfa042e4819bd34cad2ebff4dcbf7f604082facfbd0d6cbacc7"
 capturado_em_fonte: "2026-10-27T22:00:29.404170-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 DENOMINA DE RUA LUIZ GOMES DA SILVA, A ATUAL 1ª TRAVESSA DO BOM CONSELHO, EM PONTE DOS CARVALHOS, NESTE MUNICÍPIO.
 
 
-O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PER­NAMBUCO, SR. ELIAS GOMES DA SILVA, no uso de suas atribui­ções legais; Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PERNAMBUCO, SR. ELIAS GOMES DA SILVA, no uso de suas atribuições legais; Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.

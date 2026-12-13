@@ -19,7 +19,7 @@ Portaria GABDPGF DPGU Nº 1.721, DE 28 DE novembro DE 2024
 
 O DEFENSOR PÚBLICO-GERAL FEDERAL em exercício, usando das atribuições previstas nos artigos 7º e 8º, incisos I, III e XIII da Lei Complementar nº 80, de 12 de janeiro de 1994;
 
-Considerando o disposto no art. 4º, caput, §1⁠º e §2⁠º da LOA-2024 (Lei n.º 14.822, de 22 de janeiro de 2024);
+Considerando o disposto no art. 4º, caput, §1º e §2º da LOA-2024 (Lei n.º 14.822, de 22 de janeiro de 2024);
 
 Considerando os Despachos 7609742 e 7615455;
 

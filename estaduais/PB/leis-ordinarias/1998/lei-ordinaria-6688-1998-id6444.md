@@ -31,7 +31,7 @@ h) acima de 300 (trezentas) UFRs (Unidade Fiscal de Referência), mais 2 (duas) 
 
 **Art. 2°** - O art. 3° da Lei n.º 4.551, de 5 de dezembro de 1983 passa a viger com a seguinte redação:
 
-riublicn,lo Diórlo ôFtd 1 ILSTA DATA 9 ~~~1 1,u ·;()\_!p\_j (0 I c/J ~---­ • UVIL tô GO Vc•NADOR
+riublicn,lo Diórlo ôFtd 1 ILSTA DATA 9 ~~~1 1,u ·;()\_!p\_j (0 I c/J ~--- • UVIL tô GO Vc•NADOR
 
 p 1 c:\_iutiUcado Diário Oticial D·~.sTA DATA f.ro, 0'E f \_i..:&----1 SlJ('\_ Gabmele Civil elo Gov~
 

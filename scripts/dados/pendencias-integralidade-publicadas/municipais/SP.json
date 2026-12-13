@@ -394,7 +394,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64018-2025.md",
-      "sha256_md": "2285d7af9110485bcae2ba0e5a55b1d7e23239ed687788d14f309200c3ce3b97",
+      "sha256_md": "88cff3313a587463529891fa0b2ddf0b3c46e2dd60331bcd1c33bc924dbc4e17",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1499,7 +1499,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/decretos/2023/decreto-63076-2023.md",
-      "sha256_md": "3cc9f336971c3f42a2200193dada691888e692ae4f959f164ff4c824b1483df1",
+      "sha256_md": "4dd6ad58dc7e8086843777f6e642fa2999e75de63a20c8a39ad65935b6d4bbde",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {

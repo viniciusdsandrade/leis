@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 136/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/13138"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13138/13138_texto_integral.pdf"
 sha256_fonte: "2bca6796a502563167a574a3be3cb533a872c9e95b90023f3e0ad1a54b6d1335"
-sha256_texto: "ec21c811b57e3a12325cb63030888f1f285b3b50bcf6bc7c47fcb8460a26f96d"
+sha256_texto: "3effc3afe25106f8344ce676f7bf11e83b08b7fe5f40a2d5f4a7bd3f31938ba5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA RECEBER DOAÇÃO DE ÁREA DE TERRENO DO ARRUAMENTO E LOTEAMENTO DE PROP
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica o Prefeito Municipal autorizado a receber, por doação pura e simples, As áreas que, no projeto de arruamento e loteamento de terrenos de propriedade do Sr. Antônio Ferreira, constitui rua, loteamento esse situado junto à quadra O da Vila Mokarzei no Distrito de Barão Geraldo.
+**Artigo 1°** - Fica o Prefeito Municipal autorizado a receber, por doação pura e simples, As áreas que, no projeto de arruamento e loteamento de terrenos de propriedade do Sr. Antônio Ferreira, constitui rua, loteamento esse situado junto à quadra O da Vila Mokarzei no Distrito de Barão Geraldo.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 7 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 7 de janeiro
 
 LUIZ G. DA SILVA LEITE. Respondendo pelo cargo de Diretor do Departamento do Expediente.
 
-Números de Toques ­ 928
+Números de Toques - 928
 

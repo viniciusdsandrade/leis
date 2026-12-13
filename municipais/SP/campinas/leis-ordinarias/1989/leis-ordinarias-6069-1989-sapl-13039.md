@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13039"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13039/13039_texto_integral.pdf"
 sha256_fonte: "cf7e7d93b3b933839985fcecd826cb59e9a58826de0df0607cd4073d8ff6f46b"
-sha256_texto: "7a975c28263c477fd559a007fb227cdbd29bf84919f62f66068e4030b0cc8912"
+sha256_texto: "376c716ece763217d6bf3d3794fa9f9c773350f6b3fc430a556b8a352ad610bd"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,13 +25,13 @@ ALTERA A REDAÇÃO DO ARTIGO 3.4.4.12, PARÁGRAFO ÚNICO, ÍTEM V, DA LAEI Nº 1
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O parágrafo único, item V, do Artigo 3.4.4.12 da Lei nº 1.993, de 29 de janeiro de 1959 – Código de Obras e Urbanismo do Município de Campinas, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O parágrafo único, item V, do Artigo 3.4.4.12 da Lei nº 1.993, de 29 de janeiro de 1959 – Código de Obras e Urbanismo do Município de Campinas, passa a vigorar com a seguinte redação:
 
 Parágrafo Único – Não será permitida a construção dos referidos postos: ...................................................................................................................................
 
 V – a uma distância inferior a 500m de qualquer outro, exceto quando se tratar de postos de serviços destinados somente a lavagem de veículo por processo automático.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 13 de julho de 1989 JACÓ BITTAR Prefeito Municipal
 

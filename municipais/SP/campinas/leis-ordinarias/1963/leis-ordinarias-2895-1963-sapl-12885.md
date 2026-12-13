@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 243/62 PROCESSO 169
 fonte: "https://sapl.campinas.sp.leg.br/norma/12885"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12885/12885_texto_integral.pdf"
 sha256_fonte: "1daeb2b6f231153f2a43c6d76bf88054ba9d6cf25fe2c841ba25f9d212acd879"
-sha256_texto: "3671222cc6f1a172454d728564956b0f5a17aca6ad675f2bdfab3f2c9fcfa9ae"
+sha256_texto: "82cb0b673f65526ac77f045cdc35601e5352b93e2e19540d29a4bf15e149c64d"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O GRUPO ESPÍRITA IRMÃ JOSEPHA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Grupo Espírita Irmã Josepha declarado órgão de utilidade pública municipal.
+**Artigo 1º** - Fica o Grupo Espírita Irmã Josepha declarado órgão de utilidade pública municipal.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 11 de setembro de 1363.
 

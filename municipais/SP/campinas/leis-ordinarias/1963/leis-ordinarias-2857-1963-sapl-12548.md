@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 66/63 PROCESSO 1521
 fonte: "https://sapl.campinas.sp.leg.br/norma/12548"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12548/12548_texto_integral.pdf"
 sha256_fonte: "d74469b30639eb02c7d7bbf24416c95427c82a878b5cf520cff0dc98a23c1419"
-sha256_texto: "cf2d4356ee61d7fd830059585dc0f9b4e5f5270e2effd4706bf543032f811172"
+sha256_texto: "10965faf94e42751764c88a36e81c154aab1e6496bb0809d2cb7e68f74914fae"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE FRANCISCO VOLPE A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Francisco Volpe a Rua 29 do Parque do Taquaral, que tem início na Rua 30 e término na Rua 31 desse mesmo Parque.
+**Artigo 1º** - Fica denominada Francisco Volpe a Rua 29 do Parque do Taquaral, que tem início na Rua 30 e término na Rua 31 desse mesmo Parque.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 28 de junho de 1963
 

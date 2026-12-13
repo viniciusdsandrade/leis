@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "0f52960f024a773c14cf0b68f0f92ee54d21e180a4d372ed7b7bf25a2a6b8427"
-sha256_texto: "d4bff3b43d36333f90efe6f2616035eb191118ef1f1e447bab3584980f30aaa0"
+sha256_texto: "825d18e7a0022498a9b4c7bb6eafd23dac9af1e051ec0a0edeccf29e8a35d856"
 publicacao: "DOM nº 9140 de 24/10/2025"
 data_publicacao: 2025-10-24
 codigo_identificador: "DOM-9140-LO-9879"
@@ -104,7 +104,7 @@ II - fica proibida a implantação de qualquer empreendimento comercial ou resid
 
 **Art. 8º** Ficam incluídos no art. 32 da Lei n° 9.148, de 8 de setembro de 2016, os seguintes incisos: “Art. 32. .......................................................................................................... ...................................................................................................................
 
-XIV - ZUE ­ - 14 - Iguatemi I;
+XIV - ZUE  - 14 - Iguatemi I;
 
 XV - ZUE - 15 - Iguatemi II;
 

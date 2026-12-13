@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12057"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12057/12057_texto_integral.pdf"
 sha256_fonte: "1a46dae42bb278cb6984e71fc2f3db6ce43e4babadaf1d0789078501266b5208"
-sha256_texto: "b4892cd9d5578e3c4479d28e4c68cf358bcdca1460dd2c8c31797372de6b8cb6"
+sha256_texto: "1b21815c7fe03132d99cddde6f02019aafb05716e5011ae52d699118e6bd2a89"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,19 +23,19 @@ DÁ NOVA REDAÇÃO AO ARTIGO 6º DA LEI Nº 5.173, DE 04 DE DEZEMBRO DE 1981, QU
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 6º da Lei nº 5.173, de 04 de dezembro de 1981, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O artigo 6º da Lei nº 5.173, de 04 de dezembro de 1981, passa a vigorar com a seguinte redação:
 
-“Artigo 6º ­ Serão aplicadas as seguintes penalidades aos infratores das normas contidas na presente lei e nos decretos regulamentadores:
+“Artigo 6º - Serão aplicadas as seguintes penalidades aos infratores das normas contidas na presente lei e nos decretos regulamentadores:
 
-I ­ Na 1ª infração – 20% do valor da mensalidade do permissionário;
+I - Na 1ª infração – 20% do valor da mensalidade do permissionário;
 
-II ­ Na 2ª infração – 40% do valor da mensalidade do permissionário;
+II - Na 2ª infração – 40% do valor da mensalidade do permissionário;
 
-III ­ Na 3ª infração – 80% do valor da mensalidade do permissionário;
+III - Na 3ª infração – 80% do valor da mensalidade do permissionário;
 
-IV ­ Na 4ª infração – cancelamento da permissão.”
+IV - Na 4ª infração – cancelamento da permissão.”
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

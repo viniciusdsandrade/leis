@@ -17,7 +17,7 @@ ESTADQ DA PARAÍBA ASSEMBLÉIA LEGISLATIVA 'ASA DE EP1TA'C10 PESSOA
 
 DECRETO LEGISLATIVO NO 30/93
 
-Reajusta remuneração de Se­ cretário de Estado e dã ou­ tras providências.
+Reajusta remuneração de Secretário de Estado e dã outras providências.
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA:
 
@@ -25,15 +25,15 @@ A ASSEMBLÉIA LEGISLATIVA DECRETA:
 
 I - sobre o valor vigente no mês de fevereiro aplji car-se-ã o índice de 28,88% (vinte e oito,oitenta e oito por cento);
 
-II- sobre o valor virgente no mês de abril aplicar se-ã o índice de 48,3132% (quarenta e oito, tres mil cento e trin­ ta e dois por cento).
+II- sobre o valor virgente no mês de abril aplicar se-ã o índice de 48,3132% (quarenta e oito, tres mil cento e trinta e dois por cento).
 
-**Art. 20** - As parcelas componentes da remuneração ;erão fixadas pelo Governador do Estado na forma da Lei Complemen­ tar nQ 15,de 26 de fevereiro de 1993.
+**Art. 20** - As parcelas componentes da remuneração ;erão fixadas pelo Governador do Estado na forma da Lei Complementar nQ 15,de 26 de fevereiro de 1993.
 
 Art de sua publicação, retroagindo seus efeitos a lo de março de 1993.
 
 **Art. 40** - Revolgam-se as disposições em contrário.
 
-Paço da Assembléia Legislativa do Estado da Paraí­ ba em, 19 de maio de 1993
+Paço da Assembléia Legislativa do Estado da Paraíba em, 19 de maio de 1993
 
 LVAN FREIRE
 

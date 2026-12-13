@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6467"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6467/6467_texto_integral.pdf"
 sha256_fonte: "7a4e9d5485cffa2a3a29386c17c2a4e348ac865176663654a965357f285723d6"
-sha256_texto: "a4eb9f9eeff6490ef5facaaea494605750e4fc2417385b1e3cd2d2a1acbb83ba"
+sha256_texto: "299c79df174abf97079312fda82b6073bb6b5f16f3886d204b12b2d09933939f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MAJOR ROBERTO SCATOLIN UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Major Roberto Scatolin, parte da Rua 8 do loteamento Village Campinas no distrito de Barão Geraldo, com inicio na Avenida 3 e término no balão de retomo entre as quadras F 1 e G.
+**Artigo 1º** - Fica denominada Rua Major Roberto Scatolin, parte da Rua 8 do loteamento Village Campinas no distrito de Barão Geraldo, com inicio na Avenida 3 e término no balão de retomo entre as quadras F 1 e G.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

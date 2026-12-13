@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6418"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6418/6418_texto_integral.pdf"
 sha256_fonte: "88287245a2c2420242b8f6719181560c73742664026e02d9abefb77002741246"
-sha256_texto: "7795970f907f5ad70b3a578633776f38506da3aeb9e61a627a923cf7a52fe5e2"
+sha256_texto: "b62d5983968e51beacaa9ed043b07f7b9b1e0f7d73f15fcd3864924a1495ded3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA FLORIANO FERNANDES LOPES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Floriano Fernandes Lopes a via pública sem designação situada em uma das faces do quarteirão 15256, com início na Rua Cônego Pedro Bonhomme e término no extinto leito do Ramal Férreo Campineiro.
+**Artigo 1º** - Fica denominada Rua Floriano Fernandes Lopes a via pública sem designação situada em uma das faces do quarteirão 15256, com início na Rua Cônego Pedro Bonhomme e término no extinto leito do Ramal Férreo Campineiro.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 25 de setembro de 1995
 

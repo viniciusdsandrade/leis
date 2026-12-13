@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6609"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6609/6609_texto_integral.pdf"
 sha256_fonte: "4eeaa39bc3b4c0bf028b3718b9a6d8fc4bbdda660aab569b2b3973accf190a5a"
-sha256_texto: "be277c86fcad52be6751293bf5c4e2950204ee73b8b14e4d1319f1b76881a294"
+sha256_texto: "f106c07e688f65e2945e447eedd2b120ce5c6535a91e8fbdf7c04aa7bc7d33b7"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ TÍTULO DE “CIDADES IRMÃS”, ATRIBUÍDO A SAN DIEGO, NOS ESTADOS UNIDOS DA A
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo1** o ­ Fica oficialmente reconhecido o título de "Cidades Irmãs", atribuído a San Diego, nos Estados Unidos da América, e a Campinas, visando estabelecer maior, intercâmbio de conhecimento e experiências em todos os setores de interesse comum entre as duas cidades.
+**Artigo1** o - Fica oficialmente reconhecido o título de "Cidades Irmãs", atribuído a San Diego, nos Estados Unidos da América, e a Campinas, visando estabelecer maior, intercâmbio de conhecimento e experiências em todos os setores de interesse comum entre as duas cidades.
 
-**Artigo 2º** ­ Reconhecido oficialmente o título pelo município de San Diego, a Prefeitura Municipal de Campinas promoverá, por seus órgãos competentes, as medidas previstas no artigo anterior.
+**Artigo 2º** - Reconhecido oficialmente o título pelo município de San Diego, a Prefeitura Municipal de Campinas promoverá, por seus órgãos competentes, as medidas previstas no artigo anterior.
 
-**Artigo 3o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 13 de dezembro de 1995
 

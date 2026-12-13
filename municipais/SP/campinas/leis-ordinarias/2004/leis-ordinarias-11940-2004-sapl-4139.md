@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GILBE
 fonte: "https://sapl.campinas.sp.leg.br/norma/4139"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4139/4139_texto_integral.pdf"
 sha256_fonte: "c10d383e8f40063b47e97803ee0eed2f5c44cd0552a77e3b9ff67cf7bd7074b5"
-sha256_texto: "5a47dc4e9c156a0e774f668e45aa07463339f86c49c350ac51304fecfefd0ce1"
+sha256_texto: "6157eb1dbbafecabafeb0abe19e871509e5ac51bb333f31b4247d18f784840bd"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.940 DE 07 DE ABRIL DE 2004 ALTERA A EMENTA DA LEI Nº. 11.548, DE 12
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ A ementa da Lei nº. 11.548, de 12 de maio de 2003, passa a ter a seguinte redação: “Denomina Antonio da Costa Santos o Centro de Saúde do Jardim Conceição, no município de Campinas”.
+**Art. 1º** - A ementa da Lei nº. 11.548, de 12 de maio de 2003, passa a ter a seguinte redação: “Denomina Antonio da Costa Santos o Centro de Saúde do Jardim Conceição, no município de Campinas”.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1324 Autoria: Vereador Gilberto Rodrigues.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1324 Autoria: Vereador Gilberto Rodrigues.

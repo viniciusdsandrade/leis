@@ -185,7 +185,7 @@ XXIII – Secretaria da Igualdade Racial.
 
 .................................................................................................................................................................... ..........................(NR)
 
-ANEXO II À LEI Nº 4.379 DE 14 DE MARÇO DE 2024 “ANEXO II À LEI N‫ ڎ‬3.421, DE 8 DE MARÇO DE 2019. QUADRO DA ESTRUTURA ADMINISTRATIVA I – ADMINISTRAÇÃO DIRETA
+ANEXO II À LEI Nº 4.379 DE 14 DE MARÇO DE 2024 “ANEXO II À LEI N ڎ3.421, DE 8 DE MARÇO DE 2019. QUADRO DA ESTRUTURA ADMINISTRATIVA I – ADMINISTRAÇÃO DIRETA
 
 1 GOVERNADORIA 1.1 - SECRETARIA EXECUTIVA DA GOVERNADORIA
 

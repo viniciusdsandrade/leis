@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.083, de 31 de outubro de 2006
 
-ê.M: ...u:t:í.'..... / .... J.L.. ... I ••• ~k.:'.-­ Cas a Civil do G o =
+ê.M: ...u:t:í.'..... / .... J.L.. ... I ••• ~k.:'.- Cas a Civil do G o =
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa
 

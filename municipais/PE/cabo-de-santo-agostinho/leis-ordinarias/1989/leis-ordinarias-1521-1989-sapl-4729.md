@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4729"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4802/text"
 sha256_fonte: "e4fd9aa246438e14dffdce06a6e681223aaa70ab1fcea8049a8a4c54863e4c9b"
-sha256_texto: "45529c8158549409c33513fd1c36e155709f76e13190d44fb6b9a4738bbbe17f"
+sha256_texto: "d3b5961d56352a21e5b587927b29b6817535771b4453c887a9dcfddaae72a6b7"
 capturado_em_fonte: "2026-10-27T21:59:31.982442-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 CRIA O CÓDIGO DE POSTURA DO MUNICÍPIO DO CABO.
 
 
-O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. Eronides Francisco Soares, no uso de suas atribuições legais, Faço saber que a Câmara Municipal aprovou e eu sancio­no a seguinte Lei:
+O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. Eronides Francisco Soares, no uso de suas atribuições legais, Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.
@@ -47,7 +47,7 @@ O funcionamento regular de atividades no Município do Cabo dar-se-á apos a exp
 
 § 1º
 
-Considera-se Alvará de Licença, o reconhecimento do poder público a um direito do requerente, derivado da observância de todos os critérios e requisitos legais necessários para o estabelecimento de sua atividade em uma propriedade parti­cular.
+Considera-se Alvará de Licença, o reconhecimento do poder público a um direito do requerente, derivado da observância de todos os critérios e requisitos legais necessários para o estabelecimento de sua atividade em uma propriedade particular.
 
 
 § 2º
@@ -72,7 +72,7 @@ Identidade e CPF do interessado;
 
 b)
 
-Título de propriedade ou autorização do proprietá­rio do imóvel;
+Título de propriedade ou autorização do proprietário do imóvel;
 
 
 c)
@@ -182,7 +182,7 @@ Endereço do estabelecimento ou da instalação;
 
 IV –
 
-Número de inscrição do interessado no Cadastro Fis­cal do Município;
+Número de inscrição do interessado no Cadastro Fiscal do Município;
 
 
 V –
@@ -245,7 +245,7 @@ Os Alvarás são intransferíveis e de validade por 01 (um) ano, podendo ser ren
 
 Art. 9º.
 
-Dependem de licença de localização e funcio­namento, a localização e o funcionamento de qualquer estabelecimento de produção industrial, comercial, de crédito, seguro, capitalização, agropecuário, de prestação de serviços de qualquer na­tureza, profissional ou não, clube recreativo, estabelecimento de ensino e empresa em geral, bem como o exercício de atividade decorrente de profissão, arte, ofício e função.
+Dependem de licença de localização e funcionamento, a localização e o funcionamento de qualquer estabelecimento de produção industrial, comercial, de crédito, seguro, capitalização, agropecuário, de prestação de serviços de qualquer natureza, profissional ou não, clube recreativo, estabelecimento de ensino e empresa em geral, bem como o exercício de atividade decorrente de profissão, arte, ofício e função.
 
 
 § 1º
@@ -255,7 +255,7 @@ Para os efeitos deste artigo, considera-se estabelecimento, o local, ainda que r
 
 § 2º
 
-Para a concessão de Alvará de Licença, deve­rão ser observadas as normas estabelecidas pela Legislação Municipal.
+Para a concessão de Alvará de Licença, deverão ser observadas as normas estabelecidas pela Legislação Municipal.
 
 
 Art. 10.
@@ -275,7 +275,7 @@ Quando a atividade da empresa for exercida em vários estabelecimentos, para cad
 
 Art. 13.
 
-Na concessão de Alvará de Licença, a Prefei­tura levará em consideração, de modo especial:
+Na concessão de Alvará de Licença, a Prefeitura levará em consideração, de modo especial:
 
 
 I –
@@ -285,7 +285,7 @@ Produza ruídos excessivos ou perturbe o sossego dos habitantes;
 
 II –
 
-Fabrique, deposite ou venda substâncias que despren­dam pó, vapores, emanações nocivas que contaminem o meio ambiente;
+Fabrique, deposite ou venda substâncias que desprendam pó, vapores, emanações nocivas que contaminem o meio ambiente;
 
 
 III –
@@ -412,12 +412,12 @@ Art. 22.
 
 Parágrafo único
 
-Tratando-se de materiais cuja descarga não possa ser feita diretamente no interior dos prédios, será tolerada a descarga e permanência na via pública com o mínimo prejuí­zo ao trânsito.
+Tratando-se de materiais cuja descarga não possa ser feita diretamente no interior dos prédios, será tolerada a descarga e permanência na via pública com o mínimo prejuízo ao trânsito.
 
 
 Art. 23.
 
-Os responsáveis por obras em logradouros públi­cos, sejam empreiteiros ou empresas concessionárias de serviços pú­blicos estão obrigados a remoção dos restos de materiais ou quaisquer objetos deixados nas vias públicas bem como a reparar os danos causados com a execução dos serviços.
+Os responsáveis por obras em logradouros públicos, sejam empreiteiros ou empresas concessionárias de serviços públicos estão obrigados a remoção dos restos de materiais ou quaisquer objetos deixados nas vias públicas bem como a reparar os danos causados com a execução dos serviços.
 
 
 ##### Seção III — Da Higiene Das Unidades Imobiliárias
@@ -495,7 +495,7 @@ Serem munidos de bombas.
 
 Parágrafo único
 
-Os poços referidos nesse artigo, deve­rão estar situados em nível elevado do terreno e distantes, no mínimo 10m (dez metros) das fossas, atendidos as condições de impermeabilidade do solo.
+Os poços referidos nesse artigo, deverão estar situados em nível elevado do terreno e distantes, no mínimo 10m (dez metros) das fossas, atendidos as condições de impermeabilidade do solo.
 
 
 Art. 30.
@@ -510,7 +510,7 @@ Será adotado de preferência o sistema de fossa séptica com instalações comp
 
 Art. 31.
 
-A fossa séptica será construída com a observância do disposto na legislação federal e estadual de saúde, nas normas da Associação Brasileira de Normas Técnicas (ABNT) e com aten­dimentos das exigências seguintes:
+A fossa séptica será construída com a observância do disposto na legislação federal e estadual de saúde, nas normas da Associação Brasileira de Normas Técnicas (ABNT) e com atendimentos das exigências seguintes:
 
 
 I –
@@ -530,7 +530,7 @@ Ter capacidade adequada ao número de pessoas a que servir, com dimensionamento 
 
 IV –
 
-Ser construída de material com durabilidade e estanqueidade adequada ao fim a que se destina e resistente às agressões químicas e à abrasão provocada pelos des­pejos;
+Ser construída de material com durabilidade e estanqueidade adequada ao fim a que se destina e resistente às agressões químicas e à abrasão provocada pelos despejos;
 
 
 V –
@@ -540,7 +540,7 @@ Receber todos os despejos domésticos ou qualquer outro despejo de característi
 
 VI –
 
-Não receber águas pluviais nem resíduos industriais que possam prejudicar as condições de seu funcionamen­to.
+Não receber águas pluviais nem resíduos industriais que possam prejudicar as condições de seu funcionamento.
 
 
 Art. 32.
@@ -578,7 +578,7 @@ Com o objetivo de assegurar a saúde e o sossego dos vizinhos, a autoridade sani
 
 Art. 37.
 
-Os estabelecimentos de trabalho já instalados que ofereçam riscos à saúde ou acarretem incômodos a vizinhan­ça, deverão ser corrigidos e melhorados, ficando a cargo da autoridade sanitária a remoção ou fechamento daqueles que não forem sanados.
+Os estabelecimentos de trabalho já instalados que ofereçam riscos à saúde ou acarretem incômodos a vizinhança, deverão ser corrigidos e melhorados, ficando a cargo da autoridade sanitária a remoção ou fechamento daqueles que não forem sanados.
 
 
 Parágrafo único
@@ -588,7 +588,7 @@ Será concedido o prazo máximo de 06 (seis) meses para o pronto atendimento des
 
 Art. 38.
 
-Os pisos e as paredes até dois metros de altu­ra deverão ser revestidos de material resistente impermeável.
+Os pisos e as paredes até dois metros de altura deverão ser revestidos de material resistente impermeável.
 
 
 Art. 39.
@@ -623,7 +623,7 @@ Um chuveiro para cada 20º perários.
 
 Parágrafo único
 
-Os compartimentos das instalações sa­nitárias não poderão ter comunicação direta com local de trabalho, devendo existir entre eles uma antecâmara com abertura para o ex­terior.
+Os compartimentos das instalações sanitárias não poderão ter comunicação direta com local de trabalho, devendo existir entre eles uma antecâmara com abertura para o exterior.
 
 
 Art. 41.
@@ -676,7 +676,7 @@ A Prefeitura exercerá, em colaboração com as autoridades federais e estaduais
 
 § 1º
 
-A autoridade fiscalizadora, mediante identificação, terá livre acesso a qualquer local onde se fabrique, manipule, beneficie, acondicione, conserve, transporte, distribua, depo­site ou venda alimentos.
+A autoridade fiscalizadora, mediante identificação, terá livre acesso a qualquer local onde se fabrique, manipule, beneficie, acondicione, conserve, transporte, distribua, deposite ou venda alimentos.
 
 
 § 2º
@@ -691,7 +691,7 @@ Não será permitida a venda de quaisquer gêneros alimentícios deteriorados, f
 
 § 1º
 
-Consideram-se falsificados os gêneros alimentí­cios:
+Consideram-se falsificados os gêneros alimentícios:
 
 
 I –
@@ -701,7 +701,7 @@ Aos quais tenham sido adicionados substâncias que lhe modifiquem a qualidade, r
 
 II –
 
-Dos quais tenham sido retirados ou substituídos no to­do ou em parte dos elementos da sua constituição normal;
+Dos quais tenham sido retirados ou substituídos no todo ou em parte dos elementos da sua constituição normal;
 
 
 III –
@@ -711,12 +711,12 @@ Que tenham sido corados, revestidos, aromatizados, ou tratados por substâncias 
 
 § 2º
 
-Consideraram-se deteriorados os gêneros alimentí­cios que estiverem decompostos, rancificados ou apresentarem a ação de parasitas de qualquer espécie.
+Consideraram-se deteriorados os gêneros alimentícios que estiverem decompostos, rancificados ou apresentarem a ação de parasitas de qualquer espécie.
 
 
 § 3º
 
-A apreensão e inutilização de gêneros alimentí­cios será feita no próprio estabelecimento em que tais gêneros se fa­briquem, depositem ou vendam, ficando os infratores sujeitos as pena­lidades previstas em Lei.
+A apreensão e inutilização de gêneros alimentícios será feita no próprio estabelecimento em que tais gêneros se fabriquem, depositem ou vendam, ficando os infratores sujeitos as penalidades previstas em Lei.
 
 
 Art. 50.
@@ -726,7 +726,7 @@ Os alimentos sujeitos a análise prévia serão apreendidos e depositados.
 
 § 1º
 
-Se forem considerados bons, o proprietário terá um prazo de 15 (quinze) dias, a partir da notificação, para a retira­da pagando os custos com a analise, transporte e depósito.
+Se forem considerados bons, o proprietário terá um prazo de 15 (quinze) dias, a partir da notificação, para a retirada pagando os custos com a analise, transporte e depósito.
 
 
 § 2º
@@ -736,12 +736,12 @@ A não observância do prazo de 15 (quinze) dias para a retirada do produto apre
 
 § 3º
 
-Atestada a inutilidade do produto para o consu­mo, o mesmo será sumariamente inutilizado recaindo sobre o proprietá­rio os custos com transporte, análise e depósito.
+Atestada a inutilidade do produto para o consumo, o mesmo será sumariamente inutilizado recaindo sobre o proprietário os custos com transporte, análise e depósito.
 
 
 Art. 51.
 
-Os estabelecimentos dedicados ao fabrico, manipulação, acondicionamento, conservação, armazenagem, exposição e ven­da de gêneros alimentícios, nenhum funcionário poderá ser admitido sem apresentar carteira de saúde atualizada, a qual deverá ser renovada semestralmente.
+Os estabelecimentos dedicados ao fabrico, manipulação, acondicionamento, conservação, armazenagem, exposição e venda de gêneros alimentícios, nenhum funcionário poderá ser admitido sem apresentar carteira de saúde atualizada, a qual deverá ser renovada semestralmente.
 
 
 Art. 52.
@@ -756,12 +756,12 @@ Quando para transporte de ossos, sebo ou resto de animais, os veículos deverão
 
 § 2º
 
-Não é permitido aos condutores de veículos ou aos seus ocupantes o repouso sobre os gêneros alimentícios que trans­portarem.
+Não é permitido aos condutores de veículos ou aos seus ocupantes o repouso sobre os gêneros alimentícios que transportarem.
 
 
 Art. 53.
 
-Os locais, utensílios, vasilhames, aparelhos e materiais destinados ao preparo, manipulação e acondicionamento de gêneros alimentícios deverão ser aprovados pela autoridade sanitá­ria municipal antes de serem utilizados.
+Os locais, utensílios, vasilhames, aparelhos e materiais destinados ao preparo, manipulação e acondicionamento de gêneros alimentícios deverão ser aprovados pela autoridade sanitária municipal antes de serem utilizados.
 
 
 Art. 54.
@@ -786,22 +786,22 @@ As dependências para o armazenamento ou depósito de alimentos granulados ou em
 
 Parágrafo único
 
-Será permitido o uso de água para lim­peza das dependências de que trata este artigo, quando as mesmas estiverem desocupadas.
+Será permitido o uso de água para limpeza das dependências de que trata este artigo, quando as mesmas estiverem desocupadas.
 
 
 Art. 58.
 
-Não será permitido o contato direto do alimen­to com jornais, papéis coloridos e outros impressos.
+Não será permitido o contato direto do alimento com jornais, papéis coloridos e outros impressos.
 
 
 Parágrafo único
 
-A face externa de papéis ou sacos plásticos poderá conter, em forma impressa, dizeres referentes ao ali­mento ou ao estabelecimento.
+A face externa de papéis ou sacos plásticos poderá conter, em forma impressa, dizeres referentes ao alimento ou ao estabelecimento.
 
 
 Art. 59.
 
-É proibido colocar em caixas, cestos e em veí­culos destinados ao transporte de alimentos, qualquer uma outra substância que possa alterá-los, prejudicá-los ou contaminá-los.
+É proibido colocar em caixas, cestos e em veículos destinados ao transporte de alimentos, qualquer uma outra substância que possa alterá-los, prejudicá-los ou contaminá-los.
 
 
 ##### Seção VI — Da Higiene Dos Estabelecimentos Destinados ao Comércio e a Indústria de Gêneros Alimentícios
@@ -809,7 +809,7 @@ Art. 59.
 
 Art. 60.
 
-A instalação e funcionamento de estabelecimen­tos industriais ou comerciais, onde se fabrique, prepare, beneficie, manipule, acondicione, transporte, venda ou deposite alimentos, ficam submetidos às exigências desse Código devendo possuir necessariamente Alvará de Funcionamento e sujeitando-se a fiscalização municipal.
+A instalação e funcionamento de estabelecimentos industriais ou comerciais, onde se fabrique, prepare, beneficie, manipule, acondicione, transporte, venda ou deposite alimentos, ficam submetidos às exigências desse Código devendo possuir necessariamente Alvará de Funcionamento e sujeitando-se a fiscalização municipal.
 
 
 Art. 61.
@@ -834,12 +834,12 @@ Em todos os estabelecimentos destinados ao comércio e a indústria de gêneros 
 
 Art. 65.
 
-Nos estabelecimentos industriais, quando neces­sário a critério da autoridade sanitária, será obrigatória a insta­lação de aparelhos ou dispositivos destinados a esfriar ou reter fuligem, gordura, detritos, películas, fumaça escura e outros elemen­tos resultantes do processo industrial.
+Nos estabelecimentos industriais, quando necessário a critério da autoridade sanitária, será obrigatória a instalação de aparelhos ou dispositivos destinados a esfriar ou reter fuligem, gordura, detritos, películas, fumaça escura e outros elementos resultantes do processo industrial.
 
 
 Art. 66.
 
-Os estabelecimentos comerciais e industriais para gênero alimentícios, não poderão ser utilizados em nenhum momen­to para outras funções senão aquelas para as quais foram licenciados.
+Os estabelecimentos comerciais e industriais para gênero alimentícios, não poderão ser utilizados em nenhum momento para outras funções senão aquelas para as quais foram licenciados.
 
 
 Art. 67.
@@ -864,12 +864,12 @@ Entrada e permanência de animais.
 
 Art. 68.
 
-Os aparelhos, instrumentos, utensílios, e vasi­lhames empregados na indústria e comércio de gêneros alimentícios, serão de material inócuo, inatacável, sem ranhuras ou fragmentação que possibilite contaminação.
+Os aparelhos, instrumentos, utensílios, e vasilhames empregados na indústria e comércio de gêneros alimentícios, serão de material inócuo, inatacável, sem ranhuras ou fragmentação que possibilite contaminação.
 
 
 Art. 69.
 
-Os estabelecimentos de que trata esta Seção de­vem possuir instalações sanitárias em perfeitas condições de uso.
+Os estabelecimentos de que trata esta Seção devem possuir instalações sanitárias em perfeitas condições de uso.
 
 
 ###### Subseção I — Das Padarias, Fábricas de Doces, de Massas, Refinarias, Confeitarias, e Estabelecimentos Congêneres
@@ -877,7 +877,7 @@ Os estabelecimentos de que trata esta Seção de­vem possuir instalações sani
 
 Art. 70.
 
-Além das disposições concernentes aos estabele­cimentos comerciais e industriais para gêneros alimentícios em geral, nas padarias, fábricas de doces, massas, refinarias, confeita­rias e estabelecimentos congêneres será obrigatório a observância das seguintes normas:
+Além das disposições concernentes aos estabelecimentos comerciais e industriais para gêneros alimentícios em geral, nas padarias, fábricas de doces, massas, refinarias, confeitarias e estabelecimentos congêneres será obrigatório a observância das seguintes normas:
 
 
 I –
@@ -902,12 +902,12 @@ As padarias e congêneres deverão possuir compartimentos especiais para deposit
 
 V –
 
-A secagem deverá ser feita por meio de estufa ou câmara quando a situação da fábrica não permitir a exposição ao ar livre, devendo seu modelo ser aprovado pela auto­ridade competente;
+A secagem deverá ser feita por meio de estufa ou câmara quando a situação da fábrica não permitir a exposição ao ar livre, devendo seu modelo ser aprovado pela autoridade competente;
 
 
 VI –
 
-As massas, caldos e outras substâncias em preparo ou já preparados deverão ficar ao abrigo de poeira, moscas ou qualquer contaminação, ficando sujeitos a serem apreen­didos e inutilizados, além de outras sanções previstas em lei caso não sejam observadas estas normas;
+As massas, caldos e outras substâncias em preparo ou já preparados deverão ficar ao abrigo de poeira, moscas ou qualquer contaminação, ficando sujeitos a serem apreendidos e inutilizados, além de outras sanções previstas em lei caso não sejam observadas estas normas;
 
 
 VII –
@@ -927,7 +927,7 @@ Será obrigatória nos estabelecimentos referidos nesta Seção, a presença de 
 
 X –
 
-Os balconistas deverão usar pegadores, uniformes de cor clara e evitar ao máximo o contato manual com os produ­tos;
+Os balconistas deverão usar pegadores, uniformes de cor clara e evitar ao máximo o contato manual com os produtos;
 
 
 XI –
@@ -988,12 +988,12 @@ Os açougues, peixarias e estabelecimentos congêneres, além de atender as exig
 
 I –
 
-Câmaras, balcões frigoríficos ou geladeiras em número proporcional ao tamanho e a oferta de produtos pelo es­tabelecimento destinados à conservação dos mesmos;
+Câmaras, balcões frigoríficos ou geladeiras em número proporcional ao tamanho e a oferta de produtos pelo estabelecimento destinados à conservação dos mesmos;
 
 
 II –
 
-Recipientes próprios hermeticamente fechados, para coleta de resíduos, que serão conservados à baixa tempera­tura e sujeito a fiscalização da autoridade sanitária;
+Recipientes próprios hermeticamente fechados, para coleta de resíduos, que serão conservados à baixa temperatura e sujeito a fiscalização da autoridade sanitária;
 
 
 III –
@@ -1008,7 +1008,7 @@ Portas que permitam arejamento e impeçam a entrada de g pequenos animais.
 
 Parágrafo único
 
-Somente poderá a carne ser moída no ato da compra, à vista do consumidor, asseguradas as condições de hi­giene do moedor que terá essa única finalidade.
+Somente poderá a carne ser moída no ato da compra, à vista do consumidor, asseguradas as condições de higiene do moedor que terá essa única finalidade.
 
 
 Art. 74.
@@ -1088,12 +1088,12 @@ O transporte de carne deverá ser feito em viaturas apropriadas, dentro das norm
 
 Art. 78.
 
-Será garantido o acesso de autoridade sanitá­ria, no exercício de suas funções, em qualquer estabelecimento de comercialização, preparação e depósito de carnes, peixes e derivados.
+Será garantido o acesso de autoridade sanitária, no exercício de suas funções, em qualquer estabelecimento de comercialização, preparação e depósito de carnes, peixes e derivados.
 
 
 Parágrafo único
 
-Os produtos que forem encontrados pe­la autoridade sanitária em evidente estado de deterioração, serão sumariamente apreendidos e inutilizados.
+Os produtos que forem encontrados pela autoridade sanitária em evidente estado de deterioração, serão sumariamente apreendidos e inutilizados.
 
 
 Art. 79.
@@ -1103,7 +1103,7 @@ Não será permitido nos locais onde se comercialize carne a venda de vísceras,
 
 Art. 80.
 
-Os locais para comercialização de vísceras obe­decerão às normas e condições estabelecidas para os que comercializam carnes.
+Os locais para comercialização de vísceras obedecerão às normas e condições estabelecidas para os que comercializam carnes.
 
 
 Parágrafo único
@@ -1131,7 +1131,7 @@ As cozinhas além de serem providas de janelas que abram para o exterior, de mod
 
 II –
 
-As instalações elétricas hidráulicas e de esgotos esta­rão sempre em perfeitas condições de funcionamento;
+As instalações elétricas hidráulicas e de esgotos estarão sempre em perfeitas condições de funcionamento;
 
 
 III –
@@ -1181,7 +1181,7 @@ Os vasilhames empregados para o preparo, uso e transporte dos alimentos serão, 
 
 VIII –
 
-No local onde seja impossível água corrente, os utensí­lios empregados serão de uso individual a critério da autoridade sanitária;
+No local onde seja impossível água corrente, os utensílios empregados serão de uso individual a critério da autoridade sanitária;
 
 
 IX –
@@ -1191,7 +1191,7 @@ Será apreendido todo e qualquer utensílio em estado precário de conservação
 
 X –
 
-Os guardanapos, talheres e peças de cama e mesa, serão de uso pessoal e, quando servidos, guardados em recipi­entes adequados, perfeitamente fechados até sua remoção e lavagem;
+Os guardanapos, talheres e peças de cama e mesa, serão de uso pessoal e, quando servidos, guardados em recipientes adequados, perfeitamente fechados até sua remoção e lavagem;
 
 
 XI –
@@ -1201,7 +1201,7 @@ As camas, colchões, travesseiros e demais móveis deverão estar em perfeitas c
 
 XII –
 
-É obrigatória a realização de expurgos de insetos e animais, a cada seis meses ou a qualquer tempo que a auto­ridade sanitária julgar necessário, a ser efetuado por empresa, idônea e reconhecida pela Secretaria de Saúde, devendo o certificado ficar exposto em lugar visível e de fácil acesso;
+É obrigatória a realização de expurgos de insetos e animais, a cada seis meses ou a qualquer tempo que a autoridade sanitária julgar necessário, a ser efetuado por empresa, idônea e reconhecida pela Secretaria de Saúde, devendo o certificado ficar exposto em lugar visível e de fácil acesso;
 
 
 XIII –
@@ -1226,12 +1226,12 @@ Os utensílios deverão ser guardados em móveis que permitam seu arejamento e n
 
 XVII –
 
-Os cômodos e móveis deverão ser periodicamente desinfe­tados;
+Os cômodos e móveis deverão ser periodicamente desinfetados;
 
 
 XVIII –
 
-Todo pessoal utilizado no preparo ou serviço de alimen­tos, deverá usar uniformes adequados, limpos e em bom estado de conservação, em cor clara;
+Todo pessoal utilizado no preparo ou serviço de alimentos, deverá usar uniformes adequados, limpos e em bom estado de conservação, em cor clara;
 
 
 XIX –
@@ -1276,7 +1276,7 @@ Nos estabelecimentos de prestação de serviços relativos à barbearia e salão
 
 Art. 83.
 
-Os hotéis e motéis deverão possuir lavanderia própria que garanta a higienização e esterilização das roupas de ca­ma mesa e banho.
+Os hotéis e motéis deverão possuir lavanderia própria que garanta a higienização e esterilização das roupas de cama mesa e banho.
 
 
 ##### Seção VIII — Dos Matadouros
@@ -1362,7 +1362,7 @@ O nível dos cemitérios em relação aos cursos d`água deverá ser suficientem
 
 Art. 98.
 
-Os cemitérios terão caráter secular e serão administrados e fiscalizados pela Prefeitura Municipal do Cabo, diretamente ou através de entidade pública ou particular, mediante conces­são.
+Os cemitérios terão caráter secular e serão administrados e fiscalizados pela Prefeitura Municipal do Cabo, diretamente ou através de entidade pública ou particular, mediante concessão.
 
 
 § 1º
@@ -1377,7 +1377,7 @@ Os cemitérios terão caráter secular e serão administrados e fiscalizados pel
 
 § 3º
 
-É terminantemente proibida à inumação em igre­jas, capelas, cruzeiros ou em qualquer outro local, fora da área in­terna dos cemitérios.
+É terminantemente proibida à inumação em igrejas, capelas, cruzeiros ou em qualquer outro local, fora da área interna dos cemitérios.
 
 
 Art. 99.
@@ -1402,7 +1402,7 @@ No recinto dos cemitérios, além das áreas de enterramento, de ruas e avenidas
 
 Art. 102.
 
-Nenhum enterro será permitido nos cemitérios sem a apresentação de atestado de óbito devidamente firmado por auto­ridade médica.
+Nenhum enterro será permitido nos cemitérios sem a apresentação de atestado de óbito devidamente firmado por autoridade médica.
 
 
 Art. 103.
@@ -1417,12 +1417,12 @@ Nas sepulturas gratuitas os enterramentos serão feitos pelo prazo de 03 (três)
 
 Art. 105.
 
-As concessões de perpetuidade serão feitas pa­ra sepulturas do tipo destinado a adultos e crianças, em mausoléus simples ou geminados e sob as seguintes condições:
+As concessões de perpetuidade serão feitas para sepulturas do tipo destinado a adultos e crianças, em mausoléus simples ou geminados e sob as seguintes condições:
 
 
 I –
 
-Possibilidade de uso de mausoléu para sepultamento de cônjugue e de parentes consanguíneos ou afins, somente podendo ser sepultadas outras pessoas mediante autorização do concessionário, por escrito, e pagamento das ta­xas devidas;
+Possibilidade de uso de mausoléu para sepultamento de cônjugue e de parentes consanguíneos ou afins, somente podendo ser sepultadas outras pessoas mediante autorização do concessionário, por escrito, e pagamento das taxas devidas;
 
 
 II –
@@ -1452,12 +1452,12 @@ Art. 108.
 
 Parágrafo único
 
-Para efeito desta seção considera-se me­nor, a criança com até 06 (seis) anos de idade.
+Para efeito desta seção considera-se menor, a criança com até 06 (seis) anos de idade.
 
 
 Art. 109.
 
-As construções funerárias só poderão ser execu­tadas nos cemitérios, depois de expedido Alvará de Licença mediante requerimento do interessado, dirigido a Prefeitura, o qual acompanhará o respectivo projeto em três vias.
+As construções funerárias só poderão ser executadas nos cemitérios, depois de expedido Alvará de Licença mediante requerimento do interessado, dirigido a Prefeitura, o qual acompanhará o respectivo projeto em três vias.
 
 
 Parágrafo único
@@ -1502,7 +1502,7 @@ A administração dos cemitérios detém o poder de polícia, para fiscalizaçã
 
 Art. 117.
 
-O registro dos enterramentos far-se-á em livro próprio e em ordem numérica e cronológica contendo o nome do faleci­do, idade, sexo, estado civil, filiação, naturalidade, "causa mortis" data e lugar do óbito e outras informações que forem necessárias.
+O registro dos enterramentos far-se-á em livro próprio e em ordem numérica e cronológica contendo o nome do falecido, idade, sexo, estado civil, filiação, naturalidade, "causa mortis" data e lugar do óbito e outras informações que forem necessárias.
 
 
 Art. 118.
@@ -1512,12 +1512,12 @@ Os cemitérios serão convenientemente fechados e neles a entrada e permanência
 
 Art. 119.
 
-Quando ocorrer avaria no túmulo, infiltração de água, necessidades de perícia judicial ou policial para instruir inquéritos, ou em caso de interesse público comprovado, poderão ser al­terados os prazos mínimos para exumação.
+Quando ocorrer avaria no túmulo, infiltração de água, necessidades de perícia judicial ou policial para instruir inquéritos, ou em caso de interesse público comprovado, poderão ser alterados os prazos mínimos para exumação.
 
 
 Art. 120.
 
-Para qualquer inumação em sepulturas perpétuas deverá ser apresentado à administração o respectivo título de conces­são.
+Para qualquer inumação em sepulturas perpétuas deverá ser apresentado à administração o respectivo título de concessão.
 
 
 Art. 121.
@@ -1527,12 +1527,12 @@ Decorridos os prazos para exumação, as sepulturas poderão ser abertas para no
 
 § 1º
 
-Para esse fim a administração fará publicar edi­tais de aviso aos interessados de que, no prazo de 30 (trinta) dias, serão as cruzes e emblemas retirados e a ossada depositada no ossuário geral.
+Para esse fim a administração fará publicar editais de aviso aos interessados de que, no prazo de 30 (trinta) dias, serão as cruzes e emblemas retirados e a ossada depositada no ossuário geral.
 
 
 § 2º
 
-As grades, cruzes, emblemas, lápides e outros objetos retirados das sepulturas serão postos, por espaço de 60 (sessenta) dias à disposição dos interessados, que poderão reclamá-los, fin­do o qual passarão a pertencer a Prefeitura.
+As grades, cruzes, emblemas, lápides e outros objetos retirados das sepulturas serão postos, por espaço de 60 (sessenta) dias à disposição dos interessados, que poderão reclamá-los, findo o qual passarão a pertencer a Prefeitura.
 
 
 Art. 122.
@@ -1547,7 +1547,7 @@ Os necrotérios e locais destinados a velórios deverão ficar no mínimo afasta
 
 Art. 124.
 
-As mesas dos necrotérios deverão ser de aço ino­xidável, mármore, vidro ardósia ou material congênere e construídas de forma a facilitar o escoamento dos líquidos que terão destino con­veniente.
+As mesas dos necrotérios deverão ser de aço inoxidável, mármore, vidro ardósia ou material congênere e construídas de forma a facilitar o escoamento dos líquidos que terão destino conveniente.
 
 
 Art. 125.
@@ -1557,7 +1557,7 @@ Em todo necrotério com mais de duas mesas de necropsia, deverá existir uma câ
 
 Art. 126.
 
-As casas funerárias só poderão exercer suas ati­vidades depois de autorizadas pela autoridade sanitária.
+As casas funerárias só poderão exercer suas atividades depois de autorizadas pela autoridade sanitária.
 
 
 Parágrafo único
@@ -1597,7 +1597,7 @@ Ao depósito de cadáveres que não tenham de ser com eles enterrados, sendo obr
 
 Art. 129.
 
-Outros materiais poderão ser utilizados na confec­ção de caixões, desde que aprovados pela autoridade sanitária.
+Outros materiais poderão ser utilizados na confecção de caixões, desde que aprovados pela autoridade sanitária.
 
 
 Art. 130.
@@ -1607,7 +1607,7 @@ O transporte de cadáver só poderá ser feito em veículo especialmente destina
 
 Parágrafo único
 
-Os veículos deverão no lugar em que pousar o caixão fúnebre, ter revestimento de placa metálica ou de outro mate­rial impermeável, e ser lavados e desinfetados após o uso.
+Os veículos deverão no lugar em que pousar o caixão fúnebre, ter revestimento de placa metálica ou de outro material impermeável, e ser lavados e desinfetados após o uso.
 
 
 ##### Seção X — Do Lixo Urbano
@@ -1620,7 +1620,7 @@ O Serviço de Limpeza Pública tem por finalidade manter limpa a área do munic�
 
 Art. 132.
 
-Para os efeitos desta Lei, lixo é o conjunto hete­rogêneo constituído por materiais sólidos residuais provenientes das atividades humanas.
+Para os efeitos desta Lei, lixo é o conjunto heterogêneo constituído por materiais sólidos residuais provenientes das atividades humanas.
 
 
 Art. 133.
@@ -1705,7 +1705,7 @@ Transporte e destinação final dos resíduos para aterros sanitários, incinera
 
 Art. 135.
 
-Mediante o pagamento do serviço público, a Prefei­tura procederá à remoção do seguinte lixo:
+Mediante o pagamento do serviço público, a Prefeitura procederá à remoção do seguinte lixo:
 
 
 I –
@@ -1810,7 +1810,7 @@ Fica expressamente proibido:
 
 I –
 
-O lançamento em ruas, praças, jardins, escadarias, e quais­quer áreas ou logradouros públicos, papéis, invólucros, cascas, restos, resíduos, lixo de qualquer natureza, bem como confetes e serpentina, exceto, estes dois últimos, em dias de comemorações especiais;
+O lançamento em ruas, praças, jardins, escadarias, e quaisquer áreas ou logradouros públicos, papéis, invólucros, cascas, restos, resíduos, lixo de qualquer natureza, bem como confetes e serpentina, exceto, estes dois últimos, em dias de comemorações especiais;
 
 
 II –
@@ -1820,7 +1820,7 @@ A queima de lixo ao ar livre;
 
 III –
 
-A utilização de incineradores de resíduos sólidos em edifi­cações residenciais, comerciais e de prestação de serviços;
+A utilização de incineradores de resíduos sólidos em edificações residenciais, comerciais e de prestação de serviços;
 
 
 IV –
@@ -1840,12 +1840,12 @@ Os executores de obras ou serviços em logradouros públicos deverão manter os 
 
 § 1º
 
-O executor que não cumprir as determinações da au­toridade competente fica sujeito às sanções previstas era Lei.
+O executor que não cumprir as determinações da autoridade competente fica sujeito às sanções previstas era Lei.
 
 
 § 2º
 
-A remoção de todo o material remanescente, bem co­mo a varrição e lavagem do local, deverão ser providenciadas imediatamente após a conclusão das obras ou serviços.
+A remoção de todo o material remanescente, bem como a varrição e lavagem do local, deverão ser providenciadas imediatamente após a conclusão das obras ou serviços.
 
 
 § 3º
@@ -1863,22 +1863,22 @@ O lixo domiciliar, coletado, deverá ser depositado no local de destino final, e
 
 Art. 144.
 
-Para segurança e tranquilidade da população a Pre­feitura exercerá o poder de polícia no sentido de impedir a permanência de animais nas vias e logradouros públicos.
+Para segurança e tranquilidade da população a Prefeitura exercerá o poder de polícia no sentido de impedir a permanência de animais nas vias e logradouros públicos.
 
 
 Art. 145.
 
-Animais soltos e abandonados em vias públicas, es­tão passíveis de recolhimento pela autoridade sanitária.
+Animais soltos e abandonados em vias públicas, estão passíveis de recolhimento pela autoridade sanitária.
 
 
 Art. 146.
 
-O animal apreendido terá que ser retirado mediante pagamento de multa mais os custos de hospedagem que deverá ser no va­lor de 10% do valor da multa, por dia, no prazo máximo de 07 (sete) dias.
+O animal apreendido terá que ser retirado mediante pagamento de multa mais os custos de hospedagem que deverá ser no valor de 10% do valor da multa, por dia, no prazo máximo de 07 (sete) dias.
 
 
 Parágrafo único
 
-A não retirada do animal no prazo estipula­do acarretará a colocação do mesmo em hasta publica, ou outro destino de acordo com a autoridade sanitária, após a fixação do edital na Pre­feitura.
+A não retirada do animal no prazo estipulado acarretará a colocação do mesmo em hasta publica, ou outro destino de acordo com a autoridade sanitária, após a fixação do edital na Prefeitura.
 
 
 Art. 147.
@@ -1903,7 +1903,7 @@ Art. 150.
 
 Art. 151.
 
-Os estábulos, cocheiras, granjas e estabelecimentos congêneres só serão permitidos na área urbana se autorizados pe­la autoridade sanitária e atendidas as especificações técnico-sanitárias.
+Os estábulos, cocheiras, granjas e estabelecimentos congêneres só serão permitidos na área urbana se autorizados pela autoridade sanitária e atendidas as especificações técnico-sanitárias.
 
 
 Parágrafo único
@@ -1913,7 +1913,7 @@ A sua remoção será obrigatória no prazo máximo de 180 (cento e oitenta) dia
 
 Art. 152.
 
-Será permitida a existência, em zona urbana, a critério da autoridade sanitária, de galinheiros de uso exclusivamente domésticos situados fora da habitação e que não tragam inconveni­entes ou incômodos à vizinhança.
+Será permitida a existência, em zona urbana, a critério da autoridade sanitária, de galinheiros de uso exclusivamente domésticos situados fora da habitação e que não tragam inconvenientes ou incômodos à vizinhança.
 
 
 #### CAPÍTULO III — DOS MERCADOS E AÇOUGUES PÚBLICOS
@@ -1924,7 +1924,7 @@ Será permitida a existência, em zona urbana, a critério da autoridade sanitá
 
 Art. 153.
 
-O mercado de que trata este Capítulo e o estabelecimento público, sob a administração e fiscalização do governo municipal destinado a venda de carne, peixe ou crustáceo, gêneros alimentí­cios em geral e produtos de origem animal, agrícola, extrativa ou artesanal.
+O mercado de que trata este Capítulo e o estabelecimento público, sob a administração e fiscalização do governo municipal destinado a venda de carne, peixe ou crustáceo, gêneros alimentícios em geral e produtos de origem animal, agrícola, extrativa ou artesanal.
 
 
 Art. 154.
@@ -1949,7 +1949,7 @@ A Administração do Mercado ou Açougue Público é responsável direta pelo fu
 
 I –
 
-Zelar pela ordem e disciplina no recinto interno dos merca­dos e açougues;
+Zelar pela ordem e disciplina no recinto interno dos mercados e açougues;
 
 
 II –
@@ -1964,7 +1964,7 @@ Impedir a instalação de barracas fixas ou removíveis nas áreas internas e ex
 
 IV –
 
-Permitir comercializar nos compartimentos do mercado ou açougue, apenas o ocupante autorizado, os filhos legítimos, o conjugue e os filhos juridicamente reconhecidos, os quais serão obrigatoriamente cadastrados no Departamento de Abas­tecimento;
+Permitir comercializar nos compartimentos do mercado ou açougue, apenas o ocupante autorizado, os filhos legítimos, o conjugue e os filhos juridicamente reconhecidos, os quais serão obrigatoriamente cadastrados no Departamento de Abastecimento;
 
 
 V –
@@ -1974,12 +1974,12 @@ Informar sobre as necessidades de pessoal para a execução dos serviços de con
 
 VI –
 
-Comunicar ao chefe imediato, por escrito e com a indispensável urgência, as ocorrências que infrinjam as normas estabe­lecidas neste Código;
+Comunicar ao chefe imediato, por escrito e com a indispensável urgência, as ocorrências que infrinjam as normas estabelecidas neste Código;
 
 
 VII –
 
-Fiscalizar o pagamento dos preços de ocupação dos comparti­mentos.
+Fiscalizar o pagamento dos preços de ocupação dos compartimentos.
 
 
 Art. 156.
@@ -2004,7 +2004,7 @@ Manter exposto o Alvará de Autorização;
 
 III –
 
-Manter em perfeito estado de conservação e asseio os com­partimentos sob sua responsabilidade;
+Manter em perfeito estado de conservação e asseio os compartimentos sob sua responsabilidade;
 
 
 IV –
@@ -2019,7 +2019,7 @@ Responder legalmente pelas infrações cometidas por seus auxiliares, quanto à 
 
 VI –
 
-Não ocupar, em hipótese alguma, as áreas frontal e lateral ao compartimento ocupado, assegurando livre circula­ção ao publico;
+Não ocupar, em hipótese alguma, as áreas frontal e lateral ao compartimento ocupado, assegurando livre circulação ao publico;
 
 
 VII –
@@ -2029,12 +2029,12 @@ Expor era local visível, a tabela dos preços das mercadorias a venda;
 
 VIII –
 
-Manter em dia as obrigações decorrentes da ocupação auto­rizada;
+Manter em dia as obrigações decorrentes da ocupação autorizada;
 
 
 IX –
 
-Manter em funcionamento o compartimento, que só poderá permanecer fechado quando devidamente autorizado pelo De­partamento de Abastecimento, salvo em casos excepcionais;
+Manter em funcionamento o compartimento, que só poderá permanecer fechado quando devidamente autorizado pelo Departamento de Abastecimento, salvo em casos excepcionais;
 
 
 X –
@@ -2059,7 +2059,7 @@ O ocupante autorizado não poderá apregoar suas mercadorias ou chamar a atenç�
 
 Art. 160.
 
-A varrição e a coleta de lixo das áreas de circulação dos mercados serão feitas tantas vezes quantas forem necessári­as.
+A varrição e a coleta de lixo das áreas de circulação dos mercados serão feitas tantas vezes quantas forem necessárias.
 
 
 Art. 161.
@@ -2079,17 +2079,17 @@ Os recipientes coletores serão transportados, a cargo do ocupante para o deposi
 
 Art. 162.
 
-Em cada açougue e mercado haverá um arquivo des­tinado ao registro dos ocupantes, contendo numero do respectivo compartimento e outros assentamentos considerados necessários.
+Em cada açougue e mercado haverá um arquivo destinado ao registro dos ocupantes, contendo numero do respectivo compartimento e outros assentamentos considerados necessários.
 
 
 Art. 163.
 
-Compete a Secretaria de Agricultura estabelecer através de Portaria, a localização por ramo de negocio, a área dos compartimentos, o inicio e encerramento do período de funcionamento dos açougues e mercados, o horário de entrada de ocupantes autoriza­dos e trabalhadores, bem como, o do descarrego de carnes e demais mercadorias.
+Compete a Secretaria de Agricultura estabelecer através de Portaria, a localização por ramo de negocio, a área dos compartimentos, o inicio e encerramento do período de funcionamento dos açougues e mercados, o horário de entrada de ocupantes autorizados e trabalhadores, bem como, o do descarrego de carnes e demais mercadorias.
 
 
 Art. 164.
 
-Os carregadores de açougues e mercados serão ma­triculados no Departamento de Abastecimento.
+Os carregadores de açougues e mercados serão matriculados no Departamento de Abastecimento.
 
 
 Art. 165.
@@ -2114,7 +2114,7 @@ Em caso de fechamento do compartimento, por parte do ocupante, por mais de 30 (t
 
 § 1º
 
-Ocupante autorizado terá um prazo de 30 (trin­ta) dias para solicitar a liberação dos moveis, utensílios e mercado­rias apreendidas, sujeitando-se ao pagamento da taxa de liberação prevista no Código Tributário.
+Ocupante autorizado terá um prazo de 30 (trinta) dias para solicitar a liberação dos moveis, utensílios e mercadorias apreendidas, sujeitando-se ao pagamento da taxa de liberação prevista no Código Tributário.
 
 
 § 2º
@@ -2147,7 +2147,7 @@ Fica terminantemente proibida a transferência de ocupação do compartimento a 
 
 Art. 172.
 
-O valor pela ocupação de compartimento será co­brado de acordo com o Código Tributário do município.
+O valor pela ocupação de compartimento será cobrado de acordo com o Código Tributário do município.
 
 
 Art. 173.
@@ -2157,17 +2157,17 @@ O valor pela transferência será de 150% da UFC.
 
 Art. 174.
 
-No caso da transferência de ocupação o novo ocupante deverá juntar a petição Certidão Negativa de débitos dos tribu­tos municipais, quitações do pagamento de consumo de energia elétrica, água e esgoto, além das quitações do pagamento do valor pela transferência de ocupação do compartimento e transferência da firma.
+No caso da transferência de ocupação o novo ocupante deverá juntar a petição Certidão Negativa de débitos dos tributos municipais, quitações do pagamento de consumo de energia elétrica, água e esgoto, além das quitações do pagamento do valor pela transferência de ocupação do compartimento e transferência da firma.
 
 
 § 1º
 
-Em caso de falecimento do ocupante autorizado, o conjugue ou seus herdeiros sobreviventes, estando o de cujos em dia com suas obrigações, terão preferência na nova ocupação autoriza­da se a requererem no prazo de 30 (trinta) dias, a partir da data do óbito, não incidindo no caso o pagamento da transferência.
+Em caso de falecimento do ocupante autorizado, o conjugue ou seus herdeiros sobreviventes, estando o de cujos em dia com suas obrigações, terão preferência na nova ocupação autorizada se a requererem no prazo de 30 (trinta) dias, a partir da data do óbito, não incidindo no caso o pagamento da transferência.
 
 
 § 2º
 
-Não é permitida a transferência da atividade co­mercial, neste caso.
+Não é permitida a transferência da atividade comercial, neste caso.
 
 
 Art. 175.
@@ -2177,7 +2177,7 @@ Será cobrado ao ocupante, além do valor pela ocupação, o valor do consumo de
 
 § 1º
 
-As tarifas referentes ao consumo de água e esgo­to serão pagos pelo ocupante à empresa concessionária de água e esgoto de Pernambuco COMPESA.
+As tarifas referentes ao consumo de água e esgoto serão pagos pelo ocupante à empresa concessionária de água e esgoto de Pernambuco COMPESA.
 
 
 § 2º
@@ -2187,7 +2187,7 @@ Será cobrado anualmente, ao ocupante o equivalente, a 10% (dez por cento) sobre
 
 Art. 176.
 
-Não será concedida autorização para a ocupação de compartimentos para exploração de comércio que não seja, rigorosa­mente, de gênero alimentício.
+Não será concedida autorização para a ocupação de compartimentos para exploração de comércio que não seja, rigorosamente, de gênero alimentício.
 
 
 ##### Seção III — As Infrações Nos Mercados e Açougues
@@ -2205,12 +2205,12 @@ Explorar jogos de azar, de qualquer natureza, rifas e sorteios;
 
 II –
 
-Vender ou ter para uso próprio qualquer objeto ou produto que represente risco à integridade física dos demais ocu­pantes ou do publico em geral;
+Vender ou ter para uso próprio qualquer objeto ou produto que represente risco à integridade física dos demais ocupantes ou do publico em geral;
 
 
 III –
 
-Expor a venda ou ter em estoque, mercadorias imprestáveis ao consumo ou que não apresentem condições de comerciali­zação;
+Expor a venda ou ter em estoque, mercadorias imprestáveis ao consumo ou que não apresentem condições de comercialização;
 
 
 IV –
@@ -2225,12 +2225,12 @@ Expor a venda carnes não inspecionadas pelos órgãos competentes, contrariando
 
 Art. 178.
 
-A inobservância das exigências contidas no arti­go 177 e seus incisos serão passíveis de advertência pelo administrador do açougue ou mercado e na reincidência, será o fato denunciado ao Chefe do Departamento de Abastecimento, para aplicação das sanções cabíveis.
+A inobservância das exigências contidas no artigo 177 e seus incisos serão passíveis de advertência pelo administrador do açougue ou mercado e na reincidência, será o fato denunciado ao Chefe do Departamento de Abastecimento, para aplicação das sanções cabíveis.
 
 
 Parágrafo único
 
-Ao ocupante reincidente, poderá ser apli­cada a suspensão da autorização de ocupação do compartimento, a critério da autoridade competente.
+Ao ocupante reincidente, poderá ser aplicada a suspensão da autorização de ocupação do compartimento, a critério da autoridade competente.
 
 
 Art. 179.
@@ -2266,7 +2266,7 @@ Que o ocupante sofra de moléstia infectocontagiosa, constatada por órgão comp
 
 Art. 180.
 
-A fiscalização das atividades geradoras de poluição do meio ambiente, deverá ser exercida pela Prefeitura Municipal, em conjunto com os demais órgãos competentes, visando preservar o estado de salubridade do solo, do ar, evitar os ruídos e sons excessi­vos e a contaminação das águas.
+A fiscalização das atividades geradoras de poluição do meio ambiente, deverá ser exercida pela Prefeitura Municipal, em conjunto com os demais órgãos competentes, visando preservar o estado de salubridade do solo, do ar, evitar os ruídos e sons excessivos e a contaminação das águas.
 
 
 Art. 181.
@@ -2281,7 +2281,7 @@ A instalação de usina nuclear ou qualquer outra atividade que se utilize da en
 
 Art. 183.
 
-A administração municipal poderá fiscalizar, conjuntamente com os órgãos estaduais responsáveis pela preservação do meio ambiente, as áreas estuarinas, de reserva ecológica e de prote­ção aos mananciais previstas em lei estadual, no território do muni­cípio.
+A administração municipal poderá fiscalizar, conjuntamente com os órgãos estaduais responsáveis pela preservação do meio ambiente, as áreas estuarinas, de reserva ecológica e de proteção aos mananciais previstas em lei estadual, no território do município.
 
 
 Art. 184.
@@ -2294,7 +2294,7 @@ Toda pessoa física ou jurídica, seja publica ou privada é obrigada a preserva
 
 Art. 185.
 
-Para preservar a salubridade do ar incumbe à ad­ministração adotar as seguintes medidas:
+Para preservar a salubridade do ar incumbe à administração adotar as seguintes medidas:
 
 
 I –
@@ -2329,7 +2329,7 @@ Executar e fiscalizar os serviços de limpeza dos logradouros públicos e canais
 
 VII –
 
-Impedir a incineração de lixo ou de qualquer matéria, quando dela resultar odor desagradável e emanação de gases tó­xicos, desde que se processe em local impróprio;
+Impedir a incineração de lixo ou de qualquer matéria, quando dela resultar odor desagradável e emanação de gases tóxicos, desde que se processe em local impróprio;
 
 
 VIII –
@@ -2339,12 +2339,12 @@ Impedir, no setor residencial ou comercial, o deposito de substancias que produz
 
 Art. 186.
 
-Os estabelecimentos industriais que produzam fumaça, desprendam odores desagradáveis, incômodos ou prejudiciais a saú­de deverão instalar dispositivos para eliminar os fatores de poluição.
+Os estabelecimentos industriais que produzam fumaça, desprendam odores desagradáveis, incômodos ou prejudiciais a saúde deverão instalar dispositivos para eliminar os fatores de poluição.
 
 
 Parágrafo único
 
-A infração deste artigo acarretara ao infrator na cassação automática de sua LICENÇA DE LOCALIZAÇÃO E FUNCIO­NAMENTO sujeitando-o ainda as penalidades previstas na Legislação Es­tadual ou Federal pertinente.
+A infração deste artigo acarretara ao infrator na cassação automática de sua LICENÇA DE LOCALIZAÇÃO E FUNCIONAMENTO sujeitando-o ainda as penalidades previstas na Legislação Estadual ou Federal pertinente.
 
 
 ##### Seção III — Da Poluição Sonora
@@ -2422,7 +2422,7 @@ A determinação dos níveis de sons emitidos pelas fontes móveis e automotoras
 
 Art. 190.
 
-A sinalização de silêncio nas proximidades de hospitais, pronto-socorro, sanatórios e escolas, será implantada a critério do órgão competente da Prefeitura, levando em conta as condições de propagação do som e com o fim de proteger as referidas insti­tuições.
+A sinalização de silêncio nas proximidades de hospitais, pronto-socorro, sanatórios e escolas, será implantada a critério do órgão competente da Prefeitura, levando em conta as condições de propagação do som e com o fim de proteger as referidas instituições.
 
 
 ##### Seção IV — Poluição Das Águas
@@ -2435,7 +2435,7 @@ Para evitar a poluição das Águas, a Prefeitura proibirá:
 
 I –
 
-Que as indústrias, comércio, oficinas e habitações deposi­tem ou encaminhem para as praias, rios, lagos ou reservatórios de águas, resíduos ou detritos provenientes de suas atividades;
+Que as indústrias, comércio, oficinas e habitações depositem ou encaminhem para as praias, rios, lagos ou reservatórios de águas, resíduos ou detritos provenientes de suas atividades;
 
 
 II –
@@ -2605,7 +2605,7 @@ Promover os meios para a prestação adequada do serviço;
 
 III –
 
-Fiscalizar a execução do serviço, a ampliação das tari­fas e o pagamento do preço público e horários;
+Fiscalizar a execução do serviço, a ampliação das tarifas e o pagamento do preço público e horários;
 
 
 IV –
@@ -2625,7 +2625,7 @@ A Prefeitura outorgara permissão ao particular para execução de serviços de 
 
 Art. 205.
 
-Os motoristas de taxis e ônibus, e os cobrado­res deverão tratar os usuários desses serviços com urbanidade, informando corretamente às consultas que lhes forem dirigidas.
+Os motoristas de taxis e ônibus, e os cobradores deverão tratar os usuários desses serviços com urbanidade, informando corretamente às consultas que lhes forem dirigidas.
 
 
 #### CAPÍTULO VII — DOS COSTUMES E TRANQUILIDADE PÚBLICA
@@ -2646,7 +2646,7 @@ Considera-se divertimentos públicos as atividades de lazer realizadas em recint
 
 § 2º
 
-Ao conceder a licença, poderá a Prefeitura es­tabelecer as restrições que julgar convenientes no sentido de garantir a ordem, o sossego e a segurança da população.
+Ao conceder a licença, poderá a Prefeitura estabelecer as restrições que julgar convenientes no sentido de garantir a ordem, o sossego e a segurança da população.
 
 
 Art. 207.
@@ -2656,7 +2656,7 @@ Os estabelecimentos de diversões públicas deverão obedecer às exigências se
 
 I –
 
-Conservar as dependências em perfeitas condições de hi­giene;
+Conservar as dependências em perfeitas condições de higiene;
 
 
 II –
@@ -2671,7 +2671,7 @@ Manter em perfeito funcionamento os aparelhos exaustores, e condicionadores de a
 
 IV –
 
-Possuir instalações sanitárias com indicação que permi­ta distinguir o uso, em separado, para os sexos masculinos e femininos;
+Possuir instalações sanitárias com indicação que permita distinguir o uso, em separado, para os sexos masculinos e femininos;
 
 
 V –
@@ -2706,7 +2706,7 @@ Apresentar os empregados convenientemente trajados de preferência uniformizados
 
 Art. 208.
 
-Estão também sujeitas a licenciamento as atividades comerciais exercidas no interior dos estabelecimentos de di­versões.
+Estão também sujeitas a licenciamento as atividades comerciais exercidas no interior dos estabelecimentos de diversões.
 
 
 Art. 209.
@@ -2755,7 +2755,7 @@ A administração municipal regulamentara o horário de realização de ensaios 
 
 Art. 215.
 
-O poder de polícia será exercido sobre os estabelecimentos industriais, comerciais, de prestação de serviços e ou­tros que pela natureza de suas atividades, passará por em risco a se­gurança da população devendo a Prefeitura, para tal fim adotar as medidas seguintes:
+O poder de polícia será exercido sobre os estabelecimentos industriais, comerciais, de prestação de serviços e outros que pela natureza de suas atividades, passará por em risco a segurança da população devendo a Prefeitura, para tal fim adotar as medidas seguintes:
 
 
 I –
@@ -2765,7 +2765,7 @@ Determinar a instalação de aparelhos e dispositivos de segurança para elimina
 
 II –
 
-Negar ou cassar licença para instalação de funcionamen­to de máquinas, motores e equipamentos eletromecânicos em geral ou para o exercício de quaisquer atividades, que possa causar iminente ameaça à segurança da população;
+Negar ou cassar licença para instalação de funcionamento de máquinas, motores e equipamentos eletromecânicos em geral ou para o exercício de quaisquer atividades, que possa causar iminente ameaça à segurança da população;
 
 
 III –
@@ -2778,7 +2778,7 @@ Proibir o funcionamento de aparelhos e equipamentos que ponham em risco a segura
 
 Art. 216.
 
-A Prefeitura somente concederá licença para fábrica, comércio e depósito de produtos inflamáveis e explosivos, me­diante cumprimento, pelos requerentes, das exigências estabelecidas pelos órgãos estaduais e federais competentes.
+A Prefeitura somente concederá licença para fábrica, comércio e depósito de produtos inflamáveis e explosivos, mediante cumprimento, pelos requerentes, das exigências estabelecidas pelos órgãos estaduais e federais competentes.
 
 
 § 1º
@@ -2964,7 +2964,7 @@ Caso o infrator se recuse a assinar o auto, uma testemunha presente poderá assi
 
 Art. 222.
 
-A advertência deverá ser aplicada em caso de primeira infração de comerciante ou prestador de serviços em logra­douro público e mercados públicos.
+A advertência deverá ser aplicada em caso de primeira infração de comerciante ou prestador de serviços em logradouro público e mercados públicos.
 
 
 ##### Seção II — Da Multa
@@ -2972,7 +2972,7 @@ A advertência deverá ser aplicada em caso de primeira infração de comerciant
 
 Art. 223.
 
-A multa será aplicada era processo fiscal, ini­ciado pelo auto de infração, sendo as multas variáveis entre 05 OTNs ate 1.000 OTNs, conforme as seguintes disposições;
+A multa será aplicada era processo fiscal, iniciado pelo auto de infração, sendo as multas variáveis entre 05 OTNs ate 1.000 OTNs, conforme as seguintes disposições;
 
 
 I –
@@ -3040,7 +3040,7 @@ A apreensão deverá ser acumulada com auto de infração e só ocorrerá em cas
 
 Art. 232.
 
-Os bens ou mercadorias apreendidos serão recolhi­dos ao depósito da Prefeitura, até que sejam cumpridas pelo infrator, no prazo estabelecido, as exigências legais ou regulamentares.
+Os bens ou mercadorias apreendidos serão recolhidos ao depósito da Prefeitura, até que sejam cumpridas pelo infrator, no prazo estabelecido, as exigências legais ou regulamentares.
 
 
 Parágrafo único
@@ -3055,7 +3055,7 @@ A devolução de bens e mercadorias, quando couber somente será feita após o p
 
 Art. 234.
 
-O leilão será anunciado por edital, com prazo mí­nimo de oito (8) dias para sua realização, publicando-se resumo no­tícia no órgão oficial.
+O leilão será anunciado por edital, com prazo mínimo de oito (8) dias para sua realização, publicando-se resumo notícia no órgão oficial.
 
 
 Art. 235.

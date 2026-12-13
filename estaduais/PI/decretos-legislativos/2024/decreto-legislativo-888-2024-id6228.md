@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 20 de junho de
 
-DECRETO LEGISLATIVO Nº 888 DE 18 DE JUNHO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Dra. Isabel Eulálio Araújo Fonteles, por relevantes serviços prestados ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 888 DE 18 DE JUNHO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Dra. Isabel Eulálio Araújo Fonteles, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, faço saber que a Assembleia Legislativa do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu promulgo o seguinte:
 

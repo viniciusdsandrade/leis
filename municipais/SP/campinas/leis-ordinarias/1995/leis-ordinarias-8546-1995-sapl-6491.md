@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6491"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6491/6491_texto_integral.pdf"
 sha256_fonte: "aa30015d5696c9eb4edb2a3c297201075d5bb29772a03587f43a3830aacd0c1e"
-sha256_texto: "ec4843e8b15402af97678519d44c4c2491976d40f684b3ff62060e37389c3512"
+sha256_texto: "190c98f78c735e454e7dd81ffce5d217d7ba722bc0f3c1438f57b67fd5a4f1bc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA SÉRGIO GUIMARÃES FABIANO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Sérgio Guimarães Fabiano, a rua 40 do loteamento Cidade Satélite Íris, com inicio na rua 33 e término na Rua Álvaro Silveira Leite.
+**Artigo 1º** - Fica denominada Rua Sérgio Guimarães Fabiano, a rua 40 do loteamento Cidade Satélite Íris, com inicio na rua 33 e término na Rua Álvaro Silveira Leite.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995.
 

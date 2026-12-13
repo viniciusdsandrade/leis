@@ -23,6 +23,6 @@ De acordo com o Regulamento Técnico Metrológico para medidores de velocidade d
 
 Considerando os elementos constantes do Processo Inmetro n.º 0052600.001778/2024-56, resolve:
 
-Alterar os itens 4, 5, 6 e 7 da Portaria Inmetro/Dimel n.º 52, de 12 de março de 2019, que aprova o modelo SPL­-MFS1 de medidor de velocidade de veículo automotor, marca Splice, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
+Alterar os itens 4, 5, 6 e 7 da Portaria Inmetro/Dimel n.º 52, de 12 de março de 2019, que aprova o modelo SPL-MFS1 de medidor de velocidade de veículo automotor, marca Splice, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
 
 MARCIO ANDRE OLIVEIRA BRITO

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6549"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6549/6549_texto_integral.pdf"
 sha256_fonte: "5d9b923e8613ea1da498cfd4cf7dbae629382ffea8a9bd0708efc2e9ec6c1428"
-sha256_texto: "079ab33ef15fe7f37cd86191c335a6e1a8d166b19d35697b171d06f31ce0cd6c"
+sha256_texto: "4c825edd192dda31fc90e8cdb7972f42bbe79486056e21c2e32859d7b0b5f3e5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ AUTORIZA O PODER EXECUTIVO MUNICIPAL A CELEBRAR CONVÊNIO COM O SERVIÇO NACIONA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Poder Executivo Municipal autorizado a firmar celebrar convênio com o Serviço Nacional de Aprendizagem – SENAC e co a Santa Casa de Misericórdia de Campinas, com o objetivo de viabilizar no Município:
+**Artigo 1º** - Fica o Poder Executivo Municipal autorizado a firmar celebrar convênio com o Serviço Nacional de Aprendizagem – SENAC e co a Santa Casa de Misericórdia de Campinas, com o objetivo de viabilizar no Município:
 
-I – a restauração e criação de condições para a preservação de patrimônio histórico­cultural do município, representado pelo imóvel de propriedade da Santa Casa de Misericórdia de Campinas, situado na Rua Padre Vieira, nº 1277;
+I – a restauração e criação de condições para a preservação de patrimônio histórico-cultural do município, representado pelo imóvel de propriedade da Santa Casa de Misericórdia de Campinas, situado na Rua Padre Vieira, nº 1277;
 
-II – a instalação de um Centro de Desenvolvimento profissional para formação de mão­de­obra especializada a ser utilizada pelo mercado;
+II – a instalação de um Centro de Desenvolvimento profissional para formação de mão-de-obra especializada a ser utilizada pelo mercado;
 
-III – a criação, concomitantemente, de um espaço historicamente compatível com o desenvolvimento de atividades sócio­culturais do município;
+III – a criação, concomitantemente, de um espaço historicamente compatível com o desenvolvimento de atividades sócio-culturais do município;
 
-IV – a geração de recursos para a continuidade da prestação de serviços médico­ assistenciais por parte da Santa Casa de Misericórdia de Campinas.
+IV – a geração de recursos para a continuidade da prestação de serviços médico-assistenciais por parte da Santa Casa de Misericórdia de Campinas.
 
-**Artigo 2º** ­ Em razão do convênio, cuja celebração ora é autorizada, incumbirá a cada um dos celebrantes as seguintes responsabilidades:
+**Artigo 2º** - Em razão do convênio, cuja celebração ora é autorizada, incumbirá a cada um dos celebrantes as seguintes responsabilidades:
 
 I – ao Serviço Nacional de Aprendizagem Comercial (SENAC):
 
@@ -43,7 +43,7 @@ b) preservação permanente do imóvel a que se refere a alínea anterior durant
 
 c) Instalação e operação de um Centro de Desenvolvimento Profissional no prédio retro referido;
 
-d) Possibilitar a utilização, por parte da Prefeitura Municipal de Campinas e da Santa Casa de Misericórdia, do imóvel restaurado para a realização de eventos que integrem a agenda sócio­cultural do empreendimento;
+d) Possibilitar a utilização, por parte da Prefeitura Municipal de Campinas e da Santa Casa de Misericórdia, do imóvel restaurado para a realização de eventos que integrem a agenda sócio-cultural do empreendimento;
 
 e) pagamento à Santa Casa de Misericórdia de Campinas do valor de 150.000,00 (cento e cinqüenta mil reais).
 
@@ -55,23 +55,23 @@ b) respeitar o direito de preferência a favor do Serviço Nacional de Aprendiza
 
 c) c) manutenção e preservação do prédio a que se refere este convênio, após o decurso do prazo de sua vigência;
 
-d) destinação dos recursos advindos deste convênio para incrementação do atendimento médico­assistencial hoje desenvolvido pela entidade, contribuindo para a diminuição da demanda nas unidades médicas da municipalidade.
+d) destinação dos recursos advindos deste convênio para incrementação do atendimento médico-assistencial hoje desenvolvido pela entidade, contribuindo para a diminuição da demanda nas unidades médicas da municipalidade.
 
 III – à Prefeitura Municipal de Campinas, a título de contrapartida pelos benefícios sociais e culturais implantados na área de atuação do município:
 
-a) pagamento à Santa Casa de Misericórdia de Campinas do valor mensal correspondente a R$ 5.000,00 (cinco mil reais), a partir do 30º (trigésimo) mês da celebração do convênio, valor este a ser reajustado anualmente pelo IGPM ou outro índice que venha a substituí­lo;
+a) pagamento à Santa Casa de Misericórdia de Campinas do valor mensal correspondente a R$ 5.000,00 (cinco mil reais), a partir do 30º (trigésimo) mês da celebração do convênio, valor este a ser reajustado anualmente pelo IGPM ou outro índice que venha a substituí-lo;
 
 b) ressarcimento ao Serviço Nacional de Aprendizagem (SENAC) do valor de R$ 150.000,00 (cento e cinqüenta mil reais) a que se refere o artigo 2º, I, “e”, nos prazos e condições que vierem a sere fixados no termo do convênio.
 
-**Artigo 3º** ­ O prazo do convênio a ser celebrado será de 20 (vinte) anos contados da data de sua celebração, podendo ser prorrogado a critério das partes por prazo nunca superior ao prazo inicial.
+**Artigo 3º** - O prazo do convênio a ser celebrado será de 20 (vinte) anos contados da data de sua celebração, podendo ser prorrogado a critério das partes por prazo nunca superior ao prazo inicial.
 
-**Artigo 4º** ­ Findo o prazo fixado ou após a sua prorrogação, sem que o imóvel seja adquirido pelo Serviço Nacional de Aprendizado Comercial – SENAC, este reverterá à posse da Santa Casa de Misericórdia de Campinas, com todas as benfeitorias introduzidas, com exceção dos móveis e equipamentos de propriedade do SENAC.
+**Artigo 4º** - Findo o prazo fixado ou após a sua prorrogação, sem que o imóvel seja adquirido pelo Serviço Nacional de Aprendizado Comercial – SENAC, este reverterá à posse da Santa Casa de Misericórdia de Campinas, com todas as benfeitorias introduzidas, com exceção dos móveis e equipamentos de propriedade do SENAC.
 
-**Artigo 5º** ­ As despesas a cargo da Prefeitura Municipal de Campinas, com a celebração do convênio autorizado por esta lei, correrão por conta de dotação própria do orçamento vigente, suplementada se necessário.
+**Artigo 5º** - As despesas a cargo da Prefeitura Municipal de Campinas, com a celebração do convênio autorizado por esta lei, correrão por conta de dotação própria do orçamento vigente, suplementada se necessário.
 
-**Artigo 6º** ­ Todas as demais condições para celebração do convênio ora autorizado serão objeto de livre estipulação pela partes, desde que não contrariem as disposições e objetivos da presente lei.
+**Artigo 6º** - Todas as demais condições para celebração do convênio ora autorizado serão objeto de livre estipulação pela partes, desde que não contrariem as disposições e objetivos da presente lei.
 
-**Artigo 7º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 7º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de dezembro de 1995
 

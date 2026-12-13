@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6639"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6639/6639_texto_integral.pdf"
 sha256_fonte: "be88147f05ee0525a55053e9bfa9edada56f4f84e4d113af2989da225a28c609"
-sha256_texto: "981f11d1f8ade47433122ca650f27b58e7aedd1a49586071b9300b6cd542844a"
+sha256_texto: "591fb5bc12d50ab37edb56535a73dea807de102f0b4d47b660bb60a4c3f85990"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ARLINDO PIRES DE CAMARGO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Arlindo Pires de Camargo a Rua 2 do Conjunto Habitacional DIC V, com inicio na Rua Giocondo Dias e término na Rua 3.
+**Artigo 1º** - Fica denominada Rua Arlindo Pires de Camargo a Rua 2 do Conjunto Habitacional DIC V, com inicio na Rua Giocondo Dias e término na Rua 3.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de dezembro de 1995
 

@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1111"
 data: 1993-12-30
-ementa: "\"AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO ESTADUAL DE PLANEJAMENTO E ECO­NOMIA AGRÍCOLA DO ACRE - FUNCEPA E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO ESTADUAL DE PLANEJAMENTO E ECONOMIA AGRÍCOLA DO ACRE - FUNCEPA E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/699"

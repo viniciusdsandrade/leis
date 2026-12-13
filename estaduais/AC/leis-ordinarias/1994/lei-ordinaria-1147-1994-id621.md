@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1147"
 data: 1994-12-16
-ementa: "\"DISPÕE SOBRE O ENSINO DAS MODALIDA­DES ESPORTIVAS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"DISPÕE SOBRE O ENSINO DAS MODALIDADES ESPORTIVAS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/621"

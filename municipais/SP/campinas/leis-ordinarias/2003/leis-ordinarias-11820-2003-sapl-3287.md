@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3287"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3287/3287_texto_integral.pdf"
 sha256_fonte: "de2b881948a7c4d2268cadd20ef0a1a2ef3c569c1c547ddab4ddb6dffc4c6e69"
-sha256_texto: "423a837f9191577e8fa0596f0738d47bd176543084f0a6a55bb528fedbc86e72"
+sha256_texto: "63d17337bb015258e058497c563cdb6a23cedd7203c69bb4e55e8dccaecd2f5d"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.820 DE 17 DE DEZEMBRO DE 2003 DENOMINA PRAÇA POETA CAMILO GUIMARÃE
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Poeta Camilo Guimarães, a praça sem designação do arruamento e loteamento Vila Presidente Castelo Branco, situada entre R. Montese, Ls. 59 e 24 ­ Qd. 11, R. Collecchio, Ls. 25 e 61 ­ Qd. 12.
+**Art. 1º** - Fica denominada Praça Poeta Camilo Guimarães, a praça sem designação do arruamento e loteamento Vila Presidente Castelo Branco, situada entre R. Montese, Ls. 59 e 24 - Qd. 11, R. Collecchio, Ls. 25 e 61 - Qd. 12.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 02/10/556 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 02/10/556 Autoria: Vereador Romeu Santini

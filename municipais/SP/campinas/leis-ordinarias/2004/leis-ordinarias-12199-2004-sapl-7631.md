@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/7631"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7631/7631_texto_integral.pdf"
 sha256_fonte: "e829d230954b1b70202808428cc021f59ab99cd0637a714fda773369f17bbb16"
-sha256_texto: "5d367329342d44ec1d6aa170e74fb2bb18bc0847874210695e6668feeead993a"
+sha256_texto: "ff0a90e80df9174cce9a813cb4a72381e5df1ac32b4d31b838134e193e3e9d00"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.199 DE 30 DE DEZEMBRO DE 2004 DENOMINA PRAÇA MARCELO WEGHER UMA PRA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Marcelo Wegher, a Praça 05 do Arruamento e Loteamento Jd. Santa Genebra I, situada entre as Ruas Fiorindo Casotti, Dr. João Valente do Couto e Domingos Cazotti.
+**Art. 1º** - Fica denominada Praça Marcelo Wegher, a Praça 05 do Arruamento e Loteamento Jd. Santa Genebra I, situada entre as Ruas Fiorindo Casotti, Dr. João Valente do Couto e Domingos Cazotti.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3417 Autoria: Vereador Sebastião dos Santos
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3417 Autoria: Vereador Sebastião dos Santos

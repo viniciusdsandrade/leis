@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12614"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12614/12614_texto_integral.pdf"
 sha256_fonte: "f1ca1f12c0d1e0efa273d2701bbbfd6ebf3bde65216c65403b16420ecaea5425"
-sha256_texto: "d9e006f936f24e0fb11e9d36a4cc8bc76cb4752c170588d60f3e4600f7198e78"
+sha256_texto: "b6ff6b9b7694e57f72dcb9845ee285c1d03cae0c3eec003933a98e69c5c304a9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA ANTONIO PERUGGINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Antonio Peruggini a Rua 16 do Jardim Santa Rosa, com início na divisa leste do loteamento e término na divisa oeste do esmo loteamento.
+**Artigo 1º** - Fica denominada Rua Antonio Peruggini a Rua 16 do Jardim Santa Rosa, com início na divisa leste do loteamento e término na divisa oeste do esmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Maio de 1992
 

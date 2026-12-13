@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12371"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12371/12371_texto_integral.pdf"
 sha256_fonte: "d42040a755cc220572809d8e89793a39dd1563aa7086dc450de2dde10a9118db"
-sha256_texto: "2621f4ea85a8d5467db712ac62cc3cf74d80d3cb56b4d6b953b354ee2f58c85f"
+sha256_texto: "5e79bde4c325b63b16e3073ace81ba1d47eb4c8c0e99b99e23ded50a20cdbc93"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA CELSO LUGLIO” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Celso Luglio, a Rua 6 do Parque Res. Carvalho de Moura, com início na rua 1 e término na rua 5 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Celso Luglio, a Rua 6 do Parque Res. Carvalho de Moura, com início na rua 1 e término na rua 5 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Dezembro de 1.991.
 

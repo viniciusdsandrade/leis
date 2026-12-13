@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13018"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13018/13018_texto_integral.pdf"
 sha256_fonte: "cfef3fda7ce4a14d6ed10601e25cb633f8437d75dee4c92413837c7b83012c97"
-sha256_texto: "33c351f4320253eff1b4171e4b0c13319c5f2db94ceae4807fed3a47efb81c29"
+sha256_texto: "97c9c6d4b23c90c72b787b8d47f5359429ec6b0a47d8e9d2377125a7b5c8bcbd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO DE PAIS E AMIGOS 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal a ASSOCIAÇÃO DE PAIS E AMIGOS DOS MONGOLÓIDES “APAM”, com sede nesta cidade.
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal a ASSOCIAÇÃO DE PAIS E AMIGOS DOS MONGOLÓIDES “APAM”, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especificamente a Lei nº 5.514, de 03 de dezembro de 1984.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especificamente a Lei nº 5.514, de 03 de dezembro de 1984.
 
 Paço Municipal, 27 de abril de 1989 JACÓ BITTAR Prefeito Municipal
 

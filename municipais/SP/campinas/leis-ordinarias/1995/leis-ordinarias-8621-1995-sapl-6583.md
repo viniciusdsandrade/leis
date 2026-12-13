@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6583"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6583/6583_texto_integral.pdf"
 sha256_fonte: "8b44dc6f589f0a4cf51e17cc010a783b6db624ddef1223cae72e8ddc026e5396"
-sha256_texto: "12497c6d9248ea3da6acd8f2f3ae922f008f1c3527715fd250ff348096d8d2cb"
+sha256_texto: "f004cdd0ae2482235cdc9713776eac1b5f144b972ffb25fb16bf2db25472f0d4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JACQUES LACAN, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Jacques Lacan, a Rua 11 do Conjunto Habitacional Vida Nova, com início na Rua 10 e término na Rua Dr. Diber Tobias da Silva.
+**Artigo 1º** - Fica denominada Rua Jacques Lacan, a Rua 11 do Conjunto Habitacional Vida Nova, com início na Rua 10 e término na Rua Dr. Diber Tobias da Silva.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

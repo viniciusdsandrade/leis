@@ -17,11 +17,11 @@ Decr et o n9 11.426 de 02 de julho de 1986. Certifico, per? os devidos, fins, qu
 
 Cria o "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO" e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe são conferidas pelos arts. 60, inciso VI e 61 da Constitui­ ção do Estado, e; CONSIDERANDO a necessidade de se oferecer em oportunidades educacionais e de preparação profissional a adolescentes e adultos residentes nos Conjuntos Habitacionais "Valentina Figueiredo" E Ma\_n gabeira", desta Capital; CONSIDERANDO as pesquisas realizadas pela Escola de Servj\_ ço Público do Estado da Paraíba na referida área; CONSIDERANDO os propósitos do atual Governo no sentido de elevar, de maneira efetiva, o nível educacional, cultural e profis­ sional da população, proporcionando a expansão e o aperfeiçoamento do ensino, a formação e o aperfeiçoamento profissional, bem como o amparo e assistência educacional e material a estudantes carentes de recursos;
+O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe são conferidas pelos arts. 60, inciso VI e 61 da Constituição do Estado, e; CONSIDERANDO a necessidade de se oferecer em oportunidades educacionais e de preparação profissional a adolescentes e adultos residentes nos Conjuntos Habitacionais "Valentina Figueiredo" E Ma\_n gabeira", desta Capital; CONSIDERANDO as pesquisas realizadas pela Escola de Servj\_ ço Público do Estado da Paraíba na referida área; CONSIDERANDO os propósitos do atual Governo no sentido de elevar, de maneira efetiva, o nível educacional, cultural e profissional da população, proporcionando a expansão e o aperfeiçoamento do ensino, a formação e o aperfeiçoamento profissional, bem como o amparo e assistência educacional e material a estudantes carentes de recursos;
 
 D E C R E T A :
 
-**Art. 12** - Fica criado o "CENTRO PROFISSIONALIZANTE VALEN­ TINA FIGUEIREDO", órgão subordinado à Secretaria da Educação, tendo por finalidades:
+**Art. 12** - Fica criado o "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO", órgão subordinado à Secretaria da Educação, tendo por finalidades:
 
 a) ministrar cursos regulares e/ou profissionalizantes de 19 e 29 Grau s;
 
@@ -41,7 +41,7 @@ c) Psicólogo
 
 d) Técnico em Educação
 
-II - Coordenadoria Administrativa, dirigida por um Coorde­ nador, símbolo DAS-6.
+II - Coordenadoria Administrativa, dirigida por um Coordenador, símbolo DAS-6.
 
 III - Coordenador ia de Estágios, dirigida por um Coordenador, símbolo DAS-6.
 
@@ -71,7 +71,7 @@ e) Um representante da Comunidade
 
 **§ 25** - Os membros do Conselho Técnico Consultivo serão de signados pelo Secretário da Educação, para um período de 02 (dois ) anos, permitida a recondução.
 
-**§ 35** - A organização e a competência das unidades que in tegram a estrutura administrativa do "CENTRO PROFISSIONALIZANTE VA LENTINA FIGUEIREDO", bem como as atribuições dos respectivos diri­ gentes, serão definidos por ato do Secretário da Educação.
+**§ 35** - A organização e a competência das unidades que in tegram a estrutura administrativa do "CENTRO PROFISSIONALIZANTE VA LENTINA FIGUEIREDO", bem como as atribuições dos respectivos dirigentes, serão definidos por ato do Secretário da Educação.
 
 **Art. 45** - Constituem receitas do "CENTRO PROFISSICNNALI- ZANTE" .
 
@@ -81,9 +81,9 @@ II - doações, auxílios, subvenções e contribuições de enti dades pública
 
 III - rendas eventuais, inclusive oriundas de prestações de serviços ;
 
-**Art. 5** 5 - 0 Secretário da Educação baixará os atos neces­ sários ao prefeito cumprimento deste Decreto.
+**Art. 5** 5 - 0 Secretário da Educação baixará os atos necessários ao prefeito cumprimento deste Decreto.
 
-**Art. 65** - Revogadas as disposições em contrário, este D e ­ creto entrará em vigor na data de sua publicação.
+**Art. 65** - Revogadas as disposições em contrário, este D e - creto entrará em vigor na data de sua publicação.
 
 PALÁCIO DA REDENÇÃO, João Pessoa, Capital do Estado da Pa, raíba em 02 de julljio de 1986; 985 da Proclamação àflíRepúb 1 ica.
 

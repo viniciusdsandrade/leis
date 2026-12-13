@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3347"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3347/3347_texto_integral.pdf"
 sha256_fonte: "128bd4263ddaac4677f9a46eb50a1e0e3b48adebb14eeebbf599624c72e38d44"
-sha256_texto: "70da628e9c286dbe104ae33886d81a80e07782ef0ea88475c3bdfa0136dc9167"
+sha256_texto: "b9413bd26df4f4432bcf11d7cdea19585a1032bf18b00e6c5fe9b26f6e3ccfe3"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.856 DE 31 DE DEZEMBRO DE 2003 DENOMINA RUA RUTH PAIVA ZUPPI UMA VIA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Ruth Paiva Zuppi, a Rua 06 do loteamento e arruamento Novo Mundo, com início na Rua Laila Samara Tuma e término na Rua Paulo Barssi.
+**Art. 1º** - Fica denominada Rua Ruth Paiva Zuppi, a Rua 06 do loteamento e arruamento Novo Mundo, com início na Rua Laila Samara Tuma e término na Rua Paulo Barssi.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 29269/01 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 29269/01 Autoria: Vereador Romeu Santini

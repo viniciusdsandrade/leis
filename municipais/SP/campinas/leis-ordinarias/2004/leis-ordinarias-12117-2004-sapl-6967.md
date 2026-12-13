@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6967"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6967/6967_texto_integral.pdf"
 sha256_fonte: "81b4fb68ef727cafe76bd5d9ef7154878ab4f8342a5d58b78fd99b93dc00d651"
-sha256_texto: "3fe3d11830e3a58239a487a54a10a373182362d63116fdec9a7df1834aa0854d"
+sha256_texto: "d5fd8f91030c1e428b180f95a3b3c02073a70330c62246b3ec62eb2238491aa5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.117 DE 15 DE OUTUBRO DE 2004 REVOGA O ARTIGO 2º. DA LEI Nº. 4707, 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica revogado o artigo 2º da Lei nº. 4.707, de 24 de março de 1977, com base no § 1º do artigo 3º do mesmo diploma legal.
+**Art. 1º** - Fica revogado o artigo 2º da Lei nº. 4.707, de 24 de março de 1977, com base no § 1º do artigo 3º do mesmo diploma legal.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 15 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3897 Autoria: Vereador Carlos Francisco Signorelli
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 15 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3897 Autoria: Vereador Carlos Francisco Signorelli

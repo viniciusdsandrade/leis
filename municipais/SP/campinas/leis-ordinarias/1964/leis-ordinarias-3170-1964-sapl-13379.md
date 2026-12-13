@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 265/64 PROCESSO 188
 fonte: "https://sapl.campinas.sp.leg.br/norma/13379"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13379/13379_texto_integral.pdf"
 sha256_fonte: "aec983b47e27a2bdf6073e10b3fd958b743a15d030536cd7a4627453c4b838f2"
-sha256_texto: "1fe532d5a1cdab6b312bc3e17539c6560a305137c7f8fbf95f1cd970e341aedf"
+sha256_texto: "138db1a2c35ae40cc44428a92e0089f07e17519b0f754b0e6af7dd8970d0c51a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE LINCOLN CLAUDINO GOMES JÚNIOR A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Lincoln Claudino Gomes Júnior a Rua 33 do Parque da Figueira, a qual tem início na Rua Santa Cruz das Palmeiras.
+Artigo 1°- Fica denominada Lincoln Claudino Gomes Júnior a Rua 33 do Parque da Figueira, a qual tem início na Rua Santa Cruz das Palmeiras.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de dezembro de 1964.
 

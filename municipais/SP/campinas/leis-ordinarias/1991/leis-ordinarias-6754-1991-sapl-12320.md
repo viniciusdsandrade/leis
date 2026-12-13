@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12320"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12320/12320_texto_integral.pdf"
 sha256_fonte: "143ce7bc2cf453a476c088c2629a3ecbc6ec8c7dd31f32c0207be3eb46d6e53d"
-sha256_texto: "9b203e6d254f7ce852c6dc609f2d01aa788b6550cfe0a4efdb05cf7c9effa635"
+sha256_texto: "14cb5e946a8e837209ee3d5c1dcb874c44f21e660808a401645475d4928ea054"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “SEARA ESPÍRITA JOANNA DE �
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal a “Seara Espírita Joanna de Ângelis”.
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal a “Seara Espírita Joanna de Ângelis”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1991
 

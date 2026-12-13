@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; texto do PDF anexado no
 fonte: "https://sapl.campinas.sp.leg.br/norma/7702"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7701/7701_texto_integral.pdf"
 sha256_fonte: "e0f78837b2c077b0f6331f36afeb6f5c69de3eebd215b57cef3e62cad8288724"
-sha256_texto: "8d8d6318fea2c9155bc963f6f8883ce33141b0b358ad8153a0a13806dfb6803e"
+sha256_texto: "3010e1cf70da2324f8812e47307e15408a50b7363fa15b22425b3336f11e3c72"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ FABER DE ALMEIDA PRADO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMP
 
 A Câmara municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Faber de Almeida Prado, a Rua 16 do Parque do Taquaral, com início na Avenida 1 e término na Rua 31 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua José Faber de Almeida Prado, a Rua 16 do Parque do Taquaral, com início na Avenida 1 e término na Rua 31 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 8 de setembro de 1993
 

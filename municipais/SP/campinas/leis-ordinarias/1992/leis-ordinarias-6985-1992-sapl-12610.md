@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12610"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12610/12610_texto_integral.pdf"
 sha256_fonte: "20277a08f3a1c37eb56f6112408455d3855292aca683465f4996b75743d99148"
-sha256_texto: "a7e6c30987d3539d7c7d0fb5a721d3b8797bc0f5115cd6cc59e1fea3f5a2256d"
+sha256_texto: "9419c7289d6621c23f426afe925cfeeab46bd965fe907b09b5b15129bc82f857"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADA ANTONIO LOPES DA SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Antonio Lopes da Silva”, a Rua 03 do Jardim Santa Rosa, com início á Rua 02 e término à Rua 08 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Antonio Lopes da Silva”, a Rua 03 do Jardim Santa Rosa, com início á Rua 02 e término à Rua 08 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Maio de 1992
 

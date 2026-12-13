@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4372"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4413/text"
 sha256_fonte: "81443f13d2073178666749ccde49d5b8561b15f1176d2ceac6d6bcdedbd728db"
-sha256_texto: "b78c10c25b5812396c99961aa7cd6872aeeffc3590c9cc735f0226063e9fbad8"
+sha256_texto: "e46a610fe9de3d402e47469fc8089c8b1bd0181300995f73ecc18282bf22081f"
 capturado_em_fonte: "2026-10-27T22:04:47.928679-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica denominada de Rua AMARO FAUSTO CAVALCANTI a atual Rua 4, na Vila da COHAB n
 
 Art. 2º.
 
-Esta lei entrará em vigor na data de sua pu­blicação.
+Esta lei entrará em vigor na data de sua publicação.
 
 
 Art. 3º.

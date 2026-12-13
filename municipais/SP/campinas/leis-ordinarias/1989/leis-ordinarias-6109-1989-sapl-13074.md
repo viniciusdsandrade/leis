@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13074"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13074/13074_texto_integral.pdf"
 sha256_fonte: "17f3d78f299103c0f706472dcb18568876d061d1395ae29a32961c0dcfbd5398"
-sha256_texto: "d1a5c0e96aa4dc95078b02db2b16ad0b829167fce37e4e7a4ffd2ba88d26c0f3"
+sha256_texto: "952967c067cf218f732c9ccdb4770b4944ff42ed5ce121372349cfca1bfc7f6b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ RECONHECE REPRESENTATIVIDADE DAS SOCIEDADES AMIGAS DE BAIRRO JUNTO À PREFEITURA
 
 A Câmara Municipal manteve e eu, Alcides Mamizuka, seu Presidente, promulgo nos termos do § 5º do artigo 30, do Decreto Lei Complementar Estadual nº 09, de 31 de dezembro de 1969, a seguinte lei:
 
-**Artigo 1º** ­ Fica assegurada a representatividade de moradores junto à Prefeitura Municipal, através das Sociedades Amigas de Bairro e Conselho das Sociedades de Bairro.
+**Artigo 1º** - Fica assegurada a representatividade de moradores junto à Prefeitura Municipal, através das Sociedades Amigas de Bairro e Conselho das Sociedades de Bairro.
 
-**Artigo 2º** ­ A representatividade assegurada através desta lei, deverá ser atribuída à entidades que tenham estatutos devidamente registrados e que sejam reconhecidas como de utilidade pública municipal.
+**Artigo 2º** - A representatividade assegurada através desta lei, deverá ser atribuída à entidades que tenham estatutos devidamente registrados e que sejam reconhecidas como de utilidade pública municipal.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 26 de outubro de 1989 ALCIDES MAMIZUKA Presidente
 

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 09 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 853 DE 07 DE MAIO DE 2024 Dispõe sobre a concessão de Título de Cidadão Honorário Piauiense ao Cel. PM Paulo Fernando Moura Queiroz​.
+DECRETO LEGISLATIVO Nº 853 DE 07 DE MAIO DE 2024 Dispõe sobre a concessão de Título de Cidadão Honorário Piauiense ao Cel. PM Paulo Fernando Moura Queiroz.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 

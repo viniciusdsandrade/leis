@@ -151,7 +151,7 @@ I - renúncia a quaisquer alegações de direito, atuais ou futuras, sobre as qu
 
 II - renúncia a direitos disponíveis nos processos administrativos de constituição de créditos nas autarquias e fundações públicas federais iniciados até a data da publicação desta Portaria Normativa, nos termos do art. 51 da Lei nº 9.784, de 29 de janeiro de 1999, para que os créditos sejam constituídos, inscritos em dívida ativa e incluídos na transação.
 
-**Parágrafo único.** Em caso de inadimplência, a inclusão no Cadastro Informativo de créditos não quitados do setor público federal ­ Cadin, quando se tratar da situação indicada no inciso II, far-se-á em até trinta dias após o dia seguinte à data de vencimento prevista no art. 7º.
+**Parágrafo único.** Em caso de inadimplência, a inclusão no Cadastro Informativo de créditos não quitados do setor público federal - Cadin, quando se tratar da situação indicada no inciso II, far-se-á em até trinta dias após o dia seguinte à data de vencimento prevista no art. 7º.
 
 **Art. 12.** O prazo para requerimento de adesão à transação extraordinária de que trata esta Portaria Normativa ficará aberto no período de 21 de outubro de 2024 a 31 de dezembro de 2024.
 

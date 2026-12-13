@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6520"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6520/6520_texto_integral.pdf"
 sha256_fonte: "dc4101759041a1576ef008ddab9a503ea30fd0d5e1fa10049b121eaa58d84796"
-sha256_texto: "20e02e96f743e13968a2d171397cd53fa38f955382948af01260382e13129cea"
+sha256_texto: "afb68a3293646a6c051fd961ebb6992b1e5748788f9b6621efb994a3ebbdeea3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA NILDEVAN FRANCISCÂNGELO JÚNIOR, UMA VIA PÚBLICA DO MUNICÍPIO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Nildevan Franciscângelo Júnior, a Rua 59 do Conjunto Habitacional DIC V, com início na Rua 58 e término na Rua Suraia Cury Costa.
+**Artigo 1º** - Fica denominada Rua Nildevan Franciscângelo Júnior, a Rua 59 do Conjunto Habitacional DIC V, com início na Rua 58 e término na Rua Suraia Cury Costa.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 08 de novembro de 1995
 

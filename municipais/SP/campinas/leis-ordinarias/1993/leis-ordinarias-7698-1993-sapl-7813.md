@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7813"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7813/7813_texto_integral.pdf"
 sha256_fonte: "4be264f3e4406c020cce0134f06048ad0638f2a9be57ebcba0d01f0f1388b80b"
-sha256_texto: "33a17d620ed85b0996ee96c30f391f79bc7c7e6431539828fdd1d3a71f16c094"
+sha256_texto: "3ace27df3d0cdc9a50ed32181c0c54cce05ac07fbcaee54bca547de29fd65619"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ALZIRA GIACOMETTI GIRARDI, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Alzira Giacometti Girardi, a Rua 20 do Parque Residencial Vila União, com início na Rua 17 e término na Rua 19 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Alzira Giacometti Girardi, a Rua 20 do Parque Residencial Vila União, com início na Rua 17 e término na Rua 19 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário:
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário:
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1993.
 

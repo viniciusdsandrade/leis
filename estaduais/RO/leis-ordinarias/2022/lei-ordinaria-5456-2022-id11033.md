@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Parágrafo único.** Os recursos necessários à execução do disposto no caput decorrerão de anulação parcial de dotações orçamentárias, indicadas no Anexo I e nos valores especificados.
 
-**Art. 2°** Ficam criadas, no orçamento anual do exercício de 2022, Lei n° 5.246, de 10 de janeiro de 2022, bem como no plano plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019, as ações 1507 - CONSTRUIR FÓRUNS DIGITAIS, 1508 - CONSTRUIR NOVO FÓRUM DE COLORADO DO OESTE/RO, 1509 - CONSTRUIR NOVO FÓRUM DE NOVA MAMORÉ/RO e 1517 - ADEQUAR AMBIENTES DE REPRESENTAÇÃO DO EDIFÍCIO SEDE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA​, as quais ficarão inseridas no Programa 2065 - APRIMORAMENTO DA ESTRUTURA DO PJRO, na unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU, com detalhamento indicado no Anexo III.
+**Art. 2°** Ficam criadas, no orçamento anual do exercício de 2022, Lei n° 5.246, de 10 de janeiro de 2022, bem como no plano plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019, as ações 1507 - CONSTRUIR FÓRUNS DIGITAIS, 1508 - CONSTRUIR NOVO FÓRUM DE COLORADO DO OESTE/RO, 1509 - CONSTRUIR NOVO FÓRUM DE NOVA MAMORÉ/RO e 1517 - ADEQUAR AMBIENTES DE REPRESENTAÇÃO DO EDIFÍCIO SEDE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA, as quais ficarão inseridas no Programa 2065 - APRIMORAMENTO DA ESTRUTURA DO PJRO, na unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU, com detalhamento indicado no Anexo III.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

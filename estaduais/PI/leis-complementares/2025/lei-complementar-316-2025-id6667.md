@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 316, DE 18 DE JUNHO DE 2025
 
-Dispõe sobre a organização administrativa dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública da Comarca de Teresina​.
+Dispõe sobre a organização administrativa dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública da Comarca de Teresina.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2353"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2254/text"
 sha256_fonte: "312cbf5e5146e69d88ccd41582dbfd7afa3b31d66cee87a51a36a3131b0e3deb"
-sha256_texto: "2ebd38479c248a0de6f549dc2bbb2e77c7b2452a5d1fd5b2172e8ed51af5f790"
+sha256_texto: "ae5afbc1ad8848b9483a64ce2f2f4b58674caff3b2e61c898b06f3a57df884a3"
 capturado_em_fonte: "2026-10-27T21:55:39.003551-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO ESTADO DE PERNAMBUCO, SR. JA
 
 Art. 1º.
 
-Fica o Poder Executivo Municipal, autorizado a efetuar a doação de uma gleba de terra, composta da parte de terreno próprio, de parte da marinha e respec­tivos alagados da propriedade denominada Pontezinha, conhecida como Loteamento Popular Santa Rosa - Pontezinha, neste Município, perfazendo uma área de 87.818.117 m², com os seguintes limites e confrontações: ao Sul, limitada pela estrada Recife - Cabo; a Sudoeste com os terrenos da fábrica Pernambuco Powder Factory e nos demais quadrantes pelas camboas existentes entre ambas as propriedades; para definir as linhas limites, foram determinados os polígonos P-1, P-2 e P-3, de terrenos alagados e o polígono P-IVV do terreno de marinha, ficando o terreno próprio perfeitamente definido pela configuração interna do polígono dos terrenos de marinha e pela supracitada estrada Recife - Cabo.
+Fica o Poder Executivo Municipal, autorizado a efetuar a doação de uma gleba de terra, composta da parte de terreno próprio, de parte da marinha e respectivos alagados da propriedade denominada Pontezinha, conhecida como Loteamento Popular Santa Rosa - Pontezinha, neste Município, perfazendo uma área de 87.818.117 m², com os seguintes limites e confrontações: ao Sul, limitada pela estrada Recife - Cabo; a Sudoeste com os terrenos da fábrica Pernambuco Powder Factory e nos demais quadrantes pelas camboas existentes entre ambas as propriedades; para definir as linhas limites, foram determinados os polígonos P-1, P-2 e P-3, de terrenos alagados e o polígono P-IVV do terreno de marinha, ficando o terreno próprio perfeitamente definido pela configuração interna do polígono dos terrenos de marinha e pela supracitada estrada Recife - Cabo.
 
 
 Art. 2º.

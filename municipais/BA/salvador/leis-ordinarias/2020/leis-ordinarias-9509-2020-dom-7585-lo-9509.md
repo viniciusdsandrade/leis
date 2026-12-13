@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "1d6427eda865b230c02c4c750cd6a8fd6cb05f01cef94ea7fcd8e6e93f5c59a3"
-sha256_texto: "d516b0552fe98e0d2cf2b28f8f355c932f7f81d1a2fd2b37c3fc19c1cd50ac2b"
+sha256_texto: "7e9f69a5e5a737790547fadd9cbb4a6e3032dc96d1d39943a4ed832ceca16a0e"
 publicacao: "DOM nº 7585 de 05/03/2020"
 data_publicacao: 2020-03-05
 codigo_identificador: "DOM-7585-LO-9509"
@@ -180,11 +180,11 @@ VI - fica proibida a circulação de veículos automotores e motocicletas, sendo
 
 VII -as edificações nesta ACPR serão destinadas, preferencialmente, a uso residencial e não poderão ultrapassar o gabarito de 04 (quatro) pavimentos, correspondendo à altura máxima de 12m (doze metros), com ocupação máxima de 30% (trinta por cento), aplicando-se, ainda, os seguintes parâmetros urbanísticos:
 
-a) ​ índice de permeabilidade mínimo de 40% (quarenta por cento)
+a)  índice de permeabilidade mínimo de 40% (quarenta por cento)
 
-b) ​ recuos: frontal de 4,00m (quatro metros), ambas as laterais de 1,50m (um metro e cinquenta centímetros) e fundo de 2,50m (dois metros e cinquenta centímetros);
+b)  recuos: frontal de 4,00m (quatro metros), ambas as laterais de 1,50m (um metro e cinquenta centímetros) e fundo de 2,50m (dois metros e cinquenta centímetros);
 
-c) ​ lote mínimo de 1.000,00m² (mil metros quadrados);
+c)  lote mínimo de 1.000,00m² (mil metros quadrados);
 
 d) Coeficiente de Aproveitamento Básico e Máximo - CAB e CAM de 1(um);
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1547"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/541/text"
 sha256_fonte: "184602a310a44fbe198f9ae91e2b2d095427e1087f3fd817b0ce4c529c0bc2d3"
-sha256_texto: "1b00c5edf194d97608e1c8ceb6ed24996c0e11eaaa180d2a80dcead0d396e525"
+sha256_texto: "27045dd666a561024ee297c75aeddab2cab030e094fd179ce23162786fcf760f"
 capturado_em_fonte: "2026-10-27T17:23:58.550786-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,8 +42,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 15 de março de 1973.    
+Prefeitura Municipal de Bicas, 15 de março de 1973.
   
-Ass: Manoel Pires Pereira   
+Ass: Manoel Pires Pereira
 Prefeito Municipal.
 

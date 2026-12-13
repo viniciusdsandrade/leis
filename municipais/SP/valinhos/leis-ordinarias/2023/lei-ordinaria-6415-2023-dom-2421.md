@@ -14,7 +14,7 @@ data_publicacao: "2023-03-21"
 fonte: "https://www.valinhos.sp.gov.br/portal/diario-oficial/ver/1637"
 fonte_texto: "https://www.valinhos.sp.gov.br/uploads/2421_21055902.pdf"
 sha256_fonte: "dc7e252c649e335ca245ddb49debd542bf261821449049a5eee033036a9f9220"
-sha256_texto: "01b45c63d21d37297b78d21f9e4d89629754c21079990e258ef9600f0c2a9794"
+sha256_texto: "19ba4983dff577719316a21a176f178974a0533c183228a3572888d18d8b2940"
 baixado_em: "2026-11-19"
 ---
 
@@ -30,7 +30,7 @@ FAZ SABER que a Câmara Municipal aprovou e ela sanciona e promulga a seguinte L
 
 **Art. 1º** Fica instituído o programa municipal de logística reversa, concedendo incentivo fiscal às empresas que, preenchendo os demais encargos, adotarem e estruturarem o sistema de retorno de materiais já utilizados para o processo produtivo e ainda, institui o selo “Empresa amiga do meio ambiente”.
 
-**Parágrafo único.** Entende-­se por logística reversa o instrumento de desenvolvimento econômico e social caracterizado por um conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, bem como o retorno dos produtos após o uso pelo consumidor, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada, de forma independente do serviço público de limpeza urbana e de manejo dos resíduos sólidos.
+**Parágrafo único.** Entende-se por logística reversa o instrumento de desenvolvimento econômico e social caracterizado por um conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, bem como o retorno dos produtos após o uso pelo consumidor, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada, de forma independente do serviço público de limpeza urbana e de manejo dos resíduos sólidos.
 
 **Art. 2º** Têm direito a um desconto progressivo e escalonado no pagamento do Imposto Sobre Serviços de Qualquer Natureza – ISSQN às empresas e pessoas jurídicas que comprovarem e cumprirem os seguintes requisitos:
 
@@ -60,7 +60,7 @@ V- a comprovação de implementação e, efetiva utilização do sistema há pel
 
 **Art. 9º** Para fazer jus ao incentivo previsto na presente lei, as pessoas jurídicas interessadas precisarão atualizar toda documentação e declarações junto ao órgão responsável, na forma e decreto regulamentar.
 
-**Art. 10.** Esta Lei poderá ser regulamentada no que couber, baixando-­se as normas que se fizerem necessárias.
+**Art. 10.** Esta Lei poderá ser regulamentada no que couber, baixando-se as normas que se fizerem necessárias.
 
 **Art. 11.** As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.
 

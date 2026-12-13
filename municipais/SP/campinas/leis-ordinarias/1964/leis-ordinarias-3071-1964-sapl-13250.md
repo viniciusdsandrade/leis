@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 31/64 PROCESSO 1811
 fonte: "https://sapl.campinas.sp.leg.br/norma/13250"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13250/13250_texto_integral.pdf"
 sha256_fonte: "ce348ba32fbb32ed6126c7458bf9f3107138c40eac3dd819b46e80f7c6abe821"
-sha256_texto: "9dfab49f39517bffdca5a0e2d1b1129d088cc1eb9c4074915ff18192dca3bef0"
+sha256_texto: "9e25d71462e283d381e47f727f9f84afaf28046e14573a894fdfbc320e80dee0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE DR. BENEDITO CUNHA CAMPOS A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Dr. Benedito unha Campos, a Rua 8 da Vila Anhanguera e Rua do mesmo número do Jardim Dom Neri que tem início na Avenida João Batista Moreto do Canto e término na Rua Rodion Podolski.
+**Artigo 1°** - Fica denominada Dr. Benedito unha Campos, a Rua 8 da Vila Anhanguera e Rua do mesmo número do Jardim Dom Neri que tem início na Avenida João Batista Moreto do Canto e término na Rua Rodion Podolski.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 14 de julho de 1964.
 

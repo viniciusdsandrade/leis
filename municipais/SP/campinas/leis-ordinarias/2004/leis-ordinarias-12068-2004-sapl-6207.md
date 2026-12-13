@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/6207"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6207/6207_texto_integral.pdf"
 sha256_fonte: "e18707f854b1c91cfa192d40a158245564dd6ac59ad3dbb01167682c4d3e0015"
-sha256_texto: "1e4ee6c3061fb5a23fa658a03fa46ad1883e157a7a795fcc5f02f604748a853b"
+sha256_texto: "734a04360f6e12d6156393489b5fed97e507b6dfb6208bf39f018807dade46b0"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº 12.068 DE 09 DE SETEMBRO DE 2004 DÁ DENOMINAÇÃO DE JENCABEMA FENZ (EL
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica DENOMINADO Centro de Saúde Jencabema Fenz (Elizabeth), o Centro de Saúde do Itajaí, situado na Rua Paulo Gliwkoff n° 160, no bairro Parque Itajaí.
+**Art. 1º** - Fica DENOMINADO Centro de Saúde Jencabema Fenz (Elizabeth), o Centro de Saúde do Itajaí, situado na Rua Paulo Gliwkoff n° 160, no bairro Parque Itajaí.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de Setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3440 AUTORIA: VEREADOR ROBERTO FRATI.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de Setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3440 AUTORIA: VEREADOR ROBERTO FRATI.

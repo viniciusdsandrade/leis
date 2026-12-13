@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5125"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/5125/5125_texto_integral.pdf"
 sha256_fonte: "980fd79b44a5e4e197c611588f75a00c2600b7ded8f2466303fc1dcda85a7a0a"
-sha256_texto: "48b87afa242f59b588305eb5e71295af0151d23e2ed0e5ce12a4f553d9270c89"
+sha256_texto: "17085ee8416b8682f4e0325cd9ee971597aa92e332dc1d949fe1441eeadc463e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.032 DE 21 DE JULHO DE 2004 REVOGA A LEI N°. 8.853, DE 05 DE JUNHO D
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica revogada a Lei nº. 8. 853, de 05 de junho de 1996, que “dispõe sobre a fixação de critérios para a criação de bolsões urbanos na área rural e dá outras providências”.
+**Art. 1º** - Fica revogada a Lei nº. 8. 853, de 05 de junho de 1996, que “dispõe sobre a fixação de critérios para a criação de bolsões urbanos na área rural e dá outras providências”.
 
-**Art. 2o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de julho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2820 Autoria: Prefeitura Municipal de Campinas
+**Art. 2o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de julho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2820 Autoria: Prefeitura Municipal de Campinas

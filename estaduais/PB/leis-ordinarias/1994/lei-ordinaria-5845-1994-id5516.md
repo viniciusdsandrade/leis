@@ -29,7 +29,7 @@ Art. 3Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106Q da Proclamação da Repúbli- ca.
 
-.~-e.r-­ C!CERO DE GOVERNADOR EM
+.~-e.r- C!CERO DE GOVERNADOR EM
 
 CAE/nvs
 

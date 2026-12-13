@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3127"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3127/3127_texto_integral.pdf"
 sha256_fonte: "ff4d9eb35b6c848c8339c14b399ae33b0564ec23d772485c8877368bcb644ac2"
-sha256_texto: "353ad143258042432e96abe4ede02b06a51451e42025977242b3536373b04053"
+sha256_texto: "8cb09f77a070f64d63e89d52af45a9dd598d352e3bf1f079e5ce4924c4c1cc6b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,24 +23,24 @@ LEI Nº. 11.789 DE 02 DE DEZEMBRO DE 2003 DISPÕE SOBRE A ADOÇÃO, PELA INICIAT
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a firmar com empresas e entidades privadas, convênios de adoção de bibliotecas e de mais equipamentos culturais objetivando possibilitar a manutenção e melhorias dos recursos existentes nas bibliotecas municipais, centros culturais, casas de cultura, escolas de educação artística, museus, teatros, galerias, casas históricas, arquivo histórico e demais equipamentos culturais do município.
+**Art. 1º** - Fica a Prefeitura Municipal de Campinas autorizada a firmar com empresas e entidades privadas, convênios de adoção de bibliotecas e de mais equipamentos culturais objetivando possibilitar a manutenção e melhorias dos recursos existentes nas bibliotecas municipais, centros culturais, casas de cultura, escolas de educação artística, museus, teatros, galerias, casas históricas, arquivo histórico e demais equipamentos culturais do município.
 
-**§ 1º** ­ Para os efeitos desta lei compreende­se como adoção o estabelecimento de vínculo entre a empresa e o equipamento cultural, garantindo­se, por conseqüência:
+**§ 1º** - Para os efeitos desta lei compreende-se como adoção o estabelecimento de vínculo entre a empresa e o equipamento cultural, garantindo-se, por conseqüência:
 
-I – adoção, o vínculo estabelecido entre equipamento cultural e a empresa, que visa: ­ proteção, manutenção e melhorias em seu acervo; ­ introdução de novas tecnologias e ­ manutenção dos próprios municipais e suas instalações em perfeito estado.
+I – adoção, o vínculo estabelecido entre equipamento cultural e a empresa, que visa: - proteção, manutenção e melhorias em seu acervo; - introdução de novas tecnologias e - manutenção dos próprios municipais e suas instalações em perfeito estado.
 
-**§ 2º** ­ A empresa poderá adotar um ou mais equipamentos culturais, assim como eleger uma ou mais áreas de definição, mencionadas no parágrafo anterior.
+**§ 2º** - A empresa poderá adotar um ou mais equipamentos culturais, assim como eleger uma ou mais áreas de definição, mencionadas no parágrafo anterior.
 
-**§ 3º** ­ Todos os materiais adquiridos nos termos da presente lei pela empresa adotante passarão a integrar o patrimônio público mediante doação.
+**§ 3º** - Todos os materiais adquiridos nos termos da presente lei pela empresa adotante passarão a integrar o patrimônio público mediante doação.
 
-**Art. 2º** ­ Enquanto durar a adoção a empresa poderá colocar à frente do equipamento cultural uma placa com seu nome e os seguintes dizeres: “Esta empresa tem responsabilidade social e zela pela sua formação cultural”.
+**Art. 2º** - Enquanto durar a adoção a empresa poderá colocar à frente do equipamento cultural uma placa com seu nome e os seguintes dizeres: “Esta empresa tem responsabilidade social e zela pela sua formação cultural”.
 
-**Art. 3º** ­ A Prefeitura Municipal tornará público a relação dos equipamentos culturais passíveis de adoção bem como os editais de adesão.
+**Art. 3º** - A Prefeitura Municipal tornará público a relação dos equipamentos culturais passíveis de adoção bem como os editais de adesão.
 
-**Art. 4º** ­ Os recursos advindos do cumprimento desta lei somente poderão ser aplicados nos projetos culturais nela previstos.
+**Art. 4º** - Os recursos advindos do cumprimento desta lei somente poderão ser aplicados nos projetos culturais nela previstos.
 
-**Art. 5º** ­ O Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias a contar de sua publicação.
+**Art. 5º** - O Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias a contar de sua publicação.
 
-**Art. 6º** ­ As despesas decorrentes do cumprimento da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 6º** - As despesas decorrentes do cumprimento da presente lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 7º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4980 Autoria: Vereador Pedro Serafim
+**Art. 7º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4980 Autoria: Vereador Pedro Serafim

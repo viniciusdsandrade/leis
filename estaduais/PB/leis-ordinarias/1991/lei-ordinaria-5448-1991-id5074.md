@@ -69,6 +69,6 @@ Art. 6Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as d
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de setembro de 1991; l03Q da Proclamação da RepÚ- blica.
 
-~-e.­ CICE RO Governador em exercício
+~-e.- CICE RO Governador em exercício
 
 Inaldo Rocha Leitão Secretário da Cidadania e Justiça

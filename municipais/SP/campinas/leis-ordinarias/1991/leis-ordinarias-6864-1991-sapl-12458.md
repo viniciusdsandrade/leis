@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12458"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12458/12458_texto_integral.pdf"
 sha256_fonte: "80b9d672ca397e3bdb5f073ba1ea7e0dd55d986ad76a9558e56d6656017a9c83"
-sha256_texto: "ff3af9a5ac78c4309aefe3b691ddfdb0f6ef09468c8fda2ed67bb0265d6a31a8"
+sha256_texto: "9d0cadd981aa198c29f46a5ed49e14ca3f466a6013bc6e9bae21d37104df03aa"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA ANTONIO ARLINDO” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Antonio Arlindo, a Rua 02 do Jardim Myrian Moreira da Costa, com início na Rua 22 e término na Rua 23 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Antonio Arlindo, a Rua 02 do Jardim Myrian Moreira da Costa, com início na Rua 22 e término na Rua 23 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Dezembro de 1.991.
 

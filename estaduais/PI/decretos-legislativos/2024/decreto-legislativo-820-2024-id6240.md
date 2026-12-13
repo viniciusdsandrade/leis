@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 04 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 820 DE 26 DE MARÇO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Senhora Maria Teresa de Freitas Lira, por relevantes serviços prestados ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 820 DE 26 DE MARÇO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Senhora Maria Teresa de Freitas Lira, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do estado do Piauí, saber que o Poder Legislativo, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu promulgo o seguinte:
 

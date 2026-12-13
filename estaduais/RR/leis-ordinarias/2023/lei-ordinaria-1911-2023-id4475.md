@@ -521,7 +521,7 @@ V - responsabilidade.
 
 **§ 2º** Em caso de afastamento considerado de efetivo exercício, sem prejuízo da respectiva remuneração, o servidor receberá a mesma nota obtida na última avaliação de desempenho, até que seja processada a sua primeira avaliação após o retorno.
 
-**§ 3º** ​Durante o exercício de cargo em comissão ou função de confiança, quando cedido, o servidor será avaliado pela chefia imediatamente superior à do cargo ou função que ocupa, que deverá observar as regras constantes desta lei.
+**§ 3º** Durante o exercício de cargo em comissão ou função de confiança, quando cedido, o servidor será avaliado pela chefia imediatamente superior à do cargo ou função que ocupa, que deverá observar as regras constantes desta lei.
 
 **§ 4º** O exercício de cargo de provimento em comissão ou função prevista no parágrafo anterior não suspende o estágio probatório nem a contagem do tempo para progressão na carreira.
 

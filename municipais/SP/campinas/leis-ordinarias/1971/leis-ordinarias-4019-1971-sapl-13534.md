@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26273 , PLO 10
 fonte: "https://sapl.campinas.sp.leg.br/norma/13534"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13534/13534_texto_integral.pdf"
 sha256_fonte: "1e5bb6fd3dc8495f87fcff71eaa0b2e7aa7e31e98f9c59fdd3e9d901fe481260"
-sha256_texto: "e7dcb91d886a6a07c34accec34e8b3dd45a7c2f80dc0756a60b0863a25093837"
+sha256_texto: "38a39327c77461009c060a186fc3b305fbb84c39c3b1fcabe6271663e6cc1e8d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA A PREFEITURA MUNICIPAL A FIRMAR CONVÊNIO COM O MOVIMENTO ASSISTENCIAL 
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DE CAMPINAS PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a firmar convênio com o Movimento Assistencial Espírita “Maria Rosa” para execução de obras de caráter assistencial.
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas autorizada a firmar convênio com o Movimento Assistencial Espírita “Maria Rosa” para execução de obras de caráter assistencial.
 
-**Artigo 2º** ­ A Prefeitura Municipal, firmado o convênio, obrigar­se­á a uma contribuição mensal nunca inferior a Cr$ 500,00 (quinhentos cruzeiros).
+**Artigo 2º** - A Prefeitura Municipal, firmado o convênio, obrigar-se-á a uma contribuição mensal nunca inferior a Cr$ 500,00 (quinhentos cruzeiros).
 
-**Artigo 3º** ­ As despesca com a execução desta lei correrão por conta da verba 09.1.3/3140/8 V. ­ convênio com obras de caráter assistencial do orçamento vigente.
+**Artigo 3º** - As despesca com a execução desta lei correrão por conta da verba 09.1.3/3140/8 V. - convênio com obras de caráter assistencial do orçamento vigente.
 
-**Artigo 4º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 8 de setembro de 1.971
 

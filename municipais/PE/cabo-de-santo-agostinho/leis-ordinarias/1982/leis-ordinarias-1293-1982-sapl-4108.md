@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4108"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4158/text"
 sha256_fonte: "96f76e59b688d25ee71a9385e9d3d46ce2d77f84ef1ab1b23e1e972a0e4c8e8f"
-sha256_texto: "c2d3155b5f31e63cab978409a3d76a6ead02d7e45977a1d2ff2e8789f973a920"
+sha256_texto: "927cb682984bd0f1ac7e384ad488141ecca0429e3b2643b92d6c9d86b6c94e20"
 capturado_em_fonte: "2026-10-27T22:07:54.159025-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, no uso de suas atribuições legais, faço sab
 
 Art. 1º.
 
-Fica o Chefe do Poder Executivo Municipal, au­torizado a doar o Lote de Terreno 20 desta Prefeitura, localizado na Quadra "A" do Loteamento Chaves do Rei no Bairro da Charneca à Igreja Católica Apostólica Romana.
+Fica o Chefe do Poder Executivo Municipal, autorizado a doar o Lote de Terreno 20 desta Prefeitura, localizado na Quadra "A" do Loteamento Chaves do Rei no Bairro da Charneca à Igreja Católica Apostólica Romana.
 
 
 § 1º
@@ -42,7 +42,7 @@ O Lote de Terreno de que trata este artigo se destinará para a construção de 
 O Lote citado no "Caput" deste artigo possui a seguinte área e confrontações:  
   
 \- Área-192 m² (Cento e noventa e dois metros quadrados);  
-\- Confrontações - Na frente limita-se com uma rua proje­tada; no lado direito com o lote-19; no lado esquerdo com o Lote-21; e ao fundo com o Lote-42.
+\- Confrontações - Na frente limita-se com uma rua projetada; no lado direito com o lote-19; no lado esquerdo com o Lote-21; e ao fundo com o Lote-42.
 
 
 Art. 2º.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR APARE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6492"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6492/6492_texto_integral.pdf"
 sha256_fonte: "cb2278d669641fe9bfe82215a93af0586deea6427425d4554a9958768b6eac19"
-sha256_texto: "a98e8484b22059c22db2eab6d4ca5f70bb3d915380e4096404332d8378d1e7e7"
+sha256_texto: "d679a79f3dbebf43f11eb9f1971e702b64c78569b589a4ab46d73ddb46aa69cc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA FERNANDO FERREIRA DA SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Fernando Ferreira da Silva a Rua 7 do loteamento Jardim Marajó, com início na Rua 1 e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Fernando Ferreira da Silva a Rua 7 do loteamento Jardim Marajó, com início na Rua 1 e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

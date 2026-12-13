@@ -47,4 +47,4 @@ aguas do Rio do Peixe; segue por este até encontrar a Estrada de Rodagem BR-230
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994 ; 106. da Proclamação da Repúbl ica.
 
-~.e­ CíCERO DE GOVERNADOR
+~.e- CíCERO DE GOVERNADOR

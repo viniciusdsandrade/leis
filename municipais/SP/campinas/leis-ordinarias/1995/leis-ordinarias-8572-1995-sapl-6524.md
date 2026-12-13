@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6524"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6524/6524_texto_integral.pdf"
 sha256_fonte: "2ab446b636b4dd880ab2959e25ab0045da248d0356ecf0909947c396c87807e3"
-sha256_texto: "3c7cb3cd035fecc8502c65060a53a3b12f74708f7473a45ac166767dbd18ed16"
+sha256_texto: "a2c7a993c644169aa5a1e8203bf36bd16e3b9948de43b2e2f32ed7603939a53d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MARIA DA GLÓRIA PENTEADO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada RUA MARIA DA GLÓRIA PENTEADO a Rua 16 do Jardim Campo Belo, 3ª Parte, 16 do Jardim Campo Belo, 2ª Gleba e a 35 da Cidade Singer, com início na divisa do primeiro e término na Rua 19 do último.
+**Artigo 1º** - Fica denominada RUA MARIA DA GLÓRIA PENTEADO a Rua 16 do Jardim Campo Belo, 3ª Parte, 16 do Jardim Campo Belo, 2ª Gleba e a 35 da Cidade Singer, com início na divisa do primeiro e término na Rua 19 do último.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 08 de novembro de 1995
 

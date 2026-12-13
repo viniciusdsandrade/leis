@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13760"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13760/13760_texto_integral.pdf"
 sha256_fonte: "f5720eac49218f8e8021435f29f04b60da244527572ea736316104c3db2515b5"
-sha256_texto: "faeff3b9aaa2bc74a44e27f2c71050205cbb69b94746737df24ed822a9285667"
+sha256_texto: "5bc4cd57697df483bcc5611cc0be9b6ed1408926e040e2898d6b42cd3e760422"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ CONCEDE ISENÇÃO DE DÉBITO FISCAL À ESCOLA PREPARATÓRIA DE CADETES DO EXÉRC
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica concedida isenção do débito fiscal e dos acréscimos de juros, multas e correção monetária, referente à taxa de pavimentação, devida por serviços executados nas Avenidas Luiz Smanio, Getúlio Vargas e papa Pio XII, de responsabilidade da Escola Preparatória de cadetes do Exercito.
+**Artigo 1º** - Fica concedida isenção do débito fiscal e dos acréscimos de juros, multas e correção monetária, referente à taxa de pavimentação, devida por serviços executados nas Avenidas Luiz Smanio, Getúlio Vargas e papa Pio XII, de responsabilidade da Escola Preparatória de cadetes do Exercito.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 27 de dezembro de 1972
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE DO PREFEITO
 
-Número de toques ­ 851
+Número de toques - 851
 

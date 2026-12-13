@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12573"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12573/12573_texto_integral.pdf"
 sha256_fonte: "4ecf03b29015f2839ceafaa6a22145b45bc93b00b991cb2c54f45253d0db3e02"
-sha256_texto: "d523be93d8991b24ca1ba2be31c2618968ae6faba20bbb6bc05aa70d0867a3f8"
+sha256_texto: "a9d92a03d93a9ee427397e7be9c181fc7dd29d0bc5b100e1ca749ec783889171"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO DOS DIRIGENTES AD
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de Utilidade Pública Municipal a Associação dos Dirigentes Administrativos e Financeiros de Campinas e Região.
+**Artigo 1º** - Fica declarado órgão de Utilidade Pública Municipal a Associação dos Dirigentes Administrativos e Financeiros de Campinas e Região.
 
-**Artigo 2º** ­ esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de ABRIL de 1992
 

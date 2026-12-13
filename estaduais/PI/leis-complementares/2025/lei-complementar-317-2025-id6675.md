@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 317, DE 24 DE JUNHO DE 2025
 
-Altera a Lei Complementar nº 59, de 30 de novembro de 2005, que institui a organização da Defensoria Pública do Estado do Piauí, disciplina a carreira de Defensor Público, estabelece o regime jurídico de seus membros e dá outras providências​.
+Altera a Lei Complementar nº 59, de 30 de novembro de 2005, que institui a organização da Defensoria Pública do Estado do Piauí, disciplina a carreira de Defensor Público, estabelece o regime jurídico de seus membros e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, SEVERO MARIA EULÁLIO NETO, Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte
 

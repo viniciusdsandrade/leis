@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7804"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7804/7804_texto_integral.pdf"
 sha256_fonte: "c882c1948f11f42d170ad1719d18b0272b5cc0746b5ffea00d77c5eb2f4cbf4a"
-sha256_texto: "dffc66a51b0d7292b98c8544e8c6f1edf0163ad222379494613d690f2840c19b"
+sha256_texto: "90a0ce998b442afc20679b06f67379b47bb69eefe628e43ba86f5a12e065a6da"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA EUCLIDES ARRUDA DE ALMEIDA, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Euclides Arruda de Almeida, a Rua 35 do Parque residencial Vila União, com início na Rua 26 e término na rua 32 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Euclides Arruda de Almeida, a Rua 35 do Parque residencial Vila União, com início na Rua 26 e término na rua 32 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1993.
 

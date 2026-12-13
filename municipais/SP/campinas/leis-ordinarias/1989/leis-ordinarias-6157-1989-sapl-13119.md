@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13119"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13119/13119_texto_integral.pdf"
 sha256_fonte: "5ad6d62bcfa4960a38360cd69731d1415e31c38f1471e012995f2bdc2d961efd"
-sha256_texto: "5601f07f4ba51758b2e3b0fee6c9b9a7abbb41505505490f34e9cc28b9735cba"
+sha256_texto: "d9cd5a5f2a246b0e101fcd2c4e1dae44a16a0043ae928fa0fc288ad6eb8c31cf"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ APROVA O NOVO MAPA DE VALORES DE TERRENOS DO MUNÍCIPIO DE CAMPINAS E FIXA OS VA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica aprovado o Novo Mapa de Valores de Terrenos do Município de Campinas, compreendendo os terrenos localizados nos perímetros urbanos e áreas de expansão urbana da cidade e dos distritos, de acordo com o anexo desta lei, compreendendo 59 (cinqüenta e nove) folhas de plantas de referência cadastral – PRC, na escala de 1:5.000, e mais 01 (uma) folha de planta geral do Município, na escala de 1:20.000, todas elas devidamente rubricadas.
+**Artigo 1º** - Fica aprovado o Novo Mapa de Valores de Terrenos do Município de Campinas, compreendendo os terrenos localizados nos perímetros urbanos e áreas de expansão urbana da cidade e dos distritos, de acordo com o anexo desta lei, compreendendo 59 (cinqüenta e nove) folhas de plantas de referência cadastral – PRC, na escala de 1:5.000, e mais 01 (uma) folha de planta geral do Município, na escala de 1:20.000, todas elas devidamente rubricadas.
 
-**Artigo 2º** ­ Para o exercício de 1990, o valor venal do metro quadrado das construções, para cálculo do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU, obedecerá as seguintes tabelas:
+**Artigo 2º** - Para o exercício de 1990, o valor venal do metro quadrado das construções, para cálculo do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU, obedecerá as seguintes tabelas:
 
 TABELA Nº 1
 
-I – PRÉDIOS PROLETÁRIOS INACABADOS NCz$ POR M² Prédios obedecendo aos projetos da Prefeitura (habitações proletárias), com habite­se parcial ou com acabamento precário ou incompleto
+I – PRÉDIOS PROLETÁRIOS INACABADOS NCz$ POR M² Prédios obedecendo aos projetos da Prefeitura (habitações proletárias), com habite-se parcial ou com acabamento precário ou incompleto
 
 ......................................................................................... 331,00
 
@@ -47,7 +47,7 @@ VI – PRÉDIOS RESIDENCIAIS BONS Dois banheiros, revestimento das paredes em du
 
 VII – CONSTRUÇÕES RESIDENCIAIS FINAS Casa com dois banheiro, metais na linha italiana ou similar, azulejos de primeira qualidade até o forro e banheira, portas dos armários de cozinha em fórmica, pisos em cerâmica esmaltada ou vitrificada, massa corrida em parte do prédio, pisos de madeira executados com tábuas largas ......................................................................................... 1.925,00
 
-VIII – CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão­de­obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármore, azulejos decorados, piscina ......................................................................................... 2.319,00
+VIII – CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão-de-obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármore, azulejos decorados, piscina ......................................................................................... 2.319,00
 
 IX – PRÉDIOS DE TRÊS OU MAIS ANDARES
 
@@ -85,9 +85,9 @@ d) galpões fechados semelhantes à alínea “c”, com paredes revestidas e pi
 
 e) construções especiais para indústrias, telhado sobre estrutura metálica, de concreto ou especiais de madeira, com acabamento próprio para indústria ......................................................................................... 1.820,00
 
-**§ 1º** ­ Aos prédios comerciais, lojas e sobrelojas serão aplicados os valores específicos no item IX, alínea “a”, “b” e “c”, com o desconto previsto pela inexistência de elevador.
+**§ 1º** - Aos prédios comerciais, lojas e sobrelojas serão aplicados os valores específicos no item IX, alínea “a”, “b” e “c”, com o desconto previsto pela inexistência de elevador.
 
-**§ 2º** ­ Os valores de construções fixados nos itens anteriores referem­se à construções novas, devendo as construções velhas ser depreciadas conforme a tabela nº 2.
+**§ 2º** - Os valores de construções fixados nos itens anteriores referem-se à construções novas, devendo as construções velhas ser depreciadas conforme a tabela nº 2.
 
 TABELA Nº 2 – DEPRECIAÇÃO
 
@@ -111,9 +111,9 @@ IX – Prédios entre 50 a 60 anos de idade, depreciação de 70%;
 
 X – Prédios acima de 60 anos de idade, depreciação de 80%.
 
-**Artigo 3º** ­ Após a apuração dos valores finais dos impostos territoriais e prediais, os valores totais acima de NCz$ 500,00 (quinhentos cruzados novos) ficam limitados ao aumento percentual máximo de 4.500% (quatro mil e quinhentos por cento), relativamente ao imposto do imóvel vigente no ano de 1989.
+**Artigo 3º** - Após a apuração dos valores finais dos impostos territoriais e prediais, os valores totais acima de NCz$ 500,00 (quinhentos cruzados novos) ficam limitados ao aumento percentual máximo de 4.500% (quatro mil e quinhentos por cento), relativamente ao imposto do imóvel vigente no ano de 1989.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 28 de dezembro de 1989 JACÓ BITTAR Prefeito Municipal
 

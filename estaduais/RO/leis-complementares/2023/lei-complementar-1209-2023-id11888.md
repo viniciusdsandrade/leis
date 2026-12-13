@@ -5249,7 +5249,7 @@ VII - Boletim Interno.
 
 **Art. 262.** A Comunicação Interna tem utilização geral e destina-se, basicamente, a solicitar providências e a prestar esclarecimentos ou informações de qualquer natureza.
 
-**Art. 263.** O Relatório Interno destina­-se a descrever as atividades dos setores do DETRAN-RO.
+**Art. 263.** O Relatório Interno destina-se a descrever as atividades dos setores do DETRAN-RO.
 
 **Art. 264.** O Boletim Interno tem por objetivo a divulgação de atos oficiais expedidos pela Direção Geral, não suscetíveis de obrigatoriedade e publicação no Diário Oficial do Estado.
 

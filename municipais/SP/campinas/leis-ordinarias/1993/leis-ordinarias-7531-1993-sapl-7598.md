@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7598"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7598/7598_texto_integral.pdf"
 sha256_fonte: "02b3815c853894eb9e5bf476bde26e3aff00aeb777e93b12f51844cb6ff109c6"
-sha256_texto: "7ebfbbc693927dfc970b1ef51867f259b79e849ca472cc2277a49e61b01dd73b"
+sha256_texto: "1248276a788786504bd09cd2f098659eb8dcd10849d41dc5e8630ba5a7e321a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “ARQUITETO JOSÉ AUGUSTO SILVA” UMA VIA PÚBLICA DO MUNICÍPIO DECA
 
 A Câmara Municipal aprovou e eu, Prefeito Municipal de Campinas, sanciono e promulgo a seguinte a lei:
 
-**Artigo 1º** ­ Fica denominada “RUA ARQUITETO JOSÉ AUGUSTO SILVA”, o caminho 14 do loteamento Rural Fazenda Santa Cândida, com início no Caminho 1 e término na Rua Adelino Martins.
+**Artigo 1º** - Fica denominada “RUA ARQUITETO JOSÉ AUGUSTO SILVA”, o caminho 14 do loteamento Rural Fazenda Santa Cândida, com início no Caminho 1 e término na Rua Adelino Martins.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrário, especialmente o Decreto n°5.679, de 04 de maio de 1979.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrário, especialmente o Decreto n°5.679, de 04 de maio de 1979.
 
 PAÇO MUNICIPAL, 28 de julho de 1993
 

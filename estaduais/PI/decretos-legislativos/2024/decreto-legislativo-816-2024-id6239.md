@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 04 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 816 DE 26 DE MARÇO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. João Batista Lopes​ .
+DECRETO LEGISLATIVO Nº 816 DE 26 DE MARÇO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. João Batista Lopes .
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do estado do Piauí, saber que o Poder Legislativo, na conformidade do dispositivo no art. 27, inciso V do Regimento da Assembleia legislativa do estado do Piauí e Resolução nº 386, de 14 de julho de 2006, aprovou e eu promulgo o seguinte:
 

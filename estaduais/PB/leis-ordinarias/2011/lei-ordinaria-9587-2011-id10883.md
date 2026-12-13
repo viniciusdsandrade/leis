@@ -37,7 +37,7 @@ PALÁCIO DO GOVERNO DO ESTADO DA
 
 [7' P.Al:IAÍBA, em João Pessoa, 14 de dezembro Proclamação da blica. , de 2011; 123 0 da
 
-- ~ (l ~ .~~~~-­ RICARDO VIEIRA COUTINHO Governador
+- ~ (l ~ .~~~~- RICARDO VIEIRA COUTINHO Governador
 
 ## ANEXO I
 

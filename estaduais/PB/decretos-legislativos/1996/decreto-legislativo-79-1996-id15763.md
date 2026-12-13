@@ -23,7 +23,7 @@ VECRETO LEGISLATIVO
 
 AAt. 12 - FÁjcol apAovada a InteAvenção Eitadaal no ManccA.p.w de PEDRAS VE FOGO, deite. Estado, noi teAmoi do Ve.cA.eXo nQ 18.367, de 25 de. Jutko de 1996.
 
-AaX . 2Q - E ite VecA.eto Legtilatívo entA.a em vtgoA na data de. m a pu­ blicação .
+AaX . 2Q - E ite VecA.eto Legtilatívo entA.a em vtgoA na data de. m a publicação .
 
 AaX . 32 - Revogam-ie ai dXipoitçõei em contAo/cio.
 

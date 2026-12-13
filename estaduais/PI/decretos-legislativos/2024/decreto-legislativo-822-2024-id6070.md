@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 10 de abril de
 
-DECRETO LEGISLATIVO Nº 822 DE 02 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Bright Bee School​.
+DECRETO LEGISLATIVO Nº 822 DE 02 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo a Bright Bee School.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, em conformidade com o disposto no art. 27, inciso V, “g”, do seu Regimento Interno aprovou e eu, em observância ao previsto no art. 19, inciso VI, “j”, do mesmo Regimento, promulgo o seguinte:
 

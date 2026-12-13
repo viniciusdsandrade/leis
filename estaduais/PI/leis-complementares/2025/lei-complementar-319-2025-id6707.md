@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 319, DE 16 DE JULHO DE 2025
 
-Autoriza o Poder Executivo do Estado do Piauí a promover a liquidação e extinção da sociedade de economia mista Águas e Esgotos do Piauí S.A. – AGESPISA​.
+Autoriza o Poder Executivo do Estado do Piauí a promover a liquidação e extinção da sociedade de economia mista Águas e Esgotos do Piauí S.A. – AGESPISA.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

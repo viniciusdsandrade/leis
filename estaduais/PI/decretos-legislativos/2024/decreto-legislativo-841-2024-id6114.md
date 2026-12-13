@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 24 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 841 DE 23 DE ABRIL DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí à médica piauiense Paula Regina da Silva pelos relevantes serviços prestados na área da saúde ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 841 DE 23 DE ABRIL DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí à médica piauiense Paula Regina da Silva pelos relevantes serviços prestados na área da saúde ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 

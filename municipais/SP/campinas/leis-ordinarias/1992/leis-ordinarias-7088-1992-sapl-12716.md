@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12716"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12716/12716_texto_integral.pdf"
 sha256_fonte: "7cd6a23c9c26029c0a7bc146ba2558890f3d73cc065ba09013f8293205da9d97"
-sha256_texto: "6137f9ddc0f2e071cbb9f7a2f102ed882f03b2b794a0119e8e3b3d5d0bd9989f"
+sha256_texto: "9c31ac239fe712e648e05984a9bfc5de85623ae6b91833176e406a5e29172029"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA AVENIDA CID GUIMARÃES LEME UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Avenida Cid Guimarães Leme a Avenida 01 do Jardim Fernanda, com início na divisa sul do loteamento e término na divisa norte do mesmo loteamento.
+**Artigo 1º** - Fica denominada Avenida Cid Guimarães Leme a Avenida 01 do Jardim Fernanda, com início na divisa sul do loteamento e término na divisa norte do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 DE JULHO DE 1992.
 

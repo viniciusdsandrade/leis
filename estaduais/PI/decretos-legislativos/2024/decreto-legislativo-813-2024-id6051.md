@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 18 de março de 2024.
 
-DECRETO LEGISLATIVO Nº 813 DE 12 DE MARÇO DE 2024 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Sr. Joselito Félix Silva Filho​.
+DECRETO LEGISLATIVO Nº 813 DE 12 DE MARÇO DE 2024 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Sr. Joselito Félix Silva Filho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do Estado do Piauí, saber que o Poder Legislativo, na conformidade do dispositivo no art. 27, inciso V do Regimento da Assembleia legislativa do Estado do Piauí e Resolução nº 386, de 14 de julho de 2006, aprovou e eu promulgo o seguinte:
 

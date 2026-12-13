@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico,.para os devidos fins, Que esta"
 
-LEI fOI publicada no DOE, No". D.t~,Q\_ "\_H---1) 011 ~/)In q ih\ º' -2-~ (A Ger~ncla Executi'la de Registro de A~;;­ Legislação da Casa Civil do Governador
+LEI fOI publicada no DOE, No". D.t~,Q\_ "\_H---1) 011 ~/)In q ih\ º' -2-~ (A Ger~ncla Executi'la de Registro de A~;;- Legislação da Casa Civil do Governador
 
 ESTADO DA PARAíBA
 

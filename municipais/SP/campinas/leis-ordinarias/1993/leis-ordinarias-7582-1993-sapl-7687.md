@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7687"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7687/7687_texto_integral.pdf"
 sha256_fonte: "d875e2ebf1e4781ecddc3a87d0fee24407a819924ac467e06fb19a2c867ab558"
-sha256_texto: "cc8bed386e79bad2b62577ef59403a3104452a1a7ce0c2260eca29183d1d36fe"
+sha256_texto: "d58f37cdf35ee8cd7038027415fb0ec29cf83c565585a88cfbbe651e42622aa4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA RENATO PASSARINI” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA RENATO PASSARINI” a Rua 31 do Jardim São Pedro (Viracopos), com início na Rua 26 e término na Rua 33 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA RENATO PASSARINI” a Rua 31 do Jardim São Pedro (Viracopos), com início na Rua 26 e término na Rua 33 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de agosto de 1993
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12039"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12039/12039_texto_integral.pdf"
 sha256_fonte: "08093f9fe8c26d8e57ce95a971ed4708ce1249d3574bef2cfb67a14ac7e95ede"
-sha256_texto: "dc07eaeb2ff2e11050b0d743ef321101eab3b9880d95edd2e5dc8bce03c17493"
+sha256_texto: "59dda72cae078ab5556c7b6c0280311b6f809c6483fb9a09ce668458691947cf"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “ETORE LAPREZA” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA ETORE LAPREZA” a Rua 24 do Jardim Florence, com início na Av. Nelson Ferreira de Souza, e término na Rua Dr. Luiz Henrique Giovannetti.
+**Artigo 1º** - Fica denominada “RUA ETORE LAPREZA” a Rua 24 do Jardim Florence, com início na Av. Nelson Ferreira de Souza, e término na Rua Dr. Luiz Henrique Giovannetti.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 26 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

@@ -31,7 +31,7 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 2\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>M &amp; A INFORMATICA LTDA ME</p> </td> <td> <p> </p> <p>10.172.646/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFG0082017, nome:Siit, versão: 02.00, código MD-5:</p> <p>0d7947cdf78ed7dad95c3582ddf072b1</p> <p>*­­_siit0001</p> </td> </tr></tbody></table>
+<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>M &amp; A INFORMATICA LTDA ME</p> </td> <td> <p> </p> <p>10.172.646/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFG0082017, nome:Siit, versão: 02.00, código MD-5:</p> <p>0d7947cdf78ed7dad95c3582ddf072b1</p> <p>*--_siit0001</p> </td> </tr></tbody></table>
 
 3.Escola Politécnica de Minas Gerais - POLIMIG
 

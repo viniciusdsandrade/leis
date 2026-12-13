@@ -21,7 +21,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ
 
 EMENDA CONSTITUCIONAL Nº 65 DE 02 DE ABRIL DE 2024
 
-Altera a redação de dispositivos da Constituição Estadual para adequá-la à nova terminologia “pessoa com deficiência”, ao invés de pessoa “portadora” de deficiência​.
+Altera a redação de dispositivos da Constituição Estadual para adequá-la à nova terminologia “pessoa com deficiência”, ao invés de pessoa “portadora” de deficiência.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do § 2º, do art. 74, da Constituição do estado do Piauí, promulga a seguinte Emenda ao texto constitucional:
 
@@ -117,7 +117,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de abril de 2024.
 
-EMENDA CONSTITUCIONAL Nº 65 DE 02 DE ABRIL DE 2024 Altera a redação de dispositivos da Constituição Estadual para adequá-la à nova terminologia “pessoa com deficiência”, ao invés de pessoa “portadora” de deficiência​.
+EMENDA CONSTITUCIONAL Nº 65 DE 02 DE ABRIL DE 2024 Altera a redação de dispositivos da Constituição Estadual para adequá-la à nova terminologia “pessoa com deficiência”, ao invés de pessoa “portadora” de deficiência.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do § 2º, do art. 74, da Constituição do estado do Piauí, promulga a seguinte Emenda ao texto constitucional:
 

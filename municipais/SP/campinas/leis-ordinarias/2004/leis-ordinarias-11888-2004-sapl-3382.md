@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3382"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3382/3382_texto_integral.pdf"
 sha256_fonte: "d2fdc33269bbe3aa2c1b7b6fb5a29dad2579c08943cc2ab176668bf65c21ac45"
-sha256_texto: "9588f7dd6135a072b74badf1135061b995e474f5600f1c1211bcdc74304b623c"
+sha256_texto: "59caeeb448606bf7b1fec37ee872ef4839dfe13d4f61b406a333b11499e6ca74"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.888 DE 13 DE JANEIRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA M
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Associação Atlética União de Clubes da Praça de Esportes do Jardim São Gabriel.
+**Art. 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Associação Atlética União de Clubes da Praça de Esportes do Jardim São Gabriel.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5394 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5394 Autoria: Vereador Dário Saadi

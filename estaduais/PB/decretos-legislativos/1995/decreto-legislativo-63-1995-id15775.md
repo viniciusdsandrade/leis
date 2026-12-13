@@ -17,7 +17,7 @@ Assembléia Legislativa cie éUpitácio j-^etiâoa
 
 DECRETO LEGISLATIVO N5 63/95
 
-Autoriza o Tribunal Regional Elei­ toral a realizar consulta plebisci \* taria nas comunidades que menciona e determina outras providencias.
+Autoriza o Tribunal Regional Eleitoral a realizar consulta plebisci \* taria nas comunidades que menciona e determina outras providencias.
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA:
 

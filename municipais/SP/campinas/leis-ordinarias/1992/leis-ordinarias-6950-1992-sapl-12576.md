@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12576"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12576/12576_texto_integral.pdf"
 sha256_fonte: "b257624a3670bd992bb6153e66767c21bfc9068285f82536dbac66e70ae19d0f"
-sha256_texto: "4a2ae4b8ab6a55fa1b24882a193d2e43a3edff435eb1d5835b94f158554f2dd3"
+sha256_texto: "80e78085ad67dca33181484d07bb2bbf5fca6cefac7f2c7d3cebaf20e22de579"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DENOMINA RUA SOLDADO PAULO AUGUSTO ANDRELE SILVA UMA VIA PÚBLICA DO MUNICÍPIO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Soldado Paulo Augusto Andrele Silva” as Ruas 05 e 07 do Imperial Parque no Distrito de Sousas, com início na Rua Jorge Michel Keiralla e término na Rua 09 do mesmo loteamento. (Alterado pela lei nº 7669 e pela lei nº 8018)
+**Artigo 1º** - Fica denominada “Rua Soldado Paulo Augusto Andrele Silva” as Ruas 05 e 07 do Imperial Parque no Distrito de Sousas, com início na Rua Jorge Michel Keiralla e término na Rua 09 do mesmo loteamento. (Alterado pela lei nº 7669 e pela lei nº 8018)
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 28 de ABRIL de 1992
 

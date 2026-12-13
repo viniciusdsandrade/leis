@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12685"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12685/12685_texto_integral.pdf"
 sha256_fonte: "2627e7d6ae4198c6e0465cf7ae90458216d976cc7a55656f456e482bfc9b76b8"
-sha256_texto: "4af828f5f026be108c9853ca856a53361ed87ada7f0205b6dd0fa69e98f0a656"
+sha256_texto: "9eba99e05b3609df07d942d07eb65f33e20f7b406eda693fb33a957143f45582"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ASDRUBAL FERREIRA BATISTA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Asdrúbal Ferreira Batista, a Rua 02 do Jardim Fernanda, com início na Rua 10, e término na divisa norte do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Asdrúbal Ferreira Batista, a Rua 02 do Jardim Fernanda, com início na Rua 10, e término na divisa norte do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 03 de Julho de 1992
 

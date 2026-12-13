@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/7451"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7451/7451_texto_integral.pdf"
 sha256_fonte: "e7626d5c2af186a9ff937870a4bf1bfda7dbce2f527b387804eb2122659405e8"
-sha256_texto: "d649677e7039064678f67cbcffc0c78e57d105be6abcf0efe33d238dd16e9517"
+sha256_texto: "3b3beca454fda6ad926c51e02d8486cd0dcc1b428ed070a1ab04c199732d6e60"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.157 DE 13 DE DEZEMBRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado órgão de utilidade pública municipal a “Entidade Beneficente Resgate, Amor, Família, Idoso, Adolescente e Criança da Região Noroeste de Campinas.”
+**Art. 1º** - Fica declarado órgão de utilidade pública municipal a “Entidade Beneficente Resgate, Amor, Família, Idoso, Adolescente e Criança da Região Noroeste de Campinas.”
 
-**Art. 2º.** ­ Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de dezembro 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4361 Autoria: Vereador Sérgio Benassi
+**Art. 2º.** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de dezembro 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4361 Autoria: Vereador Sérgio Benassi

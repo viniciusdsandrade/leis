@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6494"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6494/6494_texto_integral.pdf"
 sha256_fonte: "58d60800efc4696528c0bedc4632f71e235537cd8e87069c3a52e33ada759deb"
-sha256_texto: "82c40ab1feeaf6bc121274ac37aec0c241df643bdf1f07c8b26c65533da3492c"
+sha256_texto: "9cabf33f8fbb33a819d48ef969a2b3fb2f4d95a21e46a72fc64766777bd69928"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA NASSIF ELIAS FARAH UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Nassif Elias Farah a Rua 04 do loteamento Chácaras Recanto dos Dourados, com início no balão de retorno junto à gleba de Dino Andrade de Oliveira ou sucessores, e término na divisa do loteamento.
+**Artigo 1º** - Fica denominada Rua Nassif Elias Farah a Rua 04 do loteamento Chácaras Recanto dos Dourados, com início no balão de retorno junto à gleba de Dino Andrade de Oliveira ou sucessores, e término na divisa do loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

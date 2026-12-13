@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4400"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4441/text"
 sha256_fonte: "e86413f580e29befd021d426eac7ab6c9c27d395c405e7114fa2a54ed8de4da6"
-sha256_texto: "0f964389a68eeb41953d95540376a37dab4dedfceda75650174f17f7f0b2bb67"
+sha256_texto: "5c6dc7cd3c653ccb27cedddece528196723a62359ef43896d69b11c330524094"
 capturado_em_fonte: "2026-10-27T22:03:44.113709-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica denominada de Rua SARGENTO MARTINIANO GONÇALVES BRANDÃO, a atual Rua 02, 
 
 Art. 2º.
 
-Esta Lei entrará em vigor na data de sua pu­blicação.
+Esta Lei entrará em vigor na data de sua publicação.
 
 
 Art. 3º.

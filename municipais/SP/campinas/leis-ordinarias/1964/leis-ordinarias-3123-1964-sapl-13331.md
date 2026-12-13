@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 49/64 PROCESSO 1823
 fonte: "https://sapl.campinas.sp.leg.br/norma/13331"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13331/13331_texto_integral.pdf"
 sha256_fonte: "29dca64630e868b909cde46907718acd468c7b2d533621e159ba8d4a6eb1fac2"
-sha256_texto: "ef1dfb8d300aabc87205c1b1fff72dedfb0ff9e786af9d6182f242db0c790b31"
+sha256_texto: "a8c02ec3f655d25b7b0eab9ca3a0e6aab4a6c7f769f7a96164dba74eb4a70bf1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ A DENOMINAÇÃO DE PAULO CORRÊIA DE MELLO, A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Paulo Corrêa de Mello, a Rua 7 do Jardim Guarani, que tem início na Rua 8 e término na Rua Joaquim A. Peta, nesta cidade.
+Artigo 1°- Fica denominada Paulo Corrêa de Mello, a Rua 7 do Jardim Guarani, que tem início na Rua 8 e término na Rua Joaquim A. Peta, nesta cidade.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de novembro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 3 de novembr
 
 DEOCLÉSIO LÉO CHIACCHIO Diretor Interino do Departamento do Expediente.
 
-Número de Toques ­ 700
+Número de Toques - 700
 

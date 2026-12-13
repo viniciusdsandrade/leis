@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1543"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/537/text"
 sha256_fonte: "24d5809c8a8feeffb9ab45205aef77452b0c5b48255ea34f5bbd4bc9904104a3"
-sha256_texto: "ad0a303277c82901f90afd451ab5de4cd4798fb7ade7ae896e8677171350957d"
+sha256_texto: "7424480a99bcdac593692d7c407181dcfb8458cc503e689a3f0a89bb51a78ad0"
 capturado_em_fonte: "2026-10-27T17:24:06.548449-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,5 +37,5 @@ Art. 2º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 15 de março de 1973.  Ass: Manoel Pires Pereira  Prefeito Municipal.
+Prefeitura Municipal de Bicas, 15 de março de 1973. Ass: Manoel Pires Pereira Prefeito Municipal.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOAO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6486"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6486/6486_texto_integral.pdf"
 sha256_fonte: "460640b9221792096a3514c690b5805dfb6c0ca7662820bb2acc5c782fb69a7e"
-sha256_texto: "051d0eb7892282b6ce8baf5f8bfee10fa451c325baa3ae9f4489f3143c610587"
+sha256_texto: "b1c7abae4faca179a2da7fcbfab0a487c80108729ff4adb8f1ababb4a129a221"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ÂNGELA ROSSIN BELTRAMELLI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Ângela Rossin Beltramelli à Rua 11 do loteamento Parque das Hortências, no distrito de Sousas, com início na Rua 1 e término no balão de retorno junto à divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Ângela Rossin Beltramelli à Rua 11 do loteamento Parque das Hortências, no distrito de Sousas, com início na Rua 1 e término no balão de retorno junto à divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

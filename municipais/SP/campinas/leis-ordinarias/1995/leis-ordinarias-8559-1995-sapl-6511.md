@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6511"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6511/6511_texto_integral.pdf"
 sha256_fonte: "a0c1e5537f5e8f66499c1abc68bd3abbfe7ce943e90723badab4340fbced3fab"
-sha256_texto: "d274b9d0cbcea78aeac68998ec3d6f720306b9b2610c55859495eb98bcf7ccb7"
+sha256_texto: "7370e858c33b5512eddb004a3aa60d062372ef11fad93228744d472d14ea6486"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ DENOMINA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas "Avenida Milton Christini" parte da Avenida 1 do loteamento Parque Alto do Taquaral e parte da Rua 13 do loteamento Parque Taquaral, com início na rua sem designação circular à Praça Ludwig Winkler e término na Rua Mário Galante Júnior.
+**Artigo 1º** - Ficam denominadas "Avenida Milton Christini" parte da Avenida 1 do loteamento Parque Alto do Taquaral e parte da Rua 13 do loteamento Parque Taquaral, com início na rua sem designação circular à Praça Ludwig Winkler e término na Rua Mário Galante Júnior.
 
-**Artigo 2º** ­ Fica denominada "Avenida Graça. Aranha" prolongamento, parte da Avenida 1 do loteamento Parque Alto do Taquaral, com início na mesma e término na Rua Mário Galante Júnior.
+**Artigo 2º** - Fica denominada "Avenida Graça. Aranha" prolongamento, parte da Avenida 1 do loteamento Parque Alto do Taquaral, com início na mesma e término na Rua Mário Galante Júnior.
 
-**Artigo 3º** ­ A Rua Percílio Neto, passa a ter seu término na rua sem designação circular à Praça Ludwig Winkler.
+**Artigo 3º** - A Rua Percílio Neto, passa a ter seu término na rua sem designação circular à Praça Ludwig Winkler.
 
-**Artigo 4o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995
 

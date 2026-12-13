@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 10 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 823 DE 02 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Ibaneis Rocha Barros Junior​.
+DECRETO LEGISLATIVO Nº 823 DE 02 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Ibaneis Rocha Barros Junior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, em conformidade com o disposto no art. 27, inciso V, “g”, do seu Regimento Interno aprovou e eu, em observância ao previsto no art. 19, inciso VI, “j”, do mesmo Regimento, promulgo o seguinte:
 

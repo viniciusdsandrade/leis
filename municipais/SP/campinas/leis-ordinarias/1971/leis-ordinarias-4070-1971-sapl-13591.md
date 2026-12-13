@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27522 , PLO 14
 fonte: "https://sapl.campinas.sp.leg.br/norma/13591"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13591/13591_texto_integral.pdf"
 sha256_fonte: "dc4287a28d14b4b157eef7a267b284c54a10609ebf836323f38fdb6fd10ea64e"
-sha256_texto: "43749cbfc4a149947166dba11f45ce7c635c13b9a0977f2beeba6df8f51c326b"
+sha256_texto: "dcc91dd289cfe40f333e0b49a838ec9a9c9c1be06a60ed705016971a0f813568"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA A LEI Nº 2.063, DE 9 DE JUNHO DE 1959, QUE AUTORIZOU A PREFEITURA A RECE
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica revogada, em seu inteiro teor, a lei municipal nº 2.063, de 9 de junho de 1959, que autorizou a Prefeitura Municipal a receber em doação áreas de terreno que, no projeto de arruamento e loteamento de Vitorino Antunes e Outros, se destinam a ruas, avenidas, praças, passagens de pedestres e outros logradouros públicos.
+**Artigo 1º** - Fica revogada, em seu inteiro teor, a lei municipal nº 2.063, de 9 de junho de 1959, que autorizou a Prefeitura Municipal a receber em doação áreas de terreno que, no projeto de arruamento e loteamento de Vitorino Antunes e Outros, se destinam a ruas, avenidas, praças, passagens de pedestres e outros logradouros públicos.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 13 de dezembro de 1971
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3205"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3205/3205_texto_integral.pdf"
 sha256_fonte: "61cb3357c56bbe7dc6016589b70278b2c37bf1a41013ad0300ebc3e54d29146f"
-sha256_texto: "1f215b6b958b85a854de69d145b69ba06775a5ce2c70133428c5ad1167ad5bb0"
+sha256_texto: "d0d88e2eab2b54955ae3191bf8bb41328025dc6bdc5d898bd79add841483baf2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.810 DE 09 DE DEZEMBRO DE 2003 DENOMINA RUA FRANCISCO MARTINI NETTO U
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Francisco Martini Netto, a Rua 18 do loteamento e arruamento Terras do Barão, com início na Rua 01 e término na Rua 13 do mesmo loteamento.
+**Art. 1º** - Fica denominada Rua Francisco Martini Netto, a Rua 18 do loteamento e arruamento Terras do Barão, com início na Rua 01 e término na Rua 13 do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 36779/00 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 36779/00 Autoria: Vereador Romeu Santini

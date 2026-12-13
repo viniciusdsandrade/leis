@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7757"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7757/7757_texto_integral.pdf"
 sha256_fonte: "a48f903673ad33acbb992c784facab26522ddad8edaffb2203eb6b6a3ab81b29"
-sha256_texto: "971893eee691b625c3fa415936f6fe2ba9185f5a9a241f3cfe3b4b85beaa13bf"
+sha256_texto: "b6cf942aefbff522b633c9b5590d949e36a7138b5aaeb9512f31923a70c6ff33"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO “CORNÉLIA MARI
 
 A Câmara Municipal aprovou e eu, Prefeito de Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Associação “Cornélia Maria Elizabeth Van Hylclama Vlieg”.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Associação “Cornélia Maria Elizabeth Van Hylclama Vlieg”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de outubro de 1993
 

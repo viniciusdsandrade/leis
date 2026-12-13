@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA MARI
 fonte: "https://sapl.campinas.sp.leg.br/norma/3310"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3310/3310_texto_integral.pdf"
 sha256_fonte: "dc958b717b568a979dcf495414fc78682b23c1e20b2443c10b92c616a6456634"
-sha256_texto: "f5b4d319253fd9f76d5aa715d9486be0af24cb31f644c1ab90ed6fcc7d51f290"
+sha256_texto: "8218bf0185b803ff3ee94ca9fa419746b4336ebe00e2986742131ec97849c8d2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.841 DE 22 DE DEZEMBRO DE 2003 DENOMINA RUA NOSSA SENHORA DO CALVÁRI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Nossa Senhora do Calvário, a Rua 19 do loteamento Jardim São Pedro de Viracopos, com início na Avenida Martinho Lutero e término na Avenida Mário Trevenzoli.
+**Art. 1º** - Fica denominada Rua Nossa Senhora do Calvário, a Rua 19 do loteamento Jardim São Pedro de Viracopos, com início na Avenida Martinho Lutero e término na Avenida Mário Trevenzoli.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente as Leis 11.312/02 e 11.456/03. Campinas, 22 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/5122 Autoria: Vereadores Maria José e Cid Ferreira
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente as Leis 11.312/02 e 11.456/03. Campinas, 22 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/5122 Autoria: Vereadores Maria José e Cid Ferreira

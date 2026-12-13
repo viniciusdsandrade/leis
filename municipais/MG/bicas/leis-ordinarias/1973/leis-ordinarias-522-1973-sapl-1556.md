@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1556"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/550/text"
 sha256_fonte: "1ec4c3f961f6c9e2b39dbfdb67479473f3a4c09ae4ea609981108a42409fa10b"
-sha256_texto: "45071d8cf893eedb50c97c51d4018f3727f9021c49747e551e5a540c716fe4a4"
+sha256_texto: "35a2a2f5614746bd84a9df4599212682d8932498b47447819a4e235ca520b514"
 capturado_em_fonte: "2026-10-27T17:23:40.554362-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,8 +37,8 @@ Art. 2º.
 Esta lei entrará em vigor na data de sua publicação ficando revogadas as disposições em contrário.
 
 
-Prefeitura Municipal de Bicas, 27 de março de 1973.   
+Prefeitura Municipal de Bicas, 27 de março de 1973.
   
-Ass: Manoel Pires Pereira   
+Ass: Manoel Pires Pereira
 Prefeito Municipal.
 

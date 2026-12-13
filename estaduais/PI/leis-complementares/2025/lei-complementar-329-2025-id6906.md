@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 329, DE 17 DE DEZEMBRO DE 2025
 
-Altera o art. 3º da Lei Complementar nº 315, de 06 de junho de 2025​.
+Altera o art. 3º da Lei Complementar nº 315, de 06 de junho de 2025.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

@@ -17,7 +17,7 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.287 , de 12 de julho de 19 90
 
-Dispõe sobre a remunera ção do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-CIENTÍFI­ COS - STC-190 0, e adota providê ncias cor- relatas.
+Dispõe sobre a remunera ção do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-CIENTÍFICOS - STC-190 0, e adota providê ncias cor- relatas.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

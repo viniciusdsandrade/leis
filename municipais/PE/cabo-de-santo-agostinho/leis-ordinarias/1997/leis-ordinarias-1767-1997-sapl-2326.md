@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2326"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2235/text"
 sha256_fonte: "7795451fbb3b6559a71eb24d33180796be7b49fc3c49c78977ad0ce36893078d"
-sha256_texto: "21a4c2684f0aa6eaa440b49b1e9108a5746b3c9b7a1114df8fe2338152777479"
+sha256_texto: "a30d631aca97c807f30d042494baf22a58cacff75cd2c562e583f54a420b9ffc"
 capturado_em_fonte: "2026-10-27T21:54:43.949764-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.767, de 03 de junho de 1997
 
-DENOMINA DE RUA PROFESSOR LUIZ CAR­LOS PASSOS TAVARES A ATUAL RUA NA, NO LOTEAMENTO SANTO INÁCIO, NESTA CIDADE.
+DENOMINA DE RUA PROFESSOR LUIZ CARLOS PASSOS TAVARES A ATUAL RUA NA, NO LOTEAMENTO SANTO INÁCIO, NESTA CIDADE.
 
 
 O PREFEITO EM EXERCÍCIO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, SR. ANTÔNIO GOMES DE MEDEIROS, FAÇO SABER QUE O PODER LEGISLATIVO APROVOU E EU SANCIONO A SEGUINTE LEI:
@@ -29,7 +29,7 @@ O PREFEITO EM EXERCÍCIO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PER
 
 Art. 1º.
 
-Denomina de Rua Professor Luiz Carlos Passos Tava­res, a atual rua NA, integrante do Loteamento Santo Inácio, nesta cidade.
+Denomina de Rua Professor Luiz Carlos Passos Tavares, a atual rua NA, integrante do Loteamento Santo Inácio, nesta cidade.
 
 
 Art. 2º.

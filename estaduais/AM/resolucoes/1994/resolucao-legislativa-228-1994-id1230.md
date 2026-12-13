@@ -19,14 +19,14 @@ Ementa: REAJUSTA os valores dos vencimentos, proventos, cargos comissionados, fu
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra "a", do ítem I, do artigo 20, da Re­solução Legislativa nº 181/91 ­ Regimento Interno ­ faz saber, aos que a presente virem que promulga a se­guinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra "a", do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno - faz saber, aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** ­ Os vencimentos e proventos dos servidores ativos e inativos do Poder Legislativo, o valor das GPL's, dos ALC's e da Gratificação do pessoal de comunicação credenciados, ficam reajustados em vinte por cento (20%), a partir de 1º de janeiro de 1995.
+**Art. 1º** - Os vencimentos e proventos dos servidores ativos e inativos do Poder Legislativo, o valor das GPL's, dos ALC's e da Gratificação do pessoal de comunicação credenciados, ficam reajustados em vinte por cento (20%), a partir de 1º de janeiro de 1995.
 
-**Art. 2º** ­ As despesas decorrentes da execu­ção desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa.
+**Art. 2º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa.
 
-**Art. 3º** ­ Revogadas as disposições em contrario, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 1995.
+**Art. 3º** - Revogadas as disposições em contrario, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 1995.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

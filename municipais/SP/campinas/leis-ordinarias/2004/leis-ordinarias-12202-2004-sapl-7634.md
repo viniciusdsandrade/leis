@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7634"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7634/7634_texto_integral.pdf"
 sha256_fonte: "7de15c72fb2123f361ece866eed99eec30e6d589c4a5689ea9c0d956d826e1ff"
-sha256_texto: "3197c51b7eb718fe11edd160aa16a30ecf779e6751ecda8beffd2bd07ea9aad3"
+sha256_texto: "1929ba5146643b3189911bedd896871d2a3d6caded8f4d3c945869ebd43e37c0"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.202 DE 30 DE DEZEMBRO DE 2004 DENOMINA AVENIDA “MAGALI GODOI PAGNI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ Fica denominada “Avenida Magali Godoi Pagni”, a avenida 01 do Arr. e Lot. Residencial Terras do Barão, no Distrito de Barão Geraldo, com início na Rua Wagner Campos Dias e término na testada (22,00m) do lote 04, Qd. C1 – Qt.698 – BG.
+**Art.1º** - Fica denominada “Avenida Magali Godoi Pagni”, a avenida 01 do Arr. e Lot. Residencial Terras do Barão, no Distrito de Barão Geraldo, com início na Rua Wagner Campos Dias e término na testada (22,00m) do lote 04, Qd. C1 – Qt.698 – BG.
 
-**Art. 2º** ­ Fica revogada a Lei nº 9.174, de 18 de dezembro de 1996.
+**Art. 2º** - Fica revogada a Lei nº 9.174, de 18 de dezembro de 1996.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 55.614/96 Autoria: Vereador Campos Filho
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 55.614/96 Autoria: Vereador Campos Filho

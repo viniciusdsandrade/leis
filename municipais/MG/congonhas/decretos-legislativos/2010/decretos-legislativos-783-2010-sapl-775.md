@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.congonhas.mg.leg.br/norma/775"
 fonte_texto: "https://sapl.congonhas.mg.leg.br/ta/3215/text"
 sha256_fonte: "b5ca7889c35142e498c0d4cd4b4898013df81e5c52367d12fbdae317015a727e"
-sha256_texto: "d774d451e005c63b668c01772199acc57b4320dda3515a9ba143252acae44aaa"
+sha256_texto: "e52254330a2f934eba254b75f174ee04da8348197a23d5ac7f1d7275d1a24f78"
 capturado_em_fonte: "2026-10-28T07:44:36.063106-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A Mesa da Câmara Municipal de Congonhas, no uso de suas atribuições legais, D
 
 Art. 1º.
 
-Passa a denominar-se Rua João Leonardo da Silva a Rua “13”, localizada no Bairro Leopoldino Barbosa, neste Municí­pio.
+Passa a denominar-se Rua João Leonardo da Silva a Rua “13”, localizada no Bairro Leopoldino Barbosa, neste Município.
 
 
 Art. 2º.

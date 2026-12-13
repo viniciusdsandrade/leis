@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico, para os devidos fins, que ssta
 
-LEI foi publicada no DOF: , Nesla Dala.~.o (-º.1:.I:J.:i.t? L~0)IO\ -C ~ Gerênci8 EXOCUtiVll as RVOi~tru~tõ~-~­ LSOlslaçoo da Caso Civil do Govornador
+LEI foi publicada no DOF: , Nesla Dala.~.o (-º.1:.I:J.:i.t? L~0)IO\ -C ~ Gerênci8 EXOCUtiVll as RVOi~tru~tõ~-~- LSOlslaçoo da Caso Civil do Govornador
 
 LEI N° 9.189 ,DE 09 DE julho DE 2010 AUTORIA: DEPUTADO IVALDO MORAES
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7732"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7732/7732_texto_integral.pdf"
 sha256_fonte: "24f763418b05dcbd7f704db8201e05ff9427dba1b3d3cfeaef7e48860ce2cff5"
-sha256_texto: "75ba1053134e5620eecbae50d169732eece725e5a47e75203c50f2a6cde1a338"
+sha256_texto: "2e948fddb09460033070515e0a37cfb7c25eafc2405534a9332103289af6899a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MARCELO FERREIRA ALBIERI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Marcelo Ferreira Albieri a Rua 37 do Parque Residencial Vila União, com início na Rua 32 e término na Rua 26 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Marcelo Ferreira Albieri a Rua 37 do Parque Residencial Vila União, com início na Rua 32 e término na Rua 26 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

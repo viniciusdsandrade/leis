@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES FRA
 fonte: "https://sapl.campinas.sp.leg.br/norma/6289"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6289/6289_texto_integral.pdf"
 sha256_fonte: "ce94d1c899649a236645edb59469224e742c87ec62ae70a7604b1bb178216815"
-sha256_texto: "b4b25e9d1e0c1432754afc2a389b03a418acd787a4e34177e72889521a6f7bbf"
+sha256_texto: "da8527ca2705fb02db78eef0e86c5a7f216a2c786372d0f834e711127a4f10d1"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,7 +37,7 @@ Parágrafo Único – A empresa que se beneficiar da autorização precisa no ca
 
 **Artigo 4o** – Durante a vigência do contrato, não será cobrada da empresa taxa referente à instalação das placas e à propaganda nela contida.
 
-**Artigo 5o** – A SETEC se responsabilizará pela fiscalização do cumprimento dos contratos por parte das concessionárias e autorizadas, cabendo­lhe ainda indicar o local onde as placas doadas deverão ser instaladas.
+**Artigo 5o** – A SETEC se responsabilizará pela fiscalização do cumprimento dos contratos por parte das concessionárias e autorizadas, cabendo-lhe ainda indicar o local onde as placas doadas deverão ser instaladas.
 
 Parágrafo Único – O descumprimento das obrigações estabelecidas com a municipalidade, além de responsabilizar administrativa e criminosamente o infrator, implicará revogação do contrato ou da autorização, sem que a infratora tenha direito a indenização.
 

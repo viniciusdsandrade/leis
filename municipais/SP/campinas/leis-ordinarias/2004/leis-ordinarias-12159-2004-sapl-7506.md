@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/7506"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7506/7506_texto_integral.pdf"
 sha256_fonte: "a5eca75514fd8230123da4216734a56236259cb74a845ba072cda6ba5dd73211"
-sha256_texto: "05af24b4e4f1f482fc667c9eab99980f42e1938f9ddc14155b974bc5cb542346"
+sha256_texto: "3259eb548628b7d1f05f7ee4711259e3d88717ba0c88a36a2aaa984aa9e2d7a5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.159 DE 16 DE DEZEMBRO DE 2004 ALTERA A REDAÇÃO DO ARTIGO 2° DA LE
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica alterado o artigo 2° da Lei Municipal n° 9.207, de 31 de dezembro de 1996, que passa a vigorar com a seguinte redação: “Art. 2° ­ O beneficiário da propaganda irregular será responsável por sua limpeza e pela retirada de qualquer equipamento colocado sem autorização da SETEC – Serviços Técnicos Gerais e incorrerá em multa no valor de R$750,00 (setecentos e cinqüenta reais), dobrado na reincidência. (NR)
+**Art. 1º** - Fica alterado o artigo 2° da Lei Municipal n° 9.207, de 31 de dezembro de 1996, que passa a vigorar com a seguinte redação: “Art. 2° - O beneficiário da propaganda irregular será responsável por sua limpeza e pela retirada de qualquer equipamento colocado sem autorização da SETEC – Serviços Técnicos Gerais e incorrerá em multa no valor de R$750,00 (setecentos e cinqüenta reais), dobrado na reincidência. (NR)
 
-**§ 1°** ­ A municipalidade poderá limpar a propaganda irregular, cobrando os custos do infrator, apreender qualquer equipamento instalado e, ainda, exigir a quantia de R$20,00 (vinte reais) pela devolução de unidade de equipamento apreendida. (NR) ......................................................”
+**§ 1°** - A municipalidade poderá limpar a propaganda irregular, cobrando os custos do infrator, apreender qualquer equipamento instalado e, ainda, exigir a quantia de R$20,00 (vinte reais) pela devolução de unidade de equipamento apreendida. (NR) ......................................................”
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 16 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 33.280/01 Autoria: Prefeitura Municipal de Campinas.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 16 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 33.280/01 Autoria: Prefeitura Municipal de Campinas.

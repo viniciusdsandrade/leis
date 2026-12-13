@@ -107,47 +107,47 @@ b) Conselho Estadual para a Sustentabilidade dos Povos e Comunidades Tradicionai
 
 ##### SEÇÃO I-A Conselho Estadual para a Sustentabilidade dos Povos e Comunidades Tradicionais - CESPCT
 
-**Art. 4º-A** - Ao Conselho Estadual para a Sustentabilidade dos Povos e Comunidades Tradicionais ­ CESPCT, órgão colegiado de caráter consultivo, que tem por finalidade garantir a participação popular na implementação da Política Estadual para o Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais - PEDSPCT, compete:
+**Art. 4º-A** - Ao Conselho Estadual para a Sustentabilidade dos Povos e Comunidades Tradicionais - CESPCT, órgão colegiado de caráter consultivo, que tem por finalidade garantir a participação popular na implementação da Política Estadual para o Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais - PEDSPCT, compete:
 
-I ­ promover o desenvolvimento sustentável dos povos e comunidades tradicionais, com vistas a reconhecer, fortalecer e garantir os direitos destes povos e comunidades, inclusive os de natureza territorial, socioambiental, econômica, cultural, e seus usos, costumes, conhecimentos tradicionais, ancestrais, saberes e fazeres, suas formas de organização e suas instituições;
+I - promover o desenvolvimento sustentável dos povos e comunidades tradicionais, com vistas a reconhecer, fortalecer e garantir os direitos destes povos e comunidades, inclusive os de natureza territorial, socioambiental, econômica, cultural, e seus usos, costumes, conhecimentos tradicionais, ancestrais, saberes e fazeres, suas formas de organização e suas instituições;
 
-II ­ propor Conferências Estaduais de Povos e Comunidades Tradicionais, as suas etapas preparatórias e os parâmetros para sua composição, sua organização e seu funcionamento;
+II - propor Conferências Estaduais de Povos e Comunidades Tradicionais, as suas etapas preparatórias e os parâmetros para sua composição, sua organização e seu funcionamento;
 
-III ­ coordenar, acompanhar e monitorar a implementação e a regulamentação da PEDSPCT e do Plano Estadual de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais, em colaboração com os órgãos competentes por sua execução, e em conformidade com as previsões orçamentárias para sua consecução;
+III - coordenar, acompanhar e monitorar a implementação e a regulamentação da PEDSPCT e do Plano Estadual de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais, em colaboração com os órgãos competentes por sua execução, e em conformidade com as previsões orçamentárias para sua consecução;
 
-IV ­ articular­se com os órgãos competentes e com as entidades da sociedade civil para a inclusão de ações do Plano Estadual de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais nos Planos Plurianuais;
+IV - articular-se com os órgãos competentes e com as entidades da sociedade civil para a inclusão de ações do Plano Estadual de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais nos Planos Plurianuais;
 
-V ­ propor princípios, diretrizes e conceitos para políticas relevantes à sua sustentabilidade no âmbito estadual, observadas as competências dos órgãos e entidades envolvidos;
+V - propor princípios, diretrizes e conceitos para políticas relevantes à sua sustentabilidade no âmbito estadual, observadas as competências dos órgãos e entidades envolvidos;
 
-VI ­ propor ações necessárias à articulação e à consolidação de políticas relevantes para a sustentabilidade de povos e comunidades tradicionais, estimular a efetivação dessas ações e a participação da sociedade civil, especialmente quanto ao atendimento das situações que exijam providências especiais ou de caráter emergencial;
+VI - propor ações necessárias à articulação e à consolidação de políticas relevantes para a sustentabilidade de povos e comunidades tradicionais, estimular a efetivação dessas ações e a participação da sociedade civil, especialmente quanto ao atendimento das situações que exijam providências especiais ou de caráter emergencial;
 
-VII ­ promover a ampliação e o aperfeiçoamento dos mecanismos de participação e controle social por intermédio de órgãos congêneres municipais, territoriais e outras instâncias de participação social;
+VII - promover a ampliação e o aperfeiçoamento dos mecanismos de participação e controle social por intermédio de órgãos congêneres municipais, territoriais e outras instâncias de participação social;
 
-VIII ­ identificar a necessidade de instrumentos necessários à implementação e à regulamentação de políticas, programas e ações relevantes para a sustentabilidade dos povos e comunidades tradicionais, propondo inclusive a sua criação ou modificação;
+VIII - identificar a necessidade de instrumentos necessários à implementação e à regulamentação de políticas, programas e ações relevantes para a sustentabilidade dos povos e comunidades tradicionais, propondo inclusive a sua criação ou modificação;
 
-IX ­ criar e coordenar câmaras técnicas e grupos de trabalho, com a finalidade de promover a discussão e a articulação em temas relevantes para a implementação e a regulamentação dos princípios e das diretrizes da PEDSPCT;
+IX - criar e coordenar câmaras técnicas e grupos de trabalho, com a finalidade de promover a discussão e a articulação em temas relevantes para a implementação e a regulamentação dos princípios e das diretrizes da PEDSPCT;
 
-X ­ identificar, propor e estimular ações de capacitação de recursos humanos, fortalecimento institucional e sensibilização, destinadas ao Poder Público e à sociedade civil, com vistas ao desenvolvimento sustentável dos povos e comunidades tradicionais;
+X - identificar, propor e estimular ações de capacitação de recursos humanos, fortalecimento institucional e sensibilização, destinadas ao Poder Público e à sociedade civil, com vistas ao desenvolvimento sustentável dos povos e comunidades tradicionais;
 
-XI ­ estimular, propor e fomentar a criação e o aperfeiçoamento de políticas públicas que resguardem a autonomia e a segurança territorial dos povos e comunidades tradicionais;
+XI - estimular, propor e fomentar a criação e o aperfeiçoamento de políticas públicas que resguardem a autonomia e a segurança territorial dos povos e comunidades tradicionais;
 
-XII ­ articular políticas públicas, programas e ações, promover e realizar ações para combater toda forma de preconceito, intolerância religiosa, sexismo e racismo ambiental, inclusive em parceria com o CDCN, e com os demais conselhos ou comissões que tratem dos temas abordados;
+XII - articular políticas públicas, programas e ações, promover e realizar ações para combater toda forma de preconceito, intolerância religiosa, sexismo e racismo ambiental, inclusive em parceria com o CDCN, e com os demais conselhos ou comissões que tratem dos temas abordados;
 
-XIII ­ estimular a criação de ações para a melhoria de pesquisas estatísticas que visem identificar e dar visibilidade aos segmentos de povos e comunidades tradicionais, no âmbito da Superintendência de Estudos Econômicos e Sociais da Bahia - SEI, ou de outros institutos, censos e pesquisas, e acompanhar o andamento destas pesquisas junto às Secretarias e aos órgãos afins;
+XIII - estimular a criação de ações para a melhoria de pesquisas estatísticas que visem identificar e dar visibilidade aos segmentos de povos e comunidades tradicionais, no âmbito da Superintendência de Estudos Econômicos e Sociais da Bahia - SEI, ou de outros institutos, censos e pesquisas, e acompanhar o andamento destas pesquisas junto às Secretarias e aos órgãos afins;
 
-XIV ­ estimular o diálogo com outros órgãos e esferas da sociedade e a troca de experiências com os institutos de pesquisa e com a sociedade civil de outros Estados que já iniciaram processos de inclusão de povos e comunidades tradicionais em suas pesquisas;
+XIV - estimular o diálogo com outros órgãos e esferas da sociedade e a troca de experiências com os institutos de pesquisa e com a sociedade civil de outros Estados que já iniciaram processos de inclusão de povos e comunidades tradicionais em suas pesquisas;
 
-XV ­ propor medidas para a implementação, o acompanhamento e a avaliação de políticas relevantes para o desenvolvimento sustentável dos povos e comunidades tradicionais, respeitando sua autonomia, seus territórios, suas formas de organização, seus modos de vida peculiares e seus saberes e fazeres tradicionais e ancestrais;
+XV - propor medidas para a implementação, o acompanhamento e a avaliação de políticas relevantes para o desenvolvimento sustentável dos povos e comunidades tradicionais, respeitando sua autonomia, seus territórios, suas formas de organização, seus modos de vida peculiares e seus saberes e fazeres tradicionais e ancestrais;
 
-XVI ­ propor e articular ações para garantir a efetiva participação de povos e comunidades tradicionais, sobre temas relacionados com sociobiodiversidade, territórios, territorialidades e direitos de povos e comunidades tradicionais;
+XVI - propor e articular ações para garantir a efetiva participação de povos e comunidades tradicionais, sobre temas relacionados com sociobiodiversidade, territórios, territorialidades e direitos de povos e comunidades tradicionais;
 
-XVII ­ propor e acompanhar a criação e o aperfeiçoamento de políticas públicas que resguardem a autonomia e a segurança alimentar e territorial dos povos e comunidades tradicionais e seus direitos frente a ações ou intervenções públicas ou privadas que afetem ou venham a afetar seu modo de vida ou seus territórios tradicionais;
+XVII - propor e acompanhar a criação e o aperfeiçoamento de políticas públicas que resguardem a autonomia e a segurança alimentar e territorial dos povos e comunidades tradicionais e seus direitos frente a ações ou intervenções públicas ou privadas que afetem ou venham a afetar seu modo de vida ou seus territórios tradicionais;
 
-XVIII ­ acompanhar, junto aos órgãos competentes, quando solicitado pelas comunidades tradicionais, demandas de reconhecimento e de regularização fundiária de territórios de povos e comunidades tradicionais;
+XVIII - acompanhar, junto aos órgãos competentes, quando solicitado pelas comunidades tradicionais, demandas de reconhecimento e de regularização fundiária de territórios de povos e comunidades tradicionais;
 
-XIX ­ acompanhar e participar da construção de protocolos que visem à mediação de conflitos socioambientais que envolvam povos e comunidades tradicionais;
+XIX - acompanhar e participar da construção de protocolos que visem à mediação de conflitos socioambientais que envolvam povos e comunidades tradicionais;
 
-XX ­ elaborar e aprovar o seu Regimento.
+XX - elaborar e aprovar o seu Regimento.
 
 **§ 1º** - A Coordenação de Políticas para Povos e Comunidades Tradicionais, da estrutura da SEPROMI, funcionará como Secretaria Executiva do CESPCT.
 

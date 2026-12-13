@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4913"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4996/text"
 sha256_fonte: "c2b4ac826976cee10104e2cc3ee7b39c589e182a10a4e56414c2750f376365ab"
-sha256_texto: "a67cba7d4e067d6ddf215c0358931f2842aa9bfac3dbe8c5390ae87f436a8a42"
+sha256_texto: "f1040108101866e6ea21d720f524841f30cebda18b2bfb6cce270f88d05c102e"
 capturado_em_fonte: "2026-10-27T21:57:35.677375-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica o Poder Executivo Municipal autorizado a Doar área pequena área no Cemit�
 
 Parágrafo único
 
-O benefício estabelecido no "Caput" deste artigo, é extensivo a todos os funcionários lotados nos cemité­rios deste município, desde que formalize o seu pedido de doação para construção de um jazigo ou túmulo.
+O benefício estabelecido no "Caput" deste artigo, é extensivo a todos os funcionários lotados nos cemitérios deste município, desde que formalize o seu pedido de doação para construção de um jazigo ou túmulo.
 
 
 Art. 2º.

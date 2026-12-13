@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de janeiro de 2025.
 
-DECRETO LEGISLATIVO Nº 937 DE 17 DE DEZEMBRO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense à Sra. Marlúcia Valéria da Silva​.
+DECRETO LEGISLATIVO Nº 937 DE 17 DE DEZEMBRO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense à Sra. Marlúcia Valéria da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
 

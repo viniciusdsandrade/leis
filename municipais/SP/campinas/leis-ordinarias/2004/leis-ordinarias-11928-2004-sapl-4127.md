@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/4127"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4127/4127_texto_integral.pdf"
 sha256_fonte: "40bb85fb8c5630459a6095f86d411441c825d1b3345de9e35623e8c77fee728a"
-sha256_texto: "7f96a3a3c78971f4ed99d3ed4f72e100f6af076b9abe8dc9387eeb4ea4915da1"
+sha256_texto: "a84084cf368c4504dbb51ac4ba3efd0f0f3d082fe02997cb134d1f0462ad7a71"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº. 11.928 DE 07 DE ABRIL DE 2004 DENOMINA RUAS DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Ficam denominadas no Núcleo Jardim Novo Nilópolis – Código 82, os seguintes caminhos:
+**Art. 1º** - Ficam denominadas no Núcleo Jardim Novo Nilópolis – Código 82, os seguintes caminhos:
 
 I – Rua Expedito Pereira dos Santos, o caminho 01, com início na Rua Wanda Teixeira e término na Rua Emília Philomena Rubim.
 
@@ -35,4 +35,4 @@ IV – Rua Sivaldo Ferreira dos Santos, o caminho 04, com início na Rua Ana Arr
 
 V – Rua Lidovina Malaquia Martins, o caminho 05, com início na Rua Wanda Teixeira e término na Rua Sivaldo Ferreira dos Santos.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/5340 Autoria: Vereador Romeu Santini.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/5340 Autoria: Vereador Romeu Santini.

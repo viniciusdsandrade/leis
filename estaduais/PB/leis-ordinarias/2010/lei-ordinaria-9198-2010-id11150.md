@@ -17,7 +17,7 @@ C e~tifico. para os devidos fins. qlle esta
 
 LEI fOI publi ca d a n o D OF
 
-N 0(Z;-=9:i-1JJy....l""tlé . ~ I · , \_ , . . '"'.:~~ vç;; GOl l..!.nclil l": .,,~,: cll tjva d a Regist ro -dã~\w~.; ~.­ Logislnçao d41 Casa Civil do Go vo rn ~ dor
+N 0(Z;-=9:i-1JJy....l""tlé . ~ I · , \_ , . . '"'.:~~ vç;; GOl l..!.nclil l": .,,~,: cll tjva d a Regist ro -dã~\w~.; ~.- Logislnçao d41 Casa Civil do Go vo rn ~ dor
 
 LEI N° 9.198 , DE 2;J. DE .TULHO DE 2010 AUTORIA: PODER EXECUTIVO
 

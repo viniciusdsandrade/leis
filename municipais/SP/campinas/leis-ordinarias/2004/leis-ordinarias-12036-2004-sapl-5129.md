@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA MARI
 fonte: "https://sapl.campinas.sp.leg.br/norma/5129"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/5129/5129_texto_integral.pdf"
 sha256_fonte: "17b0b8a9018677e0720a2ab1dfc22b34be381d1ae1a3c30f7de6c091cfb4cd8e"
-sha256_texto: "5bd4bce7bda4752eac3098ebbc386e8f9cd9241a2376a0fcc3cfd70df0fa13d9"
+sha256_texto: "f44c5ae79c01518cdd0af1c405f4ea37502667ebb7f00e51d27862fae40fabaa"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.036 DE 22 DE JULHO DE 2004 DENOMINA PRAÇA SELMA CHRISPIM DE OLIVEIR
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça “Selma Chrispim de Oliveira”, a praça situada na confluência da Rua Dr. Alcides de Freitas Leitão com a Rua Benedito Cândido Ramos, no bairro Parque Valença II.
+**Art. 1º** - Fica denominada Praça “Selma Chrispim de Oliveira”, a praça situada na confluência da Rua Dr. Alcides de Freitas Leitão com a Rua Benedito Cândido Ramos, no bairro Parque Valença II.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 22 de julho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2854 Autoria: Vereadora Maria José da Cunha
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 22 de julho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2854 Autoria: Vereadora Maria José da Cunha

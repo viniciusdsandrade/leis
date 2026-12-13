@@ -193,7 +193,7 @@ REFERÊNCIAS
 
 Al Habashneh, R., Alsalman. W. & Khader, Y. Ozone as an adjunct to conventional nonsurgical therapy in chronic periodontitis: a randomized control ed clinicaltrial. J Periodontal Res 50, 37-43 (2015).
 
-Albertini, F. & Bonetti, M. lntraforaminal 02-03 infiltration: use of CT guidance in case of acci­ dental punctura of the periganglionic venous p exus. Rev ltal Ossigeno Ozono Ter 5, 21-6 (2006).
+Albertini, F. & Bonetti, M. lntraforaminal 02-03 infiltration: use of CT guidance in case of accidental punctura of the periganglionic venous p exus. Rev ltal Ossigeno Ozono Ter 5, 21-6 (2006).
 
 Andreula, C., Muto, M. & Leonardi, M. lnterventional spinal procedures. Eur J Radiol 50, 112-9 (2004).
 
@@ -205,9 +205,9 @@ Baysan, A & Lynch, E. Clinical reversal of root caries using ozone: 6-month resu
 
 Bezirtzoglou, E. et al. A quantitativa approach to the effectiveness of ozone against microbiota organisms colonizing toothbrushes.J Dent 36, 600-5 (2008).
 
-Biedunkiewicz, B., Tylicki, L., Nieweglowski,T., Burakowski, S.& Rutkowski, B. Clinical efficacy of ozonated autohemotherapy in hemodialyzed patients with intermittent claudication: an oxy- gen­ controlled study.lnt J Artif Organs 27, 29-34 (2004).
+Biedunkiewicz, B., Tylicki, L., Nieweglowski,T., Burakowski, S.& Rutkowski, B. Clinical efficacy of ozonated autohemotherapy in hemodialyzed patients with intermittent claudication: an oxy- gen controlled study.lnt J Artif Organs 27, 29-34 (2004).
 
-Biondi, G., Zini, M. & Bramanti, E. Reactivity of nucleic acids with ozone: an FT-IR micrsospec­ troscopy study.App.Sprectroscopy 51(1997>.
+Biondi, G., Zini, M. & Bramanti, E. Reactivity of nucleic acids with ozone: an FT-IR micrsospec troscopy study.App.Sprectroscopy 51(1997>.
 
 Bocci, V. Biological and clinical effects of ozone. Has ozone therapy a future in medicine? Br J
 
@@ -235,7 +235,7 @@ Bocci, V.et al. Studies on the biological effects of ozone: 9. Effects of ozone 
 
 Bocci, V. et al. Validity of Oxygen-Ozone Therapy as lntegrated Medication Form in Chronic lnflammatory Diseases. Cardiovasc Hematol Disord Drug Targets.;15(2):127-38 (2015).
 
-Brauner. A IClinical studies of therapeutic resu ts from ozonized water for gingivitis and perio­ dontitisl.Zahnarztl Prax 42, 48-50 (1991).
+Brauner. A IClinical studies of therapeutic resu ts from ozonized water for gingivitis and perio dontitisl.Zahnarztl Prax 42, 48-50 (1991).
 
 Campanati, A et al Topical ozonated oilversus hyaluronic gel for the treatment of partial- to full-thickness second-degree burns: A prospectiva, comparativa, single-blind, non-randomised, controlled clinicaltrial Burns 39, 1178-83 (2013).
 
@@ -245,7 +245,7 @@ Chuprunova, l.N. !Osteoplasty and ozone therapy in the treatment of a severe deg
 
 Clavo, B. et al. Adjuvant Ozonotherapy in Advanced Head and Neck Tumors: A Comparativa Study.Evid Based Complement Alternat Med 1, 321-25 (2004).
 
-Corea, F., Amici, S., Murgia, N. & Tambasco, N. A case of vertebrobasilar stroke during oxygen­ ozo- ne therapy.J Stroke Cerebrovasc Ois 13, 259-61(2004).
+Corea, F., Amici, S., Murgia, N. & Tambasco, N. A case of vertebrobasilar stroke during oxygen ozo- ne therapy.J Stroke Cerebrovasc Ois 13, 259-61(2004).
 
 D'Aprile, P., Tarantino, A., Brindicci, D. & Bonetti, M. lnfiltrazione intraforaminal di 02-03 Te guidata. La nostra experienza neiconflitti disco-radicolari. Rev ltal Ossigeno Ozono Ter 3, 37-44 (2004).
 
@@ -265,11 +265,11 @@ El Hadary, A.A.,Yassin, H.H., Mekhemer. S.T.• Holmes, J.C.& Grootve d, M. Eval
 
 European Union Directive 2002/95/EC on the restriction of the use of certain hazardous substan- ces in electrical and electronic equipment CEEE> is referred to as RoHS 1{27 January 2003): and the recast Directive 2011/65/EU is referred to as RoHS 2. lt carne into force on the 21st July 2011. http:// www.conformance.eo.uk/adirectives/doku.php?id=rohs. in Official Journal of the European Union (ed. Communities, T.C.o.t.E.) (2003).
 
-Faustini,A et al. A cluster of hepatitis C virus infections associated with ozone-enriched transfu­ sion of autologous blood in Rome, ltaly. lnfect Control Hosp Epidemiol26, 762-7 (2005).
+Faustini,A et al. A cluster of hepatitis C virus infections associated with ozone-enriched transfu sion of autologous blood in Rome, ltaly. lnfect Control Hosp Epidemiol26, 762-7 (2005).
 
 Gazzeri, R., Galarza, M., Neroni, M., Esposito, S. & Alfieri, A Fulminating septicemia secondary to oxygen-ozone therapy for Lumbar disc herniation:case report. Spine 32, E121-3 (2007>.
 
-Ginanneschi, F., Cervelli, e.. Milani, P. & Rossi,A. Ventral and dorsal root injury after oxygen-ozo­ ne therapy forlumbar disk herniation. Surg Neurol 66, 619-20: discussion 620-1(2006).
+Ginanneschi, F., Cervelli, e.. Milani, P. & Rossi,A. Ventral and dorsal root injury after oxygen-ozo ne therapy forlumbar disk herniation. Surg Neurol 66, 619-20: discussion 620-1(2006).
 
 Giudice, G.L., Valdi, F., Gismondi, M., Prosdocimo, G. & Belvis, V.d. Acute bilateral vitreo-retinal hemorrhages following oxygenozone therapy forlumbar dlsk herniation. Am J Ophthalmol 138, 175-7 (2004).
 
@@ -291,9 +291,9 @@ ISC03. Ozone Therapy and Legislation Analysis for its Regularization. http://www
 
 ISC03. Ozone Therapy lnternational Library. http://www.isco3.org/library.html
 
-Jacob. M. Untersuchung uber Zwischenfallen und typische komplicationen in der Ozon­ sauersto- ff-therapie. Ozonachrichten,5-11(1982).
+Jacob. M. Untersuchung uber Zwischenfallen und typische komplicationen in der Ozon sauersto- ff-therapie. Ozonachrichten,5-11(1982).
 
-Kontorschikova, e.et al. Ozone correction of metabolism misbalance induced by endogen intoxi­ cation in patients with burning injury. in IOA 17th World Ozone Congress Ceei. IOA. M.T.C.) (Stras- bourg, 2005).
+Kontorschikova, e.et al. Ozone correction of metabolism misbalance induced by endogen intoxi cation in patients with burning injury. in IOA 17th World Ozone Congress Ceei. IOA. M.T.C.) (Stras- bourg, 2005).
 
 Kronenberg, O., Lussi, A & Ruf, S. Preventiva effect of ozone on the development of white spot lesions during multibracket appliance therapy.Angle Orthod 79, 64-9 (2009).
 
@@ -317,7 +317,7 @@ Maslennikov, O.V., Kontorshlkova, C.N. & Gribkova, IA Ozone therapy in Practice.
 
 Mayer, C., Soyka, M. & Naber, D. !Paranoid hallucinatory psychoses in an HIV infected patient on ozone therapyl. Nervenarzt 62, 194-7 (1991).
 
-McKenna, D.F., Borzabadi-Farahani,A. & Lynch, E. The effect of subgingival ozone and/or hydro­ gen peroxide on the development of peri-implant mucositis: a double-blind randomized centro- Lled trial. lnt J Oral Maxi lofac lmplants 28, 1483-9 (2013).
+McKenna, D.F., Borzabadi-Farahani,A. & Lynch, E. The effect of subgingival ozone and/or hydro gen peroxide on the development of peri-implant mucositis: a double-blind randomized centro- Lled trial. lnt J Oral Maxi lofac lmplants 28, 1483-9 (2013).
 
 Menéndez, s.• González, R. & Ledea, O. Ozono. aspectos básicos y aplicaciones clínicas, CCENIC, La Habana, 2008).
 
@@ -329,13 +329,13 @@ Muto, M. llntradiscal and lntramuscolar lnjection of Oxygen-Ozone: Pathological 
 
 Nagayoshi, M. et al Efficacy of ozone on survival and permeabiUty of oral microorganisms. Oral Microbiol lmmunol 19, 240-6 (2004).
 
-NIH. National lnstitutes of Health. National Cancer lnstitute. U.S. Dep. of health and human servi­ ces.Common Terminology Criteria for Adverse Events CCTCAE). Version 4.0. Cv4.03: June 14, 2010) http://evs.nci.nih.gov/ftpl/CTCAE/CTCAE\_4.03\_2010-0l4\_QuickReference\_5x7.pdf.(2010).
+NIH. National lnstitutes of Health. National Cancer lnstitute. U.S. Dep. of health and human services.Common Terminology Criteria for Adverse Events CCTCAE). Version 4.0. Cv4.03: June 14, 2010) http://evs.nci.nih.gov/ftpl/CTCAE/CTCAE\_4.03\_2010-0l4\_QuickReference\_5x7.pdf.(2010).
 
-Nkhoma, E.T., Poole, C.,Vannappagari, V., HallS.A & Beutler, E. The global prevalence of gluco­ se-6-phosphate dehydrogenase deficiency: a systematic review and meta-analysis. Blood Cells Mol Dis 42, 267-78 (2009).
+Nkhoma, E.T., Poole, C.,Vannappagari, V., HallS.A & Beutler, E. The global prevalence of gluco se-6-phosphate dehydrogenase deficiency: a systematic review and meta-analysis. Blood Cells Mol Dis 42, 267-78 (2009).
 
 Noetzel. J. et al. Efficacy of calcium hydroxide. Er:YAG Laser or gaseous ozone against Enterococcus faecalis in root canals. Am J Dent 22, 14-8 (2009).
 
-OCEBM. Levels of Evidence Working Group. http://www.cebm.neVoxford-centre-evidence-ba­ sed-medicine-levels-evidence-march-2009/. (2009).
+OCEBM. Levels of Evidence Working Group. http://www.cebm.neVoxford-centre-evidence-ba sed-medicine-levels-evidence-march-2009/. (2009).
 
 Paoloni, M. et aL lntramuscular oxygen-ozone therapy in the treatment of acute back pain with lumbar disc herniation: a multicenter, randomized, double-blind, clinical trial of active and simu- Lated lumbar paravertebral injection.Spine 34, 1337-44 (2009).
 
@@ -347,7 +347,7 @@ Pharmacopoeia, E. (ed.) http://www.edqm.eu/site/european-pharmacopoeia-7th-editi
 
 Pharmacopoeia, J.(ed.) Japanese Pharmacopoeia http://jpdb.nihs.gojp/jp15e/ (2006).
 
-Ragab, A., Shreef, E., Behiry, E., Zalat, S.& Noaman, M. Randomised, double-blinded, place- bo­ controlled,clinicaltrial of ozone therapy as treatment of sudden sensorineural hearingloss. J Laryngol otol 123, 54-60 (2009).
+Ragab, A., Shreef, E., Behiry, E., Zalat, S.& Noaman, M. Randomised, double-blinded, place- bo controlled,clinicaltrial of ozone therapy as treatment of sudden sensorineural hearingloss. J Laryngol otol 123, 54-60 (2009).
 
 Razumovskii, S.D.. Konstantinova, M.L.. Grinevich, T.V., Korovina, G.V.& Zaitsev, W. Mechanism and kinetics of the reaction of ozone with sodium chloride in aqueous solutions. Kinetics and ca- talysis 51. 492-496 (2010).
 
@@ -357,7 +357,7 @@ Riquet, J., Riquet, C.& Campinchi, R. Sudden onset of isolated orbital emphysema
 
 Sánchez P. et.al. Unidad de tratamiento de dolor: estándares y recomendaciones69. (Madrid: Ministerio de Sanidad, Política Social e lgualdad. http://www.msssi.gob.es/organizacion/sns/plan CalidadS NS/docs/EERR/Unidad\_de\_tratamiento\_deLdolor.pdf (2011>.
 
-Sánchez, G.M.-. Re, L., Perez-Davison, G. & Delaporte, R.H. Las aplicaciones médicas de Los acei­ tes ozonizados. actualización. Rev Esp Ozonoterapia 2, 121-139 (2012).
+Sánchez, G.M.-. Re, L., Perez-Davison, G. & Delaporte, R.H. Las aplicaciones médicas de Los acei tes ozonizados. actualización. Rev Esp Ozonoterapia 2, 121-139 (2012).
 
 Scarchilli, A. & Malpieri, R. lrritazione meníngea post-trattamento con ossigeno-ozonoterapia paravertebral Presentazione di un caso. Rev ltal Ossigeno Ozono Ter 3, 35-6 (2004).
 
@@ -373,7 +373,7 @@ Seyam, O., Smith, N. L., Reid, 1., Gandhi, J., Jiang, W., & Khan, S. A (2018). C
 
 Sherman, M. et al. MultidiscipUnary Canadian consensus recommendations for the management and treatment of hepatocel ular carcinoma. Curr Oncol 18, 228-40 (2012).
 
-Shmakova. l.P. & Nazarov. E.I. Methods of application of ozone in medicine Cguide ines). CThe Mi­ nistry of Health of Ukraine. Ukrainian centre for scientific medical information and License work, Kiev, 2004).
+Shmakova. l.P. & Nazarov. E.I. Methods of application of ozone in medicine Cguide ines). CThe Mi nistry of Health of Ukraine. Ukrainian centre for scientific medical information and License work, Kiev, 2004).
 
 Smith, N. L., Wilson, A. L., Gandhi, J., Vatsia, S., & Khan, S. A.. Ozone therapy: an overview of pharmacodynamics, current research, and clinical utllity. Medical gas research, 7(3), 212-219. (2017)
 
@@ -395,13 +395,13 @@ Valacchi, G. et al. Ozonated sesame oil enhances cutaneous wound healing in SKHl
 
 Wound Repair Regen 19.107-15 (2011).
 
-Viebahn-Hãnsler, R. (ed.) Ozon-Sauerstoff-Therapie Ein praktisches Handbuch, 106 {Haug/Thie­ me, Stuttgart, 2009).
+Viebahn-Hãnsler, R. (ed.) Ozon-Sauerstoff-Therapie Ein praktisches Handbuch, 106 {Haug/Thie me, Stuttgart, 2009).
 
 Viebahn-Hãnsler, R. The use of ozone in medicine,1-176 CODREI, Germany,2007>.
 
 Viebahn-Hãnsler, R., Fernández, O.S.L. & Fahmy, Z. Ozone in Medicine: The Low- Dose Ozone Concept. Guidelines and Treatment Strategies. Ozone Science & Engineering 34, 408-424 (2012).
 
-Viviana, C. & Gabriele, T. Exposure to Low ozone concentrations induces cytoskeletal reorganization, mitochondrial activity and nuclear transcription in epithelial human cells. European Coope­ ration of Medical Ozone Societies Congress &lt;Zurich, 2014).
+Viviana, C. & Gabriele, T. Exposure to Low ozone concentrations induces cytoskeletal reorganization, mitochondrial activity and nuclear transcription in epithelial human cells. European Cooperation of Medical Ozone Societies Congress &lt;Zurich, 2014).
 
 Wallner. F. lnternational Ozone Association (103A) Ozone News. www.io3a.com 33, 14-15 (2005).
 

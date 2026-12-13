@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2361"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2261/text"
 sha256_fonte: "47c9b39527a1977d20e8569883b1681bb40c75d9c681d90c3e64248ec4573c8a"
-sha256_texto: "2012824763ffe4cc0a58a7f6aca153d80f8d0a157c23bac92a5f3d8717702423"
+sha256_texto: "58dad175e12ec9171597770ce09a467ec241401571b80b7db3d3a9eeee7b5556"
 capturado_em_fonte: "2026-10-27T21:56:03.048419-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -31,7 +31,7 @@ Art. 1º.
 
 O artigo 2º da Lei 1354/85 passa a vigorar com a seguinte redação:  
   
-"Art. 2º Consideram-se MICROEMPRESAS, para os fins desta Lei, as pessoas jurídicas e as firmas individuais que apresentarem receita bruta anual igual ou inferior ao valor nominal de 20.000 (vinte mil) UFIRs (Unidade Fiscal de Referên­cia), tomando-se como referencia o valor desses títulos no mês de janeiro do ano-base."
+"Art. 2º Consideram-se MICROEMPRESAS, para os fins desta Lei, as pessoas jurídicas e as firmas individuais que apresentarem receita bruta anual igual ou inferior ao valor nominal de 20.000 (vinte mil) UFIRs (Unidade Fiscal de Referência), tomando-se como referencia o valor desses títulos no mês de janeiro do ano-base."
 
 
 Art. 2º.

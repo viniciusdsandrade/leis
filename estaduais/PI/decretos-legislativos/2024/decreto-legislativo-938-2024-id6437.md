@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de janeiro de 2025.
 
-DECRETO LEGISLATIVO Nº 938 DE 17 DE DEZEMBRO DE 2024 Dispõe sobre a concessão de Título de Cidadania Piauiense à Sra. Maria do Carmo Cardoso​.
+DECRETO LEGISLATIVO Nº 938 DE 17 DE DEZEMBRO DE 2024 Dispõe sobre a concessão de Título de Cidadania Piauiense à Sra. Maria do Carmo Cardoso.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
 

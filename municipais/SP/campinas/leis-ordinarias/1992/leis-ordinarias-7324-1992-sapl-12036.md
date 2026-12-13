@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12036"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12036/12036_texto_integral.pdf"
 sha256_fonte: "ec052eb722e836f8a7bb654385ebcee992aeac9ca8728c3070b42709edfa5cf9"
-sha256_texto: "fe58f4e383474d21adf628879cb2b25d4c117a030227e18845f0a9b0a78edc13"
+sha256_texto: "b461e9e2867a6f2f27d1e5d64371beaafbeb124fcb1a1c9f80c33a482ef48c71"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA SILVANA TEIXEIRA REIS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas Rua Silvana Teixeira Reis as Ruas 46 e 16 do DIC VI, com início na Rua 71 do DIC V, e término na Rua 01 do DIC VI.
+**Artigo 1º** - Ficam denominadas Rua Silvana Teixeira Reis as Ruas 46 e 16 do DIC VI, com início na Rua 71 do DIC V, e término na Rua 01 do DIC VI.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 26 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

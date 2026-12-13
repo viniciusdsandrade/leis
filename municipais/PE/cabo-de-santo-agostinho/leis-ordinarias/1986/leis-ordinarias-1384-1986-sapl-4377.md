@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4377"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4418/text"
 sha256_fonte: "52a72e08db318295301a0f3393b0fdc055d0bae32888889620b481bdfc07aa2a"
-sha256_texto: "fc001505a9a6e0f147b1759f062ae10f409097060d147acd637f058b7628e7a1"
+sha256_texto: "54b5b47de50181d2e49ca4e6e98c677df50c511ac71b1b235d68bc4271e4f56f"
 capturado_em_fonte: "2026-10-27T22:04:38.325373-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.384, de 14 de agosto de 1986
 
-AUTORIZA DOAÇÃO DE ÁREA PÚBLICA À REDE FERROVIÁRIA FE­DERAL - RFFSA.
+AUTORIZA DOAÇÃO DE ÁREA PÚBLICA À REDE FERROVIÁRIA FEDERAL - RFFSA.
 
 
 O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. ELIAS GOMES DA SILVA, no uso de suas atribuições legais, FAÇO SABER que o Poder Legislativo Municipal aprovou e eu sanciono a seguinte Lei:

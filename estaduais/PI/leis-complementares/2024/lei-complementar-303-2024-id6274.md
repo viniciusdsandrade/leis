@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 303, DE 09 DE JULHO DE 2024
 
-Altera o § 3º do art. 28 e o Anexo VI, ambos da Lei Complementar nº 230, de 29 de novembro de 2017 do estado do Piauí​.
+Altera o § 3º do art. 28 e o Anexo VI, ambos da Lei Complementar nº 230, de 29 de novembro de 2017 do estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, FRANCISCO JOSÉ ALVES DA SILVA , Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte Lei Complementar:
 

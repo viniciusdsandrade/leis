@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA DELE
 fonte: "https://sapl.campinas.sp.leg.br/norma/4048"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4048/4048_texto_integral.pdf"
 sha256_fonte: "4fb966acaaf8cbeddc23f6ffbb58609a71c7500b96339bd46f13bf1b5af792fb"
-sha256_texto: "ba512cd6f8123a5849632ea09e31e60e7f3074c2cd9ca03f0c13d0bdbcb0effb"
+sha256_texto: "ac4cdc822f67237b3d7e6f6af18f9f157261aa6e9ab0409367e8bb94b1029946"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 11.922 DE 29 DE MARÇO DE 2004 INSTITUI NO ÂMBITO DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica instituída no município de Campinas a “Semana de Prevenção e Combate às Enchentes”, que deverá ser realizada, anualmente, na primeira semana do mês de outubro.
+**Art. 1º** - Fica instituída no município de Campinas a “Semana de Prevenção e Combate às Enchentes”, que deverá ser realizada, anualmente, na primeira semana do mês de outubro.
 
-**Art. 2º** ­ A semana ora instituída passará a constar do Calendário Oficial do Município de Campinas.
+**Art. 2º** - A semana ora instituída passará a constar do Calendário Oficial do Município de Campinas.
 
-**Art. 3º** ­ As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 3º** - As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1086 Autoria: Vereadora Delegada Teresinha
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1086 Autoria: Vereadora Delegada Teresinha

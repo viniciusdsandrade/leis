@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6546"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6546/6546_texto_integral.pdf"
 sha256_fonte: "04a8d7c3e1baa87c7d870028d077b5457b8c9fc319d2380f252e10ca143a7190"
-sha256_texto: "4f74008f79f518e2bd00bec4105013fcc5215516b350643838293aca80a00be6"
+sha256_texto: "97ebd8bbdc8be5e814f455e64075faf5f4a10b9fb1fc4fc20309a4c54010b90e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO ESPÍRITA VILA DO
 
 A câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Associação Espírita Vila dos Amigos.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Associação Espírita Vila dos Amigos.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 21 de novembro de 1995
 

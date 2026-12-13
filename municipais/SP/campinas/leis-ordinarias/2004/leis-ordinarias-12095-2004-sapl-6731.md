@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/6731"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6731/6731_texto_integral.pdf"
 sha256_fonte: "27d152cd6e7e45c4e922de4bbddeb867428246a0c955e0e29389be01c58fe6eb"
-sha256_texto: "2f27a6c27a4e50a0f5ddd6092c53ec4f2ff0d4ac091c89ce5d1d661e2f00372a"
+sha256_texto: "1044a681f126097a094db61dae8cde69f4f6a097c36fbed15ab3c9a52b917271"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.095 DE 29 DE SETEMBRO DE 2004 DENOMINA RUA JOÃO ANDRADE DA SILVA UM
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua João Andrade da Silva, a Rua 12 do Arruamento e Loteamento Jd. Lisa – Parte 2, com início na Rua Carlos Alberto Donaio e término na divisa do loteamento.
+**Art. 1º** - Fica denominada Rua João Andrade da Silva, a Rua 12 do Arruamento e Loteamento Jd. Lisa – Parte 2, com início na Rua Carlos Alberto Donaio e término na divisa do loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 51238/01 Autoria: Vereador Aurélio Cláudio
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 51238/01 Autoria: Vereador Aurélio Cláudio

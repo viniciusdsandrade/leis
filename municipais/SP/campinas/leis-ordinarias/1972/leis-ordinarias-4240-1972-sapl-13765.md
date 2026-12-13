@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13765"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13765/13765_texto_integral.pdf"
 sha256_fonte: "598218499c2eaac1b54197964605af60cd47320eb419a7c8b694155404996cf2"
-sha256_texto: "809b25b5b748ad350c3bd3869594d6079f523fbec9410397d753931fd949fca8"
+sha256_texto: "5b0b182d1d16e6f9ef72e707b71df298cf2aa5a58782f19e5ad85a9442a77a82"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ALTERA A REDAÇÃO DO ARTIGO 1º DA LEI Nº 4140 DE 28 DE JUNHO DE 1972 QUE PROR
 
 A CÂMARA MUNICIPAL DE CAMPINAS, APROVOU E EU, PREFEITO MUNICIPAL, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­Passa a ter a seguinte redação o artigo 1º da lei nº 4140, de 28 de julho de 1972, que prorrogou o prazo de vigência do crédito especial aberto pela Lei nº 3937, de 23 de dezembro de 1970, que dispõe sobre empréstimo contraído com a Caixa Econômica do Estado de São Paulo:
+Artigo 1º-Passa a ter a seguinte redação o artigo 1º da lei nº 4140, de 28 de julho de 1972, que prorrogou o prazo de vigência do crédito especial aberto pela Lei nº 3937, de 23 de dezembro de 1970, que dispõe sobre empréstimo contraído com a Caixa Econômica do Estado de São Paulo:
 
-“Artigo 1º­ Fica prorrogado até 30 de abril de 1973, o prazo de vigência do crédito especial aberto pelo artigo 8º, da lei nº 3937, de 23 de dezembro de 1970, que dispõe sobre empréstimo contraído com a Caixa Econômica do Estado de São Paulo.”
+“Artigo 1º- Fica prorrogado até 30 de abril de 1973, o prazo de vigência do crédito especial aberto pelo artigo 8º, da lei nº 3937, de 23 de dezembro de 1970, que dispõe sobre empréstimo contraído com a Caixa Econômica do Estado de São Paulo.”
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 29 de dezembro de 1972.
 

@@ -43,7 +43,7 @@ V - trade turístico: organizações privadas e públicas atuantes nos diversos 
 
 **Parágrafo único.** O desenvolvimento das potencialidades turísticas da região deve gerar movimentação econômica, trabalho, emprego, renda e receitas públicas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 1/6
 
-#### CAPÍTULO II​ DA POLÍTICA ESTADUAL DE TURISMO
+#### CAPÍTULO II DA POLÍTICA ESTADUAL DE TURISMO
 
 ##### Seção I Dos Princípios e Objetivos
 

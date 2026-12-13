@@ -117,7 +117,7 @@ Sl!Ç.lo I Art. 11 - o Proc11ra4or-•l "'"Juatlc• .\_.,...,.; pou• I'!: unt
 
 tl•o .S. ~1111.ua,:ilo 1 .. poidor do 10.nhtid.o PÍlbllco, 1·41~1:. t.rt. U • O Proc11rado..-..•l d• .:lu&tiç" poderi .. r d••-
 
-<Jida poilo Proc,.r•dor-Garal d• Juatiça, no,..ado poilo Gov•rll~­ tit11ldo, •• caao de abuao.,.. """"""· prhlca de ,.to d• incon-
+<Jida poilo Proc,.r•dor-Garal d• Juatiça, no,..ado poilo Gov•rll~- tit11ldo, •• caao de abuao.,.. """"""· prhlca de ,.to d• incon-
 
 dor do u .. do. para • •ndato da 01 !doial ª"º"' d•ntra <>• Pro- t1ninch pÍlbllca, 011 condut• ~tl,.al e.,. u au.a• atr1•
 
@@ -187,7 +187,7 @@ ti - de coloc11cio - di•ponibiU<IMll 1 - ç i o •• M9!!I .\_,t, l t - o l�
 
 .... bl - de - - . ~i•ta 110 1 JO do arU.9<1 24 -.dato ... doh - · - loa ht. .n•tH da carreira. •acntleJ.to HCnto '• plv1-Uilil PI.
 
-U - de ....,ieio eoNa ,..Udll de n•Ulo de ~­ &e •mla..l•U•U"° d1"'1pli.aa-t
+U - de ....,ieio eoNa ,..Udll de n•Ulo de ~- &e •mla..l•U•U"° d1"'1pli.aa-t
 
 ., Art. 20 - A eldtlo ..,., ...-ru 4o eo-Uo ....rios m
 

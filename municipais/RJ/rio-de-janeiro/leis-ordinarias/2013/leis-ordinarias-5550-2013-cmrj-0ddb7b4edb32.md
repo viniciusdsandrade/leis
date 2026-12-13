@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0DDB7B4EDB32FD3603257AF0006CFF49?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0DDB7B4EDB32FD3603257AF0006CFF49?OpenDocument"
 sha256_fonte: "ef5fad6ec9631eb8b0ebdd41d0a90ae9d2381ac97a486b1d319a22ff73267291"
-sha256_texto: "67349a9aaf444fab21e4d8bff1c7d88a5ae20cbda4bf570d53c0ec0f469d9f30"
+sha256_texto: "3510e14bf2c8d6243810154514d117882c334876b9c5b0682faf1ad2dd40adc9"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -567,7 +567,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Área de Resultado: 0001 - EDUCAÇÃO Programa:** 0400 – Escola Carioca em Tempo Integral
 
-**Objetivo Geral:** Adotar o padrão de 7 horas de ensino nas escolas municipais para melhoria na qualidade do ensino público, com alcance de níveis de desempe­nho equivalentes aos dos países da OCDE (Organização para a Cooperação e Desenvolvimento Econômico), e adequação à legislação carioca.
+**Objetivo Geral:** Adotar o padrão de 7 horas de ensino nas escolas municipais para melhoria na qualidade do ensino público, com alcance de níveis de desempenho equivalentes aos dos países da OCDE (Organização para a Cooperação e Desenvolvimento Econômico), e adequação à legislação carioca.
 
 **Público Alvo:** Alunos da rede municipal de ensino, exceto os alunos da PEJA
 
@@ -611,7 +611,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Programa:** 0403 – Parque Olímpico
 
-**Objetivo Geral:** Assegurar as melhores condições para a realização e operacionalização dos Jogos Olímpicos e Paralímpicos de 2016, na área destinada à imp­lantação do Parque Olímpico, e garantir um legado ambiental, arquitetônico, cultural e econômico sustentável em benefício do ambiente urbano e da qualidade de vida dos cidadãos.
+**Objetivo Geral:** Assegurar as melhores condições para a realização e operacionalização dos Jogos Olímpicos e Paralímpicos de 2016, na área destinada à implantação do Parque Olímpico, e garantir um legado ambiental, arquitetônico, cultural e econômico sustentável em benefício do ambiente urbano e da qualidade de vida dos cidadãos.
 
 **Público Alvo:** População circulante na cidade
 
@@ -637,7 +637,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0405 – Revitalização da Cidade Nova
 
-**Objetivo Geral:** Criação de uma operação urbana consorciada, incluindo a revisão da legislação urbanística do bairro Cidade Nova, de modo a promover a revitalização de áreas degradadas, compatibilizando e integrando a região com a at­ual renovação do Porto Maravilha e do Centro da Cidade.
+**Objetivo Geral:** Criação de uma operação urbana consorciada, incluindo a revisão da legislação urbanística do bairro Cidade Nova, de modo a promover a revitalização de áreas degradadas, compatibilizando e integrando a região com a atual renovação do Porto Maravilha e do Centro da Cidade.
 
 **Público Alvo:** População da cidade
 
@@ -645,7 +645,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0406 – Gestão Integrada de Vias Públicas
 
-**Objetivo Geral:** Criar instrumentos que viabilizem a gestão integrada de vias­ públicas da cidade sob os aspectos de pavimentação, microdrenagem e gestão ­de subsolos.
+**Objetivo Geral:** Criar instrumentos que viabilizem a gestão integrada de vias- públicas da cidade sob os aspectos de pavimentação, microdrenagem e gestão -de subsolos.
 
 **Público Alvo:** População circulante na cidade
 
@@ -662,7 +662,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Programa:** 0407 – Conservação de Vias Especiais e Túneis
 
-**Objetivo Geral:** Garantir o pleno funcionamento e o fluxo das vias especiais ­e túneis da cidade, gerando mais segurança e agilidade no atendimento à população.
+**Objetivo Geral:** Garantir o pleno funcionamento e o fluxo das vias especiais -e túneis da cidade, gerando mais segurança e agilidade no atendimento à população.
 
 **Público Alvo:** População circulante na cidade
 
@@ -681,7 +681,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Programa:** 0409 – Rio Acessível
 
-**Objetivo Geral:** Tornar os logradouros e espaços de interesse público dotados­ de acessibilidade.
+**Objetivo Geral:** Tornar os logradouros e espaços de interesse público dotados- de acessibilidade.
 
 **Público Alvo:** População circulante na cidade
 
@@ -696,7 +696,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Área de Resultado: 0006 - TRANSPORTES Programa:** 0410 – Modernização da Frota de Ônibus
 
-**Objetivo Geral:** Modernização de 100% da frota de ônibus até 2016, adotando: veículos mais modernos, pontos de ônibus com conforto (teto) e informações sob­re itinerário, treinamento de condutores, sistema de informação ao usuário e câmeras de segurança na frota de ônibus, com o objetivo de contribuir para um t­rânsito mais eficiente e sustentável.
+**Objetivo Geral:** Modernização de 100% da frota de ônibus até 2016, adotando: veículos mais modernos, pontos de ônibus com conforto (teto) e informações sobre itinerário, treinamento de condutores, sistema de informação ao usuário e câmeras de segurança na frota de ônibus, com o objetivo de contribuir para um trânsito mais eficiente e sustentável.
 
 **Público Alvo:** População circulante na cidade
 
@@ -713,7 +713,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0411 – Transbrasil
 
-**Objetivo Geral:** Construção de via expressa, englobando a implantação de corredor para ônibus ligando Deodoro ao Centro da Cidade, para propiciar um meio d­e transporte público de alta capacidade para a população das regiões da AP 5, AP 3, AP 1 e Baixada Fluminense e atender a uma demanda prevista de 900 mil passageiros por dia.
+**Objetivo Geral:** Construção de via expressa, englobando a implantação de corredor para ônibus ligando Deodoro ao Centro da Cidade, para propiciar um meio de transporte público de alta capacidade para a população das regiões da AP 5, AP 3, AP 1 e Baixada Fluminense e atender a uma demanda prevista de 900 mil passageiros por dia.
 
 **Público Alvo:** População circulante na cidade
 
@@ -721,7 +721,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Indicadores**
 
-**Código/Descrição:** 0468 - Extensão de Via Construída no Trajeto Deodoro­ ao Centro da Cidade
+**Código/Descrição:** 0468 - Extensão de Via Construída no Trajeto Deodoro- ao Centro da Cidade
 
 **Fonte:** SMO
 
@@ -733,7 +733,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0412 – VLT do Centro
 
-**Objetivo Geral:** Implementar um sistema de veículos leves sobre trilhos (VLT) para: melhorar a integração dos modais de transporte no Centro da Cidade, em particular na região portuária, com melhoria das condições de mobilidade, redu­zir o tempo de viagem, reduzir o número de ônibus em circulação e contribuir ­para a melhoria das condições ambientais.
+**Objetivo Geral:** Implementar um sistema de veículos leves sobre trilhos (VLT) para: melhorar a integração dos modais de transporte no Centro da Cidade, em particular na região portuária, com melhoria das condições de mobilidade, reduzir o tempo de viagem, reduzir o número de ônibus em circulação e contribuir -para a melhoria das condições ambientais.
 
 **Público Alvo:** População circulante na cidade
 
@@ -741,7 +741,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0413 – Projeto de Transporte Aquaviário
 
-**Objetivo Geral:** Analisar a viabilidade do complexo de lagoas receber um moda­l aquaviário na região da Barra como alternativa ao transporte rodoviário, a f­im de ajudar a reduzir o trânsito nas principais vias e contribuir para a expl­oração do potencial turístico na região.
+**Objetivo Geral:** Analisar a viabilidade do complexo de lagoas receber um modal aquaviário na região da Barra como alternativa ao transporte rodoviário, a fim de ajudar a reduzir o trânsito nas principais vias e contribuir para a exploração do potencial turístico na região.
 
 **Público Alvo:** População circulante na cidade
 
@@ -749,7 +749,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0414 – Tráfego Inteligente
 
-**Objetivo Geral:** ­Implementar uma gestão eficaz do desempenho do trânsito na cidade, expandindo a infraestrutura da rede de equipamentos de tráfego (semáforos, medidores, painéis de mensagem e câmeras) e o controle de tráfego em tempo­ real.
+**Objetivo Geral:** -Implementar uma gestão eficaz do desempenho do trânsito na cidade, expandindo a infraestrutura da rede de equipamentos de tráfego (semáforos, medidores, painéis de mensagem e câmeras) e o controle de tráfego em tempo-real.
 
 **Público Alvo:** População circulante na cidade
 
@@ -779,7 +779,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0415 – Plano de Mobilidade Sustentável
 
-**Objetivo Geral:** ­Elaboração de um plano de mobilidade sustentável, incluindo ­a definição de políticas e do modelo de estacionamento em áreas públicas da ci­dade.
+**Objetivo Geral:** -Elaboração de um plano de mobilidade sustentável, incluindo -a definição de políticas e do modelo de estacionamento em áreas públicas da cidade.
 
 **Público Alvo:** População circulante na cidade
 
@@ -787,7 +787,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0416 – Rio Boa Praça
 
-**Objetivo Geral:** ­Transformar integralmente o serviço de táxis no Rio de Janei­ro, tanto em sua infraestrutura quanto no atendimento, visando dar mais confor­to e segurança para o usuário e o taxista, contribuindo para a excelência da i­magem da cidade, para a redução dos acidentes de trânsito e para a satisfação ­dos passageiros.
+**Objetivo Geral:** -Transformar integralmente o serviço de táxis no Rio de Janeiro, tanto em sua infraestrutura quanto no atendimento, visando dar mais conforto e segurança para o usuário e o taxista, contribuindo para a excelência da imagem da cidade, para a redução dos acidentes de trânsito e para a satisfação -dos passageiros.
 
 **Público Alvo:** População circulante na cidade  
 **Tipo Programa:** Estratégico  
@@ -799,7 +799,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Área de Resultado: 0007 - CULTURA, ESPORTE E LAZER Programa:** 0417 – Revisão da Rede de Equipamentos Culturais
 
-**Objetivo Geral:** Rever toda a rede de equipamentos culturais da Prefeitura co­m o objetivo de melhorar a oferta, adequar vocações de equipamentos, aperfeiço­ar seu modelo de gestão, adaptá-los e modernizá-los para o devido fim.
+**Objetivo Geral:** Rever toda a rede de equipamentos culturais da Prefeitura com o objetivo de melhorar a oferta, adequar vocações de equipamentos, aperfeiçoar seu modelo de gestão, adaptá-los e modernizá-los para o devido fim.
 
 **Público Alvo:** População da cidade
 
@@ -818,7 +818,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Programa:** 0418 – Fomento à Produção Cultural
 
-**Objetivo Geral:** Ampliar o acesso ao fomento e à criação cultural no municípi­o do Rio de Janeiro.
+**Objetivo Geral:** Ampliar o acesso ao fomento e à criação cultural no município do Rio de Janeiro.
 
 **Público Alvo:** População da cidade  
 **Tipo Programa:** Estratégico  
@@ -830,7 +830,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
   
 **Programa:** 0419 – Polo Cultural da Zona Portuária
 
-**Objetivo Geral:** Fortalecer o polo cultural na região portuária, requalificar­ o Centro de Referência Afro-brasileiro no Centro Cultural José Bonifácio, a C­idade do Teatro nos galpões da Gamboa, o Circuito Histórico e Arqueológico da Celebração da Memória Africana e fomentar as iniciativas culturais de parceiro­s sediados na região.
+**Objetivo Geral:** Fortalecer o polo cultural na região portuária, requalificar- o Centro de Referência Afro-brasileiro no Centro Cultural José Bonifácio, a Cidade do Teatro nos galpões da Gamboa, o Circuito Histórico e Arqueológico da Celebração da Memória Africana e fomentar as iniciativas culturais de parceiros sediados na região.
 
 **Público Alvo:** População da cidade
 
@@ -850,7 +850,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0420 – Rio Patrimônio - Centro
 
-**Objetivo Geral:** Recuperar o patrimônio cultural e arquitetônico e promover mai­or vitalidade e diversidade de usos no Centro Histórico da cidade.
+**Objetivo Geral:** Recuperar o patrimônio cultural e arquitetônico e promover maior vitalidade e diversidade de usos no Centro Histórico da cidade.
 
 **Público Alvo:** População circulante na cidade
 
@@ -858,7 +858,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0421 – Rio em Forma Olímpico
 
-**Objetivo Geral:** Estruturar núcleos nas comunidades que dispõem de espaços físicos que comportem as atividades e também em áreas consideradas conflagradas,­ onde os alunos avaliados pela última prova do MEC apresentaram baixo índice d­e desenvolvimento educacional, priorizando assim as áreas das Escolas do Amanhã.
+**Objetivo Geral:** Estruturar núcleos nas comunidades que dispõem de espaços físicos que comportem as atividades e também em áreas consideradas conflagradas,- onde os alunos avaliados pela última prova do MEC apresentaram baixo índice de desenvolvimento educacional, priorizando assim as áreas das Escolas do Amanhã.
 
 **Público Alvo:** População da cidade
 
@@ -874,7 +874,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Área de Resultado: 0008 - ASSISTÊNCIA SOCIAL Programa:** 0426 – Atendimento Psicossocial
 
-**Objetivo Geral:** Ampliar a rede de Atenção Psicossocial, com implantação de novos CAPSs, novas Residências Terapêuticas e Unidades de Acolhimento, com desen­volvimento de ações de desinstitucionalização, de atenção psicossocial, de qua­lificação profissional e de matriciamento, e com reforma e qualificação dos CAPSs existentes e dos ambulatórios de saúde mental, para atender aos portadores d­e transtornos mentais, pacientes institucionalizados em caráter de longa perma­nência e usuários de álcool e outras drogas.
+**Objetivo Geral:** Ampliar a rede de Atenção Psicossocial, com implantação de novos CAPSs, novas Residências Terapêuticas e Unidades de Acolhimento, com desenvolvimento de ações de desinstitucionalização, de atenção psicossocial, de qualificação profissional e de matriciamento, e com reforma e qualificação dos CAPSs existentes e dos ambulatórios de saúde mental, para atender aos portadores de transtornos mentais, pacientes institucionalizados em caráter de longa permanência e usuários de álcool e outras drogas.
 
 **Público Alvo:** População da cidade
 
@@ -904,7 +904,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Área de Resultado: 0009 - GESTÃO E FINANÇAS PÚBLICAS Programa:** 0422 – Modernização do Sistema Fiscal e Tributário
 
-**Objetivo Geral:** Consolidar a legislação tributária municipal e implantar o s­istema integrado de cadastro e cobrança de tributos.
+**Objetivo Geral:** Consolidar a legislação tributária municipal e implantar o sistema integrado de cadastro e cobrança de tributos.
 
 **Público Alvo:** População da cidade
 
@@ -912,7 +912,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Indicadores**
 
-**Código/Descrição:** 0479 - Índice de Crescimento Nominal Anual da Receit­a Tributária Própria
+**Código/Descrição:** 0479 - Índice de Crescimento Nominal Anual da Receita Tributária Própria
 
 **Fonte:** SMF
 
@@ -924,7 +924,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0423 – Governo de Alto Desempenho
 
-**Objetivo Geral:** Aumento do desempenho da Prefeitura com a melhoria da eficác­ia na implementação dos projetos estratégicos e com a concretização do Sistema­ de Meritocracia como política de Estado, a melhoria da qualidade de informações­ sobre a cidade para a tomada de decisões e ganho operacional com a melhoria d­e processos.
+**Objetivo Geral:** Aumento do desempenho da Prefeitura com a melhoria da eficácia na implementação dos projetos estratégicos e com a concretização do Sistema- de Meritocracia como política de Estado, a melhoria da qualidade de informações- sobre a cidade para a tomada de decisões e ganho operacional com a melhoria de processos.
 
 **Público Alvo:** Servidores públicos municipais
 
@@ -944,7 +944,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0424 – Rio Cidade Inteligente
 
-**Objetivo Geral:** Aquisição e implantação de itens de infraestrutura, de novas­ políticas operacionais de tecnologia da informação e comunicação e detalhamen­to e construção de itens da arquitetura de aplicações e dados que sustentam o­s processos de negócio da Prefeitura, para maior integração e eficiência de seu­s processos.
+**Objetivo Geral:** Aquisição e implantação de itens de infraestrutura, de novas- políticas operacionais de tecnologia da informação e comunicação e detalhamento e construção de itens da arquitetura de aplicações e dados que sustentam os processos de negócio da Prefeitura, para maior integração e eficiência de seus processos.
 
 **Público Alvo:** População da cidade
 
@@ -952,7 +952,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Programa:** 0425 – Gente de Alto Valor
 
-**Objetivo Geral:** Implementar estruturas, processos e indicadores de performance necessários para melhorar a identificação, desenvolvimento, avaliação, moti­vação e alocação dos líderes da Prefeitura.
+**Objetivo Geral:** Implementar estruturas, processos e indicadores de performance necessários para melhorar a identificação, desenvolvimento, avaliação, motivação e alocação dos líderes da Prefeitura.
 
 **Público Alvo:** Servidores públicos municipais
 
@@ -974,7 +974,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 
 **Área de Resultado: 0010 – SAÚDE Programa:** 0427 – Saúde Inteligente
 
-**Objetivo Geral:** Disponibilizar informações clínicas dos cidadãos em toda a Rede Ambulatorial Municipal, aumentar a qualidade do serviço prestado à população, aumentar a eficiência na regulação, reduzir o tempo de espera para marcaçã­o de consultas e exames e aumentar a resolubilidade dos casos, bem como gerar informações gerenciais a partir do prontuário eletrônico e notificações compulsórias e dar maior comodidade ao cidadão no acesso ao Sistema de Saúde.
+**Objetivo Geral:** Disponibilizar informações clínicas dos cidadãos em toda a Rede Ambulatorial Municipal, aumentar a qualidade do serviço prestado à população, aumentar a eficiência na regulação, reduzir o tempo de espera para marcação de consultas e exames e aumentar a resolubilidade dos casos, bem como gerar informações gerenciais a partir do prontuário eletrônico e notificações compulsórias e dar maior comodidade ao cidadão no acesso ao Sistema de Saúde.
 
 **Público Alvo:** População da cidade
 

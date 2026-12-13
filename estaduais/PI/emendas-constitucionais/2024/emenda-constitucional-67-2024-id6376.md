@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 29 de outubro de 2024.
 
-EMENDA CONSTITUCIONAL Nº 67 DE 29 DE OUTUBRO DE 2024 Altera os arts. 63, XIV e 80, § 4º, da Constituição do Estado do Piauí​.
+EMENDA CONSTITUCIONAL Nº 67 DE 29 DE OUTUBRO DE 2024 Altera os arts. 63, XIV e 80, § 4º, da Constituição do Estado do Piauí.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 

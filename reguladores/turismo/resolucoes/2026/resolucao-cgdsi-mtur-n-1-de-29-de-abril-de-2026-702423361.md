@@ -18,7 +18,7 @@ RESOLUÇÃO CGDSI/MTUR Nº 1, DE 29 DE ABRIL DE 2026
 
 Aprova o Plano Diretor de Tecnologia da Informação e Comunicação - PDTIC 2026-2027 do Ministério do Turismo.
 
-O COMITÊ DE GOVERNANÇA DIGITAL E SEGURANÇA DA INFORMAÇÃO - CGDSI, nos termos do art. 3º, inciso I, da Portaria MTur nº 20, de 5 de julho de 20­23, tendo em vista o que consta do Processo nº 72031.011600/2025-11 e considerando a aprovação do Plano Diretor de Tecnologia da Informação e Comunicação em reunião realizada em 22 de janeiro de 2026, resolve:
+O COMITÊ DE GOVERNANÇA DIGITAL E SEGURANÇA DA INFORMAÇÃO - CGDSI, nos termos do art. 3º, inciso I, da Portaria MTur nº 20, de 5 de julho de 2023, tendo em vista o que consta do Processo nº 72031.011600/2025-11 e considerando a aprovação do Plano Diretor de Tecnologia da Informação e Comunicação em reunião realizada em 22 de janeiro de 2026, resolve:
 
 **Art. 1º** Tornar pública a aprovação de seu Plano Diretor de Tecnologia da Informação e Comunicação - PDTIC 2026-2027.
 

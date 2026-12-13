@@ -17,7 +17,7 @@ LEI COMPLEMENTAR Nº 314, DE 02 DE JUNHO DE 2025
 
 Altera o § 1º do art. 43 e o § 1º do art. 45 e acrescenta um §2º aos mencionados dispositivos, todos da
 
-Lei Complementar nº 230, de 29 de novembro de 2017, para prorrogar o prazo de exigência dos requisitos de escolaridade para investidura em cargos em comissão e funções de confiança​.
+Lei Complementar nº 230, de 29 de novembro de 2017, para prorrogar o prazo de exigência dos requisitos de escolaridade para investidura em cargos em comissão e funções de confiança.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

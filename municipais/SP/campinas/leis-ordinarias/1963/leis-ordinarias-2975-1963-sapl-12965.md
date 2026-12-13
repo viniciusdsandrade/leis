@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 269/63 PROCESSO 180
 fonte: "https://sapl.campinas.sp.leg.br/norma/12965"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12965/12965_texto_integral.pdf"
 sha256_fonte: "588a2bd8997f035ae26a20a1883c3fadd13c9d59519b2a1ce393272e4d2c3b10"
-sha256_texto: "268ef94a77d14195c9c5364ade92e985cb0a542a41170b8547227c39f5665b88"
+sha256_texto: "ce56385e19fa1d0db872d33ffb2c28fc7fad5ebe526ab66c084eafcd1a95bffd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE DR. CÁRMINO CARPINO CARICCHIO A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Dr. Cármino Carpino Caricchio, a Rua 24 do Jardim Nossa Senhora Auxiliadora, que tem início na Rua 17 e término na Rua 21 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Dr. Cármino Carpino Caricchio, a Rua 24 do Jardim Nossa Senhora Auxiliadora, que tem início na Rua 17 e término na Rua 21 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 31 de dezembro de 1963.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 31 de dezemb
 
 DR. PLÍNIO DO AMARAL Diretor do Departamento do Expediente.
 
-Números de Toques ­ 710
+Números de Toques - 710
 

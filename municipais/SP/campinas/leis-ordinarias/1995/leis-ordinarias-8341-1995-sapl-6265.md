@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/6265"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6265/6265_texto_integral.pdf"
 sha256_fonte: "a086260ca3d8b9c6842bc6026c660fc9c802b37f79023615c0333d3e4f14bb9d"
-sha256_texto: "cf40db45c1d21544b637ed301e3cde2dbeed2550cda87d198f55f436f0e3bc7c"
+sha256_texto: "38a5d8b012710a28902a80b399fdba598f872d867aab7bad21244bb33a83a9e1"
 baixado_em: "2026-10-30"
 ---
 
@@ -49,13 +49,13 @@ IV – CASSAÇÃO DO ALVARÁ DE FUNCIONAMENTO – quando não forem cumpridas as
 
 **Artigo 7o** – A pena de multa consiste no recolhimento aos cofres públicos dos seguintes valores:
 
-I – 100 (cem) UFMC – diária ­ para INFRAÇÃO LEVE – multa simples;
+I – 100 (cem) UFMC – diária - para INFRAÇÃO LEVE – multa simples;
 
 II – 200 (duzentos) UFMC – diária – para INFRAÇÃO GRAVE – multa em dobro;
 
 **Artigo 8o** – A Prefeitura Municipal de Campinas regulamentará a presente lei no prazo máximo de 90 (noventa) dias.
 
-**Artigo 9o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
+**Artigo 9o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
 
 Paço Municipal, 26 de maio de 1995
 

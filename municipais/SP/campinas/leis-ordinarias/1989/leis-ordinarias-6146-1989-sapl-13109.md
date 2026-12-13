@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13109"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13109/13109_texto_integral.pdf"
 sha256_fonte: "7f387a8366c36936066f2492dfb1bda96db1d90d19ef3c9dad4106b8bae1f3ab"
-sha256_texto: "3b3b6e7c48cd2b184696d29575390eac658b826ad4b104a4015058c2ceeaab9b"
+sha256_texto: "e15ca664a426c9931ae6b7207aad41a6e7c2783be58ce9afd4a757156e6528a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA, EM SEU INTEIRO TEOR, A LEI Nº 4.200, DE 21 DE NOVEMBRO DE 1972, QUE OFI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica revogada, em seu inteiro teor, a Lei nº 4.200, de 21 de novembro de 1972, que oficializou o concurso de “Miss Campinas”.
+**Artigo 1º** - Fica revogada, em seu inteiro teor, a Lei nº 4.200, de 21 de novembro de 1972, que oficializou o concurso de “Miss Campinas”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 21 de dezembro de 1989 JACÓ BITTAR Prefeito Municipal
 

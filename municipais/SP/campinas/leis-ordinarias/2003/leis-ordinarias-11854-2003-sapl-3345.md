@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3345"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3345/3345_texto_integral.pdf"
 sha256_fonte: "ec7c1f6f2e2610720be36d52dd4f7ab0af4ecf0cf72e49bcedc798f8d45cbfe6"
-sha256_texto: "9d4e821e102ac3e99c3d5aed4eeccdceef643c652fdc4e9bca6529b82bb82976"
+sha256_texto: "a46ca455bdec2ef911495408acf3a56809ead9f9d16a68071837ca8cbed85c65"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.854 DE 31 DE DEZEMBRO DE 2003 DENOMINA RUA ARSÊNIO AGGIO UMA VIA P�
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Arsênio Aggio, as Ruas 03 e 10 do Loteamento e Arruamento Chácaras Recanto da Colina Verde, com início na divisa do Loteamento com Gleba de Ângelo Andreotti ou sucessores e término na Rua 07.
+**Art. 1º** - Fica denominada Rua Arsênio Aggio, as Ruas 03 e 10 do Loteamento e Arruamento Chácaras Recanto da Colina Verde, com início na divisa do Loteamento com Gleba de Ângelo Andreotti ou sucessores e término na Rua 07.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 10683/02 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 10683/02 Autoria: Vereador Romeu Santini

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES CID
 fonte: "https://sapl.campinas.sp.leg.br/norma/6506"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6506/6506_texto_integral.pdf"
 sha256_fonte: "d3609ba0d60dbd52ce36491b059b400abc02d3bff32c2d5488056807b74815cd"
-sha256_texto: "a6ea841e30a6144c2e44b2365e862464df67941d08321bc115fa304d9a8c51fb"
+sha256_texto: "b73346760d27e4fb64e65771e103740aa4bac62b7d750fa557ac33c7d8623ae3"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,19 +25,19 @@ DÁ NOVA REDAÇÃO AO ARTIGO 7º DA LEI Nº 8182, DE 21 DE DEZEMBRO DE 1994, QUE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 7º da Lei nº 8182/94 passa a vigorar com a seguinte redação: “Artigo 7º ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário”.
+**Artigo 1º** - O artigo 7º da Lei nº 8182/94 passa a vigorar com a seguinte redação: “Artigo 7º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário”.
 
-**Artigo 2º** ­ Fica repristinada em seu inteiro teor, a lei nº 6375, de 4 de janeiro de 1991 e suas alterações posteriores, Leis nº 6417 de 20 de março de 1991 e nº 6658, de 9 de outubro de 1991.
+**Artigo 2º** - Fica repristinada em seu inteiro teor, a lei nº 6375, de 4 de janeiro de 1991 e suas alterações posteriores, Leis nº 6417 de 20 de março de 1991 e nº 6658, de 9 de outubro de 1991.
 
-**Artigo 3º** ­ Para cobrir os valores relativos às multas aplicadas em conformidade com a Lei nº 6375/91, fica a Prefeitura Municipal autorizada a exigir das permissionárias do serviço do transporte público caução equivalente a 10% (dez por cento) de seu faturamento.
+**Artigo 3º** - Para cobrir os valores relativos às multas aplicadas em conformidade com a Lei nº 6375/91, fica a Prefeitura Municipal autorizada a exigir das permissionárias do serviço do transporte público caução equivalente a 10% (dez por cento) de seu faturamento.
 
-**Artigo 4º** ­ Sendo insuficientes os valores caucionados, ou não querendo a Administração utilizar do disposto no artigo anterior, fica o Executivo Municipal
+**Artigo 4º** - Sendo insuficientes os valores caucionados, ou não querendo a Administração utilizar do disposto no artigo anterior, fica o Executivo Municipal
 
 obrigado a efetuar os descontos relativos às multas aplicadas, do montante de créditos devidos junto à compensação tarifária.
 
 **Parágrafo único** – O servidor público municipal que descumprir ou não providenciar o desconto aludido neste artigo, incidirá em crime de responsabilidade.
 
-**Artigo 5º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 31 de outubro de 1995
 

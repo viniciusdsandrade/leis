@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4670"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4670/4670_texto_integral.pdf"
 sha256_fonte: "eaf6af590367d362a1ae8cfb18a17e432043d4a3707b7764036b650b2d524876"
-sha256_texto: "4c59a119f36c9a8bd1c30207dfc5eb10a4aaa02758e513e5235f9a181c9c4e9e"
+sha256_texto: "25bbdf3cb5136595dd28e54e3423123d73298862ec7a2ceba747f9ea4587c80e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.000 DE 22 DE JUNHO DE 2004 DENOMINA ESCOLA MUNICIPAL DE EDUCAÇÃO I
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Escola Municipal de Educação Infantil “Criança Feliz” a EMEI Jardim Cristina.
+**Art. 1º** - Fica denominada Escola Municipal de Educação Infantil “Criança Feliz” a EMEI Jardim Cristina.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 3º** ­ Revogam­se as disposições em contrário. Campinas, 22 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/10/63064 Autoria: Prefeitura Municipal de Campinas
+**Art. 3º** - Revogam-se as disposições em contrário. Campinas, 22 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/10/63064 Autoria: Prefeitura Municipal de Campinas

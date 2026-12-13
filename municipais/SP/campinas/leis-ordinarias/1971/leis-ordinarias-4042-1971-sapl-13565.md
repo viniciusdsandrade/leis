@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27399 , PLO 11
 fonte: "https://sapl.campinas.sp.leg.br/norma/13565"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13565/13565_texto_integral.pdf"
 sha256_fonte: "a65db3b62b6859f45239a6c7d332544504c61a5831c386198adb7cb085ed381b"
-sha256_texto: "7c603865bedc9bcc8f93e311339cf0e321137ccbbd6e0032a84ed5a471a1b09c"
+sha256_texto: "b43f3fe24c4f2e4bc7fe383728b6f11c96fb9d1813825cd51cf5453ea3270f8a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA A ABERTURA DE UM CRÉDITO SUPLEMENTAR NO VALOR DE Cr$ 15.000,00 (QUINZE
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica autorizada a abertura na Secretaria da Fazenda de um crédito de Cr$ 15.000,00 (quinze mil cruzeiros) suplementar à verba do orçamento vigente, codificada sob nº 09.1.1/3215 – 80 XIII.
+**Artigo 1º** - Fica autorizada a abertura na Secretaria da Fazenda de um crédito de Cr$ 15.000,00 (quinze mil cruzeiros) suplementar à verba do orçamento vigente, codificada sob nº 09.1.1/3215 – 80 XIII.
 
-**Artigo 2º** ­ Para atender a suplementação de que trata o artigo anterior fica reduzida em Cr$ 15.000,00 (quinze mil cruzeiros) a verba do orçamento vigente codificada sob nº 09.1.3/3140/ ­ 80 – V .
+**Artigo 2º** - Para atender a suplementação de que trata o artigo anterior fica reduzida em Cr$ 15.000,00 (quinze mil cruzeiros) a verba do orçamento vigente codificada sob nº 09.1.3/3140/ - 80 – V .
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 21 de outubro de 1971
 

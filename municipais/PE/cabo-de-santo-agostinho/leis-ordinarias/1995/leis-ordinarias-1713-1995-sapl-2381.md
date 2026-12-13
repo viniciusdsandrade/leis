@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2381"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2274/text"
 sha256_fonte: "0d63622cdfc22bc4008f92e2424d42f88ec558fe775a672e9a09c899c550be22"
-sha256_texto: "d6d5eb987b9997ac38e872d940aa1597c1a235cf4f64d5541a3ed36f00265b5d"
+sha256_texto: "eab50793c3ce5ff28a2297eee91a2b2718cd588314b74a44bb1a0c25f67955fd"
 capturado_em_fonte: "2026-10-27T21:56:52.021686-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -44,12 +44,12 @@ A Comenda terá o formato de um quadrado, medindo 2 cm em cada lado, elaborada e
 
 Parágrafo único
 
-A medalha será ligada a duas fi­tas de tecido durável, nas cores oficiais do Município, medindo cada fita 1 cm de largura por três de comprimento.
+A medalha será ligada a duas fitas de tecido durável, nas cores oficiais do Município, medindo cada fita 1 cm de largura por três de comprimento.
 
 
 Art. 4º.
 
-A entrega da comenda será feita em ato solene, em local previamente divulgado, pelo Prefeito Municipal, ou quem ele indicar, em presença do Conselho e con­vidados.
+A entrega da comenda será feita em ato solene, em local previamente divulgado, pelo Prefeito Municipal, ou quem ele indicar, em presença do Conselho e convidados.
 
 
 Art. 5º.

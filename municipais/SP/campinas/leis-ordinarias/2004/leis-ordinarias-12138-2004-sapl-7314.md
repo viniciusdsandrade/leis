@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7314"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7314/7314_texto_integral.pdf"
 sha256_fonte: "fc5c67ef1424c6f16987c61fafe0c51bbae8c80813d3a5649cfb7d1db1f4e6a7"
-sha256_texto: "039caf9d0051447ef82e35ea2802bacf4a0a78f4ce67625140ec51154101df4d"
+sha256_texto: "861bd4ed1573a30c5b9e089ef252ff7e84c430f222bbdd6f8fe3ec117a5ed438"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.138 DE 05 DE NOVEMBRO DE 2004 DENOMINA RUA ANTONIO ZANCANELLA UMA VI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ Fica denominada RUA ANTONIO ZANCANELLA, a Rua 04 do arruamento e loteamento Cidade Satélite Íris, com início na Av. 02 e término na divisa do mesmo loteamento.
+**Art.1º** - Fica denominada RUA ANTONIO ZANCANELLA, a Rua 04 do arruamento e loteamento Cidade Satélite Íris, com início na Av. 02 e término na divisa do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 05 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4117 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 05 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4117 Autoria: Vereador Campos Filho

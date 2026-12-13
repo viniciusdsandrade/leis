@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2323"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2234/text"
 sha256_fonte: "4e3df4f534f875d53e96de50c2f174f5aef4099e941017bd0d572582c9e730ff"
-sha256_texto: "9ef498e104e694867d4fb3ec27a8b76d47e6b426bbfe146d3a1527a72d8818a5"
+sha256_texto: "e43f97176338bf289641849ea4fe7ad19054023dfbf21892e3e90e6c8b22e966"
 capturado_em_fonte: "2026-10-27T21:54:39.358660-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,7 +37,7 @@ A presente Lei tem o objetivo de reorganizar a estrutura administrativa do Poder
 
 Art. 2º.
 
-Fica suprimido o inciso "V" do artigo 3º, extinguindo assim a Secretaria de Obras e Trans­portes.
+Fica suprimido o inciso "V" do artigo 3º, extinguindo assim a Secretaria de Obras e Transportes.
 
 
 Art. 3º.
@@ -48,7 +48,7 @@ Os §§ 2º e 3º do artigo 4º passará, a vigorar com a seguinte redação:
 
 **§ 1º** ...(omissis);
 
-**§ 2º** Compõem o sistema de Coordenação as seguintes Secretarias Municipais e órgãos equipara­dos:
+**§ 2º** Compõem o sistema de Coordenação as seguintes Secretarias Municipais e órgãos equiparados:
 
 a) Secretaria de Planejamento e Obras;
 
@@ -86,11 +86,11 @@ I - ...(omissis);
 
 II - Sistema de Coordenação:
 
-a) Secretaria de Planejamento e Obras: exercer as funções básicas de planejamento, coordenação, monitoração e avaliação da ações executivas promovidas pelo Governo Municipal; coordenar o processo de articulação das Secretarias Municipais para fins de elaboração e consolidação de pla­nos, programas, pesquisas e projetos executivos; normatizar e coordenar o processo de elaboração das Leis orçamentárias e da Programação financeira da execução orçamentária; exercer o controle urbano do município, analisando e aprovando projetos de arquitetura e urbanismo, fiscalizando o uso do solo, em consonância com a legislação vigente; executar atividades relativas a construção, ampliação e reforma dos prédios públicos da Prefeitura, bem como a construção de ruas e logra­douros e demais obras de caráter público; elaborar e dar sua aprovação a projetos executivos de construção, ampliação e reforma de obras públicas; proceder a avaliação, aquisição, desapropriação e indenização de imóveis para fins de utilidade pública ou social; executar ou supervisionar as obras realizadas por órgãos públicos estatais ou federais em convênio com a prefeitura; pesquisar e aplicar formas e meios alternativos para consecução de seus objetivos, através do uso de matéri­as e técnicas não convencionais.
+a) Secretaria de Planejamento e Obras: exercer as funções básicas de planejamento, coordenação, monitoração e avaliação da ações executivas promovidas pelo Governo Municipal; coordenar o processo de articulação das Secretarias Municipais para fins de elaboração e consolidação de planos, programas, pesquisas e projetos executivos; normatizar e coordenar o processo de elaboração das Leis orçamentárias e da Programação financeira da execução orçamentária; exercer o controle urbano do município, analisando e aprovando projetos de arquitetura e urbanismo, fiscalizando o uso do solo, em consonância com a legislação vigente; executar atividades relativas a construção, ampliação e reforma dos prédios públicos da Prefeitura, bem como a construção de ruas e logradouros e demais obras de caráter público; elaborar e dar sua aprovação a projetos executivos de construção, ampliação e reforma de obras públicas; proceder a avaliação, aquisição, desapropriação e indenização de imóveis para fins de utilidade pública ou social; executar ou supervisionar as obras realizadas por órgãos públicos estatais ou federais em convênio com a prefeitura; pesquisar e aplicar formas e meios alternativos para consecução de seus objetivos, através do uso de matérias e técnicas não convencionais.
 
 b) ...(omissis);
 
-c) Secretaria de Administração e Recursos Humanos: Planejar, desenvolver e coordenar os sistemas administrativos de gestão de pessoal, patrimônio, materiais, transportes oficiais e comunicações internas; elaborar planos e projetos de informatização e modernização administrativa no âmbito dos órgãos e entidades do Município; coordenar a aplicação das políticas de pessoal e de remune­ração do funcionalismo; representar o Poder Executivo nas relações e negociações com os servi­dores públicos municipais; planejar e executar planos e programas de desenvolvimento de recursos humanos, de capacitação, reciclagem e qualificação de pessoal; exercer a função de normatização de procedimentos e controle direto da legalidade dos atos administrativos; promover a incorpora­ção de imóveis para a administração pública.
+c) Secretaria de Administração e Recursos Humanos: Planejar, desenvolver e coordenar os sistemas administrativos de gestão de pessoal, patrimônio, materiais, transportes oficiais e comunicações internas; elaborar planos e projetos de informatização e modernização administrativa no âmbito dos órgãos e entidades do Município; coordenar a aplicação das políticas de pessoal e de remuneração do funcionalismo; representar o Poder Executivo nas relações e negociações com os servidores públicos municipais; planejar e executar planos e programas de desenvolvimento de recursos humanos, de capacitação, reciclagem e qualificação de pessoal; exercer a função de normatização de procedimentos e controle direto da legalidade dos atos administrativos; promover a incorporação de imóveis para a administração pública.
 
 III - Sistema de Execução e Serviços Públicos:
 
@@ -98,7 +98,7 @@ a) ...(omissis);
 
 b) ...(omissis);
 
-c) Secretaria de Serviços Urbanos; Exercer as atividades de implantação, controle e manutenção da limpeza e serviços públicos do município; implantação de aterro controlado, para melhorar a des­tinação final do lixo; otimizar os sistemas de coleta, remoção e tratamento do lixo, bem como apoiar o sistema de limpeza urbana; executar campanhas educativas sobre o lixo; implantar proce­dimentos para reciclagem do lixo; conservação e manutenção de micro e macrodrenagem; melho­rar o escoamento das águas servidas do município; limpeza, manutenção e conservação dos pré­dios públicos, cemitérios públicos, mercados e feiras, bem como ruas, avenidas, estradas munici­pais, áreas verdes, praças, parques e jardins; elaborar políticas e diretrizes visando a otimização dos transportes públicos municipais; realizar tarefas de integração entre as concessionárias e a mu­nicipalidade; desenvolver atividades de controle sobre a área específica de transportes."
+c) Secretaria de Serviços Urbanos; Exercer as atividades de implantação, controle e manutenção da limpeza e serviços públicos do município; implantação de aterro controlado, para melhorar a destinação final do lixo; otimizar os sistemas de coleta, remoção e tratamento do lixo, bem como apoiar o sistema de limpeza urbana; executar campanhas educativas sobre o lixo; implantar procedimentos para reciclagem do lixo; conservação e manutenção de micro e macrodrenagem; melhorar o escoamento das águas servidas do município; limpeza, manutenção e conservação dos prédios públicos, cemitérios públicos, mercados e feiras, bem como ruas, avenidas, estradas municipais, áreas verdes, praças, parques e jardins; elaborar políticas e diretrizes visando a otimização dos transportes públicos municipais; realizar tarefas de integração entre as concessionárias e a municipalidade; desenvolver atividades de controle sobre a área específica de transportes."
 
 
 Art. 6º.

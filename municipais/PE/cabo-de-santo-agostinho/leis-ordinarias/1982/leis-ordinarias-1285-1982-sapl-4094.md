@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4094"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4144/text"
 sha256_fonte: "436e50d291a840bee4426027120dfcb4210e9aad2eaa3df564438c7dbe63cf54"
-sha256_texto: "3c2bf8559865626a5c0aab8a5f0791a5d987085f7189378ebe8392fa25987320"
+sha256_texto: "138fe2f634d654d8d250418359b18414d76725ba9e60c162cc699a429418ae09"
 capturado_em_fonte: "2026-10-27T22:08:13.160357-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,12 +34,12 @@ Fica o Chefe do Poder executivo Municipal autorizado a fazer a doação do préd
 
 Art. 2º.
 
-O prédio a que se refere o Art. 1º se destinará ao funcionamento de uma Capela dedicada a São Benedito, sob a responsa­bilidade da Paróquia de São Judas Tadeu.
+O prédio a que se refere o Art. 1º se destinará ao funcionamento de uma Capela dedicada a São Benedito, sob a responsabilidade da Paróquia de São Judas Tadeu.
 
 
 Parágrafo único
 
-A paróquia citada no "caput" deste artigo, manterá dentro de suas possibilidades, um "Serviço de Assis­tência Social" para os moradores da comunidade.
+A paróquia citada no "caput" deste artigo, manterá dentro de suas possibilidades, um "Serviço de Assistência Social" para os moradores da comunidade.
 
 
 Art. 3º.

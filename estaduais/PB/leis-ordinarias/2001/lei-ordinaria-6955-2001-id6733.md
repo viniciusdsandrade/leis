@@ -4745,7 +4745,7 @@ f- ----- 1 \_i\_\_ -- 1
 
 i--· TOTAL 3.063.000 1.541!.000 1.325.000 170 000 ~~:1 Fiscal 2.703.000 1.188.000 1.325.000 170 000 SeQuridade 360.000 i 360.000 \_\_L\_ - - ---- - I \_ --
 
-'-.\_.-) ~­ \\_' - \ 1--------'
+'-.\_.-) ~- \\_' - \ 1--------'
 
 Secretaria do Planejamento • Gerência da Pn:vwnação Orçamentáia Agrupamentos 1EJ Função @ Programa NUcleo Central de Informática - Sistema da Elaboração Orçamentária l!l l!ll SubFunção Objetivo do Program• ... !\_\
 
@@ -5951,7 +5951,7 @@ ações voltadas para a ondições de vida da >aixa renda. Seg. a Comunidades de
 
 'pnodução (un) = 132 omunilárias 1. 14.000 860.000 480.000
 
--doP--~del'mg<amaçAo­ Agrupamentos l!!l Função mJ Programa Nüdeo Central de Informática - Sistema de Etaboração Olça118illàia Ili SubFunção liil Objetivo do Program;
+-doP--~del'mg<amaçAo- Agrupamentos l!!l Função mJ Programa Nüdeo Central de Informática - Sistema de Etaboração Olça118illàia Ili SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3380"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3380/3380_texto_integral.pdf"
 sha256_fonte: "25fe83ca60e91b78d744c3b5a9b38ce02f6a5eca233e237e9bdad2f3524dc371"
-sha256_texto: "41d6799b45162d22e0aecc3a4abbc21c2cf592f794ad496f4320b8ee034b290d"
+sha256_texto: "c7615231078b9f05cf8ccfe6baca1e725da5efdb34346aebd104b6e89c3c70f0"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.886 DE 13 DE JANEIRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA M
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal o Grupo de Esclerose Múltipla de Campinas.
+**Art. 1º** - Fica declarado Órgão de Utilidade Pública Municipal o Grupo de Esclerose Múltipla de Campinas.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5398 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Campinas, 13 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em exercício Prot. 03/08/5398 Autoria: Vereador Dário Saadi

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4096"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4146/text"
 sha256_fonte: "0c60139d199da6455be5cab243e8c79be240f3698c564472a2beb3030266dc4d"
-sha256_texto: "588988e22530d2035cea25c1e885b0511e3646fbce0b7e7fa6fffaafa0226198"
+sha256_texto: "7933ca80344d5f595f8e38208474a8c4e2124c103c101de6a6ea5a1beaf809d3"
 capturado_em_fonte: "2026-10-27T22:08:10.779846-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,12 +24,12 @@ revogada: null
 AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÃO DE CRÉDITO E DA OUTRAS PROVIDÊNCIAS.
 
 
-O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ AL­BERTO DE LIMA, no uso de suas atribuições legais, faço saber que a Câmara Municipal do Cabo aprovou e eu sanciono a seguinte Lei:
+O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ ALBERTO DE LIMA, no uso de suas atribuições legais, faço saber que a Câmara Municipal do Cabo aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.
 
-Fica o Chefe do Poder Executivo autorizado a contratar operação de crédito com o Banco do Estado de Pernambuco S/A BANDEPE, ou outras instituições financeiras, até o valor de CR$ 70.000.000,00 (setenta milhões de cruzeiros), por pra­zo não superior a 12 (doze) meses, obedecendo as normas esta­belecidas pelo Banco Central.
+Fica o Chefe do Poder Executivo autorizado a contratar operação de crédito com o Banco do Estado de Pernambuco S/A BANDEPE, ou outras instituições financeiras, até o valor de CR$ 70.000.000,00 (setenta milhões de cruzeiros), por prazo não superior a 12 (doze) meses, obedecendo as normas estabelecidas pelo Banco Central.
 
 
 Art. 2º.

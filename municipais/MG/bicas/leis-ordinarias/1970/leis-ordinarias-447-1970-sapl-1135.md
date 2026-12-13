@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1135"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/498/text"
 sha256_fonte: "c7d52c4c2a26f32ece899e0681a9c95b802b9862e699a04e85382526b656ddcb"
-sha256_texto: "fc4bb9dc0b8fd2752f5b555b58b91031b80994f55f8dbd6138e5f81438de86f4"
+sha256_texto: "2cb071229e48888a15b6a65fe0459f2561cac22e3d88493a76d00577121d53ea"
 capturado_em_fonte: "2026-10-27T17:25:19.999158-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,7 +37,7 @@ Art. 2º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 12 de Março de 1970.    
+Prefeitura Municipal de Bicas, 12 de Março de 1970.
   
 Gilson Lamha  
 Prefeito Municipal

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 06 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 851 DE 30 DE ABRIL DE 2024 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Múccio Miguel Meira​.
+DECRETO LEGISLATIVO Nº 851 DE 30 DE ABRIL DE 2024 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Múccio Miguel Meira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27742 , PLO 14
 fonte: "https://sapl.campinas.sp.leg.br/norma/13664"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13664/13664_texto_integral.pdf"
 sha256_fonte: "b3536855f2f2568519ce68fe56b5a1e416355f6ad0ddaa2846f19d8c3f5c13e3"
-sha256_texto: "9851475fc82f59c101314c3f7b7b8547038d73cb7bc92d30ad211384e1a6021b"
+sha256_texto: "524f643029e177368cfec09e693a2fc85739736e6f81c12b6b9c29e8e0741e40"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A DOAR UM VEÍCULO Á ASSOCIAÇÃO D
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica autorizada a prefeitura municipal de Campinas, a doar à Associação dos servidores públicos Municipais de Campinas um veículo marca Volkswagen, tipo “Kombi”, adaptado para ambulância, prefixo 53 (cinqüenta e três), ano 1968, chassis B8­134.257, no valor de Cr$ 9.500,00 (nove mil e quinquentos cruzeiros), e respectivos acessórios.
+Artigo 1º- Fica autorizada a prefeitura municipal de Campinas, a doar à Associação dos servidores públicos Municipais de Campinas um veículo marca Volkswagen, tipo “Kombi”, adaptado para ambulância, prefixo 53 (cinqüenta e três), ano 1968, chassis B8-134.257, no valor de Cr$ 9.500,00 (nove mil e quinquentos cruzeiros), e respectivos acessórios.
 
-Artigo 2º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 15 de junho de 1972
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 
-Número de toques ­ 918
+Número de toques - 918
 

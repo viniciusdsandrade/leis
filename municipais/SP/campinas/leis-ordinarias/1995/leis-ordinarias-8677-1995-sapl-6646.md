@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6646"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6646/6646_texto_integral.pdf"
 sha256_fonte: "a651095c6e719336be2c256175d4dca520fa08490cfd8453041e9018bb96f58b"
-sha256_texto: "1960e6d6e377f83c3d36f5a8748c676b816eeaafd9d27d3b0c8b15969acb8e91"
+sha256_texto: "ac3d8a97f05f91565b3e05a85c34b01eea0f8563319be0a166faea54aa0fa2a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA A LEI Nº 7.617, DE 16DE SETEMBRO DE 1993, QUE DENOMINA RUA GISLAINE DA S
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica revogada a lei nº 7.617, de 16 de setembro de 1993.
+**Artigo 1º** - Fica revogada a lei nº 7.617, de 16 de setembro de 1993.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 21 de dezembro de 1995.
 

@@ -271,7 +271,7 @@ Acórdãos Precedentes: 2102-003.245, de 21/01/2015; 2202-003.578, de 21/09/2016
 
 A isenção do imposto de renda prevista no art. 6º, inciso XIV, da Lei n.º 7.713, de 1988, referente à cegueira, inclui a cegueira monocular.
 
-Acórdãos Precedentes: 2201-003.855, de 10/08/2017; 2202-003.786, de 05/04/2017; 2401-005.029, de 10/08/2017; 2402­005.875, de 08/06/2017; 9202-005.464, de 24/05/2017.
+Acórdãos Precedentes: 2201-003.855, de 10/08/2017; 2202-003.786, de 05/04/2017; 2401-005.029, de 10/08/2017; 2402005.875, de 08/06/2017; 9202-005.464, de 24/05/2017.
 
 25ª. PROPOSTA DE ENUNCIADO DE SÚMULA
 

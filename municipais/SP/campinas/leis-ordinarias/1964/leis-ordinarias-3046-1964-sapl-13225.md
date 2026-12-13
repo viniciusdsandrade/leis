@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 36/63 PROCESSO 1723
 fonte: "https://sapl.campinas.sp.leg.br/norma/13225"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13225/13225_texto_integral.pdf"
 sha256_fonte: "6caa06a681045b91dd00ab7974f0280ab5ddad0c42849e8fd32bc041c946814b"
-sha256_texto: "3f843a65624299a47cf45f3f1823c28156a82e77ba05517d1d42729d437b3b5c"
+sha256_texto: "8d48a71fae5a26b29032200b04b988bb3c50ca7f2ab94139078f2cb7a1710969"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL À DONA EURYDES DE OLIVEIRA GAMELEIRA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Eurydes de Oliveira Gameleira, viúva do ex­servidor municipal sr. Florisval Gomes Gameleira.
+**Artigo 1°** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Eurydes de Oliveira Gameleira, viúva do ex-servidor municipal sr. Florisval Gomes Gameleira.
 
-§ Único ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-**Artigo 2°** ­ As despesas com a aprovação da presente Lei, correrão por conta de verba própria do orçamento vigente.
+**Artigo 2°** - As despesas com a aprovação da presente Lei, correrão por conta de verba própria do orçamento vigente.
 
-**Artigo 3°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 25 de maio de 1964.
 

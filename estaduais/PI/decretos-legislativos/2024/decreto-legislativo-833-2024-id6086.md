@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 833 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo "Dr. Dirceu Arcoverde" à Dra. Lúcia Maria de Sousa Aguiar dos Santos, por relevantes serviços prestados à saúde no estado do Piauí​.
+DECRETO LEGISLATIVO Nº 833 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo "Dr. Dirceu Arcoverde" à Dra. Lúcia Maria de Sousa Aguiar dos Santos, por relevantes serviços prestados à saúde no estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 384, de 14 de junho de 2006, aprovou e eu, promulgo o seguinte:
 

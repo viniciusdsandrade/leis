@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7011"
 data: 2024-09-16
-ementa: "Confere ao Municí­pio de Autazes o Tí­tulo de Capital Estadual do Cupuaçu."
+ementa: "Confere ao Município de Autazes o Título de Capital Estadual do Cupuaçu."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2230"
 fonte: "https://sapl.al.am.leg.br/norma/13414"

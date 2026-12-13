@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1113"
 data: 1993-12-31
-ementa: "\"CRIA CARGOS NO QUADRO DE PESSOAL PERMA­NENTE DA PROCURADORIA GERAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"CRIA CARGOS NO QUADRO DE PESSOAL PERMANENTE DA PROCURADORIA GERAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/701"

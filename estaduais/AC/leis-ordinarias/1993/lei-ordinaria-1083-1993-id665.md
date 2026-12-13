@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1083"
 data: 1993-07-01
-ementa: "\"DENOMINA O DIA 22 DE DEZEMBRO \"DIA ESTA­DUAL EM DEFESA DOS POVOS DA FLORESTA\", EM HOMENAGEM A CHICO MENDES.\""
+ementa: "\"DENOMINA O DIA 22 DE DEZEMBRO \"DIA ESTADUAL EM DEFESA DOS POVOS DA FLORESTA\", EM HOMENAGEM A CHICO MENDES.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/665"

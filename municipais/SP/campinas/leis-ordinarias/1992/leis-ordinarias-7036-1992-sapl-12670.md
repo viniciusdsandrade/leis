@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12670"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12670/12670_texto_integral.pdf"
 sha256_fonte: "424785e8ce8100e11c7f1f985ae052074f8590d0002580726cfa32e12c17d260"
-sha256_texto: "734ac99dca6eeffd32449a8bf60a5e72d6e36f291b930529843158792aae31f0"
+sha256_texto: "95f75c67904cc972d6449cadaba5d3ae7138c41d18f47b609f4f9bdb5fd8817c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA ELIPHAS MARIA CHINELLATO VILLELA” VIA PÚBLICA DO MUNICÍPIO D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Eliphas Maria Chinellato Villela”, a Rua 01 do Jardim Adhemar de Barros, com início na divisa norte do loteamento e término na Rua 14 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Eliphas Maria Chinellato Villela”, a Rua 01 do Jardim Adhemar de Barros, com início na divisa norte do loteamento e término na Rua 14 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

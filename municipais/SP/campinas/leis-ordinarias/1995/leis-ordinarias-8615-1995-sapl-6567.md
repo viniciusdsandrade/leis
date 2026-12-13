@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6567"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6567/6567_texto_integral.pdf"
 sha256_fonte: "de62dad47c7c3ac378fbf4d95427bb4a6b0df7e2b0272e790c04378f4d9189cf"
-sha256_texto: "9bd0b967a4035b1027fcd985b503507b718e3b471e96c9381c7607c2ac171ad7"
+sha256_texto: "eb906d9db47f2c307644b65d9d8c6d93a4abf211655c75b20ddd3642ed671263"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MÁRIO PEIXOTO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Mário Peixoto a Rua 5 do loteamento Núcleo Residencial Boa Vista II, com início na Rua 1 e término na Rua 9.
+**Artigo 1º** - Fica denominada Rua Mário Peixoto a Rua 5 do loteamento Núcleo Residencial Boa Vista II, com início na Rua 1 e término na Rua 9.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

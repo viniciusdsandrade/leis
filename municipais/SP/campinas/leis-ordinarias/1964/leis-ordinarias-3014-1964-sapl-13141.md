@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 225/63 PROCESSO 175
 fonte: "https://sapl.campinas.sp.leg.br/norma/13141"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13141/13141_texto_integral.pdf"
 sha256_fonte: "30ca57743bff881e790a9bf3977f2cd4ef997fdd9c5b65c9b889bbe307baf869"
-sha256_texto: "f6fbd903ec8d56a7a4e7cb9b2a9e6be10ff49d69dfb6e2935723393adfdcdd59"
+sha256_texto: "7173dac72ba0783b84542a6a15004fba31ff0e0a30d3fdcd6f4c7c2ddd2e54bc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE AMÉRICO FREDERICI A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Américo Frederici, a Rua 7 do Jardim Miranda, com início na Rua 6 e término na Rua 8 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Américo Frederici, a Rua 7 do Jardim Miranda, com início na Rua 6 e término na Rua 8 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 7 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 7 de janeiro
 
 LUIZ G. DA SILVA LEITE. Respondendo pelo cargo de Diretor do Departamento do Expediente.
 
-Números de Toques ­ 686
+Números de Toques - 686
 

@@ -29,7 +29,7 @@ Os sindicatos e as associações de empresas de saneamento se enquadram no códi
 
 SOLUÇÃO DE CONSULTA PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 33, DE 2013.
 
-Dispositivos Legais: Decreto­Lei nº 6.246, de 05 de fevereiro de 1944, art. 2º; Decreto-Lei n° 9.403, de 25 de junho de 1946, arts. 2º e 3º; Decreto-Lei n° 9.853, de 13 de setembro de 1946, art. 3º; Decreto-Lei nº 2.318, de 30 de dezembro de 1986; Lei nº 8.029, de 12 de abril de 1990, art. 8º, § 3º; Lei nº 8.706, de 14 de setembro de 1993, art. 7º; Lei nº 9.424, de 24 de dezembro de 1996, art. 15; Decreto nº 32.667, de 1º de maio de 1953, art. 2º e IN RFB nº 2.110, de 2022, arts. 83 e 84 e anexos II e III.
+Dispositivos Legais: Decreto-Lei nº 6.246, de 05 de fevereiro de 1944, art. 2º; Decreto-Lei n° 9.403, de 25 de junho de 1946, arts. 2º e 3º; Decreto-Lei n° 9.853, de 13 de setembro de 1946, art. 3º; Decreto-Lei nº 2.318, de 30 de dezembro de 1986; Lei nº 8.029, de 12 de abril de 1990, art. 8º, § 3º; Lei nº 8.706, de 14 de setembro de 1993, art. 7º; Lei nº 9.424, de 24 de dezembro de 1996, art. 15; Decreto nº 32.667, de 1º de maio de 1953, art. 2º e IN RFB nº 2.110, de 2022, arts. 83 e 84 e anexos II e III.
 
 RODRIGO AUGUSTO VERLY DE OLIVEIRA
 

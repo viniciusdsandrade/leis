@@ -37,7 +37,7 @@ Convênio ICMS 22/90 - Autoriza a redução de base de cálculo nas saídas dos 
 
 Convênio ICMS 23/90 - Dispõe sobre o aproveitamento dos valores pagos a título de direitos autorais, artísticos e conexos como crédito do ICMS.
 
-Convênio ICMS 24/90 - Prorroga o tratamento tribu­tário dispensado à batata-semente.
+Convênio ICMS 24/90 - Prorroga o tratamento tributário dispensado à batata-semente.
 
 Convênio ICMS 25/90 - Dispõe sobre a cobrança do ICMS nas prestações de serviços de transporte.
 

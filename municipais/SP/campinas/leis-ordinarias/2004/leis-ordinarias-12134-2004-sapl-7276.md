@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/7276"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7276/7276_texto_integral.pdf"
 sha256_fonte: "0d4fdd6f089056f8710779a289ea09278200d0fc61f2b8f26caafb5609396c9d"
-sha256_texto: "fa038a2d3e2c893a40fa2c88a01a9683155494307f4604564e1acf515ced47c7"
+sha256_texto: "9c0c4ae172bfe2069fb9b3856c0e387375d623ea23738f38d894c4758ce24800"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº 12.134 DE 26 DE OUTUBRO DE 2004 DENOMINA RUA ROSA MANZINI PRADO UMA VIA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Rosa Manzini Prado, a Rua 06 do Arruamento e Loteamento Nova Bandeirante Residencial, com início na Rua 02 e término na Rua 04.
+**Art. 1º** - Fica denominada Rua Rosa Manzini Prado, a Rua 06 do Arruamento e Loteamento Nova Bandeirante Residencial, com início na Rua 02 e término na Rua 04.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/4815 Autoria: Vereador Cid Ferreira.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/4815 Autoria: Vereador Cid Ferreira.

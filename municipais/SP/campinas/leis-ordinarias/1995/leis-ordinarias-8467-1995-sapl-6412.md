@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6412"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6412/6412_texto_integral.pdf"
 sha256_fonte: "442ed2bd2c4dab6503e08e5b2b7c1347efc2f994d81e605a45f6812642efc484"
-sha256_texto: "8c6485b8608dc60ff5b2085332fb99e8b46c3399df7a4ef5375ed0e97570b0e9"
+sha256_texto: "fca3f832cc29c35e8901f6f15ad9b27a4194b3bb869a537ffbd3f7ceebdf9133"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,5 +35,5 @@ Dr. ROMEU SANTINI Presidente
 
 Autor: Vereador Arly de Lara Romêo PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS, AOS 06 DE SETEMBRO DE 1995
 
-EURICO SERRA Secretário­geral
+EURICO SERRA Secretário-geral
 

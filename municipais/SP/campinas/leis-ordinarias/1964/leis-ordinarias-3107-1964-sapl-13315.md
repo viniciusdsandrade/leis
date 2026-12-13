@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 34/64 PROCESSO 1788
 fonte: "https://sapl.campinas.sp.leg.br/norma/13315"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13315/13315_texto_integral.pdf"
 sha256_fonte: "99aaa24f3c0a5035c44cee2df28e0160ffae403ba87b0ce73e368f82b0bd15eb"
-sha256_texto: "e52eb3c0e9c3a7dc5ce2b54e17be1ce78285a1d8ce7dc00755b7c6980bb113b3"
+sha256_texto: "598ebc9e0ce6adee3e3d0318f528564f2c59a65e72ffad861884161474bd3bda"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL À DONA MARIA TRISOLDI PINTO.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Maria Trisoldi Pinto.
+Artigo 1°- Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acôrdo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Maria Trisoldi Pinto.
 
-§ Único ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-Artigo 2°­ As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementada se necessário.
+Artigo 2°- As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementada se necessário.
 
-Artigo 3°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 7 de outubro de 1964.
 
@@ -39,5 +39,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 7de outubro 
 
 DEOCLÉSIO LÉO CHIACCHIO Diretor Interino do Departamento do Expediente.
 
-Número de toques ­ 1065
+Número de toques - 1065
 

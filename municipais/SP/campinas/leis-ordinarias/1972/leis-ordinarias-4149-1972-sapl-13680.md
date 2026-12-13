@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 28023 , PLO 55
 fonte: "https://sapl.campinas.sp.leg.br/norma/13680"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13680/13680_texto_integral.pdf"
 sha256_fonte: "8bd37b9981975fb403f11eb039265c01528aa775ed874fe2e06223b4d6be395a"
-sha256_texto: "8e3653ec8a8897ef662b75f95ac3d3c508ca5cb2c59e75922e938234e4493f60"
+sha256_texto: "9b82ecdd1f94b78362436cc8f54ac3aa033337648926f6772065707672dae4a0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ CONCEDE ISENÇÃO DE DÉBITO ÀS RÁDIO BRASIL S/ A , RÁDIO EDUCADORA DE CAMPIN
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica concedida às Rádio Brasil S/ A ., Rádio Educadora de Campinas S/ A ., Rádio Andorinha Ltda., e Empresa Jornalística Diário do Povo Ltda., isenção de debito fiscal referente ao Imposto Sobre Serviços de Qualquer Natureza, correspondente aos exercícios de 1970 e 1971.
+**Artigo 1º** - Fica concedida às Rádio Brasil S/ A ., Rádio Educadora de Campinas S/ A ., Rádio Andorinha Ltda., e Empresa Jornalística Diário do Povo Ltda., isenção de debito fiscal referente ao Imposto Sobre Serviços de Qualquer Natureza, correspondente aos exercícios de 1970 e 1971.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 7 de julho de 1972
 

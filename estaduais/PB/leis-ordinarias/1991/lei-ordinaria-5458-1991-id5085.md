@@ -41,4 +41,4 @@ CAE/nvs
 
 PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em João Pes soa , 10 de sete mbr o de 199 1; 1039 da Pro clam ação da Rep úbli ca.
 
-~ OR n ­ ~(
+~ OR n - ~(

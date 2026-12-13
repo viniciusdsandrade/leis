@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº COMPLEMENTAR Nº .fl 00 , DE ;l 9 DE P€UIVLflg,,,D DE 2014
 
-Altera a Lei Complementar nº 56, de 01 de novembro de 2005 (Lei Orgânica da Procuradoria Geral do Estado do Piauí) e a Lei Complementar nº 59, de 30, de novembro de 2005 (Organização da Defensoria PUBLICADO Pública do Estado do Piauí, a carreira de Defensor J4 ?­ o. Oficial i1º Público e o regime jurídico de seus membros).
+Altera a Lei Complementar nº 56, de 01 de novembro de 2005 (Lei Orgânica da Procuradoria Geral do Estado do Piauí) e a Lei Complementar nº 59, de 30, de novembro de 2005 (Organização da Defensoria PUBLICADO Pública do Estado do Piauí, a carreira de Defensor J4 ?- o. Oficial i1º Público e o regime jurídico de seus membros).
 
 Oat a: 30 1\_1.fl t 14
 

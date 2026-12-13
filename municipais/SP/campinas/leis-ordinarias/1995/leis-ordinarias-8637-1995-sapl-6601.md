@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR OLIVE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6601"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6601/6601_texto_integral.pdf"
 sha256_fonte: "d9fd6883f27cc1fda7d3319501997c9c044bdbf1f2ddb4cf6abb6fab842f8974"
-sha256_texto: "befdc1b01d69a2e68a60bc9be03148206be2e779996f1b71bba44c86dbbd8e16"
+sha256_texto: "10ecf896d790a2474effa5542ea0e400a544cf58add0b14905b51d9cb665e968"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ ACRESCENTA ARTIGOS À LEI MUNICIPAL 8.276, DE 10 DE JANEIRO DE 1995, ALTERADA PE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, promulgo, a seguinte lei:
 
-**Artigo 1o** ­ Ficam acrescentados à Lei nº 8276, de 10 de janeiro de 1995, os artigos 7º, 8o e 9o, que possuirão a seguinte redação, renumerando­se os demais;
+**Artigo 1o** - Ficam acrescentados à Lei nº 8276, de 10 de janeiro de 1995, os artigos 7º, 8o e 9o, que possuirão a seguinte redação, renumerando-se os demais;
 
-" Artigo 7o­ A Prefeitura Municipal através de sua Secretaria de Transportes deverá, nos termos da resolução nº 611/83, do Conselho Nacional de Trânsito, recomendar permanentemente, fiscalização prevenindo o condutor sobre o risco; de vida que corre a criança quando transportada nos bancos dianteiros.
+" Artigo 7o- A Prefeitura Municipal através de sua Secretaria de Transportes deverá, nos termos da resolução nº 611/83, do Conselho Nacional de Trânsito, recomendar permanentemente, fiscalização prevenindo o condutor sobre o risco; de vida que corre a criança quando transportada nos bancos dianteiros.
 
-**Artigo 8º** ­ A Prefeitura Municipal, através da Secretaria Municipal de Transportes, deverá colocar placas educativas com mensagens alertando para esse perigo.
+**Artigo 8º** - A Prefeitura Municipal, através da Secretaria Municipal de Transportes, deverá colocar placas educativas com mensagens alertando para esse perigo.
 
-**Parágrafo único** ­ As placas serão as constantes do anexo da Resolução do CONTRAN n° 599/82 ­ Manual de Sinalização de Trânsito ­ Parte I ­ Sinalização Vertical, e deverão ser colocadas nas rodovias e nas proximidades de creches, escolas maternais, jardins de infância e escolas de 1º grau.
+**Parágrafo único** - As placas serão as constantes do anexo da Resolução do CONTRAN n° 599/82 - Manual de Sinalização de Trânsito - Parte I - Sinalização Vertical, e deverão ser colocadas nas rodovias e nas proximidades de creches, escolas maternais, jardins de infância e escolas de 1º grau.
 
-**Artigo 9º** ­ A Secretaria Municipal de Transportes deverá realizar campanhas educativas visando orientar o público quanto á forma correia de se transportar menor em automóveis"
+**Artigo 9º** - A Secretaria Municipal de Transportes deverá realizar campanhas educativas visando orientar o público quanto á forma correia de se transportar menor em automóveis"
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1996
 

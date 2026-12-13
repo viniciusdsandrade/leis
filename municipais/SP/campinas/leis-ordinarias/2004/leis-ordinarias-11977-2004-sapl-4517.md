@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4517"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4517/4517_texto_integral.pdf"
 sha256_fonte: "266199a43179638fe0c281cbccef8004c3f21a27d628396d3d00c8c249b379c7"
-sha256_texto: "afd34b215d6299fad4cf5898f5bf5aa0e7709626a8c8448328af60c2739535e3"
+sha256_texto: "adf0ded017c21ba8aacd95a36cf8d149dacb2a009d9bca360c2bd78fed52c5f5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.977 DE 19 DE MAIO DE 2004 DISPÕE SOBRE DENOMINAÇÃO DO CENTRO DE S
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominado Igor Carlos Concillio Del Guercio o Centro de Saúde da Vila 31 de Março, situado entre a Rua Carlos Serra do Amaral, Avenida Carlos Grimaldi e Rua Ernesto Luiz de Oliveira.
+**Art. 1º** - Fica denominado Igor Carlos Concillio Del Guercio o Centro de Saúde da Vila 31 de Março, situado entre a Rua Carlos Serra do Amaral, Avenida Carlos Grimaldi e Rua Ernesto Luiz de Oliveira.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de Maio de 2004 IZALENE TIENE Prefeita Municipal Prot: 04/8/1873 Autoria: Vereador Carlos Francisco Signorelli.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de Maio de 2004 IZALENE TIENE Prefeita Municipal Prot: 04/8/1873 Autoria: Vereador Carlos Francisco Signorelli.

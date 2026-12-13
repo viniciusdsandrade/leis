@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7731"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7731/7731_texto_integral.pdf"
 sha256_fonte: "1ec43f94575b7244d728215853b20ec94c0cde802c59270364871d7150a4a03c"
-sha256_texto: "d11cc3a6fbf870e43bc7125fafc59f8bea6c4c239201652653a2567baf3f5667"
+sha256_texto: "3d2fc2f2f2e12e170b9e1f57231184c5c46c3d72fe7693e0434e23010522987f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DENOMINA RUA DONA THEREZA ANDRELLI SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Dona Thereza Andrelli Silva, as Ruas 1 e 14 do loteamento Morada das Nascentes, com início na Rua 2 e término na Rua 09, no Distrito de Joaquim Egídio.
+**Artigo 1º** - Fica denominada Rua Dona Thereza Andrelli Silva, as Ruas 1 e 14 do loteamento Morada das Nascentes, com início na Rua 2 e término na Rua 09, no Distrito de Joaquim Egídio.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

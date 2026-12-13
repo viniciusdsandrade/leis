@@ -39,7 +39,7 @@ ANEXO ÚNICO
 
 DESPACHO DO SECRETÁRIO-EXECUTIVO
 
-Em ­­\_\_\_\_ de \_\_\_\_\_\_\_\_\_ de \_\_\_\_\_
+Em --\_\_\_\_ de \_\_\_\_\_\_\_\_\_ de \_\_\_\_\_
 
 Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel para uso em equipamento ECF.
 

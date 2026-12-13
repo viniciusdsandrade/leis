@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12453"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12453/12453_texto_integral.pdf"
 sha256_fonte: "ef743b6ea407d70d31e85f94ccf79719ac1176d11564707002432a7314eaa5b2"
-sha256_texto: "dceb339a23185ab801aee32a3c6a7470373d5b7e5462f16aefa7752af0ff54fb"
+sha256_texto: "7b7e8f8e502eebff47bb25b5961426feb79203f71e9fc7c5a49279b327c2d80f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ACRESCENTA DISPOSITIVO A LEI Nº 6.652, DE 08 DE OUTUBRO DE 1.991, QUE ESTABELEC
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam acrescidos ao Parágrafo único, do artigo 2º, da Lei nº 6.652, de 08 de outubro de 1.991, os incisos V e VI com a seguinte redação:
+**Artigo 1º** - Ficam acrescidos ao Parágrafo único, do artigo 2º, da Lei nº 6.652, de 08 de outubro de 1.991, os incisos V e VI com a seguinte redação:
 
-“Artigo 2º ­ ................................................................................................................
+“Artigo 2º - ................................................................................................................
 
 **Parágrafo único** – .....................................................................................................
 
@@ -35,7 +35,7 @@ V – serviço funerário;
 
 VI – serviço de cemitérios.”
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Dezembro de 1.991.
 

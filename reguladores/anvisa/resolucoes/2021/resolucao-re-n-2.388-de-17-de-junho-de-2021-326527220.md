@@ -29,7 +29,7 @@ ANA CAROLINA MOREIRA MARINO ARAUJO
 
 1\. Empresa: BOSTON SCIENTIFIC DO BRASIL LTDA - CNPJ: 01.513.946/0001-14
 
-Produto - (Lote): Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist­(C003875; C003898; C003899; C003921; C003942; C003988; C003989; C003999; C004084.);Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist­(C003725; C003726; C003737; C003739; C003767; C003791; C003814; C003846; C003874);Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist­(C004000; C004011; C004012; C004031; C004032; C004033; C004048; C004049);
+Produto - (Lote): Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist(C003875; C003898; C003899; C003921; C003942; C003988; C003989; C003999; C004084.);Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist(C003725; C003726; C003737; C003739; C003767; C003791; C003814; C003846; C003874);Upsylon Kit Rede em Y com Dispositivo de Posicionamento Vaginal Colpassist(C004000; C004011; C004012; C004031; C004032; C004033; C004048; C004049);
 
 Tipo de Produto: Produtos para Saúde (Correlatos)
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13208"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13208/13208_texto_integral.pdf"
 sha256_fonte: "584feb0d02be523754c6bcd2236095a6bf2704f3d63ed0d498a2e2a0e7a5d30e"
-sha256_texto: "974f0ab8a9d8811e07fd1050788a984283f42d1026d57f988a15aca9e9686689"
+sha256_texto: "bdc7cb046482fe50a1cab3c262e17458f05ffbf364cf51fc74ffc0c5c6c2629e"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE A COMPOSIÇÃO, ORGANIZAÇÃO E COMPETÊNCIA DO CONSELHO MUNICIPAL
 
 A Câmara Municipal de Campinas a aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ A composição, organização e competência do Conselho Municipal de Saúde do Município de Campinas (CMS/CPS) passam a ser reguladas pelas seguintes normas:
+**Artigo 1º** - A composição, organização e competência do Conselho Municipal de Saúde do Município de Campinas (CMS/CPS) passam a ser reguladas pelas seguintes normas:
 
 REGIMENTO INTERNO
 
@@ -33,25 +33,25 @@ REGIMENTO INTERNO
 
 DA INSTITUIÇÃO E DEFINIÇÃO
 
-**Artigo 2°** ­ O Conselho Municipal de Saúde (CMS/CPS), com funções deliberativas normativas, fiscalizadoras e consultivas tem como objetivos básicos o estabelecimento, acompanhamento, controle e avaliação da Política Municipal de Saúde, constituindo­se no órgão colegiado máximo, responsável pela coordenação do Sistema Único de Saúde a nível do Município de Campinas.
+**Artigo 2°** - O Conselho Municipal de Saúde (CMS/CPS), com funções deliberativas normativas, fiscalizadoras e consultivas tem como objetivos básicos o estabelecimento, acompanhamento, controle e avaliação da Política Municipal de Saúde, constituindo-se no órgão colegiado máximo, responsável pela coordenação do Sistema Único de Saúde a nível do Município de Campinas.
 
 **Artigo 3°** – O CMS/CPS terá uma Plenária de Entidade e Movimentos de Saúde interessados na questão saúde na Cidade de Campinas, constituída por todos os movimentos e entidades que preencherem um cadastramento padronizado.
 
-**§1°** ­ Os membros do CMS/CPS serão escolhidos entre as entidades cadastradas.
+**§1°** - Os membros do CMS/CPS serão escolhidos entre as entidades cadastradas.
 
-**§2°** ­ Poderá ser convocada uma Plenária a qualquer momento pelo CMS/CPS para serem debatidos temas em discussão no CMS/CPS.
+**§2°** - Poderá ser convocada uma Plenária a qualquer momento pelo CMS/CPS para serem debatidos temas em discussão no CMS/CPS.
 
-**Artigo 4°** ­ O CMS/CPS e/ou o Poder Executivo Municipal convocarão uma Conferência Municipal de Saúde que reunir­se­á, ordinariamente, a cada dois anos e, extraordinariamente, quando necessário, para avaliação e proposta para a Política Municipal de Saúde.
+**Artigo 4°** - O CMS/CPS e/ou o Poder Executivo Municipal convocarão uma Conferência Municipal de Saúde que reunir-se-á, ordinariamente, a cada dois anos e, extraordinariamente, quando necessário, para avaliação e proposta para a Política Municipal de Saúde.
 
-**Parágrafo único** – A primeira Conferência Municipal de Saúde dar­se­á no ano de 1.990.
+**Parágrafo único** – A primeira Conferência Municipal de Saúde dar-se-á no ano de 1.990.
 
-**Artigo 5°** ­ O CMS/CPS terá uma Secretaria Executiva, a ele subordinada, chamada Comissão Interinstitucional Municipal de Saúde (CIMS), como órgão técnico­operacional de execução e implementação do Sistema Único de Saúde do Município de Campinas.
+**Artigo 5°** - O CMS/CPS terá uma Secretaria Executiva, a ele subordinada, chamada Comissão Interinstitucional Municipal de Saúde (CIMS), como órgão técnico-operacional de execução e implementação do Sistema Único de Saúde do Município de Campinas.
 
 CAPITULO II
 
 DAS DIRETRIZES BÁSICAS DE ATUAÇÃO
 
-**Artigo 6°** ­ O CMS/CPS observará, no exercício de suas atribuições, as seguintes diretrizes básicas e prioritárias.
+**Artigo 6°** - O CMS/CPS observará, no exercício de suas atribuições, as seguintes diretrizes básicas e prioritárias.
 
 I – a saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem a redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção, recuperação e reabilitação;
 
@@ -65,7 +65,7 @@ c) participação da comunidade.
 
 III – uma política de saúde pública que assegure o desenvolvimento e a complementariedade entre as dimensões preventivas (saneamento básico, gestão ambiental, educação sanitária e ambiental) e assistenciais, garantindo a universalização e o acesso igualitário a um ambiente sadio e aos serviços de saúde a toda a população do Município de Campinas;
 
-IV – o aprofundamento da integralidade e melhoria da qualidade ambiental e dos cuidados com a saúde pública nos âmbitos coletivos e individuais. V ­ a integração, hierarquização e regionalização dos serviços de saúde, instituindo­se um sistema de referência e contra­referência, com
+IV – o aprofundamento da integralidade e melhoria da qualidade ambiental e dos cuidados com a saúde pública nos âmbitos coletivos e individuais. V - a integração, hierarquização e regionalização dos serviços de saúde, instituindo-se um sistema de referência e contra-referência, com
 
 eficiência e eficácia, conforme as características produtivas, ecológicas e epidemiológicas de cada região ou município;
 
@@ -79,7 +79,7 @@ CAPITULO III
 
 DA COMPOSIÇÃO
 
-**Artigo 7°** ­ O CMS/CPS terá composição tripartite, com representação de usuários prestadores de serviços, setor governamental e universidades, a saber:
+**Artigo 7°** - O CMS/CPS terá composição tripartite, com representação de usuários prestadores de serviços, setor governamental e universidades, a saber:
 
 I – os usuários terão 16 (dezesseis) representantes, assim distribuídos:
 
@@ -111,11 +111,11 @@ d) 2 (dois) da Pontifícia Universidade Católica de Campinas;
 
 e) 1 (um) da Câmara Municipal.
 
-**Artigo 8°** ­ A Plenária terá sua composição formada por todas as Entidades e Movimentos cadastrados.
+**Artigo 8°** - A Plenária terá sua composição formada por todas as Entidades e Movimentos cadastrados.
 
 **Artigo 9** – A Secretaria Executiva terá composição tripartite semelhante a do CMS/CPS, a saber;
 
-I – 5 (cinco) representantes das instituições públicas; II ­ 5 (cinco) representantes dos usuários;
+I – 5 (cinco) representantes das instituições públicas; II - 5 (cinco) representantes dos usuários;
 
 III – 2 (dois) representantes dos prestadores de serviços de saúde.
 
@@ -125,11 +125,11 @@ DAS INDICAÇÕES E SUBSTITUIÇÕES
 
 **Artigo 10** – Os membros representantes (titulares e suplentes) institucionais e da sociedade civil organizada no CMS/CPS – deverão ser indicados expressamente, mediante correspondência específica, acompanhada da Ata de Plenária que elegeu os representantes, dirigida à Secretaria Executiva do órgão, pelo titular da instituição pública ou presidência da entidade respectiva, para efetuar a posse.
 
-**§ 1°** ­ A substituição dos membros titulares ou suplentes entendida necessária pela instituição ou entidade representada, far­se­á nos termos do “caput” deste artigo.
+**§ 1°** - A substituição dos membros titulares ou suplentes entendida necessária pela instituição ou entidade representada, far-se-á nos termos do “caput” deste artigo.
 
-**§ 2°** ­ No caso de afastamento temporário ou definitivo de um dos membros titulares assumirá o suplente, indicado na Ata da Plenária, com direito a voto.
+**§ 2°** - No caso de afastamento temporário ou definitivo de um dos membros titulares assumirá o suplente, indicado na Ata da Plenária, com direito a voto.
 
-**§ 3°** ­ Os membros suplentes, quando presentes às reuniões plenárias do CMS/CPS, terão assegurado o direito de voz mesmo na presença dos titulares.
+**§ 3°** - Os membros suplentes, quando presentes às reuniões plenárias do CMS/CPS, terão assegurado o direito de voz mesmo na presença dos titulares.
 
 CAPITULO V
 
@@ -161,7 +161,7 @@ XI – solicitar, para conhecimento, cópias dos balancetes mensal e anual dos �
 
 XII – fiscalizar a alocação dos recursos econômicos, financeiros, operacionais e de recursos humanos dos órgãos institucionais integrantes do Sistema Único de Saúde:
 
-XIII – ter acesso às informações de caráter técnico­ administrativo, econômico­financeiro, orçamentário e operacional, recursos humanos, convênios contratos e termos aditivos, de direito público, que digam respeito a estrutura e funcionamento dos órgãos públicos vinculados ao Sistema Único de Saúde.
+XIII – ter acesso às informações de caráter técnico-administrativo, econômico-financeiro, orçamentário e operacional, recursos humanos, convênios contratos e termos aditivos, de direito público, que digam respeito a estrutura e funcionamento dos órgãos públicos vinculados ao Sistema Único de Saúde.
 
 XIV – manter audiências com dirigentes dos órgãos vinculados ao Sistema Único de Saúde, sempre que entender necessário o debate e encaminhamento de assuntos de interesse coletivo relacionados diretamente às suas atividades específicas;
 
@@ -171,7 +171,7 @@ XVI – sugerir e aprovar as propostas orçamentárias, encaminhando para apreci
 
 XVII – ter conhecimento pleno dos registros atualizados e fiéis dos quadros de pessoal dos órgãos públicos integrantes do Sistema Único de Saúde, bem como da distribuição dos turnos de trabalho, carga horária e escala de plantões.
 
-XVIII – articular a soma dos esforços das diversas instituições, entidades privadas e organizações afins, com o intuito de evitar­se a diluição de recursos e atividades nas áreas de saúde.
+XVIII – articular a soma dos esforços das diversas instituições, entidades privadas e organizações afins, com o intuito de evitar-se a diluição de recursos e atividades nas áreas de saúde.
 
 XIX – exercer ampla fiscalização nos órgãos prestadores de serviços na área de saúde no sentido de que suas ações proporcionem desempenho efetivo e com alto grau de resolutividade ao Sistema Único de Saúde.
 
@@ -183,11 +183,11 @@ XXII – incentivar e participar da realização de estudos, promover investiga�
 
 XXIII – solicitar, através da sua Secretaria Executiva, aos órgãos públicos integrantes do Sistema Único de Saúde, a colaboração dos servidores de qualquer graduação funcional, para participarem de elaboração de estudos, no esclarecimento de dúvidas, para proferir palestras técnicas ou ainda prestarem esclarecimentos sobre as atividades desenvolvidas pelo órgão a que pertencem;
 
-XXIV – pronunciar­se sobre as prioridades orçamentárias operacionais e metas estratégicas dos órgãos públicos vinculados ao Sistema Único de Saúde;
+XXIV – pronunciar-se sobre as prioridades orçamentárias operacionais e metas estratégicas dos órgãos públicos vinculados ao Sistema Único de Saúde;
 
 XXV – discutir e aprovar a integração do Plano Regional de Saúde com outros Municípios;
 
-XXXVI – desenvolver gestões junto às universidades, no sentido de buscar compatibilizar a pesquisa científica na área da saúde com os interesses prioritários da população, bem como co­participar da direção dos serviços universitários que assistencialmente se ligam ao Sistema Único de Saúde;
+XXXVI – desenvolver gestões junto às universidades, no sentido de buscar compatibilizar a pesquisa científica na área da saúde com os interesses prioritários da população, bem como co-participar da direção dos serviços universitários que assistencialmente se ligam ao Sistema Único de Saúde;
 
 XXVII – encaminhar proposta de modificação do Regimento Interno para apreciação da Conferência Municipal de Saúde, sendo que estas alterações, na Conferência, poderão ocorrer pela votação da maioria simples de seus membros;
 
@@ -201,9 +201,9 @@ CAPITULO VI
 
 DA CONVOCAÇÃO
 
-**Artigo 13** – O CMS/CPS reunir­se­á em dependências que lhe forem destinadas, em reuniões ordinárias com periodicidade trimestral, por convocação do CIMS, e extraordinariamente, quando convocado na forma regimental.
+**Artigo 13** – O CMS/CPS reunir-se-á em dependências que lhe forem destinadas, em reuniões ordinárias com periodicidade trimestral, por convocação do CIMS, e extraordinariamente, quando convocado na forma regimental.
 
-**Artigo 14** – O Conselho Municipal de Saúde reunir­se­á extraordinariamente para tratar de matérias especiais ou urgentes, quando houver:
+**Artigo 14** – O Conselho Municipal de Saúde reunir-se-á extraordinariamente para tratar de matérias especiais ou urgentes, quando houver:
 
 I – convocação formal da CIMS do CMS/CPS;
 
@@ -217,13 +217,13 @@ CAPITULO VII
 
 DAS REUNIÕES E DELIBERAÇÕES
 
-**Artigo 15** – O CMS reunirá na presença da maioria simples de seus membros, considerando­se os suplentes que estiverem substituindo os titulares, sendo as atividades dirigidas por sua Mesa Diretora, devendo os participantes assinar livro de presença por ordem de chegada.
+**Artigo 15** – O CMS reunirá na presença da maioria simples de seus membros, considerando-se os suplentes que estiverem substituindo os titulares, sendo as atividades dirigidas por sua Mesa Diretora, devendo os participantes assinar livro de presença por ordem de chegada.
 
 **Artigo 16** – O CMS deliberará por maioria simples dos conselheiros presentes, considerando os suplentes que estiverem em exercício, devendo os assuntos debatidos ser votados em aberto.
 
-**Artigo 17** ­ Fica assegurado a cada um dos membros participantes das reuniões do CMS, o direito de se manifestar sobre ao assunto em discussão, porém, uma vez encaminhado para votação o mesmo não poderá voltar a ser discutido no seu mérito.
+**Artigo 17** - Fica assegurado a cada um dos membros participantes das reuniões do CMS, o direito de se manifestar sobre ao assunto em discussão, porém, uma vez encaminhado para votação o mesmo não poderá voltar a ser discutido no seu mérito.
 
-**Artigo 18** ­ Os assuntos tratados e as deliberações tomadas em cada reunião serão registrados em ata, a qual será lida e aprovada na reunião subseqüente, devendo conter as posições majoritárias e minoritárias, com seus respectivos votantes.
+**Artigo 18** - Os assuntos tratados e as deliberações tomadas em cada reunião serão registrados em ata, a qual será lida e aprovada na reunião subseqüente, devendo conter as posições majoritárias e minoritárias, com seus respectivos votantes.
 
 #### CAPÍTULO VIII
 

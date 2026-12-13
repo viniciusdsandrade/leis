@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de maio de
 
-DECRETO LEGISLATIVO Nº 856 DE 14 DE MAIO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao Dr. Antônio Fonseca dos Santos Neto, por relevantes serviços prestados ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 856 DE 14 DE MAIO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao Dr. Antônio Fonseca dos Santos Neto, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do Estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu promulgo o seguinte:
 

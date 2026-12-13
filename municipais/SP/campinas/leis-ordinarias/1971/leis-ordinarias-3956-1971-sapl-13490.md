@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26629 , PLO 15
 fonte: "https://sapl.campinas.sp.leg.br/norma/13490"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13490/13490_texto_integral.pdf"
 sha256_fonte: "103a26aa44bbd2cca756ccb3dc55bff2f0d8d686239f9058284416d2613a30be"
-sha256_texto: "26e5bfcabb05b8b65cf18e10cb35b651024d1ce5a3f8e91e5bb83f122d1dee8e"
+sha256_texto: "e2774a087f27eddde01eb217c79e58e06b258beec32c7c6fd807bfa550e68cb0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O CLUBE SOROPTIMISTA DE CAMPINAS
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica declarado órgão de utilidade publica municipal o Clube Soroptimista de Campinas, com sede nesta cidade.
+Artigo 1º- Fica declarado órgão de utilidade publica municipal o Clube Soroptimista de Campinas, com sede nesta cidade.
 
-Artigo 2º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 26 de fevereiro de 1971
 

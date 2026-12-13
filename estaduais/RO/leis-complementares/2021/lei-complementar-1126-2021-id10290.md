@@ -43,7 +43,7 @@ Superintendente Estadual de Compras e Licitações 1 CDS-16 Diretor Executivo 1 
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25567320&in… 1/2
 
-Presidente da Comissão Permanente de Licitação de Obras 1 CDS-12 Coordenador de Controle Interno 1 CDS-09 Coordenador de Administração e Finanças 1 CDS-09 Coordenador do Sistema de Registro de Preços 1 CDS-09 Coordenador de Pesquisa e Análise de Preços 1 CDS-09 Coordenador de Comunicação e Avanços Tecnológicos 1 CDS-09 Coordenador da Assessoria Técnica 1 CDS-09 Coordenador de Análise e Conformidade Processual 1 CDS-09 Assessor VIII 22 CDS-08 Assessor VII 7 CDS-07 Assessor VI 16 CDS-06 Assessor V 25 CDS-05​ TOTAL 91
+Presidente da Comissão Permanente de Licitação de Obras 1 CDS-12 Coordenador de Controle Interno 1 CDS-09 Coordenador de Administração e Finanças 1 CDS-09 Coordenador do Sistema de Registro de Preços 1 CDS-09 Coordenador de Pesquisa e Análise de Preços 1 CDS-09 Coordenador de Comunicação e Avanços Tecnológicos 1 CDS-09 Coordenador da Assessoria Técnica 1 CDS-09 Coordenador de Análise e Conformidade Processual 1 CDS-09 Assessor VIII 22 CDS-08 Assessor VII 7 CDS-07 Assessor VI 16 CDS-06 Assessor V 25 CDS-05 TOTAL 91
 
 ” (NR)
 

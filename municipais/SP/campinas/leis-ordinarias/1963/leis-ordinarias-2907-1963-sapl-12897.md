@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 180/63 PROCESSO 170
 fonte: "https://sapl.campinas.sp.leg.br/norma/12897"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12897/12897_texto_integral.pdf"
 sha256_fonte: "62f42d93dbb9d2874692a7dc63f199b561ccd124ab4319a77f6cd86e4bd167df"
-sha256_texto: "b40fedc4d9e5c2f2e22d3c86e161d76fc1c805c6fa64905e4d34e013cef04b32"
+sha256_texto: "1b87080077e044b894511f215facba53cf364bc4cdb739d209854252caa6ab2a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE CARLO MACCHI A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Carlo Macchi a Rua 7 do Jardim das Paineiras, que tem início na Rua 6 e término na Rua 10 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Carlo Macchi a Rua 7 do Jardim das Paineiras, que tem início na Rua 6 e término na Rua 10 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de outubro de 1963.
 

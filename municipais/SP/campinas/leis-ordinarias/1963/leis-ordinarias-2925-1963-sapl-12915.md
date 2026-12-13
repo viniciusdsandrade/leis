@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 126/63 PROCESSO 171
 fonte: "https://sapl.campinas.sp.leg.br/norma/12915"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12915/12915_texto_integral.pdf"
 sha256_fonte: "02f3c7c25057bf54229efbf3f0fd2fe4005b09c39a576a1ee57eca0e2915bdb0"
-sha256_texto: "ffc55fbd3a7e29a02fcc9345afb322288fb00a04e9de9c9ad7055b47dd2389d8"
+sha256_texto: "45c33327f8006c69895d25e3d546d3c050e125066c6664f512391d8ee872cd92"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE DOLORES SABORIDO PEREIRA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Dolores Saborido Pereira, a Rua P do Jardim Chapadão, que tem início na Avenida João Erbolato e término na Rua José Guernelli.
+Artigo 1°- Fica denominada Dolores Saborido Pereira, a Rua P do Jardim Chapadão, que tem início na Avenida João Erbolato e término na Rua José Guernelli.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 5 de novembro de 1963.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 5 de novembr
 
 DR. PLÍNIO DO AMARAL. Diretor do Departamento do Expediente.
 
-Números de Toques ­ 685
+Números de Toques - 685
 

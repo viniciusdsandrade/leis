@@ -27,7 +27,7 @@ LEI N° 5.967, DE 8 DE JANEIRO DE 2025. Institui a Política Estadual de Proteç
 
 **Art. 3°** A execução da Política Estadual de Proteção e Atenção Integral aos Órfãos do Feminicídio será direcionada pela garantia de proteção completa e prioritária dos direitos de crianças e adolescentes, como previsto na legislação vigente.
 
-**Art. 4°** A Política Estadual de Proteção e Atenção Integral aos Órfãos de Feminicídio inclui, entre outras medidas, o fomento dos direitos a assistência social, saúde, alimentação, moradia, educação e suporte jurídico sem custo para os órfãos do feminicídio, reconhecendo-­os, também, como vítimas indiretas da violência contra mulheres.
+**Art. 4°** A Política Estadual de Proteção e Atenção Integral aos Órfãos de Feminicídio inclui, entre outras medidas, o fomento dos direitos a assistência social, saúde, alimentação, moradia, educação e suporte jurídico sem custo para os órfãos do feminicídio, reconhecendo-os, também, como vítimas indiretas da violência contra mulheres.
 
 **Art. 5°** Constituem princípios da iniciativa estadual de amparo a órfãos do feminicídio:
 

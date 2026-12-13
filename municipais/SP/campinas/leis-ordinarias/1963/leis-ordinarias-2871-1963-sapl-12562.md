@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 111/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/12562"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12562/12562_texto_integral.pdf"
 sha256_fonte: "5c14a6bcdc7625066098445b7541d119282be5b36404e6836bddcdf8a3c662ab"
-sha256_texto: "2cb30b8c50cc56b16a64176548b9ca30eab6c62e0248b7a44ec1c317b702c55b"
+sha256_texto: "e2518a817f9e9d6e5f290117d9d3a815837e3e01b1f1d1c39fbb31adc01b8ad7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A VENDA DE IMÓVEIS MEDIANTE CONCORRÊNCIA PÚBLICA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Prefeito Municipal autorizado a vender mediante concorrência pública e pelo preço mínimo constante das avaliações anexas ao protocolado, os terrenos de propriedade da Municipalidade de Campinas, abaixo descritos nesta cidade, a saber:
+**Artigo 1º** - Fica o Prefeito Municipal autorizado a vender mediante concorrência pública e pelo preço mínimo constante das avaliações anexas ao protocolado, os terrenos de propriedade da Municipalidade de Campinas, abaixo descritos nesta cidade, a saber:
 
 "Um terreno situado à Av. Dr. Morais Sales, no quarteirão 1.073, do Cadastro Municipal, remanescente de desapropriação do imóvel nº 838 da citada rua, com 54,00m2 de área, medindo 6,00m pela Avenida Dr. Moraes Sales, 8,77m lateralmente à direita onde divisa com Alberto Bruno e João Maurício, 5,75m nos fundos onde divisa com Carlos Leite de Oliveira e outros, 9,88m lateralmente à esquerda onde divisa com Vicente Balzano Fiori".
 
@@ -49,13 +49,13 @@ Municipal, remanescente de desapropriação do imóvel nº 865 da citada Avenida
 
 "Um terreno situado à Avenida Andrade Neves, lote 3 do Jardim Paulista, quarteirão 215/216, antigo nº 1267 da citada Avenida, com 291,70m2 de área, medindo 10,50m pela citada Avenida, 34,30m lateralmente à esquerda onde divisa com a Cia. Mac Hardy, 40,50m lateralmente à direita, onde divisa com João Cardoso, José Dias de Carvalho, Joaquim Pires Barbosa, Paulo de Queiroz Teles, Manoel Ferreira, 7,80m nos fundos, onde divisa com Reinaldo Cardoso".
 
-**Artigo 2º** ­ Os pagamentos serão efetuados da seguinte forma: 50% (cinqüenta por cento) à vista, e o restante em 24 (vinte e quatro) prestações mensais e iguais.
+**Artigo 2º** - Os pagamentos serão efetuados da seguinte forma: 50% (cinqüenta por cento) à vista, e o restante em 24 (vinte e quatro) prestações mensais e iguais.
 
-**Artigo 3º** ­ Para a venda de que trata essa lei, será publicado edital regulamentar, com prazo de 15 (quinze) dias.
+**Artigo 3º** - Para a venda de que trata essa lei, será publicado edital regulamentar, com prazo de 15 (quinze) dias.
 
-**Artigo 4º** ­ O produto das vendas referidas no artigo 1º desta lei, será aplicado, com prioridade, no pagamento dos débitos contraídos com as desapropriações de imóveis necessárias à construção do viaduto "Miguel Vicente Cury" e abertura das Avenidas Morais Sales, Senador Saraiva e adjacências.
+**Artigo 4º** - O produto das vendas referidas no artigo 1º desta lei, será aplicado, com prioridade, no pagamento dos débitos contraídos com as desapropriações de imóveis necessárias à construção do viaduto "Miguel Vicente Cury" e abertura das Avenidas Morais Sales, Senador Saraiva e adjacências.
 
-**Artigo 5º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 12 de agosto de 1963.
 

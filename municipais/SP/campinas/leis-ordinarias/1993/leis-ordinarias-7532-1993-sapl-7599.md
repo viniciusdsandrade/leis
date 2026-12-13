@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7599"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7599/7599_texto_integral.pdf"
 sha256_fonte: "ca7bd5450cb8608eaae92b76b785c99678cb77565d926845a656229f36f53612"
-sha256_texto: "084b419b239cb97eed226f6de428732438a43fd010da829563f231cb771bd14d"
+sha256_texto: "e08686a3dbc838b816b4ad11b18e9537b041412c04be31e48ede6d6278ee6912"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADA RUA YASUCO MITSUSAKI RICCI UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Yasuco Mitsusaki Ricci a Rua 45 do Jardim Florençe, com início na Rua 7 e término na rua 162 do mesmo loteamento. (ALT. P/ LEI 7701)
+**Artigo 1º** - Fica denominada Rua Yasuco Mitsusaki Ricci a Rua 45 do Jardim Florençe, com início na Rua 7 e término na rua 162 do mesmo loteamento. (ALT. P/ LEI 7701)
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 28 de junho de 1993
 

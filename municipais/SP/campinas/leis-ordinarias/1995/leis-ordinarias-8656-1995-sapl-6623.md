@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR STANL
 fonte: "https://sapl.campinas.sp.leg.br/norma/6623"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6623/6623_texto_integral.pdf"
 sha256_fonte: "d2903fbff6bb5926929a6ffecdd11ee01f5a77b6b19fc49c08577cd81764b1d7"
-sha256_texto: "10f63e4a1c6d75b68c0edab0a9ab588282afe43e371e4204e9f2b1c08fb1fff4"
+sha256_texto: "4127075d47ee0aa734f6c91732538d1e3f6144ac89ceecaca5c2d5e622141bb1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA BRUNO GIRALDI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Bruno Giraldi a Rua 66 do loteamento Parque Via Norte, com início na rua 57 e término na Rua José Alves Moreira.
+**Artigo 1º** - Fica denominada Rua Bruno Giraldi a Rua 66 do loteamento Parque Via Norte, com início na rua 57 e término na Rua José Alves Moreira.
 
-**Artigo 2o** ­ Esta lei entra cm vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2o** - Esta lei entra cm vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 19 de dezembro de 1995
 

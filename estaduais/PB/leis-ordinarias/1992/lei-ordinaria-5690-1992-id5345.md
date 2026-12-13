@@ -29,7 +29,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 21 de dezembro de 1992; 1040 da Proclamação da República.
 
-~J>...--­ C!CERO LUCEN GOVERNADOR EM
+~J>...-- C!CERO LUCEN GOVERNADOR EM
 
 Sebastião Guimarães Vieira Secretário da Educação e Cultura
 

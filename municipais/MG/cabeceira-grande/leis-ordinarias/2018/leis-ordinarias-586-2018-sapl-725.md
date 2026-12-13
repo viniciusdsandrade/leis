@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/725"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/460/text"
 sha256_fonte: "fbd4bc086b62d66ff89a5de0b43ba12afc329816fe3e8e81868ef5ca09894b86"
-sha256_texto: "fe81d0b042abdddbbe47eeaa4967f40ad3faf9c12cfad17a4d2c97438afb5524"
+sha256_texto: "d370f4dbc45c63ddce4c76f84b9b39b411fe8a9402da9652ffbfca329c603dda"
 capturado_em_fonte: "2026-10-27T20:19:08.762009-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 **Declara de utilidade pública a Associação de Diversidades Culturais e Sociais de Palmital de Minas e Cabeceira Grande.**
 
 
-**O PREFEITO DO MUNICÍPIO DE CABECEIRA GRANDE**, Es­tado de Minas Gerais, no uso da atribuição que lhe confere o artigo 73, inciso III, da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte Lei:
+**O PREFEITO DO MUNICÍPIO DE CABECEIRA GRANDE**, Estado de Minas Gerais, no uso da atribuição que lhe confere o artigo 73, inciso III, da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte Lei:
 
 
 Art. 1º.

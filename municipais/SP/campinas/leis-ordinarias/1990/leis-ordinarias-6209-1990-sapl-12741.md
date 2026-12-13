@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12741"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12741/12741_texto_integral.pdf"
 sha256_fonte: "98f7261fcebdea812844138274e5caa9e3a49721205a00315b106f32a6181ada"
-sha256_texto: "d7c30aff274004a9993c27200bb488d5a17e0bf574f3d16dc7b3bff796740ae5"
+sha256_texto: "56281d2d0d17a93166b5c3608e3fef8fd0ad073f68a30753ef717004f33249fa"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “COMUNIDADE RELIGIOSA SANTA 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Antigo 1º ­ Fica declarada órgão de utilidade pública municipal a Comunidade Religiosa Santa Rita de Cássia.
+Antigo 1º - Fica declarada órgão de utilidade pública municipal a Comunidade Religiosa Santa Rita de Cássia.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação.
 
 PAÇO MUNICIPAL, 03 de Maio de 1990
 

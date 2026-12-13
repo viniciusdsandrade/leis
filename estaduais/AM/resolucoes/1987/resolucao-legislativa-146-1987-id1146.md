@@ -19,23 +19,23 @@ Ementa: MODIFICA o valor da Gratificação Mensal atribuídas aos Jornalistas cr
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de de­zembro de 1980 ­ Regimento Interno ­, faz saber aos que a presente virem que promulga a seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** ­ A partir de 1º de abril de 1987, a gratificação mensal atribuída aos Jornalistas credenciados perante a Assembléia Legislativa do Estado do Amazonas, na forma da Resolução Legislativa nº 135, de 14 de junho de 1985, será paga de acordo com o valor estabelecido na Tabela Anexa a esta Resolução Legislativa.
+**Art. 1º** - A partir de 1º de abril de 1987, a gratificação mensal atribuída aos Jornalistas credenciados perante a Assembléia Legislativa do Estado do Amazonas, na forma da Resolução Legislativa nº 135, de 14 de junho de 1985, será paga de acordo com o valor estabelecido na Tabela Anexa a esta Resolução Legislativa.
 
-**Art. 2º** ­ Além dos credenciamentos previstos na Resolução Legislativa nº 135, de 14 de junho de 1985, poderão ser credenciados Cinegrafistas, representantes de cada emissora de televisão em atividade na Capital do Estado, que farão jus à gratificação no valor fixado na Tabela Anexa a esta Resolução Legislativa.
+**Art. 2º** - Além dos credenciamentos previstos na Resolução Legislativa nº 135, de 14 de junho de 1985, poderão ser credenciados Cinegrafistas, representantes de cada emissora de televisão em atividade na Capital do Estado, que farão jus à gratificação no valor fixado na Tabela Anexa a esta Resolução Legislativa.
 
-**Art. 3º** ­ O artigo 4º da Resolução Legislativa nº 86, de 24 de abril de 1979, que “Institui o Fórum de Debates na Assembléia Legislativa e dá outras providências”, passa a vigorar com a seguinte redação: “Art. 4º ­ A Comissão Executiva do Fórum de Debates será constituída anualmente, no início de cada Sessão Legislativa por 05 (cinco) ou 07 (sete) Deputados, obedecido o princípio da representação proporcional dos Partidos, de acordo com as normas previstas no Regimento Interno.
+**Art. 3º** - O artigo 4º da Resolução Legislativa nº 86, de 24 de abril de 1979, que “Institui o Fórum de Debates na Assembléia Legislativa e dá outras providências”, passa a vigorar com a seguinte redação: “Art. 4º - A Comissão Executiva do Fórum de Debates será constituída anualmente, no início de cada Sessão Legislativa por 05 (cinco) ou 07 (sete) Deputados, obedecido o princípio da representação proporcional dos Partidos, de acordo com as normas previstas no Regimento Interno.
 
-Parágrafo Único ­ A Comissão Executiva será composta de um Presidente, um Vice­Presidente, um Secretário e 02 (dois) ou 04 (quatro) Suplentes, eleitos entre si pelos indicados, através das Lideranças, a integrar o órgão, na forma do disposto no “caput” deste artigo.”
+Parágrafo Único - A Comissão Executiva será composta de um Presidente, um Vice-Presidente, um Secretário e 02 (dois) ou 04 (quatro) Suplentes, eleitos entre si pelos indicados, através das Lideranças, a integrar o órgão, na forma do disposto no “caput” deste artigo.”
 
-**Art. 4º** ­ Continuam em pleno vigor as disposições da Resolução Legislativa nº 135, de 14 de junho de 1985, no que não conflitarem com as normas desta Resolução.
+**Art. 4º** - Continuam em pleno vigor as disposições da Resolução Legislativa nº 135, de 14 de junho de 1985, no que não conflitarem com as normas desta Resolução.
 
 **Art. 5º** – As despesas decorrentes da execução desta Resolução Legislativa correrão à conta das dotações próprias, previstas no Orçamento da Assembleia Legislativa.
 
-**Art. 6º** ­ Respeitado o disposto no artigo 1º, esta Resolução Legislativa entrará em vigor na data de sua publicação.
+**Art. 6º** - Respeitado o disposto no artigo 1º, esta Resolução Legislativa entrará em vigor na data de sua publicação.
 
 TABELA ANEXA
 

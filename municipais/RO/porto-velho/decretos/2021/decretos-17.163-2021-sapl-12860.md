@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/12860"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/10609/text"
 sha256_fonte: "15a7a2f3bac08330e322e31f4e8514fdbfe15400f318fff09d8e2afe05eb52ff"
-sha256_texto: "6d242b516b8b004def80819d4ca4fffc4234c2f6ca076edda196186c2af86f2a"
+sha256_texto: "4cea96664232e019940e0e84919af3b18512a05631606f6c62ebb4e547a3d67e"
 capturado_em_fonte: "2026-10-21T07:07:38.791360-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -50,11 +50,11 @@ Prefeito do Município
 
 ***BASÍLIO LEANDRO PEREIRA DE OLIVEIRA***
 
-​ Diretor-Presidente do IPAM
+ Diretor-Presidente do IPAM
 
 ***ÁLVARO LUIZ MENDONÇA DE OLIVEIRA***
 
-​Coordenador Administrativo e Financeiro do IPAM
+Coordenador Administrativo e Financeiro do IPAM
 
 ***GIULIANO CAIO SANT’ ANA***
 

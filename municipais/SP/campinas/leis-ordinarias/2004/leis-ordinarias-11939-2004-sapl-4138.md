@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/4138"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4138/4138_texto_integral.pdf"
 sha256_fonte: "f03906259ab6e32b2ed2f89a8af3abfb927a7ac0cafb29444c8df51780135858"
-sha256_texto: "51b2df39e8cd5b9a89860f8672c95f6618d88f85061d9108eda6e0573f8a890e"
+sha256_texto: "1490d9e862687155b42c26e8c7c4cbcd0e4c90a19d595e654de92557d9c392ba"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.939 DE 07 DE ABRIL DE 2004 DENOMINA PRAÇA ENIDE DEGRESSI JAQUETA UM
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Enide Degressi Jaqueta, a Praça 06 do arruamento e loteamento Vila Perseu Leite de Barros, contornada pelas Av. Presidente Juscelino, Av. Brasília e Rua Niterói.
+**Art. 1º** - Fica denominada Praça Enide Degressi Jaqueta, a Praça 06 do arruamento e loteamento Vila Perseu Leite de Barros, contornada pelas Av. Presidente Juscelino, Av. Brasília e Rua Niterói.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 03/8/5374 Autoria: Vereador Roberto Frati.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 03/8/5374 Autoria: Vereador Roberto Frati.

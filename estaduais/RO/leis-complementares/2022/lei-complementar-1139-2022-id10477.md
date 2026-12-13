@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Complementar"
 numero: "1139"
 data: 2022-03-30
-ementa: "Extingue o Fundo Especial do Poder Judiciário de Rondônia de Ampliação do Fundo​ Previdenciário Financeiro do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia e revoga a Lei Complementar nº 1.084, de 8 de fevereiro de 2021."
+ementa: "Extingue o Fundo Especial do Poder Judiciário de Rondônia de Ampliação do Fundo Previdenciário Financeiro do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia e revoga a Lei Complementar nº 1.084, de 8 de fevereiro de 2021."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 58"
 fonte: "https://sapl.al.ro.leg.br/norma/10477"

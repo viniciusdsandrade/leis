@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/5705"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/5705/5705_texto_integral.pdf"
 sha256_fonte: "bd9235fa91c8333203216772ccef5efc588364923c343ee1d7bea110161b4cef"
-sha256_texto: "aa36a403cecf6d6801e4b8226a8be6a22505c7abdc71fabe9f2f170d7f3c4e2d"
+sha256_texto: "6aad0dfff167cd8ed6ead0bc951cb6ff39f44e231163c888f8bffc07a914a5e2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.041 DE 17 DE AGOSTO DE 2004 DENOMINA PRAÇAS PÚBLICAS DO MUNICÍPIO
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Maria Antonia Madoenho, a Praça 06 do arruamento e loteamento Vila Perseu Leite de Barros, contornada pelas Av. Presidente Juscelino, Av. Brasília e Rua Niterói.
+**Art. 1º** - Fica denominada Praça Maria Antonia Madoenho, a Praça 06 do arruamento e loteamento Vila Perseu Leite de Barros, contornada pelas Av. Presidente Juscelino, Av. Brasília e Rua Niterói.
 
-**Art. 2º** ­ Fica denominada Praça Enide Degressi Jaqueta, a praça sem designação do arruamento e loteamento Jardim dos Oliveiras, perimetrada pelas Ruas Constantino Suriani, Miguel Renzulli e Rafael S. Vidal.
+**Art. 2º** - Fica denominada Praça Enide Degressi Jaqueta, a praça sem designação do arruamento e loteamento Jardim dos Oliveiras, perimetrada pelas Ruas Constantino Suriani, Miguel Renzulli e Rafael S. Vidal.
 
-**Art. 3º.** ­ Esta lei entra em vigor na data de sua publicação, revogadas as Leis n°s 11.931/04 e 11.939/04. Campinas, 17 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/3237 Autoria: Vereador Roberto Frati
+**Art. 3º.** - Esta lei entra em vigor na data de sua publicação, revogadas as Leis n°s 11.931/04 e 11.939/04. Campinas, 17 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/3237 Autoria: Vereador Roberto Frati

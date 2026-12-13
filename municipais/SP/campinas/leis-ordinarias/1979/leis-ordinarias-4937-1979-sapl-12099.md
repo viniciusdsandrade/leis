@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12099"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12099/12099_texto_integral.pdf"
 sha256_fonte: "74f6210ab28d80e75cf1086699b33b1c428355e9719f13d96d3b6234fe0df797"
-sha256_texto: "a4b17e60b1fe98b645a540be8e042c704d14b8cf77022d22302854886b4e81db"
+sha256_texto: "14f9df34e6a71aa806887d6a36cd2e58bfa9ea0728fbc7fba646221e88b86cdd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ALTERA A REDAÇÀO DO ARTIGO 1º DA LEI Nº 4661 DE 18 DE OUTUBRO DE 1976, QUE F
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Passa a ter a seguinte redação o artigo 1º da Lei nº 4661 de 18 de outubro de 1976, que fixa o perímetro urbano do Município de Campinas:
+**Artigo 1º** - Passa a ter a seguinte redação o artigo 1º da Lei nº 4661 de 18 de outubro de 1976, que fixa o perímetro urbano do Município de Campinas:
 
-“Artigo 1º ­ A linha perimétrica da zona urbana de Campinas passa a ter o seguinte traçado”:
+“Artigo 1º - A linha perimétrica da zona urbana de Campinas passa a ter o seguinte traçado”:
 
 Começa na interseção dos alinhamentos da Avenida Getúlio Vargas com a Estrada dos Amarais; segue o alinhamento da Avenida Getúlio Vargas até a estrada velha de Limeira; deflete à direita, seguindo por esta estrada e divisa do loteamento Jardim Eulina – Gleba A e Gleba B – até a Via Anhanguera; deflete à direta seguindo pela Via Anhanguera até a faixa de servidão da Petrobrás – oleoduto; deflete à esquerda, seguindo por esta faixa de servidão e divisa de gleba de propriedade de Condomínio Fazenda Boa Vista, numa distância de 2.900,00m até a estrada velha de Monte Mor; deflete à direita seguindo por esta estrada até a via de acesso à General Electric S/A; deflete à direita, seguindo por esta via, numa distância de 200,00m até a divisa de terreno de propriedade da General Electric S/A; deflete à direita seguindo pela divisa de terreno da firma citada e estrada existente, até a faixa de servidão da Companhia Paulista de Forca e Luz; deflete à esquerda seguindo por esta faixa de servidão, numa distância de 1.050,00m até a divisa da gleba de propriedade do Condomínio Fazenda Boa Vista; deflete à esquerda, seguindo pela divisa de terreno desta propriedade, numa distância de
 
@@ -37,7 +37,7 @@ a divisa do Jardim São Vicente; segue pela divisa deste loteamento até a estra
 
 da CEASA até o anel viário – Via D. Pedro I; deflete à direita, seguindo por esta estrada até a divisa do Jardim São Marcos, deflete à direita, seguindo as divisas do Jardim São Marcos e do Jardim Campineiro até a estrada dos Amarais; deflete à esquerda seguindo por esta estrada, atravessando o anel viário – D. Pedro I até o ponto de interseção dos alinhamentos da estrada dos Amarais com Avenida Getúlio Vargas, ponto inicial desta descrição.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 22 de outubro de 1979.
 
@@ -45,5 +45,5 @@ Dr. JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal em Exercício.
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ITAGIBA D’ÁVILA RIBEIRO Secretário­Chefe do Gabinete do Prefeito
+Dr. ITAGIBA D’ÁVILA RIBEIRO Secretário-Chefe do Gabinete do Prefeito
 

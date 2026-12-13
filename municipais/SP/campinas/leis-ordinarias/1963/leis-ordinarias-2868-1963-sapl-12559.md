@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 9/63 PROCESSO 17105
 fonte: "https://sapl.campinas.sp.leg.br/norma/12559"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12559/12559_texto_integral.pdf"
 sha256_fonte: "4193a7a3d471cf8db7d9000cc6d445348f824cf907d87b599666d5cfd7b9cdba"
-sha256_texto: "4aca24a0c8bdad29beb663cfdf44f249ada3c8076111d69cc5d19f0498850200"
+sha256_texto: "c5c718adb52c583a86fcf1b654b6a50861aec5e180742bd4fb53d500d020150d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO VITALÍCIA À DONA MARIA LUCILLA DA COSTA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, à Dona Maria Lucilla da Costa, viúva do ex­servidor municipal Sr. Augusto Valério de Farias.
+**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, à Dona Maria Lucilla da Costa, viúva do ex-servidor municipal Sr. Augusto Valério de Farias.
 
-§ Único ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-**Artigo 2º** ­ As despesas com a execução desta lei correrão por conta de verba própria do orçamento vigente.
+**Artigo 2º** - As despesas com a execução desta lei correrão por conta de verba própria do orçamento vigente.
 
-**Artigo 3º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de julho de 1964.
 

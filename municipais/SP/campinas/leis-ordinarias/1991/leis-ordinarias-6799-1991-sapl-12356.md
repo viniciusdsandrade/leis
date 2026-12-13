@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12356"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12356/12356_texto_integral.pdf"
 sha256_fonte: "0d9b3e5dd26ba8a54a911214c76d51405f90741b19e8cf9dac9de9206d3237ee"
-sha256_texto: "4c6c486af4ec6c3d3f7722e2528dbe8c88900e3c264a0984a6576813d451e8dc"
+sha256_texto: "2bba0479ecfbe441ea2e6655228ea1d73103231fa9414eafaed0836d10cf6a6d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O CENTRO COMUNITÁRIO DO JARDIM 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade pública municipal o Centro Comunitário do Jardim Planalto, com sede neste Município.
+**Artigo 1º** - Fica declarado órgão de utilidade pública municipal o Centro Comunitário do Jardim Planalto, com sede neste Município.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 04 de Dezembro de 1991 JACÓ BITTAR Prefeito Municipal
 

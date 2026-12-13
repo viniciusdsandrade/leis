@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13747"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13747/13747_texto_integral.pdf"
 sha256_fonte: "3b35450f8abb0cda8397ae55d8242d8b196bf7d0514d5bda88f57168cc5fe631"
-sha256_texto: "122437ffedfc3ab6844eb3b8ec6179dcfdd37e1be884558c03e4de0214c27c50"
+sha256_texto: "93a81698e5cad346fa0f4c5f72056ee5722a766ce4ec9b3219fb0092de1f6d09"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ALTERA A REDAÇÃO DADA PELA LEI Nº 4172, DE 21 DE SETEMBRO DE 1972, AOS ARTIGO
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Nos artigos 82 e 83 da lei nº 3706, de 13 de novembro de 1968, com a nova redação que lhes foi dada pela Lei nº 4172, de 21 de setembro de 1972 onde se lê “até o quarto de vigência desta lei” fica alterada a redação para “até o quinto ano de vigência desta lei”.
+Artigo 1º- Nos artigos 82 e 83 da lei nº 3706, de 13 de novembro de 1968, com a nova redação que lhes foi dada pela Lei nº 4172, de 21 de setembro de 1972 onde se lê “até o quarto de vigência desta lei” fica alterada a redação para “até o quinto ano de vigência desta lei”.
 
-Artigo 2º­ A lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário .
+Artigo 2º- A lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário .
 
 Paço Municipal de Campinas, aos 18 de dezembro de 1972
 

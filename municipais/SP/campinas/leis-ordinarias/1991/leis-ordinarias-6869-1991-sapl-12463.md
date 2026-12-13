@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12463"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12463/12463_texto_integral.pdf"
 sha256_fonte: "26c357aa9b50d8c68298ee1cea16e6d20570dc9dbb5b7e1a95f4f559c0596726"
-sha256_texto: "6a83aba85ff515964123a7a6c499d4f85a821f004264a219eb7ed545c65de27d"
+sha256_texto: "7133842218d2a2a1284da1256a7a0381e8fe1dd083325490f10b99c5335ea05c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DINOMINA “RUA ANA CUSTÓDIO DA SILVA – DONANA –” UMA VIA PÚBLICA DO MUN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominado Rua Ana Custódio da Silva – Donana –, a Rua 03 do Jardim Nova Mercedes, com início na Rua 01 e término na Rua 05 do mesmo loteamento.
+**Artigo 1º** - Fica denominado Rua Ana Custódio da Silva – Donana –, a Rua 03 do Jardim Nova Mercedes, com início na Rua 01 e término na Rua 05 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Dezembro de 1.991.
 

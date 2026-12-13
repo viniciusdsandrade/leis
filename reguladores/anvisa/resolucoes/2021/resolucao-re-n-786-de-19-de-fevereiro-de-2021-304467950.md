@@ -37,7 +37,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.000770/2006-05 / 0448944</p>
   <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0563169216</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MB SOLUCOES EM PRODUTOS PARA SAUDE LTDA ­ EPP / 25.243.830/0001-70</p>
+  <p class="dou-paragraph" >MB SOLUCOES EM PRODUTOS PARA SAUDE LTDA - EPP / 25.243.830/0001-70</p>
   <p class="dou-paragraph" >25351.544521/2016-06 / 8145037</p>
   <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 0527719218</p>
   <p class="dou-paragraph" >--------------------------------------</p>

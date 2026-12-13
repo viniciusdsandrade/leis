@@ -93,7 +93,7 @@ IV - serviços: prestação de serviços não classificados nos incisos I a III,
 
 **§ 2º** Para fins de classificação na categoria mencionada no inciso IV do *caput*, não devem ser considerados os serviços que sejam inerentes às atividades previstas nos incisos I a III do *caput*.
 
-**Art. 5º** As instituições devem comunicar ao Banco Centr​al do Brasil, na forma por ele definida, as atividades operacionais que pretende exercer.
+**Art. 5º** As instituições devem comunicar ao Banco Central do Brasil, na forma por ele definida, as atividades operacionais que pretende exercer.
 
 **§ 1º** A prática de nova categoria de atividade pelas instituições mencionadas no art. 1º está condicionada:
 

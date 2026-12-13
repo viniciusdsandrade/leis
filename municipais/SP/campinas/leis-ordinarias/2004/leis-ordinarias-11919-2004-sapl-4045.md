@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/4045"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4045/4045_texto_integral.pdf"
 sha256_fonte: "6238fa74a51a6d2e3e6e6b94ee7e67f8425db6ffe88e5e3ed4aedfa510869c6d"
-sha256_texto: "958969c16d74852810153a1d6cdd51039a446fb9e2fbe102c2f2277a528c9026"
+sha256_texto: "7167808c85701b35c28a15796d5f4655aada25fc397c16801f546bace32aba0f"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.919 DE 29 DE MARÇO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MU
 
 A Câmara Municipal aprovou e eu Prefeita do Município Campinas sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a UNIASEC – União de Amor Ajuda e Salvação em Cristo.
+**Art. 1º** - Fica declarado Órgão de Utilidade Pública Municipal a UNIASEC – União de Amor Ajuda e Salvação em Cristo.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/921 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/921 Autoria: Vereador Romeu Santini

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7612"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7612/7612_texto_integral.pdf"
 sha256_fonte: "245873b349a7bddee48909e4c5e382839ecaac63db4c20b804280a39023072ec"
-sha256_texto: "c4e7ad7297d7bf3fc3817db76fe1d3b166953ff3f95e82556f1691ce16c90099"
+sha256_texto: "e578343968c5d574143b5d41a68e2923946bf1f6978dcc4177244c1946cce26f"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.186 DE 27 DE DEZEMBRO DE 2004 DENOMINA PRAÇA SALVADOR LEITE DE CAMP
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Salvador Leite de Campos a Praça 5 do arruamento e loteamento Parque das Universidades, contornada pelas Ruas Agostinho Zechin, Emílio Venturini e Luiza de Mello Bueno.
+**Art. 1º** - Fica denominada Praça Salvador Leite de Campos a Praça 5 do arruamento e loteamento Parque das Universidades, contornada pelas Ruas Agostinho Zechin, Emílio Venturini e Luiza de Mello Bueno.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

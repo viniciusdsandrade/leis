@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-LEI Nº 2.103, DE 14 DE​ JANEIRO DE 2025.
+LEI Nº 2.103, DE 14 DE JANEIRO DE 2025.
 
 Institui a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Profissionais da Segurança Pública e dá outras providências.
 

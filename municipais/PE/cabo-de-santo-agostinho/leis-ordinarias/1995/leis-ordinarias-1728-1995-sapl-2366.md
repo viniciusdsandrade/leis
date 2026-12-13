@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2366"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2264/text"
 sha256_fonte: "e57d24c3a76794558bedd8434d9ce7eab05aa5b0149bed6e3442e1865223691f"
-sha256_texto: "c9b1ed2ce5ec17e843f53b83dda4ef1cb444d4a632fbdbfe8bec777e04ffa29a"
+sha256_texto: "2dd7576639d51d202f5915c55ec50718a6f943a8f7f9ce0d0881244edbb9b52a"
 capturado_em_fonte: "2026-10-27T21:56:15.870243-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.728, de 21 de dezembro de 1995
 
-EXTINGUE A UNIDADE FINANCEIRA DO CABO - UFC; ADOTA A UNIDADE FISCAL DE REFERENCIA - UFIR COM UNI­DADE DE CONTA TRIBUTÁRIA E DÁ OUTRAS PROVIDENCIAS.
+EXTINGUE A UNIDADE FINANCEIRA DO CABO - UFC; ADOTA A UNIDADE FISCAL DE REFERENCIA - UFIR COM UNIDADE DE CONTA TRIBUTÁRIA E DÁ OUTRAS PROVIDENCIAS.
 
 
 O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, SR. JACÓ GOMES DA SILVA, FAÇO SABER QUE O PODER LEGISLATIVO APROVOU E EU SANCIONO A SEGUINTE LEI.
@@ -34,12 +34,12 @@ Fica extinta, a partir de 29 de dezembro de 1995, a Unidade Financeira do Cabo d
 
 Parágrafo único
 
-Os valores expressos em Unidade Financei­ra do Cabo de Santo Agostinho, serão na data em que trata o Caput deste artigo convertido em real.
+Os valores expressos em Unidade Financeira do Cabo de Santo Agostinho, serão na data em que trata o Caput deste artigo convertido em real.
 
 
 Art. 2º.
 
-Adota-se, a partir da data referida no artigo anterior, como unidade de conta de valores relativos à incidência tributária, inclusive os créditos, a Unidade Fis­cal de Referencia - UFIR.
+Adota-se, a partir da data referida no artigo anterior, como unidade de conta de valores relativos à incidência tributária, inclusive os créditos, a Unidade Fiscal de Referencia - UFIR.
 
 
 § 1º

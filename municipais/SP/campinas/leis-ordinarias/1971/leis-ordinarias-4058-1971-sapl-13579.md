@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26742 , PLO 14
 fonte: "https://sapl.campinas.sp.leg.br/norma/13579"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13579/13579_texto_integral.pdf"
 sha256_fonte: "3dafaa8412f11192bfb8bd97ecfb84d9a1200017b9d374ca430103d47d652caa"
-sha256_texto: "d163de66390d6c1f4d065b83345ad1e2f2e3c2d68473c7ed9b3f86779d969429"
+sha256_texto: "7d8267c01cdb1549ff9b1469a40db44cab0e45ba29c3f84692daffb700d4b74a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ DÁ NOVA REDAÇÃO AO ARTIGO 4º, DA LEI MUNICIPAL Nº 3993, DE 22 DE JUNHO DE 1
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ O artigo 4º da lei nº 3993, de 22 de junho de 1971, passa ater a seguinte redação:
+**Artigo 1º** - O artigo 4º da lei nº 3993, de 22 de junho de 1971, passa ater a seguinte redação:
 
-“Artigo 4º ­ A Sociedade Amiga dos Pobres – Albergue Noturno – fornecerá em material necessário à reforma do prédio, a quantia mínima de 20% (vinte por cento) sobre o custo total da obra”.
+“Artigo 4º - A Sociedade Amiga dos Pobres – Albergue Noturno – fornecerá em material necessário à reforma do prédio, a quantia mínima de 20% (vinte por cento) sobre o custo total da obra”.
 
-Parágrafo Único ­ A execução e a mão de obra correspondente a reforma de que trata este artigo ficará a cargo da Prefeitura”.
+Parágrafo Único - A execução e a mão de obra correspondente a reforma de que trata este artigo ficará a cargo da Prefeitura”.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 2 de dezembro de 1.971
 

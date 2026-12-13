@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7763"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7763/7763_texto_integral.pdf"
 sha256_fonte: "c88ced42e10287cef5391d54f29cdec80e8c6eb8c9cbe2decfcf5fae0481ee8e"
-sha256_texto: "58d40f0fe194875f9e34d0539a4b0f8e1a0a7fe0fa7c4535a3d35d22ccdf0f62"
+sha256_texto: "63db4e1f286cbf884ebbad5a1057f36ea3b402d9884e6c5eb9f14b03afea05a5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ALTERA O ARTIGO 1º DA LEI Nº 7291, DE 23 DE NOVEMBRO DE 1992.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 1º da Lei nº 7291, de 23 de novembro de 1992, que denomina Rua Alcides Turato uma via Pública do Município de Campinas, passa a ter a seguinte redação: “Artigo 1º ­ Fica denominada Rua Expedicionário Alcides Turato a rua 24 do Jardim São Domingos, com início na Rua Juvenal de Oliveira e término na divisa do mesmo loteamento”.
+**Artigo 1º** - O artigo 1º da Lei nº 7291, de 23 de novembro de 1992, que denomina Rua Alcides Turato uma via Pública do Município de Campinas, passa a ter a seguinte redação: “Artigo 1º - Fica denominada Rua Expedicionário Alcides Turato a rua 24 do Jardim São Domingos, com início na Rua Juvenal de Oliveira e término na divisa do mesmo loteamento”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de outubro de 1993
 

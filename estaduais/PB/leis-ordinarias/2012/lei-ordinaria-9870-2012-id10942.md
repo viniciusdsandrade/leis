@@ -51,4 +51,4 @@ I - no órgão a programas diferentes; IT - no programa a órgãos diferentes; 1
 
 PALÁCIO DO GOVERNO DO ESTADO DA I' ARAÍBA, em João Pessoa,14 de agos to , de 2012; 1240 da Proclamação da Re~úbliea. "\
 
-,) ~ r) \ ( ~',/7 , O ~ ~~'---./­ lUCARDO VIEIRA COUTINHO Governador
+,) ~ r) \ ( ~',/7 , O ~ ~~'---./- lUCARDO VIEIRA COUTINHO Governador

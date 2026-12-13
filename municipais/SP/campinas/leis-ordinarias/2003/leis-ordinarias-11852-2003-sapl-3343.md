@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/3343"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3343/3343_texto_integral.pdf"
 sha256_fonte: "2337fb92aec5d168b64c7e8925cd35ee7b183af07f39250cac8fecfa76adec86"
-sha256_texto: "f6c95353eb8e8522d253fd4a1d0b9727885aca9f11796b7608ceaf2f15b34759"
+sha256_texto: "d390e4231e3c435ef49f8d09abcab78eb08c219676536d2973d1353d3debf384"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.852 DE 31 DE DEZEMBRO DE 2003 DENOMINA RUA EMERSON DA SILVA BERTON U
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Emerson da Silva Berton, a Rua 03 do Arruamento e Loteamento Jardim do Lago Continuação, com início na Rua Profª. Ruth Oliveira Silveira Bello e término na divisa do mesmo loteamento.
+**Art. 1º** - Fica denominada Rua Emerson da Silva Berton, a Rua 03 do Arruamento e Loteamento Jardim do Lago Continuação, com início na Rua Profª. Ruth Oliveira Silveira Bello e término na divisa do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 64233/01 Autoria: Vereador Cid Ferreira
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 64233/01 Autoria: Vereador Cid Ferreira

@@ -23,10 +23,10 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-Art. 1­º ­ Fica concedido o Titulo de Cidadão do Amazonas a Jessé Leandro da Silva.
+Art. 1-º - Fica concedido o Titulo de Cidadão do Amazonas a Jessé Leandro da Silva.
 
-**Art. 2.º** ­ A entrega do referido Título será efetuada em Sessão Solene a ser previamente convocada pelo Presidente da Assembléia Legislativa.
+**Art. 2.º** - A entrega do referido Título será efetuada em Sessão Solene a ser previamente convocada pelo Presidente da Assembléia Legislativa.
 
-**Art. 3.º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 3.º** - Esta lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

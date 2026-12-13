@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 216/60, PROCESSO 13
 fonte: "https://sapl.campinas.sp.leg.br/norma/13808"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13808/13808_texto_integral.pdf"
 sha256_fonte: "b1db79c0e10c5ccb10b20f0e29782e304fdd7cce3b5e0c8181c5f65b5801ed98"
-sha256_texto: "abf41c13f6939996b6b0075a61a427c511525d154414eb561e0eb85c7f9e273b"
+sha256_texto: "17f248baffd7d6c8534bc61949cc5d716bd48b9e1bc591327aa3b9e1edf4c619"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,13 +21,13 @@ LEI Nº 2718, DE 21 DE AGOSTO DE 1962 REVOGA EM SEU INTEIRO TEOR A LEI Nº 1983,
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo á seguinte Lei:
 
-**Artigo 1º** ­ Fica revogada em seu inteiro teor, a Lei nº 1983 de 29 de dezembro de 1958.
+**Artigo 1º** - Fica revogada em seu inteiro teor, a Lei nº 1983 de 29 de dezembro de 1958.
 
-**Artigo 2º** ­ Ao termino do prazo concedido pelo artigo 2º da Lei nº 1.690, de 20 de dezembro de1953, o Sr. Prefeito aplicará o disposto no artigo 3º da mesma Lei.
+**Artigo 2º** - Ao termino do prazo concedido pelo artigo 2º da Lei nº 1.690, de 20 de dezembro de1953, o Sr. Prefeito aplicará o disposto no artigo 3º da mesma Lei.
 
-**Artigo 3º** ­ Findo o prazo estipulado no artigo 2º da lei nº 1690, de 20 de dezembro de 1956, em quanto o JOQUEI CLUBE de Campinas utilizado o terreno de propriedade da Prefeitura Municipal, localizado no BONFIM, pagará mensalmente a importância de 3% (três pôr cento) sobre o movimento geral das apostas, em cada mês e pelo prazo máximo de 12 (doze) meses. § Único – Caso ultrapasse de 12 (doze) meses a importância referida no presente artigo será aumentada de 1% (um pôr cento) em cada ano subsequente.
+**Artigo 3º** - Findo o prazo estipulado no artigo 2º da lei nº 1690, de 20 de dezembro de 1956, em quanto o JOQUEI CLUBE de Campinas utilizado o terreno de propriedade da Prefeitura Municipal, localizado no BONFIM, pagará mensalmente a importância de 3% (três pôr cento) sobre o movimento geral das apostas, em cada mês e pelo prazo máximo de 12 (doze) meses. § Único – Caso ultrapasse de 12 (doze) meses a importância referida no presente artigo será aumentada de 1% (um pôr cento) em cada ano subsequente.
 
-**Artigo 4º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 21 de agosto de1962. MIGUEL VICENTE CURY Prefeito Municipal
 

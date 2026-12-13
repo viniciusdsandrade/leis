@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 24 de outubro de 2024.
 
-DECRETO LEGISLATIVO Nº 921 DE 22 DE OUTUBRO DE 2024 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Desembargador do Tribunal Regional Federal da 1º Região, Hercules Fajoses​.
+DECRETO LEGISLATIVO Nº 921 DE 22 DE OUTUBRO DE 2024 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Desembargador do Tribunal Regional Federal da 1º Região, Hercules Fajoses.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
 

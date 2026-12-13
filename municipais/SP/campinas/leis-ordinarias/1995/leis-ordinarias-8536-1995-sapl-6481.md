@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6481"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6481/6481_texto_integral.pdf"
 sha256_fonte: "475f7f34dd2d2828487098b4ec2fe26ee2942d57459b7aff5a8e7edcccb3d1d0"
-sha256_texto: "bdbc5cff56688cdf0727f79b5dbd3a7fdb6a3578e8e7532c9dae1cd4863da203"
+sha256_texto: "5f55a7ea353dce55598ccc9401a797cadaec88746a0ae5601840f91a3d6761a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA OSWALDO PEGHINELLI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Oswaldo Peghinelli a Rua 9 do loteamento Parque São Martinho, com início na Rua 2 e término na Rua 3.
+**Artigo 1º** - Fica denominada Rua Oswaldo Peghinelli a Rua 9 do loteamento Parque São Martinho, com início na Rua 2 e término na Rua 3.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

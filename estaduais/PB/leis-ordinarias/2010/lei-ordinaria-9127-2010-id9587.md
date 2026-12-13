@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.127, de 27 de maio de 2010
 
--·:t~rtifico. para os devidos fins, q,.;ó: i~.sl{­
+-·:t~rtifico. para os devidos fins, q,.;ó: i~.sl{-
 
 I\_EI foi publicada no DOE, nesta Data
 

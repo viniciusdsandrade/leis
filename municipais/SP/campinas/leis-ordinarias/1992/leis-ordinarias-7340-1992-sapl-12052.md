@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12052"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12052/12052_texto_integral.pdf"
 sha256_fonte: "8ba77e837a7ee95ef5b62be6bb5e73305a70cd2bb4a55a0c02d43b136d2c190d"
-sha256_texto: "e1105807ae460905a80eeaf0cc2ce327237ef7056ed4f0e0e78db6dfcd436538"
+sha256_texto: "b9aa13075fd149799377a7ecf24a516ac13d88da50a93989a64567027c575e56"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA RUTE APARECIDA ROBIN CONCEIÇÃO UMA VIA PÚBLICA DO MUNICÍPIO DE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Rute Aparecida Robin Conceição, a Rua 20 do Jardim Santa Rosa, com início na Rua Dr. José Emmanuel Teixeira de Camargo e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Rute Aparecida Robin Conceição, a Rua 20 do Jardim Santa Rosa, com início na Rua Dr. José Emmanuel Teixeira de Camargo e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

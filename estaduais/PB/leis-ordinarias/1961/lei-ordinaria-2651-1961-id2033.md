@@ -27,7 +27,7 @@ de Lasoa de Roça, ooa sede na vila do me..o no.e, elevada à o~ tegoria de oida
 
 **Art. 21** - BDquanto não se verifioar.. as eleiçõesp'! ra Prefeito, Vioe-Prefeito e Vereadores do .unicipio, o Poder do Executivo .erá exeroido por um Prefeito Doaeado pelo Gover- nador 40 E.tado, o qual, 81 .. das atribuições definida. .. Lei, poderá elaborar o Orçamento e expedir deoretoe-1eis "ad-- -referendum" da futura Oâmara Munioipal.
 
-**Art. 3** 1 - A. e1eiçõe. para Prefeito, '9'1oe-Prefei to e Vereadore. do munioipio re81isar-.e-ão .. data ae.iguada pelo Tribunal Regional Eleitoral, de acôrdo com a 1ec1s1ação T1~CD­ te.
+**Art. 3** 1 - A. e1eiçõe. para Prefeito, '9'1oe-Prefei to e Vereadore. do munioipio re81isar-.e-ão .. data ae.iguada pelo Tribunal Regional Eleitoral, de acôrdo com a 1ec1s1ação T1~CD- te.
 
 **Art. 41** - 110a extinto o Sub-coatss.r1"o le Poli \_ cia do antigo distrito e criado o Oomissariado '- Po1ioia do muni oi pio de são Sebastião de Lagoa de Roça, OaB os respecti \_
 

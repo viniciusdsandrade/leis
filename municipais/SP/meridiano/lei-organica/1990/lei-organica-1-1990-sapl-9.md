@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Texto com emendas publi
 fonte: "https://sapl.meridiano.sp.leg.br/norma/9"
 fonte_texto: "https://sapl.meridiano.sp.leg.br/media/sapl/public/normajuridica/1990/9/leiorganica.pdf"
 sha256_fonte: "5e7cc1d331f65ff8d2e128f02fde32a67c1f9034cb26d92b922744563c411e83"
-sha256_texto: "3efda14da9c9738367f1451aea0964cc82e9b82167d67442c0b2357759222989"
+sha256_texto: "879123342bc61b5b33c9bf441c466796eab1ebd6eb911c94193c71144390146a"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,13 +33,13 @@ Càmara Municipal de Meridiano F.S"; ~ u • SÃO
 
 • P R E L O •
 
-"~6s ,legitimas roprosontantos do Povo · ridi\_ nense, com participação popular , n t EnÓri ta Câmaro Municipa l , com o intuÍto de igualda- de o justiça social, inspirados na fratorn1d - e, sea preconceitos racia1o o do roliq1Õo o invocando a proteção de Deu~, aprova~os c ~ro­ ulga-os a Lei Orgân1ca do unicÍpio do 'eri -- tHano". T!TULO I Da Organ ização ~unicipal CAP !TULO Do fiun ic{pio SEÇ~O I D i~posiçÕos Gerais rl . 12 - O MunicÍp1o do Meridiano, po~ soa JurÍdica de direito p~bl\_co in~erno , no p l eno uso de sua autonomi a polÍtica , - ad inl strativa e financeira , reger - se - á por esta Lei Orgânica, vo - t~da e aprov Ja po r sua c ;ma r a Municipal .
+"~6s ,legitimas roprosontantos do Povo · ridi\_ nense, com participação popular , n t EnÓri ta Câmaro Municipa l , com o intuÍto de igualda- de o justiça social, inspirados na fratorn1d - e, sea preconceitos racia1o o do roliq1Õo o invocando a proteção de Deu~, aprova~os c ~ro- ulga-os a Lei Orgân1ca do unicÍpio do 'eri -- tHano". T!TULO I Da Organ ização ~unicipal CAP !TULO Do fiun ic{pio SEÇ~O I D i~posiçÕos Gerais rl . 12 - O MunicÍp1o do Meridiano, po~ soa JurÍdica de direito p~bl\_co in~erno , no p l eno uso de sua autonomi a polÍtica , - ad inl strativa e financeira , reger - se - á por esta Lei Orgânica, vo - t~da e aprov Ja po r sua c ;ma r a Municipal .
 
-Ar t . 2~ - São Poderes do MunicÍpio, indepen dentes harmÔnicos er •r~ si, o Legisla ti vo e o Executi~o . rar~~rafo dnico - São SÍmbolos do Munic{pio , a Band~i ­ ra , o ~ino e o O ras~o de Ar mes , re presentativos de s~a cultura e hi· tÓrin. • rt . JD - Constitue m bens do MunicÍpio tod~s a ~ coi~~~ ~ó,nis c i~Ó ri~ , ~i roltcs e a ções q~e a qualquer título lho por- - t.cn-;um .
+Ar t . 2~ - São Poderes do MunicÍpio, indepen dentes harmÔnicos er •r~ si, o Legisla ti vo e o Executi~o . rar~~rafo dnico - São SÍmbolos do Munic{pio , a Band~i - ra , o ~ino e o O ras~o de Ar mes , re presentativos de s~a cultura e hi· tÓrin. • rt . JD - Constitue m bens do MunicÍpio tod~s a ~ coi~~~ ~ó,nis c i~Ó ri~ , ~i roltcs e a ções q~e a qualquer título lho por- - t.cn-;um .
 
 l r t . 4 - A sede do Mun i cÍpio dá - lre o nome o tem categoria d3 cidnde . SE ÇÍÍO I I Da r ivisÕo Administrat iva do MunicÍpio
 
-f rl. 50 - O Munic Í pio poderá dividir - se , p ~ r~ r ins ad - mini·lr'ltivo· , om Di" lritos a aerom criados , organiz~ do ~, ru;nimi - do~ ou fundi doc por loJ apÓs consulta plebisci t ~r1a ~ populaç~o di r~~amonto intorcusuda , ob~ervada a legislação ccl~dual c c ~tcndi­ mcnLc ao~ r cr~l~i~o~ estabelfcidos no art. 6Q dest a Lei O r g 5ni c~ .
+f rl. 50 - O Munic Í pio poderá dividir - se , p ~ r~ r ins ad - mini·lr'ltivo· , om Di" lritos a aerom criados , organiz~ do ~, ru;nimi - do~ ou fundi doc por loJ apÓs consulta plebisci t ~r1a ~ populaç~o di r~~amonto intorcusuda , ob~ervada a legislação ccl~dual c c ~tcndi- mcnLc ao~ r cr~l~i~o~ estabelfcidos no art. 6Q dest a Lei O r g 5ni c~ .
 
 Câmara Munici pal de Mer idiano
 
@@ -107,7 +107,7 @@ I I I - Plabor~ r o ~ ! a n o Oir etor dn DesrnvolvimPnto In te11rado ;
 
 I \I - r r i a r , o r q ~ n i z a r e R u f1 r i rn i r Di 'l t r i to~ , o 11 ,,, r v a da a } Pgislaç~n n~tad u al ;
 
-V - milnler , corn a coopPração L;rnica o fln~nc-•'ir:­ da União P do LFtarlo , p rog r amas de Rducação pr~ - o~colar r ~P Pn- si no funddnonl<tl ;
+V - milnler , corn a coopPração L;rnica o fln~nc-•'ir:- da União P do LFtarlo , p rog r amas de Rducação pr~ - o~colar r ~P Pn- si no funddnonl<tl ;
 
 Câmara Municipal de Meridiano
 
@@ -163,9 +163,9 @@ x,ox - dispor sob r e os serviços funerários e de cem1té rios;
 
 XXX - regulame n ta r, licencia r, pe r miLir , autorizar e fisc•lllziir n <~fixnç ão de carta?es e anÚ n c:io~1 , hem como a utili - /J<~ãn d,:;> quaisf'luor out r os meios de rublicidarle o prop ag<Jnll.J , nos Jor:di'> sujPilos ao poder de polÍc ia municipéll ;
 
-XXX I - prestar assis t ~ncia nas arnergancias m~nico - hos ­ rilnlares de pronlo - ~ocor ro , por se.u s prÓprios serv1ços nu mp- diante lonvenio com instituição esnociali zada ;
+XXX I - prestar assis t ~ncia nas arnergancias m~nico - hos - rilnlares de pronlo - ~ocor ro , por se.u s prÓprios serv1ços nu mp- diante lonvenio com instituição esnociali zada ;
 
-XXKII - organiza r e mante r os SPrviços de fi sca liza ç~o ­
+XXKII - organiza r e mante r os SPrviços de fi sca liza ç~o -
 
 nAt:PS'>~rins an Pxercfcio do seu poder de polfcia admini3lralivQ;
 
@@ -279,7 +279,7 @@ Xll - estabelece r l imi taç Ões ao t r áfego de pessoGs ou bnns por mRio de 
 
 XIII - ins tituir im postos sobre :
 
-a) - patr i mÔ nio , r e nda o u se rvi ços da União , do ~s ­ tado e de outros Mu nicÍpio s ;
+a) - patr i mÔ nio , r e nda o u se rvi ços da União , do ~s - tado e de outros Mu nicÍpio s ;
 
 b) - temp l os de qualque r culto ;
 
@@ -347,15 +347,15 @@ a requ~rlmento - !11 - pFlo P rP siden te da Lâmara o da ma.oria do~ mr hros da
 
 IV - pe la Com issão Rep r esentativa ca cã~~ra , con -- for-e prPvislo n~ art . 36- V, des ta Lei Orgnnica .
 
-§ 4~ - ~a ses:;io legislativa e xlr,ordin'r!a , a ~a ~ ­ r a •uni-:::.'<>1 :c-:Fnle cleiiberará sob re a m1téria para a q al foJl convoca·a .
+§ 4~ - ~a ses:;io legislativa e xlr,ordin'r!a , a ~a ~ - r a •uni-:::.'<>1 :c-:Fnle cleiiberará sob re a m1téria para a q al foJl convoca·a .
 
-~rt . 17 - HS delibe r açÕes d~ Câ~ ra ~era~ t ~o s -- po r maioria tos , orRsentes a maioria de s.us me hr·,~ , - Ivo dispo~iyão e c ntr~rio const~nte n~ Con~LituiçÜo feuc r~l ~ n~~ ­ ta Lei u rcâni ca .
+~rt . 17 - HS delibe r açÕes d~ Câ~ ra ~era~ t ~o s -- po r maioria tos , orRsentes a maioria de s.us me hr·,~ , - Ivo dispo~iyão e c ntr~rio const~nte n~ Con~LituiçÜo feuc r~l ~ n~~ - ta Lei u rcâni ca .
 
 ~rt . 18 - A sessao legi~Jativa ordinária nao ser~ i~ te rr ompioa sem a delibera ão s ob r e o projeto de lei orçamor.t~r~~ -
 
 Art . l Q - A~ sessÕes da Câmara deverão ser reatl! -- das em rpc:nto a~ t inado ao seu funcion3 m~nto , obs~rvaéo o d:s - - posto no art . :.>5 - XIl del'ta Le i Orgânica .
 
-**§ 10** - Comprov1da a impossibilidade oe ~ccs:;o ao cinto da C~m ra , ou outra Cdusa que 1mpeça a su~ utiii~aÇ~ú, p~ ­ dC'rÕl s~r rfltllJ::.!Ia~ em Lro local·dfl~IIJnilOO põ>lo uL: de 1ro1 to d~ Comorc1 nn nulo dr vPrif1caç~o da ocorr~ncia .
+**§ 10** - Comprov1da a impossibilidade oe ~ccs:;o ao cinto da C~m ra , ou outra Cdusa que 1mpeça a su~ utiii~aÇ~ú, p~ - dC'rÕl s~r rfltllJ::.!Ia~ em Lro local·dfl~IIJnilOO põ>lo uL: de 1ro1 to d~ Comorc1 nn nulo dr vPrif1caç~o da ocorr~ncia .
 
 9 2u - ~~ sps~oes ~olpnes poder~o s~r r~al1z f ra d, recint 1 d1 c;l11,r3 .
 
@@ -399,13 +399,13 @@ I il 11 ~~~I ti I I I I' f I i' I dI lo I I '111 I I r 1 ., 1 I jllf lltl I t '1
 
 Câmara Municipa! de Meri dia no i. ~7~ 'i~ . . .it h~ \ .
 
-~ ~f~~-~~·--~1~3- ArL . 74 - A Mesa d~ Câma r a se compÕe do Presidente, - do Vice - Presidente , do P rimeiro Sec r et~ r io e Segundo Secret~rio, ­ o s quais se substiLui r io n ossa o rd e m. § lP - Na co nst i t u ição da Mesa é assegurada , tanto - q ua nt o poss 1 vel , n r ep r ese ntaç ã o pro por cio n al dos partidos ou dos bl ocos p<JrlamBnLarrs q ue p a r t icip am da Cnsa .
+~ ~f~~-~~·--~1~3- ArL . 74 - A Mesa d~ Câma r a se compÕe do Presidente, - do Vice - Presidente , do P rimeiro Sec r et~ r io e Segundo Secret~rio, - o s quais se substiLui r io n ossa o rd e m. § lP - Na co nst i t u ição da Mesa é assegurada , tanto - q ua nt o poss 1 vel , n r ep r ese ntaç ã o pro por cio n al dos partidos ou dos bl ocos p<JrlamBnLarrs q ue p a r t icip am da Cnsa .
 
 **§ 20** - Na aus~ncia dos me mbro s da Mesa o Vereador - - - ma is votaria asuumirá a P r es idê nc ia .
 
-**§ 3°** - l ua l que r compon e n te da ~lesa poderá se r desti -- tu l do da mesma , pe l o vo to de dois t erç o s ( 2/3) dos memb ro s da C~ ­ mara , quando fnll.oso , omi s so ou ineficiente no desempe n ho de suas atribuiç~es renimenLais , elege ndo - se out r o Vereado r para a compl~ mentação do mandato . Ar t. 25 - A Câma r a t e rá com i ss ~es permanentes e espr - ci ai s . § l Q - As comis s ões pe r man e n t e s em r azao da m~L~ri él - de sua compe tência , cahe : - emitir pa r e c e r sobre prop os i tu ra s ; l i - rea l iza r aud i ência s pÚblic as com nntidades da sociedade civi l ;
+**§ 3°** - l ua l que r compon e n te da ~lesa poderá se r desti -- tu l do da mesma , pe l o vo to de dois t erç o s ( 2/3) dos memb ro s da C~ - mara , quando fnll.oso , omi s so ou ineficiente no desempe n ho de suas atribuiç~es renimenLais , elege ndo - se out r o Vereado r para a compl~ mentação do mandato . Ar t. 25 - A Câma r a t e rá com i ss ~es permanentes e espr - ci ai s . § l Q - As comis s ões pe r man e n t e s em r azao da m~L~ri él - de sua compe tência , cahe : - emitir pa r e c e r sobre prop os i tu ra s ; l i - rea l iza r aud i ência s pÚblic as com nntidades da sociedade civi l ;
 
-III - c on voca r os Sec r etários muni cipa i s ou ~ir~to -­ res equiva l rnLos , pa r a pre s t a r informaçÕes so br o assuntos ineren - tes a s uas atribuiç Ões ; I V - r e c e be r petiçÕes , r ec l amaçÕes , r ep r osontaçÕes - ou que i xas de qua l ~ ue r pos s oa con tra atos ou omiss Ões das autori - dades ou e n Lidades pÚbl i cas ;
+III - c on voca r os Sec r etários muni cipa i s ou ~ir~to - res equiva l rnLos , pa r a pre s t a r informaçÕes so br o assuntos ineren - tes a s uas atribuiç Ões ; I V - r e c e be r petiçÕes , r ec l amaçÕes , r ep r osontaçÕes - ou que i xas de qua l ~ ue r pos s oa con tra atos ou omiss Ões das autori - dades ou e n Lidades pÚbl i cas ;
 
 V - s olic i ta r depo i me n to de qu a l q ue r a u t or idade ou cid a dão ;
 
@@ -449,7 +449,7 @@ fls . -1 ) -
 
 Art . 79 - Por daliber~ç~o da maioria doseus membros , a C~ma ra poder~ convocar Secrat~ rio Municipal ou Uiretor o~uivalente p3ra , pessoalmente , prnstar inf'ormaç~os acerca de assuntos previa - mente estabelPcidos .
 
-Par ~qrafo dn ico - A falta de comparecimPnto do ~ecret~ rio Mu nicipal ou Direto r equiva lente , sem j u st i ficaLiva r azo ~v e l, ­ se rá considerado desacato à c;mara , e , se o Sec ret ~rio ou Diretor - for Vereador lic e nciado , o n~o comparecimento nas condiçÕes mnn~i~ nadas caracteriza rá proce dime n to incompa t l vel com a dignidade da - Câma ra, para instauração do r es pectivo p r ocesso , na forma da lei - federal , e conseque nle cassaçã o do mandato . Art . 30 - O ~ec r et ário Municipal ou Dir eto r e~uivalon ­ te a ~Pu perlido , pode rá compa r ece r perante o P l en~ r io ou qual~uer ­ comis~ão da Câma ra para expor assunto e di scut ir projeto de lni ou qu.illue r oulro ato no r mativo r elacionado com o se u se r v1çu auminis t r ativo .
+Par ~qrafo dn ico - A falta de comparecimPnto do ~ecret~ rio Mu nicipal ou Direto r equiva lente , sem j u st i ficaLiva r azo ~v e l, - se rá considerado desacato à c;mara , e , se o Sec ret ~rio ou Diretor - for Vereador lic e nciado , o n~o comparecimento nas condiçÕes mnn~i~ nadas caracteriza rá proce dime n to incompa t l vel com a dignidade da - Câma ra, para instauração do r es pectivo p r ocesso , na forma da lei - federal , e conseque nle cassaçã o do mandato . Art . 30 - O ~ec r et ário Municipal ou Dir eto r e~uivalon - te a ~Pu perlido , pode rá compa r ece r perante o P l en~ r io ou qual~uer - comis~ão da Câma ra para expor assunto e di scut ir projeto de lni ou qu.illue r oulro ato no r mativo r elacionado com o se u se r v1çu auminis t r ativo .
 
 Art . 31 - A Mesa da C~mara poder~ encaminha r pedidos - escritos de informaç Ões aos SP c r et~rios Mun icipais ou Diretores equivalentes , j mpo rtando c ri mes de re sponsabilidade a recusa ou n~o atend1mento no p r azo de qu inze dias , bem como a pre staçã o de informação falsa .
 
@@ -513,7 +513,7 @@ XI - c ri a r, tra ns fo rma r e e x ti nguir c a r gos , em -- pregos e fu nç 
 
 XIII - apro va r o Pl a no Direto r de De s e nvo l vimen to - In teg r ad o ;
 
-XlV - autor iz a r convenios c om e nt idades p ~ b li cas ­ ou pa r l i c ul are~ f! cons Órcio; com o u t ros Municfpios ;
+XlV - autor iz a r convenios c om e nt idades p ~ b li cas - ou pa r l i c ul are~ f! cons Órcio; com o u t ros Municfpios ;
 
 XV - deli mita r o per í me t ro u rb a no ; , XV I - au tori za r a a lt eraçã o d<l de no minaç ã o do pr~ pri o s , vias e l ogrddour os p 1~ bl i c o s ;
 
@@ -529,7 +529,7 @@ I V - propor a cri ação Otl a ex Linção do<~ c roo.- - dos s<>rviço• n•
 
 V - ~oncedP.r licença ao Prefeito , ao Vice - Pre -- feito e aoc Vereadore5 ;
 
-VI - autoriza r o Prefeito a ausentar - se do ~uni ­ cfpio por mai~ de quinze di as , por necessidade do serviço ;
+VI - autoriza r o Prefeito a ausentar - se do ~uni - cfpio por mai~ de quinze di as , por necessidade do serviço ;
 
 VII - tomar e julga r as contas do P r efeito , deli - berando sobre o parece r do Tribunal de Contas do lrlado no prazo- máximo de sessenta ( 60 ) dias de seu recebimento , ooservadoz 05
 
@@ -559,7 +559,7 @@ XIII - convoca r o Prefeito e o Secretário ao Muni - cÍpio ou Uiretor n~uivalP
 
 XV - crlar comi::.'ld'' f•'Jr!anr:w•-"r ce .:n• .... ' • ••• fllfl r.1111 d<Jt,IJI lllll'lrl I O f!Tól/0 GrJrlo , 1111 1-trlll• rr JUPf~ • (l
 
-lPr'jO rln '"lll'l mnmbro" ; XV I - concnrJcr Lf tulo d" cioall:Ío tJooo·,ír~o o conrnr j r hom•!n·IIJ'lm a pfl~!loas que reconhacidamenlF.! te:-~n r:o p< t:l - do r P l ~va n le'l ~Prvi~ o s ~ o Mu n ic Ípi o o u nole se destacacc pe!J ~ ­ tuaç i o axemp l a r na v i da p~ bl ica e pa r tícul a <, mPdian:e propo ~a ­ pPlo volo de doi s t e r ç os ( 2/3 ) dos memb <os da C ~ma<a ; XV I I - solicita r a inler vençi o do L~tadc no~ nt - , . ClJllU i
+lPr'jO rln '"lll'l mnmbro" ; XV I - concnrJcr Lf tulo d" cioall:Ío tJooo·,ír~o o conrnr j r hom•!n·IIJ'lm a pfl~!loas que reconhacidamenlF.! te:-~n r:o p< t:l - do r P l ~va n le'l ~Prvi~ o s ~ o Mu n ic Ípi o o u nole se destacacc pe!J ~ - tuaç i o axemp l a r na v i da p~ bl ica e pa r tícul a <, mPdian:e propo ~a - pPlo volo de doi s t e r ç os ( 2/3 ) dos memb <os da C ~ma<a ; XV I I - solicita r a inler vençi o do L~tadc no~ nt - , . ClJllU i
 
 XI X - ri sca llzar e contro l a r os atos ao Por.e~ - - '"xPc u Livo , incl uÍ dos o s da Admini sl <a ção I nd ireta ;
 
@@ -567,31 +567,31 @@ XX - rix a r , o bsP r vado O Que OispÕe oe a:-ts . 37- - XJ - 1"-0-11 - 153 - 
 
 XXI - fixar , obse r vado o que di rpÕe os arts . "'7 - - Xl - 150- I I - 1 53- I I I e 1 5 3- § 29- 1 da Cons tituiç ã o Fe de r al , e, - cada lPgis l n tur a p, r a a su bsequente , a remunera çao do Prefei~o - que não po de r~ s er in ferio r ao maior p ad rão de vencimentos dcs - Se r v i dores mu n icipa i s , e , ne m s upe rior a vi n t e vezes o Piso ~uni ci pal de salá r ios , sob r e o qu al in c i d ic~ o imposto sobr e rendas - o proventos do qua l q ue r natureza ; rixar , o bs ervado o q ue di spÕe os arts . 37 -
 
-XXII - - Xl - 1~0 - 11 - 153- 111 e 1 53- § 211 - I da Cons titui ç ã o Fcderal , em -- cada 1oqisl a Lu r a par3 s ubseque n t e , a r em une r ação a o Vi ce - Prefei - to aue n ~u p oder ~ se r sup e rio r a remuneraç ã o pa ga a o Ve r eado r , - sooro o qual i n c i rl i r~ o impos to sob r e r e nda s e pro ventos de Qua! que r n..Jlu r e z a ; XX I I I - f i xa r , obs e r vado o que d i spÕe o s a r ts . "!7 - - XI - 1~0 - Il - 1 53 - 111 e 1 53 - § 211 - I d a Co n s titui ç ã o Fede r al ern -- cada leg i s l atura pa r a a o ubseq ue n t e , a r emune r a çã o dos Sec r Pt~ - ­ ri os muni c i pa is e o u Diret o re s equ i v~ l e ntes , que não poce r ~ se r infe rior a o sa lário pa go a o Vi ce - Prereito c n em s upe r io r a snis - ve zes o ~ i su Mu n ic i pa l de Sa lários , sob r e o qua l incidi r á o i~-­ posto sob r e r enda e p r ove ntos de q ual q ue r n atu r e za ;
+XXII - - Xl - 1~0 - 11 - 153- 111 e 1 53- § 211 - I da Cons titui ç ã o Fcderal , em -- cada 1oqisl a Lu r a par3 s ubseque n t e , a r em une r ação a o Vi ce - Prefei - to aue n ~u p oder ~ se r sup e rio r a remuneraç ã o pa ga a o Ve r eado r , - sooro o qual i n c i rl i r~ o impos to sob r e r e nda s e pro ventos de Qua! que r n..Jlu r e z a ; XX I I I - f i xa r , obs e r vado o que d i spÕe o s a r ts . "!7 - - XI - 1~0 - Il - 1 53 - 111 e 1 53 - § 211 - I d a Co n s titui ç ã o Fede r al ern -- cada leg i s l atura pa r a a o ubseq ue n t e , a r emune r a çã o dos Sec r Pt~ - - ri os muni c i pa is e o u Diret o re s equ i v~ l e ntes , que não poce r ~ se r infe rior a o sa lário pa go a o Vi ce - Prereito c n em s upe r io r a snis - ve zes o ~ i su Mu n ic i pa l de Sa lários , sob r e o qua l incidi r á o i~- posto sob r e r enda e p r ove ntos de q ual q ue r n atu r e za ;
 
 Câmara Municipal de Meridiano
 
 f l .. 1-
 
-XXIII - 1\ tr'lntJnrrnçfío uo PJofCJtln, riu Vít.l'-l'tPff'tL.l- e dor, VrrnadlH'N> , :J n1·Ó fixaria om c.Hln lPI]l 'llaLur J p;n.1 :1 r.ub~c -­ q u o n l r 1 é \. r i n L1 ri i n ~ n n L a 3 do r o n I i 7 a r; fi o ti a •; P 1rd r< ÕI'· mu n i c i -- pai5 . sE~ i'ío 1v Oos Vnr.eadores Art . 36 - Us VarnarJores ~ilO invjolÓvni o no cxcrcÍcJ.o do mandato o na c ircun sc rição rio MunicÍpio , por cua:J opinlÕP-:. , - rnlnvrns c valos . 1\ rL. 37 - L vedado no Vereador :
+XXIII - 1\ tr'lntJnrrnçfío uo PJofCJtln, riu Vít.l'-l'tPff'tL.l- e dor, VrrnadlH'N> , :J n1·Ó fixaria om c.Hln lPI]l 'llaLur J p;n.1 :1 r.ub~c - q u o n l r 1 é \. r i n L1 ri i n ~ n n L a 3 do r o n I i 7 a r; fi o ti a •; P 1rd r< ÕI'· mu n i c i -- pai5 . sE~ i'ío 1v Oos Vnr.eadores Art . 36 - Us VarnarJores ~ilO invjolÓvni o no cxcrcÍcJ.o do mandato o na c ircun sc rição rio MunicÍpio , por cua:J opinlÕP-:. , - rnlnvrns c valos . 1\ rL. 37 - L vedado no Vereador :
 
 I - rlosde a oxpediç5o do diploma :
 
 a) - firmar o u manter contrato com o MunicÍp1o , com nuns aut.1rQtJÜts , fundaçÕes , empresa3 pt~ blicas , sociedade~ do economia mista ou com quas empresas concession~rias de zervi~o - p~blico , sA l vo ~uan do o con trato obe decer a cl~usulas uniformen ;
 
-b) - acoita r cargo , emprego ou f unç ã o , no ~mbi ­ to da Admi ni sl ra ç;o P ~ blica Direta ou Indireta Municipal , salvn - mPdiante aprovação em concurso pÚblico e observado o llisposto no art . 81 - IIJ , IV e V, desla Lei Orgânica ; II - dosde a posse :
+b) - acoita r cargo , emprego ou f unç ã o , no ~mbi - to da Admi ni sl ra ç;o P ~ blica Direta ou Indireta Municipal , salvn - mPdiante aprovação em concurso pÚblico e observado o llisposto no art . 81 - IIJ , IV e V, desla Lei Orgânica ; II - dosde a posse :
 
 a) - ocupa r cargo , função ou emprego , na Admi -- nistração ~~olic, Direta ou Inrlirela do Mun i cÍpio , de que seja - ex one rá ve 1 11 ad nu tum 11 , sa l v o o ca r go de Secretário r·lun i c ipal ou Di re to r equivalente , desde q.ue se li cencie do exercÍcio do mandn to; b ) - exerc er outro ca rgo elet ivo fPdern J , enta - dunJ ou municipal ;
 
 c) - qe r proprint~rlo , controla~or ou dire lor - de pmprcsa que goze lla favor decor r ente ~o con :.rato com pesnoa'> - jur Í ~Jcas . de direito p ~b Jico do MunicÍpio , nu nela exercer fun - ção remu ne r a ria ; d ) - palroci na r causa junto ao MunicÍpio ~m que ~eja jntere:;s::Jdn q11<dque r da~ entidades a quo se refere a alfnea " a " do inc i [' O I. 11::- t . JB - Perderá o manda to o Vor!'Ddor:
 
-que iG r igi r quuluuo r das proibiç5es ~sLJ ­
+que iG r igi r quuluuo r das proibiç5es ~sLJ -
 
 belecida~ n o Jrl ioo anlorio r ;
 
 Câmara Municipal de Meridiano
 
-lI - cujo procodim<'nto for d '< l ,r;:,do incomr vel com o dRcoru parlamentar ou atentot6rio ~s JnstiLuiç~e~ v~ ­ qentoo; ; ,
+lI - cujo procodim<'nto for d '< l ,r;:,do incomr vel com o dRcoru parlamentar ou atentot6rio ~s JnstiLuiç~e~ v~ - qentoo; ; ,
 
 lll - 4liO utilizar-se uo mantloLo p<~ra a pr L~. -
 
@@ -629,7 +629,7 @@ n .. - n - ·~ ;•o- fio VorP;ulor l1cPnci11lo nor, Lr mo, rJor, 1n iro o 111 s
 
 Art . 4n - Uar - se - á a convoca çao do Sup lente de V8rea - - dor nos ca~os de vaga ou de l ice nça .
 
-**§ 1°** - O suple n te con vocado deverá tomur posse no ~ra ­ zo de quinze diar, , co n tado s da data de convoração , ralvo jur.to mo - tivo aceito prla Câmara , quando se prorrogará o prazo.
+**§ 1°** - O suple n te con vocado deverá tomur posse no ~ra - zo de quinze diar, , co n tado s da data de convoração , ralvo jur.to mo - tivo aceito prla Câmara , quando se prorrogará o prazo.
 
 § 2o - rnqua n to a vaga a que so refere o p a r~ grafo ar - terior nao for preench i da , c al cul a r - se - á o quorum em função dos Ve reü uores rP:JJ<lnc~ cP nLes .
 
@@ -647,7 +647,7 @@ Câmara Municipal de Meri diano
 
 ~ j\J - '' Loi (l ryâ n ica na o pouorá ser nmcnrJ,HJa nil vl - o nela dE' e~-t.Pio dP r.; [ lio ou de intervAnção no MunicÍpio .
 
-'' rt . 43 - 11 i niciat iv a das l eis cabe a quulquor Veron dor , o Prefeitn r ao elPilnrado que o exe r ce r ~ ~o b él forma de -- orojeto , suo-c rito no mÍ n imo , po r ci nc o po r conto do Lotal do n~ ­ mero de eloito ro • do Munic {p i o ,
+'' rt . 43 - 11 i niciat iv a das l eis cabe a quulquor Veron dor , o Prefeitn r ao elPilnrado que o exe r ce r ~ ~o b él forma de -- orojeto , suo-c rito no mÍ n imo , po r ci nc o po r conto do Lotal do n~ - mero de eloito ro • do Munic {p i o ,
 
 Ar t . 6~ - Ao l ~is c om p l e me n tare s some n te serao aprO\ ~ das se obt1ve r em maioria absoluta dos valos dos membros rla C~m1ra ~unicipal , ob~erv1do~ os dPmBls t Pr mos de votação das leis ordin~
 
@@ -701,7 +701,7 @@ uma s 6 discussio e votaçio , c om parocer ou oem elco, c onnJdo rdn do - se re
 
 **§ 511** - lle jei lado o voto , ne rá o projeto unviado ao -- Pre f eito para a promul gução ,
 
-**§ 611** - Esgotado sem deliberação o prazo eotabol eci do- no § 311, o velo será col ocado na Ordem do Dia da sessão i~odiata ­ sobres tadas as dema i s proposiçÕes, até a sua votação final, res-- sa lvadas as matérias de que trata o a rt . 47 desta Loi Or gânica.
+**§ 611** - Esgotado sem deliberação o prazo eotabol eci do- no § 311, o velo será col ocado na Ordem do Dia da sessão i~odiata - sobres tadas as dema i s proposiçÕes, até a sua votação final, res-- sa lvadas as matérias de que trata o a rt . 47 desta Loi Or gânica.
 
 **§ 711** -A não promulgação da lei no prazo ,de quarenta - e oito horas pelo Pre feito, nos casos dos §§ 30 e 511, cria rá para
 
@@ -713,7 +713,7 @@ o Presidente da Câmara a obrigaçã o de fazê - lo em i gual prazo .
 
 § 2g - A delegação ao Prefeito sara efetuada sob a forma de decreto le gisl ati vo, que especificará o seu conteÚdo e os termos de seu exerc f cio , .
 
-**§ 32** - O decreto l egi s lativo poderá deter minar a apr~ ciação do pr oje to pela Câmara que a fará em colação Única, vedada a a pre sentação de eme nda, Art . 50 - Os projetos de resolução di sporão sobre ~a ­ térias de interesse interno da Câma ra e os projetos de decreto le gi slati vo so bre os demais ca s os de sua competência priva tiva , Pa rágrafo Único - Nos casos de proj eto de r esolução e de projeto de decreto le gisl ativo , cnns i de rar-s e - á encerrada co~­ a votaç ão final a elaboração da norma jur{dica , que será pro~ulg~ da pe lo Pre s idente da Câmara .
+**§ 32** - O decreto l egi s lativo poderá deter minar a apr~ ciação do pr oje to pela Câmara que a fará em colação Única, vedada a a pre sentação de eme nda, Art . 50 - Os projetos de resolução di sporão sobre ~a - térias de interesse interno da Câma ra e os projetos de decreto le gi slati vo so bre os demais ca s os de sua competência priva tiva , Pa rágrafo Único - Nos casos de proj eto de r esolução e de projeto de decreto le gisl ativo , cnns i de rar-s e - á encerrada co~- a votaç ão final a elaboração da norma jur{dica , que será pro~ulg~ da pe lo Pre s idente da Câmara .
 
 Câmara Mu nicipal de eri d1a o ESlAOO úé ~O ?J. .O
 
@@ -723,11 +723,11 @@ ftrt . 51 - I. :: jeitado soeenle podorá conr.tstuir objeto de no o ~~o\_e~o. �
 
 ~rt . '2 - A r ~- c a l ização contábil , f!nance.r~ cor;~ ae ntá r ia do •unicÍpio será e xe rc i da pel a Câ a ~a ~unici~a: , ccc.• an te con tro l e RXte rn o , e pelos sistemas da c ontrole ~nter~~ c~ - Exec u t i vo in sti tu Í dos e ~ lei.
 
-**§ 10** - O c ontro le exte rn o da Câ ma ra se r á e~ercido -- com o a uxÍlio do Tribunal de Contas do Estado ou Ór gã o es~adual ­ • que f or a l ri buida essa inc umbência, e c o~p r eendo r á a aprcci~ - · çao das contas do P refei t o e da Mesa da CâQa r a , o aco-panhB en~o das ativi dade ~ fin a nceiras e orçamen tária s do Muni cfpio , o d~sc~ penho da s funçÕ e s de audito - ia f i na nc e ira e orçaaen tária , ~a ~~ mo o julgame nto das contas dos ad~ini s tr ad ore s e éema:s r esponsá veis po r bens e va lores p~blicos .
+**§ 10** - O c ontro le exte rn o da Câ ma ra se r á e~ercido -- com o a uxÍlio do Tribunal de Contas do Estado ou Ór gã o es~adual - • que f or a l ri buida essa inc umbência, e c o~p r eendo r á a aprcci~ - · çao das contas do P refei t o e da Mesa da CâQa r a , o aco-panhB en~o das ativi dade ~ fin a nceiras e orçamen tária s do Muni cfpio , o d~sc~ penho da s funçÕ e s de audito - ia f i na nc e ira e orçaaen tária , ~a ~~ mo o julgame nto das contas dos ad~ini s tr ad ore s e éema:s r esponsá veis po r bens e va lores p~blicos .
 
 **§ 20** - As contas do Prefeito e da Câma ra ~un~cipal - pres t ada n an ua l me nte , s erão j ulgadas pe la Câma ra dent ro de 60 - - (se ss en t a) d ias ap~s o recebimento do pa r e cer pr~vi o do Tribunft! de Contas ou Órqão e s tadual a que for atribuida essa incu~bÔncia, c on r. i derando-se julyadas nos termos da s conclusÕe s desse p~roce r , se nao houver del ib e ração dentro des s e prazo .
 
-§ 3Q - Somente por de cisão de dois t e rços dos ~om --­ bros da Câma ra Muni c ipal deixará de pre valecer o par e c e r emi tido pelo Tribunal de Contas do Estado ou Órgão estadua l incumbi do - - dess a missão .
+§ 3Q - Somente por de cisão de dois t e rços dos ~om -- bros da Câma ra Muni c ipal deixará de pre valecer o par e c e r emi tido pelo Tribunal de Contas do Estado ou Órgão estadua l incumbi do - - dess a missão .
 
 **§ 42** - As contas relativas à aplicação dos r ecursos - transferido s pe la União e Estado serão prestadas na for ma da l e - g i s lação federal e estadual e m vigo r, podendo o Munic{ pio sup l e - . ' monta r es s a~ contas , sem preJu~zo . do sua ~nclusao - na pres taçao - - anua l de conta s . Art . 53 - O Executivo manterá s is te ma de con ~ro l e 1n
 
@@ -743,7 +743,7 @@ Art . 54 - As co ntas do Municfpio f ica rão , uuranto ~eq senta dias , a nua'm
 
 Parágr a fo ~ n i c o - Ap lic a- se a e l egi bi l idade para o -· Prefe i to e Vice - Prefe i to o disposto n o § 12 do ar t . 15 de sta Lei - Or gân i ca e a iuade minlma de v i n le e um anos . Art . 56 - A e l eição do prefeito e do Vlco - Prefeito -- realizar - se - á simullânea me nte , a t é 90 (nove n t a ) dias ant es du tér mino do manda to dos que <.le va m sucede r . § lQ - A e l eiçã o do Pr efe i to i mpo rta r Ó a do Vice - Pr o - feito com e l e regl s l r a do ;
 
-§ 2Q - ~e r~ co ns i de r a do e l ei t o prefeito o candida to - que , regis t rado po r pa rt i do pol Í tico , ob t i ver o maio r n Úme r o de votos . § )Q - No ca so de em pa t e , se rá cons i de rado o l eito o candidato mais i doso . Ar t : 57 - O Prefeito e Vic e - Prefeito tomarão pos s e no d i a 1 2 de j n n ~i ro do a no s ubsequente ~ ele i ção em sess ~ o da L~ma ­ r a Mun icipal , às 10 ( dez) horas , p resta nd o o compromi ss o de mon - - tar , defender o cumpri r a Le i Or gâ n i ca , ob ~o rvar as l oi~ da União , do lstado e do Mu nic Í pio , promove r o bem geral dos munÍ cipPs 8 e xercer o cargo sob a in s pi raçã o da d emocracia , da l e gitimi dade 0 da l ega li dade .
+§ 2Q - ~e r~ co ns i de r a do e l ei t o prefeito o candida to - que , regis t rado po r pa rt i do pol Í tico , ob t i ver o maio r n Úme r o de votos . § )Q - No ca so de em pa t e , se rá cons i de rado o l eito o candidato mais i doso . Ar t : 57 - O Prefeito e Vic e - Prefeito tomarão pos s e no d i a 1 2 de j n n ~i ro do a no s ubsequente ~ ele i ção em sess ~ o da L~ma - r a Mun icipal , às 10 ( dez) horas , p resta nd o o compromi ss o de mon - - tar , defender o cumpri r a Le i Or gâ n i ca , ob ~o rvar as l oi~ da União , do lstado e do Mu nic Í pio , promove r o bem geral dos munÍ cipPs 8 e xercer o cargo sob a in s pi raçã o da d emocracia , da l e gitimi dade 0 da l ega li dade .
 
 Câ n1ara Municipa l de Meridiano
 
@@ -769,7 +769,7 @@ Câmara Municipal de Meridiano
 
 fln. - 29 -
 
-I - i mpos1ibililado do oxercor o cargo , por mo- t ivo de doenç a de vida me nte c omprovado ; l i - e m gozo de Féri a s ; II I - a s er v iço ou em mi ss ã o do r epresentação do mu ni c Íp i o ; § l D - 0 Pr e feito go zará f Órias anua is de tr 1n ta dias sem prejuÍ zo de remune r açio, fi c ando a se u cri l ~ rin B ~p ocA pRr~ ­ us u f ru ir d o descan s o .
+I - i mpos1ibililado do oxercor o cargo , por mo- t ivo de doenç a de vida me nte c omprovado ; l i - e m gozo de Féri a s ; II I - a s er v iço ou em mi ss ã o do r epresentação do mu ni c Íp i o ; § l D - 0 Pr e feito go zará f Órias anua is de tr 1n ta dias sem prejuÍ zo de remune r açio, fi c ando a se u cri l ~ rin B ~p ocA pRr~ - us u f ru ir d o descan s o .
 
 § 2Q - A r em uno r a ç a o do Prefeito será es ti pulada na forma do i n c i s o XX I, do ar t . XX I, do a rt . 35 desta Lei Or gâni c a . Art . 63 - Na ocas i ão da p os s e L a o t ér min o do ma nda to , o Pr efeito fa r á decla ração de seus be n s , as q uais f i c a rã o arquiv~ da s na Câ ma r a , c on s tando das r es p ec t i va s a t as o se u r e s umo ,
 
@@ -795,9 +795,9 @@ VI - oxpodir decrolon , portarias e outroG ato~ - admini s t.ra tJ vos ; VI I - 
 
 VIII - pPr~itlr ou autor i zar a execuça o de se rvl- ços p~bl1coa , por terceiros;
 
-IX - prover os cargos p~blicos e expe d ir OG dc- •815 ~los r"fcrcntc~ ~ situação funcional dos servidora~; ~ - envia r ~ Câmara os proj etos de lei rel ~t: ­ vo5 ao orça mPn t~ anual , ~s diretrizes orçament~r1as o ao plano- plurianual d? MunicÍpio e das suas autarquias;
+IX - prover os cargos p~blicos e expe d ir OG dc- •815 ~los r"fcrcntc~ ~ situação funcional dos servidora~; ~ - envia r ~ Câmara os proj etos de lei rel ~t: - vo5 ao orça mPn t~ anual , ~s diretrizes orçament~r1as o ao plano- plurianual d? MunicÍpio e das suas autarquias;
 
-XI - encaminha r à Câma ra, até 15 (quinze) de abril a pre~lação de contas , bem como os balanç os do exe ~ cÍcio ­ ri ndo;
+XI - encaminha r à Câma ra, até 15 (quinze) de abril a pre~lação de contas , bem como os balanç os do exe ~ cÍcio - ri ndo;
 
 XII - e ncaminha r aos Órgãos compete ntes os pln - - nos de aplicação e as prestaç ÕPs de contas exigidas em lei; XIJI - fazer publica r os atos oficiais;
 
@@ -815,7 +815,7 @@ Câmara Municipal de Me ridiano
 
 XX - oflc!a i J;.Jr , OhllclfOC Ido!! ,J', ncJrmao; urlnn- ovl - C,l!l npllc~ll'i•, , n<J v i A<J o J oqrilclo u ros fll~hlicu!l , mndianlo 1lcnorn1n!! ça o oprovnd, p~ln C~ m nra ; XX I - con vocar Rx l raordi n uriam8nte ~ L5m~ra quando o in lf'r0'1!HJ dn oclml n i'1 Lr oçã o o oxi q lr; XX I I - a pro va r pro je t os de e d ificação e plano:;; tJÇJ l o t eamento , arr ua mo nlo o za ne am ~ nto u r~a no uu pn r a fins ur~annr ;
 
-XXI II - a pr ese n ta r , anua lme n te , à Lâm Jra , rolc~t~.lO ­ c ir cu n r~L o~n t. l ado s o lJre o ns La 'n da s obr an e do> ce rv içus munict ---
+XXI II - a pr ese n ta r , anua lme n te , à Lâm Jra , rolc~t~.lO - c ir cu n r~L o~n t. l ado s o lJre o ns La 'n da s obr an e do> ce rv içus munict ---
 
 p ais , bom como o p rog r a ma da admini st r uçã o pa r a o ano nogu1nlp ; XX IV - organizar os s e rv1 ç os in te rn os das r nplrli -- ç oes c r Ja da s po r l oi , sBm exceder a s ve rba s pa r a ta l tJpnlin.JO,IS j
 
@@ -849,7 +849,7 @@ srçi\o JII Da Perda o Extinção do Ma nda t o Art . 6 7 - L vedado ao Pre f ei
 
 **Art. 60** - As inc ompatibilidades decla r adas no art . 37 se us i nci sos e l et ra s desta Le i Or gân i ca , estende - s e no que forem aplic~veis , ao Pr efeito e aos Sa c r et~r i os Municip a i s ou Di r eto~es e qui val e ntes . Art . 69 - São c r imes de r esponsa bil idade do Prefe ito ,- os prev isto s em lei f e deral .
 
-P a r~grafo Úni c o - U Pr efeito ser~ ju lgado , pe l a pr~ti ­ ca de cr ime de respo ns abilidade , peran t e o Tr ibunal de J u stiça co t.stado . Art . 70 - São i nf raçõ es polftico - ad ministrati va do Pre feito as previstas em l e i f e deral . Pa rá gra fo Único - O Pre f ei to s e r á ju lg a do , pela práti - ca de infr a çÕes po lf tico-admi n ist r ativas , pera n te a Cilma r a .
+P a r~grafo Úni c o - U Pr efeito ser~ ju lgado , pe l a pr~ti - ca de cr ime de respo ns abilidade , peran t e o Tr ibunal de J u stiça co t.stado . Art . 70 - São i nf raçõ es polftico - ad ministrati va do Pre feito as previstas em l e i f e deral . Pa rá gra fo Único - O Pre f ei to s e r á ju lg a do , pela práti - ca de infr a çÕes po lf tico-admi n ist r ativas , pera n te a Cilma r a .
 
 Art . 71 - Sará decl a rado va go , pela ~âma r a Municipal o carqo de Pre feito quando : 1 - ocorrer falecimo n to , renÚn c ia ou condenaç ã o-
 
@@ -869,7 +869,7 @@ r1 • -:n -
 
 Par~qrafo ~nico - Os cargos sao de livro nomoaçao o do mi ssio do Profoilo .
 
-Art. 7) - 1\ I oi Municipa l o9Label,..cerá as nlnllu~t,Õrs­ dos auxili<lro:l direton do Prefeito, definind o- .lhos a comprLÔncl.l, deveras e r osponsobilidados .
+Art. 7) - 1\ I oi Municipa l o9Label,..cerá as nlnllu~t,Õrs- dos auxili<lro:l direton do Prefeito, definind o- .lhos a comprLÔncl.l, deveras e r osponsobilidados .
 
 **Art. 74** - SÃll condiçÕes OG'le nci ai s pnr a o invo nlidu ro- no carqo do ~PcroLário ou Di r etor equivalente :
 
@@ -933,7 +933,7 @@ XI - a lei fixará o limite máx i mo e a r e la ção do valores entre a maio r
 
 XII - os ven ci mentos dos ca r gos do Pode r loq1slatl vo não p Q~ er ão se r s upertore s aos pagos pelo Pode r lxe cutivo ; XII I - é vedada a vin culação ou equi paraç ão de ven - cimentos para efeito de r emun e ração de pes s oal do serviço pÚblico , re ssalvado o disp os Lo no i nc i so a nterio r e no art . 02 , § 12 rto~t1
 
-Lei Orgânica ; .o v - O!:l acrÓs cirnos pocuniári os pe rc Ab id os pnr r,er vidor p~bUco nno 'lerão comp u t.a dos ne m ac umul ados , p<~ r a fi r1 ::; d1 conces~io do ~cr~~ci mo 9 u J t n riores , s ub o moamo LÍ tulo ou id~nti ­ co funcionamonLo ;
+Lei Orgânica ; .o v - O!:l acrÓs cirnos pocuniári os pe rc Ab id os pnr r,er vidor p~bUco nno 'lerão comp u t.a dos ne m ac umul ados , p<~ r a fi r1 ::; d1 conces~io do ~cr~~ci mo 9 u J t n riores , s ub o moamo LÍ tulo ou id~nti - co funcionamonLo ;
 
 XV - oo ve ncl monLo s dos s ar vidoro s p~bli cos - SilO irredut Í veis e a ram un e ra ç ~o observar~ o que dl sp ~e os ar Ls . )7 ' - .(! - XII - 1 50 -11 , 1 53-111 e 153-§2!1-I lia Cons Utui çêÍo fnd e ral ; XVJ - .i vedada a acum ul ação romu nP r arJa de carCJOS - p~blicos , cxco lo qunn do houver compatibi li dade do h or~r'os :
 
@@ -1021,7 +1021,7 @@ Câmara Mun ici pal de Meridiano E5TADO DE 5ÀO PAULO
 
 f~., .- 39 -
 
-~ 11 0 - 0-J provnnlns ri.J ap o ,n~'!OOrl~ o;ao revJ~to-; ,­ n<t '"" n til prrJpnt';IO n n11 mr>r;m.l d at ~5 , :lllmpro ~ ue mori1ficar are un!!\_ r açao dos norvi1lorea nm nt.ivi rl;Jdn , l"endo também Psl<>ndídos aos -- inAllvo:o; I1Uni•1qur~r bP.nr>fÍcio:l ou vl'lnlaqens po st"I'"Jor ra••nte ct~nced\_! dos ooo "ifHvidore-; om allvidado , incJu-;ive 4ua Jo dPcorren;.e:; da lranaformaçio 011 reclaar;ificação do carqo ou função em aue ::o cec a aposonladoria , na fo rm a da l ei . ~ 50 - O benef i c io da pensao po r ~orte corresponde rá ~ tolali~ade do• VPncimPnto"J ou p r o vPntos do se r vido r fa1Pc. 1c a:~ ­ o l imite eat s belec i do e m l ei , obs ervado o d i sposto no pará~rafo - a n terio r .
+~ 11 0 - 0-J provnnlns ri.J ap o ,n~'!OOrl~ o;ao revJ~to-; ,- n<t '"" n til prrJpnt';IO n n11 mr>r;m.l d at ~5 , :lllmpro ~ ue mori1ficar are un!!\_ r açao dos norvi1lorea nm nt.ivi rl;Jdn , l"endo também Psl<>ndídos aos -- inAllvo:o; I1Uni•1qur~r bP.nr>fÍcio:l ou vl'lnlaqens po st"I'"Jor ra••nte ct~nced\_! dos ooo "ifHvidore-; om allvidado , incJu-;ive 4ua Jo dPcorren;.e:; da lranaformaçio 011 reclaar;ificação do carqo ou função em aue ::o cec a aposonladoria , na fo rm a da l ei . ~ 50 - O benef i c io da pensao po r ~orte corresponde rá ~ tolali~ade do• VPncimPnto"J ou p r o vPntos do se r vido r fa1Pc. 1c a:~ - o l imite eat s belec i do e m l ei , obs ervado o d i sposto no pará~rafo - a n terio r .
 
 Art . 8 6 - Sio estáve is , ap 6s dois ~ n os de efe~i~o e~eL c i c i o , os servidores nomeados e m virturle do concurso p~b ! i~o .
 
@@ -1099,7 +1099,7 @@ a) - regulame nta ç ã o de l ei ;
 
 b) in s t itu i ç ã o , mod if i caçã o ou exti nção de -- - at r ibuiçÕes nao con n to n t e s de l ei ;
 
-c) - regu l ame n laçã o i n te rna ~os Ó r g~ os que forem criados na administ r açã o mu nicipa l ; d ) - abertura de créditos e specia i s e suplement~ res , até o limite au t o r i zado por l ei , ass im como de c r éditos ex ~ ­ traordinários ;
+c) - regu l ame n laçã o i n te rna ~os Ó r g~ os que forem criados na administ r açã o mu nicipa l ; d ) - abertura de créditos e specia i s e suplement~ res , até o limite au t o r i zado por l ei , ass im como de c r éditos ex ~ - traordinários ;
 
 e) - dec l ~ ra çã o de u ti l i dade p ~ b l ica ou necefi s i - dade social , para fins de desa pro pr ia ç~o ou d e se r vidio adminis -- trativa ; f ) - a provaçã o de r eg ulame n to ou de reg ime nt o das entidades q11e c omp Õe a adm i ni s t r a ção muni ci pal ;
 
@@ -1239,7 +1239,7 @@ li - laudo emitido por uma Comi ssão previamente nome~ da pelo Poder Execut ivo
 
 IV - compromisso do beneficiado de que em hipÓtese al guma locará o imÓvel e , nem o venderá antes d~ 10 ( dez) anos.
 
-§ 5Q -O imposto pre visto no i nciso 111 , deverá se r su~ penso de cobrança dos contribuintes, quando existir combust ível nos revend edo ra~ do te rritÓrio do Muni cÍpio e a Municipalidade efetuar- abastecimento de seus v eíc ul o ~ f o ra do Munic Í pio , exceto no s caso~ ­ axcepc ionais, em lon gas viage ns e que necess i to da reabastecimento . Art . 111 - As taxas só poderão ser i ns titu!da s por lei, em razão do axarc!cio do Poder de PolÍcia ou pala utilização efeti- v~ ou potencial da serviços pÚblic os , e s pecÍficos e divisÍveis,pres tados uo contribuinte ou po stos ~ disposiçio pelo MunicÍpio. -
+§ 5Q -O imposto pre visto no i nciso 111 , deverá se r su~ penso de cobrança dos contribuintes, quando existir combust ível nos revend edo ra~ do te rritÓrio do Muni cÍpio e a Municipalidade efetuar- abastecimento de seus v eíc ul o ~ f o ra do Munic Í pio , exceto no s caso~ - axcepc ionais, em lon gas viage ns e que necess i to da reabastecimento . Art . 111 - As taxas só poderão ser i ns titu!da s por lei, em razão do axarc!cio do Poder de PolÍcia ou pala utilização efeti- v~ ou potencial da serviços pÚblic os , e s pecÍficos e divisÍveis,pres tados uo contribuinte ou po stos ~ disposiçio pelo MunicÍpio. -
 
 **Art. 112** - A contribuição de melhoria po derá ser cob r a - da dos proprietários de imÓveis valorizados por obras pÚblicas muni cipais , tendo como limito total e de s pesa r ealizada. Art. JlJ - Semp r e que poso! vol os impostos terão cará- - ter pe ~e oal 0 serão graduados segundo ' a capacidade econÔmica do co~ tribuinte, f ac ultado à admi ni stração municipal, especialmente para confo rir efe t ivi da de a esses obje tos, iden tific a r, re spe itados os - ~ i reitoe individuais e nos termos do l ei, o patrimÔnio, os rendime n tos o es atividades econÔmicas do contribuinte.
 
@@ -1295,7 +1295,7 @@ Art . 176 - O Pre f e ito en via rá à Câma ra , n o prazo con - - signado na 
 
 lei o r çame n tá r ia em vigor .
 
-**§ 72** - O Prefeito poderá e nvi a r mensagem ~ C~mara , p~ ­ ra propor rnodi n cnção do P r ~ jeto de lei orçame n tá ri a , e n quanto - - nao iniciada a votação da par te Qlle deseja alte r a r . Art . 1?7 - A C~ma r a não e n vi a ndo, no prazo consiqnndo - n8 }Pi complernn n tar federal , o pr oj~to de lei o r ç am o nt~ri a ~ san ção , ~n rá promulgada como l e i , pe lo P refe i to , o pr o jeto originá -- rio do LxP.cutivo . Art . 1 20 - Haj eJtado pela C~ m ara o proj e t o de l ei orç~ menLár ia ,1 nual , prevalecerá , pa ra o ano neg uinte , o orçe~ me n to d o exer~fcio em cu r ~o , Aplicando - s e -l he .a atuali zaçi o dos valores .
+**§ 72** - O Prefeito poderá e nvi a r mensagem ~ C~mara , p~ - ra propor rnodi n cnção do P r ~ jeto de lei orçame n tá ri a , e n quanto - - nao iniciada a votação da par te Qlle deseja alte r a r . Art . 1?7 - A C~ma r a não e n vi a ndo, no prazo consiqnndo - n8 }Pi complernn n tar federal , o pr oj~to de lei o r ç am o nt~ri a ~ san ção , ~n rá promulgada como l e i , pe lo P refe i to , o pr o jeto originá -- rio do LxP.cutivo . Art . 1 20 - Haj eJtado pela C~ m ara o proj e t o de l ei orç~ menLár ia ,1 nual , prevalecerá , pa ra o ano neg uinte , o orçe~ me n to d o exer~fcio em cu r ~o , Aplicando - s e -l he .a atuali zaçi o dos valores .
 
 Art . 1 29 - Aplica m- se ao projeto de l ei orçame n tária n o que n ao co n tra i r 0 .H s r.>osto nest..a Seção , as rP •Jl•l'' do proce ss o l e
 
@@ -1305,7 +1305,7 @@ Câmara Municipal de Meridiano
 
 Arl . 130 - O Munic Í pio , para execuçao de projqlos, pr2 g ramas, ohraq, 98rviços ou despPsas cuja execução se prolongue -- al~m jc um oxcrcfcio finoncei r o , dover~ el~borar o plnno plurlnn~ al de inv8slimenlo . Par~qr fo anico - As dola ç~os anuais do plnno p]urian~ al deveria s~r incluÍdas no or ç ~menlo da cada exArc{cio , para utl li7~ç;o do ru·p~cti vo c r~ dito .
 
-ArL . 131 - O orçamento se re uno , incorporando- se , obrl gatorinmnnte, na recAila , todos o s t rib utos , ron das e sup r iment.oc; de fundos o incl u i ndo - ~n disc r im inad a men t e , no despesa, as dota -- - , çoes neces~arias ao cusleio detodos os s erviços municipais . Art . 132 - O orçamento não conterá disp o sit iv o e~tra - ­ nho a previsão da r ece ita , n e m à fix aç ão da despesa an t eriormente autorizada . N~o se incluem n e s ta proibição a :
+ArL . 131 - O orçamento se re uno , incorporando- se , obrl gatorinmnnte, na recAila , todos o s t rib utos , ron das e sup r iment.oc; de fundos o incl u i ndo - ~n disc r im inad a men t e , no despesa, as dota -- - , çoes neces~arias ao cusleio detodos os s erviços municipais . Art . 132 - O orçamento não conterá disp o sit iv o e~tra - - nho a previsão da r ece ita , n e m à fix aç ão da despesa an t eriormente autorizada . N~o se incluem n e s ta proibição a :
 
 I - auto r izaçio para abertu r a de cr~dil os sup l~ menlare-> .
 
@@ -1319,7 +1319,7 @@ IIJ - a real i zação de ope r açoes de c ré dit os que - excedam o monta nte
 
 IV - A vincul a ção da rocPita de impo stos a or - gaos , fundos ou despesa , re ssalvada s a rcpartlçio do produto de arrocr~daçii'o elo<; i mpo s to a a q11e se reforem 05 a r t s . 1 58 e 159 da - Con st ituição r 8 d,.ral , a desti nação Lle re c ur s os pa r a manu tenção 8 de so nv o lvi m" n to do e ns i no , como dotrir minado po l o Ar l . 1 50 desta -
 
-Lei O r g~nica 8 a p r esta ç io da gar antia s ~s operaçies de cr~ditos ­ por antocipnção da receita , provistas no art . 1 37 - 11 dC'sta Loi Or q ~ nica
+Lei O r g~nica 8 a p r esta ç io da gar antia s ~s operaçies de cr~ditos - por antocipnção da receita , provistas no art . 1 37 - 11 dC'sta Loi Or q ~ nica
 
 Câmara Municipal de Meridiano
 
@@ -1335,7 +1335,7 @@ IX - A instilu ição de fundos do qual q uer natureza , sem prévia auLorilaç�
 
 **§ 2°** - Os cr~ditos especiais e ext r aordin~rios terão vigenc ia n o exe r cÍcio fi na nc eiro em que forem autoriza dos, - salvo se o ato de auto r ização for p romulgado nos ~ltlmo s meses - - qaquele exerc Í cio , caso em que , reabe rto s no s limite s de saus sal dos , se rão incor porados ao orçamen to úo exercÍcio fi n anceiro s ub - s equP.nte . § }Q - A abertura de crédito extraordinário s o - me nte ser~ admltida para ate nder a despes a s impre visÍveis e urge~ ta s , somo dP.correntes de c alamidade p ~ bl i ca .
 
-Art . 134 - Os r ecurso~ correspon denlos ns clota -- çoes orçamn nt~rJa~ , comprcenu!dos OA ,· r~dito~ surl PmonLnros e es - peciai s , danti nodoa ~ C ~mara Munic ipal , sc r - lhe - io entregues aL~ ­ o dia 20 de cada me s .
+Art . 134 - Os r ecurso~ correspon denlos ns clota -- çoes orçamn nt~rJa~ , comprcenu!dos OA ,· r~dito~ surl PmonLnros e es - peciai s , danti nodoa ~ C ~mara Munic ipal , sc r - lhe - io entregues aL~ - o dia 20 de cada me s .
 
 Art . 1 35 - A des pesa com pe ssoa l ali vo e inativo do Mu ni cÍ p io n ao poder~ excede r os limit.o s e s tabelecidos em l ei -- complemPnta r . Paraqra fo Gnico - A concessao de qualque r va nta - gem ou aume nto d e rem u n e. r aç~o al~m dos Índice s da inflaç~o.. a" cr!" aç~o de c a rgos ou olteraçio de est r utura de carreira s , bom como a
 
@@ -1385,7 +1385,7 @@ P,11.Íqrafo Único - Campelo 13 u M1miLfpio AIJplomnnL,lr, sn nAces<Írio , a J
 
 Art . 146 - A i nspeção me d ica , nos estabelec1mentos de onoino mu .cipal te r ~ ca r~ ter ohri gaL6ri o .
 
-P~r~gra f o Qn i co - C on s ti tuir~ oxi g;ncJa indisp.n-;~vel ­ a a prr~cntação no at o de mn trlc ul a , de ate s tad o de vacina co n t r a - moléstias infncto -c o n taC) l o~as .
+P~r~gra f o Qn i co - C on s ti tuir~ oxi g;ncJa indisp.n-;~vel - a a prr~cntação no at o de mn trlc ul a , de ate s tad o de vacina co n t r a - moléstias infncto -c o n taC) l o~as .
 
 Ar t . 147 - O Muni c {pi o c ui dar~ do desenvolvimento das obra s e se r vi ç os relativo s ao saneame nto e urb a ni smo, com a assi~ l~ncia da l niin A do Es t ado , s ob conrliç~es e s tabel ec i das na loi - complementa r fo do ral.
 
@@ -1411,7 +1411,7 @@ V - amp .... ro à'l pfl~SOrJ'; uhJSd.• , ao;segurando nua -- pa r tici pa çi
 
 VI - co l abo r aç i o com a Un iio , com o lstado R LOm- ou t r,l Muni c Í p i os p;:, ra o oluç ão do p roblema rios mc no rac; desamp<H!!. dos o u dosojusLa ~o ~ , aL r a v ~s da pro co oo;os adeq ua dos da pPrmancntr recuperaçao.
 
-**Art. 149** - O Munic l pio o o Limular~ o desa n vnlvimPnlo -- das c i;n cia~ , das a rtns , da s letra ~ e da cultura Am ge r al , o~ser ­ vado o d i s posto na Con s tituição Fe deral .
+**Art. 149** - O Munic l pio o o Limular~ o desa n vnlvimPnlo -- das c i;n cia~ , das a rtns , da s letra ~ e da cultura Am ge r al , o~ser - vado o d i s posto na Con s tituição Fe deral .
 
 **§ 1** 0 - Ao Municlpio compeLe s upleme nta r , quando neces - sário, a l eq i ~ la ç ã o fed e ral e a esta dual di s pondo sobre cultur a .
 
@@ -1457,13 +1457,13 @@ flo; . -59-
 
 I - comprovem ftnolidaue não - lucrativa o apliquem sn11s Axr:etlentn<> fln ·mcei r os om ouuca ç Õo ; l i - a n~ egurem a dns Li nnç~ n do snu pntrim~nio a outra escola cn munit~ria . filontr6picn ou confesAlonal ou ao Muni c1rio n , cn~n dn encerr:lmento de suas atividades.
 
-**§ 10** - Os r r c urs os de ~uo trata este artigo reroo do'l - LinadoR o bo1soA do estudo pR r a o onsi no fundamental , na formJ de .. lf"li, p11r" O'l f']il" dE~mo n str ar em i n suficiencla de r ocur sos , rJU.HHln - hnu vor fnltit dn vagna e c u r<>os rogu l aros da rodo pÚbl1ca no loc<~ ­ lidndp da rA'lid~ncia dn PdiJcondo , f icando o MunicÍpio obri 1adn a inv8&Lir prioriLariamon Le na expa n são de sua rArle no localidade .
+**§ 10** - Os r r c urs os de ~uo trata este artigo reroo do'l - LinadoR o bo1soA do estudo pR r a o onsi no fundamental , na formJ de .. lf"li, p11r" O'l f']il" dE~mo n str ar em i n suficiencla de r ocur sos , rJU.HHln - hnu vor fnltit dn vagna e c u r<>os rogu l aros da rodo pÚbl1ca no loc<~ - lidndp da rA'lid~ncia dn PdiJcondo , f icando o MunicÍpio obri 1adn a inv8&Lir prioriLariamon Le na expa n são de sua rArle no localidade .
 
-Art . 155 - O Mu n icÍpio auxiliar~ , pelos meios ao seu - alcance . a s organizaçÕes bene f icie n t.es . culturais e amadoristas - nos trrmos da loi , so ndo q uo as omarloriqtas e as colnf']ial'l tElr~o ­ prio r i dade no u ' de eglá dlos , Cflmpos e in.,talaçÕrs dA pronrinda - de do Mu ni c Ír io .
+Art . 155 - O Mu n icÍpio auxiliar~ , pelos meios ao seu - alcance . a s organizaçÕes bene f icie n t.es . culturais e amadoristas - nos trrmos da loi , so ndo q uo as omarloriqtas e as colnf']ial'l tElr~o - prio r i dade no u ' de eglá dlos , Cflmpos e in.,talaçÕrs dA pronrinda - de do Mu ni c Ír io .
 
 Ar t. 156 - O Mu ni c Í p io manter ~ o pro f essorado munici - - pal em nÍvrl rco n Ômico , soc ial e mo ral à a l tu r a de sua'l fun çÕus . Art . 1 57 - A l o i r egu l a rá a composiçã o , o funciona me n - to e ns .Jlt ib tt lçÕas uo Cons plho Mu n icipal de Educação e do Con"P - lho Mun icipal do Lul t u ra .
 
-Ar t . 1 58 - O Mun ic Í p io a rl i c a rá . an ua l ma n le , nunca me - nos dP 75% (v t n le a c i nc o po r co nto) . no mÍn imo , do r ocoita resul La n te de imposLos , comp r e e ndida a p roveni e n te de t ransfer~nci~s . ­ n a man u lo n ç in o des e n volvimento do e ns i no .
+Ar t . 1 58 - O Mun ic Í p io a rl i c a rá . an ua l ma n le , nunca me - nos dP 75% (v t n le a c i nc o po r co nto) . no mÍn imo , do r ocoita resul La n te de imposLos , comp r e e ndida a p roveni e n te de t ransfer~nci~s . - n a man u lo n ç in o des e n volvimento do e ns i no .
 
 Art . 159 - ( da c ompetênci a c omu m da Un i ã o . do Estado - e do Mu ni c Ípio rrop orc i ona r o s me io s do ace sso à Cllllurd , à eJuca ção a à cif.ncia . CAP fT ULO V
 
@@ -1511,7 +1511,7 @@ RrL . 16~ - So r~ i oonLo do impO"lO "Obro r ropri 8dadn -- ptttdi 11 u Lt>rri t
 
 **§ 10** - PA ra assegu r a r a rfetividade desse direilo , in - cu on~lf1 ;~o Pode r fl Úbl i co :
 
-I - prese rv a r e restaurar os procoS'~OS ecol6gicos - ~·"enciai'> o prnvo r o manejo ocol6gico das esr~cies e ~co~~isle - - mas; 11 - prPserva r a diversid~dR e a jnte g r idade ~o pa - - trimÔnio '1"!n éllco do Pa i s e fi sca lizar as e n tidades dedicadas a pesqu i s a e manirulação de ma te ri al genético ; 111 - definir espaç os territoriais e seus componrntos a se rom especialmente protegi dos, se ndo a al te ra ção e a supres s no per~itidas somente atrav~s de l e i , vedaria qua l quer util i zaçã 0 ~ u e r.ompr~meta a inteqridade dos atributos que justifique m sua ~roto ­
+I - prese rv a r e restaurar os procoS'~OS ecol6gicos - ~·"enciai'> o prnvo r o manejo ocol6gico das esr~cies e ~co~~isle - - mas; 11 - prPserva r a diversid~dR e a jnte g r idade ~o pa - - trimÔnio '1"!n éllco do Pa i s e fi sca lizar as e n tidades dedicadas a pesqu i s a e manirulação de ma te ri al genético ; 111 - definir espaç os territoriais e seus componrntos a se rom especialmente protegi dos, se ndo a al te ra ção e a supres s no per~itidas somente atrav~s de l e i , vedaria qua l quer util i zaçã 0 ~ u e r.ompr~meta a inteqridade dos atributos que justifique m sua ~roto -
 
 çao .
 
@@ -1547,7 +1547,7 @@ Câmara Muni cipal de Meridi ano
 
 rJ"l . - ó) -
 
-1\rt. 11:>9 - O r1tmicfrio ni'ln poderá dar nome de pP<õsoa~ ­ vivas a t.Jcn~ r> snrviço<J pt~ lllicos do qualq uer n;,Lurozfl .
+1\rt. 11:>9 - O r1tmicfrio ni'ln poderá dar nome de pP<õsoa~ - vivas a t.Jcn~ r> snrviço<J pt~ lllicos do qualq uer n;,Lurozfl .
 
 JJar·Óqrnfo lÍ n ir. o - Paro o n fi n s r:Jeo;te artiqo , -;omr.nte - a pÓs um ano do fnlecimo n to pode rá se r ho menaqeada QtJelquer pessoa, salvo pr> r sonalld;~dos mnrc.-~ n tes q ue te nh <'!m desempen hado allas fun - çor>o; n11 vido arlminis t r Ativa rl o Muni c iríiJ , 'do f'lt;-scio ou rlo Paf~ .
 
@@ -1571,7 +1571,7 @@ Câ mar a Municipal de Meridiano
 
 VEREADORLS CONS TITUINTES 1989/199~
 
-OR IVALDD RI ZZAT0\_\_ Pr eslde n ta ~~~ ~--~-~~15~----~ ~-~ ~~ ­ APPARECIDA VILLA Vica - Pr a!lidenLo
+OR IVALDD RI ZZAT0\_\_ Pr eslde n ta ~~~ ~--~-~~15~----~ ~-~ ~~ - APPARECIDA VILLA Vica - Pr a!lidenLo
 
 OSWALDEN l R R J SSAT0+ ~~ 111 Secretário
 

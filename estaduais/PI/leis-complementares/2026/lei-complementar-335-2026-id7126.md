@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 335, DE 02 DE JULHO DE 2026
 
-Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências​.
+Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

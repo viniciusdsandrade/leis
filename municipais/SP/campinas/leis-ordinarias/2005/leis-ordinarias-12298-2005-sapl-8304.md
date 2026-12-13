@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8304"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8304/8304_texto_integral.pdf"
 sha256_fonte: "f624ad6f274bca933645b8df880f0d63d60d4fda48c89223085d0c4166ca4b37"
-sha256_texto: "a392d93e0ce8ad289e906031702de1cf4628b44e565363ed10b8a5dbb30adb20"
+sha256_texto: "d385864c2ff02c72b26bf5c2ece6fc425bab94a824eedf8c80afec88b2f8c68e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.298 DE 17 DE JUNHO DE 2005 DENOMINA PRAÇA SEBASTIÃO BRAGA UMA PRA�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada PRAÇA SEBASTIÃO BRAGA, a Praça 05 do Arr. e Lot. Adhemar de Barros, perimetrada pelas: Av. Martinho Lutero, Av. Jorge Amado e Av. Paulo Machado de Carvalho.
+**Art. 1º** - Fica denominada PRAÇA SEBASTIÃO BRAGA, a Praça 05 do Arr. e Lot. Adhemar de Barros, perimetrada pelas: Av. Martinho Lutero, Av. Jorge Amado e Av. Paulo Machado de Carvalho.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de junho de 2005 GUILHERME CAMPOS JÚNIOR Prefeito Municipal em Exercício Autoria: Vereador Dário Saadi Prot. 03/08/2618
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de junho de 2005 GUILHERME CAMPOS JÚNIOR Prefeito Municipal em Exercício Autoria: Vereador Dário Saadi Prot. 03/08/2618

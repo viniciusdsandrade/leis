@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6559"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6559/6559_texto_integral.pdf"
 sha256_fonte: "2bf39852f5680994dfbec8e63f48bbb9bda390a2a3bf4db78ed34636f5aeff7e"
-sha256_texto: "d9c5762827276931a3ba26f570a896c494d107e34bc0155bec0188533d6954f1"
+sha256_texto: "548640dd9d62f8357de9eff61c57b9025ec271e2b48fa4c13e21f69a389d5f2f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSEPHINA C. VAROLLO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Josephina C. Varollo” a Rua 2 do Jardim Planalto (de Viracopos), com início na Rua 1 e término na Avenida 18.
+**Artigo 1º** - Fica denominada “Rua Josephina C. Varollo” a Rua 2 do Jardim Planalto (de Viracopos), com início na Rua 1 e término na Avenida 18.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

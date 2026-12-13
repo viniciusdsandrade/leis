@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12701"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12701/12701_texto_integral.pdf"
 sha256_fonte: "451fbcbc393b72392334c2cf7e4942386b486488c2ddfbb9352fa6863970a6e3"
-sha256_texto: "ca4d004bd6059df79097a7e96c71b94dac7809242f28f907d8073ed02bf9aeb8"
+sha256_texto: "8f0ca9f8a0d0f17e2b904002abe90216c77f516c1d95906a7cf093c46f7eb57a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA KÁTIA ROGÉRIA SOARES BARBOSA, UMA PRAÇA PÚBLICA DO MUNICIPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça Kátia Rogéria Soares Barbosa, a Praça 04 do Jardim Santa Amália, contornada pelas Ruas: Danilo Bonturi, Galdino Moraes, Júlio S.Mota e Ítalo Franceschini.
+**Artigo 1º** - Fica denominada Praça Kátia Rogéria Soares Barbosa, a Praça 04 do Jardim Santa Amália, contornada pelas Ruas: Danilo Bonturi, Galdino Moraes, Júlio S.Mota e Ítalo Franceschini.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 DE JULHO DE 1992.
 

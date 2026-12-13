@@ -2612,7 +2612,7 @@
     },
     {
       "path": "reguladores/bcb/instrucoes-normativas/2023/in-bcb-428-2023.md",
-      "sha256_md": "c99cd8fd11ec9404682f1545417330905956341675ae216a3f45371cafbbb9af",
+      "sha256_md": "85cacd120aa869aa2829c72b0b76d7ca5576fe74ba7d6725d46a5c511b14664d",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Anexo próprio referido pelo normativo ausente do texto do portal: folhas, modelos, instruções ou tabelas citadas sem o corpo do objeto.",
       "evidencia": {
@@ -2628,7 +2628,7 @@
     },
     {
       "path": "reguladores/bcb/instrucoes-normativas/2023/in-bcb-429-2023.md",
-      "sha256_md": "7c602b8823f53d866735f3602418e6fd12466452357592a05bcd2bd6f7f7a549",
+      "sha256_md": "f9bcee2611261a3fff7f38e2c2b4de16775ca00d2523e82b97fa43e62b906564",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Anexo próprio referido pelo normativo ausente do texto do portal: folhas, modelos, instruções ou tabelas citadas sem o corpo do objeto.",
       "evidencia": {

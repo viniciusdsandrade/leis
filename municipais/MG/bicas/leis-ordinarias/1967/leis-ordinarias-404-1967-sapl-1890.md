@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1890"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/494/text"
 sha256_fonte: "aec1b8e73088b4714f0d60db87dd1cda131e4be7ea5302e7a137bdc293b2c414"
-sha256_texto: "f418b5a9f9a158bc29af3acc867ce777ffba5fb885ccd8a5dfc9884dd9d8a839"
+sha256_texto: "cb1bc4797d8a32d04f9e3f4ef54047120b039302f99caea23241b9fe5a32480d"
 capturado_em_fonte: "2026-10-27T17:26:04.816647-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -158,7 +158,7 @@ Integram o serviço de Educação e Cultura as unidades escolares.
 
 Art. 8º.
 
-Aos servidores urbanos compete executar as atividades relativas  à manutenção da limpeza pública da cidade;à administração dos cemitérios;à manutenção dos parques e jardins e da arborização;à manutenção dos serviços públicos municipais de abastecimento, como mercados, feiras e matadouros; à fiscalização dos serviços públicos concedidos ou permitidos e à manutenção da Guarda Municipal.
+Aos servidores urbanos compete executar as atividades relativas à manutenção da limpeza pública da cidade;à administração dos cemitérios;à manutenção dos parques e jardins e da arborização;à manutenção dos serviços públicos municipais de abastecimento, como mercados, feiras e matadouros; à fiscalização dos serviços públicos concedidos ou permitidos e à manutenção da Guarda Municipal.
 
 
 Art. 9º.

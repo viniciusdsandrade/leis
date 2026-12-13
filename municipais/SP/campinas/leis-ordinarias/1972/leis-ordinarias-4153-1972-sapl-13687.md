@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 28154 , PLO 76
 fonte: "https://sapl.campinas.sp.leg.br/norma/13687"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13687/13687_texto_integral.pdf"
 sha256_fonte: "fa2c72aab6ef1ad54500f70ad081aae942bfdab782c88b4c618e5d8c49363840"
-sha256_texto: "24e685cd17605a101d46478181082ae35757e289a6aaf2ed51a52708313c18ff"
+sha256_texto: "10085f875809815e52febac4341a2ca07f24f472a976df0797ac68ae1d3eb196"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,17 +27,17 @@ A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, DE ACORDO C
 
 “Área situada no Parque Itália, quarteirão nº 1791, com 2.643,50 m², medindo 5,00m pelo alinhamento da rua Projetada, 46,00m lateralmente à direita, divisando com terreno de propriedade municipal, 74,90m divisando com os lotes da Vila são José, 41,00m lateralmente à esquerda pelo alinhamento da rua Prudente de Moraes”.
 
-**Artigo 2º** ­ Fica a Prefeitura Municipal de Campinas autorizada a doar a área de terreno acima descrita à “União Espírita Guarany”, para construção de uma sede de assistência social, conforme elementos constantes do protocolado nº 18.119, de 24 de junho de 1970, em nome da Câmara Municipal de Campinas.
+**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a doar a área de terreno acima descrita à “União Espírita Guarany”, para construção de uma sede de assistência social, conforme elementos constantes do protocolado nº 18.119, de 24 de junho de 1970, em nome da Câmara Municipal de Campinas.
 
-**Artigo 3º** ­ A donatária fica obrigada a construir no prazo de cinco (5) anos, a ser contado da data da escritura de doação, a sede mencionada no artigo anterior.
+**Artigo 3º** - A donatária fica obrigada a construir no prazo de cinco (5) anos, a ser contado da data da escritura de doação, a sede mencionada no artigo anterior.
 
-Parágrafo 1º ­ Se a donatária não atender ás condições deste artigo, findo o prazo nele estipulado, o terreno, objeto desta lei, reverterá ao patrimônio municipal, sem ônus para a Prefeitura.
+Parágrafo 1º - Se a donatária não atender ás condições deste artigo, findo o prazo nele estipulado, o terreno, objeto desta lei, reverterá ao patrimônio municipal, sem ônus para a Prefeitura.
 
-Parágrafo 2º ­ Da mesma forma passarão ao patrimônio Municipal independente de indenização, o terreno e as obras nele realizadas, caso seja desvirtuada a finalidade da presente doação.
+Parágrafo 2º - Da mesma forma passarão ao patrimônio Municipal independente de indenização, o terreno e as obras nele realizadas, caso seja desvirtuada a finalidade da presente doação.
 
 **Artigo 4º** – As despesas resultantes da doação de que trata a presente lei correrão por conta da donatária.
 
-**Artigo 5º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 21 de agosto de 1971
 

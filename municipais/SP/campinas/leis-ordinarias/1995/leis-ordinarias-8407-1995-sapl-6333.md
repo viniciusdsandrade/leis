@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6333"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6333/6333_texto_integral.pdf"
 sha256_fonte: "1380a5df28e3e4e60b5ce9e87142b8da8a1584516b9ae59303efe2a536a0b0a4"
-sha256_texto: "3174ff96e3b078f11ee39cd60fff1b20d586fcd3b93df24d946b5adf5c2c407e"
+sha256_texto: "9d2f911b2302f2e587875791bad2241c977f090494d4d641a4c250539e78d5c8"
 baixado_em: "2026-10-30"
 ---
 
@@ -93,7 +93,7 @@ emprego dos meios próprios de combate ao fogo e de busca de salvamento.
 
 **Artigo 6o** – O Município se obriga a cobrar uma taxa especifica para manutenção de serviços de bombeiros.
 
-**Artigo 7o** – O Município poderá atribuir gratificação mensal “pró­labore” aos integrantes da guarnição do Corpo de Bombeiros, fixada por lei.
+**Artigo 7o** – O Município poderá atribuir gratificação mensal “pró-labore” aos integrantes da guarnição do Corpo de Bombeiros, fixada por lei.
 
 **Artigo 8o** – As despesas decorrentes desta lei a cargo da municipalidade, correrão por conta de dotações orçamentárias próprias do orçamento vigente, suplementadas se necessário.
 

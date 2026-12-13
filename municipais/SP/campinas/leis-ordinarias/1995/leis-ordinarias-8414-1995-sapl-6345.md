@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6345"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6345/6345_texto_integral.pdf"
 sha256_fonte: "cf3d8787cbcd8dff84a67fe0a0b11046ccf6c60411a7b7602890638e613bbcf4"
-sha256_texto: "a371ffbdf2495b6b4fb4a158b418524d814a4bea2cc0c1fcf0c07f4bfa402349"
+sha256_texto: "bd64d508d377a264dd52f0bf5535ced395799ad85ed28dec2c05a4a989149516"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 **Artigo 1o** – O artigo 8o, “caput”, da Lei n. 7994, de 04 de agosto de 1994, que dispõe sobre as diretrizes para a elaboração orçamentária do exercício de 1995, estabelecendo prioridades e dá outras providências, passa a vigorar com a seguinte redação, mantido o seu atual parágrafo único:
 
-“Artigo 8o – A Proposta Orçamentária do Poder Legislativo será encaminhada ao Poder Executivo para inclusão do Projeto de lei do orçamento de 1995, respeitando­se o índice mínimo de 3,2% (três virgula dois por cento) do mesmo”
+“Artigo 8o – A Proposta Orçamentária do Poder Legislativo será encaminhada ao Poder Executivo para inclusão do Projeto de lei do orçamento de 1995, respeitando-se o índice mínimo de 3,2% (três virgula dois por cento) do mesmo”
 
 **Artigo 2o** – Fica acrescido ao Anexo (demonstrativo dos Projetos por Função de Governo – Lei de Diretrizes Orçamentárias 1995) da citada lei n. 7994/94 o seguinte item:
 
@@ -45,7 +45,7 @@ FONTE
 
 CÓDIGO NOME DO PROJETO COD. (%) CUSTO EM Cr$/1
 
-\*\* FUNÇAO: 13 – SAÚDE E SANEAMENTO 0011 CONSTRUÇAO DO HOSPITAL 07 18,75 1.920.000.000 GERAL DA VILA AEROPORTO 03 18,25 OURO VERDE) SAR­OESTE 0337 AMPLIAÇAO DO HOSPITAL MUNICIPAL DR. MÁRIO GATTI 03 100,00 431.340.000
+\*\* FUNÇAO: 13 – SAÚDE E SANEAMENTO 0011 CONSTRUÇAO DO HOSPITAL 07 18,75 1.920.000.000 GERAL DA VILA AEROPORTO 03 18,25 OURO VERDE) SAR-OESTE 0337 AMPLIAÇAO DO HOSPITAL MUNICIPAL DR. MÁRIO GATTI 03 100,00 431.340.000
 
 ÁREA: 05 HABITACAO E URBANISMO
 
@@ -57,7 +57,7 @@ CÓDIGO FONTE NOME DO PROJETO COD (%) CUSTO EM CR$/1
 
 03 25,00 0148 ATERRO SANITÁRIO DELTA II 01 70,00 274.500.000 03 30,00
 
-.................................................................................................................................... ÁREA: 12 INFRA­ESTRUTURA URBANA FONTE CÓDIGO NOME DO PROJETO COD. (%) CUSTO EM CR$/1
+.................................................................................................................................... ÁREA: 12 INFRA-ESTRUTURA URBANA FONTE CÓDIGO NOME DO PROJETO COD. (%) CUSTO EM CR$/1
 
 FUNÇAO 13 – SAÚDE E SANEAMENTO 01 10,00 140.000.000 SANEAMENTO E DRENAGEM DA BACIA CÓRREGO PIÇARRAO 03 90,00
 

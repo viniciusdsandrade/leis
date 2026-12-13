@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7868"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7868/7868_texto_integral.pdf"
 sha256_fonte: "4abddea007d9663a78c531c7394af842ef1b5282bd0dba14f6e7dbed7a14e992"
-sha256_texto: "b808d4b13e3a5ad0a5fb713ce84760dac72e22e633d8f77b9988d50e5d04283c"
+sha256_texto: "910fbd60a71aa4b82d68e0341b1a2b41cdccfd389e2ce9ee1bcdecf230cfdec2"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,13 +25,13 @@ AUTORIZA O PODER EXECUTIVO A CONCEDER BOLSAS DE ESTUDOS A ESTUDANTES QUE ALCANÇ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas , sanciono e promulgo a seguinte lei:
 
-ARTIGO 1º ­ Fica o poder executivo autorizado a conceder bolsas de estudos a estudantes de todos os níveis que alcancem índices olímpicos em qualquer modalidade esportiva.
+ARTIGO 1º - Fica o poder executivo autorizado a conceder bolsas de estudos a estudantes de todos os níveis que alcancem índices olímpicos em qualquer modalidade esportiva.
 
-ARTIGO 2º ­ A verba destinada à execução do presente programa de incentivo ao desenvolvimento do desporto amador, será prevista em dotação orçamentária própria da Secretaria de Cultura do Município.
+ARTIGO 2º - A verba destinada à execução do presente programa de incentivo ao desenvolvimento do desporto amador, será prevista em dotação orçamentária própria da Secretaria de Cultura do Município.
 
-ARTIGO 3º ­ O Executivo terá 90 dias para regulamentar a presente lei.
+ARTIGO 3º - O Executivo terá 90 dias para regulamentar a presente lei.
 
-ARTIGO 4º ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+ARTIGO 4º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de dezembro de 1993
 

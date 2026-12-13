@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6509"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6509/6509_texto_integral.pdf"
 sha256_fonte: "d8e5ec5497276685891d942b5912d95024d2b674399a029583d85cd9dc8a7583"
-sha256_texto: "c37e69d9723c4d27f1b6764ec629bfb912aa10556b42a161fc63820af3a82e9d"
+sha256_texto: "a4ed4628ab0a7914ef163805071f42017e72f37b722c63e2d600e343ea126117"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MONSENHOR LUIZ FERNANDES DE ABREU UMA VIA PÚBLICA DO MUNICÍPIO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ ­ Fica denominada Rua Monsenhor Luiz Fernandes de Abreu a Avenida A do Jardim do Lago continuação, com início na Rua 3 A e término na Rodovia Lix da Cunha (SP­ 73). (ALTERADO PELA LEI 8783)
+**Artigo 1º** - - Fica denominada Rua Monsenhor Luiz Fernandes de Abreu a Avenida A do Jardim do Lago continuação, com início na Rua 3 A e término na Rodovia Lix da Cunha (SP- 73). (ALTERADO PELA LEI 8783)
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995 JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal
 

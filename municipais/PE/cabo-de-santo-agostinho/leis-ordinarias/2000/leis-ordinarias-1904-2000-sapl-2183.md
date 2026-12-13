@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2183"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2120/text"
 sha256_fonte: "ccd6346f8f31c26887975cb3aa87ed184f389717754edcd7cef1f1bbb68eb1f4"
-sha256_texto: "a70f49be0db809fef21bafb69be1815be8134c0207fff8ead20cfe6da088552a"
+sha256_texto: "c4665cd90f6bd600b74557c4670601fab12136b809520bc779bda17838962675"
 capturado_em_fonte: "2026-10-27T21:49:55.018267-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -26,7 +26,7 @@ DÁ NOME DE RUAS, FAÇO SABER QUE A CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO
 
 Art. 1º.
 
-Ficam denominadas de ruas THOMÁZ ALVES DE SENA, A Rua Projetada H-2; ESTER ALVES DOS SANTOS, a Rua Pro­jetada E-2, e AMARO PEDRO DA SILVA, a Rua Projetada F-2, todas integrantes do Loteamento Praia de Gaibu, deste município.
+Ficam denominadas de ruas THOMÁZ ALVES DE SENA, A Rua Projetada H-2; ESTER ALVES DOS SANTOS, a Rua Projetada E-2, e AMARO PEDRO DA SILVA, a Rua Projetada F-2, todas integrantes do Loteamento Praia de Gaibu, deste município.
 
 
 Art. 2º.

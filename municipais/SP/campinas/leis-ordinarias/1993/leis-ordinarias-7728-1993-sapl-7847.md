@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7847"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7847/7847_texto_integral.pdf"
 sha256_fonte: "c91007e6850aa26c7d4a0ac5cbe6f0e569a4ac9b70d2dc5f94a4a8ede809c7b9"
-sha256_texto: "0eb2e123fa291794afc3ca93eae127fb105f67f39f51961cb89bb654cf0ea054"
+sha256_texto: "4dd2b4e59e6f8050d3b6c94a327ad5b0131f5f12250425df541fe36039f83296"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA A RESOLUÇÃO N° 990, DE 25 DE MAIO DE 1937 QUE FAZ DOAÇÃO DE TERRENO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica revogada a Resolução n° 990, de 25 de Maio de 1937 que faz doação de terreno ao Estado, alterada pela lei n° 582, de 10 de Novembro de 1951.
+**Artigo 1º** - Fica revogada a Resolução n° 990, de 25 de Maio de 1937 que faz doação de terreno ao Estado, alterada pela lei n° 582, de 10 de Novembro de 1951.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
 
 PAÇO MUNICIPAL,
 

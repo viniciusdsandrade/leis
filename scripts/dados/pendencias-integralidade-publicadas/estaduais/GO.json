@@ -158218,7 +158218,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2025/dec-10705-2025-id110809.md",
-      "sha256_md": "19e131f86f4c50bb27c8258bbfba3b6b4b91e28540f7a66755603aba4e1c1c93",
+      "sha256_md": "3d7909a5582707d221ff161919c2727e8f1768383098909f1a382b3f40c5ab86",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -350753,7 +350753,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/2009/lei-16676-2009-id88387.md",
-      "sha256_md": "18f303d07ada1128a69316a2a3ace77b7915f658ff175e2f4eec961338f90a4a",
+      "sha256_md": "098bfc441f6dd8e1c0c1ae775acc157e3b3408659e674a8a707538b93a2ba1f0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
       "evidencia": {

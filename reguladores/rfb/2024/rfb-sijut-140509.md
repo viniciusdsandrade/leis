@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140509
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140509"
-sha256_texto: "41ad4b1daa4b61a8f7b555fcd95416eb708042c20954bc145e00f0ce64ce6f91"
+sha256_texto: "ff781e3abaf724fb1f04b610d66283d245fb7ead0a65e0a81d0bf7e174a0b5c7"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 99015, de 12 de setembro de 2024
@@ -25,7 +25,7 @@ A isenção do IPI, prevista no art. 81, inciso III, do Decreto nº 7.212, de 20
 CRÉDITO. ANULAÇÃO. PRODUTO NACIONALIZADO. REMESSA. ZONA FRANCA DE MANAUS.  
 Os créditos relativos ao IPI pago no desembaraço aduaneiro dos produtos originários e procedentes de países signatários do GATT/OMC, ou que a ele tenham aderido, deverão ser anulados pelo importador em sua escrita fiscal, mediante estorno, quando, posteriormente, remeter esses produtos nacionalizados à Zona Franca de Manaus, com a isenção de que trata o inciso III do art. 81 do Decreto nº 7.212, de 2010 (RIPI/2010), c/c a suspensão prevista no art. 84 do mesmo Regulamento. Não há previsão legal para manutenção do crédito nessas situações.  
 SOLUÇÃO DE CONSULTA VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 37, de 29 de novembro de 2013.  
-Dispositivos Legais: Constituição Federal de 1988, art. 5º, § 2º; Lei nº 5.172, de 1966 ­ CTN, art. 46, inciso II, e art. 98; Acordo Geral de Tarifas Aduaneiras e Comércio (GATT), Artigo III, parágrafo 2 (Lei nº 313, de 1948); Decreto-lei nº 288, de 1967, art. 4º; Lei nº 8.387, de 1991, art.4º; Decreto nº 7.212, de 2010 ­ Ripi/2010, art.81, inciso III, c/c art. 84.
+Dispositivos Legais: Constituição Federal de 1988, art. 5º, § 2º; Lei nº 5.172, de 1966 - CTN, art. 46, inciso II, e art. 98; Acordo Geral de Tarifas Aduaneiras e Comércio (GATT), Artigo III, parágrafo 2 (Lei nº 313, de 1948); Decreto-lei nº 288, de 1967, art. 4º; Lei nº 8.387, de 1991, art.4º; Decreto nº 7.212, de 2010 - Ripi/2010, art.81, inciso III, c/c art. 84.
 
 OTHONIEL LUCAS DE SOUSA JUNIOR  
 Coordenador de Tributos sobre a Receita Bruta e Produtos Industrializados

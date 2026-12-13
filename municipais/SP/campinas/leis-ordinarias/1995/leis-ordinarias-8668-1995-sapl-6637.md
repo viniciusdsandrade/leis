@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6637"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6637/6637_texto_integral.pdf"
 sha256_fonte: "1a6c4bd18662bf48aad21831b6bbf2c6d88ba0f57df514ff63065985752a2e0d"
-sha256_texto: "278850e9f20a8283d462e82a669e0f72056ff34be494a3a29341ba362fe7c84e"
+sha256_texto: "44443f618e11a65ec3ebf5c24a7845659cdde2215f78e9a7f6bc475e2da2d05d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ÂNGELO BERTAZZOLI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada RUA ÂNGELO BERTAZZOLl a Rua 15 do Residencial Arboreto Jequitibás, no Distrito de Sousas, com início na rua 14 e término no balão de retorno.
+**Artigo 1º** - Fica denominada RUA ÂNGELO BERTAZZOLl a Rua 15 do Residencial Arboreto Jequitibás, no Distrito de Sousas, com início na rua 14 e término no balão de retorno.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de dezembro de 1995
 

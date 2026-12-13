@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 108/62, PROCESSO 15
 fonte: "https://sapl.campinas.sp.leg.br/norma/13801"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13801/13801_texto_integral.pdf"
 sha256_fonte: "201cf88c87584301fd9267a8e4afc03582787481e62e4868b70fa540cc512ad8"
-sha256_texto: "2b079970b03ff397305146f22cf32c44d35ff91f41551f69ebfa57bd902444af"
+sha256_texto: "07c1a707ae74097058c280f5bbcc32862db4220962c5e92cf64bad2ac929ec57"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DA O NOME DE JOÃO BATISTA SIGNORI A UMA RUA DA CIDADE
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada JOÃO BATISTA SIGNORI a rua formada pela 2º travessa da AVENIDA IMPERATRIZ LEOPOLDINA e RUA 3 da VILA DEL, que tem inicio na AVENIDA IMPERATRIZ LEOPOLDINA e termino na RUA BUARQUE DE MACEDO
+**Artigo 1º** - Fica denominada JOÃO BATISTA SIGNORI a rua formada pela 2º travessa da AVENIDA IMPERATRIZ LEOPOLDINA e RUA 3 da VILA DEL, que tem inicio na AVENIDA IMPERATRIZ LEOPOLDINA e termino na RUA BUARQUE DE MACEDO
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 13 de julho de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

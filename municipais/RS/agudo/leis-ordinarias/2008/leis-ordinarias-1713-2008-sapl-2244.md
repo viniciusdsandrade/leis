@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.agudo.rs.leg.br/norma/2244"
 fonte_texto: "https://sapl.agudo.rs.leg.br/ta/814/text"
 sha256_fonte: "9b2c273dd822373449dc52d3de4b48cb1338eaaea7ef0c9d6107a95774ae6907"
-sha256_texto: "6c9fcae389c41ab5c349bae128b434963d8bf61e9d52dd7e7f9a6f6ad85ae826"
+sha256_texto: "c9cd32e08042c9ca2228812ff129cab55c2bef0477d365f237587d2b239a7f31"
 capturado_em_fonte: "2026-10-27T20:35:35.315697-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICÍPIO DE AGUDO, ESTADO DO RIO GRANDE DO SUL, faço saber que 
 
 Art. 1º.
 
-Fica o Poder Executivo autorizado a conceder auxílio no valor de R$ 10.000,00 (dez mil reais), à Associação Hospital Agudo, pessoa jurídica de direito privado, entidade filantrópica sem fins lucrativos, inscrita no CNPJ sob o nº 87.068.094/0001­19, mediante convênio, na forma estabelecida pelo artigo 116 da Lei Federal nº 8.666/93.
+Fica o Poder Executivo autorizado a conceder auxílio no valor de R$ 10.000,00 (dez mil reais), à Associação Hospital Agudo, pessoa jurídica de direito privado, entidade filantrópica sem fins lucrativos, inscrita no CNPJ sob o nº 87.068.094/000119, mediante convênio, na forma estabelecida pelo artigo 116 da Lei Federal nº 8.666/93.
 
 
 Art. 2º.
@@ -46,8 +46,8 @@ Art. 4º.
 
 As despesas decorrentes da presente Lei, correrão a conta da seguinte dotação orçamentária especialmente criada:  
 08 – SECRETARIA DA SAÚDE  
-2.020 ­ Concessão de Auxílio Para a Saúde  
-4.4.90.42.00.00.00 ­ Auxílios (542)......................R$ 10.000,00
+2.020 - Concessão de Auxílio Para a Saúde  
+4.4.90.42.00.00.00 - Auxílios (542)......................R$ 10.000,00
 
 
 Art. 5º.

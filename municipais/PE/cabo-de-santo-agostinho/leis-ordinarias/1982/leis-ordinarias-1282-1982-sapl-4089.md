@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4089"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4139/text"
 sha256_fonte: "841cb57ebae36e01181521846f9df9608f8d96e4f25e4c94c0843f1c011bdfc8"
-sha256_texto: "fb6942f3f1371e2da69f261590e7bbbd72197e60686182644ecb0195a1f00436"
+sha256_texto: "0ce9e89fa3e1cc901974e9f5bc0a517831d2d4a1b74e934856e84d9477c8f8db"
 capturado_em_fonte: "2026-10-27T22:08:20.516096-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.282, de 20 de maio de 1982
 
-DÁ-SE O NOME DE PRAÇA DA BÍBLIA & PRAÇA DA AVENIDA HISTORIA­DOR PEREIRA DA COSTA.
+DÁ-SE O NOME DE PRAÇA DA BÍBLIA & PRAÇA DA AVENIDA HISTORIADOR PEREIRA DA COSTA.
 
 
 O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ ALBERTO DE LIMA, no uso de suas atribuições legais, faço saber que a Câmara Municipal do Cabo, aprovou e eu sanciono a seguinte Leis:
@@ -34,7 +34,7 @@ Fica denominada de Praça da Bíblia a Praça da Avenida Historiador Pereira da 
 
 Art. 2º.
 
-Esta Lei entrará em vigor na data de sua publicação, revo­gadas as disposições em contrário.
+Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 
 PALÁCIO CONDE DA BOA VISTA, em 20 de maio de 1982.  

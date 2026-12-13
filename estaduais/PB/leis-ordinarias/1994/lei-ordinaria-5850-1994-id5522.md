@@ -41,4 +41,4 @@ Art . 29 - Est a Lei ent ra em vig or na dat a de sua pub lica ção , rev oga d
 
 PALÁCIO DO GOVERNO DO ESTADO DA PAR A!B A, em Joã o Pes soa , 07 de cj}aneircro de 199 4; 106 9 da Pro cla ma ção da Re púb lica ,
 
-.e\_~c­ CICERO DE GOVERNADOR E
+.e\_~c- CICERO DE GOVERNADOR E

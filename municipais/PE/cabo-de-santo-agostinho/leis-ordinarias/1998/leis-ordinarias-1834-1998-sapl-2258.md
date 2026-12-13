@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2258"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2186/text"
 sha256_fonte: "e2ced647e684f2c0b806e70b71e1d72b13f6b207ff5fb75e996b14d19bcaa493"
-sha256_texto: "eeeceeb936b1fcf2b6921ad0cf9b86634c5cc125d7c620b9be781601f8f0721b"
+sha256_texto: "b796b25a6f7b58b78185695e005b414760931afd624fde6ec0ad4fb112717b0d"
 capturado_em_fonte: "2026-10-27T21:52:17.127300-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Passa á denominar-se posto DR. JAMACI MEDEIROS o posto 24 horas do Distrito de 
 
 Art. 2º.
 
-Esta lei entra em vigor na data de sua publicação, revogan­do-se as disposições em contrário.
+Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 
 Palácio Conde da Boa Vista, 10 de novembro de 1998.  

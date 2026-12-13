@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 75/64 PROCESSO 1824
 fonte: "https://sapl.campinas.sp.leg.br/norma/13385"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13385/13385_texto_integral.pdf"
 sha256_fonte: "5eaa9b12a85b084e862a383cedd81638e788b9cb615055b383c45c4c280541c7"
-sha256_texto: "1c8a43176243a2fdc23228c3242c56ffd4f0e4a2e206b2730aba53cb762e695f"
+sha256_texto: "cb89213be963a33298ebfb0b44592674523cde35928e9e280539f7ff97e1cdd9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ DETERMINA EXAMES DE ACUIDADE VISUAL PARA ALUNOS DE ESCOLAS MUNICIPAIS.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ No início de cada ano letivo, todos os alunos das escolas municipais, ficam obrigados, ao exame da vista (acuidade visual).
+Artigo 1°- No início de cada ano letivo, todos os alunos das escolas municipais, ficam obrigados, ao exame da vista (acuidade visual).
 
-Artigo 2°­ O exame a que se refere o artigo 1° será feito pelos professores, na própria escola, mediante a “Escala Tipográfica decimal do Dr. Menayer”, estabelecida para a distância de cinco metros e que dá a acuidade da vista em décimos de unidade.
+Artigo 2°- O exame a que se refere o artigo 1° será feito pelos professores, na própria escola, mediante a “Escala Tipográfica decimal do Dr. Menayer”, estabelecida para a distância de cinco metros e que dá a acuidade da vista em décimos de unidade.
 
-Artigo 3°­ Os alunos portadores de “déficit” visual serão encaminhados a exame especializado (oculista), no Centro de Saúde, por médico indicado pelo Executivo Municipal desde que não haja ônus para os referidos alunos.
+Artigo 3°- Os alunos portadores de “déficit” visual serão encaminhados a exame especializado (oculista), no Centro de Saúde, por médico indicado pelo Executivo Municipal desde que não haja ônus para os referidos alunos.
 
-Artigo 4°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 29 de dezembro de 1964.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140595
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140595"
-sha256_texto: "c65425e9933e7e13c57131148418e5e623c60d4cc88b1e15ad0995957f33894b"
+sha256_texto: "6dfef9a908d134a02eb9cb39e42666f18a05fbd47e974374e7fc3526263979af"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 261, de 17 de setembro de 2024
@@ -31,18 +31,18 @@ Assunto: Contribuição Social sobre o Lucro Líquido - CSLL
 INCIDÊNCIA NA FONTE. SERVIÇOS DE SUBSTITUIÇÃO DE PISOS CERÂMICOS.  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da CSLL prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da CSLL prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Contribuição para o PIS/Pasep  
 INCIDÊNCIA NA FONTE. SERVIÇOS DE SUBSTITUIÇÃO DE PISOS CERÂMICOS.  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da Contribuição para o PIS/Pasep prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da Contribuição para o PIS/Pasep prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da Cofins prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da Cofins prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Normas Gerais de Direito Tributário  
 CONSULTA SOBRE A INTERPRETAÇÃO DA LEGISLAÇÃO TRIBUTÁRIA FEDERAL. INEFICÁCIA PARCIAL.  

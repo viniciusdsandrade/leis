@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6555"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6555/6555_texto_integral.pdf"
 sha256_fonte: "bf651ca425ff63eed41be4729e3ae0c485bb9cf2087be5d08d15503c7aa9c9b5"
-sha256_texto: "96310752db782ba97e403c3d0bad772728ccabe0b9737c913963b3024d6f3bd3"
+sha256_texto: "77fcb58d627845ddeb8ceea0a3783918d7da0eaeac14243428c19c29a434d160"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA A PERMUTA DE ÁREA DE TERRENO DE PROPRIEDADE MUNICIPAL COM ÁREAS DE PR
 
 A Câmara Municipal de Campinas aprovou e eu, Prefeito Municipal de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas, autorizada a permutar lotes de terreno de sua propriedade, com glebas de propriedade de Maria D'Arc Alves de Castro, a seguir descritos e caracterizados:
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas, autorizada a permutar lotes de terreno de sua propriedade, com glebas de propriedade de Maria D'Arc Alves de Castro, a seguir descritos e caracterizados:
 
-I ­ "Lotes de propriedade da Prefeitura Municipal:
+I - "Lotes de propriedade da Prefeitura Municipal:
 
 a) Lote 2, localizado na quadra 9, quarteirão 3.937, do Cadastro Municipal,
 
@@ -79,7 +79,7 @@ o) Lote 13, localizado na quadra 8, quarteirão 3.936, do Cadastro Municipal,
 
 loteamento Jardim Centenário, com área de 259,20 m2 e as seguinte medidas: 14,00m de frente pelo alinhamento da Rua Augusto Diniz Soares; 18,00m lateralmente a direita, onde confronta com o lote 12 da mesma quadra; 14,00m aos fundos, onde confronta com os lotes 11 e 15 da mesma quadra; 18,75m lateralmente a esquerda, onde confronta com o lote 14 da mesma quadra”.
 
-II ­ Glebas de propriedade de Maria D' Arc Alves de Castro.
+II - Glebas de propriedade de Maria D' Arc Alves de Castro.
 
 a)"Gleba de terras desmembradas de maior área da Fazenda Tapera, designada
 
@@ -93,15 +93,15 @@ c) Gleba de terras sob nº 6 da Fazenda Tapera, com frente para uma rua
 
 projetada, medindo 86,20m de frente; 88,50m nos fundos; 83,10m de um lado e, 65, 10m de outro, com área de 6.380,00 m2, confrontando com as glebas 4, 5 e 7".
 
-**Artigo 2º** ­ Não haverá reposição de qualquer espécie entre as partes permutantes.
+**Artigo 2º** - Não haverá reposição de qualquer espécie entre as partes permutantes.
 
-**Artigo 3o** ­ A escritura será lavrada no prazo de 60 (sessenta) dias, contados da publicação desta lei.
+**Artigo 3o** - A escritura será lavrada no prazo de 60 (sessenta) dias, contados da publicação desta lei.
 
-**Artigo 4º** ­ As despesas decorrentes da permuta autorizada por esta lei, serão divididas proporcionalmente entre os permutantes, e o pagamento do Imposto sobre Transmissão de Bens Imóveis referentes às arcas descritas no item 1 do artigo 1o, ficarão a cargo de Maria D'Arc Alves de Castro.
+**Artigo 4º** - As despesas decorrentes da permuta autorizada por esta lei, serão divididas proporcionalmente entre os permutantes, e o pagamento do Imposto sobre Transmissão de Bens Imóveis referentes às arcas descritas no item 1 do artigo 1o, ficarão a cargo de Maria D'Arc Alves de Castro.
 
-**Artigo 5º** ­ As despesas de responsabilidade da Prefeitura Municipal de Campinas correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário.
+**Artigo 5º** - As despesas de responsabilidade da Prefeitura Municipal de Campinas correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário.
 
-**Artigo 6º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 6º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal. 04 de dezembro de 1995
 

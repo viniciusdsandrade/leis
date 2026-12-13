@@ -279,25 +279,25 @@ h) código de projeto e ano de edição.
 
 a) Prontuário da caldeira, fornecido por seu fabricante, contendo as seguintes informações:
 
-­ código de projeto e ano de edição;
+ código de projeto e ano de edição;
 
-­ especificação dos materiais;
+ especificação dos materiais;
 
-­ procedimentos utilizados na fabricação, montagem e inspeção final;
+ procedimentos utilizados na fabricação, montagem e inspeção final;
 
-­ metodologia para estabelecimento da PMTA;
+ metodologia para estabelecimento da PMTA;
 
-­ registros da execução do teste hidrostático de fabricação;
+ registros da execução do teste hidrostático de fabricação;
 
-­ conjunto de desenhos e demais dados necessários para o monitoramento da vida útil da caldeira;
+ conjunto de desenhos e demais dados necessários para o monitoramento da vida útil da caldeira;
 
-­ características funcionais;
+ características funcionais;
 
-­ dados dos dispositivos de segurança;
+ dados dos dispositivos de segurança;
 
-­ ano de fabricação;
+ ano de fabricação;
 
-­ categoria da caldeira;
+ categoria da caldeira;
 
 b) Registro de Segurança, em conformidade com o subitem 13.4.1.9;
 
@@ -333,13 +333,13 @@ b) as ocorrências de inspeções de segurança inicial, periódica e extraordin
 
 a) estar afastada de, no mínimo, 3,0 m (três metros) de:
 
-­ outras instalações do estabelecimento;
+ outras instalações do estabelecimento;
 
-­ de depósitos de combustíveis, excetuando-se reservatórios para partida com até 2 000 L (dois mil litros) de capacidade;
+ de depósitos de combustíveis, excetuando-se reservatórios para partida com até 2 000 L (dois mil litros) de capacidade;
 
-­ do limite de propriedade de terceiros;
+ do limite de propriedade de terceiros;
 
-­ do limite com as vias públicas;
+ do limite com as vias públicas;
 
 b) dispor de pelo menos 2 (duas) saídas amplas, permanentemente desobstruídas, sinalizadas e dispostas em direções distintas;
 
@@ -579,29 +579,29 @@ a) os fluidos contidos nos vasos de pressão são classificados conforme descrit
 
 Classe A:
 
-­ fluidos inflamáveis;
+ fluidos inflamáveis;
 
-­ fluidos combustíveis com temperatura superior ou igual a 200 ºC (duzentos graus Celsius);
+ fluidos combustíveis com temperatura superior ou igual a 200 ºC (duzentos graus Celsius);
 
-­ fluidos tóxicos com limite de tolerância igual ou inferior a 20 ppm (vinte partes por milhão);
+ fluidos tóxicos com limite de tolerância igual ou inferior a 20 ppm (vinte partes por milhão);
 
-­ hidrogênio;
+ hidrogênio;
 
-­ acetileno.
+ acetileno.
 
 Classe B:
 
-­ fluidos combustíveis com temperatura inferior a 200 ºC (duzentos graus Celsius);
+ fluidos combustíveis com temperatura inferior a 200 ºC (duzentos graus Celsius);
 
-­ fluidos tóxicos com limite de tolerância superior a 20 ppm (vinte partes por milhão).
+ fluidos tóxicos com limite de tolerância superior a 20 ppm (vinte partes por milhão).
 
 Classe C:
 
-­ vapor de água, gases asfixiantes simples ou ar comprimido.
+ vapor de água, gases asfixiantes simples ou ar comprimido.
 
 Classe D:
 
-­ outro fluido não enquadrado acima.
+ outro fluido não enquadrado acima.
 
 b) quando se tratar de mistura deve ser considerado para fins de classificação o fluido que apresentar maior risco aos trabalhadores e instalações, considerando-se sua toxicidade, inflamabilidade e concentração.
 
@@ -659,27 +659,27 @@ f) código de projeto e ano de edição.
 
 a) prontuário do vaso de pressão a ser fornecido pelo fabricante, contendo as seguintes informações:
 
-­ código de projeto e ano de edição;
+ código de projeto e ano de edição;
 
-­ especificação dos materiais;
+ especificação dos materiais;
 
-­ procedimentos utilizados na fabricação, montagem e inspeção final;
+ procedimentos utilizados na fabricação, montagem e inspeção final;
 
-­ metodologia para estabelecimento da PMTA;
+ metodologia para estabelecimento da PMTA;
 
-­ conjunto de desenhos e demais dados necessários para o monitoramento da sua vida útil;
+ conjunto de desenhos e demais dados necessários para o monitoramento da sua vida útil;
 
-­ pressão máxima de operação;
+ pressão máxima de operação;
 
-­ registros documentais do teste hidrostático;
+ registros documentais do teste hidrostático;
 
-­ características funcionais, atualizadas pelo empregador, sempre que alteradas as originais;
+ características funcionais, atualizadas pelo empregador, sempre que alteradas as originais;
 
-­ dados dos dispositivos de segurança, atualizados pelo empregador sempre que alterados os originais;
+ dados dos dispositivos de segurança, atualizados pelo empregador sempre que alterados os originais;
 
-­ ano de fabricação;
+ ano de fabricação;
 
-­ categoria do vaso, atualizada pelo empregador sempre que alterada a original;
+ categoria do vaso, atualizada pelo empregador sempre que alterada a original;
 
 b) Registro de Segurança em conformidade com o subitem 13.5.1.8;
 

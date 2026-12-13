@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6482"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6482/6482_texto_integral.pdf"
 sha256_fonte: "adc75253f18159917c08aada9ed255f88425cc6a45df7286aaf4cdc45ef5ba25"
-sha256_texto: "2c127deb588a1e9cbd186a87705d33146c7d8a4eb829029d19c30c516d1aff97"
+sha256_texto: "311f55b60ceeab6b201338f068c2c5c92f4934397956e6fe47299badc4fa2ece"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA DR. DIBER TOBIAS DA SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Dr. Diber Tobias da Silva a Rua 12 do loteamento Conjunto Habitacional Vida Nova, com início na Rua Waldemar Silveira e término na Rua 33.
+**Artigo 1º** - Fica denominada Rua Dr. Diber Tobias da Silva a Rua 12 do loteamento Conjunto Habitacional Vida Nova, com início na Rua Waldemar Silveira e término na Rua 33.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

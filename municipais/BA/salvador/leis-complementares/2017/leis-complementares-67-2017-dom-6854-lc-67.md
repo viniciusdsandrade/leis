@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "c56bbc5d1ddc88dad43fc42311a6a0ddb31ce9d6cf1ef1f1a1022293d0b1efcf"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "a02d5af92573165361277d4aebe4267127851d54e572de042667dac73b51ca1b"
-sha256_texto: "f40c85c432da5db4cfa7055b1e9b2bd8a95b9d2d16c88be2845d1c9fe27f02ac"
+sha256_texto: "75383fb8e93d02d88f581e089b88270cdda424e0aa4be94fff781ce02335ec87"
 publicacao: "DOM nº 6854 de 02/06/2017"
 data_publicacao: 2017-06-02
 codigo_identificador: "DOM-6854-LC-67"
@@ -36,7 +36,7 @@ LEI COMPLEMENTAR Nº 067/2017 Publicada no DOM de 01/06/2017 Republicada por inc
 
 **Art. 2º** Integram a gestão do RPPS do Município os seguintes órgãos:
 
-I -o Conselho Municipal da Previdência do Servidor -­COMPRES;
+I -o Conselho Municipal da Previdência do Servidor -COMPRES;
 
 II -o Conselho Fiscal do Fundo Municipal da Previdência do Servidor;
 

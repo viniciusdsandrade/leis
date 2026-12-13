@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6454"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6454/6454_texto_integral.pdf"
 sha256_fonte: "649ed79f5ca9f27723d2e41e750a8446d66a1c2052ff9ea7b0f1bbc1a6fb9702"
-sha256_texto: "4e3450159bcb08b290840632dd8facadd892405a29ec4bd79a32e1d98bd9b943"
+sha256_texto: "56bb3b0076dc417ae2e5fb311e6853b4628057b851427336e2e73ad57a21e4db"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA OCTÁVIO MONTEIRO DE CASTRO JÚNIOR UMA VIA PÚBLICA DO MUNICÍPIO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Octávio Monteiro de Castro Júnior, parte da Rua 8 do loteamento Village Campinas, no distrito de Barão Geraldo, com início na Avenida 3 A e término no balão de retorno, entre as quadras M e L I.
+**Artigo 1º** - Fica denominada Rua Octávio Monteiro de Castro Júnior, parte da Rua 8 do loteamento Village Campinas, no distrito de Barão Geraldo, com início na Avenida 3 A e término no balão de retorno, entre as quadras M e L I.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, de 18 de outubro de 1995
 

@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "c4fd6826ce1978117dbd6beca53ca7b64e5b7afa8ec053f40af9bf9627e7b895"
-sha256_texto: "788b9abdcc924a23e06e6fa62b5679c3740d7de8211fd56cf9c1ce9594b24e57"
+sha256_texto: "2533c808559a3de683cc56c3456a7fd25849d3b2be56a50e90233cd94302c616"
 publicacao: "DOM nº 5591 de 13/04/2012"
 data_publicacao: 2012-04-13
 codigo_identificador: "DOM-5591-LO-8239"
@@ -52,7 +52,7 @@ DECRETO N' ...lZ.L.7.!i.L.... de ...l.L... de .•••.í!J?.I.i.l....... de 2
 
 lO SEXTA-FEIRA, 13DEABRILDE2012 ANO XXIV- NO 5.591 0SC1MAR ALVES TORRES SecretárioMuiclpoldo~ID, T........ oGoodo JOAQtliM JOSt 8AliiA Ml:llo"EZES Sec:redrio Mald.,.t da F...-
 
-ANEXO AO DECRETO N" Z7! 7~5 12811 T'RUt:JTURAM(J'- DOSALVADOfc. PACi:l OIWÀOI l.NIDADE PROJETO/ AlMDADF. 2LI43.... ..., U.4SI.Ol9.112S IS 451.019.1'31 TOTAl. Gl::tL\1. 4.6.9071 4.4.~.51 4.4.90.51 ... 15.000.000 .,. :UIOO.OOO ... 10.000.000 ·- ·~I ·- ·- . DECRE!O N" ..U.1.6.~... de ...U .. de ....abl:il......... de 201Z - ~-~F.....Í,o~ . AdlcloMI sup•• ....... na fonna --··-...-........ O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA. no uso de • - ~com- no utlgo SZ.- XXVII da Lei Olgfonlcs elo llunlclplo e \_....\_.... \_......, pele Lei ~1'111- ....1.113, de 21 de\_...., de 2011,- .... - ... lncleoiV, DECRETA: Artigo 1"- Fic:ll-.., ~F-. o CNclllo -1 ~. no-deR$110.0GO,OO(~a-mll-),,.­ \_ . . , . \_ a n o - a - - . Artigo 2"- A u - ~abrangida JIOI'--e a ~ ~ de -h'tot•níldo da EDCUÇio Flalca e o...-·-·-·-.............-......--elo-- -Artigo 3"· Eam-- entrio- vigor na-de- publlcltçlo. GABINETE DO PREfEm:) MUNICIPAL DO SALVADOR, am 12 de ab.-U de 2012. JOlo HENRIQUE --.. GERALDO DIAS ~USEM
+ANEXO AO DECRETO N" Z7! 7~5 12811 T'RUt:JTURAM(J'- DOSALVADOfc. PACi:l OIWÀOI l.NIDADE PROJETO/ AlMDADF. 2LI43.... ..., U.4SI.Ol9.112S IS 451.019.1'31 TOTAl. Gl::tL\1. 4.6.9071 4.4.~.51 4.4.90.51 ... 15.000.000 .,. :UIOO.OOO ... 10.000.000 ·- ·~I ·- ·- . DECRE!O N" ..U.1.6.~... de ...U .. de ....abl:il......... de 201Z - ~-~F.....Í,o~ . AdlcloMI sup•• ....... na fonna --··-...-........ O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA. no uso de • - ~com- no utlgo SZ.- XXVII da Lei Olgfonlcs elo llunlclplo e \_....\_.... \_......, pele Lei ~1'111- ....1.113, de 21 de\_...., de 2011,- .... - ... lncleoiV, DECRETA: Artigo 1"- Fic:ll-.., ~F-. o CNclllo -1 ~. no-deR$110.0GO,OO(~a-mll-),,.- \_ . . , . \_ a n o - a - - . Artigo 2"- A u - ~abrangida JIOI'--e a ~ ~ de -h'tot•níldo da EDCUÇio Flalca e o...-·-·-·-.............-......--elo-- -Artigo 3"· Eam-- entrio- vigor na-de- publlcltçlo. GABINETE DO PREfEm:) MUNICIPAL DO SALVADOR, am 12 de ab.-U de 2012. JOlo HENRIQUE --.. GERALDO DIAS ~USEM
 
 c-de eaaa CMI ·OSCIIIAR ALVES TORRES s.cr.t6rto Munlc:lf\*cle ~.Tecnologia e GeatAo JOAQUIM JOSÉ BAHIA MENEZES --Municipal da F - OI. 031.031.1001 OI. 031 OlA. 2!11 01.·031. 031. 2!21 SliS-TO"r.U. • TOTAJ.Gf:RAL ;4.UO.S2 ... 4.oi.90.S: ... ......lfO.!!l ... PilO: I V..\_.tmUI.OO ANULAÇÃO llf.l.OOO I OI).~ 10.000 ..... ·- ..... .....
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12270"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12270/12270_texto_integral.pdf"
 sha256_fonte: "e23df7988e5d77787bb8d8d5cd4e0ba49770a3981e01bc5c6fc960c27379804b"
-sha256_texto: "171d9eee62427af740221d31314015dbc5e9fabb54ead2d3137b8c40d41afe8d"
+sha256_texto: "8ff2a2ecbc2e62487d200184875e9ba3b83c445a7895adc3a35bea94f5776e7a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A "EQUIPE AZUL DO VENTO DE PARAQ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a Equipe Azul do Vento de Paraquedismo.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal a Equipe Azul do Vento de Paraquedismo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 25 de Setembro de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­ 518
+Números de Toques - 518
 

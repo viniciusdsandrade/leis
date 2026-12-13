@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/2213"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/4661/text"
 sha256_fonte: "ed9ba3b19ba05088c8e3ce3ec5ddca542e66a2ddba69952722a5ce18653ae05c"
-sha256_texto: "13a6c1ca89a6b1a33cf74ee3f821edc2073ec546c0499a2f08d67bd97c3d9e9c"
+sha256_texto: "eefb4992ece920070ccec9a48ae4c65c4466f49b65ab90dd1e364ca9e11ccb4a"
 capturado_em_fonte: "2026-10-27T22:11:44.561406-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei nº 991, de 12 de novembro de 1991
 
-"Dispõe sobre a denominação de Logra­douro Público".
+"Dispõe sobre a denominação de Logradouro Público".
 
 
 O PREFEITO DO MUNICÍPIO DE PORTO VELHO, no uso das atribuições que lhe confere no inciso IV do art. 87 da Lei Orgânica do Município de Porto Velho,

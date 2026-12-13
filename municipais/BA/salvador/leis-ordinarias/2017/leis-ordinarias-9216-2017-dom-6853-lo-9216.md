@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "4c9339f67d6733ac0f2694267c67cd52b121b7595185e0396f0a950032a3c727"
-sha256_texto: "64f812a3200feb129ce7611efbe9c2e734c035952d31e31fba744efb9569347d"
+sha256_texto: "849433f05b6e469281edc42fc42ac340fba327aa49ce8d7f7dff5409060c6d00"
 publicacao: "DOM nº 6853 de 01/06/2017"
 data_publicacao: 2017-06-01
 codigo_identificador: "DOM-6853-LO-9216"
@@ -36,7 +36,7 @@ LEI Nº 9.216/2017 Dispõe sobre a gestão do Regime Próprio de Previdência do
 
 **Art. 2º** Integram a gestão do RPPS do Município os seguintes órgãos:
 
-I -o Conselho Municipal da Previdência do Servidor -­COMPRES;
+I -o Conselho Municipal da Previdência do Servidor -COMPRES;
 
 II -o Conselho Fiscal do Fundo Municipal da Previdência do Servidor;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6433"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6433/6433_texto_integral.pdf"
 sha256_fonte: "ffa64fd0ddb21818441cc94e9ed14cd0683429291dec137f52ee052b1f28a816"
-sha256_texto: "29dab7ce85655f71b73209996c11fcdbb652809f929bc5588414fd3462b12a1c"
+sha256_texto: "a556481ce1e3947561130453e269eb5b6e26e5414078889098a195d1fcbf33f1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA EUGÊNIO FABRINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Eugênio Fabrini, a Rua 4 do loteamento Parque das Hortências, com início na Avenida 1 e término na Rua 1 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Eugênio Fabrini, a Rua 4 do loteamento Parque das Hortências, com início na Avenida 1 e término na Rua 1 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 10 de outubro de 1995
 

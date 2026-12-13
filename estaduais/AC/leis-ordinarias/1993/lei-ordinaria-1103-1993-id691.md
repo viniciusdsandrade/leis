@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1103"
 data: 1993-12-17
-ementa: "\"AUTORIZA AUMENTO DO LIMITE PARA SUPLEMENTAÇÕES ORÇAMENTÁRIAS DO EXERCÍCIO FI­NANCEIRO DE 1993 E DÁ OUTRAS PROVIDÊN­CIAS.\""
+ementa: "\"AUTORIZA AUMENTO DO LIMITE PARA SUPLEMENTAÇÕES ORÇAMENTÁRIAS DO EXERCÍCIO FINANCEIRO DE 1993 E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/691"

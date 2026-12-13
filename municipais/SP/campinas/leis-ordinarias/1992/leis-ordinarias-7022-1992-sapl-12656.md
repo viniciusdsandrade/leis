@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12656"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12656/12656_texto_integral.pdf"
 sha256_fonte: "068ed2067ecc3d77f5f7b4da84ce01397ee4765f9de74f04fc260b4ca5af08c4"
-sha256_texto: "3571a9d0300e26809de441b3e0a54c323443456b07e7986a7bb02fc6bebad20b"
+sha256_texto: "7b4f853372d26e832fc63915103314190d261fcdd4ba4a6ad0d3b0e331ecbff2"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA ARALDO DA COSTA TELLES SOBRINHO “PROF. GATO” UMA VIA PÚBLICA DO MU
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Araldo da Costa Tellles Sobrinho – “Prof. Gato” a Rua 12 do Parque Alto do Taquaral, com início na Rua 28 e término na Rua 26 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Araldo da Costa Tellles Sobrinho – “Prof. Gato” a Rua 12 do Parque Alto do Taquaral, com início na Rua 28 e término na Rua 26 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 08 de Junho de 1992
 

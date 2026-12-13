@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12055"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12055/12055_texto_integral.pdf"
 sha256_fonte: "95d8b53dbd123d614e57e41bafd94b8a0018c756176f8621141102b554bf25c1"
-sha256_texto: "019f1b6080954f0f0f7daeea416e410deb3f725f47f7decb1f668e14cebb99b4"
+sha256_texto: "596a88994d926df24278cae5d407754a66c7454d82bbe0a345db78e4c17672bb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ TRANSFERE PARA A SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS O FUNDO DE ASSISTÊNC
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O fundo de Assistência aos Parques Municipais, criado pela Lei nº 6246, de 10 de julho de 1990, fica transferido para a Secretaria de Obras e Serviços Públicos.
+**Artigo 1º** - O fundo de Assistência aos Parques Municipais, criado pela Lei nº 6246, de 10 de julho de 1990, fica transferido para a Secretaria de Obras e Serviços Públicos.
 
-**Artigo 2º** ­ Fica a Secretaria Municipal de Finanças autorizada a transpor os saldos orçamentários contabilizados pelo Fundo de Assistência aos Parques Municipais, de acordo com esta lei.
+**Artigo 2º** - Fica a Secretaria Municipal de Finanças autorizada a transpor os saldos orçamentários contabilizados pelo Fundo de Assistência aos Parques Municipais, de acordo com esta lei.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7744"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7744/7744_texto_integral.pdf"
 sha256_fonte: "e122ebe39d576ae8e8171eaebd27fa1a9f8e02087cca27439a430746647841d5"
-sha256_texto: "25d3082d77bc0159030c111af1b2bcefb7d8ecfee7d5fab027af23591d382a43"
+sha256_texto: "6de772b1b56927149bbdba97200684dc572a060ee77f5fe96e21426c525e9017"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O CLUBE RECREATIVO SOUSENSE.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal o Clube Recreativo Sousense, sediado a Rua Sete de Setembro, no Distrito de Sousas, em Campinas (SP).
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal o Clube Recreativo Sousense, sediado a Rua Sete de Setembro, no Distrito de Sousas, em Campinas (SP).
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de setembro de 1993
 

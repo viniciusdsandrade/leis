@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7858"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7858/7858_texto_integral.pdf"
 sha256_fonte: "99d7dd06b88f09c8a7f5d0fdeb59f03bd8677674f1bc8432ec07ac809218963d"
-sha256_texto: "a111905157bef07af8bebbda843007563bd02fe81adaea069535021b2f6beddf"
+sha256_texto: "8cdc4f8f69cf51e3b1236e429c76b56ba24123636bb6b07045afc949c0407e96"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PUBLICA A FEBRACT – FEDERAÇÃO BRASILEIRA DE COM
 
 A Câmara Municipal aprovou e eu, Prefeito do Municipal de Campinas, sanciono e promulgo a seguinte lei.
 
-**Artigo 1°** ­ Fica declarada Órgão de utilidade publica Municipal, a FEDERAÇÃO BRASILEIRA DE COMUNIDADES TERAPÊUTICAS.
+**Artigo 1°** - Fica declarada Órgão de utilidade publica Municipal, a FEDERAÇÃO BRASILEIRA DE COMUNIDADES TERAPÊUTICAS.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 24 de dezembro de 1993
 

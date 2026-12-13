@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EX-VEREADOR PE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6606"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6606/6606_texto_integral.pdf"
 sha256_fonte: "2aac738b13d638e3be6dd384a6b7cdf772cb9bb0de3e0f6fc07d065f36df4123"
-sha256_texto: "4607cdc4dfd6244f381c2cb5f2753e1f1613c2c220951adbbe011ae795e874e6"
+sha256_texto: "bd8e797036cfe7dc88c515fb2e420508251926c092e286781bc6e18e1117810c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,21 +23,21 @@ CRIA O PROGRAMA DE ORIENTAÇÃO SOBRE AIDS PARA FUNCIONÁRIOS DE CRECHES E ESCOL
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1o** ­ Fica criado o Programa de Orientação sobre Aids para funcionários de creches e escolas municipais.
+**Artigo 1o** - Fica criado o Programa de Orientação sobre Aids para funcionários de creches e escolas municipais.
 
-**Artigo 2º** ­ A Prefeitura Municipal fica responsável em mandar pessoal técnico em AIDS para o devido treinamento dos servidores.
+**Artigo 2º** - A Prefeitura Municipal fica responsável em mandar pessoal técnico em AIDS para o devido treinamento dos servidores.
 
-**Artigo 3o** ­ A Prefeitura Municipal poderá, para dar cumprimento a esta Lei, fazer convênios com outras entidades, oficiais ou não, especializadas no tratamento e prevenção a AIDS.
+**Artigo 3o** - A Prefeitura Municipal poderá, para dar cumprimento a esta Lei, fazer convênios com outras entidades, oficiais ou não, especializadas no tratamento e prevenção a AIDS.
 
-**Artigo 4o** ­ O Programa de Orientação sobre AIDS será empregado nas creches e escolas municipais, fazendo um trabalho de orientação junto aos servidores, pelo menos uma vez ao ano.
+**Artigo 4o** - O Programa de Orientação sobre AIDS será empregado nas creches e escolas municipais, fazendo um trabalho de orientação junto aos servidores, pelo menos uma vez ao ano.
 
-**Artigo 5o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 13 de dezembro de 1995.
 
 JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal
 
-autor: Ex ­Vereador Petterson Prado
+autor: Ex -Vereador Petterson Prado
 
 Número de toques (1.049)
 

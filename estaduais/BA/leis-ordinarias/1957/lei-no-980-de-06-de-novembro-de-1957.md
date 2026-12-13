@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "980"
 data: 1957-11-06
-ementa: "​​​​​​​Autoriza o Poder Executivo a conceder auxílio ao município de Xique-Xique, à Cooperativa Cultural de Valença, ao Esporte Clube Vitória, nesta Capital ao Clube Social de Conquista e ao Ginásio de Paulo Afonso. A ASSEMBLÉIA LEGISLATIVA"
+ementa: "Autoriza o Poder Executivo a conceder auxílio ao município de Xique-Xique, à Cooperativa Cultural de Valença, ao Esporte Clube Vitória, nesta Capital ao Clube Social de Conquista e ao Ginásio de Paulo Afonso. A ASSEMBLÉIA LEGISLATIVA"
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-980-de-06-de-novembro-de-1957"

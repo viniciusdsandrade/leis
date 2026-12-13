@@ -19,7 +19,7 @@ PORTARIA Nº 5.038, DE 17 DE MAIO DE 2021
 
 O COORDENADOR DE CERTIFICAÇÃO MÉDICA AERONÁUTICA, no uso da atribuição que lhe confere o art. 14, inciso IV, da Portaria ANAC 2.928/SPL, de 21 de outubro de 2020, tendo em vista o disposto no Regulamento Brasileiro de Aviação Civil - RBAC nº 67 e na Lei nº 7.565, de 19 de dezembro de 1986, e considerando o que consta do processo nº 00065.010524/2020-14, resolve:
 
-**Art. 1º** Revalidar, até 13 de março de 2023, o credenciamento da clínica OTOCLÍNICA CLÍNICA MÉDICA DE OTORRINOLARINGOLOGIA LTDA-ME, CNPJ Nº 07.645.832/0002-­95, CRM/MT 1712 - CLC 25, para a realização de exames de saúde periciais no endereço rua Miranda Réis, nº 76, Poção, Cuiabá (MT), para fins de emissão de Certificado Médico Aeronáutico de 1ª, 2ª, 4ª e 5ª classes, em conformidade com o Regulamento Brasileiro de Aviação Civil nº 67 (RBAC nº 67).
+**Art. 1º** Revalidar, até 13 de março de 2023, o credenciamento da clínica OTOCLÍNICA CLÍNICA MÉDICA DE OTORRINOLARINGOLOGIA LTDA-ME, CNPJ Nº 07.645.832/0002-95, CRM/MT 1712 - CLC 25, para a realização de exames de saúde periciais no endereço rua Miranda Réis, nº 76, Poção, Cuiabá (MT), para fins de emissão de Certificado Médico Aeronáutico de 1ª, 2ª, 4ª e 5ª classes, em conformidade com o Regulamento Brasileiro de Aviação Civil nº 67 (RBAC nº 67).
 
 **Parágrafo único.** O credenciamento poderá ser suspenso a qualquer tempo por descumprimento de quaisquer dos requisitos previstos para o credenciamento.
 

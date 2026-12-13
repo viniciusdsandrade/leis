@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 328, DE 17 DE DEZEMBRO DE 2025
 
-Altera a Lei Complementar nº 40, de 14 de julho de 2004, que dispõe sobre o plano de custeio do regime próprio de previdência social dos servidores públicos, ativos e inativos, e dos pensionistas dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado do Piauí, e a Lei nº 4.051, de 21 de maio de 1986, que regula o regime de Previdência Social dos Servidores Públicos do Estado do Piauí e sua admi​nistração​.
+Altera a Lei Complementar nº 40, de 14 de julho de 2004, que dispõe sobre o plano de custeio do regime próprio de previdência social dos servidores públicos, ativos e inativos, e dos pensionistas dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado do Piauí, e a Lei nº 4.051, de 21 de maio de 1986, que regula o regime de Previdência Social dos Servidores Públicos do Estado do Piauí e sua administração.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

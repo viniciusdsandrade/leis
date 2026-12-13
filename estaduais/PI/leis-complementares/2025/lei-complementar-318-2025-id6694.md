@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 318, DE 01 DE JULHO DE 2025
 
-Transforma os cargos de Escrivão de Polícia e Agente de Polícia no cargo de Oficial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, renomeia os cargos de Perito Médico-legista, Perito Odontolegista e Perito Criminal em Perito Oficial Criminal, altera dispositivos da Lei Complementar n.º 37 de 09 de março de 2004 (Estatuto da Polícia Civil do Estado do Piauí), nos termos da Lei n.º 14.735 de 23/11/2023, que institui a Lei Orgânica Nacional das Policias Civis, e dá outras providências​.
+Transforma os cargos de Escrivão de Polícia e Agente de Polícia no cargo de Oficial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, renomeia os cargos de Perito Médico-legista, Perito Odontolegista e Perito Criminal em Perito Oficial Criminal, altera dispositivos da Lei Complementar n.º 37 de 09 de março de 2004 (Estatuto da Polícia Civil do Estado do Piauí), nos termos da Lei n.º 14.735 de 23/11/2023, que institui a Lei Orgânica Nacional das Policias Civis, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

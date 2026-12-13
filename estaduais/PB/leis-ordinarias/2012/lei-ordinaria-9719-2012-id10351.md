@@ -53,4 +53,4 @@ PALÁCIO DO GOVERNO DO ESTADO DA PARAÍB~ em ft- P~ssoa, 29 de maio Proclamaçao
 
 , de 2012; 124 da
 
-&vL ~v--/""'<::..--,,---,------­ RICARDO VIEIRA COUTINHO Governador
+&vL ~v--/""'<::..--,,---,------ RICARDO VIEIRA COUTINHO Governador

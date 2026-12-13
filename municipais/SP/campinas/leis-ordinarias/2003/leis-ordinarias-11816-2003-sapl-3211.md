@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3211"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3211/3211_texto_integral.pdf"
 sha256_fonte: "35ad7b846f8fe16e87e345ebfda074658d31d0a28113cfe2161dbd14ecabc92d"
-sha256_texto: "8969186193d937047087b80e5960590bc91c709aec59183af6d9b9cecee62571"
+sha256_texto: "a2d02c0b448248b1a1c0772b6f71869812c5bd55713f7fe2ad78b6d97286eea7"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.816 DE 09 DE DEZEMBRO DE 2003 DENOMINA RUA APARECIDA LEOPOLDINA FAUS
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Aparecida Leopoldina Faustino, a rua sem designação da Gleba 50, Qt. 30.028, nas proximidades do Pq. Camboriú, com início nas Coord. X= 6.800 e Y= 3.200 e término nas Coord. X= 6.400 e Y= 3.000.
+**Art. 1º** - Fica denominada Rua Aparecida Leopoldina Faustino, a rua sem designação da Gleba 50, Qt. 30.028, nas proximidades do Pq. Camboriú, com início nas Coord. X= 6.800 e Y= 3.200 e término nas Coord. X= 6.400 e Y= 3.000.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3668 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3668 Autoria: Vereador Romeu Santini

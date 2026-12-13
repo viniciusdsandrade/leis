@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12616"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12616/12616_texto_integral.pdf"
 sha256_fonte: "e59f20467ec479c3b5c0b9b89669be14ff756c49db39c11f07d885ef9376d729"
-sha256_texto: "aa5c2537ea51c6c7043de7c0e0b5d754857cd6c8917eed1d4862e072a7f9f24b"
+sha256_texto: "c89d6a4f08c1ba2c88355252c1a6a4bf5c16e639855657361ed4f747c9672274"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA DR. ALCIDES DE OLIVEIRA GUIMARÃES” UMA VIA PÚBLICA DO MUNIC�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Dr. Alcides de Oliveira Guimarães” a Rua 26 do Jd. Sta. Rosa, com início na Rua 05 e término na Rua 09 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Dr. Alcides de Oliveira Guimarães” a Rua 26 do Jd. Sta. Rosa, com início na Rua 05 e término na Rua 09 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Maio de 1992
 

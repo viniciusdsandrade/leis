@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 160/62, PROCESSO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13814"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13814/13814_texto_integral.pdf"
 sha256_fonte: "7399978f504ff244b4229c426c150b9f23e195e0a452d7a229072230c5317f5c"
-sha256_texto: "f24bc74b08a5bb033d4ac40fd8ac9b0317b65904dcc1c1561158788dfb7c889d"
+sha256_texto: "f279b8aa018b4a02fe36870cdba31974f2f0cc6847faf35e5d6acb97a8cba35d"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,13 +27,13 @@ DISPÕES SOBRE ISENÇÃO DE IMPOSTOS DE TRANSMIÇAÕ DE PROPRIEDADE IMOBILIARIA 
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica concedida isenção de imposto de transmissão imobiliária “Inter– Vivos”, para a primeira aquisição de imóvel, para uso próprio, aos que participaram do movimento constitucionalista de 1932 aos ex–combatentes da FEB, da FABI, da Marinha de Guerra e da Marinha Mercante de missões de Patrulhamento Aeronaval ou de unidade que comboiaram as tropas brasileiras para o teatro de operações.
+**Artigo 1º** - Fica concedida isenção de imposto de transmissão imobiliária “Inter– Vivos”, para a primeira aquisição de imóvel, para uso próprio, aos que participaram do movimento constitucionalista de 1932 aos ex–combatentes da FEB, da FABI, da Marinha de Guerra e da Marinha Mercante de missões de Patrulhamento Aeronaval ou de unidade que comboiaram as tropas brasileiras para o teatro de operações.
 
-**Artigo 2º** ­ O beneficio a que se refere o artigo anterior é extensivo às famílias dos mortos em ação ou em conseqüência do torpedeamento de navios brasileiros.
+**Artigo 2º** - O beneficio a que se refere o artigo anterior é extensivo às famílias dos mortos em ação ou em conseqüência do torpedeamento de navios brasileiros.
 
-**Artigo 3º** ­ Esta Lei será regulamentada pelo Executivo dentro de 30 dias.
+**Artigo 3º** - Esta Lei será regulamentada pelo Executivo dentro de 30 dias.
 
-Artigo 4º­ A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4º- A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 31 de agosto de 1962. MIGUEL VICENTE CURY
 

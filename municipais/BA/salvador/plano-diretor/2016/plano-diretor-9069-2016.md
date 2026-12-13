@@ -15,7 +15,7 @@ data_publicacao: "2016-06-30"
 codigo_identificador: "DOM-6620-LEI-9069"
 extrator: "dioly-raw-v2"
 sha256_fonte: "6cf26a689176938aded93d511088d1ee5f3f7649bff3f48b48677400a7c635a2"
-sha256_texto: "203c3922fe207a417aa133b53de4218c8214f8fa5625999a86c48afed553aec5"
+sha256_texto: "1b42246fe1eec49309b1085e833ff2e2dead5ce2eba7a68c0d46238b38ecbcb2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -2478,7 +2478,7 @@ III - ZPR-3, de alta densidade construtiva e demográfica, compreendendo edifica
 
 ##### Seção IV Das Zonas Especiais de Interesse Social (ZEIS)
 
-**Art. 166.** As ZEIS são destinadas à regularização fundiária ­ - urbanística e jurídico-legal - e à produção, manutenção ou qualificação da Habitação de Interesse Social (HIS) e Habitação de Mercado Popular (HMP), atendendo às diretrizes estabelecidas no Capítulo III do Título VI desta Lei, sendo classificadas em:
+**Art. 166.** As ZEIS são destinadas à regularização fundiária  - urbanística e jurídico-legal - e à produção, manutenção ou qualificação da Habitação de Interesse Social (HIS) e Habitação de Mercado Popular (HMP), atendendo às diretrizes estabelecidas no Capítulo III do Título VI desta Lei, sendo classificadas em:
 
 I - ZEIS-1: correspondente aos assentamentos precários - favelas, loteamentos irregulares e conjuntos habitacionais irregulares - habitados predominantemente por população de baixa renda e situados em terrenos de propriedade pública ou privada, nos quais haja interesse público em promover a regularização fundiária e produzir HIS e HMP;
 

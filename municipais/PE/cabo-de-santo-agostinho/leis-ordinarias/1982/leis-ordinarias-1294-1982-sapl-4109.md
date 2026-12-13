@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4109"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4159/text"
 sha256_fonte: "cc164c38da599e3f15656eef2d01eb444076d3198b63f2ea5bd8fb1712e3ddb0"
-sha256_texto: "6e77e5035eaa846fb942d679e8c6d4ab779a75aea782165339cf696c901bae84"
+sha256_texto: "1308dddc646d5985338aded972d68c48c7b01a8bc03b53a101da1e815f2bf4c1"
 capturado_em_fonte: "2026-10-27T22:07:51.755940-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, no uso de suas atribuições legais, faço sab
 
 Art. 1º.
 
-Fica o Chefe do Poder Executivo Municipal au­torizado a Reajustar em janeiro de 1983º s vencimentos e salários dos servidores públicos municipais, ativos e inativos em 50% (Cinquenta por cento).
+Fica o Chefe do Poder Executivo Municipal autorizado a Reajustar em janeiro de 1983º s vencimentos e salários dos servidores públicos municipais, ativos e inativos em 50% (Cinquenta por cento).
 
 
 Parágrafo único
@@ -39,7 +39,7 @@ Ficam excluídos do reajuste de que trata o "caput" deste Artigo, o pessoal vinc
 
 Art. 2º.
 
-A presente Lei entrará em vigor em 1º de janei­ro de 1983. Revogam-se as disposições em contrário.
+A presente Lei entrará em vigor em 1º de janeiro de 1983. Revogam-se as disposições em contrário.
 
 
 PALÁCIO CONDE DA BOA VISTA, em 06 de dezembro de 1982.  

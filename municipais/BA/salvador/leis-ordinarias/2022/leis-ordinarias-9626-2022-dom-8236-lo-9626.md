@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "4f9413c46fc128b8109576d38813096c03d221f49d1ba32ec223f4656ff84699"
-sha256_texto: "03c46f5dda531f172d1c9593bbee9c6fc8eec06aeaca55803a51863b7e71d1ce"
+sha256_texto: "0993494c80b3d1dd8af5032ab6b178d12d43fd177731405242dae964445619dc"
 publicacao: "DOM nº 8236 de 04/03/2022"
 data_publicacao: 2022-03-04
 codigo_identificador: "DOM-8236-LO-9626"
@@ -110,7 +110,7 @@ XVIII - Progressão: a evolução do servidor dentro do mesmo cargo; ocorre atra
 
 XIX - Quadro de Pessoal: conjunto de cargos efetivos, cargos em comissão e funções de confiança, integrantes da estrutura da Câmara Municipal de Salvador;
 
-XX - Step Salarial: cada posição identificada na tabela salarial, correspondendo ao valor do vencimento conferido a cada servidor ocupante de um cargo ­­ efetivo;
+XX - Step Salarial: cada posição identificada na tabela salarial, correspondendo ao valor do vencimento conferido a cada servidor ocupante de um cargo -- efetivo;
 
 XXI - Substituição: o exercício temporário de cargo em comissão ou função de confiança nos casos de impedimento legal ou afastamento do titular;
 

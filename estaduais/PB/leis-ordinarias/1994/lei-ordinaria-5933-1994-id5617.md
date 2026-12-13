@@ -53,4 +53,4 @@ Art. 5Q - Revogam-se as disposições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994; 106Q da Proclamação da República.
 
-~.e,,.-­ ctCERO DE
+~.e,,.- ctCERO DE

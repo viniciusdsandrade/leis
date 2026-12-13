@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6587"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6587/6587_texto_integral.pdf"
 sha256_fonte: "9c4249445ee02f9ab7425de95eb43f52c3fbdd0c086ef756a22b8cdff1dc974e"
-sha256_texto: "da251bd33e429dfd2319193ac96a1b84cc5ff60b37d4d35a45ad70883e29e017"
+sha256_texto: "adf57a1fc3aa730bfefb8cc422df23376b0d0b418d63b726e0da551cd211edb8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DENOMINA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas as seguintes vias públicas conforme segue:
+**Artigo 1º** - Ficam denominadas as seguintes vias públicas conforme segue:
 
 NO JARDIM DO LAGO CONTINUAÇÃO:
 
@@ -37,7 +37,7 @@ NO PARQUE SÃO MARTINHO:
 
 I – RUA TENENTE ANTONIO DA SILVA PIRES, a Rua 5 com início na Avenida Projetada 1 e término na Rua 1.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

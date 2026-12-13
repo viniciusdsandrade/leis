@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13102"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13102/13102_texto_integral.pdf"
 sha256_fonte: "208a1e8753c1e2f762d1283e0270a47f39dc884db65c456cc7da51f84c47aaac"
-sha256_texto: "036461609bee910db2d848595acd3c2ce9107b51762bb8a0743543d59b3db94f"
+sha256_texto: "cb04f96d46d40ddb3a98163f4d7e8f9eb0b5d4fdd79b929a1e6ff910537eefd3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Orlando Ferreira da Costa” a Rua 2 (dois) do Jardim Aires da Costa, com início na Avenida 1 (um) e término na rua 1 (um) do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Orlando Ferreira da Costa” a Rua 2 (dois) do Jardim Aires da Costa, com início na Avenida 1 (um) e término na rua 1 (um) do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 15 de dezembro de 1989 JACÓ BITTAR Prefeito Municipal
 

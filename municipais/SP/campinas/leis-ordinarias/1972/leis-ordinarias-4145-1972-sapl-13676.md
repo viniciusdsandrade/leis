@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 28072 , PLO  6
 fonte: "https://sapl.campinas.sp.leg.br/norma/13676"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13676/13676_texto_integral.pdf"
 sha256_fonte: "dc389022a843f546bca71bd06b61b72ecbf921e592b1e88117f4edb514728a8a"
-sha256_texto: "29df77b0c993e356545702557ebc871b076023dd2d5847a1031874abfa052bbc"
+sha256_texto: "85962558bd41a58f7cb5a51b0cee8af11f530b16cf91bb672553f9e7d27966c3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE SOBRE A ABERTURA DE UM CRÉDITO ESPECIAL NO VALOR DE CR$ 100.000,00 (CEM
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Na forma do disposto nos artigos 42 e 43 da Lei Federal nº 4320, de 17 de março de 1964, fica autorizada a abertura, na Secretaria da Fazenda de um crédito especial, no valor de Cr$ 100.000.00(cem mil cruzeiros), para atender as despesas decorrentes das reformas a serem realizadas no Albergue Noturno, da Sociedade Amiga dos Pobres.
+Artigo 1º- Na forma do disposto nos artigos 42 e 43 da Lei Federal nº 4320, de 17 de março de 1964, fica autorizada a abertura, na Secretaria da Fazenda de um crédito especial, no valor de Cr$ 100.000.00(cem mil cruzeiros), para atender as despesas decorrentes das reformas a serem realizadas no Albergue Noturno, da Sociedade Amiga dos Pobres.
 
-Artigo 2º­ Para atender a despesa de que trata o artigo anterior, ficam anuladas nos mesmos orçamentos, as dotações codificadas sob nºs. 10.4.3/4110/77 VIII em trinta mil cruzeiros (Cr$ 30.000,00), e 10.4.3/4110/94 XII em setenta mil cruzeiros (Cr$ 70.000.00).
+Artigo 2º- Para atender a despesa de que trata o artigo anterior, ficam anuladas nos mesmos orçamentos, as dotações codificadas sob nºs. 10.4.3/4110/77 VIII em trinta mil cruzeiros (Cr$ 30.000,00), e 10.4.3/4110/94 XII em setenta mil cruzeiros (Cr$ 70.000.00).
 
-Artigo 3º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de julho de 1.972
 

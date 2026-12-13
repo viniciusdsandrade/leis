@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7865"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7865/7865_texto_integral.pdf"
 sha256_fonte: "96d7be5ed8622fd7252ecd7f7de378cde3b39576c9a831ad3fbe8b8c2978b1fc"
-sha256_texto: "f861f530ffd4db0021e06ee44c69f671f18a1040c22997d4cc6b4e07734aedfb"
+sha256_texto: "f4eb982ca41539e80c549a86b04fa14fa0f6e997b0e1349120c71bb42db10e27"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,15 +23,15 @@ DISPÕE SOBRE A OBRIGATORIEDADE DOS ESTABELECIDOS PARTICULARES DE ENSINO DE 1º 
 
 A Câmara Municipal de Campinas, aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-ARTIGO 1º ­ Fica obrigado o estabelecimento particular de ensino de 1º e 2º Graus, situado no município, a manter junto ao seu quadro de pessoal, um responsável pela segurança e vigilância do respectivo prédio e imediações.
+ARTIGO 1º - Fica obrigado o estabelecimento particular de ensino de 1º e 2º Graus, situado no município, a manter junto ao seu quadro de pessoal, um responsável pela segurança e vigilância do respectivo prédio e imediações.
 
 PARÁGRAFO ÚNICO – Poderá a direção do estabelecimento, contratar diretamente à empresa especializada, o responsável mencionado no “caput” do artigo 1º.
 
-ARTIGO 2º ­ Caberá ao estabelecimento, a guarda e vigilância do prédio, como também orientar embarque e desembarque dos alunos
+ARTIGO 2º - Caberá ao estabelecimento, a guarda e vigilância do prédio, como também orientar embarque e desembarque dos alunos
 
-ARTIGO 3º ­ A Prefeitura Municipal de Campinas regulamentará apresente lei naquilo que se fizer necessário, dentro de 30 (trinta) dias após sua publicação.
+ARTIGO 3º - A Prefeitura Municipal de Campinas regulamentará apresente lei naquilo que se fizer necessário, dentro de 30 (trinta) dias após sua publicação.
 
-ARTIGO 4º ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+ARTIGO 4º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 27 de dezembro de 1993
 

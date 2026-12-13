@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12461"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12461/12461_texto_integral.pdf"
 sha256_fonte: "e572c391a261695a2905fa5a1817a9c37a7e7a42953b1e9e2a1db9313df12010"
-sha256_texto: "a7408157d1113aa9d73818657cc30a38a3403df0aafed340d77b0d8fcd961bea"
+sha256_texto: "32c8aa2b89aafbf0685424fbba2edaf1c202fe95c1aab7a2839ebcb7efe67724"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ FICAM DENOMINADAS “RUA CASADO GIOVANINI ARMANDO”, “RUA JOANNA DONE GRIGOL�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominadas algumas das ruas do Jd. Myriam Moreira da Costa, abaixo relacionadas:
+**Artigo 1º** - Fica denominadas algumas das ruas do Jd. Myriam Moreira da Costa, abaixo relacionadas:
 
-­ Rua Casado Giovanini Armando, a Rua 7, com início à Rua 17 e término à Rua 16;
+- Rua Casado Giovanini Armando, a Rua 7, com início à Rua 17 e término à Rua 16;
 
-­ Rua Joanna Done Grigol, a Rua 11, com início à Rua 18 e término à Rua 17;
+- Rua Joanna Done Grigol, a Rua 11, com início à Rua 18 e término à Rua 17;
 
-­ Rua Orsy Ermelindo Grigol, a Rua 12, com início à Rua 27 e término à Rua Raphael Surubbi;
+- Rua Orsy Ermelindo Grigol, a Rua 12, com início à Rua 27 e término à Rua Raphael Surubbi;
 
-­ Rua Benedito Walter do Santos, a Rua 13, com início à Rua 21 e término na divisa do loteamento.
+- Rua Benedito Walter do Santos, a Rua 13, com início à Rua 21 e término na divisa do loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Dezembro de 1.991.
 

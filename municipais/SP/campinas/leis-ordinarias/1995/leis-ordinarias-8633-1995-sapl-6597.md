@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6597"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6597/6597_texto_integral.pdf"
 sha256_fonte: "8bfce4e1aa53d9b383634f956d874b60ec1aa0a7650272fd8d505dc5c4fae8ac"
-sha256_texto: "5822a0c0483bfda65ee2eca26ae64d1ce393af1920aae3026fecf4c10eaf6237"
+sha256_texto: "36e9f18060566dc18a5025dab25a38e36cc1fe4ade97ef6dd152fd0822bd539f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ANTONIO MAROTTA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Antonio Marotta a Rua 12 (doze) do loteamento Village Campinas, no Distrito de Barão Geraldo, com início na Rua 3 e término na divisa do loteamento.
+**Artigo 1º** - Fica denominada Rua Antonio Marotta a Rua 12 (doze) do loteamento Village Campinas, no Distrito de Barão Geraldo, com início na Rua 3 e término na divisa do loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

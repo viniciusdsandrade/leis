@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12315"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12315/12315_texto_integral.pdf"
 sha256_fonte: "54058d3d2be87714ff954e90bd69bc69cd58cfc63e18d7d1944d9958405344e0"
-sha256_texto: "66fd72ff329b127510c359df7098929689cc10a24988f89aafdf5be2361ad6c7"
+sha256_texto: "108b768247ba335a57c2bd0111b6248a7531a23a5595ad0db7a4153def0f7538"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA “RUA NELSON OMEGNA” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA NELSON OMEGNA” a Rua 11 do Parque das Indústrias, com início na Avenida 01 e término na Rua 03 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA NELSON OMEGNA” a Rua 11 do Parque das Indústrias, com início na Avenida 01 e término na Rua 03 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1991
 

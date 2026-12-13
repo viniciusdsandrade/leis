@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1772"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/519/text"
 sha256_fonte: "56578013491b971fb5787bf778d7dbfc24481a931b7f6a9d552169ccdbc18f02"
-sha256_texto: "3cc8ed614c79f66be0f72add66387733e63a0e626e2cbf3e395752e540edf059"
+sha256_texto: "4f74cec64a8f97b29763cf52f77d23ef20e994a267928defdb840c4d203f4c88"
 capturado_em_fonte: "2026-10-27T17:24:42.691974-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -57,5 +57,5 @@ Art. 5º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 12 de abril de 1971.   Prefeito Municipal  Homero José Mattos de Souza.
+Prefeitura Municipal de Bicas, 12 de abril de 1971. Prefeito Municipal Homero José Mattos de Souza.
 

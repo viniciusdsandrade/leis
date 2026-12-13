@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/6208"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6208/6208_texto_integral.pdf"
 sha256_fonte: "86ff47080fbae50dd7d6632c38a87d0ed1251491d4bf4b7b2998e84d9bd50cc8"
-sha256_texto: "e3faf3d7a0f507f4cc4a572169682ee36061ab49a97352528481507ba1d4cf0b"
+sha256_texto: "0aee8df3e79cbdb77db5cc9cc7484f0379b1f374f9154937658f607073d500a3"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.069 DE 09 DE SETEMBRO DE 2004 DÁ DENOMINAÇÃO DE AMADEU MENDES DOS
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica DENOMINADO Centro de Saúde Amadeu Mendes dos Santos, o Centro de Saúde Santa Mônica, situado na Rua Olívio Manoel de Camargo n° 297, no bairro Jd. Santa Mônica.
+**Art. 1º** - Fica DENOMINADO Centro de Saúde Amadeu Mendes dos Santos, o Centro de Saúde Santa Mônica, situado na Rua Olívio Manoel de Camargo n° 297, no bairro Jd. Santa Mônica.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de Setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3441 AUTORIA: VEREADOR ROBERTO FRATI.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de Setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3441 AUTORIA: VEREADOR ROBERTO FRATI.

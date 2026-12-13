@@ -41,4 +41,4 @@ Art. SQ - Esta Lei entra em vigor na data de sua publicação, revogadas as disp
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106 Q da Proclamação da República.
 
-e.~..::­ C!CERO
+e.~..::- C!CERO

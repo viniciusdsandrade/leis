@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/4836"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4836/4836_texto_integral.pdf"
 sha256_fonte: "02c0ba2fc9bc4cc768cbb34ea998ab3b304359e282e9caf8ff36f67b18a56b1d"
-sha256_texto: "614c64087a0bfdeecb031ee1c02512d9c058f7e5ab0695e0676b3c1610803063"
+sha256_texto: "381b85ef8d9adaad86b65099fe01f6449d785d0ba79bf7c3778cd12f70b9ef0f"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.019 DE 01 DE JULHO DE 2004 DENOMINA PRAÇA MANOEL VELOSO A PRAÇA 5 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ Fica denominada Praça Manoel Veloso a Praça 5 do Jardim Ipaussurama entre as Ruas Alcides Barel e Hermano Penteado.
+**Art.1º** - Fica denominada Praça Manoel Veloso a Praça 5 do Jardim Ipaussurama entre as Ruas Alcides Barel e Hermano Penteado.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de julho de 2004. IZALENE TIENE Prefeita Municipal Autoria: Vereador Aurélio Cláudio
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de julho de 2004. IZALENE TIENE Prefeita Municipal Autoria: Vereador Aurélio Cláudio

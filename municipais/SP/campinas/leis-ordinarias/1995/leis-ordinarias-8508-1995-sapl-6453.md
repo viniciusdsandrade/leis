@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6453"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6453/6453_texto_integral.pdf"
 sha256_fonte: "2b57d9ae7ec6b57891b22bc64744bd2b77479849f2a154f3687a6fd5fafb2e3d"
-sha256_texto: "7f0ab293468b6685d041e7a44ed08d9b1e01d5c100fe6040f34a317438af0ce3"
+sha256_texto: "be8f3a43adf0d475a49cc3c0b004e13058ce2657a4d9c7b5442a22db36bfcf43"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PRAÇA NOSSA SENHORA APARECIDA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça Nossa Senhora Aparecida a praça sem designação, contornada pelas Ruas Joaquim Roberto de Azevedo Marques, Roberto Gomes Pedrosa e Avenida Arlindo Joaquim de Lemos, no loteamento Vila Lemos 1º parte.
+**Artigo 1º** - Fica denominada Praça Nossa Senhora Aparecida a praça sem designação, contornada pelas Ruas Joaquim Roberto de Azevedo Marques, Roberto Gomes Pedrosa e Avenida Arlindo Joaquim de Lemos, no loteamento Vila Lemos 1º parte.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente às leis nos 1112, de 28 de abril de 1954 e 1897, de 10 de julho de 1958.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente às leis nos 1112, de 28 de abril de 1954 e 1897, de 10 de julho de 1958.
 
 Paço Municipal, de 18 de outubro de 1995.
 

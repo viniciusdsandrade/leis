@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 09 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 818 DE 26 DE MARÇO DE 2024 Dispõe sobre a atribuição do Título de Cidadă Honorária Piauiense a Dionis de Castro Dutra Machado​.
+DECRETO LEGISLATIVO Nº 818 DE 26 DE MARÇO DE 2024 Dispõe sobre a atribuição do Título de Cidadă Honorária Piauiense a Dionis de Castro Dutra Machado.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, V, "g" do Regimento Interno e em obediência ao disposto do artigo 19, VI, "j" do mesmo Regimento Interno promulgo o seguinte:
 

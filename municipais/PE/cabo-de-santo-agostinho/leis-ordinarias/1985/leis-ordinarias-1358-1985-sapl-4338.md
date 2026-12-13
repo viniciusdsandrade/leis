@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4338"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4382/text"
 sha256_fonte: "eaac5ed071870158de91c178d1e15ec9be955d3a94cfed4085337c4ae61a20c9"
-sha256_texto: "fe1e811156066f1279484b70ba7260cb0f6afa8d252a2fde74d42017dbd152df"
+sha256_texto: "f53280ec35073086f5d29ef6e5671569adee1424717558369dfa91cae60fc739"
 capturado_em_fonte: "2026-10-27T22:05:30.733465-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,12 +24,12 @@ revogada: null
 DENOMINA DE AVENIDA REFIBRAS A ESTRADA QUE SERVE DE VIA DE ACESSO AS DEMAIS INDÚSTRIAS INSTALADAS AS MARGENS DAQUELA RODOVIA, PARALELA A BR-101 E LOCALIZADA NAS IMEDIAÇÕES DA BRASEMIC, NESTA CIDADE.
 
 
-O Prefeito do Município do Cabo, Estado de Pernambu­co, Sr. Elias Gomes de Silva, no uso de suas atribuições legais, faço saber que a Câmara Municipal aprovou e eu sancio­no a seguinte LEI:
+O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. Elias Gomes de Silva, no uso de suas atribuições legais, faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte LEI:
 
 
 Art. 1º.
 
-Fica denominada de Av. REFIBRAS, a estrada que serve como via de acesso as demais industrias insta­ladas as margens da citada rodovia, paralela a BR-101-Sul, localizada nas imediações da BRASIMIC, nesta cidade.
+Fica denominada de Av. REFIBRAS, a estrada que serve como via de acesso as demais industrias instaladas as margens da citada rodovia, paralela a BR-101-Sul, localizada nas imediações da BRASIMIC, nesta cidade.
 
 
 Art. 2º.

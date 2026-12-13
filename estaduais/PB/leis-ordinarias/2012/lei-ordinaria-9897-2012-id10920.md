@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 ',.~rtHlc(). ~arà ÓS dcv;~ Q, lin~ , ~lJe esta
 
-LEI foi pub1i\::':,d:a no DCJc, Neo' a Da'.. O }..:..LL..rz.. !.":l o/;{ - /-.~ U· ~ ­ \_\_\_\_ JL.k.7.\_e:... ..\_ \_... ~.0\_~0.. \_. \_\_ G~ r f: nciH E)(!I':;u ti ",":J (It~ H (~:.J:s!ro Clt . .\[(;s i.l Logi~laçü o lic, C,'?l:,::; C:v ; ~ dO G(\vornador
+LEI foi pub1i\::':,d:a no DCJc, Neo' a Da'.. O }..:..LL..rz.. !.":l o/;{ - /-.~ U· ~ - \_\_\_\_ JL.k.7.\_e:... ..\_ \_... ~.0\_~0.. \_. \_\_ G~ r f: nciH E)(!I':;u ti ",":J (It~ H (~:.J:s!ro Clt . .\[(;s i.l Logi~laçü o lic, C,'?l:,::; C:v ; ~ dO G(\vornador
 
 LEI N° 9.897 ,DE 05 DE OUTUBRO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
 

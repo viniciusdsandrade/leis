@@ -33,4 +33,4 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de Janeiro de 2002; 11 l'º da Proclamação da República.
 
-Dl~:iT,, '.\ (' ./ ./ •' 'f,~t---r­ l)I...) ~· '...JV{:;.:NA:JO~
+Dl~:iT,, '.\ (' ./ ./ •' 'f,~t---rl)I...) ~· '...JV{:;.:NA:JO~

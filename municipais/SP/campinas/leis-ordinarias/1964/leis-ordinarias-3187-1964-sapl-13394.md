@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 156/64 PROCESSO 188
 fonte: "https://sapl.campinas.sp.leg.br/norma/13394"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13394/13394_texto_integral.pdf"
 sha256_fonte: "d45dc6be70f808efc831d7917678a72bc928f5800f57aea187eead6ab9cad868"
-sha256_texto: "1a0c5b16d8552ee4b7aabebaa1013e49144b9ecb75593f5909e60a3f2bd8c5b4"
+sha256_texto: "b9bfce5182a6db6e13bb05aa9939823530c5f705fec50cf7b6a1b63552f3cbe8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA O PODER EXECUTIVO A RECEBER RECURSOS PROVENIENTES DO “FUNDO DE DEFESA
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica Poder Executivo Municipal autorizado a organizar projetos para a aplicação dos recursos provenientes do “Fundo de Defesa do Café” outorgados a este Município.
+Artigo 1°- Fica Poder Executivo Municipal autorizado a organizar projetos para a aplicação dos recursos provenientes do “Fundo de Defesa do Café” outorgados a este Município.
 
-Artigo 2°­ Fica ainda o Poder Executivo Municipal autorizado a apresentar a quem de direito os projetos especificados no artigo anterior.
+Artigo 2°- Fica ainda o Poder Executivo Municipal autorizado a apresentar a quem de direito os projetos especificados no artigo anterior.
 
-Artigo 3°­ Para cumprimento do que dispõe os artigos anteriores, fica o Prefeito Municipal autorizado a receber os mencionados recursos provenientes do “Fundo de Defesa do Café”, dando aos mesmos destinos indicados pela Junta Administrativa do Instituto Brasileiro do Café.
+Artigo 3°- Para cumprimento do que dispõe os artigos anteriores, fica o Prefeito Municipal autorizado a receber os mencionados recursos provenientes do “Fundo de Defesa do Café”, dando aos mesmos destinos indicados pela Junta Administrativa do Instituto Brasileiro do Café.
 
-Artigo 4°­ A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4°- A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de dezembro de 1964.
 

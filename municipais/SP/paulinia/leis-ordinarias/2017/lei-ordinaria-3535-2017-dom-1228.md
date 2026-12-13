@@ -14,7 +14,7 @@ data_publicacao: "2017-01-19"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/357"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/ab56284078bf7a79e9c7ebeeb1785c522017.pdf"
 sha256_fonte: "7def312d645f33a283ba4029327409d5f46e8613c721e53de70a2ef2f6580cce"
-sha256_texto: "33880b692744936da6c8424e8e238708f0bc53d7be173121192507f0ef4dd74e"
+sha256_texto: "e3efd387ee431c1f6b50edf5aeb047776a0d48a1d93d9c8c351dea6808abd9f0"
 baixado_em: "2026-11-15"
 ---
 
@@ -34,7 +34,7 @@ A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIONO 
 
 § 2°– A equipe deverá representar a cidade de Paulínia toda vez que convocada pela Secretaria Municipal de Esportes e Lazer.
 
-§ 3°­­­­– Os custos e responsabilidades referentes à execução do Projeto são inteiramente de obrigação da equipe profissional responsável pela organização.
+§ 3°----– Os custos e responsabilidades referentes à execução do Projeto são inteiramente de obrigação da equipe profissional responsável pela organização.
 
 **Artigo 2°** - O Poder Executivo Municipal regulamentará a presente em até 90 (noventa) dias após a data de sua publicação.
 

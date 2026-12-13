@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27588 , PLO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13634"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13634/13634_texto_integral.pdf"
 sha256_fonte: "a762b606113b6ccc081c43418674882f192f90e677e4d00eed4ff0729ffa3d82"
-sha256_texto: "62eb123466c9919164e8fe6cfbb1426636d3b08f9e5c86889352dad3d579eedd"
+sha256_texto: "b4892bc014b119cee008f2888f5dc045f7c12f8a1e5d3b4f402a4fd2f3b34a3c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL, O CENTRO CULTURAL LOUIS BRAILLE
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica declarado órgão de utilidade pública municipal o Centro Cultural Louis Braille, com sede nesta cidade.
+Artigo 1º- Fica declarado órgão de utilidade pública municipal o Centro Cultural Louis Braille, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 2 de maio de 1972.
 

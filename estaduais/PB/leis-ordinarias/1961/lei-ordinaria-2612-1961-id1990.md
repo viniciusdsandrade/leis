@@ -17,7 +17,7 @@ GOV e. R N O D A PARA / SI\,
 
 LU N. 2 . 6 12 , d. 11 de De ?cmbro de de 19 6 1
 
-Cria o mu n jcípi o de Car~ e ­ pute il'a e dá outr8s previdências.
+Cria o mu n jcípi o de Car~ e - pute il'a e dá outr8s previdências.
 
 o Governador do Est a do da Para(ba : Faço saber que o Poder Legislativo decreta e eu s3nci~
 

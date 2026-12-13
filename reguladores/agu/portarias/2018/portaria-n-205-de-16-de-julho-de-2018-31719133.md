@@ -17,7 +17,7 @@ baixado_em: 2026-10-27
 
 PORTARIA Nº 205, DE 16 DE JULHO DE 2018
 
-Divulga os resultados institucionais da Advocacia-Geral da União e da Procuradoria-Geral Federal, apurados no período de 1° de julho de 2017 a 30 de junho de 2018, para fins de atribuição da Gratificação de Desempenho de Atividade de Apoio Técnico-Administrativo ­ GDAA e da Gratificação de Desempenho de Atividades de Cargos Específicos - GDACE.
+Divulga os resultados institucionais da Advocacia-Geral da União e da Procuradoria-Geral Federal, apurados no período de 1° de julho de 2017 a 30 de junho de 2018, para fins de atribuição da Gratificação de Desempenho de Atividade de Apoio Técnico-Administrativo - GDAA e da Gratificação de Desempenho de Atividades de Cargos Específicos - GDACE.
 
 A ADVOGADA-GERAL DA UNIÃO, no uso das atribuições que lhe confere o art. 4º, incisos I e XVIII, da Lei Complementar nº 73, de 10 de fevereiro de 1993, tendo em vista o disposto no art. 144, § 3°, da Lei n° 11.784, de 22 de setembro de 2008, e o que consta do Processo nº 00400.000648/2017-20, resolve:
 

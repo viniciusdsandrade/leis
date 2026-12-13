@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13217"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/13217/13217_texto_integral.pdf"
 sha256_fonte: "717361d8d060b04c203a1fdba52aa48b26f2d5888d6d2546e31a09ce0f7ebc27"
-sha256_texto: "123fe38e5afae5b8ff3887b3c981339b03c1bd216e1f9d8905092e1c3c0c5b74"
+sha256_texto: "9285a5ebef2e40c43161a4678572970e8a3cdf66d895a992c84dba127cd3c735"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A SEIAS – SOCIEDADE DE EDUCAÇ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada de Utilidade Pública Municipal a SEIAS – Sociedade de Educação Integral e de Assistência Social – Obra Social do Parque Brasília.
+**Artigo 1º** - Fica declarada de Utilidade Pública Municipal a SEIAS – Sociedade de Educação Integral e de Assistência Social – Obra Social do Parque Brasília.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 09 de Janeiro de 1.991
 

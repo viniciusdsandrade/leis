@@ -23,12 +23,12 @@ APROVA a prestação de contas do Estado referente o exercício de 1988 da Admin
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i” do inciso I, do artigo 12, da Resolução Legislati­va nº 103, de 10 de dezembro de 1980 ­ Regimento Interno ­, faz saber aos que a presente virem que promulga o seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i” do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que a presente virem que promulga o seguinte
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** ­ Fica aprovada a prestação de contas do Excelentíssimo Senhor Governador Dr. Amazonino Mendes no exercício de 1988.
+**Art. 1º** - Fica aprovada a prestação de contas do Excelentíssimo Senhor Governador Dr. Amazonino Mendes no exercício de 1988.
 
-**Art. 2º** ­ Revogadas as disposições em contrário, este Decreto Legislativo, entrará em vigor na data de sua publicação.
+**Art. 2º** - Revogadas as disposições em contrário, este Decreto Legislativo, entrará em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

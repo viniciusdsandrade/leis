@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7769"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7769/7769_texto_integral.pdf"
 sha256_fonte: "5ca032702809c41b33a51126bb47544907df28abb654c120055028b06aa4ae4f"
-sha256_texto: "eaaa379d6f8db2a5637776ea8a521a2edc337b01539955dc05c23c3a15e766b0"
+sha256_texto: "206913d8da37382b941ad07eaf4df30e6ee7eb71a60f7c51f031db0c35e80157"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ ALTERA A REDAÇÃO DO ARTIGO 67 DA LEI N° 6.894, DE 24 DE DEZEMBRO DE 1991, QUE
 
 A Câmara municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 67 da Lei nº 6.894, de 24 de dezembro de 1991, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O artigo 67 da Lei nº 6.894, de 24 de dezembro de 1991, passa a vigorar com a seguinte redação:
 
-“Artigo 67 ­ O integrante do quadro do magistério, afastado para tratar de assuntos particulares, nos termos do inciso V, do artigo 95, da lei nº 1.399, de 8 de novembro de 1955, não poderá, enquanto perdurar tal afastamento, participar de concursos de remoção ou acesso”.
+“Artigo 67 - O integrante do quadro do magistério, afastado para tratar de assuntos particulares, nos termos do inciso V, do artigo 95, da lei nº 1.399, de 8 de novembro de 1955, não poderá, enquanto perdurar tal afastamento, participar de concursos de remoção ou acesso”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 DE OUTUBRO DE 1993
 

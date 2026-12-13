@@ -51,4 +51,4 @@ ca integrado à Comarca de são João do Rio do Peixe.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAtBA, em João Pessoa, 29 de abril de 1994;1060 da Proclamação da Repúb1i ca.
 
-e.'.c.~­ C!CERO FILHO
+e.'.c.~- C!CERO FILHO

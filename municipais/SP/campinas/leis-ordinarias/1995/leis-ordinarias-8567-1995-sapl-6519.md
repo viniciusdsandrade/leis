@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6519"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6519/6519_texto_integral.pdf"
 sha256_fonte: "4b28df2b07bf62151af4bdf6c70e05571c90c8cd60c24e6025e1d316577a698f"
-sha256_texto: "d226921e8e3f25761635943074a777840fc7499d6447805f6fe00f44edd9644c"
+sha256_texto: "4ece98d2864c2aa4bb7692f195ceef8b0211e42c8df30a9a6ce802e53b0a129b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MONSUETO MENEZES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Monsueto Menezes a Rua 16 do Loteamento Conjunto Habitacional Vida Nova, com início na Rua 15 e término na Rua Joaquim Fúrio Neto.
+**Artigo 1º** - Fica denominada Rua Monsueto Menezes a Rua 16 do Loteamento Conjunto Habitacional Vida Nova, com início na Rua 15 e término na Rua Joaquim Fúrio Neto.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 08 de dezembro de 1995
 

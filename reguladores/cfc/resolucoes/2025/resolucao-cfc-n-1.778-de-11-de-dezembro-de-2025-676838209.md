@@ -51,7 +51,7 @@ I - receitas oriundas da recuperação de créditos vencidos no âmbito do Regim
 
 a) do total recuperado, será destinado ao Fundo o equivalente a 80% (oitenta por cento) da cota-parte pertencente ao Conselho Federal de Contabilidade; e
 
-b) do total recuperado, serão destinados ao Fundo os seguintes percentuais das cotas­partes individuais dos CRCs, agrupados, para fins desta Resolução, nos seguintes grupos de CRCs:
+b) do total recuperado, serão destinados ao Fundo os seguintes percentuais das cotas-partes individuais dos CRCs, agrupados, para fins desta Resolução, nos seguintes grupos de CRCs:
 
 1\. Acre, Amapá e Roraima - 10% (dez por cento);
 

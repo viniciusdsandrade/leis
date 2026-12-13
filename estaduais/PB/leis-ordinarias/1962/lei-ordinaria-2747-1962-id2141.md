@@ -77,7 +77,7 @@ comi ssariado de Polícia do refarido distrito.
 
 funcionamento, de conformidade com a lei em vigor.
 
-**Art. 62** - Para ocorre r às despesa s decorrentes da pre s ente Lei, fica O Pod e r Exe cu tivo autoriza do a abri r um cr~dm­
+**Art. 62** - Para ocorre r às despesa s decorrentes da pre s ente Lei, fica O Pod e r Exe cu tivo autoriza do a abri r um cr~dm-
 
 to esp e cial até a importância de C~ 300 . 000 ,00 (trezento s mil c ~ zeiro n) • Art . 7 2 - Esta Lei ent r ará em vigor na data das
 

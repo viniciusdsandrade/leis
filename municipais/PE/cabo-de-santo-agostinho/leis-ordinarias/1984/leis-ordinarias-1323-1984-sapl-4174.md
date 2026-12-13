@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4174"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4222/text"
 sha256_fonte: "f8fa2d477bab5c9058fe91da7d5c5d3295442c01245c6fb59c3349851006f884"
-sha256_texto: "61f27bfa168cbf8099b7c2958c993a59ddeb34d5f1fd8c9c6b27a9a32283173e"
+sha256_texto: "ded133ac6ac641e1e275512ba286d62672b458b2aa9961746c3fbee3c04a4b16"
 capturado_em_fonte: "2026-10-27T22:06:52.960642-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -69,7 +69,7 @@ O Secretário de Transportes do Município do Cabo.
 
 Parágrafo único
 
-O Sr. Prefeito Municipal, no prazo máximo de 15 (quinze) dias, regulamentará o funcionamento do CONSELHO TARIFÁRIO MUNICIPAL, cons­tituído uma Secretaria responsável pela sua operacionalidade, bem como dotando-o das condições de funcionamento.
+O Sr. Prefeito Municipal, no prazo máximo de 15 (quinze) dias, regulamentará o funcionamento do CONSELHO TARIFÁRIO MUNICIPAL, constituído uma Secretaria responsável pela sua operacionalidade, bem como dotando-o das condições de funcionamento.
 
 
 Art. 3º.

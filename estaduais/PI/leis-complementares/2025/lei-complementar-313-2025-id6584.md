@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 313, DE 02 DE MAIO DE 2025
 
-Altera a Lei Complementar nº 62, de 26 de dezembro de 2005​.
+Altera a Lei Complementar nº 62, de 26 de dezembro de 2005.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

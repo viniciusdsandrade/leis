@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2386"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2279/text"
 sha256_fonte: "938b8af71b2009b188cc9dd440618716cf26379f7517ced6a75793c7245d7a4d"
-sha256_texto: "b794f2b0ddaeea88fc8667499c69147a532449c0137597fdbc76efad60fce554"
+sha256_texto: "d32a840c3ca6f0be45a0b2501703ef8b42411e28bfa6d713ceabee12ae2efe58"
 capturado_em_fonte: "2026-10-27T21:56:59.024639-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -31,9 +31,9 @@ Art. 1º.
 
 Os Artigos 8º e 9º da Lei nº 1590/91 de 22 de maio de 1991, passam a vigorar com as seguintes alterações:  
   
-"Art. 8º O CONSELHO MUNICIPAL DE PROMOÇÃO E DEFESA DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE é composto de 14 (quator­ze) membros, sendo 07 (sete) representantes de entidades governamentais e 07 (sete) de entidades civis.
+"Art. 8º O CONSELHO MUNICIPAL DE PROMOÇÃO E DEFESA DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE é composto de 14 (quatorze) membros, sendo 07 (sete) representantes de entidades governamentais e 07 (sete) de entidades civis.
 
-**§ 1º** Farão parte do Conselho na condição de representantes de entidades gover­namentais, o Gabinete do Prefeito o as Secretarias Municipais do Bem Estar Social, Educação, Saúde, Assuntos Jurídicos, Governo e Câmara de Verea­dores que far-se-ão representar por seus titulares ou por pessoas creden­ciadas pelos mesmos.
+**§ 1º** Farão parte do Conselho na condição de representantes de entidades governamentais, o Gabinete do Prefeito o as Secretarias Municipais do Bem Estar Social, Educação, Saúde, Assuntos Jurídicos, Governo e Câmara de Vereadores que far-se-ão representar por seus titulares ou por pessoas credenciadas pelos mesmos.
 
 **§ 2º** Os representantes de entidades civis serão escolhidos em Assembleia Geral convocada na forma prevista neste estatuto e no Regime Interno.
 
@@ -47,7 +47,7 @@ Os Artigos 8º e 9º da Lei nº 1590/91 de 22 de maio de 1991, passam a vigorar 
 -1º Secretário  
 -2º Secretário
 
-**Parágrafo único.** O Cargo de Presidente da Diretoria Executiva, deverá ser preenchido necessa­riamente pelo Secretário Municipal do Bem Estar Social."
+**Parágrafo único.** O Cargo de Presidente da Diretoria Executiva, deverá ser preenchido necessariamente pelo Secretário Municipal do Bem Estar Social."
 
 
 Art. 2º.

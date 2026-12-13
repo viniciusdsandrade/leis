@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7883"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7883/7883_texto_integral.pdf"
 sha256_fonte: "6f3d3a16c08fd89ec4c14143b62259bd9d795ac255feaed7a11107a79392a0f7"
-sha256_texto: "06ccf1af8bc16baad5b67bf290fa39a4d099b3f2a59543b120db1e04a1e6e340"
+sha256_texto: "ccf0bf89248ca5bba89038a2748625597d1110f26de723fdc6612eaabd595149"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ESTIMA A RECEITA E FIXA A DESPESA DO MUNICÍPIO DE CAMPINAS PARA O EXERCÍCIO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas , sanciono e promulgo seguinte lei:
 
-**Artigo 1º** ­ O Orçamento – Programa do Município de Campinas para o exercício de 1994, descriminado pelos anexos desta lei, estima a receita e fixa a despesa, a preços de junho de 1993, em CR$ 14.991.076.008,00 (quatorze bilhões, novecentos e noventa e um milhões, setenta e seis mil e oito cruzeiros reais) incluídas as receias próprias e despesas das autarquias e fundações instituídas pelo município
+**Artigo 1º** - O Orçamento – Programa do Município de Campinas para o exercício de 1994, descriminado pelos anexos desta lei, estima a receita e fixa a despesa, a preços de junho de 1993, em CR$ 14.991.076.008,00 (quatorze bilhões, novecentos e noventa e um milhões, setenta e seis mil e oito cruzeiros reais) incluídas as receias próprias e despesas das autarquias e fundações instituídas pelo município
 
-**Artigo 2º** ­ A receita será arrecadada com conformidade com a legislação em vigor e com as específicas constantes dos quadros anexos a esta lei, observada a seguinte colocação:
+**Artigo 2º** - A receita será arrecadada com conformidade com a legislação em vigor e com as específicas constantes dos quadros anexos a esta lei, observada a seguinte colocação:
 
 1. Administração Direita CR$
 
@@ -45,7 +45,7 @@ Total das Autarquias e Fundações..............................................
 
 TOTAL GERAL DA RECEITA..........................................................14.991.076.008
 
-**Artigo 3º** ­ A despesa será realizada na forma dos quadros anexos a sta lei e de acordo com o seguinte desdobramento:
+**Artigo 3º** - A despesa será realizada na forma dos quadros anexos a sta lei e de acordo com o seguinte desdobramento:
 
 1. Vetado
 
@@ -67,13 +67,13 @@ TOTAL...........................................................................
 
 TOTAL GERAL DA DESPESA.........................................................14.991.076.008
 
-**Artigo 4º** ­ No curso de execução orçamentária as dotações serão obrigatoriamente corrigidas de forma automática, através de decreto a ser expedido pelo chefe do Executivo, mediante os seguintes critérios
+**Artigo 4º** - No curso de execução orçamentária as dotações serão obrigatoriamente corrigidas de forma automática, através de decreto a ser expedido pelo chefe do Executivo, mediante os seguintes critérios
 
 I – em janeiro de 1994, pela variação percentual acumulada do Índice Geral de Preços de Mercado – IGPM/FGV dos meses de junho a dezembro de 1993, aplicada sobre o valor original das dotações
 
-II – de fevereiro a dezembro de 1994, aplicando­se mensalmente, o fator resultante da aplicação da seguinte formula:
+II – de fevereiro a dezembro de 1994, aplicando-se mensalmente, o fator resultante da aplicação da seguinte formula:
 
-T FC=1+..........................(I ­ I n­1) 12 x FCa
+T FC=1+..........................(I - I n-1) 12 x FCa
 
 onde: FC= fator a ser aplicado em cada dotação atual do ultimo dia do mês anterior
 
@@ -83,11 +83,11 @@ FCa=fator de correção acumulado aplicado até o mês anterior ao da atualidade
 
 I = Índice de Inflação calculado pelo IGPM/FGV, acumulado até o mês anterior ao da atualidade (base dez/93=1)
 
-I n­1=Índice de inflação calculado pelo IGPM/FGV, acumulado até o 2º mês anterior ao atualizado (Base Dez/93=1)
+I n-1=Índice de inflação calculado pelo IGPM/FGV, acumulado até o 2º mês anterior ao atualizado (Base Dez/93=1)
 
 Parágrafo Único – Em todas as correções, os respectivos índices apurados serão aplicados igualmente para todas as dotações previstas no Orçamento.
 
-**Artigo 5º** ­ O Orçamento de investimento das empresas em que o município, direta ou indiretamente, detém a maioria do capital social a direito a voto a preços de junho de 1993, esta descriminação pelo correspondente anexo a esta lei, cujos valores seguintes montantes:
+**Artigo 5º** - O Orçamento de investimento das empresas em que o município, direta ou indiretamente, detém a maioria do capital social a direito a voto a preços de junho de 1993, esta descriminação pelo correspondente anexo a esta lei, cujos valores seguintes montantes:
 
 Empresa:
 
@@ -95,13 +95,13 @@ Sociedade de abastec. De Água e Saneamento S. A ........................2.349.3
 
 TOTAL ................................................................................................4.748.008.400
 
-**Artigo 6º** ­ Poderá o Chefe do Executivo realizar operações de credito por antecipação de receita centro dos limites fixados para Estado e Município em resolução do Senado Federal, ficando obrigado a saldar os compromissos dentro do exercício
+**Artigo 6º** - Poderá o Chefe do Executivo realizar operações de credito por antecipação de receita centro dos limites fixados para Estado e Município em resolução do Senado Federal, ficando obrigado a saldar os compromissos dentro do exercício
 
-**Artigo 7º** ­ Fica o Poder Executivo autorizado a remanejar verba prevista nesta lei, para desapropriação do lote n°1, quadra 2, da Rua 17, do Jardim conceição – Sousas , com área total de 1085,50m²
+**Artigo 7º** - Fica o Poder Executivo autorizado a remanejar verba prevista nesta lei, para desapropriação do lote n°1, quadra 2, da Rua 17, do Jardim conceição – Sousas , com área total de 1085,50m²
 
-**Artigo 8º** ­ Vetado
+**Artigo 8º** - Vetado
 
-**Artigo 9º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario
+**Artigo 9º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario
 
 PAÇO MUNICIPAL, 30 DE DEZEMBRO DE 1993
 

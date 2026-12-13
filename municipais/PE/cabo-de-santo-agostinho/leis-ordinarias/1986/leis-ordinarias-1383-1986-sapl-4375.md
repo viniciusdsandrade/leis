@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4375"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4416/text"
 sha256_fonte: "177d4766631acff4ca992323f899ede6dd18a039f8204dac6c674630b24a7f12"
-sha256_texto: "1badd05d3b35eb999af13ab6d2773982c4b27210adaf649128030a98a3a8480e"
+sha256_texto: "ae6a8299e5582436c84a2ec93d13f6b68a596123ba919ccd98398149d0bdc637"
 capturado_em_fonte: "2026-10-27T22:04:40.723535-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. ELIAS GOMES DA SILVA
 
 Art. 1º.
 
-Fica denominada de Rua ANÁLIA MOREIRA DA SILVA, a atual Rua 20, localizada na Vila da COHAB, nesta ci­dade.
+Fica denominada de Rua ANÁLIA MOREIRA DA SILVA, a atual Rua 20, localizada na Vila da COHAB, nesta cidade.
 
 
 Art. 2º.

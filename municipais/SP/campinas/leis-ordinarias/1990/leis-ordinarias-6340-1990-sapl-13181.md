@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13181"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13181/13181_texto_integral.pdf"
 sha256_fonte: "98fc5dd1fe493cbe8a8e4319aeaf246383b1703c0d9138e4a18de5d64cdbe31b"
-sha256_texto: "30d17456824b0b6080915ffbb766fbd2d981e0efd3899d1b76a34f88f71528d9"
+sha256_texto: "264bd0ad0174f6812593e9faa13386f3c2084614e383f406389855ba36b80f30"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ DISPÕE SOBRE A TRANSFORMAÇÃO DE EMPREGOS EM CARGOS PÚBLICOS NA ÁREA DA SAÚ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Fica o Poder Executivo autorizado a transformar 70 (setenta) empregos vagos de auxiliar de Enfermagem em 70 (setenta) cargos de Auxiliar de Saúde Pública e a restabelecer a carreira para os seus titulares.
+**Artigo 1°** - Fica o Poder Executivo autorizado a transformar 70 (setenta) empregos vagos de auxiliar de Enfermagem em 70 (setenta) cargos de Auxiliar de Saúde Pública e a restabelecer a carreira para os seus titulares.
 
 Parágrafo Único – A jornada de trabalho é a de 8 (oito) horas diárias e 40 (quarenta) horas semanais e, o vencimento padrão e a carreira são os constantes no anexo único desta lei.
 
-**Artigo 2°** ­ Os cargos públicos de que trata o artigo anterior serão providos mediante concurso, observadas as normas constitucionais e da Lei Orgânica do Município.
+**Artigo 2°** - Os cargos públicos de que trata o artigo anterior serão providos mediante concurso, observadas as normas constitucionais e da Lei Orgânica do Município.
 
-**Artigo 3°** ­ Os servidores admitidos para o exercício do cargo de Auxiliar de Saúde Pública deverão, no prazo definido pela Secretaria Municipal de Saúde, apresentar habilitação profissional específica para o exercício das atividades do cargo de Auxiliar de Enfermagem ou de Técnico de
+**Artigo 3°** - Os servidores admitidos para o exercício do cargo de Auxiliar de Saúde Pública deverão, no prazo definido pela Secretaria Municipal de Saúde, apresentar habilitação profissional específica para o exercício das atividades do cargo de Auxiliar de Enfermagem ou de Técnico de
 
 Enfermagem, nos termos da Resolução n° 91, do Conselho Federal de Enfermagem – COFEN.
 
-**Artigo 4°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 21 de Dezembro de 1.990.
 

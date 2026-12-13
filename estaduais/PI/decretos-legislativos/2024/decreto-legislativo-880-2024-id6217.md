@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 19 de junho de 2024.
 
-DECRETO LEGISLATIVO Nº 880 DE 18 DE JUNHO DE 2024 Dispõe sobre a concessão do Título de Cidadão Honorário Piauiense a Sra. Amanda Lúcia Barreto Dantas​.
+DECRETO LEGISLATIVO Nº 880 DE 18 DE JUNHO DE 2024 Dispõe sobre a concessão do Título de Cidadão Honorário Piauiense a Sra. Amanda Lúcia Barreto Dantas.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, saber que a Assembleia Legislativa do Estado do Piauí, nos termos do artigo 27, inciso V, alínea “g” do Regimento da Assembleia Legislativa do estado do Piauí, aprovou e, eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
 

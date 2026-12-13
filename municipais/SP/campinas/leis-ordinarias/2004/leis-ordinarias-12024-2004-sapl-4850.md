@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA DELE
 fonte: "https://sapl.campinas.sp.leg.br/norma/4850"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4850/4850_texto_integral.pdf"
 sha256_fonte: "0ea59861ddd17d292b691071c1b973a0af2bde6d75367807a5663d1711d8a0f4"
-sha256_texto: "506f072194b666777a8603b513378581d03260f26753d7a45e6705523659689d"
+sha256_texto: "be8fcad290b1cf54ce6e875ecdb6da7af731e8c53c68ef4bbf7a9d1ebe0f9965"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,12 +23,12 @@ LEI Nº. 12.024 DE 06 DE JULHO DE 2004 ALTERA E ACRESCENTA DISPOSITIVOS NA LEI N
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Os dispositivos adiante enumerados da Lei nº. 9.547, de 04 de dezembro de 1997, passam a vigorar com a seguinte redação:
+**Art. 1º** - Os dispositivos adiante enumerados da Lei nº. 9.547, de 04 de dezembro de 1997, passam a vigorar com a seguinte redação:
 
-I – No artigo 1º: “Art. 1º............................................................... a ­....................................................................... b ­....................................................................... c ­....................................................................... d – estacionamentos credenciados para tal atividade; e – prédios comerciais com estacionamento interno.”
+I – No artigo 1º: “Art. 1º............................................................... a -....................................................................... b -....................................................................... c -....................................................................... d – estacionamentos credenciados para tal atividade; e – prédios comerciais com estacionamento interno.”
 
-II – No artigo 2º: “Art. 2º ­ O dispositivo sonoro deverá sinalizar quando o motorista sair e entrar com o veículo pelo portão da garagem.”
+II – No artigo 2º: “Art. 2º - O dispositivo sonoro deverá sinalizar quando o motorista sair e entrar com o veículo pelo portão da garagem.”
 
 III – VETADO
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de julho de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2486 Autoria: Vereadora Delegada Teresinha.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de julho de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2486 Autoria: Vereadora Delegada Teresinha.

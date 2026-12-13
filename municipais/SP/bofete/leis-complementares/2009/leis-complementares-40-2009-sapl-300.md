@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bofete.sp.leg.br/norma/300"
 fonte_texto: "https://sapl.bofete.sp.leg.br/ta/217/text"
 sha256_fonte: "0747cf3507f523d40924c20a94641f6dd4b6484b4713ec66829bd8137968968e"
-sha256_texto: "9b35792b3a1b42b27047fe8a5e99c6a1f6e0098e816608ed4b1e6b2a1d7eac6d"
+sha256_texto: "1e6e11224667069533fdcf37a0fb791b9834fc890865f74e44d91e7b318229d5"
 capturado_em_fonte: "2026-10-27T19:18:21.021623-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,13 +42,13 @@ Art. 2º.
 As despesas decorrentes da execução desta Lei, correrão por conta da seguinte dotação orçamentária:
 
 
-02.00.00 ­ PODER EXECUTIVO  
-02.09.00 ­ FUNDEB  
-3.0.00.00 ­ DESPESAS CORRENTES  
-3.1.00.00 ­ PESSOAL E ENCARGOS SOCIAIS  
-3.1.90.00 ­ APLICAÇÕES DIRETAS  
+02.00.00 - PODER EXECUTIVO  
+02.09.00 - FUNDEB  
+3.0.00.00 - DESPESAS CORRENTES  
+3.1.00.00 - PESSOAL E ENCARGOS SOCIAIS  
+3.1.90.00 - APLICAÇÕES DIRETAS  
 3.1.90.16 - OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL  
-12.3610993.2069­-Manutenção do FUNDEB....R$ 31.000,00
+12.3610993.2069-Manutenção do FUNDEB....R$ 31.000,00
 
 
 Art. 3º.

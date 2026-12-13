@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1771"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/518/text"
 sha256_fonte: "adb60f65c426de6ee6a546f6c0d015d6c6011b74182febffeb258daeede2c40d"
-sha256_texto: "8ac907912db8c7fc5cf4f760fc3e97ff5eaf5d4eb65bd4dee83e12ab4c76847b"
+sha256_texto: "400461a4eed54e369d1ff48fdcea231a4957c1ebffb3352a797e841463b4ecf4"
 capturado_em_fonte: "2026-10-27T17:24:38.689704-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,43 +29,43 @@ A Câmara Municipal de Bicas, aprovou e eu, Prefeito Municipal, sanciono a segui
 
 Art. 1º.
 
-Os cargos e vencimentos do pessoal da Prefeitura a partir de 1° de janeiro de 1971, passam a ser os seguintes:    
+Os cargos e vencimentos do pessoal da Prefeitura a partir de 1° de janeiro de 1971, passam a ser os seguintes:
   
 QUADRO GERAL DE FUNCIONÁRIOS  
- CLASSIFICAÇÃO CARGOS VENCIMENTOS ANUAIS  
- 00 Câmara Municipal Cr$ Cr$ 00  
-1 Auxiliar 1.152,00 1.152,00 00  
-1-Gabinete da Secretaria    
-02 1 Chefe de Gabinete 2.880,00    
-02 1 Procurador 1.800,00 02  
-1 Almoxarife 1.800,00 0  
-2 1 Auxiliar 1.800,00 0  
+CLASSIFICAÇÃO CARGOS VENCIMENTOS ANUAIS  
+00 Câmara Municipal Cr$ Cr$ 00  
+1 Auxiliar 1.152,00 1.152,00 00  
+1-Gabinete da Secretaria
+02 1 Chefe de Gabinete 2.880,00
+02 1 Procurador 1.800,00 02  
+1 Almoxarife 1.800,00 0  
+2 1 Auxiliar 1.800,00 0  
 2 1 Porteiro Contínuo 1.800,00 10.080,00  
- Serviço de Fazenda   
+Serviço de Fazenda
 11 1 Coletor 5.214,00  
- 11 1 Auxiliar 2.880,00  
- 12 1 Fiscal de Rendas 2.448,00   
+11 1 Auxiliar 2.880,00  
+12 1 Fiscal de Rendas 2.448,00
 16 1 Oficial Administrativo 4.320,00  
- 16 1 Auxiliar 2.880,00 17.842,0  
-0 3-Serviço de Educação, Saúde  E Assistência Social  
- 61 1 Professora Primária 1.900,00   
+16 1 Auxiliar 2.880,00 17.842,0  
+0 3-Serviço de Educação, Saúde E Assistência Social  
+61 1 Professora Primária 1.900,00
 61 1 Auxiliares Cr$90,00  
- Cada um por mês 3.240,00  
- 1 Bibliotecário 1.608,00 6.748,00  
- Pensionistas  
- 82 5 Pensionista a Cr$936,00  
- Cada p mês 4.680,00 4.680,00    
+Cada um por mês 3.240,00  
+1 Bibliotecário 1.608,00 6.748,00  
+Pensionistas  
+82 5 Pensionista a Cr$936,00  
+Cada p mês 4.680,00 4.680,00
 40.402,00
 
 
 Art. 2º.
 
-As funções gratificadas constantes da lei Municipal de n° 400 de 041267, continuam a ser as seguintes:   
-01-Chefe do Serviço de Contabilidade Cr$50.00   
-01-Chefe do Serviço de Fazenda Cr$50,00   
-01-Chefe do Serviço de Fiscalização Cr$50,00   
-01-Chefe do Serviço Municipal de Estrada    
-01-Chefe do Serviço de Rodagem Cr$25,00   
+As funções gratificadas constantes da lei Municipal de n° 400 de 041267, continuam a ser as seguintes:
+01-Chefe do Serviço de Contabilidade Cr$50.00
+01-Chefe do Serviço de Fazenda Cr$50,00
+01-Chefe do Serviço de Fiscalização Cr$50,00
+01-Chefe do Serviço Municipal de Estrada
+01-Chefe do Serviço de Rodagem Cr$25,00
 01-Chefe do Serviço de Água e Esgoto Cr$20,00
 
 
@@ -76,7 +76,7 @@ As despesas decorrentes desta lei correrão por dotações próprias, já consig
 
 Parágrafo único
 
-Para atender as despesas referentes ao Cargo de Professora Primária recém criado, fica o Prefeito Municipal autorizado a suplementar a dotação 3111-61 Vecimentos .
+Para atender as despesas referentes ao Cargo de Professora Primária recém criado, fica o Prefeito Municipal autorizado a suplementar a dotação 3111-61 Vecimentos .
 
 
 Art. 4º.
@@ -99,8 +99,8 @@ Art. 6º.
 Revogadas as disposições em contrário aos efeitos desta, retroagem á 1° de janeiro de 1971.
 
 
-Prefeitura Municipal de Bicas, 19 de abril de 1971.    
+Prefeitura Municipal de Bicas, 19 de abril de 1971.
   
-Prefeito Municipal   
+Prefeito Municipal
 Homero José Mattos de Souza.
 

@@ -55,7 +55,7 @@ Palácio do Govêrno d Gm João PGS- soa, 12 de De z embro de 1961 ; 2 da Procla
 
 t, p, - SECRETARIA DO GOytRNO
 
-U ::>~ncl ~ " '. ' 3 prerro g :;ttivQS que me outorgam o J 1 2 , <1c> ·'rt . 33, à", í.>.)ns titu i ç :io do Bs t Qdo, VETO P~CI.u.­ '" ;::T~ , o v .,c r .:· t" 1 " Ji '3b .t i vo n 2 332, de 23/11/61, que visa ',1. c rb.'.':;'.o ,~() ,,, mI c íl ' i o de Itatuba e dá outras providênci -
+U ::>~ncl ~ " '. ' 3 prerro g :;ttivQS que me outorgam o J 1 2 , <1c> ·'rt . 33, à", í.>.)ns titu i ç :io do Bs t Qdo, VETO P~CI.u.- '" ;::T~ , o v .,c r .:· t" 1 " Ji '3b .t i vo n 2 332, de 23/11/61, que visa ',1. c rb.'.':;'.o ,~() ,,, mI c íl ' i o de Itatuba e dá outras providênci -
 
 C Vet o ~ ti ng e o ~ rt, 7 Q , do mencionado De - c r '.' to , 'b ';'..l e ::: Dn '~'I;it u i r> raxc "dministrativa a criação de C o l ·~tür i n , n:~ I:l'pre ' !i l0 jus"';i f i r.: ue ~ expressão qu?nti t::ltiVQ
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3325"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3325/3325_texto_integral.pdf"
 sha256_fonte: "96b2a1491702e0e052e090651b4934b87ee1dafc79a88bda64d1100ab9d57a2a"
-sha256_texto: "d3f8b141653dd12a9530c34b9a5675b9ec0e6bff92aa188cdd1b81ef224a3dd1"
+sha256_texto: "6d0f7b7e6e1450ce2c2cf0886ff85d7ef613fc4645f360a03f059555905e91ad"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.838 DE 19 DE DEZEMBRO DE 2003 AUTORIZA O PODER EXECUTIVO MUNICIPAL A
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica o Poder Executivo autorizado, nos termos desta lei, a contratar o refinanciamento da dívida junto ao Banco Itamarati/BCN/Bradesco contraída pelo Município em 1996.
+**Art. 1º** - Fica o Poder Executivo autorizado, nos termos desta lei, a contratar o refinanciamento da dívida junto ao Banco Itamarati/BCN/Bradesco contraída pelo Município em 1996.
 
-**Art. 2º** ­ Os contratos de refinanciamento de que trata esta Lei serão formalizados observando­se os termos e condições previstas pela LRF 101, bem como pelas Resoluções 40 e 43 do Senado Federal que tratam da matéria.
+**Art. 2º** - Os contratos de refinanciamento de que trata esta Lei serão formalizados observando-se os termos e condições previstas pela LRF 101, bem como pelas Resoluções 40 e 43 do Senado Federal que tratam da matéria.
 
-**Art. 3º** ­ Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Campinas, 19 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/5400 Autoria: Prefeitura Municipal de Campinas
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Campinas, 19 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/5400 Autoria: Prefeitura Municipal de Campinas

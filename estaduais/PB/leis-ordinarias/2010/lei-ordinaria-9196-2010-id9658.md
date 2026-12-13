@@ -203,7 +203,7 @@ II - voltadas para as ações de saúde e educação e de atendimento direto e g
 
 Ar!. 23. A execução das despesas de que tratam os arts. 21 e 22 desta Lei atenderão, ainda, ao disposto no art. 26 da Lei Complementar Federal n° 101, de 04 de maio de 2000, e às regras da Lei 7.020/2001, a serem observa- das por todas as unidades da Administração Direta e Indireta do Estado.
 
-**Art. 24.** Somente poderão ser incluídas, no Projeto da Lei Orç~­ mentária, dotações relativas às operações de créditos contratadas ou com autori- zações concedidas até 30 de agosto 2010.
+**Art. 24.** Somente poderão ser incluídas, no Projeto da Lei Orç~- mentária, dotações relativas às operações de créditos contratadas ou com autori- zações concedidas até 30 de agosto 2010.
 
 **Art. 25.** Os recursos para compor a contrapartida de empréstimos internos e externos, para o pagamento de sinal, amortização, juros e outros en- cargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro de origem técnica ou legal na alocação desses recursos ou por meio da abertura de créditos adicionais com autorização específica.
 

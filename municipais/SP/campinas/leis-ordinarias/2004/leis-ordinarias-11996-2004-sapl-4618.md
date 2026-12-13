@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4618"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4618/4618_texto_integral.pdf"
 sha256_fonte: "704f5c57656df6e2de017fd9bc409337b346e7860428bf5115b6f4585d549965"
-sha256_texto: "bd4b7c7d9614b6260b5922b22d6e8d4f3727f72944ca6c8325b453a4610245b6"
+sha256_texto: "de6c2349c4bf289eb0fa54030ed1a8e5d7101f5a323a5831fa7c33289dbcb978"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.996 DE 14 DE JUNHO DE 2004 DENOMINA PRAÇA DA FIGUEIRA UMA PRAÇA P�
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça da Figueira, a praça sem designação do arruamento e loteamento Villa Nova Campinas, no cruzamento da Rua Maria Monteiro e Rua Conceição.
+**Art. 1º** - Fica denominada Praça da Figueira, a praça sem designação do arruamento e loteamento Villa Nova Campinas, no cruzamento da Rua Maria Monteiro e Rua Conceição.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/1052 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/1052 Autoria: Vereador Dário Saadi

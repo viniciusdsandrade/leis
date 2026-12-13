@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 273/62 PROCESSO 165
 fonte: "https://sapl.campinas.sp.leg.br/norma/12519"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12519/12519_texto_integral.pdf"
 sha256_fonte: "78ab0c1b9a10072484458f42005f3c343e0ff3031be8dff2c0f016bb157353ee"
-sha256_texto: "6687295f7e3479d6b1dc21cbcc73117122cd9d4a05c84c089fccb88356add1f5"
+sha256_texto: "8eeccce55823e90a5894617438a00ba125364fc9ec7fdc7094c2355c62e350f5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE ABEL LUÍS FERREIRA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Abel Luís Ferreira a Rua H do Jardim do Lago, que tem início na Rua D, e término na Avenida 2 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Abel Luís Ferreira a Rua H do Jardim do Lago, que tem início na Rua D, e término na Avenida 2 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicarão, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicarão, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de fevereiro de 1963.
 

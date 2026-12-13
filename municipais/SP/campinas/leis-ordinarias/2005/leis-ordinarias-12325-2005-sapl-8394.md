@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CIDAO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8394"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8394/8394_texto_integral.pdf"
 sha256_fonte: "6e81212600920ab0e1d1fef782d4b74bf132f2124915b042bb25e3389c8ee9cf"
-sha256_texto: "1de48415d0f53fbf15c7ad971ec9b6938434e3e283db0bce1ccc5decce9fca17"
+sha256_texto: "05f844dc0a5cfa4538c30445853d18ea2fd5e98a4f9e82de89cfda166c78d4e1"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.325 DE 25 DE JULHO DE 2005 DETERMINA A OBRIGATORIEDADE DE PLANTIO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica o Poder Executivo Municipal obrigado a incluir nos projetos de arborização de parques, praças, bosques e jardins do Município o plantio de árvores frutíferas na proporção de, pelo menos, 30% (trinta por cento) do total de árvores a serem plantadas.
+**Art. 1º** - Fica o Poder Executivo Municipal obrigado a incluir nos projetos de arborização de parques, praças, bosques e jardins do Município o plantio de árvores frutíferas na proporção de, pelo menos, 30% (trinta por cento) do total de árvores a serem plantadas.
 
-**Art. 2º** ­ Esta lei entra em vigor a partir da data de sua publicação. Campinas, 25 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Cidão Santos Prot. 05/08/06549
+**Art. 2º** - Esta lei entra em vigor a partir da data de sua publicação. Campinas, 25 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Cidão Santos Prot. 05/08/06549

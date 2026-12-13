@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4083"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4133/text"
 sha256_fonte: "a57275362512f2309199f9be1387f7a964802224cf0ddd9f2fde7f7d1adcc5d4"
-sha256_texto: "2dedbe06ea4add8603a47bfc95b620761f7e0eed232189695f5e91bb3b280fe7"
+sha256_texto: "31ea057c95dc9a86a514a2a5ca2edafd6d69387df5c22e05de4ae6eeded56a25"
 capturado_em_fonte: "2026-10-27T22:08:29.913734-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 REAJUSTA VENCIMENTOS E SALÁRIOS E DÁ OUTRAS PROVIDÊNCIAS.
 
 
-O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ AL­BERTO DE LIMA, no uso de suas atribuições legais, faço saber que a Câmara Municipal do Cabo, aprovou e eu sanciono a seguinte Lei:
+O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ ALBERTO DE LIMA, no uso de suas atribuições legais, faço saber que a Câmara Municipal do Cabo, aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.
@@ -44,7 +44,7 @@ Para os rendimentos superiores a Cr$ 20.000,00 (Tinte mil cruzeiros) fica conced
 
 Art. 4º.
 
-O Salário-Família fica elevado de Cr$ 150,00 (Cento e Cin­quenta cruzeiros) para Cr$ 300,00 (Trezentos cruzeiros).
+O Salário-Família fica elevado de Cr$ 150,00 (Cento e Cinquenta cruzeiros) para Cr$ 300,00 (Trezentos cruzeiros).
 
 
 Art. 5º.

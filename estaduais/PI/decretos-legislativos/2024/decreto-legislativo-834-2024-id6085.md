@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 834 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Luis Carlos Gomes da Silva​.
+DECRETO LEGISLATIVO Nº 834 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Luis Carlos Gomes da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, em conformidade com o disposto no art. 27, inciso V, “g”, do seu Regimento Interno aprovou e eu, em observância ao previsto no art. 19, inciso VI, “j”, do mesmo Regimento, promulgo o seguinte:
 

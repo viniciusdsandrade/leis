@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6588"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6588/6588_texto_integral.pdf"
 sha256_fonte: "400398d31b3ddf84b6ba119093cd160aec9b71d6e5c4e97ea31f4a420e097683"
-sha256_texto: "b89ce2b8ca721be927d6a6821b0b1cd31554c4c2351d09285db8e2a4aa1fd9cc"
+sha256_texto: "9fdc4239ee7462ddf1142f8a46694b2052c4f68650419181a14587c7a926c092"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA PAULO CARNIEL, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Paulo Carniel, a Rua 30 do Conjunto Habitacional DIC V, com início na Rua José Caivani e término na Rua 21.
+**Artigo 1º** - Fica denominada Rua Paulo Carniel, a Rua 30 do Conjunto Habitacional DIC V, com início na Rua José Caivani e término na Rua 21.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

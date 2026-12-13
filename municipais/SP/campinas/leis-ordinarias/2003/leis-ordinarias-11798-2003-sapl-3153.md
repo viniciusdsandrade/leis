@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GILBE
 fonte: "https://sapl.campinas.sp.leg.br/norma/3153"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3153/3153_texto_integral.pdf"
 sha256_fonte: "e63752472067184e6fdb98ddbce9006dd8e1d9dd542eea06af2160cd770b3836"
-sha256_texto: "a4c2ed3f46f95fb8585a03fe250792067ed1b127eb00f1a0b10dd552c81eaa08"
+sha256_texto: "1aa32bce6e59a62e5d537a0043ac22f7323c31a159422faabacac4fc203c9d76"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.798 DE 03 DE DEZEMBRO DE 2003 DENOMINA PRAÇA PUREZA DA CONCEIÇÃO 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Pureza da Conceição Silva Cardoso, a área pública localizada na Av. Agnaldo Acciari e Rua Roberto Teixeira Bueno no Jardim Campineiro – Região dos Amarais.
+**Art. 1º** - Fica denominada Praça Pureza da Conceição Silva Cardoso, a área pública localizada na Av. Agnaldo Acciari e Rua Roberto Teixeira Bueno no Jardim Campineiro – Região dos Amarais.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4902 Autoria: Vereador Gilberto Rodrigues
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4902 Autoria: Vereador Gilberto Rodrigues

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6507"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6507/6507_texto_integral.pdf"
 sha256_fonte: "7cd6cd26916b6d604c671f70709896ba43811779c5dabdbc693e3217038c83d9"
-sha256_texto: "dea4ed20c80cd57fe8bd2f361ac1366e8beb6f1207c8e3c65e3ada0a3048a51e"
+sha256_texto: "50628bdbfd881057c8fd94b6d7a493ecdb5cc22f3fdde569c2a289401dd6d985"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ ACRESCENTA OS INCISOS V E VI AO ARTIGO 2º DA LEI Nº 8234, DE 27 DE DEZEMBRO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 2º da Lei nº 8234/94, passa a ser acrescido dos seguintes incisos:
+**Artigo 1º** - O artigo 2º da Lei nº 8234/94, passa a ser acrescido dos seguintes incisos:
 
-**Artigo2º** ­ ...........………………………………………………………………………… … I ­ …………………………………………………………………………………………..... II ­ ………………………………………………………………………………………........ III ­ …………………………………………………………………………………………... IV ­……………………………………………………………………………………………
+**Artigo2º** - ...........………………………………………………………………………… … I - …………………………………………………………………………………………..... II - ………………………………………………………………………………………........ III - …………………………………………………………………………………………... IV -……………………………………………………………………………………………
 
 V – Um membro do Ministério Público, a ser indicado pelo Procurador Geral de Justiça do Estado de São Paulo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na date de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na date de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995.
 

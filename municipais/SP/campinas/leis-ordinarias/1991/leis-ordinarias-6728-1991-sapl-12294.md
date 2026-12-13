@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12294"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12294/12294_texto_integral.pdf"
 sha256_fonte: "5b65c4b1475420421bbef9a5123ed64fa4fb31043fb821fa22f6af554561278f"
-sha256_texto: "32edfe7d5611987d50a12af3daab000a981633e118e417a73c4b95378d662614"
+sha256_texto: "1f6ac3dc1f596d22bcbf6d371cfbe35a4b434b2cab5ccace18726d29de7ba5c1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA PADRE DAMIÃO ORMAECHE LEQUERICA” UMA VIA PÚBLICA DO MUNICÍP
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA PADRE DAMIÃO ORMAECHE LEQUERICA” a Rua 06 do Jardim Bordon e a Rua 06 do Jardim Yeda, com início na Rua Elias Farah e término na divisa norte do loteamento Jardim Yeda.
+**Artigo 1º** - Fica denominada “RUA PADRE DAMIÃO ORMAECHE LEQUERICA” a Rua 06 do Jardim Bordon e a Rua 06 do Jardim Yeda, com início na Rua Elias Farah e término na divisa norte do loteamento Jardim Yeda.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1991
 

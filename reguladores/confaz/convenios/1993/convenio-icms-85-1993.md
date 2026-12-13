@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "85"
 data: 1993-09-10
-ementa: "Dispõe sobre substituição tributá­ria nas operações com pneumáticos, câmaras de ar e protetores."
+ementa: "Dispõe sobre substituição tributária nas operações com pneumáticos, câmaras de ar e protetores."
 revogada: true
 situacao_fonte: "Revogado, a partir de 01.01.18, pelo Conv. ICMS 102/17."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
@@ -28,7 +28,7 @@ Alterado pelos Convs. ICMS 121/93, 127/94, 110/96, 92/11, 180/13, 08/17, 103/17.
 
 Revogado, a partir de 01.01.18, pelo Conv. ICMS 102/17.
 
-Dispõe sobre substituição tributá­ria nas operações com pneumáticos, câmaras de ar e protetores.
+Dispõe sobre substituição tributária nas operações com pneumáticos, câmaras de ar e protetores.
 
 **O Ministro de Estado da Fazenda e os Secretários de Fazenda, Economia ou Finanças dos Estados e do Distrito Federal,** na 71ª Reunião Ordinária do Conselho Nacional de Política Fazendária, realizada em Fortaleza, CE, no dia 10 de setembro de 1993, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, e nos artigos 102 e 199 do Código Tributário Nacional, resolvem celebrar o seguinte
 

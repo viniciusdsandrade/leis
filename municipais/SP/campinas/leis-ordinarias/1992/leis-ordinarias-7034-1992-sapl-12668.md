@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12668"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12668/12668_texto_integral.pdf"
 sha256_fonte: "24a47fa19b35a9c99b590c65700a062bec773e5cae409c4e5f9b27250662f391"
-sha256_texto: "a3d95c911bf908c9000c6bde524f073c51be58b71a5719f8fe35977c9f555f72"
+sha256_texto: "31f6b47e5c3f6dd1eae0e8a08a2436c008bc046c239ba1bf39f91e147e0553cd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA CECÍLIA SIGRIST” E RUA “ISABEL JACOBERSIGRIST” VIAS PÚBL
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Cecília Sigrist”, a Rua 58 do Dic VI, com início na Rua 60 e término na Rua 55 do mesmo loteamento e “Rua Isabel Jacober Sigrist” a Rua 59 do Dic VI, com início na Rua 54 e término na Rua 60 do esmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Cecília Sigrist”, a Rua 58 do Dic VI, com início na Rua 60 e término na Rua 55 do mesmo loteamento e “Rua Isabel Jacober Sigrist” a Rua 59 do Dic VI, com início na Rua 54 e término na Rua 60 do esmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

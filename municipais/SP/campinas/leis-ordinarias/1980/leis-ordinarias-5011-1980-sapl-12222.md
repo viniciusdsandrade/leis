@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12222"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1980/12222/12222_texto_integral.pdf"
 sha256_fonte: "bbd7e94a9f5503956aaa503119a06d9fe2ad105c5023fd6f80f415650fd2c64b"
-sha256_texto: "152067a671f39a8dd67b52cc1dbd859b29bd98f336c057a158d761edd0e687d6"
+sha256_texto: "ada7e47de78424b2e525f6178a0dc7b96185ce67134f24356fda4c6ae6264e62"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ACRESCENTA LETRA AO ARTIGO 7.2.7.01 DA LEI Nº 1993 DE 29 DE JANEIRO DE 1959.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ No artigo 7.2.7.01 da Lei nº 1993 de 29 de janeiro de 1959, acrescente­ se mais uma letra, que será a “O“, e terá a seguinte redação:
+**Artigo 1º** - No artigo 7.2.7.01 da Lei nº 1993 de 29 de janeiro de 1959, acrescente-se mais uma letra, que será a “O“, e terá a seguinte redação:
 
 “O” – Ajardinamento, arborização das praças e instalação de parques de recreação infantil, devendo estes últimos corresponder a um para cada 3.000m², mas não ultrapassando ao máximo de dois.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 25 de agosto de 1980.
 
@@ -35,5 +35,5 @@ Dr. FRANCISCO AMARAL Prefeito Municipal
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ITAGIBA D’ÁVILA RIBEIRO Secretário­Chefe do Gabinete do Prefeito
+Dr. ITAGIBA D’ÁVILA RIBEIRO Secretário-Chefe do Gabinete do Prefeito
 

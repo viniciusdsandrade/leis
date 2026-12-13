@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA MARI
 fonte: "https://sapl.campinas.sp.leg.br/norma/3126"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3126/3126_texto_integral.pdf"
 sha256_fonte: "2490eaaf926e3199c930ce7b0dde61cdb79905ca5f43628aae64f6ac340852db"
-sha256_texto: "081cb7d475c4a70dc40956bc14d79d398e4c733b5cf91ebdbea02116ef75b631"
+sha256_texto: "438976d42f805241ad40cd48e2329fadce93d3e89ff47c41a9ee6b9c298c3790"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 1.1788 DE 02 DE DEZEMBRO DE 2003 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica de clara do Órgão de Utilidade Pública Municipal o “Instituto Anelo”.
+**Art. 1º** - Fica de clara do Órgão de Utilidade Pública Municipal o “Instituto Anelo”.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4863 Autoria: Vereadora Maria José da Cunha
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 02 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4863 Autoria: Vereadora Maria José da Cunha

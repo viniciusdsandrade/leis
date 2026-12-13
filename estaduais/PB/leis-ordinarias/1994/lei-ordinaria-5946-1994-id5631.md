@@ -29,7 +29,7 @@ Art. 3Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,22 de junho de 1994; l06Q da Proclamação da República.
 
-~.e­ CtCERO DE GOVERNADOR
+~.e- CtCERO DE GOVERNADOR
 
 CAE/vls
 

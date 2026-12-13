@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/112611
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112611/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "112611"
-sha256_texto: "3a3a4db851cd8f7d781960a71f5823b7fe9cbb876e16a24374a394ba82d37ede"
+sha256_texto: "8de1de4677bdf3dc79593a155e7872db19792edd8b692a32b69dbf3a7f134eda"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 1047, de 9 de setembro de 2020
@@ -23,13 +23,13 @@ Concede, à pessoa jurídica que menciona CO-HABILITAÇÃO para operar no Regime
 
 O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL/RN, no uso das atribuições que lhe confere o art. 360, inciso III, do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, tendo em vista o disposto no artigo 587 da Instrução Normativa RFB nº 1.911, de 11 de outubro de 2019, publicada no Diário Oficial da União de 15 de outubro de 2019 e considerando o que consta do processo nº 1016.673629/6202-01, resolve:
 
-**Art. 1º.** Co-habilitar a pessoa Jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144 de 2007 com suas alterações, nos exatos termos da Portaria SPDE/MME nº 146/SPE, de 29/04/2020, publicada no DOU em 30/04/2020 e nos termos do contrato firmado com a pessoa jurídica titular do projeto: Vila Espí­rito Santo III Empreendimentos e Participações S.A, CNPJ nº 34.043.685/0001-75.
+**Art. 1º.** Co-habilitar a pessoa Jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144 de 2007 com suas alterações, nos exatos termos da Portaria SPDE/MME nº 146/SPE, de 29/04/2020, publicada no DOU em 30/04/2020 e nos termos do contrato firmado com a pessoa jurídica titular do projeto: Vila Espírito Santo III Empreendimentos e Participações S.A, CNPJ nº 34.043.685/0001-75.
 
 Pessoa Jurídica Co-Habilitada: DOIS A ENGENHARIA E TECNOLOGIA LTDA
 
 CNPJ nº : 03.092.799/0001-81
 
-Nome do Projeto: EOL Vila Espí­rito Santo III
+Nome do Projeto: EOL Vila Espírito Santo III
 
 Cadastro Nac. de Obras/CEI: 90.002.98251/73
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/4047"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4047/4047_texto_integral.pdf"
 sha256_fonte: "89573ccdb2006e399ed8c7aaa8cd050cda4a22e5ea45dc9e46edfb262f3aa7b4"
-sha256_texto: "b3ed15a8bbfb7d414994a34e3c5134455ba4490593c2059e6e547d7733285e73"
+sha256_texto: "8c1e672a764bc0cb7caad77467a2c83807af86109fc6a0682ae82450e124039b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº. 11.921 DE 29 DE MARÇO DE 2004 ALTERA A REDAÇÃO DO ARTIGO 1º DA LEI 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ O art. 1º da Lei nº 11.868 passa a ter a seguinte redação: “Art. 1º ­ Ficam denominadas no Núcleo Residencial Gênesis, as seguintes vias públicas:
+**Art. 1º** - O art. 1º da Lei nº 11.868 passa a ter a seguinte redação: “Art. 1º - Ficam denominadas no Núcleo Residencial Gênesis, as seguintes vias públicas:
 
 I – Rua Jacarandá Violeta, a Rua 01 com início na Rua 02 e término na Rua 11;
 
@@ -55,4 +55,4 @@ XIV – Rua Jacarandá do Campo, a Rua 14 com início na Rua 02 e término na Ru
 
 XV – Rua Bruna Ventura Di Grazia, a Rua 15 com início na rua do mesmo nome e término na Rua 02.”
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1085 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1085 Autoria: Vereador Romeu Santini

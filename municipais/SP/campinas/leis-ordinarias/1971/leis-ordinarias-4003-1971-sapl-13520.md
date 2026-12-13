@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27114 , PLO 58
 fonte: "https://sapl.campinas.sp.leg.br/norma/13520"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13520/13520_texto_integral.pdf"
 sha256_fonte: "0e62af850e81db3825398419de57a3976ac29941b4e490eeddce9f217c4bc053"
-sha256_texto: "30210090cc650eb3a6c780903bb1a44d59c056089a5ab948bf3ccd09190cc9ae"
+sha256_texto: "440bedbeb4605cfc289a95f7c17d8ddca8c5b67eaa67d3747fdba7d6c6a95609"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A RECEBER EM DOAÇÃO TERRENOS DE PR
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a receber em doação, as áreas de terreno abaixo descritas, de propriedade da Fazenda do Estado de são Paulo, de acordo com os elementos constantes do protocolado nº 916, de 11 de janeiro de 1971, em nome da Procuradoria Geral do Estado:
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas autorizada a receber em doação, as áreas de terreno abaixo descritas, de propriedade da Fazenda do Estado de são Paulo, de acordo com os elementos constantes do protocolado nº 916, de 11 de janeiro de 1971, em nome da Procuradoria Geral do Estado:
 
 “Gleba A – Começa no ponto A, distante 109,30m do lado par da Avenida Brasil; daí segue em linha reta, na extensão de 108,70m até o ponto B; daí deflete à direta, na extensão de 34,60m até o ponto C, dividindo sempre com a gleba “B”; daí segue em curva, na extensão de 180,00m até o ponto D, confrontando com C.A.T.E.; daí, em linha reta, na extensão de 21,50m, até o ponto E; daí, deflete à direita, na extensão de 5,30m até o ponto F, dividindo sempre com a Gleba “B1”; daí segue me linha curva à direita, na distância de 144,00m, até o ponto G; daí segue em linha curva á esquerda, na extensão de 79,51m, até o ponto G1, confrontando com a Fazenda Santa Eliza; daí segue em curva à esquerda, na extensão de 44,00m, até o ponto H; daí segue em curva à esquerda, na extensão de 53,75m, até o ponto I; daí segue em curva à direita na extensão de 144,59m, até o ponto J; confrontando com quem de direito; daí deflete à esquerda e segue me linha reta, na extensão de 102,20m, até o ponto K, confrontando com a rua
 
@@ -35,9 +35,9 @@ alinhamento da Avenida Brasil, na extensão de 102,00m, até o ponto A, inicio d
 
 “Gleba B1 – Começa no ponto D, divisa da Gleba A (Av. Perimetral); daí segue em linha reta, na extensão de 21,50m, até o ponto E; deflete à direita e segue em linha reta, na extensão de 5,30m, até o ponto F, confrontando sempre com a Gleba A; daí, deflete à direita e segue em linha reta, na extensão de 21,90m até o ponto D confrontando com o D.E.M.A ., inicio da presente descrição, encerrando uma área de 51,25m²”.
 
-Artigo 2º­ As despesas decorrentes da execução da presente lei correrão por conta da verba codificada sob nº 0514/3140/05.
+Artigo 2º- As despesas decorrentes da execução da presente lei correrão por conta da verba codificada sob nº 0514/3140/05.
 
-Artigo 3º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 07 de julho de 1.971
 

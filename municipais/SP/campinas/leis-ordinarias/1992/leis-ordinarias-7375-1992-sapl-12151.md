@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12151"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12151/12151_texto_integral.pdf"
 sha256_fonte: "8074dd42dba493b39a752867db7c6d1c86b33ffb8c1d92174b4e084572ffe512"
-sha256_texto: "4c5a2144c8422f013969e1f136834f7bbc7da49fd05dfd4d03e31cc404dd0601"
+sha256_texto: "683c79cd7c4969166b2c8a3b11b98b066288c5ee4722eeb8842c6c58899297a7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA PROFª OLGA ALVARES SCHREINER UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Profª Olga Alvares Schreiner a Rua 59 do loteamento Cidade Satélite Íris, com início na Rua 45 e término na Rua 60 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Profª Olga Alvares Schreiner a Rua 59 do loteamento Cidade Satélite Íris, com início na Rua 45 e término na Rua 60 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de dezembro de 1992
 

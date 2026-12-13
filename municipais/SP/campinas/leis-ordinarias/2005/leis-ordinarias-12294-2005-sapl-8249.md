@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR NOEL 
 fonte: "https://sapl.campinas.sp.leg.br/norma/8249"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8249/8249_texto_integral.pdf"
 sha256_fonte: "cc360a053ab3fcee4ff1e2990a15472ce32534367ad16b9c07e1ce835061653f"
-sha256_texto: "3e267210318b0b1be78425f2d250a49a8c9ad511bc84cb6045a0d66541398c79"
+sha256_texto: "7c7c636557da0497a970942bbb587e7222d40d3c0b37a6d4b15b04436b7edfca"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.294 DE 13 DE JUNHO DE 2005 DENOMINA AVENIDA VICENCIA EDWIGES PEREIRA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada AVENIDA VICENCIA EDWIGES PEREIRA a Avenida 05 do Arruamento e Loteamento Jd. São Pedro (de Viracopos), com início na Avenida Martinho Lutero e término na divisa do loteamento Jd. São Pedro (de Viracopos).
+**Art. 1º** - Fica denominada AVENIDA VICENCIA EDWIGES PEREIRA a Avenida 05 do Arruamento e Loteamento Jd. São Pedro (de Viracopos), com início na Avenida Martinho Lutero e término na divisa do loteamento Jd. São Pedro (de Viracopos).
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 13 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Noel Cordeiro Teixeira Prot. 05/08/02326
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 13 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Noel Cordeiro Teixeira Prot. 05/08/02326

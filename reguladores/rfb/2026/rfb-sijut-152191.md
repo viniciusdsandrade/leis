@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152191
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152191"
-sha256_texto: "48c37626f0faf328ce17d35a351a7830b12703daa3a651036e17bc9eb968167d"
+sha256_texto: "bdb558fa44567d149640bb6036a9736f722475032b2c7fde24a9413d0fee30f2"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -101,7 +101,7 @@ II - multa, de mora ou de ofício, calculada a partir do 2.º (segundo) mês seg
 
 **§ 11.** O disposto neste artigo não se aplica, dentre outros:
 
-I - à hipótese de venda de imóvel residencial com o objetivo de quitar, total ou parcialmente, débito remanescente de aquisição a prazo ou à prestação de imóvel residencial já possuído pelo alienante; II ­ à venda ou aquisição de terreno;
+I - à hipótese de venda de imóvel residencial com o objetivo de quitar, total ou parcialmente, débito remanescente de aquisição a prazo ou à prestação de imóvel residencial já possuído pelo alienante; II - à venda ou aquisição de terreno;
 
 III - à aquisição somente de vaga de garagem ou de boxe de estacionamento. (grifos da transcrição) (...) 6. Com a finalidade de solucionar dúvida remanescente acerca da aplicação da isenção em análise, explica a pergunta 535 do “Manual Perguntas e Respostas – IRPF 2013”: ALIENAÇÃO DE IMÓVEL RESIDENCIAL PARA CONSTRUÇÃO DE OUTRO IMÓVEL 535 — São isentos os ganhos de capital decorrentes da alienação de um ou mais imóveis residenciais, cujos recursos são utilizados na construção de outro imóvel?
 

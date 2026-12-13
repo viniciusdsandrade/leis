@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12596"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12596/12596_texto_integral.pdf"
 sha256_fonte: "d639d234464b26dbf07750101d18e9e9ce47c5fcd446a0e091fdbad3b484c4ae"
-sha256_texto: "52a074f2f257381b7edfa8fc7789773eae0127c4a0cbf60252385e3a7e8a546f"
+sha256_texto: "87bcf5191cc1ae9a17d03165de46d0bcb8acf9f40e534df73a80ecfa81a27269"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA LAERTE MEIRELLES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Laerte Meirelles, a Rua 21 do Jardim Florence, com início na Rua 38 e término na Rua 15 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Laerte Meirelles, a Rua 21 do Jardim Florence, com início na Rua 38 e término na Rua 15 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de Abril de 1992
 

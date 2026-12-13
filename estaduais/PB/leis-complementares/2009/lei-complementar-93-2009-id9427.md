@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifko. para os d evidos fins llUE: ~Sto
 
-LEI foi publicada no DOE. nesta Data 1:!>Lt: 1o :~ ~ \_\_LI~~~.~~~4~~~'~~'~~~~~'~3~~-­ Gerênci~ Executiva de Registro de Atos e
+LEI foi publicada no DOE. nesta Data 1:!>Lt: 1o :~ ~ \_\_LI~~~.~~~4~~~'~~'~~~~~'~3~~- Gerênci~ Executiva de Registro de Atos e
 
 LEI COMPLEMENTAR N". 93 DE 11 DE DEZEMBR0 Cl,s DE o ~009 sa Civil do Governad1y AUTORIA: DEPUTADO DR. VERISSINHO
 

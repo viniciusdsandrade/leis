@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.congonhas.mg.leg.br/norma/772"
 fonte_texto: "https://sapl.congonhas.mg.leg.br/ta/3206/text"
 sha256_fonte: "07bb325e4341556a2d7b62facf6aabf5fab0ae97dfff59a4a9afac7a43f780e1"
-sha256_texto: "9aac0be700623ddd52429c906fa0a3b22ebe0c2f1ff76aec0cfbdb0309a671ff"
+sha256_texto: "313e9b70c7b3c4bd14b6eca6ab834b39394318db15baa588306dff2b74a6ee7c"
 capturado_em_fonte: "2026-10-28T07:45:00.544116-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A Mesa da Câmara Municipal de Congonhas, no uso de suas atribuições legais, D
 
 Art. 1º.
 
-Passa a denonimar-se Geralda Mariano de Carvalho a Rua “B”, localizada na Vila Conde, neste Municí­pio.
+Passa a denonimar-se Geralda Mariano de Carvalho a Rua “B”, localizada na Vila Conde, neste Município.
 
 
 Art. 2º.

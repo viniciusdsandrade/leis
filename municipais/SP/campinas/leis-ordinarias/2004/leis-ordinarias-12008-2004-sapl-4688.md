@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4688"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4688/4688_texto_integral.pdf"
 sha256_fonte: "ba798bd23048db32a2a94c78d45b7aed65b765616e4a5380b173013456bf0228"
-sha256_texto: "d27bf67d267881d3fc6b176587874858fbd944ab7eb764f30655d5d4e0ff27fb"
+sha256_texto: "4452645099cd8088d363768b64c7946a1b4c217312d3c9f2eb5673430a3b0a26"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.008 DE 25 DE JUNHO DE 2004 DISPÕE SOBRE DENOMINAÇÃO DE AVENIDA NO
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ Fica denominada “FRANCISCO CÂNDIDO XAVIER”, a Avenida 01 situada no bairro Village Campinas, a mesma tem seu início na Avenida Dr. Múcio Drummond Murgel e termina na testada da Praça 1 do mesmo loteamento.
+**Art.1º** - Fica denominada “FRANCISCO CÂNDIDO XAVIER”, a Avenida 01 situada no bairro Village Campinas, a mesma tem seu início na Avenida Dr. Múcio Drummond Murgel e termina na testada da Praça 1 do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 25 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2580 Autoria: Vereador Carlos Francisco Signorelli
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 25 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2580 Autoria: Vereador Carlos Francisco Signorelli

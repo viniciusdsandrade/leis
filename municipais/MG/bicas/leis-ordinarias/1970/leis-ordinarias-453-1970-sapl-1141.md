@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1141"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/504/text"
 sha256_fonte: "4bb3973f0f9f6467e53c49682bfab8accbd01107fb8959fb9bfe1ec5fff15afa"
-sha256_texto: "e69ffe9c0dc2a1a6cbc82720a783e960f785a6f67e07befcde37e8c1e5565b7f"
+sha256_texto: "3d90a223d8f48c054d4fe244c0f7129f597a4e77832262feed7f198f683db403"
 capturado_em_fonte: "2026-10-27T17:25:09.836605-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -55,8 +55,8 @@ O artigo 147 da lei n° 367, de 31032013- fica acrescentado o seguinte parágraf
 Parágrafo único
 
 Para pagamento do Imposto Predial, os contribuintes terão o seguinte desconto, a partir da data da expedição do Aviso de lançamento:  
- De 30% (trinta por cento)- Pagamento no prazo de 30(trinta dias).;  
-De 20% (vinte por cento)- Pagamento no prazo de 60 (sessenta dias);   
+De 30% (trinta por cento)- Pagamento no prazo de 30(trinta dias).;  
+De 20% (vinte por cento)- Pagamento no prazo de 60 (sessenta dias);
 De 10% (dez por cento) Pagamento no prazo de 90 (noventa dias).
 
 
@@ -65,5 +65,5 @@ Art. 3º.
 Revogadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 13 de abril de 1970.   Gilson Lamha Prefeito Municipal
+Prefeitura Municipal de Bicas, 13 de abril de 1970. Gilson Lamha Prefeito Municipal
 

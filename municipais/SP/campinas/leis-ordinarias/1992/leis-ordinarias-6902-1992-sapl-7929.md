@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7929"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/7929/7929_texto_integral.pdf"
 sha256_fonte: "78fcc67601130231d4cdbb1374759b8530f2576a1509e25f6ea84ee663d41528"
-sha256_texto: "747c2c88ff11e8bf6c1a93d23d2516278455e575212ee400206649b50d471af2"
+sha256_texto: "ae50df81455bbaefe577d221c905b4ebfe6437ac5cef83b6a706343f00817d4b"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ ALTERA O ARTIGO 17 DA LEI Nº 4742, DE 25 DE OUTOBRO DE 1977, ESTABELECE NORMAS 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 17 da lei nº 4742, de 25 de outubro de 1977 passa a vigorar com a seguinte redação:
+**Artigo 1º** - O artigo 17 da lei nº 4742, de 25 de outubro de 1977 passa a vigorar com a seguinte redação:
 
-“Artigo 17º ­ Os permissionários ficarão sujeitos aos seguintes preços públicos:
+“Artigo 17º - Os permissionários ficarão sujeitos aos seguintes preços públicos:
 
 I – de ocupação do solo: anual, relativa ao veiculo que estacione em:
 
@@ -65,9 +65,9 @@ III – de serviços diversos:
 
 Vistoria de veiculo: 1(uma) UFMC.
 
-**Parágrafo único** – Os coordenadores e vice­coordenadores dos pontos durante o período em que permaneçam nessas funções, ficarão isentos dos preços públicos previstos no inciso II e inciso II, alínea “a”.
+**Parágrafo único** – Os coordenadores e vice-coordenadores dos pontos durante o período em que permaneçam nessas funções, ficarão isentos dos preços públicos previstos no inciso II e inciso II, alínea “a”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1.992.
 

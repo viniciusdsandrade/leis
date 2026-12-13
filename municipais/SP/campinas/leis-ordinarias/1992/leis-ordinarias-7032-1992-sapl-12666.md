@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12666"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12666/12666_texto_integral.pdf"
 sha256_fonte: "abdf07e49097283574bd532d505628d4cd6caed5c1d7ccefaa8f9b5493064722"
-sha256_texto: "6e4586ac9886b85404c34d5f29548301cee1acdf0ae6d3df7428cd0c04603408"
+sha256_texto: "78432bce66b3fdb81cc82b65263ffaa5dc3083c9638150efbad4d6d11391d35d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA FRANCISCO DOMINGOS RAMOS” VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominada “Rua Francisco Domingos Ramos”, a Rua M da Vila Palmeiras, continuação, com início na Rua A e término na Rua N do mesmo loteamento.
+**Artigo 1º** - Ficam denominada “Rua Francisco Domingos Ramos”, a Rua M da Vila Palmeiras, continuação, com início na Rua A e término na Rua N do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

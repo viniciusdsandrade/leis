@@ -27,7 +27,7 @@ Ar t . lQ - Fica criado o f~unicípio de D. I nês, atua:!,. mente d i s t rito 
 
 Art . 2 2 - Bn'1uanto n:'<o De v8ri:ficarem as eleições - para Prefe i to , Vice-P r efeit o e Vereadores do mLtnic í pio de D. I nês, o Poder Exe c utivo dêste será exerc i do por LOO Prefeito nomeado p~ l o Go vernador do Es tado , o 'lual , além das at r ibui',: õ es própri as do cargo , poderá elaborar o o l'çamento e expedi r Decretos- Le i s "ad- referer.dwn" da Câmara l,:unic i pa l.
 
-Art . )2 - As eleiç õ es par a consti tui ,; ão dos poderes inerentes au novo mun ic í pio realize.r-se - i o em data designa.da !)(~ ­ lo 'h'ibunal Rec; ional Eleitoral , na fo r ma da legisla ç ão em v :lgor .
+Art . )2 - As eleiç õ es par a consti tui ,; ão dos poderes inerentes au novo mun ic í pio realize.r-se - i o em data designa.da !)(~ - lo 'h'ibunal Rec; ional Eleitoral , na fo r ma da legisla ç ão em v :lgor .
 
 Art . 42 - Fica extinto o Sub- Comissariado de Pol i c i a da vi l a de D. Inês e criado o Comiss a riado de Políc i a c om os res:gectivos suplentes , na fonn a da legislação vigente .
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12024"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12024/12024_texto_integral.pdf"
 sha256_fonte: "44267016d564496f3e13608b0890b604ddd912eb3a47eae124682e74e110cc67"
-sha256_texto: "a61871da45631b09bf71864d79adb61d53612fb33b6fbbe8bbf81fc96717d4ba"
+sha256_texto: "54d20a20b4f6d3df78ab3e2659cda7c480f879697569a842e7d247484828b3b7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA PEDRO HERMAN” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA PEDRO HERMAN” a Rua 18 do loteamento Parque São Jorge, com início na Rua João Bueno Black e término na Rua Antonio Piunti.
+**Artigo 1º** - Fica denominada “RUA PEDRO HERMAN” a Rua 18 do loteamento Parque São Jorge, com início na Rua João Bueno Black e término na Rua Antonio Piunti.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 24 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1090"
 data: 1993-10-04
-ementa: "\"AUTORIZA O PODER EXECUTIVO A DOAR AO GOVERNO DA UNIÃO - MINISTÉRIO DA AERONÁU­TICA, ÁREA DE TERRA RURAL QUE ESPECIFICA.\""
+ementa: "\"AUTORIZA O PODER EXECUTIVO A DOAR AO GOVERNO DA UNIÃO - MINISTÉRIO DA AERONÁUTICA, ÁREA DE TERRA RURAL QUE ESPECIFICA.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/676"

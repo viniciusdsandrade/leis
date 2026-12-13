@@ -12,7 +12,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 14958, de 14/07/2025
 
-​
+
 
 LEI Nº 14.958 DE 14 DE JULHO DE 2025
 
@@ -73,7 +73,7 @@ Secretário da Casa Civil
 | SÍMBOLO | VALOR(R$) |  |
 | CC-AJ | 1.547,61 |  |
 
-​
+
 
 **Casa Civil | Estado da Bahia**
 

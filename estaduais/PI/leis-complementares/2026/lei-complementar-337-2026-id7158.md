@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 337, DE 16 DE JULHO DE 2026
 
-Altera a Lei Complementar nº 59, de 30 de novembro de 2005 e dá outras providências​.
+Altera a Lei Complementar nº 59, de 30 de novembro de 2005 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13206"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13206/13206_texto_integral.pdf"
 sha256_fonte: "ea12e8928d2ddccc5210c95419a88403c2213d4f08bc936a52756a3aebb35f96"
-sha256_texto: "32ae3087062527310024cb33407a6a7c1dc8836e82410b9072b6b36f84180f68"
+sha256_texto: "dc6f37d0d4b4acac98e833f784caaf1cab8e8c701942bc509eed0d40a9e5e35f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ AUTORIZA O PODER EXECUTIVO A DOAR, COM ENCARGOS ÁREAS DE SUA PROPRIEDADE, AO SE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as áreas de propriedade da Prefeitura Municipal de Campinas, abaixo descritas:
+**Artigo 1°** - Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as áreas de propriedade da Prefeitura Municipal de Campinas, abaixo descritas:
 
 I – Para C, localizada no loteamento Jardim Bela Vista, com área de 14.080,00m² e as seguintes medidas: 51,00m mais 151,00m onde confronta com a Rua Vital Brasil; 47,00m mais 40,00m mais 5,00m onde confronta com Praça 4 do loteamento Jardim Bela Vista continuação; 24,00m mais 61,00m mais 70,00m onde confronta com a Avenida Perimetral Externa do loteamento J. Bela Vista; 7,85m mais 55,00m onde confronta com a Rua 11 (parte) do loteamento Jardim Bela Vista; 9,42m em curva entre os alinhamentos da Rua sem Denominação e Rua Vital Brasil.
 
@@ -59,7 +59,7 @@ XII – Parte da Praça 3 – Sistema de Recreio do loteamento Novo Taquaral, co
 
 XIII – Parte da Praça 1 da Vila Nogueira, com 54.805,00m² de área e as seguintes medidas: 315,00m mais 250,00m mais 105,00m mais 62,00m mais 62,00m onde confronta com a Rua Dona Luisa de Gusmão e Avenida sem Denominação; 52,07m em curva entre os alinhamentos da Avenida sem Denominação e Rua sem Denominação, parte da Praça 1; 62,00m onde confronta com a Rua sem Denominação, parte da Praça 1; 20,00 mais 209,00m mais 2,00m mais 31,00m mais 46,00m mais 22,00m mais 24,00m mais 30,00m mais 18,00m mais 5,00m mais 89,70m mais 306,00m mais 30,00m mais 60,00m onde confronta com a gleba 21 (parte) e gleba 22 do quarteirão 1.617 do cadastro municipal; Avenida Perimetral Externa (prolongamento), do loteamento Jardim Bela Vista e Jardim Bela Vista continuação; Praça 1 – Sistema de Recreio do loteamento Novo Taquaral; parte da Rua 1 do loteamento Novo Taquaral; parte da Praça 3 – Sistema de Recreio do loteamento Novo Taquaral e 31,00m onde confronta com parte da Praça 2 do loteamento Vila Nogueira.
 
-**Artigo 2°** ­ Fica a Prefeitura Municipal de Campinas autorizada a doar ao Serviço Social da Indústria – SESI a gleba descrita no artigo anterior, onde será construída a unidade denominada “SESI – II” que constará de:
+**Artigo 2°** - Fica a Prefeitura Municipal de Campinas autorizada a doar ao Serviço Social da Indústria – SESI a gleba descrita no artigo anterior, onde será construída a unidade denominada “SESI – II” que constará de:
 
 I – Centro educacional diurno para o 1° grau;
 
@@ -75,17 +75,17 @@ VI – Centro esportivo com quadras poliesportivas descobertas, ginásio poliesp
 
 VII – Centro de abastecimento.
 
-**Artigo 3°** ­ O donatário fica obrigado a dar a destinação prevista nesta lei à área objeto desta doação, no prazo de 5 (cinco) anos, contados a data da assinatura da competente escritura.
+**Artigo 3°** - O donatário fica obrigado a dar a destinação prevista nesta lei à área objeto desta doação, no prazo de 5 (cinco) anos, contados a data da assinatura da competente escritura.
 
-**§ 1°** ­ Na hipótese de o donatário não atender o prazo estipulado neste artigo ou se for desvirtuada a finalidade da doação, a área reverterá ao patrimônio municipal, sem ônus para a municipalidade.
+**§ 1°** - Na hipótese de o donatário não atender o prazo estipulado neste artigo ou se for desvirtuada a finalidade da doação, a área reverterá ao patrimônio municipal, sem ônus para a municipalidade.
 
-**§ 2°** ­ Em caso de reversão, as benfeitorias introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente do pagamento de qualquer indenização.
+**§ 2°** - Em caso de reversão, as benfeitorias introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente do pagamento de qualquer indenização.
 
-**Artigo 4°** ­ As despesas com doação autorizadas por esta lei correrão por conta do donatário.
+**Artigo 4°** - As despesas com doação autorizadas por esta lei correrão por conta do donatário.
 
-**Artigo 5°** ­ As despesas com a aquisição da área constante do artigo 1° desta lei correrão por conta das dotações previstas na Lei n° 6.169, de 25 de janeiro de 1.990, suplementada pela Lei n° 6.214, de 09 de maio de 1.990, suplementadas se necessário.
+**Artigo 5°** - As despesas com a aquisição da área constante do artigo 1° desta lei correrão por conta das dotações previstas na Lei n° 6.169, de 25 de janeiro de 1.990, suplementada pela Lei n° 6.214, de 09 de maio de 1.990, suplementadas se necessário.
 
-**Artigo 6°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 6°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 27 de Dezembro de 1.990.
 

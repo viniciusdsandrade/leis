@@ -33,6 +33,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2 7 de junho de 2002; 113º da clamação da República.
 
-Publicado Diario Ofici;,: DESTA DATA •)t/J ['. !m. = ·J\_l\_J..,:\_j\_\_Çl~--­ GABINETE CIVIL DO CO>TR«~.DOR
+Publicado Diario Ofici;,: DESTA DATA •)t/J ['. !m. = ·J\_l\_J..,:\_j\_\_Çl~-- GABINETE CIVIL DO CO>TR«~.DOR
 
 \_.::1- 1'/

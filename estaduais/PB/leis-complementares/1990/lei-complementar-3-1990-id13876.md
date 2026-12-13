@@ -17,7 +17,7 @@ J9ftlffico para 05 devidos fins, que esta
 
 LEI COMPLEMENTA~ fo i publicada no OOE
 
-ESTADO DA PARAÍBA !>4es!~ oay,Ja.-f-~­ VsQJ.ili\_. . ~~ ~ -G-e..;;ré-n-cicl Exe<.:utiv3 de Registro de Atos Legislacào da casa Civil do Governadoc. COMPLEMENTAR N9 03/90 07 de maio de 1990
+ESTADO DA PARAÍBA !>4es!~ oay,Ja.-f-~- VsQJ.ili\_. . ~~ ~ -G-e..;;ré-n-cicl Exe<.:utiv3 de Registro de Atos Legislacào da casa Civil do Governadoc. COMPLEMENTAR N9 03/90 07 de maio de 1990
 
 Mo di fica , suprime e acrescenta dis p o - sitivos à Lei Complementar n9 28 , de 06 de julho de 1 982 ( Lei Orgânica do Ministéri o PÚ blico ) e dá outras providências .
 

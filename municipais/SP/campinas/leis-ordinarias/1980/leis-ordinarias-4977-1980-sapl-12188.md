@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12188"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1980/12188/12188_texto_integral.pdf"
 sha256_fonte: "f75a20fde8758c63afd70ec2efcf2261f51e636bfbe9b1f49ecf97a2f726a6ed"
-sha256_texto: "ff4fc52d35138f14ddcaba0e92c13fe681831fdebcd9663a05626e4323859d6d"
+sha256_texto: "5b557910b22fea0c2ad2e9baccb4bd4782bcd9049134d45b1f87f2d1e910a44a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ALTERA A REDAÇÃO DE DISPOSITIVO DA LEI Nº 4353 DE 28 DE DEZEMBRO DE 1973, QUE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O inciso II do Artigo 269 da Lei nº 4353 de 28 de dezembro de 1973, passa a vigorar com a seguinte redação.
+**Artigo 1º** - O inciso II do Artigo 269 da Lei nº 4353 de 28 de dezembro de 1973, passa a vigorar com a seguinte redação.
 
-**Artigo 269** ­................................................................................................................ “II – o parcelamento obedecerá a seguinte escala de valores”:
+**Artigo 269** -................................................................................................................ “II – o parcelamento obedecerá a seguinte escala de valores”:
 
 a) – Até 10 valores de referência: 06 parcelas mensais;
 
@@ -43,7 +43,7 @@ g) – Até 40 valores de referência: 18 parcelas mensais;
 
 h) – Acima de 40 valores de referência: 20 parcelas mensais.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 11 de abril de 1980.
 

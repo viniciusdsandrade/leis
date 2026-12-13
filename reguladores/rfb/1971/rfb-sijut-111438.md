@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/111438
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111438/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "111438"
-sha256_texto: "b33e3540f4f595ca8738536a8ee713879b730069c3959939919106cfd924c3dd"
+sha256_texto: "9e69926d5099603edbd0397de44173a32b56278ec0470c3c5241241e81b99cfc"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 446, de 5 de julho de 1971
@@ -31,7 +31,7 @@ Nas instalações de ar condicionado para atender, simultaneamente, várias divi
 
 3\. A exata caracterização de tais instalações, em face do conceito de industrialização, e especialmente no de montagem, tem importantes implicações fiscais perante a legislação do IPI, particularmente quanto ao fato gerador e ao valor tributável. Mais precisamente, quer-se examinar sob esse aspecto a reunião da unidade condicionadora com os dutos e grelhas para formar o sistema, bem como os dutos isoladamente considerados, sua simples colocação ou sua confecção no local.
 
-4\. Preliminarmente, temos que, conforme Parecer Normativo CST número 57, de 1970, do Serviço de Nomenclatura aprovado por esta Coordenação, sobre "aparelhos, grupos e equi­pamentos para ar condicionado, seus componentes, peças e partes", foram os dutos em questão, "semelhantemente aos canos", classificados "pelas posições específicas, segundo a matéria prima, distintamente das fontes produtoras de ar condicionado". Pelo que, afastada está a hipótese de "montagem", descrita no artigo 1.º § 2.º, inciso III, já que não se pode falar em novo produto ou unidade autônoma, somente admissível quando o conjunto tenha uma só classificação fiscal, o que não é o caso.
+4\. Preliminarmente, temos que, conforme Parecer Normativo CST número 57, de 1970, do Serviço de Nomenclatura aprovado por esta Coordenação, sobre "aparelhos, grupos e equipamentos para ar condicionado, seus componentes, peças e partes", foram os dutos em questão, "semelhantemente aos canos", classificados "pelas posições específicas, segundo a matéria prima, distintamente das fontes produtoras de ar condicionado". Pelo que, afastada está a hipótese de "montagem", descrita no artigo 1.º § 2.º, inciso III, já que não se pode falar em novo produto ou unidade autônoma, somente admissível quando o conjunto tenha uma só classificação fiscal, o que não é o caso.
 
 5\. Então, ter-se-á que considerar isoladamente cada um dos componentes do conjunto. No caso de que estamos tratando, a dúvida gira em torno dos chamados dutos, eis que, quanto às unidades condicionadoras, são estas levadas para o local já prontas e, pois, cumprida a obrigação tributária.
 

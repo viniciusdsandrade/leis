@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR STANL
 fonte: "https://sapl.campinas.sp.leg.br/norma/6366"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6366/6366_texto_integral.pdf"
 sha256_fonte: "d708a22c0ea03349de9e5c807ed63aed3a7596a254cfedaf9d04292cdd505820"
-sha256_texto: "d3712ecdb9502d96ef5cd79614ebedb735cc2afa5537347e065b247c37efd3d7"
+sha256_texto: "65df7a00c1650bc0a8e731fdfa24da705922e11b2541f42c3fd34b241b30f579"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 “Artigo 4o –
 
-Parágrafo Único – Cabe à Secretaria de Educação a qualificação das propagandas a serem publicadas, selecionando­as em momento oportuno da fase licitatória, cabendo ainda aos representantes do Conselho de Escola das escolas participantes, o acompanhamento do processo até a sua fase final.
+Parágrafo Único – Cabe à Secretaria de Educação a qualificação das propagandas a serem publicadas, selecionando-as em momento oportuno da fase licitatória, cabendo ainda aos representantes do Conselho de Escola das escolas participantes, o acompanhamento do processo até a sua fase final.
 
 **Artigo 4o** – Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

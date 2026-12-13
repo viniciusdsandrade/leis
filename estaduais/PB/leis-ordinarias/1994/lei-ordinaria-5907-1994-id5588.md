@@ -47,4 +47,4 @@ Art . 5' Revogam- se as Disposiçges em co n trá- rio.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em Joio Pessoa, em 29 de abril de 1994; 106' da proc l amaçjo da Rep~bli - ca .
 
-e-~L­ CíCERO DE GOVERNADOR
+e-~L- CíCERO DE GOVERNADOR

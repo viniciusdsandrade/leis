@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13788"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13788/13788_texto_integral.pdf"
 sha256_fonte: "32daefab34cc681154653131e1d8b6537473862c10f2708298ae509a68e6f017"
-sha256_texto: "db1f13c473aa899b961cc659b18c6fc75d55efb3214381699dc939c2309a4e06"
+sha256_texto: "ba062e90dc618b72d6eb36c6fce8eae2ba027fbd766417c7e00b115e18f87116"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FIXA NOVA BASE PARA O VALOR LOCATIVO DAS PRAÇAS DE ESPORTES NO MUNICIPIO, PARA 
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Para efeitos fiscais, o valor locativo anual das praças de esportes do Município de Campinas fica fixado na base de 0,5% (meio por cento) sobre o valor venal do imóvel, sendo este calculado unicamente sobre as áreas edificadas utilizadas nos fins sociais.
+**Artigo 1º** - Para efeitos fiscais, o valor locativo anual das praças de esportes do Município de Campinas fica fixado na base de 0,5% (meio por cento) sobre o valor venal do imóvel, sendo este calculado unicamente sobre as áreas edificadas utilizadas nos fins sociais.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de junho de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 295, DE 20 DE MAIO DE 2024
 
-Altera a Lei Complementar de nº 12, de 18 de dezembro de 1993, quanto ao regime, procedimentos e processo administrativo disciplinares dos membros no âmbito do Ministério Público do estado do Piauí, criando o instituto Termo de Ajustamento de Conduta Disciplinar - TACD na esfera disciplinar​.
+Altera a Lei Complementar de nº 12, de 18 de dezembro de 1993, quanto ao regime, procedimentos e processo administrativo disciplinares dos membros no âmbito do Ministério Público do estado do Piauí, criando o instituto Termo de Ajustamento de Conduta Disciplinar - TACD na esfera disciplinar.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -161,7 +161,7 @@ II - os antecedentes funcionais do infrator, bem como a sua postura durante a pe
 
 III - a reincidência, bem como a existência ou inexistência de outro processo disciplinar em andamento e a adesão e conclusão de planos de atuação finalística.
 
-**§ 9º** É vedada a aplicação por analogia de qualquer sanção disciplinar que não se encontre expressamente prevista nesta lei, não se admitindo, consequentemente, em nenhuma hipótese, como fundamento idôneo para excepcionar tal vedação, a invocação do art. 161, ressalvada a possibilidade de se aplicar sanção com base em lei que também define a infração disciplinar correspondente ou residual a qual o membro tenha praticado, nos termos de norma remissiva como a disposta no cap​ut do art. 150 ou código de ética aplicável ao membro do Ministério Público." (NR)
+**§ 9º** É vedada a aplicação por analogia de qualquer sanção disciplinar que não se encontre expressamente prevista nesta lei, não se admitindo, consequentemente, em nenhuma hipótese, como fundamento idôneo para excepcionar tal vedação, a invocação do art. 161, ressalvada a possibilidade de se aplicar sanção com base em lei que também define a infração disciplinar correspondente ou residual a qual o membro tenha praticado, nos termos de norma remissiva como a disposta no caput do art. 150 ou código de ética aplicável ao membro do Ministério Público." (NR)
 
 "Art. 161. Aos casos omissos em procedimentos ou processos disciplinares, como também na hipótese de lacuna na legislação vigente no âmbito do Ministério Público do Estado do Piauí sobre matéria disciplinar, aplicam-se subsidiariamente, nesta ordem, as normas vigentes no âmbito do Conselho Nacional do Ministério Público, da Lei Orgânica do Ministério Público da União, da lei de processo administrativo no âmbito da Administração Pública do Estado do Piauí, do Estatuto dos Servidores Públicos Civis do Estado do Piauí, da lei de processo administrativo no âmbito da Administração Pública Federal, do Código de Processo Penal, do Código de Processo Civil, do Código Penal, como também o entendimento e a práxis administrativa consolidados no âmbito correicional em órgãos do Estado do Piauí e/ou da União." (NR)
 

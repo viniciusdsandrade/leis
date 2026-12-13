@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7828"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7828/7828_texto_integral.pdf"
 sha256_fonte: "14506a602878c556feacb02ace64a6a83284311b276e3791cc4941323e023e60"
-sha256_texto: "c3ef7a83e7eaa77038e3dd8755e4d320ae875387b996cd27e79e44fae8c3cf46"
+sha256_texto: "95a8312fcb37e6e5cce53f3cf7a99c26f6631493b31be9b7419abe85377e4a3a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO HÍPICA DA REGIÃ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade pública municipal a Associação Hípica da Região de Campinas, com sede neste município.
+**Artigo 1º** - Fica declarado órgão de utilidade pública municipal a Associação Hípica da Região de Campinas, com sede neste município.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
 
 PAÇO MUNICIPAL, 13 de Dezembro de 1993
 

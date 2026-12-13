@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12003"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12003/12003_texto_integral.pdf"
 sha256_fonte: "3049098bc56874c3b49c5b156666f16a7eb3c78666918dd042fb3cb8b9c3d565"
-sha256_texto: "59b10dcea21e5cf0ced1740e161c25bb3399fccca64803035d5c372df8057ede"
+sha256_texto: "03e18cf8da5b6d43dcf4ff60a6ef289ccd559c4f47974fcdcd6e493785b76e9d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA ALCIDES TURATO” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA ALCIDES TURATO” a Rua 24 do Jardim São Domingos, com início na Rua Juvenal de Oliveira e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA ALCIDES TURATO” a Rua 24 do Jardim São Domingos, com início na Rua Juvenal de Oliveira e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de novembro de 1992
 

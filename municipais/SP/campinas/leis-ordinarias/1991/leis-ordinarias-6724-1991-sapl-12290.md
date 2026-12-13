@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12290"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12290/12290_texto_integral.pdf"
 sha256_fonte: "ad90841c36565e472f5fe339c10cac93c78093bdc44fc30beb393129d535a88a"
-sha256_texto: "eae4830f00ccba441af7cf6faeb1488b13552d1ec1559f0817d6078cfaeae31d"
+sha256_texto: "a02f4c90a2f7156a313730d66b9f5eec54e7e747289f2886571bb24080f50a0c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DÁ NOVA REDAÇÃO AO ARTIGO 3º DA LEI Nº 6.652, DE 08 DE OUTUBRO DE 1991 QUE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 3º da Lei nº 6.652 que “Estabelece os casos e a forma de contratação de pessoal por tempo determinado”, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O artigo 3º da Lei nº 6.652 que “Estabelece os casos e a forma de contratação de pessoal por tempo determinado”, passa a vigorar com a seguinte redação:
 
-“Artigo 3º ­ A contratação de pessoal a que se refere esta lei dar­se­á pelo regime da Consolidação das Leis do Trabalho, por prazo determinado de até 12 (doze) meses, prorrogável por igual período, mas sempre sob autorização legislativa.”
+“Artigo 3º - A contratação de pessoal a que se refere esta lei dar-se-á pelo regime da Consolidação das Leis do Trabalho, por prazo determinado de até 12 (doze) meses, prorrogável por igual período, mas sempre sob autorização legislativa.”
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 06 de Novembro de 1991
 

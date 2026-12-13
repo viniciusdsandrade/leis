@@ -35,7 +35,7 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Saúde da 
 
 **Art. 1º** Fica habilitado, na Iniciativa Hospital Amigo da Criança - IHAC, como Hospital Amigo da Criança, o estabelecimento descrito no Anexo a esta Portaria.
 
-**Art. 2º** Fica estabelecido recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 124.462,02 (cento e vinte e quatro mil quatrocentos e sessenta e dois reais e dois centavos)‬, a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Maranhão.
+**Art. 2º** Fica estabelecido recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 124.462,02 (cento e vinte e quatro mil quatrocentos e sessenta e dois reais e dois centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Maranhão.
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 2º ao Fundo Estadual de Saúde do Maranhão, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

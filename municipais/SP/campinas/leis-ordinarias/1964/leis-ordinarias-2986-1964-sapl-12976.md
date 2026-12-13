@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 232/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/12976"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12976/12976_texto_integral.pdf"
 sha256_fonte: "fb52efdb10b9bc20985e120964d5ecf3213cd21e8fea3728cd74fa2e2103588a"
-sha256_texto: "999e8b17f74a705e21010256a4fe84ce37676d17126f84be37e4a0cd66fd231d"
+sha256_texto: "da463910d1256ac4655e639dfa9ab2fa2609bfe80e0e554be5977cd2c49ee58c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE ARTHUR MATHIAS A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu Prefeito do Município de Campinas promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Arthur Mathias, a Rua 14 do Jardim São Pedro, com início na Rua 7 e término na Rua 8 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Arthur Mathias, a Rua 14 do Jardim São Pedro, com início na Rua 7 e término na Rua 8 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 

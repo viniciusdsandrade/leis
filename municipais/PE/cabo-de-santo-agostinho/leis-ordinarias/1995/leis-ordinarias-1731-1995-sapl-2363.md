@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2363"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2262/text"
 sha256_fonte: "4f7ad68fb381e9fa5c008d0dac19aeca4fb6da0596f7223763ca86264ec90d44"
-sha256_texto: "681e78ef8fc9921b6c7fcc4cc71d0d3c197b9a52b959257693492a912552a588"
+sha256_texto: "0dcbf7e2636659677359f99ff1d80195936c66693e1f7ec71e34e0da2d3aae3d"
 capturado_em_fonte: "2026-10-27T21:56:07.853070-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ O inciso I do artigo 60 da Lei nº 1616/91 passa a vigorar com a seguinte redaç
 
 I –
 
-Execução de Obras Hidráulicas de Construção Ci­vil e Engenharia Consultiva e a elas relativas 5%.
+Execução de Obras Hidráulicas de Construção Civil e Engenharia Consultiva e a elas relativas 5%.
 
 
 Art. 2º.
@@ -69,7 +69,7 @@ Fica acrescentado ao artigo 91º seguinte parágrafo:
 
 Parágrafo único
 
-Nos exercícios subsequente a que se refe­re este artigo pagarão anualmente de acordo com o Calendário Fiscal do Município, a taxa de renovação da Licença para Utilização de Qualquer Meio de Publicidade.
+Nos exercícios subsequente a que se refere este artigo pagarão anualmente de acordo com o Calendário Fiscal do Município, a taxa de renovação da Licença para Utilização de Qualquer Meio de Publicidade.
 
 
 Art. 4º.
@@ -94,7 +94,7 @@ Ficam isentos pelo prazo de 02 (dois) anos do pagamento do ISS - Imposto Sobre S
 
 § 1º
 
-Os contribuintes beneficiados com este artigo que se encontra em debito com a Fazenda Publica Munici­pal deverão solicitar parcelamento dos seus débitos ate 31 de janeiro de 1996 para que sejam atingidos com o beneficio de que trata este artigo.
+Os contribuintes beneficiados com este artigo que se encontra em debito com a Fazenda Publica Municipal deverão solicitar parcelamento dos seus débitos ate 31 de janeiro de 1996 para que sejam atingidos com o beneficio de que trata este artigo.
 
 
 § 2º

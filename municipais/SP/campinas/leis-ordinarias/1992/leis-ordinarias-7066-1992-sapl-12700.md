@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12700"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12700/12700_texto_integral.pdf"
 sha256_fonte: "79c6d65a8fde5949f331b318f8260dddb45d8cf0cf40d9c3003ab1ccb308e47c"
-sha256_texto: "6d4a54735ee3242dfd09b3d24191237786ad287c580570a9a2c7f2aa85fb1088"
+sha256_texto: "39a808e3b3961785fd55f0ff62f69f3fc833116cfe461c7b654acd2cac65a5ab"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PAULO ROBERTO DO NASCIMENTO SOUZA UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Paulo Roberto do Nascimento Souza”, a Rua 38 do DIC VI, com início na Rua 37 e término na Rua 44 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Paulo Roberto do Nascimento Souza”, a Rua 38 do DIC VI, com início na Rua 37 e término na Rua 44 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 DE JULHO DE 1992.
 

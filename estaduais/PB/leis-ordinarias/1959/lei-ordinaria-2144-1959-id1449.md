@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 2.1 44 d. 15 de Julho de 1'69
 
-CTi a O mu nit;i 'r.:1. o (1c C~ti r.. ­ ;i;ueira ;:: \:ct l::!.':'c ina OU~Cl':-:l !'; ;'::-ovidên c i ::!.:.: •
+CTi a O mu nit;i 'r.:1. o (1c C~ti r.. - ;i;ueira ;:: \:ct l::!.':'c ina OU~Cl':-:l !'; ;'::-ovidên c i ::!.:.: •
 
 o Governador d o Estado da Parefb .. : :?aço ~.; alJer Q.~e o Poder Le ~isl:?tivo dec:::e ta c eu ~8.nci -
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO  201/64 PROCESSO 19
 fonte: "https://sapl.campinas.sp.leg.br/norma/13322"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13322/13322_texto_integral.pdf"
 sha256_fonte: "41b0e883b96646aa90b35cb781613bef370ec0cae5cf65bd6889eedc4815f45b"
-sha256_texto: "da346623347805b5abdbb93ed331b437dda12e345f451fca21ca9ae6713cb480"
+sha256_texto: "5e6adf8e19145ffa2c364b76f4f20ec003adc24177b589b2ecbb032c32431b5b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ MODIFICA O ARTIGO 1° DA LEI N° 3067, DE 3 DE JULHO DE 1964.
 
 A Câmara Municipal decreta e eu, prefeito do Município de Campinas, promulgo a seguinte lei;
 
-**Artigo 1°** ­ No artigo 1° da Lei n° 3067, de 3 de julho de 1964, onde se lê: COLËGIO BANDEIRANTES ­ Antonio Carlos Rodrigues, Cr$ 35.000,00 leia­se ­ Antonio Carlos Rodrigues de Oliveira, Cr$ 35.000,00, e onde se Lê: Amilar Mendes, Cr$ 85.000,00, leia­se: ­Cláudio Roberto Pimentel, Cr$ 85.000,00.
+**Artigo 1°** - No artigo 1° da Lei n° 3067, de 3 de julho de 1964, onde se lê: COLËGIO BANDEIRANTES - Antonio Carlos Rodrigues, Cr$ 35.000,00 leia-se - Antonio Carlos Rodrigues de Oliveira, Cr$ 35.000,00, e onde se Lê: Amilar Mendes, Cr$ 85.000,00, leia-se: -Cláudio Roberto Pimentel, Cr$ 85.000,00.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 22 de julho de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente, da Prefeitura Municipal, em 22 de outub
 
 DEOCLÉSIO LÉO CHIACCHIO Diretor Interino do Departamento do Expediente
 
-Número de Toques ­ 845
+Número de Toques - 845
 

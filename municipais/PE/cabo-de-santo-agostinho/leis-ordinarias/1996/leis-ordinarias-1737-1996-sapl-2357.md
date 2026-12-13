@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2357"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2257/text"
 sha256_fonte: "94dbd1a729c1ec5ca2033434a61d8fd0ab3d871a6a00846af1c61b70b8ddc24a"
-sha256_texto: "321b71cd2a921023aaf858aba2a6eebecf5a82ce70820efc58082fb5b908a8e9"
+sha256_texto: "ef823624f5bb24adfb104019ca2746fe7bfe25374049987e58a9d64ce356ac23"
 capturado_em_fonte: "2026-10-27T21:55:53.641190-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.737, de 14 de fevereiro de 1996
 
-ALTERA A REDAÇÃO DO ART. 4º DA LEI Nº 1604/91 ACRESCENTANDO-LHE O INCISO VIII E DÁ OUTRAS PRO­VIDÊNCIAS.
+ALTERA A REDAÇÃO DO ART. 4º DA LEI Nº 1604/91 ACRESCENTANDO-LHE O INCISO VIII E DÁ OUTRAS PROVIDÊNCIAS.
 
 
 O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO ESTADO DE PERNAMBUCO, SR. JACÓ GOMES DA SILVA, FAÇO SABER QUE O PODER LEGISLATIVO APROVOU E EU SANCIONO A SEGUINTE LEI:

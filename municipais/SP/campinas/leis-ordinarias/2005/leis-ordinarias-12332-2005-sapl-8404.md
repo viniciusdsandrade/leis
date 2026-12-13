@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTOIA: VEREADOR DARIO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/8404"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8404/8404_texto_integral.pdf"
 sha256_fonte: "bf7cd5c6ab33e6b497d0c2b21e847d2eee34a1a62ce4838899a4afb5c63ea6af"
-sha256_texto: "c4ca6a93980c42e67ae8e4b08695263fc0c5ba624d5e8e91c05bd709ebb61ff5"
+sha256_texto: "b39d1aabc0d481600538e2606f49bee7b7899435229156d88cb50d7a12e3b9b8"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,12 +23,12 @@ LEI Nº. 12.332 DE 27 DE JULHO DE 2005 DISPÕE SOBRE A CAMPANHA MUNICIPAL DE DOA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica instituída a “Campanha Municipal de Doação de Órgãos e Tecidos”, a ser realizada todo ano, durante a semana do dia 27 de setembro.
+**Art. 1º** - Fica instituída a “Campanha Municipal de Doação de Órgãos e Tecidos”, a ser realizada todo ano, durante a semana do dia 27 de setembro.
 
-**Art. 2º** ­ A Campanha será empreendida nas unidades de ensino da Rede Municipal, nos postos e centros de saúde e nas secretarias municipais.
+**Art. 2º** - A Campanha será empreendida nas unidades de ensino da Rede Municipal, nos postos e centros de saúde e nas secretarias municipais.
 
-**Parágrafo único** ­ Durante a Campanha será ressaltada a importância da doação de órgãos e tecidos, bem como, a conscientização dos alunos e da sociedade sobre o assunto e as ações governamentais nessa área.
+**Parágrafo único** - Durante a Campanha será ressaltada a importância da doação de órgãos e tecidos, bem como, a conscientização dos alunos e da sociedade sobre o assunto e as ações governamentais nessa área.
 
-**Art. 3º** ­ Fica instituído o dia 27 de setembro como o “Dia Municipal do Doador de Órgãos e Tecidos”.
+**Art. 3º** - Fica instituído o dia 27 de setembro como o “Dia Municipal do Doador de Órgãos e Tecidos”.
 
-**Art. 4º** ­ Esta lei entrará em vigor na data de sua publicação. Campinas, 27 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/06741
+**Art. 4º** - Esta lei entrará em vigor na data de sua publicação. Campinas, 27 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/06741

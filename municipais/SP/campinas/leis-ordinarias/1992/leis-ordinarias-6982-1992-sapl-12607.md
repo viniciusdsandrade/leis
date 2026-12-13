@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12607"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12607/12607_texto_integral.pdf"
 sha256_fonte: "d370ca1d5061d0607204e5e301083d466f54ba57c027a22187d262242efce90e"
-sha256_texto: "1a34a5396e1f996fb5317950fb451befad92b1a3909e041ef6b3ccc0c97d4141"
+sha256_texto: "27ff5d8c9bc951df8b1eaede2d9dd145012dbfd391ba1fa36e6bafc5c0d61fa4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÓE SOBRE O PARCELAMENTO DO PAGAMENTO DO I.S.S.Q.N NA APROVAÇÃO DE PLANTAS
 
 A Câmara Municipal aprovou e eu, seu Presidente, promulgo nos termos do Artigo 51, da Lei Orgânica do município de Campinas, de 30 de março de 1990, a Lei nº 6982, de 11 de maio de 1992.
 
-**Artigo 1º** ­ O pagamento do I. S.S.Q.N. – Imposto Sobre Serviço de Qualquer Natureza – incidente sobre a aprovação de plantas de construções clandestinas disciplinada pela Lei nº 6579, de 26 de julho de 1991, será parcelado em 6 (seis) vezes, atualizadas as parcelas pela UFMC (Unidade Fiscal do município de Campinas).
+**Artigo 1º** - O pagamento do I. S.S.Q.N. – Imposto Sobre Serviço de Qualquer Natureza – incidente sobre a aprovação de plantas de construções clandestinas disciplinada pela Lei nº 6579, de 26 de julho de 1991, será parcelado em 6 (seis) vezes, atualizadas as parcelas pela UFMC (Unidade Fiscal do município de Campinas).
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 11 de maio de 1992
 

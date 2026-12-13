@@ -47,7 +47,7 @@ Art. 6Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de agosto de 1993; 105Q da Proclamação da República.
 
-~<.­ ctcERO DE GOVERNADOR EM E RC!CIO
+~<.- ctcERO DE GOVERNADOR EM E RC!CIO
 
 -03-
 

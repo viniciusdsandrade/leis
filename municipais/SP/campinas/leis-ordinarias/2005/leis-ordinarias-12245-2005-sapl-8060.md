@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/8060"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8060/8060_texto_integral.pdf"
 sha256_fonte: "95d194008026f33f05c2cf03056b9d49f4e145c8ac3b8c98d9c1248dd758937a"
-sha256_texto: "ee69a93bab007b488e08bc89807520b4ed3613eee6f353240a28eba7b73c9881"
+sha256_texto: "4e01eded41d8200c8281bffb2337da86a5f829a5c13c9cbe05f8767a228c6659"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.245 DE 27 DE ABRIL DE 2005 DENOMINA PRAÇA CARLOS ROBERTO TARTAGLIA 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada PRAÇA CARLOS ROBERTO TARTAGLIA (FUTEBOLISTA CARLINHOS), a praça sem designação do Jd. Proença, situada entre as duas pistas da Av. Ayrton Senna da Silva, seccionada entre a Rua Antonio Francisco de Andrade e testada aproximada entre os lotes 45 à 48 do Qt. 1545.
+**Art. 1º** - Fica denominada PRAÇA CARLOS ROBERTO TARTAGLIA (FUTEBOLISTA CARLINHOS), a praça sem designação do Jd. Proença, situada entre as duas pistas da Av. Ayrton Senna da Silva, seccionada entre a Rua Antonio Francisco de Andrade e testada aproximada entre os lotes 45 à 48 do Qt. 1545.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de abril de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Cid Ferreira de Souza Prot. 04/08/0743
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de abril de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Cid Ferreira de Souza Prot. 04/08/0743

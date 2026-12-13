@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 334, DE 11 DE MAIO DE 2026
 
-Dispõe sobre alteração do Anexo VI, da Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí​.
+Dispõe sobre alteração do Anexo VI, da Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, SEVERO MARIA EULÁLIO NETO , Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte Lei:
 

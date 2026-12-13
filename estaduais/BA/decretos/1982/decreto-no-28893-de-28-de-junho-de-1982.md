@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Decreto"
 numero: "28893"
 data: 1982-06-28
-ementa: "Aceita renuncia ao regime de remuneração por custas, na forma que indica e dá outras providências.​​​​​​​"
+ementa: "Aceita renuncia ao regime de remuneração por custas, na forma que indica e dá outras providências."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-28893-de-28-de-junho-de-1982"

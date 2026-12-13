@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 94/63 PROCESSO 1699
 fonte: "https://sapl.campinas.sp.leg.br/norma/12900"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12900/12900_texto_integral.pdf"
 sha256_fonte: "bc9e3f920c99cbb37a7f7f1fe69851c7848c32aba6e79bcfe1d0316ceb3fae61"
-sha256_texto: "261b457bd8f1a6d26ee7ee3545e0096b116a26309c486d8deb8655c461c7c7c0"
+sha256_texto: "de25eb9ae0688bc9dbbaf947056a0bb1eb33481359d41ace2892907873b269d3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE MANUEL BUENO DE BARROS A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Manuel Bueno de Barros a Rua 5 do arruamento do D. A. E. que tem inicio na Avenida 1 e término na Rua 7 do mesmo arruamento.
+**Artigo 1º** - Fica denominada Manuel Bueno de Barros a Rua 5 do arruamento do D. A. E. que tem inicio na Avenida 1 e término na Rua 7 do mesmo arruamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, .revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, .revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 10 de outubro de 1963.
 

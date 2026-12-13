@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12466"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12466/12466_texto_integral.pdf"
 sha256_fonte: "5c0e902b982bcae0f048b310874d7a23d84b51f391fb6823937b177fd406cc32"
-sha256_texto: "35c4f8e44a779145d597c5d64e159293f310540c8b9b7890dfe3c7820ff6d62d"
+sha256_texto: "85652f31b8badf9dd26bfbdc1092437ae09ef7f7231c1604540e5280058277ed"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,13 +25,13 @@ CONCEDE ISENÇÃO DE PAGAMENTO DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA �
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica concedida a isenção de pagamento para o exercício de 1992, do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) às escolas particulares de ensino fundamental instaladas no Município.
+**Artigo 1º** - Fica concedida a isenção de pagamento para o exercício de 1992, do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) às escolas particulares de ensino fundamental instaladas no Município.
 
 **Parágrafo único** – O benefício previsto neste artigo fica condicionado à concessão gratuita pelas escolas de bolsas de estudo de valor equivalente ao benefício fiscal.
 
-**Artigo 2º** ­ Os critérios da concessão de isenção serão fixados pelo Executivo, através de regulamentação que será baixada dentro de 30 (trinta) dias a contar da data de publicação desta lei.
+**Artigo 2º** - Os critérios da concessão de isenção serão fixados pelo Executivo, através de regulamentação que será baixada dentro de 30 (trinta) dias a contar da data de publicação desta lei.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 1992, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 1992, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 20 de Dezembro de 1.991.
 

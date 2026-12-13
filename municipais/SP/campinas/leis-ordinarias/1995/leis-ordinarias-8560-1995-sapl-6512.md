@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6512"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6512/6512_texto_integral.pdf"
 sha256_fonte: "709892947aefe8ddd6fe7dbd0f9ceb5401e375b28cb295a1866265a4ae0db417"
-sha256_texto: "89f81b86b7a924297a50e3a8d8d13f1455c7be9ebf72d12bc0be84f1e47a7613"
+sha256_texto: "88519ccff6a918a3a325f23823456621fd8f6c33a7f6f2d4a24e17409205f30a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ANTONIO CELSO IGLEIAS, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Antonio Celso Iglesias, a Rua 69 do Conjunto Habitacional DIC V, com início na Rua Comendador Dr. José César Gazi e término na Rua 72.
+**Artigo 1º** - Fica denominada Rua Antonio Celso Iglesias, a Rua 69 do Conjunto Habitacional DIC V, com início na Rua Comendador Dr. José César Gazi e término na Rua 72.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995
 

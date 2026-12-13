@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7689/7689_texto_integral.pdf"
 sha256_fonte: "dbda65d968baff0ed4540dcff1b9cf98d986f01f955a5fc8da06e1c1ac29698e"
-sha256_texto: "6f55032a2864399d668320f160760ac7c4352fe6d27c5533bb701100c89492ca"
+sha256_texto: "60b20f30a44462e4ba076ab2bfd16a015f50c4972368dee0f7bfac5e6bd30b48"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE PUBLICAÇÃO DE MULTA POR INFRAÇÃO DE TRÂNSITO NO MUNICÍPIO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas obrigada a publicar o número da placa do veículo, juntamente com os números do código e talonário de infração, quando das notificações de multas, através do Diário Oficial do Município.
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas obrigada a publicar o número da placa do veículo, juntamente com os números do código e talonário de infração, quando das notificações de multas, através do Diário Oficial do Município.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 20 de agosto de 1993
 

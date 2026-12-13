@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2023/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 01 de dezembro de 2023.
 
-DECRETO LEGISLATIVO Nº 806 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a concessão da Medalha “Petrônio Portella”, ao Excelentíssimo Senhor José Wellington Barroso de Araújo Dias​.
+DECRETO LEGISLATIVO Nº 806 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a concessão da Medalha “Petrônio Portella”, ao Excelentíssimo Senhor José Wellington Barroso de Araújo Dias.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do art. 27, V "g" do Regimento Interno, aprovou e eu em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:
 

@@ -737,7 +737,7 @@ Fls . 25
 
 a) 25 % (vinte e cinco por cento) , pelo me- nos de sua receita tributária;
 
-b) 20 % (vinte por cento), pelo menos , das tral'l"sferências que lhe couberem no Fundo de participação dos ~luni ­ cipios.
+b) 20 % (vinte por cento), pelo menos , das tral'l"sferências que lhe couberem no Fundo de participação dos ~luni - cipios.
 
 Art . 68 - As unidades. de ensino da rede pa!ê ticular , bem corno as entidades jurídicas de direito privado ou pe~
 

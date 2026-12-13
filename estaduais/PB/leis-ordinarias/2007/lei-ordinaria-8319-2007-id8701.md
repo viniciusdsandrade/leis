@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.319, de 03 de setembro de 2007
 
-, ...,~.~':.:-~----­ Gerência-Executiva de Registro de Atos e Leg1slação do Casa Civil do Governador
+, ...,~.~':.:-~---- Gerência-Executiva de Registro de Atos e Leg1slação do Casa Civil do Governador
 
 LEIN° 8.319 ,DE o3 DE SETEMBRO
 

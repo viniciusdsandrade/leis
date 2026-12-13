@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6586"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6586/6586_texto_integral.pdf"
 sha256_fonte: "1ac085e9771592857d0ad4a1a78aba0fe1c23177bc06377e10587cdb9b445965"
-sha256_texto: "8048654c70e8b7d5ddb2bbc139e96a1176d19c2eb23cf8e39889c5b06a63a311"
+sha256_texto: "d8504a9096e577e76373a294bbf71d65ea838a99eee2be7e6cc6b59a85f50809"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA SANTA OLGA TREVISANI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada RUA SANTA OLGA TREVISANI a Rua 22 do Residencial Arboreto dos Jequitibás, no Distrito de Souza, com início na Rua 14 e término no balão de retorno.
+**Artigo 1º** - Fica denominada RUA SANTA OLGA TREVISANI a Rua 22 do Residencial Arboreto dos Jequitibás, no Distrito de Souza, com início na Rua 14 e término no balão de retorno.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

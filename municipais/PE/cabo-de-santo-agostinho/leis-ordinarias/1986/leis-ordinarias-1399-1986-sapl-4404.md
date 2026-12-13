@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4404"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4445/text"
 sha256_fonte: "830226563f8fb7775c2423aff3e6aac52c55dad3c97b9911439ca71faf79e77f"
-sha256_texto: "ae2500d3f4f395ea26faac6d26e11296d038f917ba2b8c4b42324125e3d33ba6"
+sha256_texto: "7f336c9c0fa7e9264ee1995d5ee2f897a77ae30428f5b127db28b958a7951084"
 capturado_em_fonte: "2026-10-27T22:04:03.511697-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. ELIAS GOMES DA SILVA
 
 Art. 1º.
 
-Fica denominada de Rua PETRÔNIO DE BARROS PE­REIRA, a atual Rua 58 da Vila da COHAB, nesta cidade.
+Fica denominada de Rua PETRÔNIO DE BARROS PEREIRA, a atual Rua 58 da Vila da COHAB, nesta cidade.
 
 
 Art. 2º.

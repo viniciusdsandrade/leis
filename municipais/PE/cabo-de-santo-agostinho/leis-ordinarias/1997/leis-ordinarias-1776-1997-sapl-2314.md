@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2314"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2227/text"
 sha256_fonte: "22f236d2216ccacb07836ca522c6d8d5ebc22c7d6f5a4fcf7afae022ae67d20e"
-sha256_texto: "0e0b8a66ef674aabadc0b58b6eae59b4a68ed7086b6d9b968e4befce8a6f4440"
+sha256_texto: "16cf029d9595df07449df3d35abe6e897943776638b05f3fd343d2eceae0f717"
 capturado_em_fonte: "2026-10-27T21:54:25.034162-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -182,7 +182,7 @@ Entende-se por relatórios de gestão os balanços de receitas e demais demonstr
 
 § 2º
 
-As demonstrações e os relatórios passarão a integrar a contabilida­de geral do Fundo.
+As demonstrações e os relatórios passarão a integrar a contabilidade geral do Fundo.
 
 
 Art. 8º.

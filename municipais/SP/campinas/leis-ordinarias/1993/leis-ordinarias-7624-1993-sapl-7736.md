@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7736"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7736/7736_texto_integral.pdf"
 sha256_fonte: "5e07495dea7afd8515ec113fd740ee43be838c1075932822c6b9d3f9faf5aa63"
-sha256_texto: "dcdcbd9d9fd10f0206e07a76867fe67d1a2b45075a41f8c70b4a37cbc639888e"
+sha256_texto: "f48ce8eda46a91a9d6223d49ae86f1e87b04033b24beaea7abca3bb1e3b5b3b6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA O PODER EXECUTIVO A CELEBRAR CONVÊNIO COM A CÂMARA AMERICANA DE COMÉ
 
 A Câmara Municipal aprovou e eu, Prefeito do município de campinas, sanciono e promulgo a seguinte lei;
 
-**Artigo 1º** ­ Fica o Executivo autorizado a celebrar convênio com a Câmara Americana de Comércio de São Paulo, para atender projetos de parceria com o Estado, Município e empresas privadas.
+**Artigo 1º** - Fica o Executivo autorizado a celebrar convênio com a Câmara Americana de Comércio de São Paulo, para atender projetos de parceria com o Estado, Município e empresas privadas.
 
-**Artigo 2º** ­ Os projetos de parceria serão apresentados pelos diretores de escolas públicas de 1º e 2º graus, Estadual e Municipal, com apoio da Secretaria de Educação do Estado e do município.
+**Artigo 2º** - Os projetos de parceria serão apresentados pelos diretores de escolas públicas de 1º e 2º graus, Estadual e Municipal, com apoio da Secretaria de Educação do Estado e do município.
 
-**Artigo 3º** ­ As empresas que participarem dos projetos serão apresentadas pela Câmara Americana de Comércio de São Paulo, sua coordenação e responsabilidade, que irão apoiar com:
+**Artigo 3º** - As empresas que participarem dos projetos serão apresentadas pela Câmara Americana de Comércio de São Paulo, sua coordenação e responsabilidade, que irão apoiar com:
 
 a) investimentos em equipes técnicas e compras de equipamento para as escolas;
 
@@ -37,7 +37,7 @@ c) Ajuda na mobilização para novos patrocinadores dos projetos;
 
 d) Criar Conselhos Administrativos compostos por empresários, educadores e equipe técnica para cada projeto.
 
-**Artigo 4º** ­ As empresas através da Câmara Americana de Comércio de São Paulo, serão obrigadas no acompanhamento dos projetos a serem implantadas, buscando:
+**Artigo 4º** - As empresas através da Câmara Americana de Comércio de São Paulo, serão obrigadas no acompanhamento dos projetos a serem implantadas, buscando:
 
 a) Melhoria do ensino público, proporcionando maior eficiência dos alunos, crescimento do Município e desenvolvimento da cidadania.
 
@@ -51,7 +51,7 @@ e) Implantação de experiências pedagógicas entre os alunos, buscando a melho
 
 f) Treinamento de professores através de monitores contratados pelas empresas, no sentido de apontar falhas e sugerir soluções.
 
-**Artigo 5º** ­ Os projetos a serem implantados terão como objetivo maior a qualidade de ensino em nosso Município, proporcionando aos alunos, professores e a própria escola, métodos modernos que:
+**Artigo 5º** - Os projetos a serem implantados terão como objetivo maior a qualidade de ensino em nosso Município, proporcionando aos alunos, professores e a própria escola, métodos modernos que:
 
 a) Projetos que proporcionem participação ativa aos alunos buscando assiduidade para as novas atividades propostas;
 
@@ -59,7 +59,7 @@ b) Projetos que busquem estimular os professores no desempenho de suas funções
 
 c) Projetos que busquem envolvimento dos professores, pais e alunos, em função das próprias escolas.
 
-**Artigo 6º** ­ Cada projeto deverá funcionar seguindo as seguintes normas:
+**Artigo 6º** - Cada projeto deverá funcionar seguindo as seguintes normas:
 
 a) Apoio da Secretaria da Educação do Estado e do Município;
 
@@ -71,15 +71,15 @@ d) Divulgação e acompanhamento dos resultados, junto aos professores, alunos e
 
 e) Aproveitamento imediato dos resultados, proporcionando técnicos e especialistas para orientação dos métodos de aprendizado.
 
-**Artigo 7º** ­ As contribuições das empresas serão gerenciadas pela Câmara Americana de Comércio de São Paulo e poderão abater como incentivo junto ao Imposto de Renda.
+**Artigo 7º** - As contribuições das empresas serão gerenciadas pela Câmara Americana de Comércio de São Paulo e poderão abater como incentivo junto ao Imposto de Renda.
 
-**Artigo 8º** ­ As despesas decorrentes do presente projeto de lei correrão por conta exclusiva das empresas que participarem e dá própria Câmara americana de Comércio.
+**Artigo 8º** - As despesas decorrentes do presente projeto de lei correrão por conta exclusiva das empresas que participarem e dá própria Câmara americana de Comércio.
 
-**Artigo 9º** ­ O Executivo ficará apenas com a obrigação da responsabilidade dos convênios a serem implantadas.
+**Artigo 9º** - O Executivo ficará apenas com a obrigação da responsabilidade dos convênios a serem implantadas.
 
-**Artigo 10** ­ O Executivo caso julgue necessário, regulamentará a presente lei, dentro do prazo máximo de 120 (cento e vinte) dias, a partir da data da sua publicação.
+**Artigo 10** - O Executivo caso julgue necessário, regulamentará a presente lei, dentro do prazo máximo de 120 (cento e vinte) dias, a partir da data da sua publicação.
 
-**Artigo 11** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 11** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 20 de setembro de 1993
 

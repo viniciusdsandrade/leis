@@ -26,11 +26,11 @@ R E S O L V E R A M :
 
 #### CAPÍTULO I — DO OBJETO E DO ÂMBITO DE APLICAÇÃO
 
-**Art. 1º** Esta Resolução Conjunta dispõe sobre a prestação de serviços de *Banking as a Service* – BaaS por parte das instituições financeiras, instituições de pagamento e demais institu​ições autorizadas a funcionar pelo Banco Central do Brasil.
+**Art. 1º** Esta Resolução Conjunta dispõe sobre a prestação de serviços de *Banking as a Service* – BaaS por parte das instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.
 
 #### CAPÍTULO II — DAS DEFINIÇÕES
 
-**Art. 2º** As instituições referidas no art. 1º devem observar as disposiç​ões desta Resolução Conjunta na prestação de serviços de BaaS.
+**Art. 2º** As instituições referidas no art. 1º devem observar as disposições desta Resolução Conjunta na prestação de serviços de BaaS.
 
 **Art. 3º** Para efeito desta Resolução Conjunta, consideram-se:
 
@@ -58,7 +58,7 @@ IV - as atividades desempenhadas pelos subcredenciadores e pelos prestadores de 
 
 #### CAPÍTULO III — DO ESCOPO DOS SERVIÇOS A SEREM PRESTADOS
 
-**Art. 4º** O contrato de prestação de se​rviços de BaaS deve ter como escopo exclusivamente um ou mais dos seguintes serviços:
+**Art. 4º** O contrato de prestação de serviços de BaaS deve ter como escopo exclusivamente um ou mais dos seguintes serviços:
 
 I - abertura, manutenção e encerramento de contas de:
 
@@ -308,7 +308,7 @@ II - a identificação da entidade tomadora de serviços de BaaS de forma acess�
 
 #### CAPÍTULO VII — DOS MECANISMOS DE ACOMPANHAMENTO E CONTROLE
 
-**Art. 17.** As instituições financeiras, as instituições de pagamento e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na condição de prestadora​s de serviços de BaaS e de entidades tomadoras de serviços de BaaS, devem instituir mecanismos de acompanhamento e de controle com vistas a assegurar a efetividade do cumprimento do disposto nesta Resolução Conjunta, incluindo:
+**Art. 17.** As instituições financeiras, as instituições de pagamento e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na condição de prestadoras de serviços de BaaS e de entidades tomadoras de serviços de BaaS, devem instituir mecanismos de acompanhamento e de controle com vistas a assegurar a efetividade do cumprimento do disposto nesta Resolução Conjunta, incluindo:
 
 I - a definição de processos, testes e trilhas de auditoria;
 

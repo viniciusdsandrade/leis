@@ -59,7 +59,7 @@ ZENÕBIO TOSCANO DE OLIVE IRA Se cre tár io da In fra -E str utu ra
 
 NEWTON VITAL Se cre tár io d
 
-~.e--­ ctC ER O LUCENA FIL Se cre tár io Ch efe Ci vil
+~.e-- ctC ER O LUCENA FIL Se cre tár io Ch efe Ci vil
 
 JO S! GOMES LIMA IRMÃO ~ecretário Ch efe do Ga bin ete M ili tar
 

@@ -78,7 +78,7 @@ c) prorrogação de prazo para alienação de imóveis não de uso provenientes 
 
 **Parágrafo único.** O documento referido no **caput** deve ser enviado na forma de texto, sendo vedado o envio de arquivo compactado ou digitalizado na forma de imagem, bem como a utilização de colunas, de marcadores automáticos de parágrafos, de alinhamento por espaços, de marcas de tabulação, de imagens, de fontes em itálico e em negrito ou de palavras sublinhadas.
 
-**Art. 4º** O Sisorf pode ser acessado na página do Banco Central do Brasil na internet (www.bcb.gov.br), escolhendo-se na sequência as opções "Sistema Financeiro Nacional – Organização do Sistema Financeiro – Manual de Organização do Sistema Financeiro ­– Sisorf", ou diretamente o endereço: www.bcb.gov.br/?SFNMANUAL.
+**Art. 4º** O Sisorf pode ser acessado na página do Banco Central do Brasil na internet (www.bcb.gov.br), escolhendo-se na sequência as opções "Sistema Financeiro Nacional – Organização do Sistema Financeiro – Manual de Organização do Sistema Financeiro – Sisorf", ou diretamente o endereço: www.bcb.gov.br/?SFNMANUAL.
 
 **Art. 5º** Esta Carta Circular entra em vigor na data de sua publicação.
 

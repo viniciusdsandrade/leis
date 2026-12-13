@@ -21,7 +21,7 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR, DO MINISTÉRIO DO DESENVOLVIMENTO, COMÉRCI
 
 1\. Tornar público que se concluiu por uma determinação preliminar positiva de dumping e de dano à indústria doméstica dele decorrente, nos termos do Anexo Único.
 
-2 Prorrogar por até oito meses, a partir de 17‎ de ‎março‎ de ‎2025, o prazo para conclusão da investigação de prática de dumping, de dano à indústria doméstica e de relação causal entre esses, nas exportações para o Brasil de nebulizadores, classificados no subitem 9019.20.20 da Nomenclatura Comum do Mercosul - NCM, originários da China, iniciada por intermédio da Circular SECEX nº 20, de 16 de maio de 2024, publicada no Diário Oficial da União - D.O.U. de 17 de maio de 2024, nos termos dos Arts. 5º e 72 do Decreto nº 8.058, de 26 de julho de 2013.
+2 Prorrogar por até oito meses, a partir de 17 de março de 2025, o prazo para conclusão da investigação de prática de dumping, de dano à indústria doméstica e de relação causal entre esses, nas exportações para o Brasil de nebulizadores, classificados no subitem 9019.20.20 da Nomenclatura Comum do Mercosul - NCM, originários da China, iniciada por intermédio da Circular SECEX nº 20, de 16 de maio de 2024, publicada no Diário Oficial da União - D.O.U. de 17 de maio de 2024, nos termos dos Arts. 5º e 72 do Decreto nº 8.058, de 26 de julho de 2013.
 
 TATIANA PRAZERES
 

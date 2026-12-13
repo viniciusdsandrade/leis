@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2023/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 01 de dezembro de 2023.
 
-DECRETO LEGISLATIVO Nº 797 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Excelentíssimo Senhor Desembargador Federal do Tribunal Regional Federal da 1ª Região – TRF-1, Senhor Novély Vilanova da Silva Reis​.
+DECRETO LEGISLATIVO Nº 797 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Excelentíssimo Senhor Desembargador Federal do Tribunal Regional Federal da 1ª Região – TRF-1, Senhor Novély Vilanova da Silva Reis.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
 

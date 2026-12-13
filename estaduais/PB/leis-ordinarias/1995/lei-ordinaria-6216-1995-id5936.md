@@ -33,7 +33,7 @@ a) a exploração do transporte aquaviário nas travessias marítimas e fluviaí
 
 b) a prestação de serviços e outras atividades afins ou conexas como as operações portuãrías. APC'.DOC
 
-t>ublloado Diário Ofii clal HSTA DATA Ba. ;l.Cf I fé?.. / ~­ a,, ±Qftluc;...~
+t>ublloado Diário Ofii clal HSTA DATA Ba. ;l.Cf I fé?.. / ~- a,, ±Qftluc;...~
 
 LEI Nº 6. 216 , DE 28 DE DEZEMBRO DE 1995
 

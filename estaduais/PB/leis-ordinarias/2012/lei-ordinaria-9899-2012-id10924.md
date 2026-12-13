@@ -37,4 +37,4 @@ PARAíBA, em João Pessoa, 05 de o utubt'o , de 20 12; 124 da Proc'l amação da
 
 \ . ',1 /'.....
 
-'(Pv~ \, ~ , -'-><...~"--"'­ J l~CARDO VIEIRA COnTINHO Governador
+'(Pv~ \, ~ , -'-><...~"--"'- J l~CARDO VIEIRA COnTINHO Governador

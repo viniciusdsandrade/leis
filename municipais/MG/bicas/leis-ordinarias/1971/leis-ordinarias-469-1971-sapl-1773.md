@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1773"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/520/text"
 sha256_fonte: "33f452960cc13e413b20cc7c4b846a7080518a7e4676f25f25bcb83e8bce0934"
-sha256_texto: "731332057c3ab6a0ff9055cf95978159d7412616cc1993c88621c5ddd4a6f83a"
+sha256_texto: "28aeaa0b44da71a39bc0d5737619c65b8aa9c0d625df1f9282d011f4fb604963"
 capturado_em_fonte: "2026-10-27T17:24:40.685750-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -39,8 +39,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 12 de abril de 1971.    
+Prefeitura Municipal de Bicas, 12 de abril de 1971.
   
 Prefeito Municipal  
- Homero José Mattos de Souza.
+Homero José Mattos de Souza.
 

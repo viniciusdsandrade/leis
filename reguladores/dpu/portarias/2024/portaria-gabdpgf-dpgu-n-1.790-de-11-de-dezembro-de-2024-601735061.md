@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria GABDPGF DPGU Nº 1.790, DE 11 DE dezembro DE 2024
 
-O DEFENSOR PÚBLICO-GERAL FEDERAL, usando das atribuições que lhe são conferidas pelo artigo 8º, incisos I, III e XIII da Lei Complementar n. 80, de 12 de janeiro de 1994, e o disposto no art. 4o, caput, §1⁠º e §2⁠º da LOA-2024 (Lei n.º 14.822, de 22 de janeiro de 2024); resolve:
+O DEFENSOR PÚBLICO-GERAL FEDERAL, usando das atribuições que lhe são conferidas pelo artigo 8º, incisos I, III e XIII da Lei Complementar n. 80, de 12 de janeiro de 1994, e o disposto no art. 4o, caput, §1º e §2º da LOA-2024 (Lei n.º 14.822, de 22 de janeiro de 2024); resolve:
 
 **Art. 1º** Abrir crédito suplementar no valor de R$ 550.000,00 ao Orçamento da Defensoria Pública da União para atender à programação constante no Anexo I.
 

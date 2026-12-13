@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-LEI Nº 2.104, DE 14 DE​ JANEIRO DE 2025.
+LEI Nº 2.104, DE 14 DE JANEIRO DE 2025.
 
 Altera Lei nº 1.172, de 10 de abril de 2017, que dispõe sobre as normas gerais relativas a concursos públicos.
 

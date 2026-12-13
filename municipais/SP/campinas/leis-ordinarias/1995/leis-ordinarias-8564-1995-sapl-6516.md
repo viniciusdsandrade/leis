@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR APARE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6516"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6516/6516_texto_integral.pdf"
 sha256_fonte: "1e4260382221659a6ac43286174d1b01990ee16d91ad154f324733ae28269189"
-sha256_texto: "cae4857bc2a5c719390b06564385b1d7359bb7c210227bf74c5468d68289d707"
+sha256_texto: "ea1b13f24630fb727d075c6e92872d7b736efabec5a845cd96e766c5c349f59a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ PINTO DOS SANTOS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Pinto dos Santos a Rua 4 do loteamento Jardim Melina, com início na Avenida 3 e término na Rua Faustino Von Zuben.
+**Artigo 1º** - Fica denominada Rua José Pinto dos Santos a Rua 4 do loteamento Jardim Melina, com início na Avenida 3 e término na Rua Faustino Von Zuben.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995
 

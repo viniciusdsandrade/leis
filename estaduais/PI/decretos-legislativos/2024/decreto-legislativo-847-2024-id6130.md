@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de maio de
 
-DECRETO LEGISLATIVO Nº 847 DE 23 DE ABRIL DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Tenente-Coronel Alípio Gomes de Assis​.
+DECRETO LEGISLATIVO Nº 847 DE 23 DE ABRIL DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Tenente-Coronel Alípio Gomes de Assis.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 

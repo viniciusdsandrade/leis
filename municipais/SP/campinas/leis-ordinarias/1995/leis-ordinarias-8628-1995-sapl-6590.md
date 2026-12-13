@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR APARE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6590"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6590/6590_texto_integral.pdf"
 sha256_fonte: "a6ab5b6eb2f532c58218c0f72c7c32dc5169e40e1212453ea232489722570918"
-sha256_texto: "04cf89de739c0b4880d2bfd62e8c2376dec3df4e715a6b9c4b215abd8737d285"
+sha256_texto: "868c501c634b9484413986e534a79d19f4f670070712cae26fbb3fc2b640ae4b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ OLIVEIRA, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Oliveira, a Rua 12 do loteamento Jardim Planalto continuação (de Viracopos), com início e término nas divisas do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua José Oliveira, a Rua 12 do loteamento Jardim Planalto continuação (de Viracopos), com início e término nas divisas do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

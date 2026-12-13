@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27945 , PLO 41
 fonte: "https://sapl.campinas.sp.leg.br/norma/13651"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13651/13651_texto_integral.pdf"
 sha256_fonte: "48eb175d4d5f47eb994d8bafbdced6f8556d90cd1b0e7c833cdae75ed4a70a54"
-sha256_texto: "2e187b03432138386fad9b87ea30d8ace288560b7803009f70b56210cd00a5cc"
+sha256_texto: "e53106a8f995d882f647f5cb40bcc8b4e5ed105ac2de2c69d4d11c0396256826"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA O EXECUTIVO A CELEBRAR CONVÊNIO COM O DEPARTAMENTO NACIONAL DE OBRAS D
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica o Executivo autorizado a celebrar convênio com o Departamento Nacional de obras de Saneamento para dragagem, de assoreamento, canalização e retificação do rio Capivari e outros cursos de água no Município de Campinas.
+Artigo 1º- Fica o Executivo autorizado a celebrar convênio com o Departamento Nacional de obras de Saneamento para dragagem, de assoreamento, canalização e retificação do rio Capivari e outros cursos de água no Município de Campinas.
 
-Artigo 2º­ A Prefeitura Municipal de Campinas contribuirá com a quantia de Cr$ 150.000,00 (cento e cinqüenta mil cruzeiros) correspondentes à sua participação no custo previsto da obra.
+Artigo 2º- A Prefeitura Municipal de Campinas contribuirá com a quantia de Cr$ 150.000,00 (cento e cinqüenta mil cruzeiros) correspondentes à sua participação no custo previsto da obra.
 
-Artigo 3º­ As despesas decorrentes com a execução da presente lei correrão por conta da verba do orçamento vigente codificada sob nº 10­4­3/4110­77 VIII.
+Artigo 3º- As despesas decorrentes com a execução da presente lei correrão por conta da verba do orçamento vigente codificada sob nº 10-4-3/4110-77 VIII.
 
-Artigo 4º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 26 de maio de 1.972
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27377,  PLO 11
 fonte: "https://sapl.campinas.sp.leg.br/norma/13556"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13556/13556_texto_integral.pdf"
 sha256_fonte: "315f931aea1afaa7b8a3f7a3d9836615779e953401c2bca3999d45a8b2ba2bc7"
-sha256_texto: "1548d685422c81f5afdd9b22c8dd51dd701b2f196e209ef19b5f91029c7d313f"
+sha256_texto: "96cd0d240ea51e37eebfe13118eabf09efd465d8fb272689bf8eb1fe0e6966d0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PERMUTA DE LOTE DE TERRENO DE PROPRIEDADE MUNICIPAL, PERTENCENTE À C
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas, autorizada a permutar lote de terreno de sua propriedade, pertencente à classe de bens patrimoniais, com o imóvel de propriedade de Giuliano Tincani ou Sucessores, declarado de utilidade pública para ser desapropriado, por via amigável ou judicial, pelo decreto nº 3.793, de 1º de março de 1.971, imóveis esses a seguir descritos e caracterizados:
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas, autorizada a permutar lote de terreno de sua propriedade, pertencente à classe de bens patrimoniais, com o imóvel de propriedade de Giuliano Tincani ou Sucessores, declarado de utilidade pública para ser desapropriado, por via amigável ou judicial, pelo decreto nº 3.793, de 1º de março de 1.971, imóveis esses a seguir descritos e caracterizados:
 
 a)Imóvel de propriedade da Prefeitura Municipal:
 
@@ -33,13 +33,13 @@ b) Imóvel de propriedade de Giuliano Tincani ou sucessores:
 
 “O prédio nº 850 da rua Visconde do Rio Branco, com 205,21m² de área, medindo 6,10m de frente, igual medida nos fundos, onde divisa com o prédio nº 45 da rua Culto à Ciência, 32,00m lateralmente à direita, onde divisa com o prédio nº 854 e 33,70m lateralmente à esquerda, onde divisa com os prédios nº 844 da rua Visconde do rio Branco e 537 da rua Marechal Deodoro”.
 
-Artigo 2º­ O imóvel pertencente ao permutante Giuliano Tincani ou Sucessores foi avaliado em Cr$ 37.741,30 (trinta e sete mil setecentos e quarenta e um cruzeiros e trinta centavos) e o lote de terreno de propriedade da Prefeitura Municipal em Cr$ 37.741,30 (trinta e sete mil, setecentos e quarenta e um cruzeiros e trinta centavos).
+Artigo 2º- O imóvel pertencente ao permutante Giuliano Tincani ou Sucessores foi avaliado em Cr$ 37.741,30 (trinta e sete mil setecentos e quarenta e um cruzeiros e trinta centavos) e o lote de terreno de propriedade da Prefeitura Municipal em Cr$ 37.741,30 (trinta e sete mil, setecentos e quarenta e um cruzeiros e trinta centavos).
 
-§ único ­ Não haverá reposição em dinheiro por nenhuma das partes permutantes.
+§ único - Não haverá reposição em dinheiro por nenhuma das partes permutantes.
 
-Artigo 3º­ As despesas decorrentes da lavratura e do registro da escritura de permuta correrão por conta dos permutantes em partes iguais, onerando a pertinente a Prefeitura Municipal, a verba codificada sob nº 05.1.4/3.1.4.0/05 do orçamento vigente.
+Artigo 3º- As despesas decorrentes da lavratura e do registro da escritura de permuta correrão por conta dos permutantes em partes iguais, onerando a pertinente a Prefeitura Municipal, a verba codificada sob nº 05.1.4/3.1.4.0/05 do orçamento vigente.
 
-**Artigo 4º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 5 de outubro de 1971.
 
