@@ -89,7 +89,7 @@ Ministerio de Ganadería y Agricultura
 
 Ministerio de Industria y Comercio
 
-Ins tuto Nacional de Tecnología y Normalización
+Instituto Nacional de Tecnología y Normalización
 
 Uruguai:
 

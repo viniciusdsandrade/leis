@@ -22,7 +22,7 @@ cada artigo e o link para a fonte oficial. O site é refeito a cada atualizaçã
 
 ## O acervo
 
-Em 12/12/2026 eram **1.584.454 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 13/12/2026 eram **1.584.454 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 

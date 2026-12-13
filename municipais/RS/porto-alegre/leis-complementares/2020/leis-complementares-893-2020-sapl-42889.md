@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0442/19/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42889"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42889/lei_complementar_no_893.pdf"
 sha256_fonte: "ab58e1704ac6b57e73e29aa6462907bb7ef6ba3a084c16d8d6efca1cf25b0c0c"
-sha256_texto: "1975a72e74a53fc8e9078ed92799b0e4a13e955141c3388d810ef9ce944d98ba"
+sha256_texto: "29752a305702dae49668d833466adcdf27b066b69d3d03495007d2aea8f646ca"
 baixado_em: "2026-10-28"
 ---
 
@@ -29,25 +29,25 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribu
 
 I – iniciando em 30°03’3.50’’S 51º09’45.50’’O;
 
-II – das coordenadas descritas no inc. I do caput deste ar go por um segmento de reta até 30°03’3.50’’S 51º09’33.75’’O;
+II – das coordenadas descritas no inc. I do caput deste artigo por um segmento de reta até 30°03’3.50’’S 51º09’33.75’’O;
 
-III – das coordenadas descritas no inc. II do caput deste ar go por um segmento de reta até 30°03’4.50’’S 51°09’34.25’’O;
+III – das coordenadas descritas no inc. II do caput deste artigo por um segmento de reta até 30°03’4.50’’S 51°09’34.25’’O;
 
-IV – das coordenadas descritas no inc. III do caput deste ar go por um segmento de reta até 30°03’6.00’’S 51°09’34.50’’O;
+IV – das coordenadas descritas no inc. III do caput deste artigo por um segmento de reta até 30°03’6.00’’S 51°09’34.50’’O;
 
-V – das coordenadas descritas no inc. IV do caput deste ar go por um segmento de reta até 30°03’6.00’’S 51°09’36.50’’O;
+V – das coordenadas descritas no inc. IV do caput deste artigo por um segmento de reta até 30°03’6.00’’S 51°09’36.50’’O;
 
-VI – das coordenadas descritas no inc. V do caput deste ar go por um segmento de reta até 30°03’5.00’’S 51°09’39.50’’O;
+VI – das coordenadas descritas no inc. V do caput deste artigo por um segmento de reta até 30°03’5.00’’S 51°09’39.50’’O;
 
-VII – das coordenadas descritas no inc. VI do caput deste ar go por um segmento de reta até 30°03’4.50’’S 51°09’40.75’’O;
+VII – das coordenadas descritas no inc. VI do caput deste artigo por um segmento de reta até 30°03’4.50’’S 51°09’40.75’’O;
 
 https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=195672&infra\_si… 1/2
 
-VIII – das coordenadas descritas no inc. VII do caput deste ar go por um segmento de reta até 30°03’4.50’’S 51°09’44.75’’O; e
+VIII – das coordenadas descritas no inc. VII do caput deste artigo por um segmento de reta até 30°03’4.50’’S 51°09’44.75’’O; e
 
-IX – das coordenadas descritas no inc. VIII do caput deste ar go por um segmento de reta até as descritas no inc. I do caput deste ar go, fechando o polígono.
+IX – das coordenadas descritas no inc. VIII do caput deste artigo por um segmento de reta até as descritas no inc. I do caput deste artigo, fechando o polígono.
 
-**Parágrafo único.** A Secretaria Municipal de Desenvolvimento Econômico (SMDE) deverá realizar a adequação do ins tuído por esta Lei Complementar quanto às normas gerais do regime urbanís co conforme a Lei Complementar nº 434, de 1º de dezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) –, e alterações posteriores.
+**Parágrafo único.** A Secretaria Municipal de Desenvolvimento Econômico (SMDE) deverá realizar a adequação do instituído por esta Lei Complementar quanto às normas gerais do regime urbanístico conforme a Lei Complementar nº 434, de 1º de dezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) –, e alterações posteriores.
 
 **Art. 2º** Fica criada Subunidade contendo a área referida no art. 1º desta Lei Complementar, alterando-se os limites das Subunidades adjacentes.
 
@@ -65,7 +65,7 @@ Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 16
 
 Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179899 e o código CRC 38540719.
+A autenticidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179899 e o código CRC 38540719.
 
 Referência: Processo nº 203.00010/2020-66 SEI nº 0179899
 

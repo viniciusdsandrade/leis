@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0153/20/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42659"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42659/lei_complementar_no_885.pdf"
 sha256_fonte: "ffe7d0746ddbd181259d368a0a23ef9cf338503b3c102eaf3d51443c9820f193"
-sha256_texto: "85de9c0e7b334a9b29a9ae4d3de7447a102f889dbc65c5cca4b0dea36f8373cf"
+sha256_texto: "8c3339248077f8c29f32e6753cd01c7ef476c35947ccfb0ae7a46062cc2ad4a5"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,13 +21,13 @@ PROC. Nº 0153/20 PLCL Nº 008/20
 
 LEI COMPLEMENTAR Nº 885, DE 9 DE JULHO DE 2020.
 
-Altera o art. 31 da Lei Complementar nº 12, de 7 de janeiro de 1975 – que ins tui posturas para o Município de Porto Alegre e dá outras providências –, e alterações posteriores, incluindo o fornecimento de álcool em gel 70% (setenta por cento) pelo responsável dentre as condições de asseio e funcionamento de instalações sanitárias, tanques, banheiros, mictórios e latrinas de uso cole vo de estabelecimentos comerciais, industriais e profissionais.
+Altera o art. 31 da Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui posturas para o Município de Porto Alegre e dá outras providências –, e alterações posteriores, incluindo o fornecimento de álcool em gel 70% (setenta por cento) pelo responsável dentre as condições de asseio e funcionamento de instalações sanitárias, tanques, banheiros, mictórios e latrinas de uso coletivo de estabelecimentos comerciais, industriais e profissionais.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obriga os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei Complementar nº 885, de 9 de julho de 2020, como segue:
 
 **Art. 1º** Fica alterado o art. 31 da Lei Complementar nº 12, de 7 de janeiro de 1975, e alterações posteriores, conforme segue:
 
-“Art. 31. Todas as instalações sanitárias, os tanques, os banheiros, os mictórios e as latrinas de uso cole vo, seus aparelhos e acessórios, serão man dos no mais rigoroso asseio e em perfeito funcionamento, com papel higiênico e álcool em gel 70% (setenta por cento) fornecidos pelo responsável.” (NR)
+“Art. 31. Todas as instalações sanitárias, os tanques, os banheiros, os mictórios e as latrinas de uso coletivo, seus aparelhos e acessórios, serão mantidos no mais rigoroso asseio e em perfeito funcionamento, com papel higiênico e álcool em gel 70% (setenta por cento) fornecidos pelo responsável.” (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
@@ -45,7 +45,7 @@ nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câma
 
 Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 15/07/2020, às 18:08, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0152578 e o código CRC 37D71E7F.
+A autenticidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0152578 e o código CRC 37D71E7F.
 
 Referência: Processo nº 038.00094/2020-41 SEI nº 0152578
 
