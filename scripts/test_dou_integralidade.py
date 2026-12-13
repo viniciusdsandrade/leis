@@ -32,5 +32,14 @@ class DataDoTituloDOU(unittest.TestCase):
         self.assertIsNone(data_do_texto("RESOLUÇÃO CONTRAN Nº 1.033, DE 22 outubra DE 2026", linhas=1))
 
 
+
+class MarcadorDeSimbolo(unittest.TestCase):
+    def test_marcador_vira_o_simbolo(self):
+        self.assertEqual(dou.sem_marcador_de_simbolo("| **9 a 18 anos** | € GTEQUALREPLACE**19 anos** |"), "| **9 a 18 anos** | ≥**19 anos** |")
+        self.assertEqual(dou.sem_marcador_de_simbolo("DCF t+€ DELTAREPLACE t"), "DCF t+Δ t")
+
+    def test_nome_de_produto_fica(self):
+        self.assertEqual(dou.sem_marcador_de_simbolo("KIT CIRURGICO NOBELREPLACE STRAIGHT GUIDE"), "KIT CIRURGICO NOBELREPLACE STRAIGHT GUIDE")
+
 if __name__ == "__main__":
     unittest.main()

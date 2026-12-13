@@ -303,6 +303,17 @@ INTEGRA_EXTERNA = re.compile(
     r"|pela|pelas)\s+integras?\b|integras?\s+(?:disponi|publicad|consta|encontr)|inteiro teor\b)")
 
 
+# O editor do DOU troca alguns símbolos por um marcador e, em certas páginas, o marcador sai publicado no lugar
+# deles, às vezes depois de um "€": "€ GTEQUALREPLACE19 anos" é "≥ 19 anos". Só os marcadores conferidos; "NOBELREPLACE"
+# é nome de produto.
+SIMBOLOS_DO_EDITOR = {"GTEQUAL": "≥", "LTEQUAL": "≤", "DELTA": "Δ"}
+_MARCADOR_DE_SIMBOLO = re.compile(r"(?:€ ?)?\b(" + "|".join(SIMBOLOS_DO_EDITOR) + r")REPLACE")
+
+
+def sem_marcador_de_simbolo(corpo):
+    return _MARCADOR_DE_SIMBOLO.sub(lambda m: SIMBOLOS_DO_EDITOR[m[1]], corpo)
+
+
 def pendencia_integralidade(corpo):
     texto = normalizar_chave(corpo)
     for m in INTEGRA_EXTERNA.finditer(texto):
@@ -369,7 +380,7 @@ def processar(ato, data, limite, orgaos_alvo):
     # o título do DOU é a própria epígrafe, e traz a data de assinatura — que não é a da
     # publicação: um ato assinado no dia 13 costuma sair no dia 14. O acervo data a norma pela
     # assinatura, como nas leis; a publicação fica nos campos `publicacao`/`data_publicacao`.
-    corpo = convert(m.group(0))
+    corpo = sem_marcador_de_simbolo(convert(m.group(0)))
     if not corpo.strip():
         return "sem_texto", {"urlTitle": ato["urlTitle"], "motivo": "bloco texto-dou vazio"}
     pendencia = pendencia_integralidade(corpo)

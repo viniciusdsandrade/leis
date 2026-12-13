@@ -79,7 +79,7 @@ LIMITES MÍNIMOS ALTERADOS E INCLUÍDOS NA "LISTA DE LIMITES MÍNIMOS DE NUTRIEN
 
 | **Substâncias bioativas** | **Unid** ades | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gest** antes | **Lact** antes |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | ≥**19 anos** | **Gest** antes | **Lact** antes |
 | Curcumina | mg | NA | NA | NA | NA | NA | 80 xv | NA | NA |
 | Tetraidrocurcuminoides | mg | NA | NA | NA | NA | NA | NE | NA | NA |
 
@@ -91,7 +91,7 @@ LIMITES MÁXIMOS ALTERADOS E INCLUÍDOS NA "LISTA DOS LIMITES MÁXIMOS DE NUTRIE
 
 | **Substâncias bioativas** | **Unid** ades | **Grupos Populacionais** |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | € GTEQUALREPLACE**19 anos** | **Gest** antes | **Lact** antes |
+|  |  | **0 a 6 meses** | **7 a 11 meses** | **1 a 3 anos** | **4 a 8 anos** | **9 a 18 anos** | ≥**19 anos** | **Gest** antes | **Lact** antes |
 | Curcumina | mg | NA | NA | NA | NA | NA | 130 x | NA | NA |
 | Tetraidrocurcuminoides | mg | NA | NA | NA | NA | NA | 120 | NA | NA |
 
