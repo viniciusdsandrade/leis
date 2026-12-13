@@ -27,6 +27,7 @@ from html2md import HEADINGS, LABEL, convert
 import numeracao_word
 import planilha_word
 import tabelas_word
+import caracteres_invisiveis
 import colunas_pdf
 import uso_privado
 import windows1252
@@ -298,8 +299,8 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
-    meta = [(k, windows1252.ler(sem_ligaduras(sem_html(v)) if k in DE_TEXTO else v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
-    corpo_md = sem_ligaduras(windows1252.ler(corpo_md))
+    meta = [(k, caracteres_invisiveis.limpar(windows1252.ler(sem_ligaduras(sem_html(v)) if k in DE_TEXTO else v)) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
+    corpo_md = caracteres_invisiveis.limpar(sem_ligaduras(windows1252.ler(corpo_md)))
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:
         f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))
@@ -1859,7 +1860,7 @@ def extrair_texto(bruto, url="", content_type=""):
                 except (subprocess.SubprocessError, AttributeError):  # o pdftotext falha na página, ou não dá as posições
                     quantas = 0
                 texto = em_colunas if quantas else texto
-        return None, texto
+        return None, caracteres_invisiveis.do_pdf(texto)
     if ext in (".doc", ".docx", ".odt", ".rtf") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf" or bruto.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
         with tempfile.TemporaryDirectory() as tmp:
             src = os.path.join(tmp, "a" + (".doc" if bruto.startswith(b"\xd0\xcf\x11\xe0") else ext or ".doc"))
@@ -1988,7 +1989,7 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
     (NUMERO_SO, o valor ou o código de uma célula de tabela) nunca é cabeçalho nem rodapé, e o número sozinho só sai
     na primeira ou na última linha da página: no meio dela, é o dia datilografado na lacuna da epígrafe ("LEI N° 6.603
     / 28 / DE Dezembro DE 1990")."""
-    paginas = [p.split("\n") for p in uso_privado.ler(texto).split("\f")]
+    paginas = [p.split("\n") for p in uso_privado.ler(caracteres_invisiveis.do_pdf(texto)).split("\f")]
     correntes = cabecalhos_e_rodapes(paginas, topo, pe, manter_numeros)
     linhas, vistas = [], set()
     for np, p in enumerate(paginas):
