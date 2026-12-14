@@ -1,0 +1,71 @@
+---
+titulo: "Lei Complementar municipal nº 603, de 23 de dezembro de 2008"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "603"
+data: "2008-12-23"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1065961080/2008 Norma_603_20081223_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_603_20081223_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/35923"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2008/35923/lei_complementar_no_603.docx"
+sha256_fonte: "a85cc0a78c3e17945fa8aba51af619b7cf1856791d3293b18a7963c278b18e8a"
+sha256_texto: "b66551aeff965c480ace60013dedb06ae774c4a23cde9151a972b45511348522"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 603, de 23 de dezembro de 2008
+
+LEI COMPLEMENTAR Nº 603, de 23 de dezembro de 2008.
+
+**Altera o inc. IX do art. 18 da Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui posturas para o Município de Porto Alegre e dá outras providências –, e alterações posteriores, incluindo no rol de proibições nos logradouros públicos o uso de correntes ou artefatos de proteção nos canteiros centrais das vias públicas e nos equipamentos públicos a que se refere a Lei Complementar nº 136, de 22 de julho de 1986, e alterações posteriores.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE.
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte
+
+Lei Complementar:
+
+**Art. 1º** Fica alterado o inc. IX do art. 18 da Lei Complementar nº 12, de 7
+
+de janeiro de 1975, e alterações posteriores, conforme segue:
+
+“Art. 18. ...
+
+...
+
+IX – embaraçar ou impedir, por qualquer meio, o livre trânsito de pedestres ou veículos nos logradouros públicos, bem como usar correntes ou artefatos
+
+de proteção nos canteiros centrais das vias públicas e nos equipamentos públicos
+
+a que se refere a Lei Complementar nº 136, de 22 de julho de 1986, e alterações
+
+posteriores;
+
+Pena: multa de 14,00 a 21,00 UFMs
+
+...” (NR)
+
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+2008.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de dezembro de
+
+José Fogaça,
+
+Prefeito.
+
+Cássio Trogildo,
+
+Secretário Municipal de Obras e Viação.
+
+Registre-s e publique-se.
+
+Clóvis Magalhães,
+
+Secretário Municipal de Gestão e
+
+Acompanhamento Estratégico.
+

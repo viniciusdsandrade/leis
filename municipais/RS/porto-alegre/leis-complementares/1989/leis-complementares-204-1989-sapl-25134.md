@@ -1,0 +1,67 @@
+---
+titulo: "Lei Complementar municipal nº 204, de 28 de dezembro de 1989"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "204"
+data: "1989-12-28"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 41158/1989 Norma_204_19891228_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_204_19891228_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25134"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20204.pdf"
+sha256_fonte: "dca1aee52e96bf583efea354573d10357e7f8a0b4266e50eeece8f5aef2d8a0b"
+sha256_texto: "950d73be26570b157aea62edb5abbf7de7e525dc6bded3acc5522e8bbed8f4d7"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 204, de 28 de dezembro de 1989
+
+. ' ·; ~ .
+
+Altera dispositivos da Lei Complementar nº 48, de 28-12-79, Lei Co~ plementar nº 113, de 21-11-84,e Lei Complementar nº 194, de 29-12-88, e dá outras providências.
+
+O'PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
+
+**Art. 1º** - O arte 1º da Lei Complementar nº 48, de 28 de dezembro de 1979, passa a ter a seguinte redação: "Art. 1º - Fica estabelecido o valor minimo de 1/8 (um oitavo) da Unidade de Referência Municipal vigente para o la~ çamento de diferenças do Imposto Sobre a Propriedade Predial e TeE ritorial Urbana e Taxa de Coleta de Lixo."
+
+**Art. 2º** - são introduzidas as seguintes alterações na Lei Complementar nº 113, de 21 de dezembro de 1984;
+
+I - o arte 4º passa a ter a seguinte redação: "Art. 42 - A taxa de Coleta de Lixo será calculada, anualmente, com base na Unidade de Referência Municipal,em função da destinação de uso, localização e da área do imóvel beneficiado (art. 32, § 1º), correspondendo seu valor ao constante nos Anexos I, 11 e 111."
+
+**Art. 3º** - Revoga-se a Lei Complementar n2 153, de 04 de fevereiro de 1987 • .Art. 4º - O arte 22 da Lei Complementar n2 194, de 29 de dezembro de 1988, passa a ter a seguinte redação: "Art. 2º - Fica isento do pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana, no exercicio de 1990, o prédio residencial que preencha, simultaneamente, os segui~ tes requisitos: I tenha, em 1990, valor ve Dal de até 140 URM; 11 - possua área territorial ~ributável inferior
+
+L
+
+**§ 12** - Excluem-se da isenção deste artigo o box, o espaço~estacionamento e a área projetada de gleba.
+
+**§ 22** - O prédio beneficiado pela isenção deste artigo, desde que situado na 31 Divisão Fiscal, fica isento, também, do pagamento da Taxa de Coleta de Lixo."
+
+**Art. 52** - O artigo 32 da Lei Complementar n2 194, de 29 de dezembro de 1988, passa a ter a seguinte redação: "Art. 32 - Fica isento de pagamento do Imposto Ter ritorial Urbano o terreno de até 600m2 de área real, com testad~ inferior a 20,00m, destinado à construção da casa própria, com va lor venal, em 1990, de até NCz$ 50.000,00 (cinqüenta mil cruzado; novos) e cujo proprietário possua mais um imóvel predial, que use como moradia.
+
+**§ 12** - Exclui-se do benefIcio deste artigo o terre no situado na li Divisão Fiscal e seus núcleos.
+
+**§ 22** - Para usufruir o benefIcio deste artigo o pro prietário deverá requerê-Io até 30 de março de 1990." -
+
+**Art. 6** - Ao valor do metro quadrado de terrenos com área igualou superior a 10.000m2, situados na 31 Divisão Fis cal, é concedido um desconto de 45% em relação ao valor do metr~ quadrado estipulado para a face de quarteirão pela qual estejamc~ dastrados na Secretaria Municipal da Fazenda.
+
+**Art. 72** - Esta Lei Complementar entra em vigor na data de sua publicação.
+
+**Art. 82** - Revogam-se as disposições em contrário.
+
+le, nicipal da Fazenda.
+
+Tarso Genro, Secretário do Governo Municipal, ! respondendo.
+
+11 Divisão Fiscal e 21 Divisão Fiscal NÚcleos de 11 Núcleos de 21
+
+até 300m2 1,00 0,90 0,80 301 a 600m2 2,00 1,80 1,60 601 a 1000m2 3,00 2,70 2,40 1001 a 3000m2 4,00 3,60 3,20 3001 a 5000m2 5,00 4,50 4,00 + 5000m2 6,00 5,40 4,80
+
+1ª Divisão Fiscal e 2ª Divisão Fiscal e NÚcleos de 1ª NÚcleos de 2ª
+
+até 50m2 0,50 0,40 0,30 a 100m2 1,00 0,90 0,80 a 150m2 1,50 1,30 1,20 a 200m2 1,80 1,60 1,40 a 300m2 2,20 1,90 1,70 a 400m2 2,50 2,30 2,00 a 500m2 2,90 2,60 2,30 a 700m2 3,20 2,90 2,60 a 1000m2 3,60 3,20 2,80 de 1000m2 4,00 3,60 3,20
+
+1ª Divisão Fiscal e 2ª Divisão Fiscal e NÚcleos de 1ª NÚcleos de 2ª 3ª Divisão Fiscal
+
+a té 50m2 1,00 0,90 0,80 51 a 100m2 2,00 1,80 1,60 101 a 150m2 3,00 2,70 2,40 151 a 200m2 4,00 3,60 3,20 201 a 300m2 5,00 4,50 4,00 301 a 400m2 6,00 5,40 4,80 401 a 500m2 7,00 6,30 5,60 501 a 700m2 8,00 7,20 6,40 701 a 1000m2 9,00 8,10 7,20 + de 1000m2 10,00 9,00 8,00
+
