@@ -1,0 +1,81 @@
+---
+titulo: "Lei Complementar municipal nº 180, de 18 de agosto de 1988"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "180"
+data: "1988-08-18"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 3442734427/1988 Norma_180_19880818_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_180_19880818_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24368"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20180.pdf"
+sha256_fonte: "47d708e94e39c0f9cabb2998eaf02c630fee8447d8d525461ea475208bd3e714"
+sha256_texto: "d4cd3cc980343facfba7d7eca434a58545f5733959ebdffa3b4748a1ea034eb5"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 180, de 18 de agosto de 1988
+
+LEI COMPLEMENTAR Nº -'"&0
+
+Altera dispositivos da Lei Co~ plementar nº 170, de 31 de dezembro de 1987 que estabelece normas de instalações hidross~ nitárias e tarifárias para o serviço de abastecimento de água e coleta de esgotos no Municipio de Porto Alegre.
+
+Faço saber que a Câmara Municipal aprovou eeu san ciono a seguinte Lei Complementar:
+
+**Art. 1º** - Os artigos 10, § 1º, 24, § 1º, 36, 37, 38, 39, 48, § 2º, 49, 52 e 58 da Lei Complementar nº 170, de 31 de dezembro de 1987, passam a vigorar com a seguinte redação:
+
+**§ 1º** - Os serviços referidos no "caput" deste a.!:. tigo serão executados às expensas do proprietário que os solici tar ou deles se beneficiar, se executados pelo DMAE independentemente de solicitação, a bem da saúde pública". "Art. 24 -
+
+**§ 1º** - Os serviços referidos no "caput" deste a.!:. tigo serão executados às expensas do proprietário ou usuário que o solicitar ou deles se beneficiar, se executados pelo DMAE independentemente de solicitação, a bem da saúde pública." "Art. 36 - A tarifa mensal de água será calculada através de preços básicos por metro cúbico e por categoriadeco~ sumidor, fixados - VETADO - mediante proposta aprovada pelo Con selho Deliberativo do DMAE, de acordo com os seguintes critérios~
+
+I - consumo até 20m3: PB x C (valor do preço básico multiplicado pelo consumo de água em metros cúbicos); 11 - consumo de 20m3 a 1000m3: PB x 0,2711 x (c1,43577), desprezada a fração; 111 - consumo acima de 1000m3: PB x C x 5,5.
+
+**§ 1º** - O preço básico da categoria residencialnão poderá ser maior do que os demais.
+
+**§ 2º** - Para cálculo da tarifa a ser aplicada a cada economia, no caso de várias economias servidas por um único ramal de água, dividir-se-á o consumo total pelo número de econQ mia enquadrando o quociente na tabela do "caput" deste artigo.
+
+**§ 3º** - Às economias não residenciais será cobrado ~ consumo mínimo de 20m3 •
+
+**§ 4º** - A fixação do preço básico terá, como parâmetro para seu reajustamento, o índice do IPC, medido pelo IBGE, aplicado, mensalmente, aos valores vigentes a partir desta Lei." "Art. 37 - A tarifa social a ser fixada -VETADO - para manutenção dos serviços, em valor igual ao custo definidono
+
+parágrafo único do art. 34, corresponderá à tarifa dos seguintes consumidores desde que seu consumo não seja superior a 10m3 :
+
+I - econcmia unifamiliar destinada, exclusivamente, à moradia, quando sua área construída for inferior a 40m2 ; 11 - habi tação coletiva, construlda através da Companhia de Habitação do Estado do Rio Grande do Sul - COHAB e do Departamento Municipal de Habitação - DEMHAB; 'lIII - insti tuições:
+
+a) educacional, mantida pelo Estado, e a particular que conceda ao Município, gratuitamente e, no mínimo, bolsas de estudo na proporção de 3% (três por cento) sobre o número de alu nos matriculados nos respectivos cursos;
+
+b) cultural, caritativa, assistencial e de educação extra-escolar, considerada de utilidade pública pelo Município." "Art. 38 - O consumo de água além de 10m3 será co brado na base de um preço básico por metro cúbico de consumo pa= ra os consumidores mencionados no artigo anterior, independentemente da quantidade consumida." "Art. 39 - A tarifa para remoção de esgotos sanitários será cobrada independentemente da quantidade de despejos, através da seguinte forma: PB x C x 0,8 (valor do preço básico multiplicado pelo consumo de água, multiplicado por 0,8).
+
+**§ 1º** - Não se incluem no cálculo acima os casos previstos nos artigos 40 e 58 desta Lei Complementar." "Art. 48 - .•.
+
+**§ 2º** - Constatado que o aumento de consumo é decorrente de vazamento oculto, poderá o DMAE cobrar esse aumento pelo preço básico de metro cúbico, independentemente da quantid~
+
+;'"/~'n \JJu
+
+de, e valor nunca superior a três vezes o consumo médio dos últi mos três meses, limitado o beneficio ao máximo de três contas." "Art. 49 - O pagamento de débi tos de contas de con sumo extraordinário de água e esgoto, assim entendido o superio; ao dobro da média dos últimos três meses, poderá, mediante requ~ rimento do interessado, ser efetuado err.prestações mensais suce~ sivas, até 12 (doze), no máximo, não podendo estas parcelas ter valor inferior a 20 (vinte) preços básicos à época do requerime~ to." "Art. 52 - As tarifas de água e esgoto deixarãode ser cobradas, a pedido do proprietário do imóvel, a partir do m~ mento em que for desligado o ramal predial, desde que não haja mais interesse no suprimento e que o imóvel esteja desocupado.
+
+**Parágrafo único** - Poderá o DMAE, por sua iniciatl va, deixar de cobrar as contas de água e esgoto, a partir do des 1igamento do ramal, nos casos de demol ição ou incêndio do imóvel." "Art. 58 - As economias não providas de hidrômetro pagarão as contas de água e esgoto pela tarifa social, assim como definida no arte 37, até que o aparelho seja instalado.
+
+parágrafo único - Nos casos em que haja suprimento próprio de água, o DMAE estimará o volume de esgoto sanitário e despejo industrial, para cobrança de tarifa nos moldes do arti go 39." , Art. 2º - Fica acrescentado ao artigo 34 o segui~ te parágrafo unico: "Art. 34 - .•.
+
+**Parágrafo único** - Em atendimento ao disposto no "caput" deste artigo, não será emitida conta de valor inferior àquele necessário para atender aos custos de manutenção dos serviços, até um máximo de 4m3, assim compostos:
+
+a) custo de processamento;
+
+b) custo de entrega;
+
+c) custo de leitura;
+
+d) custo de manutenção da rede;
+
+e) custo de reposição do hidrômetro."
+
+[ ....
+
+**Art. 3º** - Esta Lei Complementar entra em vigor na data de sua publicação, revogadBs as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, j~ de ago~
+
+Luiz Alberto da Costa Chaves, Secretário Municipal de Administração. Registre-se e publique-se.
+
+! L/\.) J /11 - aVaa Ger Ido Noguei C1111l/Y' Gama, secuetário do overno Municipal.
+
