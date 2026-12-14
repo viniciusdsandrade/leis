@@ -1,0 +1,119 @@
+---
+titulo: "Lei Complementar municipal nº 248, de 23 de janeiro de 1991"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "248"
+data: "1991-01-23"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 253/1991 Norma_248_19910123_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_248_19910123_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25789"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20248.pdf"
+sha256_fonte: "fa29c81c564f4aa8c9d215cf1a2b2a554dfae6f897361eb0fbb884983e6dbf09"
+sha256_texto: "36733b838c9e7db09d758c57166783ab4ab4759113c8c29492968604ca44e555"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 248, de 23 de janeiro de 1991
+
+;71< cOe. / rr,(J i/ f(!?) . :. ~.,~ 1 ... :,~:V •.••..••
+
+jJ,( cL 2<1 )~
+
+Cria o Conselho Municipal de Educação de Porto Alegre.
+
+Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei Complementar:
+
+**Art. 1º** - Fica criado o Conselho Municipal de Educação de Porto Alegre, órgão política, financeira e administrativamente autônomo, de caráter deliberativo e consultivo acerca dos temas que forem de sua competência.
+
+**Art. 2º** - O Conselho Municipal de Educação será constituído por 15 (quinze) membros, nomeados pelo Executivo Muni c ipal.
+
+**§ 1º** - Não ocorrendo a nomeação no prazo de 60 (ses senta)dias após a escolha dos Conselheiros pelos devidos segmen~ tos, os mesmos serão homologados por ato do Conselho Municipal de Educação.
+
+**§ 2º** - É vedado o exercício simultâneo da função de Conselheiro com cargo de Secretário do Município ou de Diretor de Autarquia, com cargo de provimento em comissão ou funç~o gratificada ou, ainda, com mandato legislativo municipal, estadual ou federal.
+
+**§ 3º** - A nomeação dos membros do Conselho Municipal de Educação será feita respeitando-se a seguinte proporção:
+
+a) três membros escolhidos pelo Prefeito Municipal;
+
+b) sete membros escolhidos pela entidade dos professores municipais;
+
+c) um membro escolhido pelos estudantes do Município, através de sua entidade;
+
+d) um membro escolhido pelo movimento comunitário, através de sua entidade;
+
+e) dois membros escolhidos pelos pais de através de sua entidade;
+
+f) um membro escolhido pelos funcionários de esco- ~as municipais.
+
+L.\_\_
+
+1 , ~ a:x::e53. 91. q x
+
+~t ~.A\_~
+
+'. V...&- :••t C
+
+I .....
+
+**Art. 3º** - o mandato de cada membro do Conselho Municipal terá duração de 06 (seis) anos.
+
+**§ 1º** - De 02 (dois) em 02 (dois) anos, cessará 0 mandato de 1/3 (um terço) dos membros do Conselho Municipal de Educação, sendo permitida a recondução por uma só vez.
+
+**§ 2º** - Ao ser constituldo o Conselho Municipal de Educação, 1/3 (um terço) de seus membros terá mandato de 02(dois) anos e 1/3 (um terço) terá mandato de 04 (quatro) anos, situação a ser regulamentada pelo referido Conselho.
+
+**§ 32** - Ocorrendo vaga no Conselho Municipal de Edu cação, será nomeado novo membro que completará o mandato do ante= rior.
+
+**§ 4º** - Necessitando um Conselheiro afastar-se por prazo superior a 06 (seis) meses, será designado um substituto en quanto durar seu impedimento. -
+
+**Art. 4º** - Os membros do Conselho Municipal de Educação deverão residir no Municlpio de Porto Alegre.
+
+**Art. 5º** - O Conselho Municipal de Educação será dividido em tantas comissões quantas forem necessárias ao estudo e à deliberação sobre assuntos pertinentes ao ensino.
+
+**Parágrafo único** - O Conselho Municipal de Educação realizará reuniões de acordo com o estabelecido em seu regimento.
+
+**Art. 6º** - Ao Conselho Municipal de Educação compe-
+
+a) elaborar o seu regimento interno;
+
+b) zelar e incentivar o aprimoramento da qualidade de ensino no Municlpio;
+
+c) promover o estudo da comunidade, tendo em vista os problemas educacionais;
+
+d) estabelecer critérios para a conservação e, quan do necessário, ampliação da rede de escolas a serem mantidas pelo Municipio;
+
+e) estudar e sugerir medidas que visem à expansão e ao aperfeiçoamento do ensino no Municlpio;
+
+f) traçar normas para os planos municipais de plicação de recursos em educação;
+
+g) emitir parecer sobre:' - assuntos e questões de natureza educacional que lhe forem submetidos pelo Poder Executivo Municipal; - concessão de auxilios e subvenções educacionais; - convênios, acordos ou contratos relativos a assuntos educacionais que o Poder Público Municipal pretenda celebrar;
+
+h) estabelecer critérios para 'concessão de I de estudo a serem custeadas I
+
+L com recursos municipais;
+
+..f~1
+
+, f·' ..." • ' I ~ V ..•.•~ ...J:...
+
+-, 3
+
+i) manter intercâmbio com o Conselho Estadual de Educação e com os demais conselhos municipais de educação;
+
+j) exercer as atribuiç~es que lhe forem delegadas pelo Conselho Estadual de Educação; 1) aprovar e fiscalizar a aplicação trimestral dos recursos destinados à manutenção e ao custeio do ensino em confor midade com o § 22 do art. 183 da Lei Orgânica Municipal; - \_ m) traçar normas para os planos municieais de educaçao, conforme o art. 216, § 2º e § 4º da Constituiçao Estadual, bem como o art. 34, inciso 111 das Disposições Transitórias da mesma;
+
+n) deliberar sobre alterações no curriculo escolar respeitando o disposto na Lei de Diretrizes e Bases da Educação e do Conselho Estadual de Educação.
+
+**Art. 7º** - O Conselho Municipal de Educação contará com infra-estrutura para o atendimento de seus serviços técnicos e administrativos, devendo ser previstos recursos orçamentários próprios para tal fim.
+
+**Art. 8º** - Esta Lei Complementar entra em vigor na data de sua publicação.
+
+**Art. 9º** - Revogam-se as disposiç~es em contrário.
+
+Esther Pillar Grossi, Secretária Municipal de Educação. Registre-se e publique-se.
+
+~ , io Corbellini, ecretário do Governo Municipal. I
+
+L \_I /KO
+
