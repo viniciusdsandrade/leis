@@ -1751,6 +1751,21 @@ def motivo_retencao_word(bruto, marcadas=False):
     return _motivo_imagem_word(bruto, fluxos, marcadas) if word_97 else None
 
 
+# O textutil do macOS abre conexão com o WindowServer sem precisar dela para converter, e no macOS 26 cada processo que
+# conecta deixa uma porta Mach presa no WindowServer até o logout. Em 305.834 portas o macOS derruba a sessão: foi o que
+# aconteceu em 12 e 13/12/2026, com ~540 mil textutil (um por documento) na auditoria do Word. No sandbox que só nega
+# essa conexão, o textutil dá a mesma saída, byte a byte, e não deixa porta presa ao ler .doc, .docx, .odt e .rtf. O
+# HTML ele lê num agente à parte (nsattributedstringagent), que conecta ao WindowServer por conta própria.
+_SEM_WINDOWSERVER = '(version 1)(allow default)(deny mach-lookup (global-name "com.apple.windowserver.active"))'
+
+
+def comando_textutil(*args):
+    """A linha de comando do textutil com `args`: no macOS, dentro do sandbox de _SEM_WINDOWSERVER."""
+    if os.path.exists("/usr/bin/sandbox-exec") and os.path.exists("/usr/bin/textutil"):
+        return ["/usr/bin/sandbox-exec", "-p", _SEM_WINDOWSERVER, "/usr/bin/textutil", *args]
+    return ["textutil", *args]
+
+
 def html_do_doc_word(src, marcar_imagens=False):
     """(html, motivo) do .doc do Word em `src` pelo textutil, sem as instruções de campo (sem_instrucoes_de_campo), com
     as células de tabela coladas separadas (separar_celulas_word), com as tabelas desfeitas remontadas
@@ -1775,7 +1790,7 @@ def html_do_doc_word(src, marcar_imagens=False):
     if marca or legivel is not bruto:
         with open(src, "wb") as f:
             f.write(legivel)
-    html, txt = (subprocess.run(["textutil", "-convert", formato, "-stdout", src], capture_output=True, timeout=300)
+    html, txt = (subprocess.run(comando_textutil("-convert", formato, "-stdout", src), capture_output=True, timeout=300)
                  .stdout.decode("utf-8", "replace") for formato in ("html", "txt"))
     texto, _ = texto_do_word(bruto)
     if texto is not None:
@@ -1829,7 +1844,7 @@ def html_do_docx_ou_rtf(src):
         return None, str(e)
     if motivo:
         return None, motivo
-    r = subprocess.run(["textutil", "-convert", "html", "-stdout", src], capture_output=True, timeout=300)
+    r = subprocess.run(comando_textutil("-convert", "html", "-stdout", src), capture_output=True, timeout=300)
     html = r.stdout.decode("utf-8", "replace")
     for k in range(len(tabelas)):
         html = html.replace(_MARCA_DE_PLANILHA_RTF.format(k), _MARCA_DE_PLANILHA.format(k))

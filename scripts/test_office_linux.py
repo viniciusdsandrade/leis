@@ -42,7 +42,8 @@ class OfficeLinuxTest(unittest.TestCase):
                 html, texto = extrair_texto(bruto, "https://exemplo.leg.br/a.docx")
         self.assertEqual(html, "<p>Art. 1º via textutil</p>")
         self.assertIsNone(texto)
-        self.assertEqual(run.call_args.args[0][0], "textutil")
+        comando = run.call_args.args[0]
+        self.assertEqual(Path(comando[comando.index("-convert") - 1]).name, "textutil")
 
     def test_extrair_texto_cai_para_xml_sem_textutil(self):
         bruto = docx_bytes("Art. 1º Texto oficial.")
