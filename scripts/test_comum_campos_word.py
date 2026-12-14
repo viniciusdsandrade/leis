@@ -101,7 +101,8 @@ def doc_word(*pecas, opcoes=0x0200, nfib=0x00C1, ccp=None, contagens=None, na_ta
 def textutil(html, txt):
     """Simula o textutil: a saída de -convert html ou de -convert txt."""
     def run(args, **_):
-        return mock.Mock(returncode=0, stdout=(html if args[2] == "html" else txt).encode("utf-8"))
+        formato = args[args.index("-convert") + 1]
+        return mock.Mock(returncode=0, stdout=(html if formato == "html" else txt).encode("utf-8"))
     return run
 
 

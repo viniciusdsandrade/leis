@@ -152,7 +152,8 @@ class CapitaisSalvadorTest(unittest.TestCase):
 
         def converter(txt):
             def run(args, **_):
-                return mock.Mock(returncode=0, stdout=(html if args[2] == "html" else txt).encode("utf-8"))
+                formato = args[args.index("-convert") + 1]
+                return mock.Mock(returncode=0, stdout=(html if formato == "html" else txt).encode("utf-8"))
             with mock.patch("baixar_capitais_documentos.shutil.which", return_value="/usr/bin/textutil"), \
                     mock.patch("comum.subprocess.run", side_effect=run):
                 return ole_doc_para_md(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1")

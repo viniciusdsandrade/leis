@@ -16,7 +16,8 @@ ARTIGO_TXT = "Art. 1º Fica aprovada a tabela de vencimentos dos cargos do quadr
 def textutil(html, txt):
     """Simula o textutil: a saída de -convert html ou de -convert txt."""
     def run(args, **_):
-        return mock.Mock(returncode=0, stdout=(html if args[2] == "html" else txt).encode("utf-8"))
+        formato = args[args.index("-convert") + 1]
+        return mock.Mock(returncode=0, stdout=(html if formato == "html" else txt).encode("utf-8"))
     return run
 
 
