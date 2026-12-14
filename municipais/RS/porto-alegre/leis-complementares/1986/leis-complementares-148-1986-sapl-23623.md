@@ -1,0 +1,43 @@
+---
+titulo: "Lei Complementar municipal nº 148, de 30 de dezembro de 1986"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "148"
+data: "1986-12-30"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 5431054310/1986 Norma_148_19861230_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_148_19861230_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23623"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20148.pdf"
+sha256_fonte: "af1244eafdb25c6c44fe848ca66348d45b1e4affd85e23406ac0d85a475f4a37"
+sha256_texto: "e2921a0efb4e634d41f111a1544fcbbf7f42db9e95eeedb50605bfe16e8901f8"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 148, de 30 de dezembro de 1986
+
+·PQc.c. IS g 5 r ~ Ç:. ?L.2... oG:, I cf 7- 0311
+
+,- Altera dispositivos da Lei Complementar nº 133, de 31 de dezembro de 1985.
+
+Faço saber que a câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
+
+**Art. 1º** - O "caput" do art. 9º da Lei Complementar nQ 133, de 31 de dezembro de 1985, passa a ter a seguinte redação:
+
+"Art. 9º - Precederá o ingresso no serviço público municipal, a inspeção de saúde, realizada por órgão competente do Munic1pio, à exceção dos cargos em comissão que terão trinta (30) dias para realizá-Ia."
+
+**Art. 22** - Ao art. 111,da Lei Complementar nº 133,de 31 de dezembro de 1985, acrescente-se o seguinte parágrafo único: "Parágrafo único - A gratificação por trabalho técnico especializado ou científico, de utilidade para a Administração e que não constitua atribuição de cargos provido ou de órgão municipal, terá sua remuneração arbi trada e paga mensalmente na mes ma forma do sistema."
+
+**Art. 32** - Esta Lei Complementar entra em vigor data de sua publicação.
+
+**Art. 4º** - Revogam-se s disposições em contrário.
+
+Gabriel Pauli FadeI, Secretário Municipal de Administração. que-se.
+
+,Valdir , Fraga, ~ecretario do Governo Municipal.
+
+L
+
+I1
+
