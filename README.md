@@ -22,7 +22,7 @@ cada artigo e o link para a fonte oficial. O site é refeito a cada atualizaçã
 
 ## O acervo
 
-Em 13/12/2026 eram **1.584.947 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 13/12/2026 eram **1.585.115 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -30,8 +30,8 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 529.983 | 91,8% |
 | 2 | Infralegal e jurisprudência | 895.884 | 38,2% |
-| 3 | Direito municipal | 159.080 | 1,4% |
-| | **Total** | **1.584.947** | |
+| 3 | Direito municipal | 159.248 | 1,4% |
+| | **Total** | **1.585.115** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
