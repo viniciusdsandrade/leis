@@ -1,0 +1,99 @@
+---
+titulo: "Lei Complementar municipal nº 605, de 29 de dezembro de 2008"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "605"
+data: "2008-12-29"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1004896084/2008 Norma_605_20081229_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_605_20081229_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/35932"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2008/35932/lei_complementar_no_605.docx"
+sha256_fonte: "dda1a6464dab9cb927bf0becb17b293859d4f488ca82e9872f7a9e2f9fc1ca7d"
+sha256_texto: "f1a1fdb6eb6f1cf3bb3053211fd4760da24391762c458714ecf2e19bb4df0326"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 605, de 29 de dezembro de 2008
+
+LEI COMPLEMENTAR Nº 605, de 29 de dezembro de 2008.
+
+**Isenta a pessoa física, jurídica ou equiparada, nacional ou estrangeira, do Imposto sobre Serviços de Qualquer Natureza (ISSQN), do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), do Imposto sobre a transmissão “inter-vivos”, por ato oneroso, de bens imóveis e de direitos reais a eles relativos (ITBI), das taxas instituídas pelo Município de Porto Alegre e da Contribuição para Custeio do Serviço de Iluminação Pública (CIP), conforme determina, e dá outras providências.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE.
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte
+
+Lei Complementar:
+
+**Art. 1º** Fica a pessoa física, jurídica ou equiparada, nacional ou estrangeira, que esteja diretamente vinculada à realização dos jogos da Copa do Mundo
+
+de Futebol de 2014 isenta do Imposto sobre Serviços de Qualquer Natureza
+
+(ISSQN), do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), do
+
+Imposto sobre a transmissão “inter-vivos”, por ato oneroso, de bens imóveis e de
+
+direitos reais a eles relativos (ITBI), das taxas instituídas pelo Município de Porto
+
+Alegre e da Contribuição para Custeio do Serviço de Iluminação Pública (CIP),
+
+nos termos da legislação tributária vigente.
+
+**§ 1º** A isenção de que trata o “caput” deste artigo se restringe a serviços,
+
+patrimônio e operações diretamente vinculados e necessários à realização da Copa
+
+do Mundo de Futebol de 2014 no Município de Porto Alegre.
+
+**§ 2º** A pessoa física, jurídica ou equiparada, nacional ou estrangeira,
+
+inclusive delegação esportiva, deverá ser previamente credenciada pela Fédération
+
+Internationale de Football Association (FIFA), que fornecerá a relação oficial à
+
+Secretaria Municipal da Fazenda (SMF).
+
+**§ 3º** O ato de reconhecimento de isenção para cada um dos tributos
+
+individualmente considerados não desobriga o beneficiado do cumprimento das
+
+obrigações acessórias e dos demais deveres instrumentais previstos na legislação fiscal e tributária em vigor, podendo ser instituído regime especial de dispensa
+
+parcial por meio de decreto regulamentar.
+
+**Art. 2º** A isenção de que trata o art. 1º desta Lei Complementar fica
+
+condicionada à confirmação do Município de Porto Alegre como uma das sedes
+
+da Copa do Mundo de Futebol de 2014.
+
+**Art. 3º** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, a contar da data de sua publicação.
+
+**Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação, cessando seus efeitos 60 (sessenta) dias após o final da Copa do Mundo de
+
+Futebol de 2014, ou na data em que se tornar definitiva a não-implementação da
+
+condição referida no art. 2º desta Lei Complementar.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de dezembro de
+
+2008.
+
+José Fogaça,
+
+Prefeito.
+
+Cristiano Tatsch,
+
+Secretário Municipal da Fazenda.
+
+Registre-se e publique-se.
+
+Clóvis Magalhães,
+
+Secretário Municipal de Gestão e
+
+Acompanhamento Estratégico.
+
