@@ -96,6 +96,7 @@ PASTA_ROTULO = {
     "medidas-provisorias": "Medidas provisórias", "oit": "Convenções da OIT",
     "orientacoes-jurisprudenciais": "Orientações jurisprudenciais", "outros-tribunais": "Outros tribunais",
     "pareceres-normativos": "Pareceres normativos", "plano-diretor": "Plano Diretor", "portarias": "Portarias",
+    "precedentes-normativos": "Precedentes normativos",
     "protocolos": "Protocolos", "provimentos": "Provimentos", "recomendacoes": "Recomendações",
     "regimentos": "Regimentos", "regulamentos": "Regulamentos", "repercussao-geral": "Repercussão geral",
     "repetitivos": "Recursos repetitivos", "resolucoes": "Resoluções",
@@ -161,8 +162,11 @@ DECISOES = ("MERITO", "REFERENDO", "MEDIDA_CAUTELAR", "QUESTAO_DE_ORDEM", "AGRAV
             "EMBARGOS_DE_DECLARACAO", "OUTROS")
 REGISTRO_JSON = re.compile(r"^```json\n(.*?)\n```", re.S | re.M)
 SECAO_MD = re.compile(r"^#{2,3} (.+?)[ \t]*\n(.*?)(?=^#{1,3} |\Z)", re.S | re.M)
-ROTULO_DO_JULGADO = re.compile(  # "SÚMULA 430", "SÚMULA TCU 1:", "SUM-307", "OJ-SDC-1", "E M E N T A:"
-    r"^(?:S[ÚU]MULA(?:\s+TCU)?\s+(?:N\s*[º°o.]*\s*)?\d+|(?:SUM|OJ)-[\w-]+|E ?M ?E ?N ?T ?A\b|Enunciado\b)[\s:;.–-]*", re.I)
+ROTULO_DO_JULGADO = re.compile(  # "SÚMULA 430", "SÚMULA TCU 1:", "E M E N T A:"
+    r"^(?:S[ÚU]MULA(?:\s+TCU)?\s+(?:N\s*[º°o.]*\s*)?\d+|E ?M ?E ?N ?T ?A\b|Enunciado\b)[\s:;.–-]*", re.I)
+# "**SUM-10 PROFESSOR. AVISO PRÉVIO (redação alterada em…) – Res. 185/2012, DEJT divulgado em…**", do livro do TST
+VERBETE_TST = re.compile(r"^\*\*(?:SUM|PN|OJ-[A-Z0-9/]+)-\d+ (.+)\*\*$", re.M)
+PUBLICACAO_TST = re.compile(r"\((?=[^()]*[a-zà-ú]|DJ|DEJT)|[-–] (?=Res\.)")
 SO_PUBLICACAO = re.compile(r"^\(?DJ[^)]*\)?\.?$")
 
 
@@ -274,11 +278,15 @@ def assunto_do_julgado(corpo):
     if assunto:
         return ROTULO_DO_JULGADO.sub("", assunto) + (" Tese: " + tese if tese else "")
 
+    m = VERBETE_TST.search(corpo)
+    if m:  # o assunto e o enunciado em vigor, sem a referência da publicação, a tese que o reafirma e o histórico
+        enunciado = re.split(r"^(?:## |\*\*IRR-)", corpo[m.end():], maxsplit=1, flags=re.M)[0]
+        return texto_simples(PUBLICACAO_TST.split(m.group(1), maxsplit=1)[0].rstrip(" .–-") + ". " + re.sub(r"~~.*?~~", "", enunciado))
     m = re.search(r"^Enunciado\n(.+?)(?=\n\s*\n|\Z)", corpo, re.S | re.M)  # caderno do STJ
     if m:
         return texto_simples(m.group(1))
     partes = []
-    for paragrafo in re.split(r"\n\s*\n", re.split(r"^(?:Histórico:|Data de Aprovação|Referência|Precedentes)", corpo, flags=re.M)[0]):
+    for paragrafo in re.split(r"\n\s*\n", re.split(r"^(?:Data de Aprovação|Referência|Precedentes)", corpo, flags=re.M)[0]):
         t = texto_simples(paragrafo)
         if paragrafo.strip()[:1] == "#" or not t or t.startswith("PODER JUDICIÁRIO"):
             continue

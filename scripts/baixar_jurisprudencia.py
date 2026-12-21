@@ -5,7 +5,8 @@ Súmula não é lei, mas vincula: a súmula vinculante obriga a administração 
 entram no acervo.
 
 Os temas repetitivos do STJ e as súmulas do TCU vêm dos dados abertos oficiais. As súmulas
-do STM vêm dos PDFs individuais de sua biblioteca digital. Para os demais enunciados,
+do STM vêm dos PDFs individuais de sua biblioteca digital. As súmulas, as orientações
+jurisprudenciais e os precedentes normativos do TST vêm do livro dele em RTF. Para os demais enunciados,
 a fonte é o **caderno oficial de cada tribunal** — o PDF consolidado que o próprio tribunal
 publica e mantém. É a melhor fonte disponível: traz, além do enunciado, a data de aprovação, o
 órgão julgador, a fonte de publicação, a referência legislativa e os precedentes. Os portais de
@@ -33,9 +34,10 @@ import sys
 import tempfile
 import urllib.request
 import urllib.parse
+from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from comum import Limitador, yaml_str  # noqa: E402
+from comum import Limitador, comando_textutil, yaml_str  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "jurisprudencia"))
 UA = "Mozilla/5.0 (compatible; constituicao-md/1.0)"
@@ -94,35 +96,12 @@ def stj_sumulas(texto):
     return cortar(texto, re.compile(r"^[ \t\x0c]*Súmula[ \t]+(\d+)[ \t]*$", re.M))
 
 
-# O caderno do TST termina com um índice remissivo que repete todo enunciado, por assunto, em
-# forma abreviada. Sem cortar ali, a remissão do índice concorre com o enunciado de verdade — e às
-# vezes vence, porque o trecho do índice vem seguido do próximo verbete e fica mais longo.
-INDICE_TST = re.compile(r"^[ \t\x0c]*ÍNDICE REMISSIVO[ \t]*$", re.M)
-
-
-def ate_o_indice(texto):
-    m = INDICE_TST.search(texto)
-    return texto[: m.start()] if m else texto
-
-
-def tst_sumulas(texto):
-    return cortar(ate_o_indice(texto), re.compile(r"^[ \t\x0c]*SUM-(\d+)\b", re.M))
-
-
-def tst_ojs(texto):
-    return cortar(ate_o_indice(texto), re.compile(r"^[ \t\x0c]*OJ-([A-Z0-9]+-\d+)\b", re.M))
-
-
 # (tribunal, pasta, prefixo do arquivo, url do caderno, analisador, tipo, molde do título)
 CADERNOS = [
     ("stf", "sumulas", "sumula", "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/"
      "Enunciados_Sumulas_STF_1_a_736_Completo.pdf", stf_sumulas, "Súmula", "Súmula nº {} do STF"),
     ("stj", "sumulas", "sumula", "https://www.stj.jus.br/docs_internet/SumulasSTJ.pdf",
      stj_sumulas, "Súmula", "Súmula nº {} do STJ"),
-    ("tst", "sumulas", "sumula", "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf",
-     tst_sumulas, "Súmula", "Súmula nº {} do TST"),
-    ("tst", "orientacoes-jurisprudenciais", "oj", "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf",
-     tst_ojs, "Orientação Jurisprudencial", "Orientação Jurisprudencial {} do TST"),
 ]
 
 # As súmulas vinculantes do STF ainda não têm caderno localizado: o portal responde 200 com a
@@ -131,35 +110,22 @@ CADERNOS = [
 
 DATA_APROVACAO = re.compile(r"(?:Data de Aprovação|Data da Decisão)\s*\n\s*(?:Sessão Plenária de\s*)?"
                             r"(\d{2})/(\d{2})/(\d{4})", re.I)
-# O caderno do TST não tem campo de data: a referência da redação em vigor vem no próprio
-# cabeçalho do enunciado ("Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011"). A primeira data
-# do bloco é a dessa redação — é a data que o acervo registra, e não a da redação original, que
-# aparece depois, no histórico.
-DATA_TST = re.compile(r"\b(\d{2})\.(\d{2})\.(\d{4})\b")
-
 
 def cancelada_no_caderno(corpo, tribunal, numero):
     """Somente marcações do próprio verbete, sem propagar cancelamento de precedentes citados."""
     if tribunal == "stf":
         return bool(re.search(r"\(\s*Cancelada\s*\)", corpo.split("Data de Aprovação", 1)[0], re.I))
-    if tribunal == "stj":
-        enunciado = corpo.split("Órgão Julgador", 1)[0]
-        return bool(re.search(r"CANCELAMENTO\s+da\s+Súmula\s+n[.ºo°\s]*" +
-                              re.escape(numero) + r"\b", enunciado, re.I))
-    if tribunal == "tst":
-        return bool(re.search(r"\bcancelad[ao]\b", corpo.split("\n\n", 1)[0], re.I))
-    return False
+    enunciado = corpo.split("Órgão Julgador", 1)[0]
+    return bool(re.search(r"CANCELAMENTO\s+da\s+Súmula\s+n[.ºo°\s]*" + re.escape(numero) + r"\b", enunciado, re.I))
 
 
 def data_do_enunciado(corpo):
     m = DATA_APROVACAO.search(corpo)
-    if m:
-        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
-    m = DATA_TST.search(corpo)
     return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
 
 
-def baixar_pdf(url, destino, limite):
+def baixar_arquivo(url, destino, limite, formato, assinatura):
+    """Baixa `url` em `destino`, se ainda não estiver lá e se a resposta começar pela `assinatura` do formato."""
     if os.path.exists(destino):
         return
     limite.esperar()
@@ -167,13 +133,17 @@ def baixar_pdf(url, destino, limite):
                                                "Accept-Encoding": "identity"})
     with urllib.request.urlopen(req, timeout=300) as r:
         dados = r.read()
-    if not dados.startswith(b"%PDF"):
-        raise RuntimeError(f"a resposta não é PDF ({len(dados)} bytes): {url}")
+    if not dados.startswith(assinatura):
+        raise RuntimeError(f"a resposta não é {formato} ({len(dados)} bytes): {url}")
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     tmp = destino + ".tmp"
     with open(tmp, "wb") as f:
         f.write(dados)
     os.replace(tmp, destino)
+
+
+def baixar_pdf(url, destino, limite):
+    baixar_arquivo(url, destino, limite, "PDF", b"%PDF")
 
 
 def texto_do_pdf(caminho):
@@ -236,6 +206,143 @@ def texto_do_pdf_com_tachados(caminho, cor):
     xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", caminho], check=True,
                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL).stdout.decode("utf-8", "replace")
     return texto_do_xml_com_tachados(xml, cor)
+
+
+# O Livro de Súmulas, OJs e PNs do TST também sai em RTF, e nele a formatação diz o que cada parágrafo é: o título do verbete
+# é negrito, o que foi cancelado é vermelho e a redação antiga é itálica. O PDF do mesmo livro mistura às frases o cabeçalho,
+# a aba lateral e o número da página, e parte as palavras no fim da linha.
+LIVRO_TST = "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+EDICAO_DO_LIVRO_TST = "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+# sigla do verbete: (pasta, prefixo do arquivo, tipo, molde do título, quantos o livro traz)
+VERBETES_TST = {
+    "SUM": ("sumulas", "sumula-", "Súmula", "Súmula nº {} do TST", 463),
+    "PN": ("precedentes-normativos", "pn-", "Precedente Normativo", "Precedente Normativo nº {} do TST", 120),
+    **{f"OJ-{orgao}": ("orientacoes-jurisprudenciais", f"oj-{orgao.lower().replace('/', '-')}-", "Orientação Jurisprudencial",
+                       f"Orientação Jurisprudencial {orgao}-{{}} do TST", quantos)
+       for orgao, quantos in (("TP/OE", 13), ("SDI1", 421), ("SDI1T", 79), ("SDI2", 158), ("SDC", 38))},
+}
+VERBETE_TST = re.compile("(%s)-(\\d+)" % "|".join(sorted(VERBETES_TST, key=len, reverse=True)))
+VERMELHO = "#ff0000"
+
+
+class LivroTST(HTMLParser):
+    """Parágrafos do HTML que o textutil faz do livro: (estilo, [(texto, negrito, itálico, vermelho)])."""
+
+    def __init__(self, pagina):
+        super().__init__()
+        self.estilos = dict(re.findall(r"\n\s*(\S+) \{([^}]*)\}", pagina.partition("</style>")[0]))
+        self.paragrafos, self.abertas = [], []
+        self.feed(pagina)
+
+    def handle_starttag(self, tag, attrs):
+        estilo = self.estilos.get(f"{tag}.{dict(attrs).get('class')}", "")
+        if tag == "p":
+            self.paragrafos.append((estilo, []))
+        if tag in ("p", "span", "b", "i"):
+            self.abertas.append((tag, estilo))
+
+    def handle_endtag(self, tag):
+        if tag in ("p", "span", "b", "i"):
+            self.abertas.pop()
+
+    def handle_data(self, texto):
+        tags = [t for t, _ in self.abertas]
+        if "p" in tags:
+            estilos = " ".join(e for _, e in self.abertas)
+            cores = re.findall(r"(?<!-)color: (#\w+)", estilos)
+            texto = texto.upper() if "line-through" in estilos else texto  # ver html_do_livro_tst
+            self.paragrafos[-1][1].append((texto.replace("\xa0", " "), "b" in tags, "i" in tags, cores[-1:] == [VERMELHO]))
+
+
+def paragrafo_tst(trechos, marcar_cancelado=False):
+    """Texto do parágrafo em Markdown; com `marcar_cancelado`, o trecho em vermelho sai entre `~~`."""
+    texto, dentro = "", False
+    for t, _negrito, _italico, vermelho in trechos:
+        if marcar_cancelado and vermelho != dentro and re.search(r"\w", t):
+            texto, dentro = texto + ("\ue001" if dentro else "\ue000"), vermelho
+        texto += re.sub(r"([\\*_`~\[\]<>])", r"\\\1", t)
+    texto = " ".join((texto + ("\ue001" if dentro else "")).split())
+    return re.sub("\ue000( ?)(.*?)( ?)\ue001", r"\1~~\2~~\3", texto)
+
+
+def verbetes_tst(pagina):
+    """(sigla, número, cancelado, título, corpo em Markdown) de cada verbete, na ordem do livro."""
+    verbetes, rosto = [], True
+    for estilo, trechos in LivroTST(pagina).paragrafos:
+        texto = paragrafo_tst(trechos)
+        if not texto:
+            continue
+        negrito = next(t[1] for t in trechos if t[0].strip())
+        inicio = VERBETE_TST.match(texto) if negrito else None
+        rosto = not inicio and (rosto or "font: 24" in estilo)  # a folha de rosto de cada parte, até o primeiro verbete dela
+        if rosto and verbetes and texto == "Índice Remissivo":
+            break
+        if inicio:
+            cancelado = next(t[3] for t in trechos if t[0].strip())
+            titulo = f"{inicio[0]} {texto[inicio.end():].lstrip()}"  # o livro cola "SUM-228ADICIONAL"
+            verbetes.append((inicio[1], inicio[2], cancelado, titulo, [f"**{titulo}**"]))
+        elif not rosto:
+            _s, _n, cancelado, _t, blocos = verbetes[-1]
+            if negrito and re.match(r"IRR-\d+\b", texto):  # a tese de recurso repetitivo que reafirma o verbete
+                blocos.append(f"**{texto}**")
+            elif re.fullmatch(r"(Histórico|Legislação) ?[:.]?", texto):
+                blocos.append("## " + texto.rstrip(" :."))
+            else:
+                italico = sum(len(t) if i else -len(t) for t, _n, i, _v in trechos) > 0  # a redação antiga
+                texto = paragrafo_tst(trechos, not cancelado)
+                blocos.append(f"*{texto}*" if italico else texto)
+    return [(s, n, c, t, "\n\n".join(b)) for s, n, c, t, b in verbetes]
+
+
+def data_do_verbete_tst(titulo):
+    """Data de publicação da redação em vigor, ou do cancelamento: a que vem depois da última resolução citada no título."""
+    depois = titulo[titulo.rfind("Res. "):] if "Res. " in titulo else ""
+    for trecho in (depois, *re.findall(r"\b(?:DEJT|DJ|[Ii]nserid[ao] em)\b.*", titulo), titulo):
+        m = re.search(r"\b(\d{2})[./](\d{2})[./](\d{4})\b", trecho)
+        if m:
+            return f"{m[3]}-{m[2]}-{m[1]}"
+    return ""
+
+
+def html_do_livro_tst(rtf):
+    """HTML do livro pelo textutil, que descarta a letra "todas em maiúsculas"; como tachado, que o livro não usa, ela chega."""
+    with tempfile.TemporaryDirectory() as pasta:
+        copia = os.path.join(pasta, "livro.rtf")
+        with open(copia, "wb") as f:
+            f.write(re.sub(rb"\\caps(?![a-z])", rb"\\strike", rtf))
+        r = subprocess.run(comando_textutil("-convert", "html", "-stdout", copia), capture_output=True, check=True, timeout=300)
+    return r.stdout.decode("utf-8")
+
+
+def tst_livro(limite, refazer=False):
+    """Súmulas, orientações jurisprudenciais e precedentes normativos do TST, um arquivo por verbete do livro."""
+    fonte = os.path.join(RAIZ, "_fonte", "tst", "livrointernet-12.rtf")
+    baixar_arquivo(LIVRO_TST, fonte, limite, "RTF", b"{\\rtf")
+    with open(fonte, "rb") as f:
+        rtf = f.read()
+    verbetes = verbetes_tst(html_do_livro_tst(rtf))
+    for sigla, (*_, quantos) in VERBETES_TST.items():
+        if [int(v[1]) for v in verbetes if v[0] == sigla] != list(range(1, quantos + 1)):
+            raise RuntimeError(f"livro do TST: a sequência {sigla} não vai de 1 a {quantos}")
+    cont, sha = {"ok": 0, "pulado": 0}, hashlib.sha256(rtf).hexdigest()
+    for sigla, numero, cancelado, titulo, corpo in verbetes:
+        pasta, prefixo, tipo, molde, _ = VERBETES_TST[sigla]
+        md = os.path.join(RAIZ, "tst", pasta, f"{prefixo}{numero}.md")
+        if os.path.exists(md) and not refazer:
+            cont["pulado"] += 1
+            continue
+        nome = molde.format(numero)
+        cab = ["---", f"titulo: {yaml_str(nome)}", 'tribunal: "TST"', f"tipo: {yaml_str(tipo)}",
+               f"numero: {yaml_str((sigla[3:] + '-' if sigla.startswith('OJ-') else '') + numero)}",
+               f"data: {data_do_verbete_tst(titulo)}".rstrip(), f"revogada: {'true' if cancelado else 'false'}",
+               f"versao_texto: {yaml_str(EDICAO_DO_LIVRO_TST)}", f"fonte: {yaml_str(LIVRO_TST)}",
+               f'sha256_fonte: "{sha}"', f"baixado_em: {dt.date.today().isoformat()}", "---", ""]
+        os.makedirs(os.path.dirname(md), exist_ok=True)
+        with open(md + ".tmp", "w", encoding="utf-8") as f:
+            f.write("\n".join(cab) + f"# {nome}\n\n{corpo}\n")
+        os.replace(md + ".tmp", md)
+        cont["ok"] += 1
+    return cont
 
 
 def bnp_stf(limite, refazer=False, tribunal="STF", atualizar_indice=False):
@@ -659,7 +766,7 @@ def main():
     ap.add_argument("--refazer", action="store_true")
     ap.add_argument("--atualizar-indice", action="store_true", help="atualiza páginas BNP, preserva capturas e acrescenta somente registros/versões novos")
     ap.add_argument("--rps", type=float, default=1)
-    ap.add_argument("--somente", choices=["cadernos", "stj-repetitivos", "tcu-sumulas", "stm-sumulas", "tnu-sumulas", "regimentos", "bnp-stf", "bnp-outros"], help="limita a coleta à fonte indicada")
+    ap.add_argument("--somente", choices=["cadernos", "stj-repetitivos", "tcu-sumulas", "stm-sumulas", "tnu-sumulas", "regimentos", "tst-livro", "bnp-stf", "bnp-outros"], help="limita a coleta à fonte indicada")
     a = ap.parse_args()
     if not 0 < a.rps <= 4:
         ap.error("--rps deve ser maior que zero e no máximo 4")
@@ -697,6 +804,13 @@ def main():
                 cont[chave] += resultado[chave]
         except Exception as e:
             registrar_falha("tnu/sumulas", e)
+    if a.somente in (None, "tst-livro"):
+        try:
+            resultado = tst_livro(limite, a.refazer)
+            for chave in cont:
+                cont[chave] += resultado[chave]
+        except Exception as e:
+            registrar_falha("tst/livro", e, LIVRO_TST)
     if a.somente in (None, "regimentos"):
         resultado = regimentos(limite, a.refazer)
         for chave in cont:

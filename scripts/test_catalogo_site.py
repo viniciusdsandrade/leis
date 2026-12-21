@@ -196,8 +196,12 @@ class Extracao(unittest.TestCase):
              "É vedada a expulsão de estrangeiro casado."),
             ("PODER JUDICIÁRIO\nSUPERIOR TRIBUNAL MILITAR\n\nSÚMULA Nº 18 (DJe Nº 140, de 22.08.2022)\n\n“O art. 28-A do CPP não se aplica”.\n",
              "“O art. 28-A do CPP não se aplica”."),
-            ("SUM-307 JUROS. IRRETROATIVIDADE (mantida)\nA fórmula de cálculo.\nHistórico:\nRedação original - Res. 5/1992\n",
-             "JUROS. IRRETROATIVIDADE (mantida) A fórmula de cálculo."),
+            # livro do TST: o assunto e o que está em vigor do enunciado, sem publicação, tese que o reafirma nem histórico
+            ("**SUM-6 EQUIPARAÇÃO SALARIAL. ART. 461 DA CLT (item II cancelado pela Lei 13.467/2017) – Res. 225/2025, DEJT 02.07.2025**\n\n"
+             "I - Mesma função.\n\n~~II - Tempo de serviço. (item cancelado)~~\n\n**IRR-1 TEMA (RR-1, Tribunal Pleno)**\n\nTese.\n\n"
+             "## Histórico\n\n*Nº 6 Quadro de carreira.*\n", "EQUIPARAÇÃO SALARIAL. ART. 461 DA CLT. I - Mesma função."),
+            ("**OJ-TP/OE-1 PRECATÓRIO (PEQUENO VALOR). EC Nº 37/2002 – (DJ 09.12.2003)**\n\nHá dispensa.\n",
+             "PRECATÓRIO (PEQUENO VALOR). EC Nº 37/2002. Há dispensa."),
         ]
         for corpo, assunto in casos:
             reg = catalogo_site.extrair(cabecalho(titulo="Julgado nº 1", tribunal="STF") + "# Julgado nº 1\n\n" + corpo, "j-1.md")

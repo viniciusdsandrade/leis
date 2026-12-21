@@ -5,18 +5,13 @@ tipo: "Orientação Jurisprudencial"
 numero: "SDI2-112"
 data: 2003-04-29
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Orientação Jurisprudencial SDI2-112 do TST
 
-OJ-SDI2-112 AÇÃO RESCISÓRIA. VIOLAÇÃO DE LEI. DECI-
-SÃO RESCINDENDA POR DUPLO FUNDAMENTO. IM-
-PUGNAÇÃO PARCIAL (DJ 29.04.2003)
-Para que a violação da lei dê causa à rescisão de decisão de mérito
+**OJ-SDI2-112 AÇÃO RESCISÓRIA. VIOLAÇÃO DE LEI. DECISÃO RESCINDENDA POR DUPLO FUNDAMENTO. IMPUGNAÇÃO PARCIAL (DJ 29.04.2003)**
 
-SBDI – II
-alicerçada em duplo fundamento, é necessário que o Autor da ação
-rescisória invoque causas de rescindibilidade que, em tese, possam
-infirmar a motivação dúplice da decisão rescindenda.
+Para que a violação da lei dê causa à rescisão de decisão de mérito alicerçada em duplo fundamento, é necessário que o Autor da ação rescisória invoque causas de rescindibilidade que, em tese, possam infirmar a motivação dúplice da decisão rescindenda.

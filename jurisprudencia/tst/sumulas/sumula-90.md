@@ -3,48 +3,39 @@ titulo: "Súmula nº 90 do TST"
 tribunal: "TST"
 tipo: "Súmula"
 numero: "90"
-data: 2005-04-25
-revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+data: 2025-07-02
+revogada: true
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 90 do TST
 
-SUM-90 HORAS "IN ITINERE". TEMPO DE SERVIÇO (incorporadas
-as Súmulas nºs 324 e 325 e as Orientações Jurisprudenciais nºs 50
-e 236 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
-I - O tempo despendido pelo empregado, em condução fornecida pelo
-empregador, até o local de trabalho de difícil acesso, ou não servido
-por transporte público regular, e para o seu retorno é computável na
-jornada de trabalho. (ex-Súmula nº 90 - RA 80/1978, DJ 10.11.1978)
-II - A incompatibilidade entre os horários de início e término da jor-
-nada do empregado e os do transporte público regular é circunstância
-que também gera o direito às horas "in itinere". (ex-OJ nº 50 da
-SBDI-I - inserida em 01.02.1995)
-III - A mera insuficiência de transporte público não enseja o paga-
-mento de horas "in itinere". (ex-Súmula nº 324 – Res. 16/1993, DJ
-21.12.1993)
-IV - Se houver transporte público regular em parte do trajeto percor-
-rido em condução da empresa, as horas "in itinere" remuneradas limi-
-tam-se ao trecho não alcançado pelo transporte público. (ex-Súmula
-nº 325 – Res. 17/1993, DJ 21.12.1993)
-V - Considerando que as horas "in itinere" são computáveis na jorna-
-da de trabalho, o tempo que extrapola a jornada legal é considerado
-como extraordinário e sobre ele deve incidir o adicional respectivo.
-(ex-OJ nº 236 da SBDI-I - inserida em 20.06.2001)
-Histórico:
+**SUM-90 HORAS "IN ITINERE". TEMPO DE SERVIÇO (cancelada por perda de eficácia a partir de 11.11.2017, pela Lei 13.467/2017) – Res. 225/2025, DEJT divulgado em 30.06, 01 e 02.07.2025**
 
-A-23
-Súmulas
+I - O tempo despendido pelo empregado, em condução fornecida pelo empregador, até o local de trabalho de difícil acesso, ou não servido por transporte público regular, e para o seu retorno é computável na jornada de trabalho. (ex-Súmula nº 90 - RA 80/1978, DJ 10.11.1978)
+
+II - A incompatibilidade entre os horários de início e término da jornada do empregado e os do transporte público regular é circunstância que também gera o direito às horas "in itinere". (ex-OJ nº 50 da SBDI-I - inserida em 01.02.1995)
+
+III - A mera insuficiência de transporte público não enseja o pagamento de horas "in itinere". (ex-Súmula nº 324 – Res. 16/1993, DJ 21.12.1993)
+
+IV - Se houver transporte público regular em parte do trajeto percorrido em condução da empresa, as horas "in itinere" remuneradas limitam-se ao trecho não alcançado pelo transporte público. (ex-Súmula nº 325 – Res. 17/1993, DJ 21.12.1993)
+
+V - Considerando que as horas "in itinere" são computáveis na jornada de trabalho, o tempo que extrapola a jornada legal é considerado como extraordinário e sobre ele deve incidir o adicional respectivo. (ex-OJ nº 236 da SBDI-I - inserida em 20.06.2001)
+
+## Histórico
+
+Incorporadas as Súmulas nºs 324 e 325 e as Orientações Jurisprudenciais nºs 50 e 236 da SBDI-I - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
 Súmula mantida - Res. 121/2003, DJ 19, 20 e 21.11.2003
+
 Súmula alterada - RA 80/1978, DJ 10.11.1978
-Nº 90 Tempo de serviço
-O tempo despendido pelo empregado, em condução fornecida pelo empregador,
-até o local de trabalho de difícil acesso ou não servido por transporte regular
-público, e para o seu retorno, é computável na jornada de trabalho.
+
+*Nº 90 Tempo de serviço*
+
+*O tempo despendido pelo empregado, em condução fornecida pelo empregador, até o local de trabalho de difícil acesso ou não servido por transporte regular público, e para o seu retorno, é computável na jornada de trabalho.*
+
 Redação original - RA 69/1978, DJ 26.09.1978
-Nº 90 O tempo despendido pelo empregado, em condução fornecida pelo em-
-pregador, até o local do trabalho e no seu retorno, é computável na jornada de
-trabalho.
+
+*Nº 90 O tempo despendido pelo empregado, em condução fornecida pelo empregador, até o local do trabalho e no seu retorno, é computável na jornada de trabalho.*

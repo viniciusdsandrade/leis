@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 21/12/2026 20:01:21 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 21/12/2026 21:09:31 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.589.545 documentos · 1.434.717 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
+**1.589.680 documentos · 1.434.852 / ~12.895.015 nas séries com meta (11.1%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-895.884 documentos · 759.987 / ~1.991.401 nas séries com meta (38.2%) · 16.059 sem meta
+896.019 documentos · 760.122 / ~1.991.536 nas séries com meta (38.2%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -255,7 +255,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Jurisprudência vinculante
 
-11.566 documentos · 11.561 / ~14.667 nas séries com meta (78.8%) · 0 sem meta
+11.701 documentos · 11.696 / ~14.802 nas séries com meta (79.0%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -265,7 +265,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Controle concentrado com eficácia erga omnes (ADI, ADC, ADPF, ADO) | 5.198 | 8.000 | `jurisprudencia/stf/controle-concentrado` | stf.jus.br |
 | ✅ | Súmulas do STJ | 649 | 649 | `jurisprudencia/stj/sumulas` | stj.jus.br |
 | ✅ | Temas de recursos repetitivos (STJ) | 1.474 | 1.474 | `jurisprudencia/stj/repetitivos` | STJ — dados abertos, Temas.csv (números únicos) |
-| ✅ | Súmulas e orientações jurisprudenciais do TST | 1.157 | 1.157 | `jurisprudencia/tst` | tst.jus.br |
+| ✅ | Súmulas, orientações jurisprudenciais e precedentes normativos do TST | 1.292 | 1.292 | `jurisprudencia/tst` | tst.jus.br (livro de setembro de 2025) |
 | 🟦 | Súmulas do TCU, TNU, STM e TSE | 398 | 700 | `jurisprudencia/outros-tribunais`, `jurisprudencia/tnu/sumulas` | tcu.gov.br, cjf.jus.br, stm.jus.br, tse.jus.br |
 | 🟦 | Regimentos internos dos tribunais superiores | 4 | 6 | `jurisprudencia/regimentos` | portais dos tribunais |
 | ✅ | Temas de uniformização da TNU, incluindo cancelados | 394 | 394 | `jurisprudencia/tnu/uniformizacao` | CNJ — Pangea/BNP (precedentes da TNU) |

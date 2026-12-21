@@ -5,17 +5,13 @@ tipo: "Orientação Jurisprudencial"
 numero: "SDC-27"
 data: 1998-08-19
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Orientação Jurisprudencial SDC-27 do TST
 
-OJ-SDC-27 CUSTAS. AUSÊNCIA DE INTIMAÇÃO. DESERÇÃO.
-CARACTERIZAÇÃO (inserida em 19.08.1998)
+**OJ-SDC-27 CUSTAS. AUSÊNCIA DE INTIMAÇÃO. DESERÇÃO. CARACTERIZAÇÃO (inserida em 19.08.1998)**
 
-F-5
-Orientação Jurisprudencial da SDC
-A deserção se impõe mesmo não tendo havido intimação, pois in-
-cumbe à parte, na defesa do próprio interesse, obter os cálculos ne-
-cessários para efetivar o preparo.
+A deserção se impõe mesmo não tendo havido intimação, pois incumbe à parte, na defesa do próprio interesse, obter os cálculos necessários para efetivar o preparo.
