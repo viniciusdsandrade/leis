@@ -7,43 +7,49 @@ data: "2012-06-28"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1.020500.12.2 Norma_699_20120628_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_699_20120628_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1.020500.12.2 Norma_699_20120628_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_699_20120628_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38319"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2012/38319/lei_complementar_no_699.pdf"
-sha256_fonte: "d2caa667aa090add30ecca71bd0aaf2d7eeb469f219c59782c9aed12e746eb60"
-sha256_texto: "02d5a06cd930e29c12ae6eb04d297c856d21f3fba34840139b74fce5520775f5"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_699_20120628_1.html"
+sha256_fonte: "641024a28f312d1da79f11951eb5416bb23d2e4c43b4d33daf3553a10ac6578b"
+sha256_texto: "76b3ae2f580d5758317c3975bc6639d16934ecdaa8b68f3c53e97a70a85d7ca9"
+baixado_em: "2026-12-20"
 ---
 
 # Lei Complementar municipal nº 699, de 28 de junho de 2012
 
-**Art. 1º** Fica incluído art. 17-A na Lei Complementar nºde 13 de janeiro de 2010, conforme segue:
+<table><tr><td><p> </p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**§ 1º** A contrapartida financeira será de no máximo 6 (seis)o valor do Custo Unitário Básico da Construção
+**LEI COMPLEMENTAR Nº 699, DE 28 DE JUNHO DE 2012.**
 
-**§ 2º** A concessão do incentivo de que trata este artigo ficacondicionada à aprovação pela Caixa Econômica
+<table><tr><td></td><td><p><strong>Inclui art. 17-A na Lei Complementar nº 636, de 13 dejaneiro de 2010, autorizando</strong></p><p><strong>o Executivo Municipal a conceder contrapartidas financeirase serviços de infraestrutura</strong></p><p><strong>para os empreendimentos enquadrados no Programa Minha Casa,Minha Vida – Porto Alegre e classificados como para famílias com rendamensal de até 3 (três) salários mínimos nacionais.</strong></p></td></tr></table>
 
-**Art. 2º** Fica o Executivo Municipal autorizado a abrircréditos suplementares necessários à execução desta
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-**Art. 1º** Fica incluído art. 17-A na Lei Complementar nºde 13 de janeiro de 2010, conforme segue:
-
-**§ 1º** A contrapartida financeira será de no máximo 6 (seis)o valor do Custo Unitário Básico da Construção
-
-**§ 2º** A concessão do incentivo de que trata este artigo ficacondicionada à aprovação pela Caixa Econômica
-
-**Art. 2º** Fica o Executivo Municipal autorizado a abrircréditos suplementares necessários à execução desta
-
-**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 17-A na Lei Complementar nºde 13 de janeiro de 2010, conforme segue:
 
-**§ 1º** A contrapartida financeira será de no máximo 6 (seis)o valor do Custo Unitário Básico da Construção
+“Art. 17-A Fica o Executivo Municipal autorizado a concedercontrapartidas financeiras e serviços de infraestrutura para os empreendimentosde que trata o inc. I do art. 4º desta Lei Complementar.
 
-**§ 2º** A concessão do incentivo de que trata este artigo ficacondicionada à aprovação pela Caixa Econômica
+**§ 1º** A contrapartida financeira será de no máximo 6 (seis)o valor do Custo Unitário Básico da Construção Civil (CUB) para projetosresidenciais “Prédio Popular Acabamento Normal”, para cada unidade habitacionalconstruída.
 
-**Art. 2º** Fica o Executivo Municipal autorizado a abrircréditos suplementares necessários à execução desta
+**§ 2º** A concessão do incentivo de que trata este artigo ficacondicionada à aprovação pela Caixa Econômica Federal, mediante apresentação doscustos de cada empreendimento superiores ao valor definido pelo Programa.”
+
+**Art. 2º** Fica o Executivo Municipal autorizado a abrircréditos suplementares necessários à execução desta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de junho de 2012.
+
+José Fortunati,
+
+Prefeito.
+
+Registre-se e publique-se.
+
+Urbano Schmitt,
+
+Secretário Municipal de Gestão e
+
+Acompanhamento Estratégico.
 

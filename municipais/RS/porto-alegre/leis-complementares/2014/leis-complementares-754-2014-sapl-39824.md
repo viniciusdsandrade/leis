@@ -7,55 +7,61 @@ data: "2014-12-30"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 001027367142/2014 Norma_754_20141230_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_754_20141230_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 001027367142/2014 Norma_754_20141230_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_754_20141230_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39824"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2014/39824/lei_complementar_no_754.pdf"
-sha256_fonte: "9176165070e79a2199e4398d58ba60610aa31771bffa320b867e28b3dcaa7764"
-sha256_texto: "9092bdef15f7e931293c9d20fe3890f04a1a71e54fde58928c5474bcc81f60fa"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_754_20141230_1.html"
+sha256_fonte: "851239650581f7d4ed725b0e1b5e61d631c573da5708959f23ab26e412dbee42"
+sha256_texto: "15e1fb886661ccce992b2f3fd11921db50cd7049193937590e83e76317725df7"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 754, de 30 de dezembro de 2014
 
-**Art. 1º** Fica criada e instituída como AEIS III em Áreade Ocupação Intensiva a Subunidade 02 na Unidade
+<table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
+
+**LEI COMPLEMENTAR Nº 754, DE 30 DE DEZEMBRO DE 2014.**
+
+<table><tr><td><p></p></td><td><p><strong>Cria e institui como AEIS III em Área de OcupaçãoIntensiva a Subunidade 02 na Unidade de Estruturação Urbana (UEU) 22 daMacrozona (MZ) 09, institui regime urbanístico para essa subunidade e dáoutras providências.</strong></p></td></tr></table>
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei Complementar:
+
+**Art. 1º** Fica criada e instituída como AEIS III em Áreade Ocupação Intensiva a Subunidade 02 na Unidade de Estruturação Urbana (EUU) 22da Macrozona (MZ) 09, com base no inc. IV do art. 162 e no inc. III do art. 76da Lei Complementar 434, de 1º de dezembro de 1999, e alterações posteriores.
 
 **Art. 2º** Fica estabelecido o seguinte regimeurbanístico para a subunidade criada no art. 1º desta Lei:
 
-**Art. 3º** Os terrenos deverão atender ao recuo de jardimem 4m (quatro metros), com exceção dos lotes com
+I – para densidade, cód. 01 do Anexo 4 da LeiComplementar nº 434, de 1º de dezembro de 1999, e alterações posteriores;
 
-**Art. 4º** Os empreendimentos integrantes do programahabitacional Minha Casa, Minha Vida deverão
+II – para atividades, cód. 01 do Anexo 5.1, observandoas atividades permitidas pelos Anexos 5.3 e 5.4, da Lei Complementar nº 434, de1999, e alterações posteriores, e incluindo unidades e centrais de triagemresíduos urbanos sólidos, com porte limitado até 1.500m² (mil e quinhentosmetros quadrados);
 
-**Art. 5º** A ocupação urbana da área da Ilha Grande dosMarinheiros só será permitida mediante seu
+III – para índice de aproveitamento, cód. 01 do Anexo 6da Lei Complementar nº 434, de 1999, e alterações posteriores; e
 
-**Art. 6º** O estabelecimento do regime urbanístico e ainstituição como AEIS III são válidos somente para o
+IV – para volumetria, taxa de ocupação 75% (setenta ecinco por cento) e altura máxima em 5 (cinco) pavimentos.
 
-**Art. 7º** Esta Lei entra em vigor na data de suapublicação.
+**Art. 3º** Os terrenos deverão atender ao recuo de jardimem 4m (quatro metros), com exceção dos lotes com atividade residencialunifamiliar.
 
-**Art. 1º** Fica criada e instituída como AEIS III em Áreade Ocupação Intensiva a Subunidade 02 na Unidade
+**Art. 4º** Os empreendimentos integrantes do programahabitacional Minha Casa, Minha Vida deverão atender à Lei Complementar nº636,de 13 de janeiro de 2010, e alterações posteriores.
 
-**Art. 2º** Fica estabelecido o seguinte regimeurbanístico para a subunidade criada no art. 1º desta Lei:
+**Art. 5º** A ocupação urbana da área da Ilha Grande dosMarinheiros só será permitida mediante seu aterramento, de maneira que asedificações e seus acessos não sejam afetados pela elevação do nível de água doDelta do Jacuí, adotando como cota mínima 3,23m (três vírgula vinte e trêsmetros).
 
-**Art. 3º** Os terrenos deverão atender ao recuo de jardimem 4m (quatro metros), com exceção dos lotes com
-
-**Art. 4º** Os empreendimentos integrantes do programahabitacional Minha Casa, Minha Vida deverão
-
-**Art. 5º** A ocupação urbana da área da Ilha Grande dosMarinheiros só será permitida mediante seu
-
-**Art. 6º** O estabelecimento do regime urbanístico e ainstituição como AEIS III são válidos somente para o
+**Art. 6º** O estabelecimento do regime urbanístico e ainstituição como AEIS III são válidos somente para o empreendimento SegundaPonte do Guaíba, conforme proposta de projeto do Departamento Nacional deInfraestrutura e Transporte (DNIT), constante no Processo Administrativo nº002.334096.00.1.
 
 **Art. 7º** Esta Lei entra em vigor na data de suapublicação.
 
-**Art. 1º** Fica criada e instituída como AEIS III em Áreade Ocupação Intensiva a Subunidade 02 na Unidade
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezembro de2014.
 
-**Art. 2º** Fica estabelecido o seguinte regimeurbanístico para a subunidade criada no art. 1º desta Lei:
+José Fortunati,
 
-**Art. 3º** Os terrenos deverão atender ao recuo de jardimem 4m (quatro metros), com exceção dos lotes com
+Prefeito.
 
-**Art. 4º** Os empreendimentos integrantes do programahabitacional Minha Casa, Minha Vida deverão
+Cristiano Tatsch,
 
-**Art. 5º** A ocupação urbana da área da Ilha Grande dosMarinheiros só será permitida mediante seu
+Secretário Municipal de Urbanismo.
 
-**Art. 6º** O estabelecimento do regime urbanístico e ainstituição como AEIS III são válidos somente para o
+Registre-se e publique-se.
 
-**Art. 7º** Esta Lei entra em vigor na data de suapublicação.
+Urbano Schmitt,
+
+Secretário Municipal de Gestão.
 

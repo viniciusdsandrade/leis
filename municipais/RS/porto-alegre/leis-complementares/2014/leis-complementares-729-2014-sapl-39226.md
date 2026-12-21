@@ -7,37 +7,47 @@ data: "2014-01-09"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 002073600130/2013 Norma_729_20140109_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_729_20140109_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 002073600130/2013 Norma_729_20140109_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_729_20140109_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39226"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2014/39226/lei_complementar_no_729.pdf"
-sha256_fonte: "42eadb8cf521535e368f453425d9c7847787a53081b4a52672a79f601c3584d0"
-sha256_texto: "529bdebaaaa9cdefdc3d64467029fe05b13c3ee66f1ee0af73b87109a5f05387"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_729_20140109_1.html"
+sha256_fonte: "3e13193192c9a197629059d79b84d3f2ac87bcc8016864ece62cd50580ea8eaf"
+sha256_texto: "520bae5c186e3ff6ac8c3084a0fd8bc9d5aafbe2bf8b04d450975ec575a45e16"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 729, de 09 de janeiro de 2014
 
-**Art. 1º** Ficam definidos índice deaproveitamento de 0,1 (zero vírgula um) e quota ideal de 5.000m² (cinco
+<table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**Art. 2º** Os atos de aprovação oulicenciamento dos projetos arquitetônicos conterão advertência sobre o
+**LEI COMPLEMENTAR Nº 729, DE 9 DE JANEIRO DE2014.**
 
-**Art. 3º** O Executivo Municipal nãoresponderá por perdas e danos ocorridos na área em questão
+<table><tr><td></td><td><p><strong>Define índice de aproveitamento e quota ideal para oimóvel Parte Ideal do R2 da Matrícula nº 150.371, R-2150.371, do RegistrodeImóveis da 1ª Zona de Porto Alegre e dá outras providências.</strong></p></td></tr></table>
 
-**Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Ficam definidos índice deaproveitamento de 0,1 (zero vírgula um) e quota ideal de 5.000m² (cinco
+Faço saber que a Câmara Municipal aprovou eeu, no uso das atribuições que me confere o inciso II do artigo 94 da LeiOrgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 2º** Os atos de aprovação oulicenciamento dos projetos arquitetônicos conterão advertência sobre o
+**Art. 1º** Ficam definidos índice deaproveitamento de 0,1 (zero vírgula um) e quota ideal de 5.000m² (cinco milmetros quadrados) para o imóvel Parte Ideal do R2 da Matrícula nº 150.371,R-2150.371, do Registro de Imóveis da 1ª Zona de Porto Alegre, localizadojuntoao Canal do Furado Grande, na Ilha Grande dos Marinheiros, inserido naSubunidade 1 da Unidade de Estruturação Urbana (UEU) 12 da Macrozona (MZ)9, combase no código 41 do Anexo 6 da Lei Complementar nº 434, de 1º de dezembro1999, e alterações posteriores.
 
-**Art. 3º** O Executivo Municipal nãoresponderá por perdas e danos ocorridos na área em questão
+**Art. 2º** Os atos de aprovação oulicenciamento dos projetos arquitetônicos conterão advertência sobre o fato de oempreendimento em questão estar localizado fora do Sistema de Proteção ContraCheias do Município de Porto Alegre e, por isso, estar sujeito a inundações.
 
-**Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
-
-**Art. 1º** Ficam definidos índice deaproveitamento de 0,1 (zero vírgula um) e quota ideal de 5.000m² (cinco
-
-**Art. 2º** Os atos de aprovação oulicenciamento dos projetos arquitetônicos conterão advertência sobre o
-
-**Art. 3º** O Executivo Municipal nãoresponderá por perdas e danos ocorridos na área em questão
+**Art. 3º** O Executivo Municipal nãoresponderá por perdas e danos ocorridos na área em questão decorrentes deinundações.
 
 **Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 9 dejaneiro de 2014.
+
+José Fortunati,
+
+Prefeito.
+
+José Aquiles Susin,
+
+Secretário Municipal de Urbanismo, em exercício.
+
+Registre-se e publique-se.
+
+Urbano Schmitt,
+
+Secretário Municipal de Gestão.
 

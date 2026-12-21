@@ -7,43 +7,47 @@ data: "2012-02-17"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1.052149.11.0 Norma_690_20120217_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_690_20120217_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1.052149.11.0 Norma_690_20120217_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_690_20120217_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38051"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2012/38051/lei_complementar_no_690.pdf"
-sha256_fonte: "eef74147a497fee30b716dcefbf10d50348a61c93d71b9fff43a51402631a769"
-sha256_texto: "c4ee40b9d5c4cc669d312775bb8af38e6106a36e1b0126adad824181f064a1ac"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_690_20120217_1.html"
+sha256_fonte: "339aab307b9406b6348d19c5308b65b564a1e42b6520a256638d5c3a08571548"
+sha256_texto: "1b5eefdbf8bab4084f9938195622bb206a08bbb2cbe107c6b7be8871df7aa0d8"
+baixado_em: "2026-12-20"
 ---
 
 # Lei Complementar municipal nº 690, de 17 de fevereiro de 2012
 
-**Art. 1º** Ficam incluídos os arts.29-A e29-B na Lei Complementar nº 677, de 19 de julho de 2011,
+<table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**Art. 29-B** Observadas as peculiaridadesdo Departamento Municipal de Limpeza Urbana (DMLU),
+LEI COMPLEMENTAR Nº 690, DE 17 DEFEVEREIRO DE 2012.
 
-**Art. 2º** As despesas decorrentes daaplicação desta Lei Complementar correrão à conta das dotações
+<table><tr><td></td><td>Inclui os arts. 29-A e 29-B na LeiComplementar nº 677, de 19 de julho de 2011, e dá outras providências.</td></tr></table>
 
-**Art. 3º** Fica o Executivo Municipalautorizado a abrir créditos suplementares necessários para a
+O PREFEITOMUNICIPAL DE PORTO ALEGRE
 
-**Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
+Faço saber que a Câmara Municipalaprovou e eu, no uso das atribuições que me confere o inciso II do artigo94 daLei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Ficam incluídos os arts.29-A e29-B na Lei Complementar nº 677, de 19 de julho de 2011,
+**Art. 1º** Ficam incluídos os arts.29-A e29-B na Lei Complementar nº 677, de 19 de julho de 2011, conforme segue:
 
-**Art. 29-B** Observadas as peculiaridadesdo Departamento Municipal de Limpeza Urbana (DMLU),
+“Art. 29-A Observadas as peculiaridadesdo Departamento Municipal de Água e Esgotos (DMAE), aplicam-se aos detentores decargos da classe de Médico do seu Quadro de Cargos de Provimento Efetivo,queintegra Anexo I da Lei nº 6.203, de 3 de outubro de 1988, alterada pela Lei nº6.412, de 9 de junho de 1989, todas as disposições que versam sobre matéria denatureza pecuniária, matéria de natureza previdenciária, assim como as quereferem à carga horária e a regimes de trabalho estabelecidos por esta LeiComplementar.
 
-**Art. 2º** As despesas decorrentes daaplicação desta Lei Complementar correrão à conta das dotações
+**Art. 29-B** Observadas as peculiaridadesdo Departamento Municipal de Limpeza Urbana (DMLU), aplicam-se aos detentores decargos da classe de Médico do seu Quadro de Cargos de Provimento Efetivo,queintegra Anexo II da Lei nº 6.253, de 11 de novembro de 1988, alterada pelanº 6.410, de 9 de junho de 1989, todas as disposições que versam sobre matériade natureza pecuniária, matéria de natureza previdenciária, assim como asque sereferem à carga horária e a regimes de trabalho estabelecidos por esta LeiComplementar.
 
-**Art. 3º** Fica o Executivo Municipalautorizado a abrir créditos suplementares necessários para a
+**Art. 2º** As despesas decorrentes daaplicação desta Lei Complementar correrão à conta das dotações orçamentáriaspróprias do DMAE e do DMLU.
 
-**Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
-
-**Art. 1º** Ficam incluídos os arts.29-A e29-B na Lei Complementar nº 677, de 19 de julho de 2011,
-
-**Art. 29-B** Observadas as peculiaridadesdo Departamento Municipal de Limpeza Urbana (DMLU),
-
-**Art. 2º** As despesas decorrentes daaplicação desta Lei Complementar correrão à conta das dotações
-
-**Art. 3º** Fica o Executivo Municipalautorizado a abrir créditos suplementares necessários para a
+**Art. 3º** Fica o Executivo Municipalautorizado a abrir créditos suplementares necessários para a cobertura dasdespesas decorrentes desta Lei Complementar.
 
 **Art. 4º** Esta Lei Complementar entra emvigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE,17 de fevereiro de 2012.
+
+José Fortunati,  
+Prefeito.
+
+Sônia Vaz Pinto,  
+SecretáriaMunicipal de Administração.  
+Registre-se e publique-se.
+
+Urbano Schmitt,  
+Secretário Municipal de Gestão e Acompanhamento Estratégico.
 

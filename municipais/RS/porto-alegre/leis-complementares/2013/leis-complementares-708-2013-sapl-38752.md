@@ -7,31 +7,46 @@ data: "2013-01-18"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 002271054004/2013 Republicação: DOPA Data: 25/01/2013 Página: Norma_708_20130118_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_708_20130118_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 002271054004/2013 Republicação: DOPA Data: 25/01/2013 Página: Norma_708_20130118_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_708_20130118_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38752"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2013/38752/lei_complementar_no_708.pdf"
-sha256_fonte: "ccd2bd36473ada95e06ce4cf17b98b6caf3a067b451486eb28f939087035c395"
-sha256_texto: "1eeb077f09eee2acc08fe7f6c47ef5acfdbfa4f0663beb1cf3b985f7a60f1d7d"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_708_20130118_1.html"
+sha256_fonte: "a5bd65f32a3718b0c5bf4866c6db92510533a1eb07a9b2b096d2eeb5c31bc0a4"
+sha256_texto: "9fc17adbc693d1430733265986dfbb42d371a793c0e1866f1539cdfc66b2231d"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 708, de 18 de janeiro de 2013
 
-**Art. 1º** Ficam alterados os dispositivosde controle da edificação para o imóvel localizado na Rua Buarque
+<table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**Art. 2º** Em face do exposto nestaLeiComplementar, ficam garantidas vagas gratuitas nos cursos oferecidos
+LEI COMPLEMENTAR Nº 708, DE 18 DEJANEIRO DE 2013.
+
+<table><tr><td></td><td>Altera os dispositivos de controle daedificação para o imóvel localizado na Rua Buarque de Macedo, nº 120, sededa Câmara de Dirigentes Lojistas (CDL) de Porto Alegre.</td></tr></table>
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipalaprovou e eu, no uso das atribuições que me confere o inciso II do artigo94 daLei Orgânica do Município, sanciono a seguinte Lei Complementar:
+
+**Art. 1º** Ficam alterados os dispositivosde controle da edificação para o imóvel localizado na Rua Buarque de Macedo, nº120, sede da Câmara de Dirigentes Lojistas (CDL) de Porto Alegre, e inserido naSubunidade 01 da Unidade de Estruturação Urbana 12 da Macrozona 01, conformesegue:
+
+I – índice de aproveitamento: 2,4vírgula quatro);
+
+II – taxa de ocupação: 90% (noventa porcento) na base e 75% (setenta e cinco por cento) no corpo;
+
+III – recuo de ajardinamento: isentopara o subsolo e seu afloramento; e
+
+IV – vagas para guarda de veículos:mínimo de 190 (cento e noventa) vagas.
+
+**Art. 2º** Em face do exposto nestaLeiComplementar, ficam garantidas vagas gratuitas nos cursos oferecidos pelaCDL dePorto Alegre, em percentual a ser definido por meio de convênio com o ExecutivoMunicipal.
 
 **Art. 3º** Esta Lei Complementar entra emvigor na data de sua publicação.
 
-**Art. 1º** Ficam alterados os dispositivosde controle da edificação para o imóvel localizado na Rua Buarque
+PREFEITURA MUNICIPAL DE PORTO ALEGRE,18 de janeiro de 2013.
 
-**Art. 2º** Em face do exposto nestaLeiComplementar, ficam garantidas vagas gratuitas nos cursos oferecidos
+Sebastião Melo,  
+Prefeito, em exercício.  
+Registre-se e publique-se.
 
-**Art. 3º** Esta Lei Complementar entra emvigor na data de sua publicação.
-
-**Art. 1º** Ficam alterados os dispositivosde controle da edificação para o imóvel localizado na Rua Buarque
-
-**Art. 2º** Em face do exposto nestaLeiComplementar, ficam garantidas vagas gratuitas nos cursos oferecidos
-
-**Art. 3º** Esta Lei Complementar entra emvigor na data de sua publicação.
+Urbano Schmitt,  
+Secretário Municipal de Gestão.
 

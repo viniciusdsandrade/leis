@@ -7,31 +7,45 @@ data: "2015-01-12"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 002075061120/2012 Norma_756_20150112_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_756_20150112_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 002075061120/2012 Norma_756_20150112_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_756_20150112_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39857"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2015/39857/lei_complementar_no_756.pdf"
-sha256_fonte: "aeb33377b28e5fce7819b32581eee94394b48c5fb7c8755bacb73b855304576d"
-sha256_texto: "5a60026289e1f7438644be3ed3d96792208569894ca8815f0d1612daf4ab538d"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_756_20150112_1.html"
+sha256_fonte: "fd2c928ae1c77b13e073c804ec841bd669049016a89299501e3ca1d2b2cd4f13"
+sha256_texto: "18e40eb6793b4db365ca64dbe9c427f5e8affaa438b691722d0770979b5ea798"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 756, de 12 de janeiro de 2015
 
-**Art. 1º** Fica excluído o Anexo 41 da LeiComplementar nº 663, de 28 de dezembro de 2010.
+<table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**Art. 2º** Esta Lei entra em vigor na datade sua publicação.
+**LEI COMPLEMENTAR Nº 756, DE 12 DE JANEIRO DE 2015.**
 
-**Art. 3º** Fica revogado o art. 42 da LeiComplementar nº 663, de 28 de dezembro de 2010.
+<table><tr><td><p></p></td><td><p><strong>Revoga o art. 42 e exclui o Anexo 41 da Lei Complementarnº 663, de 28 de dezembro de 2010, excluindo as Subunidades 17 e 19 naUnidade de Estruturação Urbana (UEU) 030 da Macrozona (MZ) 04, bem como aalteração dos limites das Subunidades 01 e 18 dessa UEU.</strong></p></td></tr></table>
 
-**Art. 1º** Fica excluído o Anexo 41 da LeiComplementar nº 663, de 28 de dezembro de 2010.
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 2º** Esta Lei entra em vigor na datade sua publicação.
-
-**Art. 3º** Fica revogado o art. 42 da LeiComplementar nº 663, de 28 de dezembro de 2010.
+Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei Complementar:
 
 **Art. 1º** Fica excluído o Anexo 41 da LeiComplementar nº 663, de 28 de dezembro de 2010.
 
 **Art. 2º** Esta Lei entra em vigor na datade sua publicação.
 
 **Art. 3º** Fica revogado o art. 42 da LeiComplementar nº 663, de 28 de dezembro de 2010.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 12 dejaneiro de 2015.
+
+José Fortunati,
+
+Prefeito.
+
+José Luiz Fernandes Cogo,
+
+Secretário Municipal de Urbanismo, em exercício.
+
+Registre-se e publique-se.
+
+Urbano Schmitt,
+
+Secretário Municipal de Gestão.
 

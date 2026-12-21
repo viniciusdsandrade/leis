@@ -7,37 +7,51 @@ data: "2014-11-04"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 001035374148/2014 Norma_748_20141104_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_748_20141104_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 001035374148/2014 Norma_748_20141104_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_748_20141104_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39713"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2014/39713/lei_complementarno_748.pdf"
-sha256_fonte: "35b8ea02909ddbfd761f7ca4bd0a36729d7b70584caab4f5b097fe2a059ec68c"
-sha256_texto: "eaf00f20e1aaaafb828b6d48148c5d20b129592a151393c9f9d1d6adfd2aea33"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_748_20141104_1.html"
+sha256_fonte: "056417f839773beb427e326b4597393c6a80272db04ae93fec3ba3b58feaaa1c"
+sha256_texto: "6d6e09108e97533782cbef9a3572c24b5c41cb2d9ce3c118f4aecac6beeae852"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 748, de 04 de novembro de 2014
 
-**Art. 1º** Fica alterado o § 1º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
+<table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**§1º** A Autorização para o Funcionamento de Atividades Econômicas será expedidapela
+**LEI COMPLEMENTARNº 748, DE 4 DE NOVEMBRO DE 2014.**
 
-**Art. 2º** Esta Lei Complementar entra em vigor nadatade sua publicação.
+<table><tr><td><p></p></td><td><p><strong>Altera o § 1º erevoga o § 4º do art. 1º da Lei Complementar nº 554, de 11 de julho de 2006,alterada pela Lei Complementar nº 699, de 19 de janeiro de 2011, dispondosobre a renovação da Autorização para o Funcionamento de AtividadesEconômicas no Município de Porto Alegre.</strong></p></td></tr></table>
 
-**Art. 3º** Fica revogado o § 4º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
+OPREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Fica alterado o § 1º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições queconfere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono aseguinte Lei Complementar:
 
-**§1º** A Autorização para o Funcionamento de Atividades Econômicas será expedidapela
+**Art. 1º** Fica alterado o § 1º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006, alterada pela Lei Complementar nº699, de 19 de janeiro de 2011, conforme segue:
 
-**Art. 2º** Esta Lei Complementar entra em vigor nadatade sua publicação.
+“Art. 1º.....................................................................................
 
-**Art. 3º** Fica revogado o § 4º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
+**§1º** A Autorização para o Funcionamento de Atividades Econômicas será expedidapela Secretaria Municipal da Produção, Indústria e Comércio – SMIC –, nostermosda regulamentação desta Lei Complementar, e terá vigência de 1 (um) ano e6(seis) meses, podendo ser renovada por iguais e sucessivos períodos, desdecomprovado o prosseguimento da regularização da atividade ou do imóvel.
 
-**Art. 1º** Fica alterado o § 1º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
-
-**§1º** A Autorização para o Funcionamento de Atividades Econômicas será expedidapela
+.........................................................................................”(NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor nadatade sua publicação.
 
-**Art. 3º** Fica revogado o § 4º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006,
+**Art. 3º** Fica revogado o § 4º do art. 1º da LeiComplementar nº 554, de 11 de julho de 2006, alterada pela Lei Complementar nº699, de 19 de janeiro de 2011.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4 de novembro de 2014.
+
+José Fortunati,
+
+Prefeito.
+
+Humberto Goulart,
+
+Secretário Municipal da Produção, Indústria e Comércio.
+
+Registre-se epublique-se.
+
+Urbano Schmitt,
+
+Secretário Municipalde Gestão.
 

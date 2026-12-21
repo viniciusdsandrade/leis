@@ -7,37 +7,55 @@ data: "2011-01-19"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 001054294100/2010 Norma_669_20110119_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_669_20110119_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 001054294100/2010 Norma_669_20110119_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_669_20110119_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37132"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37132/lei_complementar_no_669.pdf"
-sha256_fonte: "ab219d221087351d1aa67b68dc5e0b32f185810f820de0c1fbf8d87925ec1ee3"
-sha256_texto: "44e6158937a4cc306deeab181fbf11a2e5592b46adeecccdca8449c7a841de71"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_669_20110119_1.html"
+sha256_fonte: "2bfbabe1ccc374deae22405315c688a8a148ca98361c76b38932283149d1c47e"
+sha256_texto: "3180bd61bbd3b5d95f7cde8bbfb91282322ffdd6d3410f2c5147de09496410fa"
+baixado_em: "2026-12-20"
 ---
 
 # Lei Complementar municipal nº 669, de 19 de janeiro de 2011
 
-**Art. 1º** No art. 1º da Lei Complementar nº 554,de 11 dejulho de 2006, fica alterado o § 1º, e
+<table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**§ 1º** AAutorização para o Funcionamento de Atividades Econômicas será expedida
+**LEI COMPLEMENTAR Nº 669, DE 19 DE JANEIRO DE 2011.**
 
-**§ 1º-A** Ficamos órgãos públicos municipais competentes obrigados a prestar
+<table><tr><td></td><td><em>Altera o § 1º e inclui § 1º-A noLei Complementar nº 554, de 11 de julho de 2006, dispondo sobre vigência eda Autorização para o Funcionamento de Atividades Econômicas no Municípiode PortoAlegre e obrigando órgãos públicos municipais a prestarem informações sobre osrespectivos processos.</em></td></tr></table>
 
-**Art. 2º** Esta Lei Complementar entra em vigor nasua publicação.
+O PREFEITOMUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** No art. 1º da Lei Complementar nº 554,de 11 dejulho de 2006, fica alterado o § 1º, e
+Faço saber que a Câmara Municipalno uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei Complementar:
 
-**§ 1º** AAutorização para o Funcionamento de Atividades Econômicas será expedida
+**Art. 1º** No art. 1º da Lei Complementar nº 554,de 11 dejulho de 2006, fica alterado o § 1º, e fica incluído § 1º-A, conforme segue:
 
-**§ 1º-A** Ficamos órgãos públicos municipais competentes obrigados a prestar
+“Art. 1º .....................................................................................
 
-**Art. 2º** Esta Lei Complementar entra em vigor nasua publicação.
+**§ 1º** AAutorização para o Funcionamento de Atividades Econômicas será expedida pelaSecretaria Municipal da Produção, Indústria e Comércio – SMIC –, nos termosda regulamentação desta Lei, e terá vigência de 1 (um) ano e 6 (seis) meses, podendoser renovada por igual período, até o limite de 2 (duas) vezes.
 
-**Art. 1º** No art. 1º da Lei Complementar nº 554,de 11 dejulho de 2006, fica alterado o § 1º, e
+**§ 1º-A** Ficamos órgãos públicos municipais competentes obrigados a prestar informaçõesacerca dasituação dos respectivos processos, bem como dos motivos que impossibilitam a suaconclusão, no prazo máximo de 10 (dez) dias, contados do protocolo do pedido deinformação.
 
-**§ 1º** AAutorização para o Funcionamento de Atividades Econômicas será expedida
-
-**§ 1º-A** Ficamos órgãos públicos municipais competentes obrigados a prestar
+.........................................................................................”(NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor nasua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de janeiro de 2011.
+
+José Fortunati,
+
+Prefeito.
+
+Valter Nagelstein,
+
+Secretário Municipal da Produção,
+
+Indústria e Comércio.
+
+Registre-se epublique-se.
+
+Newton Baggio,
+
+SecretárioMunicipal de Gestão e
+
+Acompanhamento Estratégico.
 

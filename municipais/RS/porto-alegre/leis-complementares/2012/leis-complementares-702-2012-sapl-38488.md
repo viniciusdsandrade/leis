@@ -7,25 +7,55 @@ data: "2012-09-13"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1.039954.12.9/2012 Norma_702_20120913_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_702_20120913_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1.039954.12.9/2012 Norma_702_20120913_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_702_20120913_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38488"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2012/38488/lei_complementar_no_702.pdf"
-sha256_fonte: "268e3a0e60f49f0da680bc46c50390acd4ece9ecd4d037f6d23d2aa905a1a0be"
-sha256_texto: "e60b77f46d420e4c1ac162498cb91872e05bea954650e59400fa4370edfd6856"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_702_20120913_1.html"
+sha256_fonte: "b1135e53f1eb339a0e022f20c048c7411eb0071d16858110f4689d44bad61598"
+sha256_texto: "faba8f1dca026722676c985572a03d67217486216a0bcdea968e3fabf2d9d211"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 702, de 13 de setembro de 2012
 
-**Art. 1º** Fica incluído inc. XXXVI no caput do art. 25 da Lei Complementar nº 12,de 7 de janeiro de 1975, e
+<table><tr><td><p> </p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
+
+**LEI COMPLEMENTAR Nº 702, DE 13 DE SETEMBRO DE 2012.**
+
+<table><tr><td></td><td><p><strong>Inclui inc. XXXVI no </strong><strong><em>caput </em></strong><strong>do art. 25 da LeiComplementar nº 12, de 7 de janeiro de 1975 – que institui posturas para oMunicípio de Porto Alegre e dá outras providências –, e alteraçõesposteriores, estabelecendo como infração a ingestão de bebidas alcoólicasnointerior de ônibus, lotações ou táxis do Sistema de Transporte Público dePassageiros de Porto Alegre.</strong></p></td></tr></table>
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei:
+
+**Art. 1º** Fica incluído inc. XXXVI no *caput* do art. 25 da Lei Complementar nº 12,de 7 de janeiro de 1975, e alterações posteriores, conforme segue:
+
+“Art. 25.....................................................................................
+
+...................................................................................................
+
+XXXVI – ingerir bebida alcoólica no interior de ônibus, lotaçõesou táxis do Sistema de Transporte Público de Passageiros de Porto Alegre.
+
+Pena: multa de 17 a 83 UFMs.
+
+.........................................................................................”(NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de suapublicação.
 
-**Art. 1º** Fica incluído inc. XXXVI no caput do art. 25 da Lei Complementar nº 12,de 7 de janeiro de 1975, e
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de setembro de 2012.
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de suapublicação.
+José Fortunati,
 
-**Art. 1º** Fica incluído inc. XXXVI no caput do art. 25 da Lei Complementar nº 12,de 7 de janeiro de 1975, e
+Prefeito.
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de suapublicação.
+Vanderlei Luis Cappellari,
+
+Secretário Municipal dos Transportes.
+
+Registre-se e publique-se.
+
+Urbano Schmitt,
+
+Secretário Municipal de Gestão e
+
+Acompanhamento Estratégico.
 
