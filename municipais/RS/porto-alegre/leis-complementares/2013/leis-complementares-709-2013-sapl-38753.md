@@ -7,31 +7,51 @@ data: "2013-01-21"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 001000352136/2013 Norma_709_20130121_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_709_20130121_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 001000352136/2013 Norma_709_20130121_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_709_20130121_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38753"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2013/38753/lei_complementar_no_709.pdf"
-sha256_fonte: "de3227a1ecb67640c69ddca995dc68e50e10b955c5b37d4550881ef6193bd6c4"
-sha256_texto: "f1afca97ccec2e708fb0c10574750a4a55f7d39ddcedd20733f2368da80f0d9b"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_709_20130121_1.html"
+sha256_fonte: "956de4a042aa1280f1a72e8d4f491bd946c05a559bf6d19b877a59015292bed5"
+sha256_texto: "58679cd9b52d662ac009939bc12d8a7c7fc2ff90c79779562ca5e867f0bf627d"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 709, de 21 de janeiro de 2013
 
-**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc.
+<table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-§
+LEI COMPLEMENTAR Nº 709, DE 21 DE JANEIRO DE 2013.
+
+<table><tr><td></td><td>Altera o inc. XX do caput e inclui inc. III no § 2º do art. 21 da LeiComplementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina ostributos de competência do Município –, e alterações posteriores, dispondoacerca das bolsas de estudo concedidas pelos serviços de educação de ensinosuperior que especifica, para fins de cálculo do Imposto sobre Serviços deQualquer Natureza (ISSQN).</td></tr></table>
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou eeu, no uso das atribuições que me confere o inciso II do artigo 94 da LeiOrgânica do Município, sanciono a seguinte Lei Complementar:
+
+**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc. XX docaput, e fica incluído inc. III no § 2°, conforme segue:
+
+“Art. 21........................................................................................................................................................................................
+
+XX – serviços de educação de ensino superiortipificados no subitem 8.01 da lista de serviços anexa, prestados por entidadesautorizadas, reconhecidas ou credenciadas pelo Ministério da Educação, queofereçam curso na área de tecnologia, quando disponibilizarem ao MunicípioPorto Alegre bolsas de estudo equivalentes a no mínimo 4% (quatro por cento) donúmero total de suas matrículas, mediante convênio celebrado nos termos doDecreto Municipal nº 16.736, de 15 de julho de 2010, que regulamenta ascondições para a concessão das referidas bolsas para estudantes carentes,alterado pelo Decreto Municipal nº 16.961, de 9 de fevereiro de 2011: 2% (doispor cento);  
+...................................................................................................
+
+§ 2°..............................................................................................................................................................................................
+
+III – VETADO.” (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigorna data de sua publicação.
 
-**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc.
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 dejaneiro de 2013.
 
-§
+Sebastião Melo,  
+Prefeito, em exercício.
 
-**Art. 2º** Esta Lei Complementar entra em vigorna data de sua publicação.
+Roberto Bertoncini,  
+Secretário Municipal da Fazenda.
 
-**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc.
+Cleci Jurach,  
+Secretária Municipal de Educação.  
+Registre-se e publique-se.
 
-§
-
-**Art. 2º** Esta Lei Complementar entra em vigorna data de sua publicação.
+Urbano Schmitt,  
+Secretário Municipal de Gestão.
 

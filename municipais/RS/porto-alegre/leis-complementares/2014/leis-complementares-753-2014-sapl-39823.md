@@ -7,43 +7,35 @@ data: "2014-12-30"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 005.002358.14.0 Norma_753_20141230_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_753_20141230_1.html)"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 005.002358.14.0 Norma_753_20141230_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_753_20141230_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39823"
-fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2014/39823/lei_complementar_no_753.pdf"
-sha256_fonte: "3a10478257a5537089b22067afd2f795e83d2a6095304f2402fe7ede5bc97aab"
-sha256_texto: "0f4a440a361191b9f9d1552dedeb8ac0f59a7eb40ca00444fc91b5591413e173"
-baixado_em: "2026-10-28"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_753_20141230_1.html"
+sha256_fonte: "596dd09d3c22db8d52531604f12b679e6b8466ce99c00feb1d3dd68803596189"
+sha256_texto: "6016a6226d90154775ad90020022968827235796d951696b5cc740aad6e97621"
+baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 753, de 30 de dezembro de 2014
 
-**Art. 1º** Fica alterado o § 5º do art. 33da Lei Complementar nº 728, de 8 de janeiro de 2014, conforme
+<table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**§ 5º** A coleta, o transporte e outros serviçosrelativos ao resíduo sólido especial podem ser realizados pelo
+**LEI COMPLEMENTAR Nº 753, DE 30 DE DEZEMBRO DE**
 
-**Art. 2º** Esta Lei Complementar entravigor na data de sua publicação.
+<table><tr><td><p></p></td><td><p><strong>Altera o § 5º do art. 33 da Lei Complementar nº 728, dede janeiro de 2014 – que institui o Código Municipal de Limpeza Urbana,revoga as Leis Complementares n</strong></p><strong>os </strong><strong>234, de 10 de outubro de 1990, 274,de25 de março de 1992, 376, de 3 de junho de 1996, 377, de 3 de junho de 1996,591, de 23 de abril de 2008, e 602, de 24 de novembro de 2008, e dá outrasprovidências –, dispondo sobre a regulamentação para a cobrança de coleta,transporte e outros serviços relativos ao resíduo sólido especial que podemser realizados pelo Executivo Municipal.</strong></td></tr></table>
 
-PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 dedezembro de 2014.
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-José Fortunati,
+Faço saber que a Câmara Municipal aprovou eeu, no uso das atribuições que me confere o inciso II do artigo 94 da LeiOrgânica do Município, sanciono a seguinte Lei Complementar:
 
-Prefeito.
+**Art. 1º** Fica alterado o § 5º do art. 33da Lei Complementar nº 728, de 8 de janeiro de 2014, conforme segue:
 
-**Art. 1º** Fica alterado o § 5º do art. 33da Lei Complementar nº 728, de 8 de janeiro de 2014, conforme
+“Art. 33.....................................................................................
 
-**§ 5º** A coleta, o transporte e outros serviçosrelativos ao resíduo sólido especial podem ser realizados pelo
+...................................................................................................
 
-**Art. 2º** Esta Lei Complementar entravigor na data de sua publicação.
+**§ 5º** A coleta, o transporte e outros serviçosrelativos ao resíduo sólido especial podem ser realizados pelo ExecutivoMunicipal, desde que solicitado para tanto, sendo cobrados conforme tabelaprópria, a ser regulamentada em decreto.
 
-PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 dedezembro de 2014.
-
-José Fortunati,
-
-Prefeito.
-
-**Art. 1º** Fica alterado o § 5º do art. 33da Lei Complementar nº 728, de 8 de janeiro de 2014, conforme
-
-**§ 5º** A coleta, o transporte e outros serviçosrelativos ao resíduo sólido especial podem ser realizados pelo
+.........................................................................................”(NR)
 
 **Art. 2º** Esta Lei Complementar entravigor na data de sua publicação.
 
@@ -52,4 +44,10 @@ PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 dedezembro de 2014.
 José Fortunati,
 
 Prefeito.
+
+Registre-se e publique-se.
+
+Urbano Schmitt,
+
+Secretário Municipal de Gestão.
 

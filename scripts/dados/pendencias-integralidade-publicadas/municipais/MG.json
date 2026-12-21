@@ -3,6 +3,150 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1986/decretos-5387-1986.md",
+      "sha256_md": "13f23a6702987fa89395421880173f6f448054aeb11e0f94b434534f8a1f5a66",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o modelo da ficha de transferência de área verde (Anexo I): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea41930123057a0e120220",
+        "sha256_fonte": "bae20b19317e601dc65511502d25bd1435faa4379960c6aa714f0b233a08cf5b",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1986/decretos-5432-1986.md",
+      "sha256_md": "9d1827d1be69e485531baa54a9932ca784442c2779d73c85be455e793640aaae",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os modelos e desenhos das normas técnicas do PROFAVELA, entre eles a caderneta de campo e o esquema de articulação de folhas: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7619968b1a011aa6379b9a3276",
+        "sha256_fonte": "7f37e4c619bb446bbef9ad04cbadba21e89e729149d6ea45f354dba02e9992aa",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (12 em linha, 1 em grupo de formas; SHAPE); conferir o documento",
+          "marcas_no_texto": 13
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1987/decretos-5607-1987.md",
+      "sha256_md": "3233dfa559267fe49974a671ed6233df565b168dba29861f3e66846ef0edbac3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os desenhos dos modelos de tabuleiro, com a estrutura de apoio, os parafusos e os anéis móveis: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101529d99a836122f",
+        "sha256_fonte": "c24c20453968474759dada31799e8ef6a1ec39d86f6da8d45b0e1e034d1d2ad3",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1990/decretos-6480-1990.md",
+      "sha256_md": "2ef7f99bf7df7ad701c3cd03c14009103d50ae8407eb84922cb17f07d9ad01ea",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o modelo do boletim de inscrição e alteração no Cadastro de Anúncios: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b10151ab94dbeb02e1",
+        "sha256_fonte": "d9a5d0d5bd3ec6e808ec0c19d6f1d3ea797170826c7356348573562cc8ef5ea6",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1990/decretos-6492-1990.md",
+      "sha256_md": "1c0a89c3f4b42862a0cd5559a92cae7c9018750e79f9b39c9a7c30bd395c16b4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os modelos do livro de registro de entradas de serviços, da nota fiscal de entrada de serviço, do manifesto de serviço e das notas fiscais de serviço das séries D e E (Anexos I a V): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766cd31d5a016d81a20861011f",
+        "sha256_fonte": "2e84420486130dc965df2efb857c04f5d144fd8a5202b52e79f44d88c16e5a6b",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (4 em linha); conferir o documento",
+          "marcas_no_texto": 4
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1990/decretos-6708-1990.md",
+      "sha256_md": "e230019cd1c8a8a71dd456947ce539963ebbcb8fff9ed313e31d09848e6805d1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os formulários da Declaração Mensal de Operações sujeitas ao IVV e da Relação de Serviços Tomados (Anexos I e II): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762bcaf3d5012c1d42bc630b0e",
+        "sha256_fonte": "1fba2f7ec11a9f813ec9a6a6b3ed470eb28611923c7f90d33face85f2a38426a",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (3 em linha); conferir o documento",
+          "marcas_no_texto": 3
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1990/decretos-6752-1990.md",
+      "sha256_md": "1138026e4b95676681a3efee92fa9d4db7030feb7be58512b74ca689f4535f26",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem as páginas da tabela de valores por zona, quadra e lote do Anexo III: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622c2f5430122c7477ddf0078",
+        "sha256_fonte": "74b4076f3034317fc51df59691780f30c77520f69aea4fb88bd836899297e709",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1991/decretos-6756-1991.md",
+      "sha256_md": "0aee4f046c520846d6ddc72be7e823e65de81c4feb8507d514223cc65401a975",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os quadros orçamentários dos anexos, a começar pelo sumário geral das receitas por fontes (Anexo I): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622991b680122ae0db8b803fc",
+        "sha256_fonte": "d02f83b95326edfb8664116f7cb980d44e58b028a73f5df8e232db406187bb2d",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (4 em linha); conferir o documento",
+          "marcas_no_texto": 4
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1992/decretos-7203-1992.md",
+      "sha256_md": "3c470128afcdaae08a285ae586f799fe645b0532129200f5e51626542934685d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o boletim de inscrição e alteração no Cadastro de Anúncios (Anexo I) e a tabela das taxas de fiscalização de anúncios, em UFPBH (Anexo II): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762b105bdb012b62f7145f0e71",
+        "sha256_fonte": "872ad89af43a51812e5e086c3e59f1bd678d17cb449e0e68e77429a39d53e075",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1994/decretos-7975-1994.md",
       "sha256_md": "eec522772abc3b67733d6f385ee1ee1d8ed7d85d997429f21becccca210fdc1b",
       "estado": "conteudo_visual_sem_transcricao",
