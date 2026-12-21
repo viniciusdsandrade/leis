@@ -394,7 +394,10 @@ class LeituraDeBlobs(unittest.TestCase):
             self.assertEqual(lidos[1], "fechado")
 
 
-@unittest.skipUnless(shutil.which("node") and os.path.exists(APP_JS), "sem node ou sem site/app.js")
+# o job "Testes dos scripts" baixa só scripts/; com site/ presente, estes testes rodam no job "Catálogo do site"
+com_o_site = unittest.skipUnless(shutil.which("node") and os.path.exists(APP_JS), "sem node ou sem site/app.js")
+
+
 def no_site(secoes, programa, entrada):
     """Roda `programa` no node com as seções pedidas do app.js, que é um arquivo só; `entrada` chega em JSON."""
     with open(APP_JS, encoding="utf-8") as f:
@@ -411,6 +414,7 @@ def no_site(secoes, programa, entrada):
     return json.loads(r.stdout)
 
 
+@com_o_site
 class Citacoes(unittest.TestCase):
     """As citações que viram link na página de uma norma: os casos vieram de textos do acervo."""
 
@@ -525,6 +529,7 @@ class Citacoes(unittest.TestCase):
             (self.ACAO, "Constituição Federal de 1988", [("Constituição Federal de 1988", "constituicao")]))
 
 
+@com_o_site
 class Julgados(unittest.TestCase):
     """Os registros dos tribunais, que a página mostra em forma de texto."""
 
@@ -568,6 +573,7 @@ class Julgados(unittest.TestCase):
         self.assertEqual(tuple(ordem), catalogo_site.DECISOES)
 
 
+@com_o_site
 class ParidadeComOSite(unittest.TestCase):
     def test_a_consulta_vira_os_mesmos_termos_que_o_indice(self):
         """O site normaliza a consulta com o trecho "termos" do app.js; tem de dar os termos do índice."""
