@@ -19,6 +19,38 @@
       }
     },
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1994/decretos-8063-1994.md",
+      "sha256_md": "d327046ac67b4d16b209379a19affcfb94e2ebb537702f2ba25530c87eec6bf2",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os quadros da receita e da despesa dos Anexos I e II: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762264b237012265f3634500d8",
+        "sha256_fonte": "6b0c17d6fe0c3371418ef051fe7e076cdbf32962e463ce4e9132da5942b48aa7",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-20",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (12 em linha); conferir o documento",
+          "marcas_no_texto": 12
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1994/decretos-8164-1994.md",
+      "sha256_md": "93ac08c6906de7bbe14ceb14bf5eb61649580218b73e0c1f19a80afd854c22ea",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o modelo da identidade funcional do Agente Fiscal de Rendas: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7650d8c0ce0151342c205605ba",
+        "sha256_fonte": "295fa6cc7a6d5ccbaa20e4b72e88f84748b804ecf88dca635d42e839676ce4b5",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-20",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1996/decretos-9064-1996.md",
       "sha256_md": "dcfa4ab7bb72ccffa46f3d793f4304b4122ab73c72ecd88fe3b04d89c4805970",
       "estado": "conteudo_visual_sem_transcricao",
