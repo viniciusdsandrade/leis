@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 20/12/2026 22:29:47 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 21/12/2026 15:39:11 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.585.582 documentos · 1.430.754 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
+**1.586.012 documentos · 1.431.184 / ~12.894.880 nas séries com meta (11.1%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 64.980 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 64.981 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -332,11 +332,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-159.712 documentos · 146.731 / ~10.332.713 nas séries com meta (1.4%) · 12.981 sem meta
+160.142 documentos · 147.161 / ~10.332.713 nas séries com meta (1.4%) · 12.981 sem meta
 
 ### Legislação municipal
 
-159.712 documentos · 146.731 / ~10.332.713 nas séries com meta (1.4%) · 12.981 sem meta
+160.142 documentos · 147.161 / ~10.332.713 nas séries com meta (1.4%) · 12.981 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -347,7 +347,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 71.460 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
 | — | Decretos legislativos municipais | 8.944 | desconhecida | `municipais/*/*/decretos-legislativos` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | — | Resoluções municipais | 4.037 | desconhecida | `municipais/*/*/resolucoes` | SAPL/Interlegis; universo nacional ainda desconhecido |
-| 🟦 | Decretos municipais | 72.874 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |
+| 🟦 | Decretos municipais | 73.304 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |
 
 ---
 

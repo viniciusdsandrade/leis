@@ -3,6 +3,22 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1992/decretos-7203-1992.md",
+      "sha256_md": "3c470128afcdaae08a285ae586f799fe645b0532129200f5e51626542934685d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o boletim de inscrição e alteração no Cadastro de Anúncios (Anexo I) e a tabela das taxas de fiscalização de anúncios, em UFPBH (Anexo II): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762b105bdb012b62f7145f0e71",
+        "sha256_fonte": "872ad89af43a51812e5e086c3e59f1bd678d17cb449e0e68e77429a39d53e075",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1994/decretos-7975-1994.md",
       "sha256_md": "eec522772abc3b67733d6f385ee1ee1d8ed7d85d997429f21becccca210fdc1b",
       "estado": "conteudo_visual_sem_transcricao",
