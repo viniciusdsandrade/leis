@@ -3,6 +3,70 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1981/decretos-4032-1981.md",
+      "sha256_md": "9a242c02f84bdddf31b29ee7ac58af01fce646417c4d14a30bb0db594d779833",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os modelos dos livros e documentos fiscais do ISSQN: o registro de serviços prestados, o registro de utilização de documentos fiscais e termos de ocorrências, as notas fiscais de serviços das séries A, B e C, a nota fiscal/fatura, o boletim de apuração mensal de transportes coletivos (série D) e a autorização de impressão de documentos fiscais: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766cd31d5a016d81a12fbb011d",
+        "sha256_fonte": "b201f86876a87440c8d856045afedceabb10c9efbf5d5dc2a8c24b8e118f8c9a",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (5 em linha, 4 em figura ancorada; SHAPE); conferir o documento",
+          "marcas_no_texto": 5
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1981/decretos-4097-1981.md",
+      "sha256_md": "b17da09f1e26b22bc4dafd68f58e42cb58d032f01ca282677352ca9ba63ff5bb",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os formulários do plano mensal de aplicação (Anexos 1.1 e 2.2) e da relação de obras (Anexo 3.3): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c31e9a5012c5a315c6d05b1",
+        "sha256_fonte": "16b68e5ad403d0f0a77e5e54ba5d72f81274aa4ec324e735ce79e1a3178609a2",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (3 em linha); conferir o documento",
+          "marcas_no_texto": 3
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1982/decretos-4382-1982.md",
+      "sha256_md": "3cda5aef3081938592f84698c0417ffc3e91e0b64b0e385469a46e918ccd2996",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os formulários do plano mensal de aplicação (Anexos 1.1 e 2.2) e da relação de obras (Anexo 2.3): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c31e9a5012c63e41d160764",
+        "sha256_fonte": "d08a564e24a3742735b73f5dab6d13792e0e58784f4fc1f525af4d389e59ef3a",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1984/decretos-4636-1984.md",
+      "sha256_md": "08c18a1e35e6b7a0d9ea05c36511967d4b0c665c87a6a5f235331c4928c5b6f1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os formulários dos Anexos I a VI: os planos anual e trimestral de aplicação, os acompanhamentos mensal e trimestral da despesa programada e realizada, a evolução mensal da despesa realizada e a solicitação de crédito ou de modificação do orçamento: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c31e9a5012c40292c9702ee",
+        "sha256_fonte": "452da0275e9d9f7e0354b2de59facfd1a1d0d987f9c1794341a477bb92eac9df",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (4 em linha); conferir o documento",
+          "marcas_no_texto": 4
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1986/decretos-5387-1986.md",
       "sha256_md": "13f23a6702987fa89395421880173f6f448054aeb11e0f94b434534f8a1f5a66",
       "estado": "conteudo_visual_sem_transcricao",
