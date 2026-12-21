@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.785, de 27 de dezembro de 2024"
+titulo: "Lei nº 11.785, de 6 de dezembro de 2024"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11785"
-data: "2024-12-27"
-data_publicacao: "2024-12-28"
+data: "2024-12-06"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11785-atual.doc); promulgação 2024-12-27 e publicação 2024-12-28; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11785-atual.doc); promulgação 2024-12-06; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11785/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e49019426fb27290190"
 sha256_fonte: "ea9884983854de58f61b393a176b266e6593487ff7f70c98aaf0b898bcd0a41e"
 sha256_texto: "3872e4898b213b0a4237426bbd9832c0de663c661bb1d493e6df60e6fd518d71"
 baixado_em: "2026-10-28"
+data_no_cadastro: "2024-12-27"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.785, de 27 de dezembro de 2024
+# Lei nº 11.785, de 6 de dezembro de 2024
 
 **LEI Nº 11.785, DE 6 DE DEZEMBRO DE 2024**
 

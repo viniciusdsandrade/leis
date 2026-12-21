@@ -5,9 +5,9 @@
   "tipo": "Lei Ordinária",
   "categoria": "leis-ordinarias",
   "numero": "11792",
-  "data": "2024-12-30",
-  "data_publicacao": "2024-12-31",
-  "titulo": "Lei nº 11.792, de 30 de dezembro de 2024",
+  "data": "2024-12-17",
+  "data_publicacao": null,
+  "titulo": "Lei nº 11.792, de 17 de dezembro de 2024",
   "slug": "leis-ordinarias-11792-2024",
   "arquivo_sil": "lei11792-atual.doc",
   "ementa_sil": "Altera a Lei nº 11.181/19, que aprova o Plano Diretor do Município de Belo Horizonte e dá outras providências.",
@@ -16,7 +16,7 @@
   "sil_id_doc_da_norma": "2c907f7693d91e4901941d3112250150",
   "sil_tipo_id": "2c907f78064b443701064b444c020008",
   "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2024/leis-ordinarias-11792-2024.md",
-  "sha256": "864f60357fb5ae58d21771c8e725202be14840697ca2094a1ad7987fe50da10b",
+  "sha256": "0f745d060b0517af95380fbad8cf0b22dc7bd6fa30785bfd9b95f472dc197d4e",
   "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11792-2024.doc",
   "sha256_fonte": "bb4477a5f43feb6449dd45537021c5b42ef4dd27eb4a34059202f7af6a0ec206",
   "sha256_corpo": "c01ec25f036ff01bb71377970bf457d11c951da25b47585e9a6362d15e43cd85",
@@ -40,5 +40,7 @@
       "bytes": 307484
     }
   ],
-  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma.",
+  "data_no_cadastro": "2024-12-30",
+  "observacao_data": "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 }

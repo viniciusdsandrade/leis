@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.792, de 30 de dezembro de 2024"
+titulo: "Lei nº 11.792, de 17 de dezembro de 2024"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11792"
-data: "2024-12-30"
-data_publicacao: "2024-12-31"
+data: "2024-12-17"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11792-atual.doc); promulgação 2024-12-30 e publicação 2024-12-31; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11792-atual.doc); promulgação 2024-12-17; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11792/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e4901941d3112250150"
 sha256_fonte: "bb4477a5f43feb6449dd45537021c5b42ef4dd27eb4a34059202f7af6a0ec206"
 sha256_texto: "c01ec25f036ff01bb71377970bf457d11c951da25b47585e9a6362d15e43cd85"
 baixado_em: "2026-10-28"
+data_no_cadastro: "2024-12-30"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.792, de 30 de dezembro de 2024
+# Lei nº 11.792, de 17 de dezembro de 2024
 
 **LEI Nº 11.792, DE 17 DE DEZEMBRO DE 2024**
 

@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.020, de 14 de março de 2017"
+titulo: "Lei nº 11.020, de 16 de janeiro de 2017"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11020"
-data: "2017-03-14"
-data_publicacao: "2017-03-15"
+data: "2017-01-16"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11020-atual.doc); promulgação 2017-03-14 e publicação 2017-03-15; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11020-atual.doc); promulgação 2017-01-16; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11020/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc5255019615f814700056"
 sha256_fonte: "ac2663762e9f7adc7d24b1cea4aa6f839f19a6677935bd7b15c9026aa23412f3"
 sha256_texto: "bb86bd2701e88dc4396a6e32bbb5471f9afe192b91989676f72efeae0160bda0"
 baixado_em: "2026-12-07"
+data_no_cadastro: "2017-03-14"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.020, de 14 de março de 2017
+# Lei nº 11.020, de 16 de janeiro de 2017
 
 **LEI Nº 11.020, DE 16 DE JANEIRO DE 2017**
 

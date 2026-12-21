@@ -5,9 +5,9 @@
   "tipo": "Decreto",
   "categoria": "decretos",
   "numero": "15771",
-  "data": "2014-12-17",
+  "data": "2014-11-17",
   "data_publicacao": null,
-  "titulo": "Decreto nº 15.771, de 17 de dezembro de 2014",
+  "titulo": "Decreto nº 15.771, de 17 de novembro de 2014",
   "slug": "decretos-15771-2014",
   "arquivo_sil": "dec15771.doc",
   "ementa_sil": "Abre ao Orçamento Fiscal da Prefeitura, em favor da Fundação Municipal de Cultura, Crédito Especial no valor de R$28.800,00.",
@@ -16,12 +16,14 @@
   "sil_id_doc_da_norma": "2c907f76492d210e0149c3d9b6ce0326",
   "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
   "arquivo": "municipais/MG/belo-horizonte/decretos/2014/decretos-15771-2014.md",
-  "sha256": "29792ba927f845ae7971298deb5a3d46e47872db0659094973768fe538b21e91",
+  "sha256": "7edd7dbadd281670e4e412564d7f01d9a2177177de80c6a7606d483cb0dac3c7",
   "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15771-2014.doc",
   "sha256_fonte": "56b3add60325e29dd5eb710218f620dd9ba4d44cf370165003d2b8be62684175",
   "sha256_corpo": "fe85cf98ba805358c0decb19d3af1a15d1b6fa3051495dc5f5bb31f22fa81425",
   "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
   "verificado_em": "2026-12-10T23:32:31.969477",
   "anexos": [],
-  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma.",
+  "data_na_epigrafe_da_fonte": "2014-12-17",
+  "observacao_data": "Data do fecho do texto, que cabe na sequência dos números; a epígrafe traz 17 de dezembro de 2014."
 }

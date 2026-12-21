@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.454, de 13 de abril de 2023"
+titulo: "Lei nº 11.454, de 1 de março de 2023"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11454"
-data: "2023-04-13"
-data_publicacao: "2023-04-14"
+data: "2023-03-01"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11454-atual.doc); promulgação 2023-04-13 e publicação 2023-04-14; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11454-atual.doc); promulgação 2023-03-01; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11454/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76877f208e01877f4655010000"
 sha256_fonte: "f414d3bd45b68b8e27e27c1454d74309b2360e27413a82e0dd7260bdd591c6b5"
 sha256_texto: "6b09057e03844628af3e9788c83d4bceea8c553cadee0ad24b4d5831a97d2308"
 baixado_em: "2026-12-07"
+data_no_cadastro: "2023-04-13"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.454, de 13 de abril de 2023
+# Lei nº 11.454, de 1 de março de 2023
 
 **LEI Nº 11.454, DE 1º DE MARÇO DE 2023**
 

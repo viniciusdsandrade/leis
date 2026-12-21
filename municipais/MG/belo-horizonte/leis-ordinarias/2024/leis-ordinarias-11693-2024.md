@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.693, de 9 de julho de 2024"
+titulo: "Lei nº 11.693, de 17 de maio de 2024"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11693"
-data: "2024-07-09"
-data_publicacao: "2024-07-10"
+data: "2024-05-17"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11693-atual.doc); promulgação 2024-07-09 e publicação 2024-07-10; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11693-atual.doc); promulgação 2024-05-17; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11693/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76909bf2d701909c8adcea0011"
 sha256_fonte: "cd7b7916cde752d597a5c04466418523bb376aa57a79e604ae5d8449e2a7a091"
 sha256_texto: "703cdef50774dd07bbd226db15936c1e5d849d24edf2e0c613a5aa3b129b4421"
 baixado_em: "2026-10-28"
+data_no_cadastro: "2024-07-09"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.693, de 9 de julho de 2024
+# Lei nº 11.693, de 17 de maio de 2024
 
 **LEI Nº 11.693, DE 17 DE MAIO DE 2024**
 

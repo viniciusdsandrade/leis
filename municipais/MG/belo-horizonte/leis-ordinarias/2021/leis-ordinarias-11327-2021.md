@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.327, de 8 de fevereiro de 2022"
+titulo: "Lei nº 11.327, de 23 de novembro de 2021"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11327"
-data: "2022-02-08"
-data_publicacao: "2022-02-09"
+data: "2021-11-23"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11327-atual.doc); promulgação 2022-02-08 e publicação 2022-02-09; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11327-atual.doc); promulgação 2021-11-23; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11327/2021"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e5c7cd8400f6"
 sha256_fonte: "e9cc1f062ee1dfe28eecf01af74ca8a1d711882d826ad28ae9e7a4991937b0cc"
 sha256_texto: "5cdf69a343fb04cf70deb99a35f6ffdf8fdbe6a62a09c70c996f940c68a5bc21"
 baixado_em: "2026-12-07"
+data_no_cadastro: "2022-02-08"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.327, de 8 de fevereiro de 2022
+# Lei nº 11.327, de 23 de novembro de 2021
 
 **LEI Nº 11.327, DE 23 DE NOVEMBRO DE 2021**
 

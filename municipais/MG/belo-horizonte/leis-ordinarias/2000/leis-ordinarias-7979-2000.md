@@ -1,24 +1,25 @@
 ---
-titulo: "Lei nº 7.979, de 10 de junho de 2000"
+titulo: "Lei nº 7.979, de 18 de abril de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "7979"
-data: "2000-06-10"
-data_publicacao: "2000-06-10"
+data: "2000-04-18"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei7979-atual.doc); promulgação 2000-06-10 e publicação 2000-06-10; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei7979-atual.doc); promulgação 2000-04-18; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7979/2000"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689eb84fe018a2e5a2b16014e"
 sha256_fonte: "7226875da9df81e8c23a37aaa716c4662f0940aac9c59a9a5b94db9cb800f5eb"
 sha256_texto: "1d3abd9544095ac6cd0e2524a232abab9c49524d49c7395687561731dd7f0c7b"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "4 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as tabelas de vencimentos dos anexos, escaneadas"
+data_no_cadastro: "2000-06-10"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 7.979, de 10 de junho de 2000
+# Lei nº 7.979, de 18 de abril de 2000
 
 **LEI Nº 7.979, DE 18 DE ABRIL DE 2000**
 

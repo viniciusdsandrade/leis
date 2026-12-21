@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.479, de 19 de maio de 2023"
+titulo: "Lei nº 11.479, de 10 de abril de 2023"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11479"
-data: "2023-05-19"
-data_publicacao: "2023-05-20"
+data: "2023-04-10"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11479-atual.doc); promulgação 2023-05-19 e publicação 2023-05-20; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11479-atual.doc); promulgação 2023-04-10; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11479/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7688215fe1018842f3867e00af"
 sha256_fonte: "08795fe26159c08cdf69f38e6290392dfb8b48a276466853a8270f573beae789"
 sha256_texto: "c734d1842684359f038f65e9aa24cba7ae7606ded836ac71d700afd59840347d"
 baixado_em: "2026-12-07"
+data_no_cadastro: "2023-05-19"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.479, de 19 de maio de 2023
+# Lei nº 11.479, de 10 de abril de 2023
 
 **LEI Nº 11.479, DE 10 DE ABRIL DE 2023**
 
