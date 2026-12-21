@@ -77,6 +77,11 @@ ACERVO = {
                   ementa="Altera a Portaria nº 297."),
     "reguladores/anvisa/resolucoes/2020/rdc-1-2020.md":
         cabecalho(titulo="RDC nº 1", tipo="Resolução", numero="1", data="2020-01-01", ementa="Boas práticas."),
+    "jurisprudencia/stf/controle-concentrado/adi-1.md":
+        cabecalho(titulo="ADI nº 1 do STF", tribunal="STF", tipo="ADI", numero="1")
+        + "# ADI nº 1 do STF\n\n## Registro original do CNJ\n\n```json\n"
+        + json.dumps({"decisao": "MERITO", "textoDecisao": "O Tribunal decidiu. " * 1000, "textoEmenta": "EMENTA: Amianto."},
+                     ensure_ascii=False, indent=2) + "\n```\n",
     # fora do catálogo: pastas de trabalho, ocultas, arquivos soltos e o que não é .md
     "federal/_trabalho/rascunho.md": "# rascunho\n",
     "federal/leis-ordinarias/.oculto/x.md": "# oculto\n",
@@ -166,6 +171,40 @@ class Extracao(unittest.TestCase):
     def test_sem_cabecalho_o_titulo_vem_do_primeiro_titulo_markdown(self):
         reg = catalogo_site.extrair(ACERVO["constituicao.md"], "constituicao.md")
         self.assertEqual(reg[0], "Constituição da República Federativa do Brasil de 1988")
+
+    def test_assunto_do_julgado(self):
+        def json_do_cnj(*registros):
+            return "\n\n".join("## Registro\n\n```json\n" + json.dumps(r, ensure_ascii=False, indent=2) + "\n```" for r in registros)
+
+        casos = [
+            # ação do STF: a ementa do mérito, ainda que os embargos venham antes
+            (json_do_cnj({"decisao": "EMBARGOS_DE_DECLARACAO", "textoEmenta": "EMENTA: Embargos rejeitados."},
+                         {"decisao": "MERITO", "textoEmenta": "E M E N T A: - Amianto. Lei 9.055/1995."}), "Amianto. Lei 9.055/1995."),
+            # tema de repercussão geral: a questão e a tese; "não informado" não é tese
+            ("## Questão\n\nBase de cálculo do PIS.\n\n## Tese\n\nÉ inconstitucional.\n\n" + json_do_cnj({"tese": "x"}),
+             "Base de cálculo do PIS. Tese: É inconstitucional."),
+            ("## Questão\n\nCabe à União legislar.\n\n## Tese\n\nnão informado\n\n## Situação\n\nAPROVADO\n", "Cabe à União legislar."),
+            # STJ e TCU: um campo por título
+            ("## Registro 263\n\n### tipoPrecedente\n\nTema\n\n### situacao\n\nTrânsito em Julgado\n\n### questaoSubmetidaAJulgamento\n\n"
+             "Substituição do polo ativo.\n\n### teseFirmada\n\nDispensa o consentimento.\n", "Substituição do polo ativo. Tese: Dispensa o consentimento."),
+            ("## Registro SUMULA-LEGADA-5\n\n### NUMERO\n\n1\n\n### ENUNCIADO\n\nSÚMULA TCU 1: Não se compreendem como vencimento.\n",
+             "Não se compreendem como vencimento."),
+            # cadernos em PDF: o enunciado, sem o rótulo nem o cabeçalho, ainda que em caixa alta
+            ("Súmula 1\n\nDIREITO CIVIL\n\nEnunciado\nO FORO DO DOMICILIO DO\nALIMENTANDO.\n\nÓrgão Julgador\nSEGUNDA SEÇÃO\n",
+             "O FORO DO DOMICILIO DO ALIMENTANDO."),
+            ("SÚMULA 1\nÉ vedada a expulsão de estrangeiro casado.\n\nData de Aprovação\nSessão Plenária de 13/12/1963\n",
+             "É vedada a expulsão de estrangeiro casado."),
+            ("PODER JUDICIÁRIO\nSUPERIOR TRIBUNAL MILITAR\n\nSÚMULA Nº 18 (DJe Nº 140, de 22.08.2022)\n\n“O art. 28-A do CPP não se aplica”.\n",
+             "“O art. 28-A do CPP não se aplica”."),
+            ("SUM-307 JUROS. IRRETROATIVIDADE (mantida)\nA fórmula de cálculo.\nHistórico:\nRedação original - Res. 5/1992\n",
+             "JUROS. IRRETROATIVIDADE (mantida) A fórmula de cálculo."),
+        ]
+        for corpo, assunto in casos:
+            reg = catalogo_site.extrair(cabecalho(titulo="Julgado nº 1", tribunal="STF") + "# Julgado nº 1\n\n" + corpo, "j-1.md")
+            self.assertEqual(reg[1], assunto)
+            self.assertTrue(reg[5] & catalogo_site.INICIO_DO_TEXTO)
+        regimento = cabecalho(titulo="Regimento Interno do STF", tribunal="STF") + "# Regimento\n\nsupremo tribunal federal\n"
+        self.assertEqual(catalogo_site.extrair(regimento, "regimento-stf.md")[1], "")
 
     def test_termos_que_identificam_a_norma_ganham_marca(self):
         reg = catalogo_site.extrair(ACERVO["federal/decretos/2026/dec-13135-2026-10-09.md"], "dec-13135-2026-10-09.md")
@@ -261,10 +300,10 @@ class Geracao(unittest.TestCase):
     def test_cache_evita_reler_os_blobs_e_da_a_mesma_saida(self):
         pedidos, original = [], catalogo_site.ler_blobs
 
-        def espiao(repo, blobs, limite=catalogo_site.LIMITE_CABECALHO):
+        def espiao(repo, blobs, *args, **kw):
             blobs = list(blobs)
             pedidos.extend(blobs)
-            return original(repo, blobs, limite)
+            return original(repo, blobs, *args, **kw)
 
         saida2 = os.path.join(self.tmp, "saida2")
         with patch.object(catalogo_site, "ler_blobs", espiao):
@@ -283,6 +322,20 @@ class Geracao(unittest.TestCase):
                 self.assertEqual(a, b, rel)
         with gzip.open(self.cache, "rt", encoding="utf-8") as f:
             self.assertEqual(f.readline().strip(), catalogo_site.VERSAO_CACHE)
+
+    def test_a_ementa_do_acordao_entra_mesmo_depois_do_limite_de_leitura(self):
+        docs = ler_json(self.base, "p", "jurisprudencia", "stf", "controle-concentrado.json")["docs"]
+        self.assertEqual([d[2] for d in docs], ["Amianto."])
+        self.assertIn(self.id_de("jurisprudencia/stf/controle-concentrado/adi-1.md"), self.lista("amianto"))
+
+    def test_o_julgado_guardado_por_versao_anterior_e_lido_de_novo_e_so_ele(self):
+        antigo = os.path.join(self.tmp, "antigo.jsonl.gz")
+        with gzip.open(self.cache, "rt", encoding="utf-8") as f, gzip.open(antigo, "wt", encoding="utf-8") as g:
+            g.write(f.read().replace(":" + catalogo_site.VERSAO_JULGADO + "\t", "\t"))
+        estado = gerar(self.repo, os.path.join(self.tmp, "saida3"), "--cache", antigo)
+        self.assertEqual(estado["total"], len(INCLUIDAS))
+        with gzip.open(antigo, "rt", encoding="utf-8") as f, gzip.open(self.cache, "rt", encoding="utf-8") as g:
+            self.assertEqual(f.read(), g.read())
 
     def test_escopo_e_saida_ocupada(self):
         estado = gerar(self.repo, os.path.join(self.tmp, "escopo"), "--escopo", "federal/leis-ordinarias/")
@@ -341,7 +394,186 @@ class LeituraDeBlobs(unittest.TestCase):
             self.assertEqual(lidos[1], "fechado")
 
 
-@unittest.skipUnless(shutil.which("node") and os.path.exists(APP_JS), "sem node ou sem site/app.js")
+# o job "Testes dos scripts" baixa só scripts/; com site/ presente, estes testes rodam no job "Catálogo do site"
+com_o_site = unittest.skipUnless(shutil.which("node") and os.path.exists(APP_JS), "sem node ou sem site/app.js")
+
+
+def no_site(secoes, programa, entrada):
+    """Roda `programa` no node com as seções pedidas do app.js, que é um arquivo só; `entrada` chega em JSON."""
+    with open(APP_JS, encoding="utf-8") as f:
+        fonte = f.read()
+    marca = "// ---------------------------------------------------------------- "
+    partes = [fonte[fonte.index("var UFS = {"):].split("};", 1)[0] + "};", "var stop = new Set(), INICIO_DO_TEXTO = 2;",
+              "function numeroBR(n) { return Number(n).toLocaleString('pt-BR'); }", "function semMarcas(s) { return s; }",
+              "function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }"]
+    for secao in secoes:
+        inicio = fonte.index(marca + secao)
+        partes.append(fonte[inicio:fonte.index(marca, inicio + 1)])
+    partes += ["var entrada = JSON.parse(require('fs').readFileSync(0, 'utf8'));", programa]
+    r = subprocess.run(["node", "-e", "\n".join(partes)], input=json.dumps(entrada).encode(), stdout=subprocess.PIPE, check=True)
+    return json.loads(r.stdout)
+
+
+@com_o_site
+class Citacoes(unittest.TestCase):
+    """As citações que viram link na página de uma norma: os casos vieram de textos do acervo."""
+
+    # pasta -> normas (arquivo, título, resumo, data, número), como em p/<pasta>.json
+    CATALOGO = {
+        "federal/leis-ordinarias/1949": [["lei-605", "Lei nº 605", "", "1949-01-05", "605", 0, 0]],
+        "federal/leis-ordinarias/1964": [["lei-4380", "Lei nº 4.380", "", "1964-08-21", "4380", 0, 0]],
+        "federal/leis-ordinarias/1990": [["lei-8036", "Lei nº 8.036", "", "1990-05-11", "8036", 0, 0]],
+        "federal/leis-ordinarias/1993": [["lei-8666", "Lei nº 8.666", "", "1993-06-21", "8666", 0, 0]],
+        "federal/leis-ordinarias/1995": [["lei-9164", "Lei nº 9.164", "", "1995-12-15", "9164", 0, 0]],
+        "federal/leis-complementares/2000": [["lcp-101", "LC nº 101", "", "2000-05-04", "101", 0, 0]],
+        "federal/decretos/1999": [["dec-3048", "Decreto nº 3.048", "", "1999-05-06", "3048", 0, 0]],
+        "federal/regulamentos/1999": [["rps", "Regulamento da Previdência", "", "1999-05-06", "3048", 0, 0]],
+        "federal/medidas-provisorias/2001": [["mpv-2158-34", "MP nº 2.158-34", "", "2001-07-27", "2158-34", 0, 0],
+                                             ["mpv-2158-35", "MP nº 2.158-35", "", "2001-08-24", "2158-35", 0, 0]],
+        "estaduais/SP/leis-ordinarias/1995": [["lei-9001", "Lei nº 9.001", "", "1995-01-02", "9001", 0, 0],
+                                              ["lei-9500", "Lei nº 9.500", "", "1995-12-28", "9500", 0, 0]],
+        "estaduais/SP/leis-ordinarias/2004": [["lei-13707", "Lei nº 13.707", "", "2004-01-02", "13707", 0, 0]],
+        "estaduais/MS/leis-ordinarias/1997": [["lei-1798", "Lei nº 1.798", "", "1997-12-10", "1798", 0, 0]],
+        "estaduais/MG/leis-ordinarias/1993": [["lei-11001", "Lei nº 11.001", "", "1993-01-05", "11001", 0, 0],
+                                              ["lei-11300", "Lei nº 11.300", "", "1993-12-20", "11300", 0, 0]],
+        "estaduais/MG/constituicao/1989": [["constituicao-mg", "Constituição de Minas Gerais", "", "1989-09-21", "", 0, 0]],
+        "municipais/MG/belo-horizonte/leis-ordinarias/1993": [["lei-6200", "Lei nº 6.200", "", "1993-01-07", "6200", 0, 0],
+                                                              ["lei-6500", "Lei nº 6.500", "", "1993-12-29", "6500", 0, 0]],
+        "municipais/MG/belo-horizonte/lei-organica/1990": [["lei-organica", "Lei Orgânica", "", "1990-03-21", "", 0, 0]],
+        "federal/constituicoes-historicas/1969": [["constituicao-1967-emenda-1-1969", "Emenda nº 1", "", "1969-10-17", "1", 0, 0]],
+        "": [["constituicao", "Constituição de 1988", "", "", "", 0, 0]],
+    }
+    PROGRAMA = """
+        function docsDaPasta(pasta) { return Promise.resolve(entrada.catalogo[pasta] || []); }
+        function anosDaPasta(pasta) {
+          return Object.keys(entrada.catalogo).filter(function (p) { return p.indexOf(pasta + '/') === 0; })
+            .map(function (p) { return p.slice(pasta.length + 1); }).filter(function (a) { return /^[0-9]{4}$/.test(a); });
+        }
+        Promise.all(entrada.textos.map(function (t) {
+          var quem = quemCita(t[0], t[1], t[2]);
+          var citacoes = completarDatas(lerCitacoes(t[2])).concat(lerConstituicoes(t[2])).sort(function (a, b) { return a.ini - b.ini; });
+          return Promise.all(citacoes.map(function (c) {
+            return acharCitada(c, quem).then(function (n) {
+              return [t[2].slice(c.ini, c.fim), n && n.caminho.replace(/[.]md$/, '') + (c.artigo ? '?art=' + c.artigo : '')];
+            });
+          }));
+        })).then(function (r) { process.stdout.write(JSON.stringify(r)); });
+    """
+
+    FEDERAL = ("federal/leis-ordinarias/2020/lei-1.md", "2020-01-02")
+    MUNICIPAL = ("municipais/MG/belo-horizonte/leis-ordinarias/2001/lei-1.md", "2001-01-02")
+    ACAO = ("jurisprudencia/stf/controle-concentrado/adi-1.md", "")
+
+    def conferir(self, *casos):
+        """Cada caso: (de quem é o texto, o texto, [(trecho citado, norma aberta pelo link ou None)])."""
+        saida = no_site(["termos", "citações"], self.PROGRAMA,
+                        {"catalogo": self.CATALOGO, "textos": [list(quem) + [texto] for quem, texto, _ in casos]})
+        for (_quem, texto, esperado), links in zip(casos, saida):
+            self.assertEqual([tuple(x) for x in links], esperado, texto)
+
+    def test_numero_e_data(self):
+        self.conferir(
+            (self.FEDERAL, "nos termos do art. 5º, § 1º, inciso II, da Lei nº 8.036, de 11 de maio de 1990, e do Decreto",
+             [("Lei nº 8.036, de 11 de maio de 1990", "federal/leis-ordinarias/1990/lei-8036?art=5")]),
+            (self.FEDERAL, "as Leis nºs 4.380, de 21 de agosto de 1964, e 8.036, de 11 de maio de 1990.",
+             [("Leis nºs 4.380, de 21 de agosto de 1964", "federal/leis-ordinarias/1964/lei-4380"),
+              ("8.036, de 11 de maio de 1990", "federal/leis-ordinarias/1990/lei-8036")]),
+            (self.FEDERAL, "a LC 101/2000, art. 8º, e a Lei Complementar nº 101",
+             [("LC 101/2000", "federal/leis-complementares/2000/lcp-101?art=8"), ("Lei Complementar nº 101", "federal/leis-complementares/2000/lcp-101")]),
+            # um erro só, no dia ou no mês, é comum em quem cita; um ano errado, não
+            (self.FEDERAL, "Lei nº 605, de 9-1-49, e Lei nº 8.036, de 11 de maio de 1995",
+             [("Lei nº 605, de 9-1-49", "federal/leis-ordinarias/1949/lei-605"), ("Lei nº 8.036, de 11 de maio de 1995", None)]))
+
+    def test_o_que_nao_e_a_norma_fica_sem_link(self):
+        self.conferir(
+            (self.FEDERAL, "o Projeto de Lei nº 8.036, de 1990, e a mp 2.158/2001", []),
+            # os artigos são da lei que vem depois deles, e não do decreto que os antecede
+            (self.FEDERAL, "Decreto nº 3.048, de 6 de maio de 1999, arts. 35 e 37 da Lei nº 8.036/90",
+             [("Decreto nº 3.048, de 6 de maio de 1999", "federal/regulamentos/1999/rps"),
+              ("Lei nº 8.036/90", "federal/leis-ordinarias/1990/lei-8036?art=35")]))
+
+    def test_medida_provisoria_reeditada(self):
+        self.conferir((self.FEDERAL, "MP 2.158/2001 e Medida Provisória nº 2.158-34, de 27 de julho de 2001",
+                       [("MP 2.158/2001", "federal/medidas-provisorias/2001/mpv-2158-35"),
+                        ("Medida Provisória nº 2.158-34, de 27 de julho de 2001", "federal/medidas-provisorias/2001/mpv-2158-34")]))
+
+    def test_de_que_jurisdicao_e_a_norma(self):
+        self.conferir(
+            # o número não cabe na série do município nem na do estado: é a federal
+            (self.MUNICIPAL, "Lei nº 8.666/93", [("Lei nº 8.666/93", "federal/leis-ordinarias/1993/lei-8666")]),
+            (self.MUNICIPAL, "Lei nº 6.200/93", [("Lei nº 6.200/93", "municipais/MG/belo-horizonte/leis-ordinarias/1993/lei-6200")]),
+            (self.MUNICIPAL, "Lei nº 6.300/93", [("Lei nº 6.300/93", None)]),
+            # na ação sobre lei paulista, a "Lei nº 9.164/95" pode ser uma lei de São Paulo que o acervo não tem
+            (self.ACAO, "Lei nº 9.164/95, do Estado de São Paulo. Lei federal nº 9.164/95.",
+             [("Lei nº 9.164/95", None), ("Lei federal nº 9.164/95", "federal/leis-ordinarias/1995/lei-9164")]),
+            (self.ACAO, "Lei nº 1.798/1997 do Estado de Mato Grosso do Sul",
+             [("Lei nº 1.798/1997", "estaduais/MS/leis-ordinarias/1997/lei-1798")]),
+            (self.ACAO, "Lei nº 13.707/2004 (municipal, SP), e não a Lei nº 13.707/2004 do Estado de São Paulo",
+             [("Lei nº 13.707/2004", None), ("Lei nº 13.707/2004", "estaduais/SP/leis-ordinarias/2004/lei-13707")]))
+
+    def test_constituicao_e_lei_organica(self):
+        antiga = "federal/constituicoes-historicas/1969/constituicao-1967-emenda-1-1969?art="
+        self.conferir(
+            (self.FEDERAL, "art. 5º, XI, da Constituição Federal; CF, art. 37; a Constituição protege a família",
+             [("Constituição Federal", "constituicao?art=5"), ("CF", "constituicao?art=37")]),
+            (self.FEDERAL, "art. 19 da Constituição da Organização Internacional do Trabalho", []),
+            (self.FEDERAL, "art. 153 da Constituição de 1967, com a redação da Emenda Constitucional nº 1/1969",
+             [("Constituição de 1967", antiga + "153"), ("Emenda Constitucional nº 1/1969", None)]),
+            # sem o ano, é a que valia na data de quem cita
+            (("federal/decretos/1980/dec-1.md", "1980-03-04"), "art. 81, item III, da Constituição,", [("Constituição", antiga + "81")]),
+            (self.MUNICIPAL, "art. 108 da Lei Orgânica do Município, art. 7º da Lei Orgânica da Saúde, art. 170 da Constituição do Estado, "
+                             "art. 30 da Constituição",
+             [("Lei Orgânica do Município", "municipais/MG/belo-horizonte/lei-organica/1990/lei-organica?art=108"),
+              ("Constituição do Estado", "estaduais/MG/constituicao/1989/constituicao-mg?art=170"), ("Constituição", None)]),
+            # um item de lista que é só o nome
+            (self.ACAO, "Constituição Federal de 1988", [("Constituição Federal de 1988", "constituicao")]))
+
+
+@com_o_site
+class Julgados(unittest.TestCase):
+    """Os registros dos tribunais, que a página mostra em forma de texto."""
+
+    def legivel(self, corpo):
+        return no_site(["julgados"], "process.stdout.write(JSON.stringify(julgadoLegivel(entrada)));", corpo)
+
+    def test_registro_do_cnj(self):
+        def bloco(titulo, **registro):
+            return "## " + titulo + "\n\n```json\n" + json.dumps(registro, ensure_ascii=False, indent=2) + "\n```\n\n"
+
+        original = bloco("Registro original do CNJ", decisao="EMBARGOS_DE_DECLARACAO", textoEmenta="Embargos *rejeitados*.") + bloco(
+            "Outra versão oficial capturada pelo CNJ", decisao="MERITO", linkDecisao="https://redir.stf.jus.br/x?a=1&b=2",
+            textoEmenta="EMENTA: DIREITO. I. CASO EM EXAME 1. Lei, art. 2. da CF. 2. Pedido. II. Dispositivo 3. Procedente.",
+            textoDecisao="Decisão: Após o voto, pediu vista o Ministro. Plenário, 1.2.2020. Decisão: O Tribunal julgou procedente.",
+            textoAtoImpugnado="LEG-FED CF ANO-1988 ART-00005 INC-00012 PAR-ÚNICO ART-0103A \"CAPUT\" LET-B CF-1988 CONSTITUIÇÃO FEDERAL "
+                              "LEG-EST LEI-002210 ANO-2001 LEI ORDINÁRIA, MS LEG-FED SUV-000010 SÚMULA VINCULANTE LEG-FED LEI-002210 ANO-2001")
+        texto = self.legivel("## Tese\n\nnão informado\n\n" + original)
+        self.assertEqual(texto.split("\n\n## Registro original do CNJ")[0], "\n\n".join([
+            "## Julgamento de mérito", "### Ementa", "DIREITO.", "I. CASO EM EXAME", "1\\. Lei, art. 2. da CF.", "2\\. Pedido.",
+            "II. Dispositivo", "3\\. Procedente.", "### Decisão", "Após o voto, pediu vista o Ministro. Plenário, 1.2.2020.",
+            "Decisão: O Tribunal julgou procedente.", "[Inteiro teor no STF](https://redir.stf.jus.br/x?a=1&b=2)", "### Legislação citada",
+            "- Constituição Federal de 1988, arts. 5º, XII, parágrafo único; 103-A, caput, \"b\"\n"
+            "- Lei nº 2.210/2001 do Estado de Mato Grosso do Sul\n- Súmula Vinculante nº 10\n- Lei federal nº 2.210/2001",
+            "## Embargos de declaração", "### Ementa", "Embargos \\*rejeitados\\*."]))
+        self.assertTrue(texto.endswith(original.strip() + "\n"), "o registro da fonte continua inteiro, no fim")
+
+    def test_registro_em_campos(self):
+        texto = self.legivel("## Registro 263\n\n### sequencialPrecedente\n\n263\n\n### situacao\n\nTrânsito em Julgado\n\n"
+                             "### questaoSubmetidaAJulgamento\n\nQuestão.\n\n### teseFirmada\n\nTese.\n\n### orgaoJulgador\n\nS1\n\n"
+                             "### dataJulgamento\n\n2010-11-24\n\n### numeroRepercussaoGeralSTF\n\n13\n\n### campoNovo\n\nx_y\n")
+        self.assertEqual(texto, "## Questão submetida a julgamento\n\nQuestão.\n\n## Tese firmada\n\nTese.\n\n## Dados do registro\n\n"
+                                "- **Situação:** Trânsito em Julgado\n- **Órgão julgador:** Primeira Seção\n- **Julgamento:** 24/11/2010\n"
+                                "- **Repercussão geral no STF:** [Tema 13](../../stf/repercussao-geral/tema-13.md)\n- **campoNovo:** x_y\n")
+
+    def test_texto_corrido_nao_muda(self):
+        sumula = "SÚMULA 1\nÉ vedada a expulsão.\n\n## Precedentes\n\n- HC 38969\n"
+        self.assertEqual(self.legivel(sumula), sumula)
+
+    def test_ordem_das_decisoes_e_a_do_catalogo(self):
+        ordem = no_site(["julgados"], "process.stdout.write(JSON.stringify(Object.keys(DECISOES)));", None)
+        self.assertEqual(tuple(ordem), catalogo_site.DECISOES)
+
+
+@com_o_site
 class ParidadeComOSite(unittest.TestCase):
     def test_a_consulta_vira_os_mesmos_termos_que_o_indice(self):
         """O site normaliza a consulta com o trecho "termos" do app.js; tem de dar os termos do índice."""
