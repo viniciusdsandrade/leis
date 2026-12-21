@@ -1750,6 +1750,11 @@
         // a lateral pode ter mudado a largura da coluna depois da primeira estimativa
         if (extenso && Math.abs(textoEl.clientWidth - extenso.largura) > 8) extenso.largura = estimarAlturas(textoEl, extenso);
       }
+      if (estrutura) {
+        setTimeout(function () {
+          if (ctx.minha === rota) ligarCitacoes([ctx.ementa, textoEl], quemCita(ctx.caminho, String(c.data || ''), lido.corpo), ctx.minha);
+        }, 0);
+      }
       docAberto.pronto = true;
       docAberto.irPara = irPara;
       docAberto.repor = reporLeitura;
@@ -2248,6 +2253,494 @@
     if (!imagem && u.protocol === 'mailto:') return u.href;
     if (imagem && /^data:image\/(png|jpe?g|gif|webp)[;,]/i.test(u.href)) return u.href;
     return null;
+  }
+
+  // ---------------------------------------------------------------- citações
+  //
+  // A norma citada com número e data ("Lei nº 8.078, de 11 de setembro de 1990", "LC 101/2000") vira
+  // link, se está no acervo. Aqui fica o que não depende da página: achar as citações num texto, dizer
+  // em que pastas a norma pode estar e escolhê-la entre as que há lá. Link errado é pior que link
+  // nenhum: na dúvida, a citação fica como texto.
+
+  var TRACO = '[-\\u2010-\\u2015]';
+  // [como se escreve, pasta do tipo]: "lei complementar" vem antes de "lei"; a sigla só vale em maiúsculas
+  var TIPOS_CITADOS = [
+    ['leis?\\s+complementar(?:es)?|LC', 'leis-complementares'],
+    ['leis?\\s+delegadas?', 'leis-delegadas'],
+    ['leis?\\s+constituciona(?:l|is)', 'leis-constitucionais'],
+    ['decretos?\\s*' + TRACO + '?\\s*leis?|DL', 'decretos-lei'],
+    ['decretos?\\s+legislativos?', 'decretos-legislativos'],
+    ['decretos?', 'decretos'],
+    ['medidas?\\s+provis[óo]rias?|MP', 'medidas-provisorias'],
+    ['emendas?\\s+constituciona(?:l|is)|EC', 'emendas-constitucionais'],
+    ['leis?(?:\\s+ordin[áa]rias?)?', 'leis-ordinarias']
+  ];
+  // a lei que instituiu um código municipal segue a série das leis, mas está na pasta dos códigos
+  var LEIS_EM_CODIGOS = ['codigos', 'codigo-tributario', 'plano-diretor'];
+  // o decreto que aprovou um regulamento federal está também na pasta dos regulamentos, com o texto compilado
+  var REGULAMENTOS = 'federal/regulamentos';
+  // onde mais procurar a norma com o mesmo número e a mesma data: o "Decreto nº 662, de 1899" é do Legislativo
+  var TIPOS_VIZINHOS = {
+    'leis-ordinarias': ['leis-complementares', 'leis-promulgadas', 'leis-constitucionais', 'decretos-legislativos', 'decretos-lei'],
+    'leis-complementares': ['leis-delegadas'],
+    decretos: ['decretos-legislativos', 'decretos-lei'],
+    'decretos-lei': ['decretos']
+  };
+  var ESTADOS_COM_MP = ['AC', 'MA', 'PB', 'PI', 'SC', 'TO'];
+  var ESFERA_CITADA = '(?:\\s+(federa(?:l|is)|estadua(?:l|is)|municipa(?:l|is)|distrita(?:l|is)))?(?:\\s+do(?:\\s+poder)?\\s+executivo)?';
+  var ABRE_NUMERO = '(?:n(?:[úu]mero|\\.?\\s?[º°oª®])?s?\\.?\\s*)?';
+  var NUMERO_CITADO = '(\\d{1,3}(?:\\.\\d{3})+|\\d{1,6})(?!\\d)(?:' + TRACO + '([a-z]|\\d{1,3})(?![\\wÀ-ÿ]))?';
+  var MESES_CITADOS = ['janeiro', 'fevereiro', 'mar[çc]o', 'abril', 'maio', 'junho', 'julho', 'ag[ôo]sto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  var CITACAO = new RegExp('(^|[^\\wÀ-ÿ])(?:' + TIPOS_CITADOS.map(function (t) { return '(' + t[0] + ')'; }).join('|') + ')' +
+    ESFERA_CITADA + '\\s*,?\\s*' + ABRE_NUMERO + NUMERO_CITADO, 'gi');
+  var PROJETO = /\b(?:(?:ante)?projetos?|propostas?|proposi[çc](?:[ãa]o|[õo]es)|aut[óo]grafos?|minutas?)\s+d[ea]\s+$/i;  // ainda não é norma
+  var SEGUINTE = new RegExp('\\s*(?:[,;]\\s*e|[,;]|e)\\s+(?:(?:[ao]s?|d[ao]s?|n[ao]s?|pel[ao]s?)\\s+)?' + ABRE_NUMERO + NUMERO_CITADO, 'iy');
+  var ANO_COM_BARRA = /\s?\/\s?(\d{4}|\d{2})(?![\d\/])/y;
+  var DATA_COM_MES = new RegExp('\\s*(?:,|\\(|' + TRACO + ')?\\s*(?:datad[oa]s?\\s+)?(?:de\\s+|em\\s+)?(\\d{1,2})\\s*(?:\\.?\\s?[º°ª]|o(?![\\wÀ-ÿ]))?\\s*(?:de\\s+)?(?:' +
+    MESES_CITADOS.map(function (m) { return '(' + m + ')'; }).join('|') + ')\\s*,?\\s*(?:de\\s+|do\\s+ano\\s+de\\s+)?(\\d\\.?\\d{3})(?!\\d)', 'iy');
+  var DATA_COM_NUMEROS = new RegExp('\\s*(?:,|\\(|' + TRACO + ')?\\s*(?:de|em)\\s+(\\d{1,2})\\s?[\\/.-]\\s?(\\d{1,2})\\s?[\\/.-]\\s?(\\d{4}|\\d{2})(?!\\d)', 'iy');
+  var SO_O_ANO = /\s*,?\s*de\s+(\d\.\d{3}|\d{4})(?!\d|[\/.-]\d)/iy;
+  var DE_TODAS = /\s*,?\s*(?:amb[oa]s|tod[oa]s)\s*(?=,?\s*(?:de|datad)\b)/iy;
+  // de quem é a norma, dito depois dela: "Lei nº 10.385/2016 do Estado do Pará", "ambas do Distrito Federal"
+  var NOMES_DOS_ESTADOS = Object.keys(UFS).map(function (uf) { return UFS[uf]; }).sort(function (a, b) { return b.length - a.length; });
+  var NOME_DE_ESTADO = '(' + NOMES_DOS_ESTADOS.map(function (n) {
+    return n.replace(/[áãâ]/g, '[áãâa]').replace(/ô/g, '[ôo]').replace(/í/g, '[íi]').replace(/ /g, '\\s+');
+  }).join('|') + ')';
+  var DONO = new RegExp('^(?:\\s*\\([^()]{0,80}\\))?[\\s,"”]*(?:(?:amb[oa]s|tod[oa]s)\\s*,?\\s*)?d[oa]s?\\s+(?:(?:governo\\s+do\\s+)?estados?\\s+d[eoa]s?\\s+' +
+    NOME_DE_ESTADO + '|(distrito\\s+federal)|(estado|munic[íi]pio|prefeitura|c[âa]mara\\s+municipal))(?![\\wÀ-ÿ])', 'i');
+  var ESFERA_DEPOIS = /^\s*\((federal|estadual|municipal|distrital)(?![\wÀ-ÿ])/i;  // "Lei nº 13.707/2004 (municipal, SP)"
+  // o que pode vir entre o artigo e a norma: "art. 5º, § 1º, inciso II, alínea "a", da Lei nº…"
+  var DENTRO_DO_ARTIGO = /^(?:e|ou|a|o|as|os|caput|incisos?|incs?\.?|al[íi]neas?|par[áa]grafos?|§{1,2}|(?:§)?\d+(?:\.\d+)?[º°o]?(?:-[a-z])?|[úu]nico|[ivxlcdm]+(?:-[a-z])?|[a-z]\)?|itens|item|d[ao]s?|c\/c|combinado|com)$/i;
+
+  function lerNo(re, texto, pos) { re.lastIndex = pos; return re.exec(texto); }
+
+  function doisDigitos(n) { return (n < 10 ? '0' : '') + Number(n); }
+
+  // "93" -> ["1993"]; "16" -> ["1916", "2016"]
+  function anosPossiveis(ano) {
+    ano = ano.replace('.', '');
+    if (ano.length === 4) return [ano];
+    return ['19' + ano, '20' + ano].filter(function (a) { return Number(a) <= new Date().getFullYear(); });
+  }
+
+  // a data escrita logo depois do número: {quando: ["1990-09-11"] ou, se só há o ano, ["1990"], fim}
+  function dataDaCitacao(texto, pos) {
+    var barra = lerNo(ANO_COM_BARRA, texto, pos), fim = barra ? ANO_COM_BARRA.lastIndex : pos, m, mes, dia, ano, ate;
+    if ((m = lerNo(DATA_COM_MES, texto, fim))) {
+      dia = m[1]; mes = 1 + m.slice(2, 14).findIndex(Boolean); ano = m[14]; ate = DATA_COM_MES.lastIndex;
+    } else if ((m = lerNo(DATA_COM_NUMEROS, texto, fim))) {
+      dia = m[1]; mes = Number(m[2]); ano = m[3]; ate = DATA_COM_NUMEROS.lastIndex;
+    }
+    if (m && mes >= 1 && mes <= 12 && dia >= 1 && dia <= 31) {
+      return { quando: anosPossiveis(ano).map(function (a) { return a + '-' + doisDigitos(mes) + '-' + doisDigitos(dia); }), fim: ate };
+    }
+    if (barra) return { quando: anosPossiveis(barra[1]), fim: fim };
+    if ((m = lerNo(SO_O_ANO, texto, pos))) return { quando: anosPossiveis(m[1]), fim: SO_O_ANO.lastIndex };
+    return null;
+  }
+
+  // "8.078" -> "8078"; "2.158-35" -> "2158-35"; "0045" -> "45"
+  function numeroLimpo(numero, sufixo) {
+    return String(numero).replace(/[.\s]/g, '').replace(/[\u2010-\u2015]/g, '-').replace(/^0+(?=\d)/, '').toUpperCase() + (sufixo ? '-' + sufixo.toUpperCase() : '');
+  }
+
+  // o artigo citado antes da norma: "nos termos do art. 5º, § 1º, da " -> "5"
+  function artigoCitado(antes) {
+    var re = /\bart(?:igo|igos|s)?\.?\s*(\d{1,3}(?:\.\d{3})+|\d+)\s*(?:[º°ª]|o(?![\wÀ-ÿ]))?(?:[-\u2010-\u2015]([a-z])(?![\wÀ-ÿ]))?/gi, m, ultimo = null, resto;
+    if (!/\sd[ao]s?\s+$/i.test(antes)) return null;
+    while ((m = re.exec(antes))) { ultimo = m; resto = antes.slice(re.lastIndex); }
+    if (!ultimo || !resto.split(/[\s,“”"'‘’]+/).filter(Boolean).every(function (p) { return DENTRO_DO_ARTIGO.test(p); })) return null;
+    return numeroLimpo(ultimo[1]) + (ultimo[2] ? '-' + ultimo[2].toLowerCase() : '');
+  }
+
+  // o artigo citado depois da norma: "CF, art. 37, XI", "Lei 8.112/1990, art. 5º"; em "Lei 8.112/1990,
+  // art. 5º da Constituição", o artigo é de outra
+  var ARTIGO_DEPOIS = /\s*,\s*art(?:igos?|s)?\.?\s*(\d{1,3}(?:\.\d{3})+|\d+)\s*(?:[º°ª]|o(?![\wÀ-ÿ]))?(?:[-\u2010-\u2015]([a-z])(?![\wÀ-ÿ]))?/iy;
+
+  function artigoDepois(texto, pos) {
+    var m = lerNo(ARTIGO_DEPOIS, texto, pos), k = 0;
+    if (!m) return null;
+    var resto = texto.slice(ARTIGO_DEPOIS.lastIndex, ARTIGO_DEPOIS.lastIndex + 300).split(/[\s,“”"'‘’]+/).filter(Boolean);
+    while (k < resto.length && DENTRO_DO_ARTIGO.test(resto[k])) k++;
+    return k && /^d[ao]s?$/i.test(resto[k - 1]) ? null : numeroLimpo(m[1]) + (m[2] ? '-' + m[2].toLowerCase() : '');
+  }
+
+  function ufDoNome(nome) {
+    var n = semAcento(nome.toLowerCase()).replace(/\s+/g, ' ');
+    return Object.keys(UFS).filter(function (uf) { return semAcento(UFS[uf].toLowerCase()) === n; })[0];
+  }
+
+  // As citações de um trecho: [{ini, fim, tipo, esfera, uf, numero, quando, artigo}]. Sem data, quando é
+  // null. Em "Leis nºs 4.380, de 21 de agosto de 1964, e 8.036, de 11 de maio de 1990", saem as duas.
+  function lerCitacoes(texto) {
+    var saida = [], m;
+    CITACAO.lastIndex = 0;
+    while ((m = CITACAO.exec(texto))) {
+      var k = 2;
+      while (m[k] === undefined) k++;
+      var n = 2 + TIPOS_CITADOS.length, ini = m.index + m[1].length, fim = CITACAO.lastIndex, antes = texto.slice(Math.max(0, ini - 160), ini);
+      if (PROJETO.test(antes) || (/^[a-z]{2}$/i.test(m[k]) && m[k] !== m[k].toUpperCase())) continue;
+      var item = { ini: ini, numero: numeroLimpo(m[n + 1], m[n + 2]), artigo: artigoCitado(antes) }, semData = [], lista = [];
+      for (;;) {
+        var todas = lerNo(DE_TODAS, texto, fim), data = dataDaCitacao(texto, todas ? DE_TODAS.lastIndex : fim);
+        item.fim = data ? data.fim : fim;
+        item.quando = data ? data.quando : null;
+        if (!data) semData.push(item);
+        else {
+          if (todas) semData.forEach(function (i) { i.quando = data.quando; });
+          semData = [];
+        }
+        lista.push(item);
+        fim = item.fim;
+        var prox = lerNo(SEGUINTE, texto, fim);
+        if (!prox) break;
+        var depois = SEGUINTE.lastIndex, digito = prox[0].search(/\d/);
+        // sem data, o número seguinte só é de outra norma se o "nº" se repete ou se a data de todas vem depois
+        if (!dataDaCitacao(texto, depois) && !lerNo(DE_TODAS, texto, depois) && !/n\S{0,2}\s*$/i.test(prox[0].slice(0, digito))) break;
+        item = { ini: depois - prox[0].length + digito, numero: numeroLimpo(prox[1], prox[2]), artigo: null };
+        fim = depois;
+      }
+      var dono = DONO.exec(texto.slice(fim, fim + 160)), esfera = m[n] || (ESFERA_DEPOIS.exec(texto.slice(fim, fim + 20)) || [])[1];
+      if (!item.artigo) item.artigo = artigoDepois(texto, fim);
+      lista.forEach(function (i) {
+        i.tipo = TIPOS_CITADOS[k - 2][1];
+        i.esfera = esfera ? esfera.slice(0, 3).toLowerCase() : dono ? (dono[2] ? 'dis' : dono[1] || /^e/i.test(dono[3]) ? 'est' : 'mun') : '';
+        i.uf = dono && dono[1] ? ufDoNome(dono[1]) : null;
+        saida.push(i);
+      });
+      CITACAO.lastIndex = fim;
+    }
+    return saida;
+  }
+
+  // Numa norma, a mesma lei costuma vir com a data só na primeira vez: as outras citações ficam com ela
+  function completarDatas(citacoes) {
+    var porNorma = new Map();
+    citacoes.forEach(function (c) {
+      if (!c.quando) return;
+      var chave = c.tipo + ' ' + c.numero, ja = porNorma.get(chave);
+      if (!ja) { porNorma.set(chave, { de: c, varias: false }); return; }
+      var a = ja.de.quando.join(), b = c.quando.join();
+      if (a.indexOf(b) === 0) return;
+      if (b.indexOf(a) === 0) ja.de = c;
+      else ja.varias = true;  // duas normas com o mesmo número: não dá para saber de qual se fala
+    });
+    citacoes.forEach(function (c) {
+      var ja = c.quando ? null : porNorma.get(c.tipo + ' ' + c.numero);
+      if (!ja || ja.varias || (c.esfera && ja.de.esfera && c.esfera !== ja.de.esfera)) return;
+      c.quando = ja.de.quando;
+      if (!c.esfera) { c.esfera = ja.de.esfera; c.uf = ja.de.uf; }
+    });
+    return citacoes;
+  }
+
+  // O que se sabe de quem cita, e que decide de que norma se fala
+  function quemCita(caminho, data, texto) {
+    var p = caminho.split('/'), julgado = p[0] === 'jurisprudencia';
+    return {
+      caminho: caminho, partes: p, julgado: julgado,
+      // sem data vêm a Constituição e os julgados de ações que ela criou: valem hoje
+      data: data || (julgado || caminho === 'constituicao.md' ? '9999-12-31' : ''),
+      estados: julgado ? estadosMencionados(texto) : p[0] === 'estaduais' || p[0] === 'municipais' ? [p[1]] : [],
+      // para as convenções da OIT, "a Constituição" é a da própria organização
+      outraConstituicao: p[0] === 'tratados' || /constitui[çc][ãa]o\s+da\s+organiza[çc][ãa]o/i.test(texto)
+    };
+  }
+
+  // a "Lei nº 9.164/95" de uma ação sobre lei paulista pode ser a paulista ou a federal
+  function estadosMencionados(texto) {
+    var ufs = [], re = /\bestado\s+d[eoa]s?\s+([a-zà-ÿ]+(?:\s+[a-zà-ÿ]+){0,4})/gi, m;
+    while ((m = re.exec(texto))) {
+      var resto = semAcento(m[1].toLowerCase()).replace(/\s+/g, ' ') + ' ';
+      // o nome mais longo primeiro: "Mato Grosso do Sul" não é "Mato Grosso"
+      var nome = NOMES_DOS_ESTADOS.filter(function (n) { return resto.indexOf(semAcento(n.toLowerCase()) + ' ') === 0; })[0], uf = nome && ufDoNome(nome);
+      if (uf && ufs.indexOf(uf) < 0) ufs.push(uf);
+    }
+    return ufs;
+  }
+
+  // De quem pode ser a norma citada, da mais provável à menos: sem dizer "federal" ou "estadual", quem
+  // legisla para o município ou para o estado cita as próprias normas e também as da União
+  function basesDaCitacao(c, quem) {
+    var p = quem.partes, daUniao = ['federal'];
+    var municipio = p[0] === 'municipais' ? [p.slice(0, 3).join('/')] : [];
+    var estado = quem.estados.map(function (uf) { return 'estaduais/' + uf; });
+    if (c.uf) return ['estaduais/' + c.uf];
+    if (c.esfera === 'fed') return daUniao;
+    if (c.esfera === 'dis') return ['estaduais/DF'];
+    if (c.esfera === 'est') return estado;
+    if (c.esfera === 'mun') return municipio;
+    if (c.tipo === 'emendas-constitucionais' || c.tipo === 'leis-constitucionais') municipio = [];
+    if (c.tipo === 'decretos-lei' && c.quando.every(function (q) { return q > '1971'; })) return daUniao;
+    if (c.tipo === 'medidas-provisorias' && ESTADOS_COM_MP.indexOf(p[1]) < 0) return daUniao;
+    return municipio.concat(estado, daUniao);
+  }
+
+  // [{base, ano, pasta, serie}]: onde a norma citada pode estar, na ordem das bases. serie diz se a pasta
+  // é a do tipo citado; com vizinhos, vão as dos tipos parecidos.
+  function pastasDaCitacao(c, quem, vizinhos) {
+    var pastas = [];
+    basesDaCitacao(c, quem).forEach(function (base) {
+      var tipos = vizinhos ? TIPOS_VIZINHOS[c.tipo] || []
+        : [c.tipo].concat(base.indexOf('municipais/') === 0 && /^leis-(?:ord|com)/.test(c.tipo) ? LEIS_EM_CODIGOS : []);
+      c.quando.forEach(function (q) {
+        var ano = q.slice(0, 4);
+        tipos.forEach(function (tipo) { pastas.push({ base: base, ano: ano, pasta: base + '/' + tipo + '/' + ano, serie: tipo === c.tipo }); });
+        if (base === 'federal' && c.tipo === 'decretos' && !vizinhos) pastas.push({ base: base, ano: ano, pasta: REGULAMENTOS + '/' + ano, serie: false });
+      });
+    });
+    return pastas;
+  }
+
+  // Um erro só, no dia ou no mês, é comum em quem cita ("Lei nº 605, de 9-1-49", que é de 5 de janeiro).
+  // A data do cadastro também falha: 1º de janeiro no lugar da que falta, ou o ano de outra publicação.
+  function dataParecida(quando, data, ano) {
+    return quando.length === 4 || !data || data.slice(0, 4) !== ano || data.slice(5) === '01-01' ||
+      data.slice(5, 7) === quando.slice(5, 7) || data.slice(8) === quando.slice(8);
+  }
+
+  // A norma citada entre as das pastas possíveis (p.docs, vazio quando a pasta não existe): {pasta, doc} ou
+  // null. Com número e data iguais, é ela. Só com o ano, ou com um erro na data, a citação pode ser de uma
+  // norma da própria jurisdição que o acervo não tem: "Lei nº 8.666/93", numa lei municipal, só é a
+  // federal se o número não cabe na série que o município e o estado tinham naquele ano.
+  function escolherCitada(c, quem, pastas, vizinhos) {
+    var achada = null, bases = [];
+    if (c.numero === '0') return null;  // é como São Paulo cadastra as normas sem número
+    pastas.forEach(function (p) {
+      if (bases.indexOf(p.base) < 0) bases.push(p.base);
+      var quando = c.quando.filter(function (q) { return q.slice(0, 4) === p.ano; })[0];
+      p.iguais = comEsteNumero(c, quando, p.docs).map(function (d) {
+        return { pasta: p.pasta, doc: d, exata: d[3] === quando, parecida: dataParecida(quando, d[3], p.ano) };
+      });
+    });
+    function daBase(base, qual) {
+      return pastas.reduce(function (l, p) { return p.base === base ? l.concat(p.iguais.filter(function (a) { return a[qual]; })) : l; }, []);
+    }
+    for (var k = 0; k < bases.length; k++) {
+      var exatas = daBase(bases[k], 'exata');
+      if (exatas.length) return mesmaNorma(exatas);
+    }
+    if (vizinhos) return null;
+    for (k = 0; k < bases.length; k++) {
+      var parecidas = daBase(bases[k], 'parecida');
+      if (parecidas.length) {
+        achada = achada ? null : mesmaNorma(parecidas);
+        if (!achada) return null;  // cabe em duas jurisdições, ou são duas normas com o mesmo número
+      } else if (!achada && podeFaltar(c, quem, pastas.filter(function (p) { return p.base === bases[k]; }))) return null;
+    }
+    return achada;
+  }
+
+  // "MP nº 2.158/2001" é a última edição, a 2.158-35, que a Emenda Constitucional nº 32 deixou em vigor
+  function comEsteNumero(c, quando, docs) {
+    var iguais = docs.filter(function (d) { return numeroLimpo(d[4]) === c.numero; });
+    if (iguais.length || c.tipo !== 'medidas-provisorias' || quando !== '2001') return iguais;
+    return docs.filter(function (d) { return numeroLimpo(d[4]).indexOf(c.numero + '-') === 0; })
+      .sort(function (a, b) { return a[3] < b[3] ? 1 : -1; }).slice(0, 1);
+  }
+
+  // A norma pode ser desta jurisdição e faltar no acervo: o número cabe na série daquele ano, ou não se
+  // conhece a série. Julgado e lei municipal citam emenda à Constituição Federal, e raramente a do estado:
+  // aí a série desconhecida não basta para duvidar.
+  function podeFaltar(c, quem, pastas) {
+    var series = pastas.filter(function (p) { return p.serie && p.docs.length; });
+    if (!series.length) return !quem.julgado && c.tipo !== 'emendas-constitucionais';
+    return !series.every(function (p) { return foraDaSerie(c.numero, p.docs); });
+  }
+
+  // duas fichas com a mesma ementa são a mesma norma, repetida na fonte; do decreto que tem o texto
+  // compilado entre os regulamentos, vale esse
+  function mesmaNorma(achadas) {
+    var compilada = achadas.filter(function (a) { return a.pasta.indexOf(REGULAMENTOS) === 0; })[0];
+    if (compilada) return compilada;
+    var ementa = normalizar(achadas[0].doc[2]);
+    return achadas.every(function (a) { return normalizar(a.doc[2]) === ementa; }) ? achadas[0] : null;
+  }
+
+  function foraDaSerie(numero, docs) {
+    var numeros = docs.map(function (d) { return parseInt(numeroLimpo(d[4]), 10); }).filter(function (n) { return n > 0; }).sort(function (a, b) { return a - b; });
+    if (!numeros.length) return false;
+    var menor = numeros[0], maior = numeros[numeros.length - 1], folga = Math.max(10, (maior - menor) / 5), n = parseInt(numero, 10);
+    return n < menor - folga || n > maior + folga;
+  }
+
+  // ---- a Constituição e a lei orgânica, que se citam pelo nome: só com o artigo, que é aonde o link leva
+
+  // [ano, em vigor desde, até, arquivo]; entre uma e outra, o governo provisório legislou sem constituição
+  var CONSTITUICOES = [
+    ['1824', '1824-03-25', '1889-11-14', 'federal/constituicoes-historicas/1824/constituicao-1824.md'],
+    ['1891', '1891-02-24', '1930-11-10', 'federal/constituicoes-historicas/1891/constituicao-1891.md'],
+    ['1934', '1934-07-16', '1937-11-09', 'federal/constituicoes-historicas/1934/constituicao-1934.md'],
+    ['1937', '1937-11-10', '1946-09-17', 'federal/constituicoes-historicas/1937/constituicao-1937.md'],
+    ['1946', '1946-09-18', '1967-03-14', 'federal/constituicoes-historicas/1946/constituicao-1946.md'],
+    ['1967', '1967-03-15', '1969-10-29', 'federal/constituicoes-historicas/1967/constituicao-1967.md'],
+    ['1969', '1969-10-30', '1988-10-04', 'federal/constituicoes-historicas/1969/constituicao-1967-emenda-1-1969.md'],
+    ['1988', '1988-10-05', '9999-12-31', 'constituicao.md']
+  ];
+  var CONSTITUICAO = new RegExp('(^|[^\\wÀ-ÿ])(?:(constitui[çc][ãa]o(?:\\s+pol[íi]tica)?|carta\\s+magna|CRFB|CF)' +
+    '(?:(\\s+federal|\\s+d[ao]\\s+(?:brasil|imp[ée]rio|rep[úu]blica)(?:\\s+(?:federativa|dos\\s+estados\\s+unidos)\\s+do\\s+bra[sz]il)?)|' +
+    '(\\s+estadual|\\s+do\\s+estado)?(?:\\s+d[eoa]\\s+' + NOME_DE_ESTADO + ')?)' +
+    '|(lei\\s+org[âa]nica)(\\s+municipal|\\s+d(?:o|este)\\s+munic[íi]pio|\\s+do\\s+(?:distrito\\s+federal|DF))?)(?![\\wÀ-ÿ])', 'gi');
+  var ANO_DA_CONSTITUICAO = /(?:\s*\/\s*((?:1[89])?\d\d)|,?\s+(?:de\s+(?:\d{1,2}\S?\s+de\s+[a-zç]+\s+de\s+)?)?(1[89]\d\d))(\s*\/\s*(?:19)?69)?(?!\d|[.\/]\d)/iy;
+  // depois do nome sem mais nada: em "a Constituição da OIT" e "a Lei Orgânica da Saúde", fala-se de outra coisa
+  var ACABOU_O_NOME = /^(?:\s*(?:$|[^\wÀ-ÿ\s])|\s+(?:e|ou|que|para|em|com|n[ao]s?|aos?|às?|a|combinad[oa]|passam?|fica|ser[áã]o?|não|quando|considerando)(?![\wÀ-ÿ]))/i;
+
+  // [{ini, fim, tipo, de, uf, ano, artigo}], com de "uniao", "estado", "distrito", "municipio" ou "" (não diz)
+  function lerConstituicoes(texto) {
+    var saida = [], m;
+    CONSTITUICAO.lastIndex = 0;
+    while ((m = CONSTITUICAO.exec(texto))) {
+      var ini = m.index + m[1].length, fim = CONSTITUICAO.lastIndex, sigla = /^c(?:rfb|f)$/i.test(m[2]), antes = texto.slice(Math.max(0, ini - 160), ini);
+      if (sigla && m[2] !== m[2].toUpperCase()) continue;
+      var quando = m[2] ? lerNo(ANO_DA_CONSTITUICAO, texto, fim) : null, ano = quando ? quando[1] || quando[2] : null;
+      if (quando) fim = ANO_DA_CONSTITUICAO.lastIndex;
+      else if (/^(?:\s*\/|,?\s+de)\s*\d/i.test(texto.slice(fim, fim + 8))) continue;  // uma data que não se entendeu
+      if (ano && ano.length === 2) ano = '19' + ano;
+      // a de 1967 foi toda reescrita, com outros números de artigo, pela Emenda Constitucional nº 1, de 1969
+      if (ano === '1967' && (quando[3] || /^.{0,60}?(?:\bemenda|\bEC)\b/i.test(texto.slice(fim, fim + 80)))) ano = '1969';
+      var de = m[6] ? (/\sd(?:istrito|f)/i.test(m[7] || '') ? 'distrito' : m[7] ? 'municipio' : '') : m[4] || m[5] ? 'estado' : m[3] || sigla || /^carta/i.test(m[2]) ? 'uniao' : '';
+      if (!de && !ano && !ACABOU_O_NOME.test(texto.slice(fim, fim + 20))) continue;
+      var artigo = artigoCitado(sigla ? antes.replace(/,\s*$/, ' da ') : antes) || artigoDepois(texto, fim);
+      // sem artigo, só quando o trecho é o nome e nada mais: um item de lista
+      if (artigo || texto.trim() === texto.slice(ini, fim)) saida.push({ ini: ini, fim: fim, artigo: artigo, tipo: m[2] ? 'constituicao' : 'lei-organica', de: de, uf: m[5] ? ufDoNome(m[5]) : null, ano: ano });
+    }
+    return saida;
+  }
+
+  // De que constituição se fala: {pasta, stem}, sem stem quando ela está sozinha na pasta. Sem dizer o
+  // ano, é a que valia na data de quem cita. anosDe dá as subpastas de ano de uma pasta.
+  function constituicaoCitada(c, quem, anosDe) {
+    var p = quem.partes, local = p[0] === 'estaduais' || p[0] === 'municipais', uf = c.uf || (quem.estados.length === 1 ? quem.estados[0] : null), anos;
+    function unica(pasta) {
+      anos = anosDe(pasta);
+      return anos.length === 1 ? { pasta: pasta + '/' + anos[0] } : null;
+    }
+    if (c.tipo === 'lei-organica') {
+      if (c.de === 'distrito' || (p[0] === 'estaduais' && p[1] === 'DF')) return unica('estaduais/DF/lei-organica');
+      return p[0] === 'municipais' ? unica(p.slice(0, 3).join('/') + '/lei-organica') : null;
+    }
+    var daUniao = CONSTITUICOES.filter(function (x) { return c.ano ? x[0] === c.ano : quem.data >= x[1] && quem.data <= x[2]; })[0];
+    if (c.de !== 'estado') {
+      // sem "federal", o estado e o município podem falar da estadual, que também houve em 1891 e em 1967
+      if (!c.de && (c.ano ? local && /^(?:1891|1967)$/.test(c.ano) : local || quem.outraConstituicao)) return null;
+      return daUniao ? { pasta: daUniao[3].split('/').slice(0, -1).join('/'), stem: daUniao[3].split('/').pop().slice(0, -3) } : null;
+    }
+    if (!uf) return null;
+    if (c.ano ? c.ano === '1989' : quem.data >= '1988-10-05') return unica('estaduais/' + uf + '/constituicao');
+    // cada constituição federal fez os estados refazerem a sua
+    var antigas = 'estaduais/' + uf + '/constituicoes-historicas';
+    anos = anosDe(antigas).filter(function (a) { return c.ano ? a === c.ano : daUniao && a >= daUniao[0] && a <= quem.data.slice(0, 4); });
+    return anos.length ? { pasta: antigas + '/' + anos[anos.length - 1] } : null;
+  }
+
+  // ---- na página
+
+  // Liga as citações à medida que a leitura chega perto delas: cada uma pede o catálogo da pasta em que a
+  // norma citada está, e só a Constituição cita normas de 86 pastas.
+  function ligarCitacoes(raizes, quem, minha) {
+    if (!window.IntersectionObserver) return;
+    var trechos = new Map(), comNumero = [];
+    raizes.forEach(function (raiz) {
+      trechosDeTexto(raiz).forEach(function (t) {
+        t.citacoes = lerCitacoes(t.texto);
+        t.citacoes.forEach(function (c) { comNumero.push(c); });
+        t.citacoes = t.citacoes.concat(lerConstituicoes(t.texto)).sort(function (a, b) { return a.ini - b.ini; });
+        if (t.citacoes.length) trechos.set(t.bloco, t);
+      });
+    });
+    completarDatas(comNumero);
+    var olheiro = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        olheiro.unobserve(e.target);
+        ligarTrecho(trechos.get(e.target), quem, minha);
+      });
+    }, { rootMargin: '50% 0px' });
+    trechos.forEach(function (t) { olheiro.observe(t.bloco); });
+    limpezas.push(function () { olheiro.disconnect(); });
+  }
+
+  // o texto corrido de cada bloco, com os nós de que ele vem: [{bloco, nos: [{no, ini, tam}], texto}]
+  function trechosDeTexto(raiz) {
+    var porBloco = new Map(), andador = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, null), no;
+    while ((no = andador.nextNode())) {
+      var quebra = no.localName === 'br';
+      if (no.nodeType !== 3 && !quebra) continue;
+      var bloco = no.parentNode, fora = false;
+      while (bloco !== raiz && !BLOCO.test(bloco.localName)) {
+        if (bloco.localName === 'a' || bloco.localName === 'code') fora = true;  // já é link, ou não é texto da norma
+        bloco = bloco.parentNode;
+      }
+      if (fora || bloco.localName === 'pre') continue;
+      var t = porBloco.get(bloco);
+      if (!t) porBloco.set(bloco, t = { bloco: bloco, nos: [], texto: '' });
+      if (!quebra) t.nos.push({ no: no, ini: t.texto.length, tam: no.nodeValue.length });
+      t.texto += quebra ? '\n' : no.nodeValue;
+    }
+    return Array.from(porBloco.values());
+  }
+
+  function ligarTrecho(t, quem, minha) {
+    Promise.all(t.citacoes.map(function (c) {
+      // sem o catálogo de uma das pastas não dá para saber qual é: fica como texto
+      return acharCitada(c, quem).catch(function () { return null; });
+    })).then(function (achadas) {
+      if (minha !== rota) return;
+      // da última para a primeira: partir um nó de texto não muda a posição do que vem antes
+      for (var k = achadas.length - 1; k >= 0; k--) if (achadas[k]) porLink(t, t.citacoes[k], achadas[k], quem.caminho);
+    });
+  }
+
+  function docsDaPasta(pasta) {
+    var no = porCaminho.get(pasta);
+    return no && no.q ? obterJSON(arquivoPasta(pasta)).then(function (d) { return d.docs; }) : Promise.resolve([]);
+  }
+
+  function anosDaPasta(pasta) {
+    var no = porCaminho.get(pasta);
+    return no ? (no.s || []).filter(ehAno).map(function (f) { return f.n; }) : [];
+  }
+
+  // Promise de {caminho, titulo, resumo, marcas} da norma citada, ou de null
+  function acharCitada(c, quem) {
+    function achada(pasta, doc) {
+      return { caminho: caminhoDe(pasta, doc[0] + '.md'), titulo: semMarcas(doc[1]), resumo: doc[6] & INICIO_DO_TEXTO ? '' : semMarcas(doc[2]), marcas: doc[6] };
+    }
+    if (c.tipo === 'constituicao' || c.tipo === 'lei-organica') {
+      var onde = constituicaoCitada(c, quem, anosDaPasta);
+      return onde ? docsDaPasta(onde.pasta).then(function (docs) {
+        if (onde.stem) docs = docs.filter(function (d) { return d[0] === onde.stem; });
+        return docs.length === 1 && (c.ano || docs[0][3] <= quem.data) ? achada(onde.pasta, docs[0]) : null;
+      }) : Promise.resolve(null);
+    }
+    if (!c.quando) return Promise.resolve(null);
+    function procurar(vizinhos) {
+      var pastas = pastasDaCitacao(c, quem, vizinhos);
+      return Promise.all(pastas.map(function (p) { return docsDaPasta(p.pasta); })).then(function (docs) {
+        pastas.forEach(function (p, k) { p.docs = docs[k]; });
+        var r = escolherCitada(c, quem, pastas, vizinhos);
+        if (r) return achada(r.pasta, r.doc);
+        return vizinhos || c.quando[0].length === 4 || pastas.some(function (p) { return p.iguais && p.iguais.length; }) ? null : procurar(true);
+      });
+    }
+    return procurar(false);
+  }
+
+  function porLink(t, c, achada, caminho) {
+    if (achada.caminho === caminho && !c.artigo) return;  // a norma cita a si mesma
+    function ponto(pos, final) {
+      var n = t.nos.filter(function (x) { return pos < x.ini + x.tam || (final && pos === x.ini + x.tam); })[0];
+      return { no: n.no, pos: pos - n.ini };
+    }
+    var ini = ponto(c.ini), fim = ponto(c.fim, true), faixa = document.createRange();
+    faixa.setStart(ini.no, ini.pos);
+    faixa.setEnd(fim.no, fim.pos);
+    if (faixa.cloneContents().querySelector('a')) return;  // link dentro de link não existe em HTML
+    var link = el('a', { class: 'citada', href: '#/d/' + codificar(achada.caminho) + (c.artigo ? '?art=' + c.artigo : ''),
+      title: (c.artigo ? 'Art. ' + c.artigo.toUpperCase() + ' · ' : '') + achada.titulo + (achada.resumo ? '. ' + achada.resumo : '') +
+        (achada.marcas & SEM_VIGOR ? ' (sem vigor, segundo a fonte)' : '') });
+    link.appendChild(faixa.extractContents());
+    faixa.insertNode(link);
   }
 
   // ---------------------------------------------------------------- busca

@@ -342,6 +342,136 @@ class LeituraDeBlobs(unittest.TestCase):
 
 
 @unittest.skipUnless(shutil.which("node") and os.path.exists(APP_JS), "sem node ou sem site/app.js")
+def no_site(secoes, programa, entrada):
+    """Roda `programa` no node com as seções pedidas do app.js, que é um arquivo só; `entrada` chega em JSON."""
+    with open(APP_JS, encoding="utf-8") as f:
+        fonte = f.read()
+    marca = "// ---------------------------------------------------------------- "
+    partes = [fonte[fonte.index("var UFS = {"):].split("};", 1)[0] + "};", "var stop = new Set(), INICIO_DO_TEXTO = 2;",
+              "function numeroBR(n) { return Number(n).toLocaleString('pt-BR'); }", "function semMarcas(s) { return s; }",
+              "function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }"]
+    for secao in secoes:
+        inicio = fonte.index(marca + secao)
+        partes.append(fonte[inicio:fonte.index(marca, inicio + 1)])
+    partes += ["var entrada = JSON.parse(require('fs').readFileSync(0, 'utf8'));", programa]
+    r = subprocess.run(["node", "-e", "\n".join(partes)], input=json.dumps(entrada).encode(), stdout=subprocess.PIPE, check=True)
+    return json.loads(r.stdout)
+
+
+class Citacoes(unittest.TestCase):
+    """As citações que viram link na página de uma norma: os casos vieram de textos do acervo."""
+
+    # pasta -> normas (arquivo, título, resumo, data, número), como em p/<pasta>.json
+    CATALOGO = {
+        "federal/leis-ordinarias/1949": [["lei-605", "Lei nº 605", "", "1949-01-05", "605", 0, 0]],
+        "federal/leis-ordinarias/1964": [["lei-4380", "Lei nº 4.380", "", "1964-08-21", "4380", 0, 0]],
+        "federal/leis-ordinarias/1990": [["lei-8036", "Lei nº 8.036", "", "1990-05-11", "8036", 0, 0]],
+        "federal/leis-ordinarias/1993": [["lei-8666", "Lei nº 8.666", "", "1993-06-21", "8666", 0, 0]],
+        "federal/leis-ordinarias/1995": [["lei-9164", "Lei nº 9.164", "", "1995-12-15", "9164", 0, 0]],
+        "federal/leis-complementares/2000": [["lcp-101", "LC nº 101", "", "2000-05-04", "101", 0, 0]],
+        "federal/decretos/1999": [["dec-3048", "Decreto nº 3.048", "", "1999-05-06", "3048", 0, 0]],
+        "federal/regulamentos/1999": [["rps", "Regulamento da Previdência", "", "1999-05-06", "3048", 0, 0]],
+        "federal/medidas-provisorias/2001": [["mpv-2158-34", "MP nº 2.158-34", "", "2001-07-27", "2158-34", 0, 0],
+                                             ["mpv-2158-35", "MP nº 2.158-35", "", "2001-08-24", "2158-35", 0, 0]],
+        "estaduais/SP/leis-ordinarias/1995": [["lei-9001", "Lei nº 9.001", "", "1995-01-02", "9001", 0, 0],
+                                              ["lei-9500", "Lei nº 9.500", "", "1995-12-28", "9500", 0, 0]],
+        "estaduais/SP/leis-ordinarias/2004": [["lei-13707", "Lei nº 13.707", "", "2004-01-02", "13707", 0, 0]],
+        "estaduais/MS/leis-ordinarias/1997": [["lei-1798", "Lei nº 1.798", "", "1997-12-10", "1798", 0, 0]],
+        "estaduais/MG/leis-ordinarias/1993": [["lei-11001", "Lei nº 11.001", "", "1993-01-05", "11001", 0, 0],
+                                              ["lei-11300", "Lei nº 11.300", "", "1993-12-20", "11300", 0, 0]],
+        "estaduais/MG/constituicao/1989": [["constituicao-mg", "Constituição de Minas Gerais", "", "1989-09-21", "", 0, 0]],
+        "municipais/MG/belo-horizonte/leis-ordinarias/1993": [["lei-6200", "Lei nº 6.200", "", "1993-01-07", "6200", 0, 0],
+                                                              ["lei-6500", "Lei nº 6.500", "", "1993-12-29", "6500", 0, 0]],
+        "municipais/MG/belo-horizonte/lei-organica/1990": [["lei-organica", "Lei Orgânica", "", "1990-03-21", "", 0, 0]],
+        "federal/constituicoes-historicas/1969": [["constituicao-1967-emenda-1-1969", "Emenda nº 1", "", "1969-10-17", "1", 0, 0]],
+        "": [["constituicao", "Constituição de 1988", "", "", "", 0, 0]],
+    }
+    PROGRAMA = """
+        function docsDaPasta(pasta) { return Promise.resolve(entrada.catalogo[pasta] || []); }
+        function anosDaPasta(pasta) {
+          return Object.keys(entrada.catalogo).filter(function (p) { return p.indexOf(pasta + '/') === 0; })
+            .map(function (p) { return p.slice(pasta.length + 1); }).filter(function (a) { return /^[0-9]{4}$/.test(a); });
+        }
+        Promise.all(entrada.textos.map(function (t) {
+          var quem = quemCita(t[0], t[1], t[2]);
+          var citacoes = completarDatas(lerCitacoes(t[2])).concat(lerConstituicoes(t[2])).sort(function (a, b) { return a.ini - b.ini; });
+          return Promise.all(citacoes.map(function (c) {
+            return acharCitada(c, quem).then(function (n) {
+              return [t[2].slice(c.ini, c.fim), n && n.caminho.replace(/[.]md$/, '') + (c.artigo ? '?art=' + c.artigo : '')];
+            });
+          }));
+        })).then(function (r) { process.stdout.write(JSON.stringify(r)); });
+    """
+
+    FEDERAL = ("federal/leis-ordinarias/2020/lei-1.md", "2020-01-02")
+    MUNICIPAL = ("municipais/MG/belo-horizonte/leis-ordinarias/2001/lei-1.md", "2001-01-02")
+    ACAO = ("jurisprudencia/stf/controle-concentrado/adi-1.md", "")
+
+    def conferir(self, *casos):
+        """Cada caso: (de quem é o texto, o texto, [(trecho citado, norma aberta pelo link ou None)])."""
+        saida = no_site(["termos", "citações"], self.PROGRAMA,
+                        {"catalogo": self.CATALOGO, "textos": [list(quem) + [texto] for quem, texto, _ in casos]})
+        for (_quem, texto, esperado), links in zip(casos, saida):
+            self.assertEqual([tuple(x) for x in links], esperado, texto)
+
+    def test_numero_e_data(self):
+        self.conferir(
+            (self.FEDERAL, "nos termos do art. 5º, § 1º, inciso II, da Lei nº 8.036, de 11 de maio de 1990, e do Decreto",
+             [("Lei nº 8.036, de 11 de maio de 1990", "federal/leis-ordinarias/1990/lei-8036?art=5")]),
+            (self.FEDERAL, "as Leis nºs 4.380, de 21 de agosto de 1964, e 8.036, de 11 de maio de 1990.",
+             [("Leis nºs 4.380, de 21 de agosto de 1964", "federal/leis-ordinarias/1964/lei-4380"),
+              ("8.036, de 11 de maio de 1990", "federal/leis-ordinarias/1990/lei-8036")]),
+            (self.FEDERAL, "a LC 101/2000, art. 8º, e a Lei Complementar nº 101",
+             [("LC 101/2000", "federal/leis-complementares/2000/lcp-101?art=8"), ("Lei Complementar nº 101", "federal/leis-complementares/2000/lcp-101")]),
+            # um erro só, no dia ou no mês, é comum em quem cita; um ano errado, não
+            (self.FEDERAL, "Lei nº 605, de 9-1-49, e Lei nº 8.036, de 11 de maio de 1995",
+             [("Lei nº 605, de 9-1-49", "federal/leis-ordinarias/1949/lei-605"), ("Lei nº 8.036, de 11 de maio de 1995", None)]))
+
+    def test_o_que_nao_e_a_norma_fica_sem_link(self):
+        self.conferir(
+            (self.FEDERAL, "o Projeto de Lei nº 8.036, de 1990, e a mp 2.158/2001", []),
+            # os artigos são da lei que vem depois deles, e não do decreto que os antecede
+            (self.FEDERAL, "Decreto nº 3.048, de 6 de maio de 1999, arts. 35 e 37 da Lei nº 8.036/90",
+             [("Decreto nº 3.048, de 6 de maio de 1999", "federal/regulamentos/1999/rps"),
+              ("Lei nº 8.036/90", "federal/leis-ordinarias/1990/lei-8036?art=35")]))
+
+    def test_medida_provisoria_reeditada(self):
+        self.conferir((self.FEDERAL, "MP 2.158/2001 e Medida Provisória nº 2.158-34, de 27 de julho de 2001",
+                       [("MP 2.158/2001", "federal/medidas-provisorias/2001/mpv-2158-35"),
+                        ("Medida Provisória nº 2.158-34, de 27 de julho de 2001", "federal/medidas-provisorias/2001/mpv-2158-34")]))
+
+    def test_de_que_jurisdicao_e_a_norma(self):
+        self.conferir(
+            # o número não cabe na série do município nem na do estado: é a federal
+            (self.MUNICIPAL, "Lei nº 8.666/93", [("Lei nº 8.666/93", "federal/leis-ordinarias/1993/lei-8666")]),
+            (self.MUNICIPAL, "Lei nº 6.200/93", [("Lei nº 6.200/93", "municipais/MG/belo-horizonte/leis-ordinarias/1993/lei-6200")]),
+            (self.MUNICIPAL, "Lei nº 6.300/93", [("Lei nº 6.300/93", None)]),
+            # na ação sobre lei paulista, a "Lei nº 9.164/95" pode ser uma lei de São Paulo que o acervo não tem
+            (self.ACAO, "Lei nº 9.164/95, do Estado de São Paulo. Lei federal nº 9.164/95.",
+             [("Lei nº 9.164/95", None), ("Lei federal nº 9.164/95", "federal/leis-ordinarias/1995/lei-9164")]),
+            (self.ACAO, "Lei nº 1.798/1997 do Estado de Mato Grosso do Sul",
+             [("Lei nº 1.798/1997", "estaduais/MS/leis-ordinarias/1997/lei-1798")]),
+            (self.ACAO, "Lei nº 13.707/2004 (municipal, SP), e não a Lei nº 13.707/2004 do Estado de São Paulo",
+             [("Lei nº 13.707/2004", None), ("Lei nº 13.707/2004", "estaduais/SP/leis-ordinarias/2004/lei-13707")]))
+
+    def test_constituicao_e_lei_organica(self):
+        antiga = "federal/constituicoes-historicas/1969/constituicao-1967-emenda-1-1969?art="
+        self.conferir(
+            (self.FEDERAL, "art. 5º, XI, da Constituição Federal; CF, art. 37; a Constituição protege a família",
+             [("Constituição Federal", "constituicao?art=5"), ("CF", "constituicao?art=37")]),
+            (self.FEDERAL, "art. 19 da Constituição da Organização Internacional do Trabalho", []),
+            (self.FEDERAL, "art. 153 da Constituição de 1967, com a redação da Emenda Constitucional nº 1/1969",
+             [("Constituição de 1967", antiga + "153"), ("Emenda Constitucional nº 1/1969", None)]),
+            # sem o ano, é a que valia na data de quem cita
+            (("federal/decretos/1980/dec-1.md", "1980-03-04"), "art. 81, item III, da Constituição,", [("Constituição", antiga + "81")]),
+            (self.MUNICIPAL, "art. 108 da Lei Orgânica do Município, art. 7º da Lei Orgânica da Saúde, art. 170 da Constituição do Estado, "
+                             "art. 30 da Constituição",
+             [("Lei Orgânica do Município", "municipais/MG/belo-horizonte/lei-organica/1990/lei-organica?art=108"),
+              ("Constituição do Estado", "estaduais/MG/constituicao/1989/constituicao-mg?art=170"), ("Constituição", None)]),
+            # um item de lista que é só o nome
+            (self.ACAO, "Constituição Federal de 1988", [("Constituição Federal de 1988", "constituicao")]))
+
+
 class ParidadeComOSite(unittest.TestCase):
     def test_a_consulta_vira_os_mesmos_termos_que_o_indice(self):
         """O site normaliza a consulta com o trecho "termos" do app.js; tem de dar os termos do índice."""
