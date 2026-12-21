@@ -53,6 +53,7 @@ SOLTOS = ("constituicao.md",)
 PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
 
 VERSAO_CACHE = "catalogo-site 1"
+VERSAO_JULGADO = "2"        # de assunto_do_julgado(): mudando, só os julgados são lidos de novo, e não o acervo
 VERSAO_TERMOS = 2           # regras de termos() e formato do índice; o site confere antes de buscar
 LIMITE_CABECALHO = 16384    # bytes lidos do começo de cada norma
 LIMITE_RESUMO = 300         # caracteres do resumo nas listas do site
@@ -155,6 +156,15 @@ PREAMBULO = re.compile(
     r"|no uso d[ae]s? (?:suas )?atribui|fa[çc]o saber|decreta\s*:|promulgo|resolve\s*:|sanciono")
 REVOGADA = re.compile(r"^(?:revogad|cancelad|anulad|caducad|extint|sem efeito|tornad[ao] sem efeito)")
 
+# Jurisprudência. Na ação com mais de uma decisão, vale a ementa da primeira desta ordem (a de app.js).
+DECISOES = ("MERITO", "REFERENDO", "MEDIDA_CAUTELAR", "QUESTAO_DE_ORDEM", "AGRAVO_REGIMENTAL",
+            "EMBARGOS_DE_DECLARACAO", "OUTROS")
+REGISTRO_JSON = re.compile(r"^```json\n(.*?)\n```", re.S | re.M)
+SECAO_MD = re.compile(r"^#{2,3} (.+?)[ \t]*\n(.*?)(?=^#{1,3} |\Z)", re.S | re.M)
+ROTULO_DO_JULGADO = re.compile(  # "SÚMULA 430", "SÚMULA TCU 1:", "SUM-307", "OJ-SDC-1", "E M E N T A:"
+    r"^(?:S[ÚU]MULA(?:\s+TCU)?\s+(?:N\s*[º°o.]*\s*)?\d+|(?:SUM|OJ)-[\w-]+|E ?M ?E ?N ?T ?A\b|Enunciado\b)[\s:;.–-]*", re.I)
+SO_PUBLICACAO = re.compile(r"^\(?DJ[^)]*\)?\.?$")
+
 
 # --- leitura do cabeçalho -------------------------------------------------------------------------
 
@@ -236,6 +246,50 @@ def inicio_do_texto(corpo, titulo):
     return ""
 
 
+def assunto_do_julgado(corpo):
+    """De que trata o julgado: a ementa do acórdão, a questão e a tese do tema, o enunciado da súmula.
+
+    O texto dos tribunais é um registro de banco de dados (o JSON do CNJ, os campos do STJ e do TCU) ou
+    um caderno em PDF, e começa pelo nome de um campo, pela situação ou pelo cabeçalho da página.
+    """
+    decisoes = []
+    for bloco in REGISTRO_JSON.findall(corpo):
+        try:
+            reg = json.loads(bloco)
+        except ValueError:
+            continue
+        if isinstance(reg, dict) and reg.get("textoEmenta"):
+            decisao = reg.get("decisao")
+            decisoes.append((DECISOES.index(decisao) if decisao in DECISOES else len(DECISOES), reg["textoEmenta"]))
+    if decisoes:
+        return ROTULO_DO_JULGADO.sub("", " ".join(min(decisoes, key=lambda d: d[0])[1].split()))
+
+    secoes = {}
+    for nome, texto in SECAO_MD.findall(corpo):
+        texto = texto_simples(texto)
+        if texto and texto.lower().rstrip(".") != "não informado":
+            secoes.setdefault(nome, texto)
+    assunto = secoes.get("ENUNCIADO") or secoes.get("questaoSubmetidaAJulgamento") or secoes.get("Questão")
+    tese = secoes.get("teseFirmada") or secoes.get("Tese")
+    if assunto:
+        return ROTULO_DO_JULGADO.sub("", assunto) + (" Tese: " + tese if tese else "")
+
+    m = re.search(r"^Enunciado\n(.+?)(?=\n\s*\n|\Z)", corpo, re.S | re.M)  # caderno do STJ
+    if m:
+        return texto_simples(m.group(1))
+    partes = []
+    for paragrafo in re.split(r"\n\s*\n", re.split(r"^(?:Histórico:|Data de Aprovação|Referência|Precedentes)", corpo, flags=re.M)[0]):
+        t = texto_simples(paragrafo)
+        if paragrafo.strip()[:1] == "#" or not t or t.startswith("PODER JUDICIÁRIO"):
+            continue
+        t = ROTULO_DO_JULGADO.sub("", t)
+        if t and not SO_PUBLICACAO.match(t):
+            partes.append(t)
+        if sum(map(len, partes)) > 80:
+            break
+    return " ".join(partes)
+
+
 def sem_vigor(campos):
     if campos.get("revogada") is True or campos.get("vigente_fonte") is False:
         return True
@@ -261,7 +315,10 @@ def extrair(texto, nome):
     marcas = 0
     resumo = campo("ementa")[:LIMITE_INDICE]
     if not resumo:
-        resumo = inicio_do_texto(corpo, titulo)
+        if not campo("tribunal"):
+            resumo = inicio_do_texto(corpo, titulo)
+        elif not titulo.startswith("Regimento"):  # o do tribunal começa pelo expediente do caderno
+            resumo = assunto_do_julgado(corpo)[:LIMITE_INDICE]
         if resumo:
             marcas |= INICIO_DO_TEXTO
     if sem_vigor(campos):
@@ -379,8 +436,11 @@ def buscar_ausentes(repo, blobs, lote):
             time.sleep(30 * tentativa)
 
 
-def ler_blobs(repo, blobs, limite=LIMITE_CABECALHO):
-    """Gera (blob, começo do conteúdo em bytes) na ordem pedida, via `git cat-file --batch`."""
+def ler_blobs(repo, blobs, limite=LIMITE_CABECALHO, inteiros=frozenset()):
+    """Gera (blob, começo do conteúdo em bytes) na ordem pedida, via `git cat-file --batch`.
+
+    Dos blobs em `inteiros` vem o conteúdo todo.
+    """
     proc = subprocess.Popen(["git", "-C", repo, "cat-file", "--batch"], stdin=subprocess.PIPE,
                             stdout=subprocess.PIPE, bufsize=1 << 20)
 
@@ -401,7 +461,7 @@ def ler_blobs(repo, blobs, limite=LIMITE_CABECALHO):
             if len(cab) != 3 or cab[1] != b"blob":
                 raise RuntimeError(f"git cat-file: {b} ausente ({b' '.join(cab).decode(errors='replace')})")
             tamanho = int(cab[2])
-            inicio = proc.stdout.read(min(tamanho, limite))
+            inicio = proc.stdout.read(tamanho if b in inteiros else min(tamanho, limite))
             resto = tamanho - len(inicio)
             while resto > 0:
                 resto -= len(proc.stdout.read(min(resto, 1 << 20)))
@@ -434,6 +494,10 @@ def ler_pendencias(repo, itens):
 
 
 # --- cache por blob -----------------------------------------------------------------------------------
+
+def chave_do_cache(pasta, blob):
+    return f"{blob}:{VERSAO_JULGADO}" if pasta.startswith("jurisprudencia/") else blob
+
 
 def carregar_cache(arquivo):
     cache = {}
@@ -561,14 +625,16 @@ def gerar(args):
 
     cache = carregar_cache(args.cache)
     # na ordem dos ids, sem repetir: é a ordem em que o laço abaixo consome o cat-file
-    faltam = list(dict.fromkeys(b for p in pastas for _n, b in por_pasta[p] if b not in cache))
+    faltam = list(dict.fromkeys(b for p in pastas for _n, b in por_pasta[p] if chave_do_cache(p, b) not in cache))
     print(f"cache: {len(cache)} registros; {len(faltam)} blobs a ler", file=sys.stderr, flush=True)
     if args.buscar_ausentes:
         buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias], args.lote)
     pendentes = ler_pendencias(repo, itens_pendencias)
 
     novos, usados = {}, {}
-    lidos = ler_blobs(repo, faltam)
+    # a ementa do acórdão pode passar do limite: vem depois da decisão, no fim do registro em JSON
+    julgados = {b for p in pastas if p.startswith("jurisprudencia/") for _n, b in por_pasta[p]}
+    lidos = ler_blobs(repo, faltam, inteiros=julgados)
     postings = collections.defaultdict(lambda: array("I"))
     municipios = collections.defaultdict(collections.Counter)
     inicio_pasta = {}
@@ -580,14 +646,15 @@ def gerar(args):
         tipos, docs, pend = [], [], {}
         for nome, blob in por_pasta[pasta]:
             caminho = pasta + "/" + nome if pasta else nome
-            reg = cache.get(blob) or novos.get(blob)
+            guardado = chave_do_cache(pasta, blob)
+            reg = cache.get(guardado) or novos.get(guardado)
             if reg is None:
                 b, bruto = next(lidos)
                 if b != blob:
                     raise RuntimeError(f"ordem do cat-file: esperado {blob}, veio {b}")
                 reg = extrair(bruto.decode("utf-8", "replace"), nome)
-                novos[blob] = reg
-            usados[blob] = reg
+                novos[guardado] = reg
+            usados[guardado] = reg
             titulo, resumo, data, numero, tipo, marcas, municipio = reg
             if caminho in pendentes:
                 marcas |= PENDENTE

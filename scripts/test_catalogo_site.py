@@ -77,6 +77,11 @@ ACERVO = {
                   ementa="Altera a Portaria nº 297."),
     "reguladores/anvisa/resolucoes/2020/rdc-1-2020.md":
         cabecalho(titulo="RDC nº 1", tipo="Resolução", numero="1", data="2020-01-01", ementa="Boas práticas."),
+    "jurisprudencia/stf/controle-concentrado/adi-1.md":
+        cabecalho(titulo="ADI nº 1 do STF", tribunal="STF", tipo="ADI", numero="1")
+        + "# ADI nº 1 do STF\n\n## Registro original do CNJ\n\n```json\n"
+        + json.dumps({"decisao": "MERITO", "textoDecisao": "O Tribunal decidiu. " * 1000, "textoEmenta": "EMENTA: Amianto."},
+                     ensure_ascii=False, indent=2) + "\n```\n",
     # fora do catálogo: pastas de trabalho, ocultas, arquivos soltos e o que não é .md
     "federal/_trabalho/rascunho.md": "# rascunho\n",
     "federal/leis-ordinarias/.oculto/x.md": "# oculto\n",
@@ -166,6 +171,40 @@ class Extracao(unittest.TestCase):
     def test_sem_cabecalho_o_titulo_vem_do_primeiro_titulo_markdown(self):
         reg = catalogo_site.extrair(ACERVO["constituicao.md"], "constituicao.md")
         self.assertEqual(reg[0], "Constituição da República Federativa do Brasil de 1988")
+
+    def test_assunto_do_julgado(self):
+        def json_do_cnj(*registros):
+            return "\n\n".join("## Registro\n\n```json\n" + json.dumps(r, ensure_ascii=False, indent=2) + "\n```" for r in registros)
+
+        casos = [
+            # ação do STF: a ementa do mérito, ainda que os embargos venham antes
+            (json_do_cnj({"decisao": "EMBARGOS_DE_DECLARACAO", "textoEmenta": "EMENTA: Embargos rejeitados."},
+                         {"decisao": "MERITO", "textoEmenta": "E M E N T A: - Amianto. Lei 9.055/1995."}), "Amianto. Lei 9.055/1995."),
+            # tema de repercussão geral: a questão e a tese; "não informado" não é tese
+            ("## Questão\n\nBase de cálculo do PIS.\n\n## Tese\n\nÉ inconstitucional.\n\n" + json_do_cnj({"tese": "x"}),
+             "Base de cálculo do PIS. Tese: É inconstitucional."),
+            ("## Questão\n\nCabe à União legislar.\n\n## Tese\n\nnão informado\n\n## Situação\n\nAPROVADO\n", "Cabe à União legislar."),
+            # STJ e TCU: um campo por título
+            ("## Registro 263\n\n### tipoPrecedente\n\nTema\n\n### situacao\n\nTrânsito em Julgado\n\n### questaoSubmetidaAJulgamento\n\n"
+             "Substituição do polo ativo.\n\n### teseFirmada\n\nDispensa o consentimento.\n", "Substituição do polo ativo. Tese: Dispensa o consentimento."),
+            ("## Registro SUMULA-LEGADA-5\n\n### NUMERO\n\n1\n\n### ENUNCIADO\n\nSÚMULA TCU 1: Não se compreendem como vencimento.\n",
+             "Não se compreendem como vencimento."),
+            # cadernos em PDF: o enunciado, sem o rótulo nem o cabeçalho, ainda que em caixa alta
+            ("Súmula 1\n\nDIREITO CIVIL\n\nEnunciado\nO FORO DO DOMICILIO DO\nALIMENTANDO.\n\nÓrgão Julgador\nSEGUNDA SEÇÃO\n",
+             "O FORO DO DOMICILIO DO ALIMENTANDO."),
+            ("SÚMULA 1\nÉ vedada a expulsão de estrangeiro casado.\n\nData de Aprovação\nSessão Plenária de 13/12/1963\n",
+             "É vedada a expulsão de estrangeiro casado."),
+            ("PODER JUDICIÁRIO\nSUPERIOR TRIBUNAL MILITAR\n\nSÚMULA Nº 18 (DJe Nº 140, de 22.08.2022)\n\n“O art. 28-A do CPP não se aplica”.\n",
+             "“O art. 28-A do CPP não se aplica”."),
+            ("SUM-307 JUROS. IRRETROATIVIDADE (mantida)\nA fórmula de cálculo.\nHistórico:\nRedação original - Res. 5/1992\n",
+             "JUROS. IRRETROATIVIDADE (mantida) A fórmula de cálculo."),
+        ]
+        for corpo, assunto in casos:
+            reg = catalogo_site.extrair(cabecalho(titulo="Julgado nº 1", tribunal="STF") + "# Julgado nº 1\n\n" + corpo, "j-1.md")
+            self.assertEqual(reg[1], assunto)
+            self.assertTrue(reg[5] & catalogo_site.INICIO_DO_TEXTO)
+        regimento = cabecalho(titulo="Regimento Interno do STF", tribunal="STF") + "# Regimento\n\nsupremo tribunal federal\n"
+        self.assertEqual(catalogo_site.extrair(regimento, "regimento-stf.md")[1], "")
 
     def test_termos_que_identificam_a_norma_ganham_marca(self):
         reg = catalogo_site.extrair(ACERVO["federal/decretos/2026/dec-13135-2026-10-09.md"], "dec-13135-2026-10-09.md")
@@ -261,10 +300,10 @@ class Geracao(unittest.TestCase):
     def test_cache_evita_reler_os_blobs_e_da_a_mesma_saida(self):
         pedidos, original = [], catalogo_site.ler_blobs
 
-        def espiao(repo, blobs, limite=catalogo_site.LIMITE_CABECALHO):
+        def espiao(repo, blobs, *args, **kw):
             blobs = list(blobs)
             pedidos.extend(blobs)
-            return original(repo, blobs, limite)
+            return original(repo, blobs, *args, **kw)
 
         saida2 = os.path.join(self.tmp, "saida2")
         with patch.object(catalogo_site, "ler_blobs", espiao):
@@ -283,6 +322,20 @@ class Geracao(unittest.TestCase):
                 self.assertEqual(a, b, rel)
         with gzip.open(self.cache, "rt", encoding="utf-8") as f:
             self.assertEqual(f.readline().strip(), catalogo_site.VERSAO_CACHE)
+
+    def test_a_ementa_do_acordao_entra_mesmo_depois_do_limite_de_leitura(self):
+        docs = ler_json(self.base, "p", "jurisprudencia", "stf", "controle-concentrado.json")["docs"]
+        self.assertEqual([d[2] for d in docs], ["Amianto."])
+        self.assertIn(self.id_de("jurisprudencia/stf/controle-concentrado/adi-1.md"), self.lista("amianto"))
+
+    def test_o_julgado_guardado_por_versao_anterior_e_lido_de_novo_e_so_ele(self):
+        antigo = os.path.join(self.tmp, "antigo.jsonl.gz")
+        with gzip.open(self.cache, "rt", encoding="utf-8") as f, gzip.open(antigo, "wt", encoding="utf-8") as g:
+            g.write(f.read().replace(":" + catalogo_site.VERSAO_JULGADO + "\t", "\t"))
+        estado = gerar(self.repo, os.path.join(self.tmp, "saida3"), "--cache", antigo)
+        self.assertEqual(estado["total"], len(INCLUIDAS))
+        with gzip.open(antigo, "rt", encoding="utf-8") as f, gzip.open(self.cache, "rt", encoding="utf-8") as g:
+            self.assertEqual(f.read(), g.read())
 
     def test_escopo_e_saida_ocupada(self):
         estado = gerar(self.repo, os.path.join(self.tmp, "escopo"), "--escopo", "federal/leis-ordinarias/")
@@ -470,6 +523,49 @@ class Citacoes(unittest.TestCase):
               ("Constituição do Estado", "estaduais/MG/constituicao/1989/constituicao-mg?art=170"), ("Constituição", None)]),
             # um item de lista que é só o nome
             (self.ACAO, "Constituição Federal de 1988", [("Constituição Federal de 1988", "constituicao")]))
+
+
+class Julgados(unittest.TestCase):
+    """Os registros dos tribunais, que a página mostra em forma de texto."""
+
+    def legivel(self, corpo):
+        return no_site(["julgados"], "process.stdout.write(JSON.stringify(julgadoLegivel(entrada)));", corpo)
+
+    def test_registro_do_cnj(self):
+        def bloco(titulo, **registro):
+            return "## " + titulo + "\n\n```json\n" + json.dumps(registro, ensure_ascii=False, indent=2) + "\n```\n\n"
+
+        original = bloco("Registro original do CNJ", decisao="EMBARGOS_DE_DECLARACAO", textoEmenta="Embargos *rejeitados*.") + bloco(
+            "Outra versão oficial capturada pelo CNJ", decisao="MERITO", linkDecisao="https://redir.stf.jus.br/x?a=1&b=2",
+            textoEmenta="EMENTA: DIREITO. I. CASO EM EXAME 1. Lei, art. 2. da CF. 2. Pedido. II. Dispositivo 3. Procedente.",
+            textoDecisao="Decisão: Após o voto, pediu vista o Ministro. Plenário, 1.2.2020. Decisão: O Tribunal julgou procedente.",
+            textoAtoImpugnado="LEG-FED CF ANO-1988 ART-00005 INC-00012 PAR-ÚNICO ART-0103A \"CAPUT\" LET-B CF-1988 CONSTITUIÇÃO FEDERAL "
+                              "LEG-EST LEI-002210 ANO-2001 LEI ORDINÁRIA, MS LEG-FED SUV-000010 SÚMULA VINCULANTE LEG-FED LEI-002210 ANO-2001")
+        texto = self.legivel("## Tese\n\nnão informado\n\n" + original)
+        self.assertEqual(texto.split("\n\n## Registro original do CNJ")[0], "\n\n".join([
+            "## Julgamento de mérito", "### Ementa", "DIREITO.", "I. CASO EM EXAME", "1\\. Lei, art. 2. da CF.", "2\\. Pedido.",
+            "II. Dispositivo", "3\\. Procedente.", "### Decisão", "Após o voto, pediu vista o Ministro. Plenário, 1.2.2020.",
+            "Decisão: O Tribunal julgou procedente.", "[Inteiro teor no STF](https://redir.stf.jus.br/x?a=1&b=2)", "### Legislação citada",
+            "- Constituição Federal de 1988, arts. 5º, XII, parágrafo único; 103-A, caput, \"b\"\n"
+            "- Lei nº 2.210/2001 do Estado de Mato Grosso do Sul\n- Súmula Vinculante nº 10\n- Lei federal nº 2.210/2001",
+            "## Embargos de declaração", "### Ementa", "Embargos \\*rejeitados\\*."]))
+        self.assertTrue(texto.endswith(original.strip() + "\n"), "o registro da fonte continua inteiro, no fim")
+
+    def test_registro_em_campos(self):
+        texto = self.legivel("## Registro 263\n\n### sequencialPrecedente\n\n263\n\n### situacao\n\nTrânsito em Julgado\n\n"
+                             "### questaoSubmetidaAJulgamento\n\nQuestão.\n\n### teseFirmada\n\nTese.\n\n### orgaoJulgador\n\nS1\n\n"
+                             "### dataJulgamento\n\n2010-11-24\n\n### numeroRepercussaoGeralSTF\n\n13\n\n### campoNovo\n\nx_y\n")
+        self.assertEqual(texto, "## Questão submetida a julgamento\n\nQuestão.\n\n## Tese firmada\n\nTese.\n\n## Dados do registro\n\n"
+                                "- **Situação:** Trânsito em Julgado\n- **Órgão julgador:** Primeira Seção\n- **Julgamento:** 24/11/2010\n"
+                                "- **Repercussão geral no STF:** [Tema 13](../../stf/repercussao-geral/tema-13.md)\n- **campoNovo:** x_y\n")
+
+    def test_texto_corrido_nao_muda(self):
+        sumula = "SÚMULA 1\nÉ vedada a expulsão.\n\n## Precedentes\n\n- HC 38969\n"
+        self.assertEqual(self.legivel(sumula), sumula)
+
+    def test_ordem_das_decisoes_e_a_do_catalogo(self):
+        ordem = no_site(["julgados"], "process.stdout.write(JSON.stringify(Object.keys(DECISOES)));", None)
+        self.assertEqual(tuple(ordem), catalogo_site.DECISOES)
 
 
 class ParidadeComOSite(unittest.TestCase):

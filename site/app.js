@@ -1772,7 +1772,7 @@
         if (ctx.minha !== rota) return;
         var estrutura = null;
         try {
-          var frag = renderizar(corpoMd, ctx.caminho);
+          var frag = renderizar(partes[0] === 'jurisprudencia' ? julgadoLegivel(corpoMd) : corpoMd, ctx.caminho);
           estrutura = estruturar(frag, ctx.caminho, titulo, ementa);
           var paragrafos = [];
           for (var b = frag.firstElementChild; b; b = b.nextElementSibling) if (b.localName === 'p') paragrafos.push(b);
@@ -1898,7 +1898,7 @@
       caixa.appendChild(t);
     });
     var artigos = ancorarArtigos(raiz, caminho);
-    classificar(raiz);
+    if (!/^jurisprudencia\/(?!regimentos\/)/.test(caminho)) classificar(raiz);  // o "I - " de uma ementa não é inciso
     abertura(raiz, titulo, ementa);
     var notas = marcarNotas(raiz);
     recolherDados(raiz);
@@ -2054,7 +2054,7 @@
   function recolherDados(raiz) {
     raiz.querySelectorAll('pre').forEach(function (pre) {
       var t = pre.textContent.trim(), linhas = t.split('\n').length;
-      if (linhas < 30 || !/^[{[]/.test(t) || !/[}\]]$/.test(t)) return;
+      if ((linhas < 30 && t.length < 1500) || !/^[{[]/.test(t) || !/[}\]]$/.test(t)) return;
       var caixa = el('details', { class: 'bruto' }, el('summary', null, 'Mostrar o registro em JSON (' + numeroBR(linhas) + ' linhas)'));
       pre.parentNode.insertBefore(caixa, pre);
       caixa.appendChild(pre);
@@ -2254,6 +2254,223 @@
     if (imagem && /^data:image\/(png|jpe?g|gif|webp)[;,]/i.test(u.href)) return u.href;
     return null;
   }
+
+  // ---------------------------------------------------------------- julgados
+  //
+  // As fontes da jurisprudência publicam registros de banco de dados, e o acervo os guarda como vieram: o
+  // CNJ em JSON, o STJ e o TCU com um campo por título ("### questaoSubmetidaAJulgamento"). Aqui o Markdown
+  // do registro vira outro, de ler: a ementa em parágrafos, os campos com nome por extenso, a legislação
+  // indexada decodificada. O JSON continua no fim da página, recolhido.
+
+  var DECISOES = {
+    MERITO: 'Julgamento de mérito', REFERENDO: 'Referendo', MEDIDA_CAUTELAR: 'Medida cautelar', QUESTAO_DE_ORDEM: 'Questão de ordem',
+    AGRAVO_REGIMENTAL: 'Agravo regimental', EMBARGOS_DE_DECLARACAO: 'Embargos de declaração', OUTROS: 'Outra decisão'
+  };
+  var LIMITE_DO_CNJ = 6000;  // caracteres: a API corta aí a ementa e a decisão
+  // campos do STJ e do TCU que são texto, com o título que levam, na ordem em que interessam a quem lê
+  var TEXTOS_DO_REGISTRO = {
+    ENUNCIADO: 'Enunciado', questaoSubmetidaAJulgamento: 'Questão submetida a julgamento', teseFirmada: 'Tese firmada',
+    delimitacaoJulgado: 'Delimitação do julgado', entendimentoAnterior: 'Entendimento anterior', informacoesComplementares: 'Informações complementares',
+    anotacoesNUGEPNAC: 'Anotações do NUGEPNAC', referenciaLegislativa: 'Referência legislativa', EXCERTO: 'Fundamentos e precedentes'
+  };
+  // e os que são um dado só, que ficam juntos numa lista
+  var DADOS_DO_REGISTRO = {
+    situacao: 'Situação', orgaoJulgador: 'Órgão julgador', dataPrimeiraAfetacao: 'Primeira afetação', dataJulgamento: 'Julgamento',
+    dataPublicacaoAcordao: 'Publicação do acórdão', dataAudienciaPublica: 'Audiência pública', numeroRepercussaoGeralSTF: 'Repercussão geral no STF',
+    sumulaOriginada: 'Súmula originada', referenciaSumular: 'Súmula relacionada', Assuntos: 'Assuntos',
+    AREA: 'Área', TEMA: 'Tema', SUBTEMA: 'Subtema', COLEGIADO: 'Colegiado', DATASESSAOFORMATADA: 'Sessão', NUMAPROVACAO: 'Aprovação',
+    AUTORTESE: 'Autor da tese', TIPOPROCESSO: 'Tipo de processo', VIGENTE: 'Vigente', PUBLICACAO: 'Publicação', REFERENCIALEGAL: 'Referência legal', INDEXACAO: 'Indexação'
+  };
+  // repetem o título, a lista ou o número interno do banco de dados
+  var CAMPOS_REPETIDOS = ['sequencialPrecedente', 'tipoPrecedente', 'numeroPrecedente', 'audienciaPublica', 'descricaoRepercussaoGeral', 'KEY', 'NUMERO',
+    'APROVACAO', 'ANOAPROVACAO', 'FUNCAOAUTORTESE', 'INDEXADORESCONSOLIDADOS'];
+  var ORGAOS_DO_STJ = { CE: 'Corte Especial', S1: 'Primeira Seção', S2: 'Segunda Seção', S3: 'Terceira Seção' };
+
+  function julgadoLegivel(corpo) {
+    var secoes = [{ nivel: 0, titulo: '', texto: '' }], cerca = false;
+    corpo.split('\n').forEach(function (l) {
+      var m = cerca ? null : /^(#{1,6})\s+(.*)$/.exec(l);
+      if (/^```/.test(l)) cerca = !cerca;
+      if (m) secoes.push({ nivel: m[1].length, titulo: m[2].trim(), texto: '' });
+      else secoes[secoes.length - 1].texto += l + '\n';
+    });
+    secoes.forEach(function (s) {
+      var m = /^\s*```json\n([\s\S]*?)\n```\s*$/.exec(s.texto);
+      if (m) s.registro = JSON.parse(m[1]);
+    });
+    if (!secoes[0].texto.trim()) secoes.shift();
+    if (secoes.some(function (s) { return s.registro; })) return registroDoCNJ(secoes);
+    if (secoes.some(function (s) { return /^Registro\s/.test(s.titulo); })) return registroDeCampos(secoes);
+    return corpo;
+  }
+
+  function escreverSecao(s) { return (s.nivel ? '#'.repeat(s.nivel) + ' ' + s.titulo + '\n\n' : '') + s.texto.trim(); }
+
+  function escaparMarkdown(t) {
+    return t.replace(/[\\`*_{}\[\]<>#|~&]/g, '\\$&').replace(/^(\s*\d+)([.)])/gm, '$1\\$2').replace(/^(\s*)([-+])(?=\s)/gm, '$1\\$2');
+  }
+
+  function romano(n) {
+    return [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].reduce(function (r, p) { while (n >= p[0]) { r += p[1]; n -= p[0]; } return r; }, '');
+  }
+
+  // A ementa vem numa linha só: cada item ("1. ", "2. ") e cada parte ("II. Questão em discussão") abre
+  // um parágrafo, desde que a numeração siga a ordem. Há ementas em que o primeiro item não tem número
+  // ("Ação direta de inconstitucionalidade. 2. Artigos…") e outras que recomeçam do 1 em cada parte.
+  var ITEM_DE_EMENTA = new RegExp('(^|[.;:?!)\\]"”…] |[A-ZÀ-Ý]{4,} |(?:caso em exame|quest(?:[ãa]o|[õo]es) em discuss[ãa]o|raz[õo]es de decidir|dispositivo(?: e teses?)?) )' +
+    '(\\d{1,2}|[IVX]{1,5})(?:[.)]|\\s?[-–—])\\s?(?=["“‘(\\[]?[A-ZÀ-Ý])', 'gi');
+  // "ART. 2. DA LEI", "PAR. 1. DO ART. 4.": aí o número é do dispositivo
+  var ANTES_DE_DISPOSITIVO = /(?:^|[^a-zà-ÿ])(?:arts?|artigos?|par|pars|par[áa]grafos?|incs?|incisos?|al|al[íi]neas?|let|letras?|n|ns|nr|nrs|n[úu]meros?|it|itens|item|leis?|fls?|pp?|temas?|s[úu]mulas?|anexos?|se[çc][ãa]o|cap[íi]tulos?|t[íi]tulos?)\.? $/i;
+
+  function emParagrafos(texto) {
+    var t = texto.trim(), n = { pontos: [], ultimo: 0, escrever: String }, r = { pontos: [], ultimo: 0, escrever: romano }, m;
+    ITEM_DE_EMENTA.lastIndex = 0;
+    while ((m = ITEM_DE_EMENTA.exec(t))) {
+      var inicio = m.index + m[1].length, s = /\d/.test(m[2]) ? n : r, seguinte = t[m.index + m[0].length].replace(/["“‘(\[]/, '') || t[m.index + m[0].length + 1];
+      ITEM_DE_EMENTA.lastIndex = m.index + m[0].length;
+      if (m[2] !== m[2].toUpperCase() || seguinte === seguinte.toLowerCase() || ANTES_DE_DISPOSITIVO.test(t.slice(Math.max(0, inicio - 14), inicio))) continue;
+      var valor = [1, s.ultimo + 1, s.ultimo + 2].filter(function (v) { return s.escrever(v) === m[2]; })[0];
+      if (!valor || (valor === 1 && s.ultimo === 1)) continue;
+      s.ultimo = valor;
+      s.pontos.push(inicio);
+    }
+    var pontos = [0].concat(n.pontos.length > 1 || (n.pontos.length && n.ultimo > 1) ? n.pontos : [], r.pontos.length > 1 ? r.pontos : [], t.length)
+      .sort(function (a, b) { return a - b; });
+    return pontos.slice(1).map(function (fim, k) { return escaparMarkdown(t.slice(pontos[k], fim).trim()); }).filter(Boolean).join('\n\n');
+  }
+
+  function registroDoCNJ(secoes) {
+    var registros = secoes.filter(function (s) { return s.registro; }), ordem = Object.keys(DECISOES), saida = [];
+    secoes.forEach(function (s) { if (!s.registro && !/^\s*n[ãa]o informad[oa]\.?\s*$/i.test(s.texto)) saida.push(escreverSecao(s)); });
+    registros.map(function (s) { return s.registro; }).filter(function (r) { return r.textoEmenta || r.textoDecisao; })
+      .sort(function (a, b) { return ordem.indexOf(a.decisao) - ordem.indexOf(b.decisao); })
+      .forEach(function (r) {
+        saida.push('## ' + (DECISOES[r.decisao] || DECISOES.OUTROS));
+        [['Ementa', r.textoEmenta], ['Decisão', r.textoDecisao]].forEach(function (p) {
+          if (!p[1]) return;
+          var t = p[1].replace(/^\s*(?:e ?m ?e ?n ?t ?a\b|decis[ãa]o\s*:)[\s:;.–-]*/i, '');
+          // cada sessão do julgamento vem com o seu "Decisão:"
+          saida.push('### ' + p[0], p[0] === 'Ementa' ? emParagrafos(t) : escaparMarkdown(t).replace(/([.;:?!)”"])\s+(?=Decis[ãa]o\s*:)/g, '$1\n\n'));
+          if (p[1].length >= LIMITE_DO_CNJ - 10) saida.push('> O texto termina aqui na fonte, que o corta em 6.000 caracteres. Leia o inteiro teor.');
+        });
+        if (/^https:\/\//.test(r.linkDecisao || '')) saida.push('[Inteiro teor no STF](' + r.linkDecisao + ')');
+        var leis = legislacaoIndexada(r.textoAtoImpugnado || '');
+        if (leis.length) saida.push('### Legislação citada', leis.map(function (l) { return '- ' + escaparMarkdown(l); }).join('\n'));
+      });
+    var primeiro = registros[0].registro;
+    var processos = (primeiro.processosParadigma || []).filter(function (p) { return p.numero; }).map(function (p) {
+      var nome = 'Processo nº ' + p.numero;
+      return '- ' + (/^https:\/\//.test(p.link || '') ? '[' + nome + '](' + p.link + ')' : nome);
+    });
+    if (processos.length) saida.push('## ' + (processos.length > 1 ? 'Processos paradigma' : 'Processo paradigma'), processos.join('\n'));
+    (primeiro.suspensoes || []).forEach(function (x) {
+      if (x.ativa) saida.push('> **' + escaparMarkdown(x.descricao || 'Suspensão') + '** dos processos sobre este tema desde ' + x.dataSuspensao + ', segundo o CNJ.');
+    });
+    return saida.concat(registros.map(escreverSecao)).join('\n\n') + '\n';
+  }
+
+  function registroDeCampos(secoes) {
+    var saida = [], registros = [];
+    secoes.forEach(function (s) {
+      if (/^Registro\s/.test(s.titulo)) registros.push({ titulo: s.titulo, campos: {} });
+      else if (registros.length && s.nivel > 2) registros[registros.length - 1].campos[s.titulo] = s.texto.trim();
+      else saida.push(escreverSecao(s));
+    });
+    registros.forEach(function (r) {
+      var c = r.campos, nivel = registros.length > 1 ? '### ' : '## ', dados = [];
+      if (registros.length > 1) saida.push('## ' + r.titulo);
+      Object.keys(TEXTOS_DO_REGISTRO).forEach(function (k) {
+        if (c[k]) saida.push(nivel + TEXTOS_DO_REGISTRO[k], k === 'EXCERTO' ? emLista(c[k]) : k === 'ENUNCIADO' ? c[k].replace(/^S[ÚU]MULA\s+TCU\s+\d+\s*:\s*/i, '') : c[k]);
+      });
+      Object.keys(DADOS_DO_REGISTRO).forEach(function (k) { if (c[k]) dados.push('- **' + DADOS_DO_REGISTRO[k] + ':** ' + valorDoDado(k, c)); });
+      Object.keys(c).forEach(function (k) {  // campo novo na fonte: aparece com o nome que tem lá
+        if (c[k] && !TEXTOS_DO_REGISTRO[k] && !DADOS_DO_REGISTRO[k] && CAMPOS_REPETIDOS.indexOf(k) < 0) dados.push('- **' + escaparMarkdown(k) + ':** ' + c[k]);
+      });
+      if (dados.length) saida.push(nivel + 'Dados do registro', dados.join('\n'));
+    });
+    return saida.join('\n\n') + '\n';
+  }
+
+  // "Fundamento legal- Lei nº 1.711, art. 184.- Súmula do STF nº 347.Precedentes- Proc. nº…"
+  function emLista(t) {
+    if (!/^\s*Fundamentos?\s+lega(?:l|is)\s*-/i.test(t)) return t;
+    return t.replace(/(^|\.)\s*(Fundamentos?\s+lega(?:l|is)|Precedentes?|Dados?\s+d[ae]\s+[^-]{3,40})\s*-\s*/gi, '$1\n\n**$2**\n\n- ').replace(/\.\s*-\s+/g, '.\n- ');
+  }
+
+  function valorDoDado(campo, c) {
+    var v = c[campo], data = /^(\d{4})-(\d\d)-(\d\d)$/.exec(v);
+    if (data) return data[3] + '/' + data[2] + '/' + data[1];
+    if (campo === 'orgaoJulgador') return ORGAOS_DO_STJ[v] || v;
+    if (campo === 'VIGENTE') return v === 'true' ? 'sim' : v === 'false' ? 'não' : v;
+    if (campo === 'NUMAPROVACAO') return ((c.APROVACAO || '') + ' nº ' + v + (c.ANOAPROVACAO ? ', de ' + c.ANOAPROVACAO : '')).trim();
+    if (campo === 'numeroRepercussaoGeralSTF') return '[Tema ' + v + '](../../stf/repercussao-geral/tema-' + v + '.md)' + (c.descricaoRepercussaoGeral ? '. ' + c.descricaoRepercussaoGeral : '');
+    if (campo === 'sumulaOriginada' || campo === 'referenciaSumular') return '[Súmula nº ' + v + '](../sumulas/sumula-' + v + '.md)';
+    return v.replace(/^\[([\s\S]*)\]$/, '$1');  // as listas do TCU vêm entre colchetes
+  }
+
+  // ---- a legislação que o STF indexa em código: "LEG-FED LEI-008112 ANO-1990 ART-00005 PAR-00002 LEI ORDINÁRIA"
+
+  var NORMAS_INDEXADAS = {  // [nome, nome com a esfera]
+    LEI: 'Lei', LCP: 'Lei Complementar', LDL: 'Lei Delegada', DEC: 'Decreto', DEL: 'Decreto-Lei', MPR: 'Medida Provisória', DLG: 'Decreto Legislativo',
+    EMC: 'Emenda Constitucional', EMCR: 'Emenda Constitucional de Revisão', RES: 'Resolução', PRT: 'Portaria', INT: 'Instrução Normativa', PRV: 'Provimento',
+    PJL: 'Projeto de Lei', PJLCP: 'Projeto de Lei Complementar', PEC: 'Proposta de Emenda à Constituição', SUMSTF: 'Súmula', SUMSTJ: 'Súmula', SUMTST: 'Súmula',
+    SUMTSE: 'Súmula', SUV: 'Súmula Vinculante', CVC: 'Convenção', CNV: 'Convênio', PCT: 'Pacto', ATO: 'Ato', EDT: 'Edital'
+  };
+  var DISPOSITIVO_INDEXADO = /^(?:(ART|PAR|INC|LET|ITEM)-(\S+)|("?CAPUT"?))$/;
+
+  function legislacaoIndexada(texto) {
+    var partes = texto.split(/\bLEG-(FED|EST|MUN|DIS|INT|IMP)\s+/), saida = [];
+    for (var k = 1; k < partes.length; k += 2) {
+      var nome = normaIndexada(partes[k], partes[k + 1].trim());
+      if (nome && saida.indexOf(nome) < 0) saida.push(nome);
+    }
+    return saida;
+  }
+
+  function normaIndexada(esfera, t) {
+    var m = /^([A-Z]+)(?:-0*(\d+[A-Z]?(?:-\d+)?))?(?=[\s,.;(]|$)/.exec(t);
+    if (!m) return null;
+    var ano = /\bANO-(\d{4})\b/.exec(t), artigos = [], fora = [], nome, dono = '';
+    t.slice(m[0].length).split(/\s+/).forEach(function (p) {
+      var d = DISPOSITIVO_INDEXADO.exec(p.replace(/[,.;]+$/, ''));
+      if (!d) { if (p && !/^ANO-\d{4}$/.test(p)) fora.push(p); return; }
+      if (d[1] === 'ART') artigos.push([artigoIndexado(d[2])]);
+      else if (artigos.length) artigos[artigos.length - 1].push(d[3] ? 'caput' : dispositivoIndexado(d[1], d[2]));
+    });
+    var resto = fora.join(' '), numero = m[2] ? (/^\d+$/.test(m[2]) ? numeroBR(Number(m[2])) : m[2]) + (ano ? '/' + ano[1] : '') : '';
+    var uf = esfera === 'EST' || esfera === 'MUN' ? (/\(([A-Z]{2})\)/.exec(resto) || /(?:^|[\s,(-])([A-Z]{2})[).]*$/.exec(resto) || /^([A-Z]{2})\b/.exec(resto) || [])[1] : null;
+    if (!UFS[uf]) uf = null;
+    if (esfera === 'EST') dono = uf ? (uf === 'DF' ? ' do Distrito Federal' : ' do Estado d' + ({ AC: 'o', AL: 'e', AM: 'o', AP: 'o', BA: 'a', CE: 'o', ES: 'o', GO: 'e', MA: 'o', MG: 'e', MS: 'e', MT: 'e', PA: 'o', PB: 'a', PE: 'e', PI: 'o', PR: 'o', RJ: 'o', RN: 'o', RO: 'e', RR: 'e', RS: 'o', SC: 'e', SE: 'e', SP: 'e', TO: 'o' }[uf]) + ' ' + UFS[uf]) : ' (estadual)';
+    else if (esfera === 'DIS') dono = ' do Distrito Federal';
+    else if (esfera === 'MUN') dono = ' (municipal' + (uf ? ', ' + uf : '') + ')';
+    if (m[1] === 'CF') nome = 'Constituição Federal' + (ano ? ' de ' + ano[1] : '');
+    else if (m[1] === 'ADCT') nome = 'Ato das Disposições Constitucionais Transitórias' + (esfera === 'FED' ? '' : ' da Constituição' + dono);
+    else if (m[1] === 'CES') nome = 'Constituição' + (uf ? dono : ' Estadual');
+    else if (m[1] === 'RGI') nome = 'Regimento Interno' + (ano ? ' de ' + ano[1] : '');
+    else if (NORMAS_INDEXADAS[m[1]] && numero) {
+      nome = NORMAS_INDEXADAS[m[1]] + (esfera === 'FED' && /^(?:LEI|LCP|DEC|EMC)$/.test(m[1]) ? ' federal' : '') + ' nº ' + numero + (/^SUM/.test(m[1]) ? ' do ' + m[1].slice(3) : '') + dono;
+    } else return null;
+    // o que o tribunal diz da norma além do tipo dela: "RJU-1990 REGIME JURÍDICO DOS SERVIDORES…"
+    var apelido = resto.replace(/\([^)]*\)/g, ' ').replace(/\b[A-Z]{2,8}-\d{4}\b/g, ' ').replace(/\s+/g, ' ').trim();
+    if (/^(?:RGI|CVC|CNV|PCT|RES|PRT|INT|PRV)$/.test(m[1]) && apelido.length > 12) nome += ' (' + apelido.replace(/[\s,.;-]+$/, '') + ')';
+    return nome + (artigos.length ? (artigos.length > 1 ? ', arts. ' : ', art. ') + artigos.map(function (a) { return a.join(', '); }).join('; ') : '');
+  }
+
+  // "00103" -> "103"; "0016A" -> "16-A"; "00005" -> "5º"
+  function artigoIndexado(v) {
+    var m = /^0*(\d+)-?([A-Z]*)$/.exec(v);
+    return m ? (m[1].length === 1 ? m[1] + 'º' : numeroBR(Number(m[1]))) + (m[2] ? '-' + m[2] : '') : v;
+  }
+
+  function dispositivoIndexado(tipo, v) {
+    var m = /^0*(\d+)([A-Z]*)$/.exec(v), sufixo = m && m[2] ? '-' + m[2] : '';
+    if (tipo === 'PAR') return /[ÚU]NICO/.test(v) ? 'parágrafo único' : m ? '§ ' + m[1] + (m[1].length === 1 ? 'º' : '') + sufixo : '§ ' + v;
+    if (tipo === 'INC') return m ? romanoGrande(Number(m[1])) + sufixo : v;
+    if (tipo === 'LET') return '"' + v.toLowerCase() + '"';
+    return 'item ' + (m ? m[1] + sufixo : v);
+  }
+
+  function romanoGrande(n) { return 'C'.repeat(Math.floor(n / 100)) + ['', 'X', 'XX', 'XXX', 'XL', 'L', 'LX', 'LXX', 'LXXX', 'XC'][Math.floor(n % 100 / 10)] + romano(n % 10); }
 
   // ---------------------------------------------------------------- citações
   //
