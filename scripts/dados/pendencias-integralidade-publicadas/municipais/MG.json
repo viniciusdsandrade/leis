@@ -3,6 +3,54 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1986/decretos-5387-1986.md",
+      "sha256_md": "13f23a6702987fa89395421880173f6f448054aeb11e0f94b434534f8a1f5a66",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o modelo da ficha de transferência de área verde (Anexo I): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea41930123057a0e120220",
+        "sha256_fonte": "bae20b19317e601dc65511502d25bd1435faa4379960c6aa714f0b233a08cf5b",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1986/decretos-5432-1986.md",
+      "sha256_md": "9d1827d1be69e485531baa54a9932ca784442c2779d73c85be455e793640aaae",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os modelos e desenhos das normas técnicas do PROFAVELA, entre eles a caderneta de campo e o esquema de articulação de folhas: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7619968b1a011aa6379b9a3276",
+        "sha256_fonte": "7f37e4c619bb446bbef9ad04cbadba21e89e729149d6ea45f354dba02e9992aa",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (12 em linha, 1 em grupo de formas; SHAPE); conferir o documento",
+          "marcas_no_texto": 13
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1987/decretos-5607-1987.md",
+      "sha256_md": "3233dfa559267fe49974a671ed6233df565b168dba29861f3e66846ef0edbac3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os desenhos dos modelos de tabuleiro, com a estrutura de apoio, os parafusos e os anéis móveis: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101529d99a836122f",
+        "sha256_fonte": "c24c20453968474759dada31799e8ef6a1ec39d86f6da8d45b0e1e034d1d2ad3",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-21",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1990/decretos-6480-1990.md",
       "sha256_md": "2ef7f99bf7df7ad701c3cd03c14009103d50ae8407eb84922cb17f07d9ad01ea",
       "estado": "conteudo_visual_sem_transcricao",
