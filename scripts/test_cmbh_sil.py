@@ -79,6 +79,10 @@ class CmbhSil(unittest.TestCase):
         self.assertEqual(decodificar_resposta(gzip.compress(html.encode()), "gzip"), html)
         self.assertTrue(binario_oficial(b"PK\x03\x04" + b"x" * 20))
         self.assertFalse(binario_oficial(b"<html>"))
+        self.assertFalse(binario_oficial(b"<html>", anexo=True))
+        # a imagem só serve de anexo: como texto da norma, ela iria para o OCR sem aviso no cabeçalho
+        self.assertTrue(binario_oficial(b"\xff\xd8\xff\xe0" + b"x" * 20, anexo=True))
+        self.assertFalse(binario_oficial(b"\xff\xd8\xff\xe0" + b"x" * 20))
 
     def test_docx_oficial(self):
         import io
@@ -246,6 +250,70 @@ class ConversaoERetomada(unittest.TestCase):
         self.assertEqual((ritmo["gravados"], ritmo["pulados"]), (0, 1))
 
 
+class DataDaLei(unittest.TestCase):
+    """A ficha da lei traz a data, mas a da lei vetada em parte é a da promulgação posterior das partes vetadas."""
+
+    LEI = cmbh_sil.ESPECIES["lei"]
+
+    def corpo(self, epigrafe, fecho, nota=""):
+        return (f"**LEI Nº 11.327, DE {epigrafe}**\n\nO Povo do Município decreta:\n\n**Art. 1º** – Fica criado.\n\n"
+                f"{nota}\n\nBelo Horizonte, {fecho}\n\nO Prefeito\n")
+
+    def data(self, corpo, cadastro, publicacao, ano=2021):
+        return cmbh_sil.data_da_norma(corpo, self.LEI, 11327, ano, cadastro, publicacao)
+
+    def test_epigrafe_igual_a_ficha(self):
+        corpo = self.corpo("23 DE NOVEMBRO DE 2021", "23 de novembro de 2021")
+        self.assertEqual(self.data(corpo, "2021-11-23", "2021-11-24"), ("2021-11-23", "da epígrafe", {}))
+
+    def test_ficha_com_a_data_das_partes_vetadas(self):
+        nota = "***§ 2º promulgado em 8/2/2022 e publicado em 9/2/2022***"
+        corpo = self.corpo("23 DE NOVEMBRO DE 2021", "23 de novembro de 2021", nota)
+        data, origem, campos = self.data(corpo, "2022-02-08", "2022-02-09")
+        self.assertEqual((data, origem, campos["data_no_cadastro"]), ("2021-11-23", "da epígrafe", "2022-02-08"))
+        self.assertIn("promulgação posterior de partes vetadas", campos["observacao_data"])
+        # sem a nota, a publicação logo depois da epígrafe diz que o erro é da ficha
+        sem_nota = self.corpo("23 DE NOVEMBRO DE 2021", "23 de novembro de 2021")
+        data, _, campos = self.data(sem_nota, "2021-12-23", "2021-11-24")
+        self.assertEqual((data, campos["data_no_cadastro"]), ("2021-11-23", "2021-12-23"))
+        self.assertNotIn("vetadas", campos["observacao_data"])
+        # e sem uma coisa nem outra, a dúvida retém: o erro pode estar no texto, como na Lei 11.158/2019
+        with self.assertRaisesRegex(ValueError, "não concordam"):
+            self.data(sem_nota, "2021-12-23", "2021-12-24")
+
+    def test_fecho_e_ficha_contra_a_epigrafe(self):
+        corpo = self.corpo("23 DE OUTUBRO DE 2021", "23 de novembro de 2021")
+        data, origem, campos = self.data(corpo, "2021-11-23", "2021-11-24")
+        self.assertEqual((data, origem), ("2021-11-23", "do fecho"))
+        self.assertEqual(campos, {"data_na_epigrafe_da_fonte": "2021-10-23", "observacao_data":
+                                  "Data do fecho do texto e da ficha do SIL; a epígrafe traz 23 de outubro de 2021."})
+        # dois dados diferentes: o texto só traz os artigos que a Câmara promulgou depois (Lei 7.639/1999)
+        with self.assertRaisesRegex(ValueError, "não concordam"):
+            self.data(self.corpo("27 DE JANEIRO DE 2021", "29 de março de 2021"), "2021-03-29", "2021-04-01")
+
+    def test_texto_de_outra_lei(self):
+        corpo = self.corpo("23 DE NOVEMBRO DE 2021", "23 de novembro de 2021").replace("11.327", "11.372")
+        with self.assertRaisesRegex(ValueError, "Lei 11372.*não confere com a ficha 11327/2021"):
+            self.data(corpo, "2021-11-23", "2021-11-24")
+
+    def test_publicacao_das_partes_vetadas_nao_e_a_da_lei(self):
+        corpo = self.corpo("17 DE DEZEMBRO DE 2024", "17 de dezembro de 2024")
+        nota = corpo + "***Art. 3º promulgado em 30/12/2024 e publicado em 31/12/2024***\n"
+        casos = ((corpo, "2024-12-17", "2024-12-17", "2024-12-31", "2024-12-31"),  # a data é a da ficha
+                 (corpo, "2024-12-17", "2024-11-17", "2024-12-18", "2024-12-18"),  # a ficha erra só a data
+                 (corpo, "2024-12-17", "2025-02-10", "2025-02-11", None),
+                 (nota, "2024-12-17", "2024-12-30", "2024-12-31", None))  # 14 dias depois, mas a nota diz de que é
+        for texto, data, cadastro, publicacao, certa in casos:
+            with self.subTest(cadastro=cadastro):
+                self.assertEqual(cmbh_sil.publicacao_da_norma(texto, data, cadastro, publicacao), certa)
+
+    def test_publicada_logo(self):
+        for publicacao, logo in (("2021-11-23", True), ("2021-12-08", True), ("2021-12-09", False),
+                                 ("2021-11-22", False), (None, False)):
+            with self.subTest(publicacao):
+                self.assertEqual(cmbh_sil.publicada_logo("2021-11-23", publicacao), logo)
+
+
 class Decretos(unittest.TestCase):
     """A ficha de decreto do SIL não traz data: a do decreto sai da epígrafe, conferida com a ficha."""
 
@@ -274,6 +342,65 @@ class Decretos(unittest.TestCase):
             cmbh_sil.data_da_epigrafe(sem_epigrafe, self.DECRETO, 19679, 2026)
         with self.assertRaisesRegex(ValueError, "não encontrada"):
             cmbh_sil.data_da_epigrafe("**Art. 1º** – Fica revogado.", self.DECRETO, 19679, 2026)
+
+    def test_epigrafe_com_erro_de_digitacao(self):
+        # como estão no SIL: falta o "Nº", um "de" ou um espaço, o número tem espaço, o ano tem ponto ou o mês, acento
+        casos = {
+            "DECRETO 4.492, DE 22 DE JULHO DE 1983": (4492, 1983, "1983-07-22"),
+            "DECRETO 7318 DE 10 DE AGOSTO DE 1992": (7318, 1992, "1992-08-10"),
+            "DECRETO Nº 11. 840, DE 26 DE OUTUBRO DE 2004": (11840, 2004, "2004-10-26"),
+            "DECRETO Nº 4.838, 26 DE OUTUBRO DE 1984": (4838, 1984, "1984-10-26"),
+            "DECRETO Nº 13.969,DE 7 DE MAIO DE 2010": (13969, 2010, "2010-05-07"),
+            "DECRETO Nº 5.550, DE24 DE DEZEMBRO DE 1986": (5550, 1986, "1986-12-24"),
+            "DECRETO Nº 18.514, DE 16DE NOVEMBRO DE 2023": (18514, 2023, "2023-11-16"),
+            "DECRETO Nº 13.789, DE 1º DEZEMBRO DE 2009": (13789, 2009, "2009-12-01"),
+            "DECRETO Nº 12.204, DE 24 OUTUBRO DE 2005": (12204, 2005, "2005-10-24"),
+            "DECRETO Nº 15.686, DE 18 DESETEMBRO DE 2014": (15686, 2014, "2014-09-18"),
+            "DECRETO Nº 15.622, DE 21 DE JULHO DE2014": (15622, 2014, "2014-07-21"),
+            "DECRETO Nº 19.118, DE 23 DE MAIO 2025": (19118, 2025, "2025-05-23"),
+            "DECRETO Nº 7.366, DE 29 DE SETEMBRO DE 1.992": (7366, 1992, "1992-09-29"),
+            "DECRETO Nº 1.500, DE 2 DE AGÔSTO DE 1967": (1500, 1967, "1967-08-02"),
+            "DECREDO Nº 6352, DE 5 DE OUTUBRO DE 1989": (6352, 1989, "1989-10-05"),
+        }
+        for epigrafe, (numero, ano, data) in casos.items():
+            with self.subTest(epigrafe):
+                corpo = f"**{epigrafe}**\n\n**Altera o Decreto nº 1.234, de 5 de março de 1981.**\n"
+                self.assertEqual(cmbh_sil.data_da_norma(corpo, self.DECRETO, numero, ano), (data, "da epígrafe", {}))
+        # o sumário vem antes da epígrafe do 5.616/1987, que abre uma linha muito depois do começo do texto
+        sumario = "**SUMÁRIO**\n\n" + "PARTE I – Das disposições preliminares – art. 1º\n\n" * 30
+        epigrafe = "**DECRETO Nº 5.616, DE 15 DE MAIO DE 1987**\n\nO Prefeito decreta:\n"
+        self.assertEqual(cmbh_sil.data_da_epigrafe(sumario + epigrafe, self.DECRETO, 5616, 1987), "1987-05-15")
+        with self.assertRaisesRegex(ValueError, "não encontrada"):
+            cmbh_sil.data_da_epigrafe(sumario + "Aprovado pelo " + epigrafe, self.DECRETO, 5616, 1987)
+
+    def test_fecho_corrige_um_dado_errado_da_epigrafe(self):
+        def norma(epigrafe, fecho):
+            return f"**DECRETO Nº 11.200, DE {epigrafe}**\n\nO Prefeito decreta:\n\nBelo Horizonte, {fecho}\n\nO Prefeito\n"
+
+        data, origem, campos = cmbh_sil.data_da_norma(norma("4 DE DEZEMBRO DE 2000", "4 de dezembro de 2002"),
+                                                      self.DECRETO, 11200, 2002)
+        self.assertEqual((data, origem, campos["data_na_epigrafe_da_fonte"]), ("2002-12-04", "do fecho", "2000-12-04"))
+        self.assertEqual(campos["observacao_data"], "Data do fecho do texto; a epígrafe traz 4 de dezembro de 2000.")
+        # o mês com letra errada não é data: o cabeçalho só diz que a epígrafe tem o erro
+        data, origem, campos = cmbh_sil.data_da_norma(norma("28 DE NOVEMBO DE 2002", "28 de novembro de 2002"),
+                                                      self.DECRETO, 11200, 2002)
+        self.assertEqual((data, origem), ("2002-11-28", "do fecho"))
+        self.assertEqual(campos, {"observacao_data": "Data do fecho do texto; a epígrafe tem erro de digitação."})
+        # o fecho não serve quando difere em dois dados, quando o ano dele não é o da ficha ou quando falta
+        for epigrafe, fecho in (("4 DE DEZEMBRO DE 2000", "5 de dezembro de 2002"), ("4 DE DEZEMBRO DE 2000", ""),
+                                ("29 DE NOVEMBRO DE 1998", "29 de novembro de 1998")):
+            with self.subTest(epigrafe=epigrafe, fecho=fecho), self.assertRaisesRegex(ValueError, "ficha 11200/2002"):
+                cmbh_sil.data_da_norma(norma(epigrafe, fecho), self.DECRETO, 11200, 2002)
+
+    def test_ficha_com_o_ano_anterior(self):
+        corpo = ("**DECRETO Nº 18.601, DE 8 DE JANEIRO DE 2024**\n\nO prefeito decreta:\n\n"
+                 "Belo Horizonte, 8 de janeiro de 2024.\n")
+        data, origem, campos = cmbh_sil.data_da_norma(corpo, self.DECRETO, 18601, 2023)
+        self.assertEqual((data, origem, campos["ano_na_fonte"]), ("2024-01-08", "da epígrafe", "2023"))
+        # sem o fecho que confirme, ou com a ficha de anos antes, o texto pode ser de outra norma
+        for texto, ano in ((corpo.split("Belo Horizonte")[0], 2023), (corpo, 2014)):
+            with self.subTest(ano=ano), self.assertRaisesRegex(ValueError, "não confere com a ficha"):
+                cmbh_sil.data_da_norma(texto, self.DECRETO, 18601, ano)
 
     def test_identidade_nao_confunde_decreto_lei_nem_lei(self):
         decreto = {"titulo": "Decreto - 19679/2026"}
@@ -322,6 +449,55 @@ class Decretos(unittest.TestCase):
         self.assertIn("data 2026-07-31, da epígrafe do texto (a ficha do SIL não traz data)", md)
         self.assertEqual(manifesto["sil_tipo_id"], cmbh_sil.TIPO_DECRETO)
         self.assertEqual(manifesto["categoria"], "decretos")
+
+    def test_segunda_passada_so_nas_falhas(self):
+        import json
+        import tempfile
+        from types import SimpleNamespace
+        pedidos = []
+
+        def pesquisar_numerada(rede, especie, numero, anos):
+            pedidos.append((numero, anos[0]))
+            return (2024, {"titulo": f"Decreto - {numero}/2023", "ementa": "Abre créditos.", "promulgacao": None,
+                           "fonte": f"f/{numero}", "docs": [{"nome": f"dec{numero}.doc", "url": f"u/{numero}",
+                                                             "id": f"id{numero}"}]}) if numero != 18521 else (None, None)
+
+        def converter(bruto, url):
+            numero = url.split("/")[1]
+            corpo = self.CORPO.replace("19.679, DE 31 DE JULHO DE 2026", "18.601, DE 8 DE JANEIRO DE 2024")
+            return corpo + "\nBelo Horizonte, 8 de janeiro de 2024.\n" if numero == "18601" else self.CORPO, None
+
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            pasta = raiz / "municipais/_fonte/capitais/belo-horizonte/decretos"
+            pasta.mkdir(parents=True)
+            (raiz / "ibge.json").write_text("[]")
+            falhas = [{"numero": 18521, "anos_tentados": [2023, 2022], "status": "ausente"},
+                      {"numero": 18601, "ano": 2023, "status": "materializacao"},
+                      {"numero": 18600, "ano": 2023, "status": "materializacao"},
+                      {"numero": 18060, "ano": 2022, "status": "materializacao"}]
+            (pasta / "_falhas.jsonl").write_text("".join(json.dumps(f) + "\n" for f in falhas))
+            (pasta / "decretos-18060-2022.manifesto.json").write_text("{}")  # já resolvida
+            with patch.object(cmbh_sil, "RAIZ", raiz), \
+                    patch.object(cmbh_sil, "pesquisar_numerada", pesquisar_numerada), \
+                    patch.object(cmbh_sil, "ibge_bh", return_value=(raiz / "ibge.json", "Belo Horizonte", "MG",
+                                                                    "belo-horizonte")), \
+                    patch.object(cmbh_sil, "baixar", return_value=cmbh_sil.OLE + b"doc"), \
+                    patch.object(cmbh_sil, "converter_oficial", converter), patch("builtins.print"):
+                ritmo = cmbh_sil.materializar_numeradas(
+                    self.DECRETO, ano_min=1900, ano_max=2026, so_falhas=True,
+                    rede=SimpleNamespace(limite=SimpleNamespace(intervalo=10)))
+            # a ficha é de 2023, e o decreto, de 2024: vai para a pasta do ano certo
+            md = (raiz / "municipais/MG/belo-horizonte/decretos/2024/decretos-18601-2024.md").read_text()
+            self.assertTrue((pasta / "decretos-18601-2024.manifesto.json").exists())
+            penultima, ultima = map(json.loads, (pasta / "_falhas.jsonl").read_text().splitlines()[-2:])
+            self.assertTrue((pasta / "_ritmo-1900-2026-falhas.json").exists())
+        self.assertEqual(pedidos[1:], [(18601, 2023), (18600, 2023), (18521, 2023)])  # a primeira é a do ponto de partida
+        self.assertEqual(ritmo["gravados"], 1)
+        self.assertIn('data: "2024-01-08"', md)
+        self.assertIn('ano_na_fonte: "2023"', md)
+        self.assertEqual((ultima["numero"], ultima["status"]), (18521, "ausente"))
+        self.assertEqual((penultima["numero"], penultima["ementa_sil"]), (18600, "Abre créditos."))
 
     def test_decreto_curto_de_artigo_unico_e_reconhecivel(self):
         curto = ("**DECRETO Nº 10.001, DE 2 DE JANEIRO DE 2000**\n\nTorna sem efeito o Decreto nº 9.999, de 30 de "

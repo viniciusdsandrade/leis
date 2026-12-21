@@ -14,6 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1fe4906761e9745c58d79048ad239d8485f54c4842dcdb4119cba2ea7e504c46"
 sha256_texto: "dbfabc7a61be15c0cefc866320d7960fabdebbc12e93397ee4552517ad818cc9"
 baixado_em: "2026-12-07"
+data_na_epigrafe_da_fonte: "2023-06-28"
+observacao_data: "Data do fecho do texto e da ficha do SIL; a epígrafe traz 28 de junho de 2023."
 revogada: null
 ---
 

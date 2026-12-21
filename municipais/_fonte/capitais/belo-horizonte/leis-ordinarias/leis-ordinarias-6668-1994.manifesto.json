@@ -1,0 +1,38 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "6668",
+  "data": "1994-06-28",
+  "data_publicacao": null,
+  "titulo": "Lei nº 6.668, de 28 de junho de 1994",
+  "slug": "leis-ordinarias-6668-1994",
+  "arquivo_sil": "lei6668 - promulgada.doc",
+  "ementa_sil": "Institui a Certidão Negativa de Débito Ambiental, determina sua exigência nas licitações municipais e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6668/1994",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761f27cc0c011f5b0df6910849",
+  "sil_id_doc_da_norma": "2c907f761f27cc0c011f5b0df6910849",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1994/leis-ordinarias-6668-1994.md",
+  "sha256": "92ad4c92c008dc3833e22844b57e25192883d209a71c5c22445d0305ccf8675d",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-6668-1994.doc",
+  "sha256_fonte": "26950a9d71c142315817ade8383dba82ba709184ebca5bf8f4734983c1122e0c",
+  "sha256_corpo": "3e43e0e5974d560c4f4c159f573f3bac8c7495bcda41deb623e9f68532177a39",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T17:52:30.784176",
+  "anexos": [
+    {
+      "nome": "lei6668 - sancionada.doc",
+      "sil_id_doc_da_norma": "2c907f761f27cc0c011f5b0e1ebe084b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761f27cc0c011f5b0e1ebe084b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei6668-sancionada.doc",
+      "sha256_fonte": "2715f203b287a8db0fd15da50731ae912de2041c88c5086966bf8052fb135bdf",
+      "bytes": 22528
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma.",
+  "data_no_cadastro": "1994-08-29",
+  "observacao_data": "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
+}

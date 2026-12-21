@@ -1,24 +1,25 @@
 ---
-titulo: "Lei nº 7.971, de 26 de maio de 2000"
+titulo: "Lei nº 7.971, de 31 de março de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "7971"
-data: "2000-05-26"
-data_publicacao: "2000-05-27"
+data: "2000-03-31"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei7971-atual.doc); promulgação 2000-05-26 e publicação 2000-05-27; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei7971-atual.doc); promulgação 2000-03-31; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7971/2000"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0ee650c01a0f3c518b40093"
 sha256_fonte: "b40dc7bb08e85bfdd5ae609e95f2f4b4056fd6bf3a255180cca44dac40a05a18"
 sha256_texto: "cb8475f71a1a06b830f2be90a3fa85a2963f07d467127e3c805b57e9e0e7756f"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "5 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as tabelas de vencimentos e de transformação dos cargos"
+data_no_cadastro: "2000-05-26"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 7.971, de 26 de maio de 2000
+# Lei nº 7.971, de 31 de março de 2000
 
 **LEI Nº 7.971, DE 31 DE MARÇO DE 2000**
 

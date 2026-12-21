@@ -1,24 +1,25 @@
 ---
-titulo: "Lei nº 9.341, de 26 de abril de 2007"
+titulo: "Lei nº 9.341, de 22 de fevereiro de 2007"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "9341"
-data: "2007-04-26"
-data_publicacao: "2007-04-28"
+data: "2007-02-22"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei9341-atual.doc); promulgação 2007-04-26 e publicação 2007-04-28; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei9341-atual.doc); promulgação 2007-02-22; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9341/2007"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017034cdc572008c"
 sha256_fonte: "172c5589d630178d42306a9210a411c981d48e5b2eb1604961a367fdfac9f44e"
 sha256_texto: "8e5919b0b51820620cdb4e112ff1b8546cbd0b79d58989916637910aa1cda5e4"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: a tabela de limites de ruído por zona e horário"
+data_no_cadastro: "2007-04-26"
+observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
 revogada: null
 ---
 
-# Lei nº 9.341, de 26 de abril de 2007
+# Lei nº 9.341, de 22 de fevereiro de 2007
 
 **LEI N° 9.341, DE 22 DE FEVEREIRO DE 2007**
 

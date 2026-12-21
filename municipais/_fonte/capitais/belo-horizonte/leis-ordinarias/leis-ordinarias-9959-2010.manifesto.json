@@ -1,0 +1,254 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9959",
+  "data": "2010-07-20",
+  "data_publicacao": null,
+  "titulo": "Lei nº 9.959, de 20 de julho de 2010",
+  "slug": "leis-ordinarias-9959-2010",
+  "arquivo_sil": "lei9959-atual.doc",
+  "ementa_sil": "Altera a Lei n° 7.165, de 27 de agosto de 1996, a Lei n° 7.166, de 27 de agosto de 1996, estabelece normas e condições para a urbanização e a regularização fundiária da Zona de Especial Interesse Social - ZEIS, dispõe sobre parcelamento, ocupação e uso do solo nas Áreas de Especial Interesse Social - AEIS, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9959/2010",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc525501961601dcce0058",
+  "sil_id_doc_da_norma": "2c907f7695fc525501961601dcce0058",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2010/leis-ordinarias-9959-2010.md",
+  "sha256": "45c05a6e2156d01426494ab53bc1da835cbc9cf0ee0a3fd7c55b6461929b1b4d",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9959-2010.doc",
+  "sha256_fonte": "ee5cb7768c2db348fe9dfa431e790acd1cca7c615993153d73bbdb1bdf725253",
+  "sha256_corpo": "4401b869a6d50aed091d628735513f201583759f505e4691de882dfc477770e8",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T08:40:26.496704",
+  "anexos": [
+    {
+      "nome": "lei9959 - Anexos I e II - Sistema viário - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020213642002a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020213642002a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexos-i-e-ii-sistema-viario-revogado.pdf",
+      "sha256_fonte": "c31f70622cc0f776171a8f29ebab085e3146009b26f077555b29a9aea840644f",
+      "bytes": 3874816
+    },
+    {
+      "nome": "lei9959 - Anexo III - Áreas para operações urbanas consorciadas - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020216a30002c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020216a30002c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-iii-areas-para-operacoes-urbanas-consorciadas-revogado.pdf",
+      "sha256_fonte": "c0d66c220b67d68fe968eff4b7fe3d26c767643fbd9c579e31400f6e1155c20d",
+      "bytes": 3790848
+    },
+    {
+      "nome": "lei9959 - Anexo IV - Operação urbana - Vetor Norte - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020218f7f002e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020218f7f002e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-iv-operacao-urbana-vetor-norte-revogado.pdf",
+      "sha256_fonte": "25f450797b4ecb946650059406c1026aa630cffbc9fe985e156c57806bf25657",
+      "bytes": 1388544
+    },
+    {
+      "nome": "lei9959 - Anexo V - Coeficientes de aproveitamento básico e máximo - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702021b2ab0030",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702021b2ab0030",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-v-coeficientes-de-aproveitamento-basico-e-maximo-revogado.pdf",
+      "sha256_fonte": "6f2fa80457d4a748d768983db793a30c02b669c8d2d996addd7854e07cf97dee",
+      "bytes": 15360
+    },
+    {
+      "nome": "lei9959 - Anexo VI - Glossário - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702021cfed0032",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702021cfed0032",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-vi-glossario-revogado.pdf",
+      "sha256_fonte": "884aedb21b24223988bce6ffbfa2fc5f0134357bfb95894b55519aa40f2850ca",
+      "bytes": 59392
+    },
+    {
+      "nome": "lei9959 - Anexo IX - Parâmetros urbanísticos - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702022520d0036",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702022520d0036",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-ix-parametros-urbanisticos-revogado.pdf",
+      "sha256_fonte": "b6490dd73d93a9ead688740985298b6455a0182d9d5237a6d1cc554371538304",
+      "bytes": 18432
+    },
+    {
+      "nome": "lei9959 - Anexo X - Afastamentos mínimos laterais e de fundo - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202296c30038",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202296c30038",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-x-afastamentos-minimos-laterais-e-de-fundo-revogado.pdf",
+      "sha256_fonte": "cda7d692551172aa8ecc334ab6116a4560e688fdf3f20b45db9d565738289af6",
+      "bytes": 19456
+    },
+    {
+      "nome": "lei9959 - Anexo XI - Número mínimo de vagas para veículos - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702022b44b003a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702022b44b003a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xi-numero-minimo-de-vagas-para-veiculos-revogado.pdf",
+      "sha256_fonte": "f20a75a2c04b46c7e98930dee4ea112a1d51fa1d7aeb12edc0dfd682e97906cc",
+      "bytes": 110592
+    },
+    {
+      "nome": "lei9959 - Anexo XII - Classificação dos usos-atual - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020236717003c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020236717003c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xii-classificacao-dos-usos-atual-revogado.pdf",
+      "sha256_fonte": "b4b6207c349c3c81e6b343946ea379899d3317d8229ed295178094678d2e935e",
+      "bytes": 417792
+    },
+    {
+      "nome": "lei9959 - Anexo XIII - Localização dos usos - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020237f51003e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020237f51003e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xiii-localizacao-dos-usos-revogado.pdf",
+      "sha256_fonte": "08041004522dfef52d516faef492bd433f8fee00fbd2d26b23a2a586983da466",
+      "bytes": 51200
+    },
+    {
+      "nome": "lei9959 - Anexo XV - Vias definidas como vias de caráter misto - atual - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702024bf950042",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702024bf950042",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xv-vias-definidas-como-vias-de-carater-misto-atual-revogado.pdf",
+      "sha256_fonte": "75eb7cfb382126eaf01e3b34079012b6a894e86213c54d491d3dd2fb6c5f2e87",
+      "bytes": 1144832
+    },
+    {
+      "nome": "lei9959 - Anexo XVII - Atividades admitidas nas ADEs Belvedere- REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702024f0230044",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702024f0230044",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xvii-atividades-admitidas-nas-ades-belvedere-revogado.pdf",
+      "sha256_fonte": "36d270679595f37a10aa88c060840a571a0d35d61392f9bd9fbeee25e18ccb87",
+      "bytes": 32768
+    },
+    {
+      "nome": "lei9959 - Anexo XVIII - Parâmetros urbanísticos das ZEs - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020251bad0046",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020251bad0046",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xviii-parametros-urbanisticos-das-zes-revogado.pdf",
+      "sha256_fonte": "9e767e3ff25c63b13ccedcfac82a951b402518d3f200a3aa9e6a06a1e7578697",
+      "bytes": 54272
+    },
+    {
+      "nome": "lei9959 - Anexo XIX - Parâmetros das vias em AEIS-1 - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202568aa0048",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202568aa0048",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xix-parametros-das-vias-em-aeis-1-revogado.pdf",
+      "sha256_fonte": "dc55179031267a188d00df412f024656a0b373dbac8ece10f4f6c3151528cf65",
+      "bytes": 48128
+    },
+    {
+      "nome": "lei9959 - Anexo XX - Normas para pedido de exclusão de área em ZEIS - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020259c2b004a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020259c2b004a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xx-normas-para-pedido-de-exclusao-de-area-em-zeis-revogado.pdf",
+      "sha256_fonte": "71d9c8b711833deaad8d4fa7cf79cb160978a34bb037630cf7abf47de5255a3e",
+      "bytes": 46080
+    },
+    {
+      "nome": "lei9959 - Anexo XXI - Classificação dos usos instalados em ZEIS - atual - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702025c725004c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702025c725004c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxi-classificacao-dos-usos-instalados-em-zeis-atual-revogado.pdf",
+      "sha256_fonte": "957e4f9b3bf42b655abe5fd962e9f1a463df602c9703e09270a6d94761d05e7e",
+      "bytes": 224256
+    },
+    {
+      "nome": "lei9959 - Anexo XXII - Alterações no Anexo IV da Lei 9037 - atual - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020262316004e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020262316004e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxii-alteracoes-no-anexo-iv-da-lei-9037-atual-revogado.pdf",
+      "sha256_fonte": "ec1f91ce9a8bc2e2b613a9df9dc2cad9d0511ec73dd27490910771f9f0f7319d",
+      "bytes": 549888
+    },
+    {
+      "nome": "lei9959 - Anexo XXIII - Documentos para aprovação de projetos nas ZEIS - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202666130050",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202666130050",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxiii-documentos-para-aprovacao-de-projetos-nas-zeis-revogado.pdf",
+      "sha256_fonte": "173b65dcf8bcf35b6aa15c3544f6daa7c0dfab743b05b5925227ef5057113e0c",
+      "bytes": 47104
+    },
+    {
+      "nome": "lei9959 - Anexo XXIV - Alterações no Anexo VI da Lei 9037 - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702026b3630052",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702026b3630052",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxiv-alteracoes-no-anexo-vi-da-lei-9037-revogado.pdf",
+      "sha256_fonte": "74a2747908f705eeb377601dd38c147ffd2394ddfac3302869f975b072868449",
+      "bytes": 1250304
+    },
+    {
+      "nome": "lei9959 - Anexo XXV - Relação de usos permitidos na ADE da Pampulha - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702026f4100054",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702026f4100054",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxv-relacao-de-usos-permitidos-na-ade-da-pampulha-revogado.pdf",
+      "sha256_fonte": "de668af9f1d2d3e4050e1ce53801d3089d2fe9bee8c066c452d5e1c9e8dd9fce",
+      "bytes": 180224
+    },
+    {
+      "nome": "lei9959 - Anexo XXVI - Operação Urbana Bosque das Braúnas - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202729200056",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202729200056",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxvi-operacao-urbana-bosque-das-braunas-revogado.pdf",
+      "sha256_fonte": "fb88b1ca5526478e5071d1de52d76d05da9e7e208036854b6b495538fcd9ca1c",
+      "bytes": 607232
+    },
+    {
+      "nome": "lei9959 - Anexo XXVII - Área do Projeto Praça Diogo de Vasconcelos.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202772360058",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202772360058",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxvii-area-do-projeto-praca-diogo-de-vasconcelos.pdf",
+      "sha256_fonte": "4334517ba30a8dc6333c0f0026fd53042462d55a9bf3dfbebdf9dc42d9c9782c",
+      "bytes": 347136
+    },
+    {
+      "nome": "lei9959 - Anexo XXVIII - Lotes envolvidos na Operação Urbana da Savassi.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702027a4e0005a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702027a4e0005a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxviii-lotes-envolvidos-na-operacao-urbana-da-savassi.pdf",
+      "sha256_fonte": "7ed2fa5d5e7911c99601ea97774721d1484085ca3ee37ec4c14434bb1330d23c",
+      "bytes": 258048
+    },
+    {
+      "nome": "lei9959 - Anexo XXIX - Concessão uso do subsolo Assembléia Legislativa.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202848c9005c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202848c9005c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxix-concessao-uso-do-subsolo-assembleia-legislativa.pdf",
+      "sha256_fonte": "bc1062b55f6b727d2c4a8c6eaa893849ea0a7067ffb537f0dbd655620277b894",
+      "bytes": 123904
+    },
+    {
+      "nome": "lei9959 - Anexo XXX - Mapa da ADE Serra do Curral - REVOGADO.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a3030017020288712005e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a3030017020288712005e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxx-mapa-da-ade-serra-do-curral-revogado.pdf",
+      "sha256_fonte": "9923e9471d03fa11bc69bab174655d540c8b8cfb0ac63d8b720421158a8ec47a",
+      "bytes": 1342464
+    },
+    {
+      "nome": "lei9959 - Anexo XXXI - Plano Urbanístico da Operação Urbana do Isidoro.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a303001702028d1340060",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a303001702028d1340060",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxxi-plano-urbanistico-da-operacao-urbana-do-isidoro.pdf",
+      "sha256_fonte": "ae84ccba369cea26e70d3bc8a512478d86770b06face81eb00026b786f6d1a3f",
+      "bytes": 2072576
+    },
+    {
+      "nome": "lei9959 - Anexo XXXII - Custos das intervenções previstas na Op Urb Isidoro.pdf",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202903b00062",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202903b00062",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxxii-custos-das-intervencoes-previstas-na-op-urb-isidoro.pdf",
+      "sha256_fonte": "30fe7bcd50179bd724405e9e40837d8864dcdcdfebb9154cbe364a56fff82673",
+      "bytes": 110592
+    },
+    {
+      "nome": "lei9959-Anexo XXXIII-atual - REVOGADO.doc",
+      "sil_id_doc_da_norma": "2c907f76701a30300170202939420064",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76701a30300170202939420064",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9959-anexo-xxxiii-atual-revogado.doc",
+      "sha256_fonte": "a1f3fd5fc66b27e0f5d19a947fb21474301df797157ef127928934eece7a01b3",
+      "bytes": 39936
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma.",
+  "data_no_cadastro": "2010-10-14",
+  "observacao_data": "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
+}

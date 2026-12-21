@@ -1524,7 +1524,7 @@
     },
     {
       "path": "municipais/MG/belo-horizonte/leis-ordinarias/2000/leis-ordinarias-7971-2000.md",
-      "sha256_md": "1492b53164d73db4d2e9b0dc21c16db90488dc92acfdc2e9812d999bfc6a13b5",
+      "sha256_md": "4e3e5e87e49f01c21d6dd043d99d3637e27e0a2789c2ae01e93483d92a7b68a8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz em imagem as tabelas de vencimentos e de transformação dos cargos: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
       "evidencia": {
@@ -1540,7 +1540,7 @@
     },
     {
       "path": "municipais/MG/belo-horizonte/leis-ordinarias/2000/leis-ordinarias-7979-2000.md",
-      "sha256_md": "b180ba004b591fb2a38bb1c27065b3ef6d0a51540cddd5446a71378ba2c67fd1",
+      "sha256_md": "0c3dafbd5d3a80a7015895ba32f4983599c6b2eb09060798329645c0b18ebfe6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz em imagem as tabelas de vencimentos dos anexos, escaneadas: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
       "evidencia": {
@@ -1796,7 +1796,7 @@
     },
     {
       "path": "municipais/MG/belo-horizonte/leis-ordinarias/2007/leis-ordinarias-9341-2007.md",
-      "sha256_md": "5044b59e10a041a09644273f6a7fe231ffacd33c670756ecd19d138577583c55",
+      "sha256_md": "4292c5f045182e9865aba4aade52c88ce16a34a69861cb4c95c122a869d821e3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz em imagem a tabela de limites de ruído por zona e horário: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
       "evidencia": {

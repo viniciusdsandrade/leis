@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.730, de 11 de setembro de 2024"
+titulo: "Lei nº 11.730, de 24 de julho de 2024"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11730"
-data: "2024-09-11"
-data_publicacao: "2024-09-12"
+data: "2024-07-24"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11730-atual.doc); promulgação 2024-09-11 e publicação 2024-09-12; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11730-atual.doc); promulgação 2024-07-24; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11730/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7691e05fc50191e5ce17a00013"
 sha256_fonte: "5918b5ca0fe2e99bf727d1ed0a1a6f732ea9497a7c7e991da98a43c617a593bc"
 sha256_texto: "801a94d24f6a97737e4fe3ede145a31c8fca602edfeb00a83f97b335fcbb26b0"
 baixado_em: "2026-10-28"
+data_no_cadastro: "2024-09-11"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.730, de 11 de setembro de 2024
+# Lei nº 11.730, de 24 de julho de 2024
 
 **LEI Nº 11.730, DE 24 DE JULHO DE 2024**
 

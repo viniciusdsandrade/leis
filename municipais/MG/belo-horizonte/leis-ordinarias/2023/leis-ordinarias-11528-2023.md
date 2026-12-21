@@ -1,23 +1,24 @@
 ---
-titulo: "Lei nº 11.528, de 24 de agosto de 2023"
+titulo: "Lei nº 11.528, de 23 de junho de 2023"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11528"
-data: "2023-08-24"
-data_publicacao: "2023-08-25"
+data: "2023-06-23"
 municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
-versao_texto: "texto integral oficial do SIL da CMBH (lei11528-atual.doc); promulgação 2023-08-24 e publicação 2023-08-25; não certifica atualização posterior"
+versao_texto: "texto integral oficial do SIL da CMBH (lei11528-atual.doc); promulgação 2023-06-23; não certifica atualização posterior"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11528/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689eb84fe018a2c3c3551012a"
 sha256_fonte: "a46eb66d06badc9ce205314ec0aad0b4005b839da357480b4ef00e173b9f69b0"
 sha256_texto: "a292d31cf5ffaf32865f91f10564d70a13cd74bad75c5526a594e1f1722fc8f9"
 baixado_em: "2026-12-07"
+data_no_cadastro: "2023-08-24"
+observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
 revogada: null
 ---
 
-# Lei nº 11.528, de 24 de agosto de 2023
+# Lei nº 11.528, de 23 de junho de 2023
 
 **LEI Nº 11.528, DE 23 DE JUNHO DE 2023**
 

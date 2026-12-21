@@ -9,9 +9,11 @@ Catálogo explícito: números, datas e `idDocDaNorma` vieram da ficha SIL, não
 de URL inventada. Anexos do Plano Diretor são binários da mesma norma — não
 contam como leis novas. Belo Horizonte não publica tipo Lei Complementar.
 
-As leis e os decretos saem nº a nº (`leis-ordinarias` e `decretos`). A ficha de
-decreto do SIL não traz data: a do decreto sai da epígrafe do texto, que tem de
-conferir com o número e o ano da ficha.
+As leis e os decretos saem nº a nº (`leis-ordinarias` e `decretos`). A data sai
+da epígrafe do texto, conferida com o fecho e com a ficha do SIL, que na lei
+vetada em parte traz a da promulgação posterior e no decreto só traz o ano
+(`data_da_norma`). O que não confere vai para `_falhas.jsonl`, e `--falhas`
+repassa só essas normas.
 
 O robots.txt de www.cmbh.mg.gov.br pede `Crawl-delay: 10` a todo robô e veda
 `/modules/` só na raiz, o que não alcança o `pesquisar.php` (conferido em
@@ -30,6 +32,7 @@ from pathlib import Path
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 from urllib.request import Request, urlopen
 
@@ -748,8 +751,10 @@ def identidade_lei(ficha, numero, ano):
     return identidade(ficha, ESPECIES["lei"], numero, ano)
 
 
-def binario_oficial(bruto):
-    return bruto.startswith(OLE) or bruto.startswith(b"%PDF") or bruto.startswith(b"PK")
+def binario_oficial(bruto, anexo=False):
+    """DOC, PDF ou DOCX/XLSX; no anexo, também imagem: às vezes ele é um mapa em JPG (Lei 5.146/1988)."""
+    imagem = b"\xff\xd8\xff", b"\x89PNG\r\n", b"GIF8", b"II*\0", b"MM\0*"
+    return bruto.startswith((OLE, b"%PDF", b"PK", *(imagem if anexo else ())))
 
 
 def docx_para_md(bruto):
@@ -787,12 +792,12 @@ def docx_para_md(bruto):
     return texto_pdf_para_md(texto), None
 
 
-def baixar(rede, url, destino, timeout=180):
+def baixar(rede, url, destino, timeout=180, anexo=False):
     if destino.exists() and destino.stat().st_size > 32:
         return destino.read_bytes()
     st, bruto, _ = rede.get(url, tentativas=2, timeout=timeout)
-    if st != 200 or not binario_oficial(bruto):
-        raise ValueError(f"fonte indisponível ou não é PDF/DOC/XLS oficial: HTTP {st} {url}")
+    if st != 200 or not binario_oficial(bruto, anexo):
+        raise ValueError(f"fonte indisponível ou não é {'imagem, ' if anexo else ''}PDF/DOC/XLS oficial: HTTP {st} {url}")
     destino.parent.mkdir(parents=True, exist_ok=True)
     with destino.open("xb") as f:
         f.write(bruto)
@@ -836,29 +841,131 @@ def corpo_decreto_reconhecivel(corpo):
     return len(re.sub(r"\W", "", corpo)) > 400
 
 
-CITACAO_COM_DATA = (r"\s+N\s*[º°o.]*\s*([\d.]+)\s*,?\s+DE\s+(\d{1,2})\s*[º°o]?\s+DE\s+([A-Za-zÇç]+)\s+DE\s+"
-                    r"(\d{4})")
+MESES_SEM_ACENTO = tuple(normalizar_chave(m) for m in MESES)
+# "31 DE JULHO DE 2026", com o que a digitação do SIL troca: falta um "de" ou um espaço ("16DE NOVEMBRO 2023",
+# "18 DESETEMBRO DE2014"), o ano vem com ponto ("1.992") ou o mês com letra errada ("NOVEMBO").
+DATA_ESCRITA = (r"(\d{1,2})\s*(?:°|o(?!utubro))?\s*(?:de(?!zembro)\s*)?([a-z]{3,10}?)\s*(?:de\s*)?"
+                r"(\d\.?\d{3})(?!\d)")
+# O "Nº" às vezes falta ou sai pela metade ("DECRETO 4.492", "LEI º 2.829", "LEI DE 2.673"), o número às vezes tem espaço
+# ("11. 840"), e a vírgula às vezes vem depois do "de" ("LEI Nº 1.317 DE, 16 DE JANEIRO").
+NUMERO_ESCRITO = (r"\s*(?:(?:n\s*[oa°.]*|[o°]|de)\s*)?(\d[\d.]*(?:\.\s\d{3})?)(?!\d)"
+                  r"\s*,?\s*(?:de\s*)?,?\s*")
+FECHO = re.compile(r"belo\s+horizonte\s*[,.]?\s*(?:em\s+|aos\s+)?" + DATA_ESCRITA)
+INICIO = 600  # caracteres em que se procura a epígrafe; uma nota pode vir antes dela
+
+
+def texto_simples(corpo):
+    """O texto em minúsculas, sem acento e sem as marcas de ênfase: "1º DE AGÔSTO" vira "1o de agosto"."""
+    decomposto = unicodedata.normalize("NFKD", re.sub(r"[*_]", "", corpo))
+    return "".join(c for c in decomposto if not unicodedata.combining(c)).lower()
+
+
+def data_iso(dia, mes, ano):
+    """Data ISO de "26", "outubro" e "1984"; None quando o mês não existe ou o dia não cabe nele."""
+    if mes not in MESES_SEM_ACENTO:
+        return None
+    try:
+        return dt.date(int(ano.replace(".", "")), MESES_SEM_ACENTO.index(mes) + 1, int(dia)).isoformat()
+    except ValueError:
+        return None
+
+
+def datas_do_fecho(corpo):
+    """As datas ISO dos fechos ("Belo Horizonte, 26 de outubro de 1984"), sem repetir. Um anexo pode ter o seu."""
+    return list(dict.fromkeys(filter(None, (data_iso(*m.groups()) for m in FECHO.finditer(texto_simples(corpo))))))
+
+
+def epigrafes(corpo, especie):
+    """(número, dia, mês, ano) escritos nas citações da espécie com data: as do começo do texto e as que abrem linha."""
+    texto = texto_simples(corpo)
+    citacao = re.compile(r"\b" + especie["escrita"] + NUMERO_ESCRITO + DATA_ESCRITA)
+    achadas = [m for m in citacao.finditer(texto) if m.start() < INICIO or texto[m.start() - 1] == "\n"]
+    return [(int(re.sub(r"\D", "", m[1])), *m.groups()[1:]) for m in achadas]
 
 
 def data_da_epigrafe(corpo, especie, numero, ano):
-    """Data ISO da epígrafe ("DECRETO Nº 19.679, DE 31 DE JULHO DE 2026") no começo do texto.
+    """Data ISO da epígrafe ("DECRETO Nº 19.679, DE 31 DE JULHO DE 2026"); ValueError quando não há uma que confira.
 
-    A ficha de decreto do SIL não traz data. Vale a primeira citação com data, no começo do texto, que traga o número e
-    o ano da ficha: uma nota antes da epígrafe, ou a ementa, cita às vezes outro decreto, com data. Sem nenhuma,
-    ValueError."""
-    inicio = re.sub(r"[*_]", "", corpo[:600])
-    citacoes = list(re.finditer(re.escape(especie["rotulo"]) + CITACAO_COM_DATA, inicio, re.I))
+    Vale a primeira citação com data que traga o número e o ano da ficha: uma nota antes da epígrafe, ou a ementa, cita
+    às vezes outra norma, com data."""
+    citacoes = epigrafes(corpo, especie)
     if not citacoes:
-        raise ValueError("epígrafe com a data não encontrada no começo do texto; a ficha do SIL não traz data")
-    for m in citacoes:
-        if int(m[1].replace(".", "") or 0) == int(numero) and int(m[4]) == int(ano):
-            break
-    else:
-        raise ValueError(f"a epígrafe ({' '.join(citacoes[0][0].split())}) não confere com a ficha {numero}/{ano}")
-    mes = m[3].lower()
-    if mes not in MESES:
-        raise ValueError(f"mês da epígrafe não reconhecido: {m[3]}")
-    return dt.date(int(m[4]), MESES.index(mes) + 1, int(m[2])).isoformat()
+        raise ValueError("epígrafe com a data não encontrada no começo do texto")
+    do_numero = [c for c in citacoes if c[0] == int(numero)]
+    for _, *escrita in do_numero:
+        data = data_iso(*escrita)
+        if data and int(data[:4]) == int(ano):
+            return data
+    numero_escrito, *escrita = (do_numero or citacoes)[0]
+    raise ValueError(f"a epígrafe ({especie['rotulo']} {numero_escrito}, de {' de '.join(escrita)}) não confere com a "
+                     f"ficha {numero}/{ano}")
+
+
+def parte_promulgada_em(corpo, data):
+    """O texto tem a nota de uma parte promulgada nesse dia ("§ 2º promulgado em 12/9/2011 e publicado em 14/9/2011")?"""
+    ano, mes, dia = data.split("-")
+    return bool(re.search(rf"\bpromulgad[oa]s?\b[^\n]{{0,40}}?(?<!\d)0?{int(dia)}o?/0?{int(mes)}/(?:{ano}|{ano[2:]})(?!\d)",
+                          texto_simples(corpo)))
+
+
+def publicada_logo(data, publicacao):
+    """A publicação é a da própria norma: sai no dia da data ou até 15 dias depois."""
+    return bool(publicacao) and 0 <= (dt.date.fromisoformat(publicacao) - dt.date.fromisoformat(data)).days <= 15
+
+
+def publicacao_da_norma(corpo, data, cadastro, publicacao):
+    """A publicação que a ficha traz, se é a da norma; None quando é a das partes vetadas ou não se segue à data."""
+    if data != cadastro and (not publicada_logo(data, publicacao) or parte_promulgada_em(corpo, cadastro)):
+        return None
+    return publicacao
+
+
+def data_da_norma(corpo, especie, numero, ano, cadastro=None, publicacao=None):
+    """(data, de onde ela sai, campos do cabeçalho com a fonte que destoa) da norma.
+
+    A data está na epígrafe, no fecho e, na lei, na ficha do SIL (`cadastro`), e cada um erra de um jeito: a epígrafe tem
+    erro de digitação ("DE 4 DE DEZEMBRO DE 2000" no decreto de 2002), e a ficha da lei vetada em parte traz o dia em que
+    a Câmara promulgou depois as partes vetadas.
+
+    - Vale a epígrafe que a ficha confirma. A do decreto só traz o ano, e basta ele conferir.
+    - Contra a ficha, vale a data da epígrafe e do fecho quando o texto diz que uma parte foi promulgada no dia da ficha
+      ou quando a publicação é dela, e não da data da ficha. Sem isso, o erro pode estar no texto (Lei 11.158/2019).
+    - Contra a epígrafe, vale o fecho que só difere dela no dia, no mês ou no ano, se a ficha traz a mesma data ou, no
+      decreto, o mesmo ano.
+    - A ficha do decreto traz às vezes o ano anterior: vale a data em que a epígrafe e o fecho concordam.
+
+    Em qualquer outro caso, ValueError: o texto anexado pode ser o de outra norma."""
+    fechos = datas_do_fecho(corpo)
+    try:
+        epigrafe, erro = data_da_epigrafe(corpo, especie, numero, ano), None
+    except ValueError as e:
+        epigrafe, erro = None, e
+    if epigrafe and cadastro in (None, epigrafe):
+        return epigrafe, "da epígrafe", {}
+    em_parte = bool(cadastro) and parte_promulgada_em(corpo, cadastro)
+    if epigrafe in fechos and (em_parte or publicada_logo(epigrafe, publicacao)):
+        return epigrafe, "da epígrafe", {
+            "data_no_cadastro": cadastro,
+            "observacao_data": "Data da epígrafe e do fecho do texto; a ficha do SIL traz "
+                               + ("a da promulgação posterior de partes vetadas." if em_parte else "outra.")}
+    for fecho in fechos:
+        a, m, d = (int(x) for x in fecho.split("-"))
+        for n, dia, mes, ano_escrito in epigrafes(corpo, especie):
+            if n != int(numero):
+                continue
+            data = data_iso(dia, mes, ano_escrito)
+            if not cadastro and data == fecho and abs(a - int(ano)) == 1:
+                return fecho, "da epígrafe", {
+                    "ano_na_fonte": str(ano),
+                    "observacao_data": f"Data da epígrafe e do fecho do texto; a ficha do SIL traz o ano {ano}."}
+            iguais = (int(dia) == d) + (mes == MESES_SEM_ACENTO[m - 1]) + (ano_escrito.replace(".", "") == str(a))
+            if iguais == 2 and (fecho == cadastro if cadastro else a == int(ano)):
+                return fecho, "do fecho", {
+                    **({"data_na_epigrafe_da_fonte": data} if data else {}),
+                    "observacao_data": f"Data do fecho do texto{' e da ficha do SIL' if cadastro else ''}; a epígrafe "
+                                       + (f"traz {data_por_extenso(data)}." if data else "tem erro de digitação.")}
+    raise erro or ValueError(f"a epígrafe ({epigrafe}), o fecho ({', '.join(fechos) or 'sem data'}) e a ficha "
+                             f"({cadastro}, publicada em {publicacao}) não concordam")
 
 
 def ibge_bh():
@@ -890,6 +997,16 @@ def registrar_falha(path, registro):
         f.write(json.dumps(registro, ensure_ascii=False) + "\n")
 
 
+def numeros_que_falharam(falhas_path):
+    """[(número, ano)] das normas do _falhas.jsonl que não têm manifesto na mesma pasta, do maior número para o menor."""
+    falhas = {}
+    for linha in falhas_path.read_text(encoding="utf-8").splitlines() if falhas_path.exists() else []:
+        r = json.loads(linha)
+        falhas[int(r["numero"])] = r.get("ano") or (r.get("anos_tentados") or [None])[0]
+    prontas = {int(p.name.split("-")[-2]) for p in falhas_path.parent.glob("*.manifesto.json")}
+    return sorted(((n, ano) for n, ano in falhas.items() if n not in prontas), reverse=True)
+
+
 def anos_candidatos(ano_corrente, ano_min, ano_max):
     ordem = []
     for d in (0, -1, 1, -2, 2):
@@ -900,13 +1017,14 @@ def anos_candidatos(ano_corrente, ano_min, ano_max):
 
 
 # Espécies que o coletor percorre nº a nº: o tipo no SIL, o rótulo do título da ficha, o trecho do endereço da ficha,
-# a pasta e o tipo no cabeçalho.
+# a pasta, o tipo no cabeçalho e como a epígrafe escreve a espécie, sem acento (o 6.352/1989 é "DECREDO").
 # A data da lei vem da ficha (promulgação); a do decreto, da epígrafe do texto (data_na_ficha falso).
 ESPECIES = {
     "lei": {"tipo_sil": TIPO_LEI, "rotulo": "Lei", "url": "lei", "categoria": "leis-ordinarias",
-            "tipo": "Lei Ordinária", "data_na_ficha": True, "reconhecivel": corpo_lei_reconhecivel},
+            "tipo": "Lei Ordinária", "escrita": "lei", "data_na_ficha": True, "reconhecivel": corpo_lei_reconhecivel},
     "decreto": {"tipo_sil": TIPO_DECRETO, "rotulo": "Decreto", "url": "decreto", "categoria": "decretos",
-                "tipo": "Decreto", "data_na_ficha": False, "reconhecivel": corpo_decreto_reconhecivel},
+                "tipo": "Decreto", "escrita": "decre[td]o", "data_na_ficha": False,
+                "reconhecivel": corpo_decreto_reconhecivel},
 }
 
 
@@ -956,22 +1074,31 @@ def materializar_leis_ordinarias(ano_min=2024, ano_max=2026, teto=500, teto_duro
 
 def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_duro=1000,
                            ancora=12000, ano_ancora=2026, so_mapear=False, rede=None,
-                           inicio=None, ano_inicio=None):
+                           inicio=None, ano_inicio=None, so_falhas=False):
     """Janela de uma espécie do SIL, nº a nº (listagem anual do SIL é vazia).
 
     `inicio` retoma a descida nesse número; `ano_inicio` é o ano em que ele é procurado primeiro (sem ele, o
     `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
-    o `_ritmo.json`, sem a janela no nome, é o da primeira coleta, de 2024 a 2026."""
+    o `_ritmo.json`, sem a janela no nome, é o da primeira coleta, de 2024 a 2026.
+
+    `so_falhas` repassa só as normas do `_falhas.jsonl` que continuam sem manifesto, cada uma pelo ano em que falhou."""
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
     pasta_fonte = RAIZ / "municipais/_fonte/capitais" / slug / especie["categoria"]
     pasta_fonte.mkdir(parents=True, exist_ok=True)
     falhas_path = pasta_fonte / "_falhas.jsonl"
-    ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}.json"
+    ritmo_path = pasta_fonte / f"_ritmo-{ano_min}-{ano_max}{'-falhas' if so_falhas else ''}.json"
     rede = rede or rede_padrao()
     publicadas = fontes_publicadas(RAIZ / "municipais" / uf / slug)
 
+    fila = None
+    if so_falhas:
+        fila = numeros_que_falharam(falhas_path)
+        print("falhas a repassar:", len(fila), flush=True)
+        if not fila:
+            return None
+        inicio, ano_inicio = fila[0]
     if inicio is not None:
         ultimo_n = int(inicio)
         ano_base = int(ano_inicio) if ano_inicio else ano_min
@@ -996,22 +1123,20 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                         "ausentes": 0, "sem_promulgacao": 0, "falhas": 0} for y in range(ano_min, ano_max + 1)}
     gravados = pulados = anexos = 0
     ano_corrente = ultimo_ano
-    n = ultimo_n
     primeiro_janela = None
     consecutivos_vazios = 0
     consultados = 0
 
-    while n >= 1 and gravados < teto:
-        if gravados + pulados >= teto_duro:
+    for n, ano_da_falha in fila or ((k, None) for k in range(ultimo_n, 0, -1)):
+        if gravados >= teto or gravados + pulados >= teto_duro:
             break
-        anos = anos_candidatos(ano_corrente, ano_min, ano_max)
+        anos = anos_candidatos(ano_da_falha or ano_corrente, ano_min, ano_max)
         try:
             a, ficha = pesquisar_numerada(rede, especie, n, anos)
         except Exception as e:
             registrar_falha(falhas_path, {"numero": n, "anos_tentados": anos, "status": "rede",
                                           "motivo": str(e), "quando": dt.datetime.now().isoformat()})
             consecutivos_vazios += 1
-            n -= 1
             continue
         consultados += 1
         if not ficha:
@@ -1024,7 +1149,6 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
             if consecutivos_vazios >= 40 and n < ultimo_n - 400:
                 print("parada: 40 vazios consecutivos abaixo da janela em", n, flush=True)
                 break
-            n -= 1
             continue
         consecutivos_vazios = 0
         ano = ano_sil(ficha, n, a, especie)
@@ -1036,7 +1160,6 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
             registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "fora_da_janela",
                                           "motivo": f"{especie['rotulo']} {n}/{ano} posterior a {ano_max}",
                                           "quando": dt.datetime.now().isoformat()})
-            n -= 1
             continue
         stats = por_ano[str(ano)]
         stats["hits"] += 1
@@ -1049,7 +1172,6 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                                           "titulo": ficha.get("titulo"),
                                           "motivo": "ficha SIL sem data de promulgação",
                                           "quando": dt.datetime.now().isoformat()})
-            n -= 1
             continue
         if especie["data_na_ficha"]:
             stats["promulgadas"] += 1
@@ -1059,16 +1181,13 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
         if destino.exists():
             print("já existente", destino, flush=True)
             pulados += 1
-            n -= 1
             continue
         if {ficha.get("fonte"), url_ficha(especie["url"], n, ano)} & publicadas:
             print("já publicada em outra categoria", n, ano, flush=True)
             pulados += 1
-            n -= 1
             continue
         if so_mapear:
             print("mapa", n, ano, ficha.get("promulgacao"), flush=True)
-            n -= 1
             continue
         principal = doc_principal(ficha.get("docs") or [], n)
         if not principal:
@@ -1077,7 +1196,6 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                                           "titulo": ficha.get("titulo"),
                                           "motivo": "ficha sem binário oficial",
                                           "quando": dt.datetime.now().isoformat()})
-            n -= 1
             continue
         try:
             ext = os.path.splitext(principal["nome"])[1].lower() or ".doc"
@@ -1091,12 +1209,13 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                 raise ValueError(motivo)
             if not especie["reconhecivel"](corpo):
                 raise ValueError("corpo sem artigo inicial nem texto legislativo reconhecível")
-            if especie["data_na_ficha"]:
-                data = ficha["promulgacao"]
-                publicacao = ficha.get("publicacao")
-            else:
-                data = data_da_epigrafe(corpo, especie, n, ano)
-                publicacao = None
+            cadastro, publicacao = ((ficha["promulgacao"], ficha.get("publicacao")) if especie["data_na_ficha"]
+                                    else (None, None))
+            data, origem, destoa = data_da_norma(corpo, especie, n, ano, cadastro, publicacao)
+            publicacao = publicacao_da_norma(corpo, data, cadastro, publicacao)
+            if int(data[:4]) != ano:  # a ficha traz o ano errado
+                slug_md = f"{especie['categoria']}-{n}-{data[:4]}"
+                destino = destino.parent.parent / data[:4] / (slug_md + ".md")
             titulo = f"{especie['rotulo']} nº {numero_br(n)}, de {data_por_extenso(data)}"
             fonte = ficha.get("fonte") or url_ficha(especie["url"], n, ano)
             fonte_texto = url_download(principal["id"])
@@ -1116,13 +1235,14 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                 "versao_texto": (f"texto integral oficial do SIL da CMBH ({principal['nome']}); "
                                  + ((f"promulgação {data}" + (f" e publicação {publicacao}" if publicacao else ""))
                                     if especie["data_na_ficha"] else
-                                    f"data {data}, da epígrafe do texto (a ficha do SIL não traz data)")
+                                    f"data {data}, {origem} do texto (a ficha do SIL não traz data)")
                                  + "; não certifica atualização posterior"),
                 "fonte": fonte,
                 "fonte_texto": fonte_texto,
                 "sha256_fonte": hashlib.sha256(bruto).hexdigest(),
                 "sha256_texto": hashlib.sha256(corpo.encode()).hexdigest(),
                 "baixado_em": dt.date.today().isoformat(),
+                **destoa,
             })
             texto = gravar_md(destino, meta, corpo)
             anexos_gravados = []
@@ -1131,7 +1251,7 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                     continue
                 arq = pasta_fonte / cache_anexo(doc["nome"], slug_md, n)
                 try:
-                    binario = baixar(rede, doc["url"], arq, timeout=300)
+                    binario = baixar(rede, doc["url"], arq, timeout=300, anexo=True)
                 except Exception as e:
                     registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "anexo",
                                                   "arquivo_sil": doc["nome"], "motivo": str(e),
@@ -1159,7 +1279,7 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
                 "anexos": anexos_gravados,
                 "observacao": ("Varredura nº a nº no SIL (listagem só por ano vazia); "
                                + ("somente leis promulgadas" if especie["data_na_ficha"] else
-                                  "data da epígrafe do texto, conferida com o número e o ano da ficha")
+                                  f"data {origem} do texto, conferida com o número e o ano da ficha")
                                + "; anexos são binários da mesma norma."),
             }
             with (pasta_fonte / (slug_md + ".manifesto.json")).open("x") as f:
@@ -1170,9 +1290,10 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
             stats["falhas"] += 1
             registrar_falha(falhas_path, {"numero": n, "ano": ano, "status": "materializacao",
                                           "titulo": ficha.get("titulo"), "motivo": str(e),
+                                          "ementa_sil": ficha.get("ementa"), "arquivo_sil": principal["nome"],
+                                          "sil_id_doc_da_norma": principal["id"],
                                           "quando": dt.datetime.now().isoformat()})
             print("falha", n, ano, e, flush=True)
-        n -= 1
 
     ritmo = {
         "metodo": ("nº a nº via pesquisar.php (buscaViaUrl=1, gzip descomprimido); "
@@ -1296,6 +1417,8 @@ def main(argv=None):
     ap.add_argument("--inicio", type=int, help="retoma a descida neste número (inclusive)")
     ap.add_argument("--ano-inicio", type=int,
                     help="ano da norma do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
+    ap.add_argument("--falhas", action="store_true",
+                    help="repassa só as normas do _falhas.jsonl que continuam sem manifesto")
     ap.add_argument("--so-mapear", action="store_true")
     a = ap.parse_args(argv)
     if a.modo == "emendas":
@@ -1308,10 +1431,12 @@ def main(argv=None):
         ap.error("--teto deve ficar entre 1 e --teto-duro")
     if a.ano_inicio is not None and (a.inicio is None or not ano_min <= a.ano_inicio <= ano_max):
         ap.error("--ano-inicio pede --inicio e um ano dentro de --anos")
+    if a.falhas and (a.inicio is not None or a.ancora):
+        ap.error("--falhas não aceita --inicio nem --ancora")
     ritmo = materializar_numeradas(
         especie, ano_min=ano_min, ano_max=ano_max, teto=a.teto, teto_duro=a.teto_duro,
         ancora=int(num), ano_ancora=int(ano), so_mapear=a.so_mapear,
-        inicio=a.inicio, ano_inicio=a.ano_inicio)
+        inicio=a.inicio, ano_inicio=a.ano_inicio, so_falhas=a.falhas)
     print(json.dumps(ritmo, ensure_ascii=False), flush=True)
 
 

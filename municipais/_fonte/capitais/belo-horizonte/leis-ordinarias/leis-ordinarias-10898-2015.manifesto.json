@@ -1,0 +1,38 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10898",
+  "data": "2015-12-30",
+  "data_publicacao": null,
+  "titulo": "Lei nº 10.898, de 30 de dezembro de 2015",
+  "slug": "leis-ordinarias-10898-2015",
+  "arquivo_sil": "lei10898-atual.doc",
+  "ementa_sil": "Concede reajustes remuneratórios aos servidores e empregados públicos da administração direta e indireta do Poder Executivo e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10898/2015",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3bd52f2f0133",
+  "sil_id_doc_da_norma": "2c907f769a2f4485019a3bd52f2f0133",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2015/leis-ordinarias-10898-2015.md",
+  "sha256": "ff61c062573cd8364c00f4782a8044c42a92bf12b6f836e8a6cf7a77f749c1be",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10898-2015.doc",
+  "sha256_fonte": "f7a4d5144f35fe215afa84bb32c1ba77ce9a032d0c46c7077704c3ad012df8e3",
+  "sha256_corpo": "c61ac1bda84f5342f0a4e84dcfbcc7351112a88566539fe2846ba8bdb59365ab",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T06:02:46.570196",
+  "anexos": [
+    {
+      "nome": "lei10898-anexos-atual.doc",
+      "sil_id_doc_da_norma": "2c907f765b343655015b5e58d8610058",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765b343655015b5e58d8610058",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10898-anexos-atual.doc",
+      "sha256_fonte": "7c843b14c6782ef6011f27a8a839aa9d50142e567e825d5030b382bcaf700c89",
+      "bytes": 1598464
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma.",
+  "data_no_cadastro": "2016-03-10",
+  "observacao_data": "Data da epígrafe, que cabe na sequência dos números; o fecho do texto traz 29 de dezembro de 2015, e a ficha do SIL traz a da promulgação posterior de partes vetadas."
+}
