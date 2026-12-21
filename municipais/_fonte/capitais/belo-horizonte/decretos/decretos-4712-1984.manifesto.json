@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "4712",
+  "data": "1984-07-11",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 4.712, de 11 de julho de 1984",
+  "slug": "decretos-4712-1984",
+  "arquivo_sil": "dec4712.doc",
+  "ementa_sil": "Aprova as siglas dos Órgãos da Administração Direta da Prefeitura Municipal de Belo Horizonte, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/4712/1984",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea41930123102b355006a5",
+  "sil_id_doc_da_norma": "2c907f7622ea41930123102b355006a5",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/1984/decretos-4712-1984.md",
+  "sha256": "4025d39288ace1be61c592c44bfb18025c373f178500d3620132a711856c65c1",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-4712-1984.doc",
+  "sha256_fonte": "3b679c7b31c4c5763545a81b4a8cbd0af19754bf2f0070fd8163fedd0dec73ec",
+  "sha256_corpo": "a53c6179b10d641ef0848ccd58ceaf585953d9550cb1647335fc5f9a1ce251a8",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-21T15:57:52.215672",
+  "anexos": [
+    {
+      "nome": "dec4712-anexo.doc",
+      "sil_id_doc_da_norma": "2c907f7622ea41930123102ab84106a3",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea41930123102ab84106a3",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec4712-anexo.doc",
+      "sha256_fonte": "4a4f978e773e579f8453fd391fb5ca50f8cf0e690f2958781d0f796b63b5684f",
+      "bytes": 4107776
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}
