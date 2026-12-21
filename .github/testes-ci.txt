@@ -35,6 +35,7 @@ test_comum_datas_conferidas.py
 test_comum_celulas_word.py
 test_comum_campos_word.py
 test_comum_retencao_word.py
+test_comum_textutil.py
 test_numeracao_word.py
 test_palavras_coladas.py
 test_planilha_word.py
