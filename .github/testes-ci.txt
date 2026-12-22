@@ -42,6 +42,7 @@ test_comum_campos_word.py
 test_comum_retencao_word.py
 test_comum_textutil.py
 test_numeracao_word.py
+test_paginas_site.py
 test_palavras_coladas.py
 test_planilha_word.py
 test_tabela_trocada.py

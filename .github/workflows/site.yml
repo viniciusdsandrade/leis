@@ -1,6 +1,6 @@
 name: Site de consulta
 
-# Gera o catálogo do acervo (scripts/catalogo_site.py) e publica site/ no GitHub Pages.
+# Gera o catálogo do acervo (scripts/catalogo_site.py) e as páginas das normas (scripts/paginas_site.py) e publica site/ no GitHub Pages.
 # Roda a cada atualização da main e uma vez por dia; em pull request que mexe no site, só testa
 # e gera um catálogo pequeno, sem publicar.
 
@@ -14,7 +14,10 @@ on:
     paths:
       - site/**
       - scripts/catalogo_site.py
+      - scripts/marcacao_site.py
+      - scripts/paginas_site.py
       - scripts/test_catalogo_site.py
+      - scripts/test_paginas_site.py
       - .github/workflows/site.yml
 
 permissions:
@@ -39,17 +42,22 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/catalogo_site.py
+            /scripts/marcacao_site.py
+            /scripts/paginas_site.py
             /scripts/test_catalogo_site.py
+            /scripts/test_paginas_site.py
             /site/
 
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      - name: Testes do gerador e paridade dos termos com o site
-        run: python3 scripts/test_catalogo_site.py
+      - name: Testes do gerador, das páginas e da paridade com o leitor do site
+        run: |
+          python3 scripts/test_catalogo_site.py
+          python3 scripts/test_paginas_site.py
 
-      # o cache guarda o que foi extraído de cada blob: com ele, só os .md novos ou alterados são lidos
+      # o cache guarda o que foi extraído de cada blob: com ele, só são lidos os .md novos ou alterados e os das normas com página
       - name: Restaurar o cache do catálogo
         if: github.event_name != 'pull_request'
         uses: actions/cache/restore@v6

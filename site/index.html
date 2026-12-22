@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Legislação brasileira · consulta ao acervo</title>
-<meta name="description" content="Consulta ao acervo de legislação brasileira em texto aberto: Constituição, leis federais, estaduais e municipais, atos de reguladores e jurisprudência, com link para a fonte oficial.">
+<title>Legislação brasileira: leis federais, estaduais e municipais em texto aberto</title>
+<meta name="description" content="Pesquise e leia as leis do Brasil: Constituição, códigos, leis federais, estaduais e municipais, atos de reguladores e jurisprudência. Grátis, sem cadastro e com o link da fonte oficial.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0b5d45">
 <meta property="og:type" content="website">
@@ -23,6 +23,8 @@
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="Normas federais recentes" href="novidades.xml">
+<link rel="search" type="application/opensearchdescription+xml" title="Leis do Brasil" href="opensearch.xml">
+<!--dados-->
 <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <link rel="preload" href="fontes/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>
@@ -33,11 +35,20 @@
   try { tema = JSON.parse(localStorage.getItem('leis:tema')); } catch (e) { /* sem armazenamento */ }
   if (tema !== 'claro' && tema !== 'escuro') tema = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
   document.documentElement.setAttribute('data-tema', tema);
+
+  /* /leis/?q=palavra abre a busca: é o endereço do formulário das páginas estáticas e do buscador do navegador (opensearch.xml) */
+  var pedido = window.URLSearchParams ? new URLSearchParams(location.search) : null, busca = [];
+  if (pedido && pedido.get('q') && location.hash.length < 3) {
+    ['q', 'em', 'tipo', 'de', 'ate', 'vigor', 'ordem'].forEach(function (k) { if (pedido.get(k)) busca.push(k + '=' + encodeURIComponent(pedido.get(k))); });
+    history.replaceState(null, '', location.pathname + '#/busca?' + busca.join('&'));
+  }
+  /* a capa vem no HTML; quem abre uma norma ou uma busca não deve vê-la passar */
+  document.documentElement.className = 'js' + (location.hash.indexOf('#/') === 0 && location.hash.length > 2 ? ' rota-interna' : '');
 })();
 </script>
 <link rel="stylesheet" href="estilo.css">
 </head>
-<body>
+<body class="busca-na-pagina">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
   <div class="env topo-linha">
@@ -72,8 +83,75 @@
 </header>
 
 <main id="conteudo" class="env" tabindex="-1">
-  <div id="app"></div>
-  <noscript><p class="aviso">Esta página precisa de JavaScript para consultar o acervo. Os textos também estão no <a href="https://github.com/viniciusdsandrade/leis">repositório no GitHub</a>.</p></noscript>
+  <div id="app">
+    <!-- A capa. scripts/paginas_site.py troca cada marca de comentário pelos números e pelas listas do acervo; telaInicio(), em app.js,
+         liga a busca, o histórico e o gráfico ao que já está aqui. -->
+    <div id="capa">
+      <section class="heroi">
+        <div class="heroi-texto">
+          <p class="sobretitulo">Acervo aberto · atualizado em <!--atualizado--></p>
+          <h1>Legislação brasileira em <span class="grifo">texto aberto</span>, num lugar só</h1>
+          <p class="heroi-apoio"><!--total--> normas, cada uma com o link para a fonte oficial: a Constituição, leis federais, estaduais e municipais, atos de órgãos reguladores e jurisprudência.</p>
+          <form class="busca busca-grande" role="search" action="./" aria-label="Buscar no acervo por número, ano ou palavras da ementa">
+            <label class="visualmente-oculto" for="q-capa">Buscar no acervo por número, ano ou palavras da ementa</label>
+            <div class="busca-caixa">
+              <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+              <input id="q-capa" name="q" type="search" placeholder="Assunto ou nº da lei" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+              <button class="botao primario" type="submit">Buscar</button>
+            </div>
+            <div class="sugestoes" role="listbox" aria-label="Sugestões" hidden></div>
+          </form>
+          <noscript><p class="nota-local">A busca precisa de JavaScript. Sem ele, use as listas desta página ou o <a href="https://github.com/viniciusdsandrade/leis">repositório no GitHub</a>.</p></noscript>
+          <p class="exemplos"><span>Exemplos:</span>
+            <a href="#/busca?q=vira-lata%20caramelo">vira-lata caramelo</a>
+            <a href="#/busca?q=meia-entrada">meia-entrada</a>
+            <a href="#/busca?q=capital%20do%20churrasco">capital do churrasco</a>
+            <a href="#/busca?q=material%20escolar">material escolar</a>
+            <a href="#/busca?q=Lei%208.078%2F1990">Lei 8.078/1990</a>
+            <a href="#/busca?q=imposto%20de%20renda">imposto de renda</a></p>
+        </div>
+        <!--painel-->
+      </section>
+
+      <section class="bloco antes" aria-labelledby="t-curiosas">
+        <div class="bloco-cabeca"><h2 id="t-curiosas">Tem lei sobre isso. Aposta?</h2><a class="botao fantasma" href="curiosidades">Ver mais leis curiosas</a></div>
+        <ul class="recentes curiosas"><!--curiosas--></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="t-codigos">
+        <div class="bloco-cabeca"><h2 id="t-codigos">Códigos e leis de referência</h2><button class="botao fantasma" id="todos-os-codigos" type="button" aria-expanded="false" hidden>Mostrar todos</button></div>
+        <ul class="codigos"><!--codigos--></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="t-novas">
+        <div class="bloco-cabeca"><h2 id="t-novas">Normas federais mais recentes</h2><a class="botao fantasma" href="novidades.xml" title="Endereço para acompanhar por um leitor de RSS">Acompanhar por RSS</a></div>
+        <ul class="normas"><!--novas--></ul>
+      </section>
+
+      <section class="bloco" aria-labelledby="t-areas">
+        <div class="bloco-cabeca"><h2 id="t-areas">Navegar pelo acervo</h2><a class="botao fantasma" href="#/cobertura">Ver o que o acervo cobre</a></div>
+        <ul class="areas"><!--areas--></ul>
+      </section>
+
+      <section class="bloco garantias" aria-label="Como ler este acervo">
+        <div class="garantia">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.6 7 9.5 4.1-1.9 7-5.2 7-9.5V6z"/><path d="m9 12 2.2 2.2L15 10.5"/></svg>
+          <h2>A fonte oficial em cada norma</h2>
+          <p>Cada texto leva ao lugar de onde veio: Planalto, Senado, assembleias, câmaras e diários oficiais. O que está aqui é informativo; na dúvida, vale a publicação oficial.</p>
+        </div>
+        <div class="garantia">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2v.01"/></svg>
+          <h2>Avisos de qualidade à vista</h2>
+          <p>Normas sem vigor, textos lidos por OCR e textos ainda não conferidos por inteiro aparecem marcados<!--qualidade-->.</p>
+        </div>
+        <div class="garantia">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6.5" cy="6" r="2"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="9" r="2"/><path d="M6.5 8v8M17.5 11c0 3-4 3.5-11 4"/></svg>
+          <h2>Aberto e versionado</h2>
+          <p>O acervo é um <a href="https://github.com/viniciusdsandrade/leis">repositório público no GitHub</a>, em Markdown: dá para baixar tudo, citar um arquivo exato e acompanhar o histórico de cada norma.</p>
+        </div>
+      </section>
+    </div>
+  </div>
 </main>
 
 <div id="anuncio" class="visualmente-oculto" role="status" aria-live="polite"></div>
@@ -90,6 +168,7 @@
     </div>
     <div>
       <p id="rodape-acervo"></p>
+      <p><a href="federal/">Federal</a> · <a href="estaduais/">Estados</a> · <a href="municipais/">Municípios</a> · <a href="curiosidades">Leis curiosas</a> · <a href="llms.txt">Para agentes de IA</a></p>
       <p class="rodape-atalho">Atalho de teclado: a tecla <kbd>/</kbd> leva à busca. <button type="button" id="alternar-atalho">Desligar o atalho</button></p>
     </div>
   </div>

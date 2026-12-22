@@ -21,10 +21,13 @@ Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
     novidades.xml                    feed Atom das normas federais mais recentes (só com --estatico)
     dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
     dados/<versão>/datas.json        ano e vigência de cada norma, em sequências na ordem dos ids
-    dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
-    dados/<versão>/r/<pasta>.json    relações das normas da pasta com as outras (só na pasta federal)
-    dados/<versão>/b/<prefixo>.json  índice invertido dos termos com o mesmo prefixo
-    dados/<versão>/t/<termo>.json    lista de um termo frequente
+    dados/<versão>/p/<pasta>.json.gz    normas da pasta (`p/_raiz.json.gz` para a Constituição)
+    dados/<versão>/r/<pasta>.json.gz    relações das normas da pasta com as outras (só na pasta federal)
+    dados/<versão>/b/<prefixo>.json.gz  índice invertido dos termos com o mesmo prefixo
+    dados/<versão>/t/<termo>.json.gz    lista de um termo frequente
+    *.html, sitemap.xml, llms.txt…   a capa e as páginas das normas (paginas_site.py; só com --estatico)
+
+O que há em p/, r/, b/ e t/ sai em gzip: são 550 MB abertos e 115 MB assim, e o GitHub Pages aceita 1 GB por site.
 
 Ids: as pastas em pré-ordem, ordenadas pelos componentes do caminho, e, dentro de cada pasta, os
 arquivos em ordem de nome. Assim cada subárvore é um intervalo contíguo de ids, o que dá ao
@@ -52,7 +55,15 @@ from array import array
 from xml.sax.saxutils import escape
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AREAS = ("federal", "estaduais", "municipais", "reguladores", "jurisprudencia", "tratados")
+sys.path.append(os.path.join(RAIZ, "scripts"))  # python3 -I não procura módulos na pasta do script
+AREAS = {  # as pastas do acervo, na ordem em que o site as mostra, e o que há em cada uma
+    "federal": "Leis, decretos, decretos-leis, medidas provisórias e emendas, de 1822 a hoje.",
+    "estaduais": "Constituições e legislação das 27 unidades da federação.",
+    "municipais": "Leis orgânicas, leis, decretos e resoluções municipais.",
+    "reguladores": "Atos de agências, conselhos e ministérios: CONTRAN, ANVISA, Receita, Banco Central…",
+    "jurisprudencia": "Súmulas, repercussão geral, recursos repetitivos, incidentes de demandas repetitivas e controle concentrado, dos tribunais superiores, regionais e estaduais.",
+    "tratados": "Tratados internacionais internalizados.",
+}
 SOLTOS = ("constituicao.md",)
 PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
 RELACOES = "federal/_relacoes/"  # relacoes_federais.py
@@ -624,7 +635,7 @@ def ler_relacoes(repo, itens, normas):
 
 
 def relacoes_da_pasta(pasta, stems, sofre, faz, normas):
-    """O arquivo r/<pasta>.json: {"n": [[caminho, título, data], ...], "r": {arquivo: [o que sofre, o que faz, quantas são ao todo]}}, em que
+    """O arquivo r/<pasta>.json.gz: {"n": [[caminho, título, data], ...], "r": {arquivo: [o que sofre, o que faz, quantas são ao todo]}}, em que
     cada relação é [posição em "n", {letra: dispositivos}], da mais recente para a mais antiga. None sem relação nenhuma."""
     outras, lugar, r = [], {}, {}
 
@@ -715,13 +726,15 @@ def chave_pasta(pasta):
 
 
 def arquivo_pasta(pasta, tipo="p"):
-    return tipo + "/" + (pasta or "_raiz") + ".json"
+    return tipo + "/" + (pasta or "_raiz") + ".json.gz"
 
 
 def gravar_json(caminho, dados):
+    """Grava em gzip se o nome termina em .gz; sem a hora no cabeçalho, para o mesmo conteúdo dar sempre os mesmos bytes."""
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
-    with open(caminho, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+    bruto = json.dumps(dados, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    with open(caminho, "wb") as f:
+        f.write(gzip.compress(bruto, 9, mtime=0) if caminho.endswith(".gz") else bruto)
 
 
 def sequencias(valores):
@@ -755,12 +768,14 @@ def normas_recentes(por_pasta_docs, hoje):
     return lista[:RECENTES_NO_FEED]
 
 
-def feed(recentes, url, data_commit):
-    """O Atom das normas recentes. A data de cada entrada é a da norma, e não a da coleta."""
+def feed(recentes, url, data_commit, link=None):
+    """O Atom das normas recentes. A data de cada entrada é a da norma, e não a da coleta. `link` dá o endereço da norma (sem ele, o do
+    leitor); o id é sempre o do leitor, para a entrada não voltar como nova quando a norma ganha página."""
+    link = link or (lambda caminho: f"{url}#/d/{caminho}.md")
     entradas = "".join(f"""<entry>
 <id>{escape(url)}#/d/{escape(pasta)}/{escape(d[0])}.md</id>
 <title>{escape(d[1])}</title>
-<link href="{escape(url)}#/d/{escape(pasta)}/{escape(d[0])}.md"/>
+<link href="{escape(link(f'{pasta}/{d[0]}'))}"/>
 <updated>{d[3]}T00:00:00-03:00</updated>
 <summary>{escape(d[2])}</summary>
 </entry>
@@ -775,6 +790,12 @@ def feed(recentes, url, data_commit):
 <author><name>Legislação brasileira em texto aberto</name></author>
 {entradas}</feed>
 """
+
+
+def versao_do_arquivo(arquivo):
+    """"?v=<hash do conteúdo>", para o endereço de um .js ou .css."""
+    with open(arquivo, "rb") as f:
+        return "?v=" + hashlib.sha256(f.read()).hexdigest()[:10]
 
 
 def versionar_referencias(pagina, estatico):
@@ -792,8 +813,7 @@ def versionar_referencias(pagina, estatico):
         arquivo = os.path.join(estatico, m.group(2))
         if not os.path.isfile(arquivo):
             return m.group(0)
-        with open(arquivo, "rb") as f:
-            return "%s%s?v=%s%s" % (m.group(1), m.group(2), hashlib.sha256(f.read()).hexdigest()[:10], m.group(3))
+        return m.group(1) + m.group(2) + versao_do_arquivo(arquivo) + m.group(3)
 
     with open(pagina, "w", encoding="utf-8") as f:
         f.write(REFERENCIA.sub(versionar, html))
@@ -806,6 +826,11 @@ def endereco_do_site(pagina):
     with open(pagina, encoding="utf-8") as f:
         m = re.search(r'<meta property="og:url" content="([^"]+/)">', f.read())
     return m and m[1]
+
+
+def tamanho_da_pasta(pasta):
+    """Bytes de tudo o que há na pasta, com 1 KB por arquivo pelo que o pacote da publicação acrescenta."""
+    return sum(1024 + os.path.getsize(os.path.join(raiz, nome)) for raiz, _dirs, arquivos in os.walk(pasta) for nome in arquivos)
 
 
 def repo_github(repo):
@@ -852,6 +877,12 @@ def gerar(args):
     if args.buscar_ausentes:
         buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias + itens_relacoes], args.lote)
     pendentes = ler_pendencias(repo, itens_pendencias)
+    endereco = args.estatico and endereco_do_site(os.path.join(args.estatico, "index.html"))
+    repo_publico = args.repo_github or repo_github(repo)
+    site = None
+    if endereco and os.path.isfile(os.path.join(args.estatico, "destaques.json")):
+        import paginas_site  # só quem gera o site inteiro precisa dele
+        site = paginas_site.Site(sys.modules[__name__], saida, args.estatico, endereco, repo_publico, data_commit, pendentes)
 
     novos, usados = {}, {}
     # a ementa do acórdão pode passar do limite: vem depois da decisão, no fim do registro em JSON
@@ -884,6 +915,8 @@ def gerar(args):
             if caminho in pendentes:
                 marcas |= PENDENTE
                 pend[len(docs)] = pendentes[caminho]
+            if site:
+                site.considerar(caminho, blob, reg, marcas)
             if tipo not in tipos:
                 tipos.append(tipo)
             if len(resumo) > LIMITE_RESUMO:
@@ -914,6 +947,7 @@ def gerar(args):
         raise RuntimeError("git cat-file devolveu blobs a mais")
 
     com_relacoes = set()
+    sofre, faz = {}, {}
     if itens_relacoes:
         sofre, faz = ler_relacoes(repo, itens_relacoes, federais)
         for pasta in pastas:
@@ -923,7 +957,7 @@ def gerar(args):
                 com_relacoes.add(pasta)
                 contagem["com_relacoes"] += len(dados["r"])
 
-    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, x: 1 se há r/<pasta>.json, s: filhos}
+    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, x: 1 se há r/<pasta>.json.gz, s: filhos}
     rotulo_municipio = {k: c.most_common(1)[0][0] for k, c in municipios.items()}
     raiz = {"n": "", "t": 0, "i": 0, "s": []}
     nos = {(): raiz}
@@ -935,6 +969,8 @@ def gerar(args):
                 r = rotulo(partes[:k], rotulo_municipio)
                 if r and r != partes[k - 1]:
                     no["r"] = r
+                if partes[:k] == partes[:1] and partes[0] in AREAS:
+                    no["d"] = AREAS[partes[0]]
                 no.update({"t": 0, "i": None, "s": []})
                 nos[partes[:k - 1]]["s"].append(no)
                 nos[partes[:k]] = no
@@ -958,36 +994,33 @@ def gerar(args):
 
     # índice invertido: termos agrupados por prefixo; listas grandes em arquivo próprio
     # no balde, cada termo leva a lista de ids em deltas ou, se ela for grande, o número de ids e a
-    # lista em t/<termo>.json
+    # lista em t/<termo>.json.gz
     baldes = collections.defaultdict(dict)
     proprios = tamanho_indice = 0
-    os.makedirs(os.path.join(base, "t"), exist_ok=True)
     for termo in sorted(postings):
         lista = deltas(postings[termo])
         texto = json.dumps(lista, separators=(",", ":"))
         tamanho_indice += len(texto)
         if len(texto) > LIMITE_BALDE:
             proprios += 1
-            with open(os.path.join(base, "t", termo + ".json"), "w", encoding="utf-8") as f:
-                f.write(texto)
+            gravar_json(os.path.join(base, "t", termo + ".json.gz"), lista)
             baldes[termo[:PREFIXO]][termo] = len(lista)
         else:
             baldes[termo[:PREFIXO]][termo] = lista
     for prefixo, termos_balde in baldes.items():
-        gravar_json(os.path.join(base, "b", prefixo + ".json"), termos_balde)
+        gravar_json(os.path.join(base, "b", prefixo + ".json.gz"), termos_balde)
 
     frequentes = sorted(postings, key=lambda t: -len(postings[t]))[:40]
     recentes = normas_recentes(docs_federais, data_commit[:10])
     estado = {
         "versao": versao, "commit": commit, "data_commit": data_commit,
         "gerado_em": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
-        "repo": args.repo_github or repo_github(repo), "total": total, "pastas": len(pastas),
+        "repo": repo_publico, "total": total, "pastas": len(pastas),
         "marcas": {"sem_vigor": SEM_VIGOR, "inicio_do_texto": INICIO_DO_TEXTO, "ocr": OCR, "pendente": PENDENTE},
-        "contagem": dict(contagem), "recentes": recentes[:RECENTES_NA_CAPA],
+        "contagem": dict(contagem),
         "busca": {"versao_termos": VERSAO_TERMOS, "prefixo": PREFIXO, "stop": sorted(STOP),
                   "termos": len(postings), "arquivos_proprios": proprios, "baldes": len(baldes)},
     }
-    gravar_json(os.path.join(base, "estado.json"), estado)
     gravar_json(os.path.join(saida, "dados", "atual.json"),
                 {"versao": versao, "commit": commit, "data_commit": data_commit, "gerado_em": estado["gerado_em"]})
 
@@ -999,11 +1032,31 @@ def gerar(args):
                 os.makedirs(os.path.dirname(destino), exist_ok=True)
                 shutil.copyfile(origem, destino)
         versionar_referencias(os.path.join(saida, "index.html"), args.estatico)
-        url = endereco_do_site(os.path.join(saida, "index.html"))
-        if url:
-            with open(os.path.join(saida, "novidades.xml"), "w", encoding="utf-8") as f:
-                f.write(feed(recentes, url, data_commit))
         open(os.path.join(saida, ".nojekyll"), "w").close()
+
+    if site:
+        blobs = site.escolher(sofre, faz, federais, docs_federais)
+        if args.buscar_ausentes:
+            buscar_ausentes(repo, blobs, args.lote)
+        cortadas = site.caber(ler_blobs(repo, blobs, inteiros=set(blobs)), tamanho_da_pasta(saida))
+        if cortadas:
+            print(f"aviso: {cortadas} normas ficaram sem página, por falta de espaço no site", file=sys.stderr)
+        contas = site.escrever(raiz, rotulo_municipio, contagem, recentes[:RECENTES_NA_CAPA], total)
+        for pasta, com_pagina in site.por_pasta.items():  # a marca que diz ao leitor do site que a norma tem página
+            arquivo = os.path.join(base, arquivo_pasta(pasta))
+            with gzip.open(arquivo, "rt", encoding="utf-8") as f:
+                dados = json.load(f)
+            nomes = {n.arquivo for n in com_pagina}
+            for doc in dados["docs"]:
+                doc[6] |= paginas_site.TEM_PAGINA if doc[0] in nomes else 0
+            gravar_json(arquivo, dados)
+        estado["marcas"]["pagina"], estado["paginas"] = paginas_site.TEM_PAGINA, contas["paginas"]
+        estado["codigos"] = [[d["sigla"], d["nome"], d["ref"], d["caminho"] + ".md", [d["slug"], *d.get("apelidos", ()), *d.get("buscas", ())]] for d in site.destaques["codigos"]]
+        contagem.update(contas)
+    if endereco:
+        with open(os.path.join(saida, "novidades.xml"), "w", encoding="utf-8") as f:
+            f.write(feed(recentes, endereco, data_commit, site and (lambda caminho: site.link(endereco, caminho))))
+    gravar_json(os.path.join(base, "estado.json"), estado)
 
     if args.cache:
         gravar_cache(args.cache, usados)
