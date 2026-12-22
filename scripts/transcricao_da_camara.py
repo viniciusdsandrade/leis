@@ -53,8 +53,10 @@ DESTA = re.compile(r"(?i).{0,40}?\banex[oa]s?\b.{0,40}?\b" + _DESTA)
 ANEXO_DE_OUTRA = re.compile(r"(?i)[^;]{0,60}?\banex[oa]s?\b(?:(?!\bdest[ea]\b)[^;]){0,60}?\b(?:d[ao]s?|à|a|ao|integrantes? d[ao]|parte d[ao])\s+"
                             r"(?:mesm[ao] |referid[ao] |citad[ao] )?(?:lei|decreto|resolução|loman|edital|constituição|portaria)\b(?! complementar (?:art|§))")
 ALTERA_OUTRA = re.compile(r"(?i)\b(?:alter|modific|acresc|inclu[ií]|revog|nova redação|retific|ratific|prorrog)\w*\b.{0,160}?\b(?:lei|decreto)\b")
-REVOGADA = re.compile(r"(?im)^\W*(?:a partir de [\d./º]+,? (?:fica )?|(?:esta )?lei (?:foi )?)?(revogada (?:integralmente |totalmente )?pel[ao]s? "
-                      r"(?:lei|decreto|emenda|loman)[^\n]*)$")
+# as notas da Câmara saem num parágrafo só, depois do fecho: "Este texto não substitui o publicado no DOM de 30.04.2008 – Edição
+# n. 1951, Ano IX. Revogada pela Lei n. 2.313 de 03.05.2018. Publicada no DOM de 03.05.2018."
+REVOGADA = re.compile(r"(?im)(?:^\W*|[.;:)]\s+|(?<=\w)\s(?=(?-i:Revogada)))(?:a partir de [\d./º]+,? (?:fica )?|(?:esta )?lei (?:foi )?)?(revogada (?:integralmente |totalmente )?"
+                      r"pel[ao]s? (?:lei|decreto|emenda|loman)[^\n]*?)(?=\W*\bpublicad[ao]\b|\.\s+[A-ZÀ-Ü]|\.?\W*$)")
 
 
 def _limpas(texto):
@@ -306,5 +308,22 @@ def situacao(corpo):
     m = REVOGADA.search(notas)
     if not m or re.search(r"(?i)repristinad", notas[m.end():]):
         return ""
-    frase = re.split(r"\.\s+(?=Publicad)|\s+[Pp]ublicad[ao]\b", m.group(1))[0].strip(" .,")
+    frase = m.group(1).strip(" .,:")
+    if frase.lower().endswith("pelas leis"):  # "Revogada pelas Leis:", com uma lei por linha
+        leis = re.findall(r"(?i)\blei (n[.º°]*\s*[\d.]+\d,? de [\d.]*\d(?: de \w+ de \d{4})?)", notas[m.end():])
+        frase += " " + " e ".join(filter(None, [", ".join(leis[:-1]), *leis[-1:]])) if leis else ""
     return frase[0].upper() + frase[1:]
+
+
+PROMULGACAO = re.compile(r"(?i)\bfa[çc]o saber\b|\bpromulg[ao]\b.{0,40}\blei\b|\(\s*D\.?O\.?M\.?\s*\d")
+
+
+def de_outro_ato(corpo, alertas):
+    """Dos `alertas` de granularidade_sapl.alertas_multiplos_atos, os que apontam outro ato dentro do texto. A transcrição abre com
+    a epígrafe da norma e já veio cortada no fecho; a de outra norma no meio dela é a nota de alteração que quebrou a linha
+    ("(Redação dada pela / Lei n. 2.404, de 16 de janeiro de 2019. Publicada no DOM…"), a lista "Alterada pelas Leis:" ou o título
+    de um quadro ("SUBSÍDIOS… REFERENTE À / LEI N. 1.223"). Outro ato abre o texto ou traz, depois da fórmula de promulgação da norma, a
+    sua."""
+    propria = PROMULGACAO.search(corpo)
+    return [a for a in alertas if a["posicao_no_corpo"] < 60 or propria and propria.start() < a["posicao_no_corpo"]
+            and PROMULGACAO.search(corpo, a["posicao_no_corpo"], a["posicao_no_corpo"] + 1500)]

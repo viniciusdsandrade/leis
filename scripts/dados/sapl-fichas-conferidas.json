@@ -1323,5 +1323,13 @@
    "data": "2026-11-04",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 03/11/2026."
   }
+ },
+ "sapl.cmm.am.gov.br": {
+  "4812": {
+   "sha256_fonte": "b327625fc0bb03151749f16887aa91a3da882dae2d35e91d4ea975d42d45d5bd",
+   "epigrafes_conferidas": [
+    "101"
+   ]
+  }
  }
 }

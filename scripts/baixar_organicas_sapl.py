@@ -934,6 +934,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 notas_texto.append(troca["nota"])
                             granularidade = [a for a in alertas_multiplos_atos(corpo, tipo["descricao"], n["numero"])
                                              if a["epigrafe_diversa"][1] not in conferida.get("epigrafes_conferidas", ())]
+                            if recorte:
+                                granularidade = transcricao_da_camara.de_outro_ato(corpo, granularidade)
                             outras_publicacoes = alertas_outras_publicacoes(corpo)
                             if outras_publicacoes:
                                 raise RuntimeError("possível aviso/extrato de outra publicação no anexo; revisar: " + json.dumps(outras_publicacoes, ensure_ascii=False))
@@ -985,7 +987,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             titulo = n["__str__"]
                             meta = {"titulo": titulo, "tipo": tipo_canonico, "tipo_na_fonte": tipo["descricao"],
                                     "numero": numero, "data": data, "municipio": nome, "uf": uf,
-                                    "codigo_ibge": str(codigo), "versao_texto": "; ".join(filter(None, ["texto integral anexado no SAPL municipal", sem_html(n.get("observacao") or ""), *notas_texto])) if notas_texto else "texto integral anexado no SAPL municipal; " + sem_html(n.get("observacao") or ""),
+                                    "codigo_ibge": str(codigo), "versao_texto": "; ".join(filter(None, ["texto integral anexado no SAPL municipal", " ".join(sem_html(n.get("observacao") or "").split()), *notas_texto])) if notas_texto else "texto integral anexado no SAPL municipal; " + " ".join(sem_html(n.get("observacao") or "").split()),
                                     "fonte": identity, "fonte_texto": url,
                                     "sha256_fonte": hashlib.sha256(b).hexdigest(), "sha256_texto": digest,
                                     "baixado_em": dt.date.today().isoformat()}

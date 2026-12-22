@@ -324,11 +324,17 @@ class TextoDaLei(unittest.TestCase):
         nota = "Este texto não substitui o publicado no DOM de 02.07.2019 – Edição n. 4629, Ano XX."
         for depois, situacao in (
                 ("Revogada pela Lei n. 2.416, de 29.01.2019. Publicada no DOM de 29.01.2019.", "Revogada pela Lei n. 2.416, de 29.01.2019"),
+                ("Vide Lei n. 1.126, de 05.06.2007. Publicada no DOM de 06.06.2007. Revogada pela Lei 1314 de 04.03.2009 publicada no DOM de 04.03.2009.",
+                 "Revogada pela Lei 1314 de 04.03.2009"),
+                ("A partir de 01.01.2018, fica revogada pela Lei n. 2.251, de 02.10.2017, Publicada no DOM de 02.10.2017", "Revogada pela Lei n. 2.251, de 02.10.2017"),
+                ("Revogada pelas Leis:\nLei n. 2290, de 28.12.2017, Publicada no DOM de 28.12.2017. Edição n. 4.273.\nLei n. 2292, de 28.12.2017, Publicada no DOM.",
+                 "Revogada pelas Leis n. 2290, de 28.12.2017 e n. 2292, de 28.12.2017"),
                 ("Alterada pela Lei n. 566, de 20.03.2024.", ""),
                 ("Revogada parcialmente pela Lei n. 566, de 20.03.2024.", ""),
                 ("Revogada pela Lei n. 566, de 20.03.2024.\n\nRepristinada pela Lei n. 590, de 13.12.2024.", "")):
             with self.subTest(depois):
-                self.assertEqual(casa.situacao(f"**Art. 1.º** Fica revogada pela Lei n. 1.\n\n{nota}\n\n{depois}\n"), situacao)
+                for junta in ("\n\n", " "):  # o conversor junta as notas num parágrafo
+                    self.assertEqual(casa.situacao(f"**Art. 1.º** Fica revogada pela Lei n. 1.\n\n{nota}{junta}{depois}\n"), situacao)
 
 
 class RecorteDoPdf(unittest.TestCase):
@@ -384,6 +390,19 @@ class RecorteDoPdf(unittest.TestCase):
         self.assertIn("Este texto não substitui o publicado no DOM", corpo)
         self.assertNotIn("3.727", corpo)
         self.assertNotIn("segunda-feira", corpo)
+
+
+class OutroAto(unittest.TestCase):
+    def test_citacao_nao_e_outro_ato(self):
+        lei = "LEI N. 1.955, DE 29 DE DEZEMBRO DE 2014\n\nALTERA a\n\n{}FAÇO SABER que decretou\n\n**Art. 1.º** Fica criado o cargo.\n\n"
+        def outros(resto, antes=lei.format("")):
+            return len(casa.de_outro_ato(antes + resto, [{"posicao_no_corpo": len(antes)}]))
+        self.assertEqual(outros("Lei n. 2.404, de 16 de janeiro de 2019. Publicada no DOM de 16.01.2019 – Edição n. 4.518, Ano XX.\n"), 0)
+        self.assertEqual(outros("LEI N. 1.223, DE 26 DE MARÇO DE 2008\n\nANEXO II\n"), 0)
+        self.assertEqual(outros("LEI N. 1.956, DE 29 DE DEZEMBRO DE 2014\n\nO PREFEITO DE MANAUS, FAÇO SABER que o Poder Legislativo decretou\n"), 1)
+        self.assertEqual(outros("LEI N. 3.732, DE 4 DE DEZEMBRO DE 2026 (DOM 04.12.2026 – N. 6451)\n\n**Art. 1.º** Fica.\n", ""), 1)
+        citada = lei.format("Lei n. 175, de 10.3.93, e dá outras providências.\n\n")  # na ementa, antes da fórmula da própria lei
+        self.assertEqual(casa.de_outro_ato(citada, [{"posicao_no_corpo": citada.index("Lei n. 175") + 20}]), [])
 
 
 if __name__ == "__main__":
