@@ -86,6 +86,9 @@ class Documento(unittest.TestCase):
         self.assertIn("\nrevogada: true\nobservacao_fonte: \"Revogado pelo Decreto nº 11.585, de 2023. O Planalto risca", texto)
         self.assertIn(f'\nversao_texto: "original"\nurn: "{INFO["urn"]}"\nfonte: "{URL}"\n', texto)
         self.assertEqual((imagens, faltam), (0, []))
+        self.assertNotIn("forca_legal_fonte", texto)
+        texto, _, _ = planalto.documento(D, INFO, pagina(), URL, forca=["NotInForce"])
+        self.assertIn('\nrevogada: null\nforca_legal_fonte: "[\\"NotInForce\\"]"\nfonte_metadados: "https://normas.leg.br/api/public/normas?urn=', texto)
 
     def test_anexo_em_arquivo_proprio(self):
         ancora = ('<p><a href="Anexos/AND8025.htm#i">Anexo I</a> <a href="Anexos/AND8025.htm#ii">Anexo II</a> <a href="Anexos/T1.pdf">PDF</a> '
@@ -137,6 +140,10 @@ class Registro(unittest.TestCase):
             self.assertEqual(novos[0]["sha256_md"], hashlib.sha256(b"a").hexdigest())
             self.assertEqual(novos[0]["evidencia"]["trecho"], {"anexos": ["VI.htm"]})
             self.assertEqual(retirados, [])
+            (raiz / "federal/decretos/2013/b.md").write_text("b, gravado de novo")
+            self.assertEqual(lacunas.atualizar(raiz, "2026-12-21"), ([], []))
+            self.assertEqual(pendencias_integralidade.carregar(raiz)["federal/decretos/2013/b.md"]["sha256_md"],
+                             hashlib.sha256("b, gravado de novo".encode()).hexdigest())
             anexos.write_text("")
             self.assertEqual(lacunas.atualizar(raiz, "2026-12-21"), ([], ["federal/decretos/2013/a.md"]))
             self.assertEqual(sorted(pendencias_integralidade.carregar(raiz)), ["federal/decretos/2013/b.md", "federal/decretos/2013/c.md"])

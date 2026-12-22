@@ -28,11 +28,12 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import baixar_federal as federal  # noqa: E402
-from comum import Rede, decodificar, extrair_texto, yaml_str  # noqa: E402
+from comum import Limitador, decodificar, extrair_texto, yaml_str  # noqa: E402
 from html2md import convert  # noqa: E402
 from identidade_decreto import extrair_epigrafe_decreto, numero_normalizado  # noqa: E402
 from integridade_anexos_decreto import anexo_proprio_ausente  # noqa: E402
 from integridade_html_federal import Visivel  # noqa: E402
+from robots_txt import RedeConformeRobots  # noqa: E402
 
 BASE = "https://www.planalto.gov.br/ccivil_03/"
 FORA_DO_TEXTO = re.compile(r"<(script|style)\b.*?</\1\s*>|<!--.*?-->|<!\[.*?\]>", re.I | re.S)
@@ -157,11 +158,11 @@ def corpo_do_anexo(bruto, tipo, arquivo, sem_risco):
     return texto, imagens
 
 
-def documento(d, info, pagina, url, ler_anexo=None, anexo_pendente=False):
+def documento(d, info, pagina, url, ler_anexo=None, anexo_pendente=False, forca=None):
     """(arquivo do decreto, número de imagens sem transcrição, anexos que faltam), ou ValueError com o que impede a gravação.
 
     `ler_anexo(nome)` dá o conteúdo e o content-type de um arquivo de anexo da página. Sem `anexo_pendente`, o decreto que ficaria
-    sem algum anexo não é gravado."""
+    sem algum anexo não é gravado. `forca` é a situação do decreto na base do Senado."""
     numero = federal.numero_oficial(d)
     corpo, revogacao, imagens = corpo_da_pagina(pagina, numero)
     encontrada = extrair_epigrafe_decreto(corpo)
@@ -188,6 +189,8 @@ def documento(d, info, pagina, url, ler_anexo=None, anexo_pendente=False):
     versao = "original" if not ALTERACAO.search(corpo) else "compilada até a revogação" if revogacao else "compilada (texto vigente)"
     cab = ["---", f"titulo: {yaml_str(d['normaNome'].strip())}", f"tipo: {yaml_str(info['nome'])}", f"numero: {yaml_str(numero)}",
            f"data: {info['data']}", f"ementa: {yaml_str((d.get('ementa') or '').strip())}", f"revogada: {'true' if revogacao else 'null'}"]
+    if forca is not None:
+        cab += [f"forca_legal_fonte: {yaml_str(json.dumps(forca))}", f"fonte_metadados: {yaml_str(federal.API_NORMA.format(info['urn']))}"]
     if revogacao:
         cab.append(f"observacao_fonte: {yaml_str(f'{revogacao}. {SEM_O_RISCO}')}")
     if imagens:
@@ -235,7 +238,9 @@ def baixar(rede, d, info, anexo_pendente=False):
         extensao = os.path.splitext(nome)[1].lower()
         return ler(rede, urllib.parse.urljoin(url, nome), f"{info['slug']}.anexo-{nomes.index(nome) + 1}{extensao}")
 
-    texto, imagens, faltam = documento(d, info, pagina, url, ler_anexo, anexo_pendente)
+    _, meta = federal.obter_metadados(info["urn"], d["id"])
+    forca = federal.como_lista(meta.get("legislationLegalForce")) if meta else None
+    texto, imagens, faltam = documento(d, info, pagina, url, ler_anexo, anexo_pendente, forca)
     os.makedirs(os.path.dirname(info["md"]), exist_ok=True)
     with open(info["md"] + ".tmp", "w", encoding="utf-8") as f:
         f.write(texto)
@@ -261,7 +266,8 @@ def main():
     alvos = [(d, federal.montar(d)) for d in federal.carregar_indice({"DEC-n"})]
     alvos = [(d, i) for d, i in alvos if (d["norma"] in amostra if amostra else a.de <= int(i["data"][:4]) <= a.ate) and pendente(i, a.refazer)]
     alvos.sort(key=lambda x: x[1]["data"], reverse=True)
-    rede, cont = Rede(a.rps), {"ok": 0, "erro": 0}
+    federal.LIMITE = Limitador(4)  # os metadados vêm da base do Senado
+    rede, cont = RedeConformeRobots(a.rps), {"ok": 0, "erro": 0}
     for d, info in alvos[:a.limite or None]:
         try:
             baixar(rede, d, info, a.anexo_pendente)

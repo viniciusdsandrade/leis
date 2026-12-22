@@ -1163,7 +1163,7 @@ b) invalidar-se por acidente ocorrido em serviço, por moléstia profissional ou
 
 II - proporcionais ao tempo de serviço, quando o funcionário contar menos de trinta e cinco anos de serviço.
 
-**§ 1** º - O tempo de serviço público federal, estadual ou municipal será computado integralmente para os efeitos de aposentadoria e disponibilidade.
+**§ 1º** - O tempo de serviço público federal, estadual ou municipal será computado integralmente para os efeitos de aposentadoria e disponibilidade.
 
 **§ 2º** - Os proventos da inatividade serão revistos sempre que, por motivo de alteração, do poder aquisitivo da moeda, se modificarem os vencimentos dos funcionários em atividade.
 
@@ -1193,9 +1193,9 @@ Art 106 - Aplica-se aos funcionários dos Poderes Legislativo e Judiciário, ass
 
 **§ 1º** - Os Tribunais federais e estaduais, assim como o Senado Federal, a Câmara dos Deputados, as Assembléias Legislativas Estaduais e as Câmaras Municipais somente poderão admitir servidores, mediante concurso público de provas, ou provas e títulos, após a criação dos cargos respectivos, através de lei ou resolução aprovadas pela maioria absoluta dos membros das Casas legislativas competentes.
 
-**§ 2** º - As leis ou resoluções a que se refere o parágrafo anterior serão votadas em dois turnos, com intervalo mínimo de quarenta e oito horas entre eles.
+**§ 2º** - As leis ou resoluções a que se refere o parágrafo anterior serão votadas em dois turnos, com intervalo mínimo de quarenta e oito horas entre eles.
 
-**§ 3** º - Somente serão admitidas emendas que aumentem de qualquer forma as despesas ou o número de cargos previstos, em projeto de lei ou resolução, que obtenham a assinatura de um terço, no mínimo, dos membros de - qualquer das Casas Legislativas.
+**§ 3º** - Somente serão admitidas emendas que aumentem de qualquer forma as despesas ou o número de cargos previstos, em projeto de lei ou resolução, que obtenham a assinatura de um terço, no mínimo, dos membros de - qualquer das Casas Legislativas.
 
 #### CAPÍTULO VIII — Do Poder Judiciário
 
@@ -1221,9 +1221,9 @@ II - inamovibilidade, exceto por motivo de interesse público, na forma do § 2�
 
 III - irredutibilidade de vencimentos, sujeitos, entretanto, aos impostos gerais.
 
-**§ 1** º - A aposentadoria será compulsória aos setenta anos de idade ou por invalidez comprovada, e facultativa após trinta anos de serviço público, em todos esses casos com os vencimentos integrais. (Vide Lei Complementar nº 10, de 1971)
+**§ 1º** - A aposentadoria será compulsória aos setenta anos de idade ou por invalidez comprovada, e facultativa após trinta anos de serviço público, em todos esses casos com os vencimentos integrais. (Vide Lei Complementar nº 10, de 1971)
 
-**§ 2** º - O Tribunal competente poderá, por motivo de interesse público, em escrutínio secreto, pelo voto de dois terços de seus Juízes efetivos, determinar a remoção ou a disponibilidade do Juiz de categoria inferior, assegurando-lhe defesa. Os Tribunais poderão proceder da mesma forma, em relação a seus Juízes.
+**§ 2º** - O Tribunal competente poderá, por motivo de interesse público, em escrutínio secreto, pelo voto de dois terços de seus Juízes efetivos, determinar a remoção ou a disponibilidade do Juiz de categoria inferior, assegurando-lhe defesa. Os Tribunais poderão proceder da mesma forma, em relação a seus Juízes.
 
 Art 109 - É vedado ao Juiz, sob pena de perda do cargo judiciário:
 
@@ -1371,11 +1371,11 @@ IX - as questões de direito marítimo e de navegação, inclusive a aérea;
 
 X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução das cartas rogatórias, após o *exequatur* , e das sentenças estrangeiras, após a homologação; as causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização.
 
-**§ 1** º - As causas em que a União for autora serão aforadas, na Capital do Estado ou Território em que tiver domicílio a outra parte. As intentadas contra a União poderão ser aforadas na Capital do Estado ou Território em que for domiciliado o autor; na Capital do Estado, em que se verificou o ato ou fato que deu origem à demanda ou esteja situada a coisa; ou ainda no Distrito Federal.
+**§ 1º** - As causas em que a União for autora serão aforadas, na Capital do Estado ou Território em que tiver domicílio a outra parte. As intentadas contra a União poderão ser aforadas na Capital do Estado ou Território em que for domiciliado o autor; na Capital do Estado, em que se verificou o ato ou fato que deu origem à demanda ou esteja situada a coisa; ou ainda no Distrito Federal.
 
-**§ 2** º - As causas propostas perante outros Juizes, se a União nelas intervir, como assistente ou oponente, passarão a ser da competência do Juiz Federal respectivo.
+**§ 2º** - As causas propostas perante outros Juizes, se a União nelas intervir, como assistente ou oponente, passarão a ser da competência do Juiz Federal respectivo.
 
-**§ 3** º - A lei poderá permitir que a ação fiscal seja. proposta noutro foro, e atribuir ao Ministério Público estadual a representação judicial da União.
+**§ 3º** - A lei poderá permitir que a ação fiscal seja. proposta noutro foro, e atribuir ao Ministério Público estadual a representação judicial da União.
 
 ##### SEÇÃO V — Dos Tribunais e Juízes Militares
 
@@ -1389,7 +1389,7 @@ a) três de notório saber jurídico e idoneidade moral, com prática forense de
 
 b) dois auditores e membros do Ministério Público da Justiça Militar, de comprovado saber jurídico.
 
-**§ 2** º - Os Juízes militares e togados do Superior Tribunal Militar terão vencimentos iguais aos dos Ministros dos Tribunais Federais de Recursos.
+**§ 2º** - Os Juízes militares e togados do Superior Tribunal Militar terão vencimentos iguais aos dos Ministros dos Tribunais Federais de Recursos.
 
 **Art. 122** - À Justiça Militar compete processar e julgar, nos crimes militares definidos em lei, os militares e as pessoas que lhes são assemelhados. (Redação dada pelo Ato Institucional nº 6, de 1969)
 
@@ -1441,9 +1441,9 @@ II - de Juiz Federal e, havendo mais de um, do que for escolhido pelo Tribunal F
 
 III - por nomeação do Presidente da República, de dois dentre seis cidadãos de notável saber jurídico e idoneidade moral, indicados pelo Tribunal de Justiça.
 
-**§ 1** º - O Tribunal Regional Eleitoral elegerá Presidente um dos dois Desembargadores do Tribunal de Justiça, cabendo ao outro a Vice-Presidência.
+**§ 1º** - O Tribunal Regional Eleitoral elegerá Presidente um dos dois Desembargadores do Tribunal de Justiça, cabendo ao outro a Vice-Presidência.
 
-**§ 2** º - O número dos Juízes dos Tribunais Regionais Eleitorais é irredutível, mas poderá ser elevado, por lei, mediante proposta do 0Tribunal Superior Eleitoral.
+**§ 2º** - O número dos Juízes dos Tribunais Regionais Eleitorais é irredutível, mas poderá ser elevado, por lei, mediante proposta do 0Tribunal Superior Eleitoral.
 
 Art 127 - A lei disporá sobre a organização das Juntas Eleitorais que serão presididas por Juiz de Direito e nomeados seus membros pelo Presidente do Tribunal Regional Eleitoral, depois de aprovação deste.
 
@@ -1491,25 +1491,25 @@ II - Tribunais Regionais do Trabalho;
 
 III - Juntas de Conciliação e Julgamento.
 
-**§ 1** º - O Tribunal Superior do Trabalho compor-se-á de dezessete Juízes com a denominação de Ministros, sendo:
+**§ 1º** - O Tribunal Superior do Trabalho compor-se-á de dezessete Juízes com a denominação de Ministros, sendo:
 
 a) onze togados e vitalícios, nomeados pelo Presidente da República, depois de aprovada a escolha pelo Senado Federal: sete entre magistrados da Justiça do Trabalho, dois entre advogados no efetivo exercício da profissão; e dois entre membros do Ministério Público da Justiça do Trabalho, todos com os requisitos do art. 113, § 1º;
 
 b) seis classistas e temporários, em representação paritária dos empregadores e dos trabalhadores, nomeados pelo Presidente da República, de conformidade com o que a lei dispuser.
 
-**§ 2** º - A lei fixará o número dos Tribunais Regionais do Trabalho e respectivas sedes e instituirá as Juntas de Conciliação e Julgamento, podendo, nas Comarcas onde elas não forem instituídas, atribuir sua jurisdição aos Juízes de Direito.
+**§ 2º** - A lei fixará o número dos Tribunais Regionais do Trabalho e respectivas sedes e instituirá as Juntas de Conciliação e Julgamento, podendo, nas Comarcas onde elas não forem instituídas, atribuir sua jurisdição aos Juízes de Direito.
 
-**§ 3** º - Poderão ser criados por lei outros órgãos da Justiça do Trabalho.
+**§ 3º** - Poderão ser criados por lei outros órgãos da Justiça do Trabalho.
 
-**§ 4** º - A lei, observado o disposto no § 1º, disporá sobre a constituição, investidura, jurisdição, competência, garantias e condições de exercício dos órgãos da Justiça do Trabalho, assegurada a paridade de representação de empregadores e trabalhadores.
+**§ 4º** - A lei, observado o disposto no § 1º, disporá sobre a constituição, investidura, jurisdição, competência, garantias e condições de exercício dos órgãos da Justiça do Trabalho, assegurada a paridade de representação de empregadores e trabalhadores.
 
-**§ 5** º - Os Tribunais Regionais do Trabalho serão compostos de dois terços de Juízes togados vitalícios e um terço de Juízes classistas temporários, assegurada, entre os Juízes togados, a participação de advogados e membros do Ministério Público da Justiça do Trabalho, nas proporções estabelecidas na aliena *a* do § 1º.
+**§ 5º** - Os Tribunais Regionais do Trabalho serão compostos de dois terços de Juízes togados vitalícios e um terço de Juízes classistas temporários, assegurada, entre os Juízes togados, a participação de advogados e membros do Ministério Público da Justiça do Trabalho, nas proporções estabelecidas na aliena *a* do § 1º.
 
 Art 134 - Compete à Justiça do Trabalho conciliar e julgar os dissídios individuais e coletivos entre empregados e empregadores e as demais controvérsias oriundas de relações de trabalho regidas por lei especial.
 
-**§ 1** º - A lei especificará as hipóteses em que as decisões nos dissídios coletivos, poderão estabelecer normas e condições de trabalho.
+**§ 1º** - A lei especificará as hipóteses em que as decisões nos dissídios coletivos, poderão estabelecer normas e condições de trabalho.
 
-**§ 2** º - Os dissídios relativos a acidentes do trabalho são da competência da Justiça ordinária.
+**§ 2º** - Os dissídios relativos a acidentes do trabalho são da competência da Justiça ordinária.
 
 Art 135 - As decisões do Tribunal Superior do Trabalho são irrecorríveis, salvo se contrariarem esta Constituição, caso em que caberá recurso para o Supremo Tribunal Federal.
 

@@ -340,6 +340,28 @@ class Geracao(unittest.TestCase):
         with gzip.open(antigo, "rt", encoding="utf-8") as f, gzip.open(self.cache, "rt", encoding="utf-8") as g:
             self.assertEqual(f.read(), g.read())
 
+    def test_a_norma_federal_guardada_por_versao_anterior_e_lida_de_novo_e_so_ela(self):
+        lidos, original = [], catalogo_site.extrair
+        antigo = os.path.join(self.tmp, "antigo-federal.jsonl.gz")
+        with gzip.open(self.cache, "rt", encoding="utf-8") as f, gzip.open(antigo, "wt", encoding="utf-8") as g:
+            g.write(f.read().replace(":f" + catalogo_site.VERSAO_FEDERAL + "\t", "\t"))
+        with patch.object(catalogo_site, "extrair", lambda texto, nome: lidos.append(nome) or original(texto, nome)):
+            gerar(self.repo, os.path.join(self.tmp, "saida4"), "--cache", antigo)
+        self.assertEqual(sorted(lidos), sorted(c.rsplit("/", 1)[1] for c in INCLUIDAS if c.startswith("federal/")))
+
+    def test_a_mesma_norma_em_duas_esferas_nao_desalinha_a_leitura(self):
+        repo, texto = os.path.join(self.tmp, "repetida"), ACERVO["federal/leis/l-1.md"]
+        criar_repo(repo, {"federal/leis/l-1.md": texto, "federal/leis/l-2.md": texto, "tratados/l-1.md": texto, "tratados/z.md": texto + "x"})
+        self.assertEqual(gerar(repo, os.path.join(self.tmp, "saida-repetida"))["total"], 4)
+
+    def test_sem_vigor_pela_situacao_na_base_do_senado(self):
+        def marca(**campos):
+            return bool(catalogo_site.extrair(cabecalho(titulo="Decreto nº 1", **campos) + "Art. 1º", "x.md")[5] & catalogo_site.SEM_VIGOR)
+        self.assertTrue(marca(revogada=None, forca_legal_fonte='["NotInForce"]'))
+        self.assertFalse(marca(revogada=None, forca_legal_fonte="[]"))
+        self.assertFalse(marca(revogada=False, forca_legal_fonte='["NotInForce"]'))  # exceção conferida à mão
+        self.assertTrue(marca(revogada=True))
+
     def test_escopo_e_saida_ocupada(self):
         estado = gerar(self.repo, os.path.join(self.tmp, "escopo"), "--escopo", "federal/leis-ordinarias/")
         self.assertEqual(estado["total"], 2)

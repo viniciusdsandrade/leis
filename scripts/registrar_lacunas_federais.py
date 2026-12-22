@@ -2,8 +2,8 @@
 
 Os coletores (baixar_federal.py e baixar_decretos_planalto.py) anotam em `federal/_anexo_pendente.jsonl` o decreto cuja página não
 traz o anexo e em `federal/_conteudo_visual_pendente.jsonl` o que tem imagem na página. Aqui a anotação de cada decreto que está no
-acervo entra no registro com o SHA-256 do arquivo; a de um decreto já registrado por outro motivo não entra; e a que um dos dois
-arquivos deixou de ter, porque o texto foi completado, sai do registro.
+acervo entra no registro, ou é atualizada nele, com o SHA-256 do arquivo; a de um decreto já registrado por outro motivo não entra; e
+a que os dois arquivos deixaram de ter, porque o texto foi completado, sai do registro.
 
     python3 scripts/registrar_lacunas_federais.py
 """
@@ -48,6 +48,10 @@ def atualizar(raiz, data):
                                    "estado": r.get("estado") or estado, "motivo": r.get("motivo") or motivo, "evidencia": evidencia}
     daqui = {x["path"] for x in pendentes if x["evidencia"].get("manifesto") in REGRAS}
     ficam = [x for x in pendentes if x["path"] not in daqui or x["path"] in anotados]
+    for x in ficam:  # o arquivo pode ter sido gravado de novo depois de entrar no registro
+        if x["path"] in daqui:
+            x["sha256_md"] = anotados[x["path"]]["sha256_md"]
+            x["evidencia"]["sha256_fonte"] = anotados[x["path"]]["evidencia"]["sha256_fonte"]
     registrados = {x["path"] for x in ficam}
     novos = [anotados[p] for p in sorted(anotados) if p not in registrados]
     pendencias_integralidade.gravar(raiz, ficam + novos, data)

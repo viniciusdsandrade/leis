@@ -9,7 +9,7 @@ BLOCK_TAGS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "div", "blockquote"
 SKIP_TAGS = {"head", "style", "script", "title", "xml"}
 
 LABEL = re.compile(
-    r"^((?:Art\.|Artigo) ?\d+(?:\.\d+)*\.?[º°o]?(?:-[A-Z]+)?\.?|§ ?\d+\.?[º°]?(?:-[A-Z]+)?\.?|Parágrafo único\.?)(?=\s)"
+    r"^((?:Art\.|Artigo) ?\d+(?:\.\d+)*\.?(?: ?[º°]|o)?(?:-[A-Z]+)?\.?|§ ?\d+\.?(?: ?[º°])?(?:-[A-Z]+)?\.?|Parágrafo único\.?)(?=\s)"
 )
 HEADINGS = [
     (re.compile(r"^PARTE (GERAL|ESPECIAL|[IVXLC]+)\b", re.I), 2),
@@ -320,14 +320,25 @@ def render_runs(runs):
     s = re.sub(r" *\n *", "\n", s)
     s = re.sub(r" {2,}", " ", s).strip()
     s = re.sub(r"\*\*\s*\*\*", " ", s)  # negritos vazios / colados
-    s = re.sub(r"###[A-Z0-9-]*@@@", "", s)
-    s = MARCA_DA_PUBLICACAO.sub(lambda m: "" if m[1] and m[2] else m[1] + m[2], s)
-    s = s.replace("<<Anexo>>", "").replace("<<ANEXO>>", "").replace("<<ANEXOS>>", "")
-    return s.strip()
+    return juntar_ordinal(sem_marcas_do_senado(s)).strip()
 
 
-# "RET01+++", "REP01+++", "VET01+++": o rótulo interno da retificação, da republicação e do veto nas páginas do Senado
-MARCA_DA_PUBLICACAO = re.compile(r"^(\**)@?(?:RET|REP|VET)O?-?\d{0,3}\+{3,}\s*(\**)", re.I)
+# Os rótulos internos das páginas do Senado: "###LEI-012653-0-000-28-05-2012-PUB-01@@@", do registro, e "RET01+++", "REP01+++" e
+# "VET01+++", da retificação, da republicação e do veto. O "<<ANEXOS>>" fica: é a prova de que a norma tem anexo
+# (integridade_anexos_decreto.py).
+MARCA_DO_REGISTRO = re.compile(r"#{2,3}\s?[A-Z]{3}[\s–-]*\d[\dA-Z\s–-]*@@@(?:RET\d{0,2}(?![\d+]))?|^###[A-Z0-9-]*@@@", re.I)
+MARCA_DA_PUBLICACAO = re.compile(r"^(\**)@?(?:RET|REP|VET)[O\s]?-?\d{0,3}\s?\+{2,}\s*(\**)", re.I)
+ORDINAL_RISCADO = re.compile(r"(?<=[\dnN])~~([º°ª])~~")  # "n~~º~~ 8.987": o risco é o sublinhado do "o" na página
+ORDINAL_SEPARADO = re.compile(r"\*\*((?:Art\.|§) ?\d+)\*\* ?([º°])(?=\s)")
+
+
+def sem_marcas_do_senado(s):
+    return MARCA_DA_PUBLICACAO.sub(lambda m: "" if m[1] and m[2] else m[1] + m[2], MARCA_DO_REGISTRO.sub("", s))
+
+
+def juntar_ordinal(s):
+    """"**Art. 1** º Fica" e "n~~º~~ 8.987" com o ordinal junto do número."""
+    return ORDINAL_SEPARADO.sub(r"**\1\2**", ORDINAL_RISCADO.sub(r"\1", s))
 
 
 def escape_inline(s):
@@ -438,7 +449,7 @@ def convert(html_text, *, exclude_struck=False):
                 # negrita o rótulo (Art. 1º, § 2º, Parágrafo único) quando ele vier sem formatação
                 lab = m.group(1)
                 if content.startswith(lab):
-                    content = f"**{lab}**{content[len(lab):]}"
+                    content = f"**{re.sub(r' (?=[º°])', '', lab)}**{content[len(lab):]}"
             if re.match(r"^\d+\. ", content):
                 content = re.sub(r"^(\d+)\.", r"\1\\.", content)
             elif re.match(r"^[#>+\-] ", content):

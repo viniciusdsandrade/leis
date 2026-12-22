@@ -1557,7 +1557,7 @@ Art 179 - Os problemas relativos à defesa do País serão estudados pelo Consel
 
 **§ 1º** - O Conselho de Segurança Nacional será dirigido pelo Presidente da República, e dele participarão, no caráter de membros efetivos, os Ministros de Estado e os Chefes de Estado-Maior que a lei determinar. Nos impedimentos, indicará o Presidente da República o seu substituto.
 
-**§ 2** º - A lei regulará a organização, a competência e o funcionamento do Conselho de Segurança Nacional.
+**§ 2º** - A lei regulará a organização, a competência e o funcionamento do Conselho de Segurança Nacional.
 
 Art 180 - Nas zonas indispensáveis à defesa do País, não se permitirá, sem prévio assentimento do Conselho de Segurança Nacional:
 
@@ -1567,33 +1567,33 @@ II - a construção de pontoes e estradas internacionais;
 
 III - o estabelecimento ou exploração de quaisquer indústrias que interessem à segurança do País.
 
-**§ 1** º - A lei especificará as zonas indispensáveis à defesa nacional, regulará a sua utilização e assegurará, nas indústrias nelas situadas, predominância de capitais e trabalhadores brasileiros.
+**§ 1º** - A lei especificará as zonas indispensáveis à defesa nacional, regulará a sua utilização e assegurará, nas indústrias nelas situadas, predominância de capitais e trabalhadores brasileiros.
 
-**§ 2** º - As autorizações de que tratam os nº s I, II e III poderão, em qualquer tempo, ser modificadas ou cassadas pelo Conselho de Segurança Nacional.
+**§ 2º** - As autorizações de que tratam os nº s I, II e III poderão, em qualquer tempo, ser modificadas ou cassadas pelo Conselho de Segurança Nacional.
 
 Art 181 - Todos os brasileiros são obrigados ao serviço militar ou a outros encargos necessários à defesa da Pátria, nos termos e sob as penas da lei.
 
-**§ 1** º - As mulheres ficam isentadas do serviço militar, mas sujeitas aos encargos que a lei estabelecer.
+**§ 1º** - As mulheres ficam isentadas do serviço militar, mas sujeitas aos encargos que a lei estabelecer.
 
-**§ 2** º - A obrigação militar dos eclesiásticos será cumprida nos serviços das forças armadas ou na sua assistência espiritual.
+**§ 2º** - A obrigação militar dos eclesiásticos será cumprida nos serviços das forças armadas ou na sua assistência espiritual.
 
-**§ 3** º - Nenhum brasileiro poderá, a partir da idade inicial, fixada em lei, para prestação de serviço militar, exercer função pública ou ocupar emprego em entidade autárquica, sociedade de economia mista ou empresa concessionária de serviço público, sem a prova de ter-se alistado, ser reservista ou gozar de isenção.
+**§ 3º** - Nenhum brasileiro poderá, a partir da idade inicial, fixada em lei, para prestação de serviço militar, exercer função pública ou ocupar emprego em entidade autárquica, sociedade de economia mista ou empresa concessionária de serviço público, sem a prova de ter-se alistado, ser reservista ou gozar de isenção.
 
-**§ 4** º - Para favorecer o cumprimento das obrigações militares, são permitidos os tiros de guerra e outros órgãos de formação de reservistas.
+**§ 4º** - Para favorecer o cumprimento das obrigações militares, são permitidos os tiros de guerra e outros órgãos de formação de reservistas.
 
 Art 182 - As patentes, com as vantagens, regalias e prerrogativas a elas inerentes, são garantidas em toda a plenitude, assim aos oficiais da ativa e da reserva, como aos reformados.
 
-**§ 1** º - Os títulos, postos e uniformes militares são privativos do militar da ativa ou da reserva e do reformado.
+**§ 1º** - Os títulos, postos e uniformes militares são privativos do militar da ativa ou da reserva e do reformado.
 
-**§ 2** º - O oficial das forças armadas só perderá o posto e a patente por sentença condenatória passada em julgado, cuja pena restritiva da liberdade individual ultrapasse dois anos; ou, nos casos previstos em lei, se for declarado indigno do oficialato ou com ele incompatível, conforme decisão de tribunal militar de caráter permanente em tempo de paz, ou de Tribunal especial em tempo de guerra externa ou civil.
+**§ 2º** - O oficial das forças armadas só perderá o posto e a patente por sentença condenatória passada em julgado, cuja pena restritiva da liberdade individual ultrapasse dois anos; ou, nos casos previstos em lei, se for declarado indigno do oficialato ou com ele incompatível, conforme decisão de tribunal militar de caráter permanente em tempo de paz, ou de Tribunal especial em tempo de guerra externa ou civil.
 
-**§ 3** º - O militar em atividade que aceitar cargo público permanente, estranho à sua carreira, será transferido para a reserva, com os direitos e deveres definidos em lei.
+**§ 3º** - O militar em atividade que aceitar cargo público permanente, estranho à sua carreira, será transferido para a reserva, com os direitos e deveres definidos em lei.
 
 **§ 4º** O militar em atividade que aceitar qualquer cargo público civil temporário não-eletivo será agregado ao respectivo quadro e sòmente poderá ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção, transferência para a reserva ou reforma. Depois de dois anos de afastamento, contínuos ou não será transferido, na forma da lei, para a reserva, ou reformado. (Redação dada pela Emenda Constitucional nº 19, de 1965)
 
-**§ 5** º - Enquanto perceber remuneração de cargo permanente ou temporário, não terá direito o militar aos proventos do seu posto, quer esteja em atividade, na reserva ou reformado.
+**§ 5º** - Enquanto perceber remuneração de cargo permanente ou temporário, não terá direito o militar aos proventos do seu posto, quer esteja em atividade, na reserva ou reformado.
 
-**§ 6** º - Aos militares se aplica o disposto nos arts. 192 e 193.
+**§ 6º** - Aos militares se aplica o disposto nos arts. 192 e 193.
 
 Art 183 - As polícias militares instituídas para a segurança interna e a manutenção da ordem nos Estados, nos Territórios e no Distrito Federal, são consideradas, como forças auxiliares, reservas do Exército.
 
@@ -1635,13 +1635,13 @@ I - por invalidez;
 
 II - compulsoriamente, aos 70 anos de idade.
 
-**§ 1** º - Será aposentado, se o rèquerer, o funcionário que contar 35 anos de serviço.
+**§ 1º** - Será aposentado, se o rèquerer, o funcionário que contar 35 anos de serviço.
 
-**§ 2** º - Os vencimentos da aposentadoria serão integrais, se o funcionário contar 30 anos de serviço; e proporcionais, se contar tempo menor.
+**§ 2º** - Os vencimentos da aposentadoria serão integrais, se o funcionário contar 30 anos de serviço; e proporcionais, se contar tempo menor.
 
-**§ 3** º - Serão integrais os vencimentos da aposentadoria, quando o funcionário, se invalidar por acidente ocorrido no serviço, por moléstia profissional ou por doença grave contagiosa ou incurável especificada em lei.
+**§ 3º** - Serão integrais os vencimentos da aposentadoria, quando o funcionário, se invalidar por acidente ocorrido no serviço, por moléstia profissional ou por doença grave contagiosa ou incurável especificada em lei.
 
-**§ 4** º - Atendendo à natureza especial do serviço, poderá a lei reduzir os limites referidos em o nº II e no § 2º deste artigo.
+**§ 4º** - Atendendo à natureza especial do serviço, poderá a lei reduzir os limites referidos em o nº II e no § 2º deste artigo.
 
 Art 192 - O tempo de serviço público, federal, estadual ou municipal computar-se-á integralmente para efeitos de disponibilidade e aposentadoria.
 
@@ -1663,9 +1663,9 @@ Art 197 - As incompatibilidades declaradas no art. 48 estendem-se, no que for ap
 
 Art 198 - Na execução do plano de defesa contra os efeitos da denominada seca do Nordeste, a União dependerá, anualmente, com as obras e os serviços de assistência econômica e social, quantia nunca inferior a três por cento da sua renda tributária.
 
-**§ 1** º - Um terço dessa quantia será depositado em caixa especial, destinada ao socorro das populações atingidas pela calamidade, podendo essa reserva, ou parte dela, ser aplicada a juro módico, consoante as determinações legais, empréstimos a agricultores e industriais estabelecidos na área abrangida pela seca.
+**§ 1º** - Um terço dessa quantia será depositado em caixa especial, destinada ao socorro das populações atingidas pela calamidade, podendo essa reserva, ou parte dela, ser aplicada a juro módico, consoante as determinações legais, empréstimos a agricultores e industriais estabelecidos na área abrangida pela seca.
 
-**§ 2** º - Os Estados compreendidos na área da seca deverão aplicar três por cento da sua renda tributária na construção de açudes, pelo regime de cooperação, e noutros serviços necessários à assistência das suas populações.
+**§ 2º** - Os Estados compreendidos na área da seca deverão aplicar três por cento da sua renda tributária na construção de açudes, pelo regime de cooperação, e noutros serviços necessários à assistência das suas populações.
 
 **Art. 199.** Na execução do Plano de Valorização Econômica da Amazônia, a União aplicará, em caráter permanente, quantia não inferior a três por cento da sua renda tributária. (Redação dada pela Emenda Constitucional nº 21, de 1966)
 
@@ -1675,7 +1675,7 @@ Art 201 - As causas em que a União, for autora serão aforadas na Capital do Es
 
 **§ 1º** As causas propostas perante outros juízes, se a União nelas intervier como assistente ou oponente, passarão a ser da competência do juiz federal. (Redação dada pela Emenda Constitucional nº 16, de 1965)
 
-**§ 2** º - A lei poderá permitir que a ação seja proposta noutro foro, cometendo ao Ministério Público estadual a representação judicial da União.
+**§ 2º** - A lei poderá permitir que a ação seja proposta noutro foro, cometendo ao Ministério Público estadual a representação judicial da União.
 
 Art 202 - Os tributos terão caráter pessoal, sempre que isso for possível, e serão graduados conforme a capacidade econômica do contribuinte.
 
@@ -1687,9 +1687,9 @@ Parágrafos único - As dotações orçamentárias e os créditos abertos serão
 
 Art 205 - É instituído o Conselho Nacional de Economia, cuja organização será regulada em lei.
 
-**§ 1** º - Os seus membros serão nomeados pelo Presidente da República, depois de aprovada a escolha pelo Senado Federal, dentre cidadãos de notória competência, em assuntos econômicos.
+**§ 1º** - Os seus membros serão nomeados pelo Presidente da República, depois de aprovada a escolha pelo Senado Federal, dentre cidadãos de notória competência, em assuntos econômicos.
 
-**§ 2** º - Incumbe ao Conselho estudar a vida econômica do País e sugerir ao Poder competente as medidas que considerar necessárias.
+**§ 2º** - Incumbe ao Conselho estudar a vida econômica do País e sugerir ao Poder competente as medidas que considerar necessárias.
 
 Art 206 - O Congresso Nacional poderá decretar o estado de sítio nos casos:
 
@@ -1745,17 +1745,17 @@ Art 216 - Será respeitada aos silvícolas a posse das terras onde se achem perm
 
 Art 217 - A Constituição poderá ser emendada.
 
-**§ 1** º - Considerar-se-á proposta a emenda, se for apresentada pela quarta parte, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal, ou por mais da metade das Assembléias Legislativas dos Estados no decurso de dois anos, manifestando-se cada uma delas pela maioria dos seus membros.
+**§ 1º** - Considerar-se-á proposta a emenda, se for apresentada pela quarta parte, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal, ou por mais da metade das Assembléias Legislativas dos Estados no decurso de dois anos, manifestando-se cada uma delas pela maioria dos seus membros.
 
-**§ 2** º - Dar-se-á por aceita a emenda que for aprovada em duas discussões pela maioria absoluta da Câmara dos Deputados e do Senado Federal, em duas sessões legislativas ordinárias e consecutivas.
+**§ 2º** - Dar-se-á por aceita a emenda que for aprovada em duas discussões pela maioria absoluta da Câmara dos Deputados e do Senado Federal, em duas sessões legislativas ordinárias e consecutivas.
 
-**§ 3** º - Se a emenda obtiver numa das Câmaras, em duas discussões, o voto de dois terços dos seus membros, será logo submetida à outra; e, sendo nesta aprovada pelo mesmo trâmite e por igual maioria, dar-se-á por aceita.
+**§ 3º** - Se a emenda obtiver numa das Câmaras, em duas discussões, o voto de dois terços dos seus membros, será logo submetida à outra; e, sendo nesta aprovada pelo mesmo trâmite e por igual maioria, dar-se-á por aceita.
 
-**§ 4** º - A emenda será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal. Publicada com a assinatura dos membros das duas Mesas, será anexada, com o respectivo número de ordem, ao texto da Constituição. (Vide Emenda Constitucional nº 3, de 1961)
+**§ 4º** - A emenda será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal. Publicada com a assinatura dos membros das duas Mesas, será anexada, com o respectivo número de ordem, ao texto da Constituição. (Vide Emenda Constitucional nº 3, de 1961)
 
-**§ 5** º - Não se reformará a Constituição na vigência do estado de sítio.
+**§ 5º** - Não se reformará a Constituição na vigência do estado de sítio.
 
-**§ 6** º - Não serão admitidos como objeto de deliberação projetos tendentes a abolir a Federação ou a República.
+**§ 6º** - Não serão admitidos como objeto de deliberação projetos tendentes a abolir a Federação ou a República.
 
 Art 218 - Esta Constituição e o Ato das Disposições Constitucionais Transitórias, depois de assinados pelos Deputados e Senadores presentes, serão promulgados simultaneamente pela Mesa da Assembléia Constituinte e entrarão em vigor na data da sua publicação.
 
@@ -1793,39 +1793,39 @@ ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
 
 Art 1º - A Assembléia Constituinte elegerá, no dia que se seguir ao da promulgação deste Ato, o Vice-Presidente da República para o primeiro período constitucional.
 
-**§ 1** º - Essa eleição, para a qual não haverá inelegibilidades, far-se-á por escrutínio secreto e, em primeiro turno, por maioria absoluta de votos, ou, em segundo turno, por maioria relativa.
+**§ 1º** - Essa eleição, para a qual não haverá inelegibilidades, far-se-á por escrutínio secreto e, em primeiro turno, por maioria absoluta de votos, ou, em segundo turno, por maioria relativa.
 
-**§ 2** º - O Vice-Presidente eleito tomará posse perante a Assembléia, na mesma data, ou perante o Senado Federal.
+**§ 2º** - O Vice-Presidente eleito tomará posse perante a Assembléia, na mesma data, ou perante o Senado Federal.
 
 **§ 3º** - O mandato do Vice-Presidente, terminará simultaneamente com do primeiro período presidencial.
 
 Art 2º - O mandato do atual Presidente da República (art. 82 da Constituição) será contado a partir da posse.
 
-**§ 1** º - Os mandatos dos atuais Deputados e os dos Senadores federais que forem eleitos para completar o número de que trata o § 1º do art. 60 da Constituição, coincidirão com o do Presidente da República.
+**§ 1º** - Os mandatos dos atuais Deputados e os dos Senadores federais que forem eleitos para completar o número de que trata o § 1º do art. 60 da Constituição, coincidirão com o do Presidente da República.
 
-**§ 2** º - Os mandatos dos demais Senadores, terminarão a 31 de janeiro de 1955.
+**§ 2º** - Os mandatos dos demais Senadores, terminarão a 31 de janeiro de 1955.
 
-**§ 3** º - Os mandatos dos Governadores e dos Deputados às Assembléias Legislativas e dos Vereadores do Distrito Federal, eleitos na forma do art. 11 deste Ato, terminarão na data em que findar o do Presidente da República.
+**§ 3º** - Os mandatos dos Governadores e dos Deputados às Assembléias Legislativas e dos Vereadores do Distrito Federal, eleitos na forma do art. 11 deste Ato, terminarão na data em que findar o do Presidente da República.
 
 Art 3º - A Assembléia Constituinte, depois de fixar o subsídio do Presidente e do Vice-Presidente da República para o primeiro período constitucional (Constituição, art. 86), dará por terminada a sua missão e separar-se-á em Câmara e Senado, os quais encetarão o exercício da função legislativa.
 
 Art 4º - A Capital da União será transferida para o planalto central do Pais.
 
-**§ 1** º - Promulgado este Ato, o Presidente da República, dentro em sessenta dias, nomeará uma Comissão de técnicos de reconhecido valor para proceder ao estudo da localização da nova Capital.
+**§ 1º** - Promulgado este Ato, o Presidente da República, dentro em sessenta dias, nomeará uma Comissão de técnicos de reconhecido valor para proceder ao estudo da localização da nova Capital.
 
-**§ 2** º - O estudo previsto no parágrafo antecedente será encaminhado ao Congresso Nacional, que deliberará a respeito, em lei especial, e estabelecerá o prazo para o início da delimitação da área a ser incorporada ao domínio da União.
+**§ 2º** - O estudo previsto no parágrafo antecedente será encaminhado ao Congresso Nacional, que deliberará a respeito, em lei especial, e estabelecerá o prazo para o início da delimitação da área a ser incorporada ao domínio da União.
 
-**§ 3** º - Findos os trabalhos demarcatórios, o Congresso Nacional resolverá sobre a data da mudança da Capital.
+**§ 3º** - Findos os trabalhos demarcatórios, o Congresso Nacional resolverá sobre a data da mudança da Capital.
 
-**§ 4** º - Efetuada a transferência, o atual Distrito Federal passará a constituir o Estado da Guanabara.
+**§ 4º** - Efetuada a transferência, o atual Distrito Federal passará a constituir o Estado da Guanabara.
 
 Art 5º - A intervenção federal, no caso do nº VI do art. 7º da Constituição, quanto aos Estados já em atraso no pagamento da sua dívida fundada, não se poderá efetuar antes de dois anos, contados da promulgação deste Ato.
 
 Art 6º - Os Estados deverão, no prazo de três anos, a contar da promulgação de Ato, promover, por acordo, a demarcação de suas linhas de fronteira, podendo, para isso, fazer alterações e compensações de áreas, que atendam aos acidentes naturais do terreno, às conveniências administrativas e à comodidade das populações fronteiriças.
 
-**§ 1** º - Se o solicitarem os Estados interessados, o Governo da União deverá encarregar dos trabalhos demarcatórios o Serviço Geográfico do Exército.
+**§ 1º** - Se o solicitarem os Estados interessados, o Governo da União deverá encarregar dos trabalhos demarcatórios o Serviço Geográfico do Exército.
 
-**§ 2** º - Se não cumprirem tais Estados o disposto neste artigo, o Senado Federal deliberará a respeito, sem prejuízo da competência estabelecida no art. 101, nº I letra *e* , da Constituição.
+**§ 2º** - Se não cumprirem tais Estados o disposto neste artigo, o Senado Federal deliberará a respeito, sem prejuízo da competência estabelecida no art. 101, nº I letra *e* , da Constituição.
 
 Art 7º - Passam à propriedade do Estado do Piauí as fazendas de gado do domínio da União, situadas no Território daquele Estado e remanescentes do confisco aos jesuítas no período colonial.
 
@@ -1839,9 +1839,9 @@ Art 10 - O disposto no art. 56 da Constituição não se aplica ao Território d
 
 Art 11 - No primeiro domingo após cento e vinte dias contados da promulgação deste Ato, proceder-se-á, em cada Estado, às eleições de Governador e de Deputados às Assembléias Legislativas, as quais terão inicialmente função constituinte.
 
-**§ 1** º - O número dos Deputados às Assembléias estaduais será, na primeira eleição, o seguinte: Amazonas, trinta; Pará, trinta e sete; Maranhão, trinta e seis; Piauí, trinta e dois; Ceará, quarenta e cinco; Rio Grande do Norte, trinta e dois; Paraíba, trinta e sete; Pernambuco, cinqüenta e cinco; Alagoas, trinta e cinco; Sergipe, trinta e dois; Bahia, sessenta; Espírito Santo, trinta e dois; Rio de Janeiro, cinqüenta e quatro; São Paulo, setenta e cinco; Paraná, trinta e sete; Santa Catarina, trinta e sete; Rio Grande do Sul, cinqüenta e cinco; Minas Gerais, setenta e dois; Goiás, trinta e dois e Mato Grosso, trinta.
+**§ 1º** - O número dos Deputados às Assembléias estaduais será, na primeira eleição, o seguinte: Amazonas, trinta; Pará, trinta e sete; Maranhão, trinta e seis; Piauí, trinta e dois; Ceará, quarenta e cinco; Rio Grande do Norte, trinta e dois; Paraíba, trinta e sete; Pernambuco, cinqüenta e cinco; Alagoas, trinta e cinco; Sergipe, trinta e dois; Bahia, sessenta; Espírito Santo, trinta e dois; Rio de Janeiro, cinqüenta e quatro; São Paulo, setenta e cinco; Paraná, trinta e sete; Santa Catarina, trinta e sete; Rio Grande do Sul, cinqüenta e cinco; Minas Gerais, setenta e dois; Goiás, trinta e dois e Mato Grosso, trinta.
 
-**§ 2** º - Na mesma data se realizarão eleições:
+**§ 2º** - Na mesma data se realizarão eleições:
 
 I - nos Estados e no Distrito Federal:
 
@@ -1857,13 +1857,13 @@ IV - no Distrito Federal, para cinqüenta Vereadores;
 
 V - nas Circunscrições Eleitorais respectivas, para preenchimento das vagas existentes ou que vier a ocorrer até trinta dias antes do pleito, e para os próprios suplentes, se se tratar de Senadores.
 
-**§ 3** º - Os Partidos poderão inscrever, em cada Estado, para a Câmara federal, nas eleições referidas neste artigo, mais dois candidatos além do número de Deputados a eleger. Os suplentes que resultarem dessa eleição substituirão, nos casos mencionados na Constituição e na lei, os que forem eleitos nos termos do 2º e os da mesma legenda cuja lista de suplentes se tenha esgotado.
+**§ 3º** - Os Partidos poderão inscrever, em cada Estado, para a Câmara federal, nas eleições referidas neste artigo, mais dois candidatos além do número de Deputados a eleger. Os suplentes que resultarem dessa eleição substituirão, nos casos mencionados na Constituição e na lei, os que forem eleitos nos termos do 2º e os da mesma legenda cuja lista de suplentes se tenha esgotado.
 
 **§ 4º** - Não será permitida a inscrição do mesmo candidato por mais de um Estado.
 
-**§ 5** º - O Tribunal Superior Eleitoral providenciará o cumprimento deste artigo e dos parágrafos precedentes. No exercício dessa competência, o mesmo Tribunal fixará, à vista de dados estatísticos oficiais; o número de novos lugares na representação federal, consoante o critério estabelecido no art. 58 e §§ 1º e 2º, da Constituição.
+**§ 5º** - O Tribunal Superior Eleitoral providenciará o cumprimento deste artigo e dos parágrafos precedentes. No exercício dessa competência, o mesmo Tribunal fixará, à vista de dados estatísticos oficiais; o número de novos lugares na representação federal, consoante o critério estabelecido no art. 58 e §§ 1º e 2º, da Constituição.
 
-**§ 6** º - O mandato do terceiro Senador será o de menor duração. Se, pelo mesmo Estado ou pelo Distrito Federal, for eleito mais de um Senador, o mandato do mais votado será o de maior duração.
+**§ 6º** - O mandato do terceiro Senador será o de menor duração. Se, pelo mesmo Estado ou pelo Distrito Federal, for eleito mais de um Senador, o mandato do mais votado será o de maior duração.
 
 **§ 7º** - Nas eleições de que trata este artigo só prevalecerão as seguintes inelegibilidades:
 
@@ -1889,9 +1889,9 @@ Art 12 - Os Estados e os Municípios, enquanto não se promulgarem as Constitui�
 
 Art 13 - A discriminação de rendas estabelecidas nos, arts. 19 a 21 e 29 da Constituição federal entrará em vigor a 1º de janeiro de 1948, na parte em que modifica o regime anterior.
 
-**§ 1** º - Os Estados, que cobrarem impostos de exportação acima do limite previsto no art. 19, nº V, reduzirão gradativamente o excesso dentro no prazo de quatro anos, salvo o disposto no § 5º daquele dispositivo.
+**§ 1º** - Os Estados, que cobrarem impostos de exportação acima do limite previsto no art. 19, nº V, reduzirão gradativamente o excesso dentro no prazo de quatro anos, salvo o disposto no § 5º daquele dispositivo.
 
-**§ 2** º A partir de 1948 se cumprirá gradativamente:
+**§ 2º** A partir de 1948 se cumprirá gradativamente:
 
 I - no curso de dois anos, o disposto no art. 15, § 4º, entregando a União aos Municípios a metade da cota no primeiro ano e a totalidade dela no segundo;
 
@@ -1899,29 +1899,29 @@ II - no curso de quatro anos, a extinção dos impostos que, pela Constituição
 
 III - no curso de dez anos, o disposto no art. 20 da Constituição.
 
-**§ 3** º - A lei federal ou estadual, conforme o caso poderá estabelecer prazo mais breve para o cumprimento dos dispositivos indicados nos parágrafos anteriores.
+**§ 3º** - A lei federal ou estadual, conforme o caso poderá estabelecer prazo mais breve para o cumprimento dos dispositivos indicados nos parágrafos anteriores.
 
 Art 14 - Para composição do Tribunal Federal de Recursos na parte constituída de magistrados, o Supremo Tribunal Federal indicará, a fim de serem nomeados pelo Presidente da República, até três dos Juízes secionais e substitutos da extinta Justiça Federal, se satisfizerem os requisitos do art. 99 da Constituição. A indicação será feita, sempre que possível, em lista dupla para cada caso.
 
-**§ 1** º - Logo após o prazo designa no art. 3º, o Congresso Nacional fixará em lei os vencimentos dos Juízes do Tribunal Federal de Recursos; e, dentro de trinta dias a contar da sanção ou promulgação da mesma lei, o Presidente da República efetuará as nomeações para os respectivos cargos.
+**§ 1º** - Logo após o prazo designa no art. 3º, o Congresso Nacional fixará em lei os vencimentos dos Juízes do Tribunal Federal de Recursos; e, dentro de trinta dias a contar da sanção ou promulgação da mesma lei, o Presidente da República efetuará as nomeações para os respectivos cargos.
 
-**§ 2** º - instalado o Tribunal, elaborará ele o seu Regimento interno e disporá sobre a organização de sua Secretaria, Cartórios e demais serviços, propondo, em conseqüência, ao Congresso Nacional a criação dos cargos administrativos e a fixação dos respectivos vencimentos (Constituição, art. 97, nº II).
+**§ 2º** - instalado o Tribunal, elaborará ele o seu Regimento interno e disporá sobre a organização de sua Secretaria, Cartórios e demais serviços, propondo, em conseqüência, ao Congresso Nacional a criação dos cargos administrativos e a fixação dos respectivos vencimentos (Constituição, art. 97, nº II).
 
-**§ 3** º - Enquanto não funcionar o Tribunal Federal de Recursos, o Supremo Tribunal Federal continuará a julgar todos, os processos, de sua competência, nos termos da legislação anterior.
+**§ 3º** - Enquanto não funcionar o Tribunal Federal de Recursos, o Supremo Tribunal Federal continuará a julgar todos, os processos, de sua competência, nos termos da legislação anterior.
 
-**§ 4** º - Votada a lei prevista no § 1º, o Supremo Tribunal Federal remeterá ao Tribunal Federal de Recursos os processos de competência deste que não tenham o visto do respectivo relator.
+**§ 4º** - Votada a lei prevista no § 1º, o Supremo Tribunal Federal remeterá ao Tribunal Federal de Recursos os processos de competência deste que não tenham o visto do respectivo relator.
 
-**§ 5** º - Os embargos aos acórdãos proferidos pelo Supremo Tribunal Federal continuarão a ser por ele processados e julgados.
+**§ 5º** - Os embargos aos acórdãos proferidos pelo Supremo Tribunal Federal continuarão a ser por ele processados e julgados.
 
 Art 15 - Dentro de dez dias, contados da promulgação deste Ato, será organizada a Justiça Eleitoral, nos termos da Seção V da Constituição.
 
-**§ 1** º - Para composição do Tribunal Superior Eleitoral, o Tribunal de Justiça do Distrito Federal elegerá, em escrutínio secreto, dentre os seus Desembargadores, um membro efetivo, e, bem assim, dois interinos que funcionarão até que o Tribunal Federal de Recursos cumpra o disposto no art. 110, nº I, letra *b* , da Constituição.
+**§ 1º** - Para composição do Tribunal Superior Eleitoral, o Tribunal de Justiça do Distrito Federal elegerá, em escrutínio secreto, dentre os seus Desembargadores, um membro efetivo, e, bem assim, dois interinos que funcionarão até que o Tribunal Federal de Recursos cumpra o disposto no art. 110, nº I, letra *b* , da Constituição.
 
-**§ 2** º - Instalados os Tribunais Eleitorais, procederão na forma do § 2º do art. 14 deste Ato.
+**§ 2º** - Instalados os Tribunais Eleitorais, procederão na forma do § 2º do art. 14 deste Ato.
 
-**§ 3** º - No provimento dos cargos das Secretarias do Tribunal Superior Eleitoral e dos Tribunais Regionais Eleitorais, serão aproveitados os funcionários efetivos dos Tribunais extintos em 10 de novembro de 1937, se ainda estiverem em serviço ativo da União e o requererem, e, para completar os respectivos Quadros, o pessoal que atualmente integra as Secretarias dos mesmos Tribunais.
+**§ 3º** - No provimento dos cargos das Secretarias do Tribunal Superior Eleitoral e dos Tribunais Regionais Eleitorais, serão aproveitados os funcionários efetivos dos Tribunais extintos em 10 de novembro de 1937, se ainda estiverem em serviço ativo da União e o requererem, e, para completar os respectivos Quadros, o pessoal que atualmente integra as Secretarias dos mesmos Tribunais.
 
-**§ 4** º - Enquanto não se organizarem definitivamente as Secretarias dos mesmos Tribunais, continuará em exercício o pessoal a que alude o final do § 3º deste artigo.
+**§ 4º** - Enquanto não se organizarem definitivamente as Secretarias dos mesmos Tribunais, continuará em exercício o pessoal a que alude o final do § 3º deste artigo.
 
 Art 16 - A começar de 1º de janeiro de 1947, os, magistrados do Distrito Federal e dos Estados passarão a perceber os vencimentos fixados com observância do estabelecido na Constituição.
 
