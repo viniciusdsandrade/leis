@@ -11,13 +11,11 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cmm.am.gov.br/norma/6562"
 fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2002/6562/emenda_a_loman_n_028_de_05_jun_2002.pdf"
 sha256_fonte: "93e1a2fbca940656a8b54d16f676633b6a7d2b04d46a3d73602180af75c0dbc4"
-sha256_texto: "f4b7d55d8630552e337a1f2f656726f0e660ddc15f0c80ea3bf96cba8e14453c"
+sha256_texto: "ca3ae75a5d9cbb6c8c2abd3151a96abff9bd091ac7c435f2c709ae52ab7b98f0"
 baixado_em: "2026-10-20"
 ---
 
 # Emenda à Loman nº 28, de 05 de junho de 2002
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 FAÇO SABER que a Câmara Municipal de Manaus aprovou e eu PROMULGO, nos termos dos artigos 131, do Regimento Interno, e 57, parágrafo 2.°, da Lei Orgânica do Município de Manaus.
 

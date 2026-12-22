@@ -1,0 +1,76 @@
+---
+titulo: "Lei Ordinária (Promulgada) nº 493, de 20 de setembro de 2021"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária (Promulgada)"
+numero: "493"
+data: "2021-09-20"
+ementa: "APLICA sanção pelo descumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no Plano do Estado do Amazonas de Operacionalização da Vacinação contra a Covid-19, no município de Manaus."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, do Diário Oficial em que o ato saiu, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/2708"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/2708/lei_n_493_de_20_set_2021.pdf"
+sha256_fonte: "7f533794284d2300a0074d7152c756d3bbb71f9d30b871dcc266d01514afafc1"
+sha256_texto: "aea23e7bb6f71e40ce8cbe2d351b5711e0aca1813e590070bd61c26fca3f58bd"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária (Promulgada) nº 493, de 20 de setembro de 2021
+
+FAÇO saber que a Câmara Municipal de Manaus aprovou, e eu PROMULGO, nos termos dos artigos 45, inciso II; 65, § 8.º, da Lei Orgânica do Município de Manaus; e artigo 228, §§ 1.º e 2°, do Regimento Interno:
+
+LEI N. 493, DE 20 DE SETEMBRO DE 2021 (e-DOLM 20.09.2021 – N. 1524, ANO IX)
+
+APLICA sanção pelo descumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no Plano do Estado do Amazonas de Operacionalização da Vacinação contra a Covid-19, no município de Manaus.
+
+**Art. 1.º** O descumprimento da ordem cronológica de vacinação, definida no Plano do Estado do Amazonas de Operacionalização da Vacinação contra a Covid- 19 no município de Manaus, será passível de aplicação de penalidade administrativa.
+
+**Art. 2.º** As sanções previstas nesta Lei serão impostas por meio de processo administrativo, nos termos de regulamentação própria, assegurando-se o contraditório e a ampla defesa.
+
+**§ 1.º** Para a infração cometida por agente público, como aplicador da vacina, bem como seus superiores hierárquicos, caso comprovada a ordem ou consentimento, será aplicada multa de até cem Unidades Fiscais do Município.
+
+**§ 2.º** Para a infração cometida por pessoa imunizada ou seu representante legal, será aplicada multa de até cem Unidades Fiscais do Município.
+
+**§ 3.º** Se o imunizado for agente público, a multa será o dobro da prevista no § 1.º deste artigo.
+
+**§ 4.º** Nas hipóteses previstas nos §§ 1.º e 3.º deste artigo, o agente público em cargo em comissão ou temporário deverá ser afastado de suas funções, podendo, ao término do processo administrativo, ser exonerado ou ter contrato rescindido.
+
+**§ 5.º** Nas hipóteses previstas nos §§ 1.º e 3.º deste artigo, sendo o agente público de cargo efetivo, poderá este ser afastado sem prejuízo da sanção prevista em legislação própria.
+
+**Art. 3.º** As penalidades previstas nesta Lei não se aplicam em casos devidamente justificados nos quais a ordem de prioridade da vacinação não foi observada para evitar o desperdício de doses da vacina.
+
+**Art. 4.º** Os valores decorrentes das multas deverão ser recolhidos ao Fundo Municipal de Saúde (FMS).
+
+**Art. 5.º** Devem ser veiculadas campanhas informativas e de conscientização acerca da importância da vacinação e do respeito à ordem de prioridade estabelecida no Plano do Estado do Amazonas de Operacionalização da Vacinação contra a Covid-19 no município de Manaus.
+
+**Art. 6.º** O Poder Executivo regulamentará esta Lei.
+
+**Art. 7.º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+
+**Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
+
+Manaus, 20 de setembro de 2021.
+
+Ver. DAVID VALENTE REIS Presidente
+
+Ver. WALLACE FERNANDES OLIVEIRA 1.º Vice-Presidente
+
+Ver. DIEGO ROBERTO AFONSO 2.º Vice-Presidente
+
+Ver. CAIO ANDRÉ PINHEIRO DE OLIVEIRA 3.º Vice-Presidente
+
+Ver.ª CARMEM GLÓRIA ALMEIDA CARRATTE Secretária-Geral
+
+Ver. ELISSANDRO AMORIM BESSA 1.º Secretário
+
+Ver. EDUARDO ASSUNÇÃO ALFAIA 2.º Secretário
+
+Ver. JOÃO CARLOS DOS SANTOS MELLO 3.º Secretário
+
+Ver. JAILDO DE OLIVEIRA SILVA Corregedor
+
+Ver. AMOM MANDEL LINS FILHO Ouvidor
+
+Este texto não substitui o publicado no e-DOLM de 20.09.2021 – Edição n. 1524, Ano IX.
+

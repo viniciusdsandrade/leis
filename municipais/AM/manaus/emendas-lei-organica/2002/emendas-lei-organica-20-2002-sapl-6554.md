@@ -11,13 +11,11 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cmm.am.gov.br/norma/6554"
 fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2002/6554/emenda_a_loman_n_020_de_25_fev_2002.pdf"
 sha256_fonte: "6126b95e8c286e1172eafe7396c98434e1fba0d4dc0042401d6b20f4fbac80ac"
-sha256_texto: "010d557fcbb6ad3b1278e2aa7e74ec526dd45be22367f2e0e95abfd77d3b3984"
+sha256_texto: "68ed82bc6f736ce4978208f4d1d966f489545474086a389be4ad5687082cf9a1"
 baixado_em: "2026-10-20"
 ---
 
 # Emenda à Loman nº 20, de 25 de fevereiro de 2002
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 FAÇO SABER que a Câmara Municipal de Manaus aprovou e eu PROMULGO, nos termos dos artigos 131, do Regimento Interno, e 57, parágrafo 2.°, da Lei Orgânica do Município de Manaus.
 

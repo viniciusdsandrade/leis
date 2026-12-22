@@ -1,0 +1,42 @@
+---
+titulo: "Lei Ordinária nº 1.040, de 09 de outubro de 1968"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1040"
+data: "1968-10-09"
+ementa: "ABRE no Orçamento vigente, o Crédito Especial de NCR$ 5.000,00 (Cinco Mil Cruzeiros Novos), e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.cmm.am.gov.br/norma/3622"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1968/3622/lei_n_1040_de_09_out_1968.pdf"
+sha256_fonte: "de91b1fb862b79f2389661b480bcc4247f734c49f142d7e8c0190c2140bfb02a"
+sha256_texto: "7ea43b482fd3a5f90d1b25353d5705f24bb76bad4c70df7c8a1f3f1f7b6080c2"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 1.040, de 09 de outubro de 1968
+
+LEI N.1040 DE 9 DE OUTUBRO DE 1968.
+
+ABRE no Orçamento vigente, o Crédito Especial de NCR$ 5.000,00 (Cinco mil cruzeiros novos), e dá outras providências.
+
+O DOUTOR PAULO PINTO NERY, Prefeito Municipal de Manaus, usando de atribuições que lhe são conferidas em lei, etc.,
+
+FAÇO saber que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica aberto no Orçamento, o Crédito Especial de NCR$ 5.000,00 (Cinco Mil Cruzeiros Novos), para atender a ajuda financeira a ser concedida por esta Comuna ao Clube Juvenil Católico do Morro da Liberdade, destinada a construção de uma Escola Noturna para Adultos, um Jardim de Infância, um Posto Médico e uma Biblioteca, limitada a sua vigência até 31 de dezembro do corrente exercício, que ficará subordinado a rubrica abaixo: PODER EXECUTIVO SECRETARIA DE FINANÇAS DIVERSOS ENCARGOS 4.0.0.0 – Despesas de Capital 4.3.0.0 – Transferências de Capital 4.3.0.0 – Auxilio para Obras Públicas 4.3.7.0 – Contribuições Diversas 01 – Auxílio ao Clube Juvenil Católico do Morro da Liberdade ...NCR$ 5.000,00
+
+**Art. 2.º** O Crédito de trata o artigo anterior, correrá a conta da economia a se verificar com a anulação parcial do crédito consignado na dotação abaixo discriminada: PODER EXECUTIVO SECRETARIA DE EDUCAÇÃO GABINETE DO SECRETÁRIO 4.0.0.0 – Despesas de Capital 4.1.0.0 – Investimentos 4.1.2.0 – Serviços em regime de Programação especial ...NCR5.000,00
+
+**Art. 3.º** A presente Lei entrará em vigor na data de sua publicação.
+
+**Art. 4.º** Revogam-se as disposições em contrário.
+
+Paço da Liberdade, Manaus, 9 de Outubro de 1968.
+
+DR. PAULO PINTO NERY Prefeito Municipal
+

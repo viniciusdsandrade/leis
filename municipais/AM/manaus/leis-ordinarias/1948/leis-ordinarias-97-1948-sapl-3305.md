@@ -1,0 +1,42 @@
+---
+titulo: "Lei Ordinária nº 97, de 13 de outubro de 1948"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "97"
+data: "1948-10-13"
+ementa: "ABRE crédito especial."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.cmm.am.gov.br/norma/3305"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1948/3305/lei_n_97_de_13_out_1948.pdf"
+sha256_fonte: "e890fb7114d73e054d99b31b88ed7512659858b10e43c519c7e0573c3f50ebaf"
+sha256_texto: "6641fa8b5441b28c90ecfef501950a2734633d43e9df9bf540d00e784a029802"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 97, de 13 de outubro de 1948
+
+LEI N. 97 DE 13 DE OUTUBRO DE 1948
+
+ABRE crédito especial.
+
+O PREFEITO MUNICIPAL DE MANAUS:
+
+FAÇO SABER que a Câmara Municipal de Manaus decreta e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica aberto o crédito especial de Cr$ 31.786,50, para atender ao pagamento de vencimento e salário, correspondentes ao Exercício de 1946, aos professores da Escola Técnica de Comércio “Solon de Lucena” assim discriminados:
+
+Abilio de Barros Alencar..........Cr$3.626,60 João Luiz de Alencar.......... 4.800,00 Agnelo Bitencourt.......... 7.093,30 Felismino Francisco Soares.... 7.093,30 Ricardo M. Barbosa de Amorim....7.093,30 Armando Faria e Cunha.......... 2.080,00
+
+**Art. 2.º** A presente lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
+
+Prefeitura Municipal de Manaus, 13 de Outubro de 1948.
+
+RAIMUNDO CHAVES RIBEIRO Prefeito Municipal
+
+OSCAR COSTA RAYOL Secretário Geral
+

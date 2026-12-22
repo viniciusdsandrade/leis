@@ -1,0 +1,84 @@
+---
+titulo: "Lei Ordinária nº 1.627, de 30 de dezembro de 2011"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1627"
+data: "2011-12-30"
+ementa: "DISPÕE sobre o “Prêmio de Incentivo ao Cumprimento de Metas do Ensino Fundamental”, e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; Revogada pela Lei 2277/2017; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, do Diário Oficial em que o ato saiu, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/4972"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2011/4972/lei_n_1627_de_30_dez_2011.pdf"
+sha256_fonte: "24d7902760dcca2d223f20687c0a6ec8c7694cc3a6894c3e3e8ae2cbaa121c0a"
+sha256_texto: "ff5d5e86698b8e1346cd6df8c3d6cc9c474fb49be75072251388835ee01e43ec"
+baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei n. 2.277, de 14.12.2017"
+revogada: true
+---
+
+# Lei Ordinária nº 1.627, de 30 de dezembro de 2011
+
+LEI N. 1.627, DE 30 DE DEZEMBRO DE 2011. (DOM 30.12.2011 – N. 2838, ANO XII)
+
+DISPÕE sobre o “Prêmio de Incentivo ao Cumprimento de Metas do Ensino Fundamental”, e dá outras providências.
+
+O PREFEITO DE MANAUS, usando das atribuições que lhe são conferidas pelo artigo 80, inciso IV, da Lei Orgânica do Município de Manaus,
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica instituído, no âmbito do Poder Executivo Municipal, o “Prêmio de Incentivo ao Cumprimento de Metas do Ensino Fundamental”, com o objetivo de garantir a melhoria da qualidade de ensino, por meio do desenvolvimento de sistema de fixação de metas e avaliação de seu cumprimento, destinado aos servidores com vínculo direto com a Rede Pública Municipal de Ensino, que alcançarem ou superarem as metas definidas pelo Ministério da Educação, por intermédio do Índice de Desenvolvimento da Educação Básica / IDEB, e pela Secretaria Municipal de Educação, por meio do Índice de Desenvolvimento da Educação da Rede Municipal de Manaus / IDE – Manaus.
+
+**Art. 2.º** Para o cumprimento do disposto no artigo 1º, os servidores terão por finalidade a prática da gestão de resultados, pautado nas seguintes diretrizes:
+
+I – melhoria da qualidade do ensino;
+
+II – eficiência na gestão escolar;
+
+III – redução da evasão escolar;
+
+IV – integração da escola com a comunidade.
+
+**Art. 3.º** A qualidade do Ensino Fundamental e a eficiência na gestão de resultados serão aferidas, objetivamente, com base nas metas definidas pelo Ministério da Educação, por meio do Índice de Desenvolvimento da Educação Básica/IDEB e pela Secretaria Municipal de Educação, assim como do Índice de Desenvolvimento da Educação da Rede Municipal de Manaus/IDE-Manaus, observados os critérios fixados em regulamento próprio.
+
+**Art. 4.°** O combate à evasão escolar dar-se-á mediante o acompanhamento individual das razões da não frequência do educando e sua superação.
+
+**Art. 5.º** A integração da escola com a comunidade dar-se-á mediante o incentivo do envolvimento das famílias dos educandos nas atividades escolares, a fim de transformar a escola num espaço comunitário.
+
+**Art. 6.º** A premiação de que trata este capítulo visa ao incentivo e ao reconhecimento dos servidores com vínculo direto à Rede Pública Municipal de Ensino, no nível de ensino fundamental.
+
+**Art. 7.º** O Prêmio de Incentivo a ser concedido aos servidores consiste em:
+
+I – pagamento do 14º (décimo quarto) salário quando atingidas as metas;
+
+II – pagamento do 15º (décimo quinto) salário quando superadas as metas.
+
+**Art. 8.º** Com a finalidade de avaliar os servidores das escolas beneficiadas, para fins de concessão do Prêmio de Incentivo, fica instituída a Comissão Permanente de Avaliação, com a seguinte composição:
+
+I – titular da Subsecretaria de Gestão Educacional;
+
+II – representante do Departamento de Gestão Educacional;
+
+III – representante do Departamento de Planejamento;
+
+IV – representante da Divisão de Avaliação e Monitoramento;
+
+V – representante da Divisão do Ensino Fundamental;
+
+VI – representante da Divisão de Informação e Estatística.
+
+**Parágrafo único.** A função de membro da Comissão não será remunerada, sendo considerada de interesse público relevante.
+
+**Art. 9.º** Os recursos necessários à execução do disposto nesta Lei decorrerão dos programas, projetos e atividades integrantes do Orçamento da Secretaria Municipal de Educação.
+
+**Art. 10.** Esta Lei entra em vigor na data de sua publicação.
+
+Manaus, 30 de dezembro de 2011
+
+AMAZONINO ARMANDO MENDES Prefeito Municipal de Manaus.
+
+Este texto não substitui o publicado no DOM de 30.12.2011 – Edição n. 2.838, Ano XII. Revogada pela Lei n. 2.277, de 14.12.2017, publicada no DOM de 14.12.2017 – Edição n. 4.264, Ano XVIII.
+

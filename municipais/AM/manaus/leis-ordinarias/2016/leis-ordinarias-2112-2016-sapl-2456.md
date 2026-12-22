@@ -1,0 +1,50 @@
+---
+titulo: "Lei Ordinária nº 2.112, de 27 de abril de 2016"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "2112"
+data: "2016-04-27"
+ementa: "AUTORIZA o Poder Executivo a conceder o direito real de uso da área que especifica a Carlos Cristovão Lopes Scantbelruy, e estabelece outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, do Diário Oficial em que o ato saiu, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/2456"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2016/2456/lei_n_2112_de_27_abr_2016.pdf"
+sha256_fonte: "2e811b1319153da81bfbebb8466e12750863cd0d177afa1269df5dac9c50b76e"
+sha256_texto: "b4b6737e815d057131c4ede96762c9c877c283dd782ef615e1cf2ecf30746c69"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 2.112, de 27 de abril de 2016
+
+LEI N. 2.112, DE 27 DE ABRIL DE 2016 (DOM 27.04.2016 – N. 3.876, ANO XVII)
+
+AUTORIZA o Poder Executivo a conceder o direito real de uso da área que especifica a Carlos Cristovão Lopes Scantbelruy, e estabelece outras providências.
+
+O PREFEITO DE MANAUS, no uso das atribuições que lhe são conferidas pelo art. 80, inc. IV, da Lei Orgânica do Município de Manaus,
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica o Poder Executivo autorizado a conceder o direito real de uso, a título oneroso, em favor de CARLOS CRISTOVÃO LOPES SCANTBELRUY, de uma área de 358,66 m² (trezentos e cinquenta e oito vírgula sessenta e seis metros quadrados) e perímetro de 82,83 m (oitenta e dois metros e oitenta e três centímetros) lineares, pertencente ao Município de Manaus, localizada na Avenida Autaz Mirim, n. 366, bairro Tancredo Neves, com os seguintes limites, medidas e confrontações: ao Norte: com Zezão Materiais de Construção da mesma quadra, por uma linha reta de 26,46 m (vinte e seis metros e quarenta e seis centímetros); ao Sul: com Shopping da Benção da mesma quadra, por uma linha reta de 31,10 m (trinta e um metros e dez centímetros); a Leste: com Avenida Autaz Mirim para onde faz frente, por uma linha reta de 12,41 m (doze metros e quarenta e um centímetros); e a Oeste: com Rua Itaipu para onde também faz frente, por uma linha reta com dois segmentos, o primeiro de 4,59 m (quatro metros e cinquenta e nove centímetros) e o segundo de 8,18 m (oito metros e dezoito centímetros).
+
+**Art. 2.º** O imóvel descrito no art. 1.º desta Lei servirá exclusivamente ao uso comercial pelo concessionário.
+
+**Art. 3.º** A concessão de direito real de uso de que trata esta Lei será revogada se for conferida ao imóvel destinação diversa da estabelecida no art. 2.º.
+
+**Art. 4.º** O terreno a que se refere o art. 1.º desta Lei pode ser transferido por ato inter vivos, ou por sucessão legítima ou testamentária, não podendo ser desmembrado, onerado, transacionado, penhorado, hipotecado, constituído em servidão, sob pena de retomada do imóvel, tornando-se nula a presente concessão de que cuida esta Lei.
+
+**Art. 5.º** A concessão de que trata esta Lei far-se-á a título oneroso, na percentagem de cinco por cento incidente sobre a avaliação do imóvel efetuada pelo Município, devidamente atualizada e convertida em Unidade Fiscal do Município (UFM), a ser paga anualmente pelo concessionário, por prazo indeterminado, conforme preceitua o artigo 4.º, § 3.º, da Lei n. 1.322, de 12 de dezembro de 1977.
+
+**Art. 6.º** Esta Lei entra em vigor em cinco dias consecutivos a contar da data de sua publicação.
+
+Manaus, 27 de abril de 2016.
+
+ARTHUR VIRGÍLIO DO CARMO RIBEIRO NETO Prefeito de Manaus
+
+MÁRCIO LIMA NORONHA Secretário Municipal Chefe da Casa Civil
+
+Este texto não substitui o publicado no DOM de 27.04.2016 – Edição n. 3.876, Ano XVII.
+

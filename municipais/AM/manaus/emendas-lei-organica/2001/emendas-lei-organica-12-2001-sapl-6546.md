@@ -11,13 +11,11 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cmm.am.gov.br/norma/6546"
 fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2001/6546/emenda_a_loman_n_012_de_17_set_2001.pdf"
 sha256_fonte: "07b2130fcdcfad60debe88ef9a7e8e13a22068cfe7152c43eb4e2e9e1d9ebd9f"
-sha256_texto: "23ca931b230b70b4f782355128f58acfd6d72afbc7ad13a83e2065cf4cbbf981"
+sha256_texto: "d2d18d47e705f516a2d947430ea55ee3ec440bba1344651f0db22fa1c3a104ac"
 baixado_em: "2026-10-20"
 ---
 
 # Emenda à Loman nº 12, de 17 de setembro de 2001
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 FAÇO SABER que a Câmara Municipal de Manaus aprovou e eu PROMULGO, nos termos dos artigos 131, do Regimento Interno, e 57, parágrafo 2.°, da Lei Orgânica do Município de Manaus, a seguinte:
 

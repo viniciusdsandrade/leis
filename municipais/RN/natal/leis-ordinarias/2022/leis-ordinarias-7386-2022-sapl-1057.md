@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1057"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2022/1057/lei_ordinaria_7386_22.pdf"
 sha256_fonte: "1d1f47b786875c2a29a5ca8c915080e1f497aae266e1fca6dffa18aabc3a0c06"
-sha256_texto: "0e3dd90628510ed6ca6e58d1935db0e89bfa71c95919846df67d94c5890b1682"
+sha256_texto: "b00a0b6cb86fb007b25b2c32645a93936ddc6e6c860c61aa65c8c54ecf835240"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,9 @@ II - Temáticas sobre o desenvolvimento e qualificação técnica, formalizaçã
 
 **Art. 5º** A Política Municipal de Capacitação para Mulheres Técnicas, Artistas e Produtoras Culturais terá metas estabelecidas de acordo com os dados do último censo oficial do Instituto Brasileiro de Geografia e Estatística (IBGE) sobre mulheres.
 
-**Art. 6º** O Poder Executivo fica autorizado a reservar para as mulheres do setor cultural de Natal no mínimo 50% (cinquenta por cento) das vagas em programas já existentes, em parceria com as esferas federal e estadual, tais como: Programa Nacional de Acesso ao Ensino Técnico e Emprego (Pronatec) e o Programa Nacional de Promoção do Acesso ao Mundo do Trabalho (Acessuas Trabalho). VETADO
+**Art. 6º** ~~O Poder Executivo fica autorizado a reservar para as mulheres do setor cultural de Natal no mínimo 50% (cinquenta por cento) das vagas em programas já existentes, em parceria com as esferas federal e estadual, tais como: Programa Nacional de Acesso ao Ensino Técnico e Emprego (Pronatec) e o Programa Nacional de Promoção do Acesso ao Mundo do Trabalho (Acessuas Trabalho).~~ VETADO
 
-**Parágrafo único.** As vagas reservadas em conformidade com o disposto no caput deste artigo serão destinadas, prioritariamente, às profissionais da cultura que estejam em situação de vulnerabilidade econômica, às chefas de família e às vítimas de violência contra a mulher. VETADO
+**Parágrafo único.** ~~As vagas reservadas em conformidade com o disposto no caput deste artigo serão destinadas, prioritariamente, às profissionais da cultura que estejam em situação de vulnerabilidade econômica, às chefas de família e às vítimas de violência contra a mulher.~~ VETADO
 
 **Art. 7º** O Poder Executivo fica autorizado a estabelecer parcerias público-privadas para execução da Política Municipal de Capacitação para Mulheres do Setor Cultural.
 

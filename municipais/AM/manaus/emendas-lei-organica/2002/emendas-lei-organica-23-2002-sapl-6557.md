@@ -11,13 +11,11 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cmm.am.gov.br/norma/6557"
 fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2002/6557/emenda_a_loman_n_023_de_06_mar_2002.pdf"
 sha256_fonte: "03c1cb79382871e90f5cf12c76969fd6830c3d7f14bd34aeb1d3304fa68acaa1"
-sha256_texto: "e85e92664044863b4bd159a36fbf192add3b0610f6c1966343d12afc20f4d2fc"
+sha256_texto: "fb2e6529342b150d811a845b45fa7f13d2a55065c6e728ff3888c029912fe2e7"
 baixado_em: "2026-10-20"
 ---
 
 # Emenda à Loman nº 23, de 06 de março de 2002
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 FAÇO SABER que a Câmara Municipal de Manaus aprovou e eu PROMULGO, nos termos do artigo 131, do Regimento Interno, e 57, parágrafo 2.°, da Lei Orgânica do Município de Manaus.
 

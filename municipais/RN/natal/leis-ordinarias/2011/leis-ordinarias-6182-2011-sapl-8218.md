@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8218"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8218/lei_6.182.pdf"
 sha256_fonte: "771c20f4a617c9ba1a7dee4ef6405ee64ed665200f7844149db53093abb58b86"
-sha256_texto: "72479fddafc813bbb3410b9344c54778a3687c3a283870da14b7e5f93671133f"
+sha256_texto: "c740169a4f4e66e9873f6a86585df30f5592b3dd9d953329df52c6008d6cac39"
 baixado_em: "2026-12-22"
 data_no_cadastro: "2011-11-13"
 observacao_data: "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 13/11/2011."
@@ -279,7 +279,7 @@ V – Secretário Municipal de Tributação;
 
 VI – Secretário Municipal de Obras Públicas e Infra-estrutura;
 
-VII – Um representante do Legislativo Municipal (Declarado inconstitucional conforme acórdão na Ação de Inconstitucionalidade n° 0003722-54.2016.8.20.0000)
+~~VII – Um representante do Legislativo Municipal~~ (Declarado inconstitucional conforme acórdão na Ação de Inconstitucionalidade n° 0003722-54.2016.8.20.0000)
 
 **§ 1º** Caberá ao Prefeito indicar o Presidente do CGPPP/Natal, dentre os próprios membros natos, bem como o respectivo substituto, nas ausências e impedimento do Presidente.
 

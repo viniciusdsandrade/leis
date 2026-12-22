@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8523"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8523/lei_6478.14.pdf"
 sha256_fonte: "6c89b26cdcbb42356ef4cae398e37da666f89100d449919039927c619ab9a5bc"
-sha256_texto: "d03a81e6880cd0018dcf353e1feeb4d811844d80e745d4a2e9f7021a998c93e6"
+sha256_texto: "d21eddb849fdcbd7ac4f667ee30eec05246fefcc37de1b7ca12a1f72f29a15c6"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ Texto:
 
 O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Esta Lei fixa as exigências mínimas de segurança para o funcionamento de estabelecimento e/ou eventos de grande concentração pública e regula as atividades das brigadas de incêndio de bombeiros civis e salva-vidas, estabelecendo critérios mínimos para sua formação e prestação de serviços no Município de Natal. (Declarado inconstitucional pelo acórdão proferido na ADI n° 0010028-39.2016.8.20.0000)
+**Art. 1°** - Esta Lei fixa as exigências mínimas de segurança para o funcionamento de estabelecimento e/ou eventos de grande concentração pública e regula as atividades das brigadas de incêndio de bombeiros civis e salva-vidas, estabelecendo ~~critérios mínimos para sua formação~~ e prestação de serviços no Município de Natal. (Declarado inconstitucional pelo acórdão proferido na ADI n° 0010028-39.2016.8.20.0000)
 
 **Art. 2°** - Para efeitos desta Lei considera-se:
 
@@ -140,7 +140,7 @@ d) Licenciamento Ambiental emitido pelo órgão responsável do local utilizado 
 
 **Art. 13** - O bombeiro civil somente poderá exercer a função, se possuir certificado de formação do curso, expedido por escola credenciada na forma do artigo anterior.
 
-**Art. 14** - No ato da matrícula o aluno deverá apresentar atestado médico de que está em boas condições de saúde, apto para realização das atividades físicas desempenhadas durante o curso de formação. (Declarado inconstitucional pelo acórdão proferido na ADI n° 0010028-39.2016.8.20.0000)
+~~**Art. 14** - No ato da matrícula o aluno deverá apresentar atestado médico de que está em boas condições de saúde, apto para realização das atividades físicas desempenhadas durante o curso de formação.~~ (Declarado inconstitucional pelo acórdão proferido na ADI n° 0010028-39.2016.8.20.0000)
 
 **Art. 15** - O exercício da profissão de Bombeiro Civil por pessoa sem a devida formação ou registro regular no Conselho ou Sindicato laboral da categoria, caracteriza exercício ilegal da profissão, sendo proibida Brigada de Incêndio, remunerada para este fim, que não seja composta por Bombeiros Civis.
 

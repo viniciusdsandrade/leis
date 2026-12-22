@@ -300,5 +300,17 @@ class ColunasDaPagina(unittest.TestCase):
         self.assertIsNone(detectar_colunas(self.pagina(colunas=((20, 180),))))
 
 
+class FraseQueAtravessaAPagina(unittest.TestCase):
+    def md(self, antes, depois):
+        return texto_pdf_para_md(f"Art. 1º Fica criado o cargo.\n\n{antes}\n\n1\n\f\n\n{depois}\n\nArt. 3º Vigência.\n")
+
+    def test_continua_a_frase(self):
+        self.assertIn("os cargos de professor e de diretor,", self.md("Art. 2º São extintos os cargos de", "professor e de diretor, na forma da lei."))
+
+    def test_paragrafo_e_alinea_novos(self):
+        self.assertIn("\n\nEsta regra", self.md("Art. 2º São extintos os cargos.", "Esta regra vale para todos."))
+        self.assertIn("\n\na) professor", self.md("Art. 2º São extintos os cargos de", "a) professor;").replace("**", ""))
+
+
 if __name__ == "__main__":
     unittest.main()

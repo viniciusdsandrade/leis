@@ -1,0 +1,48 @@
+---
+titulo: "Lei Ordinária nº 1.898, de 20 de agosto de 2014"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1898"
+data: "2014-08-20"
+ementa: "AUTORIZA o Poder Executivo a permutar com o Estado do Amazonas os imóveis que especifica e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; as 2 páginas seguintes, do Diário Oficial em que o ato saiu, ficaram fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/4740"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2014/4740/lei_n_1898_de_20_ago_2014.pdf"
+sha256_fonte: "1e8e95cb13a3acbe330457cacb2c750ef528c7d67a3fcce2551f46160ec68c7e"
+sha256_texto: "69fdfa2b373918072d75ec76f53f3e38f9c2ea477cdb920290a04523caae7460"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 1.898, de 20 de agosto de 2014
+
+LEI N. 1.898, DE 20 DE AGOSTO DE 2014 (DOM 20.08.2014 – N. 3.476, ANO XV)
+
+AUTORIZA o Poder Executivo a permutar com o Estado do Amazonas os imóveis que especifica e dá outras providências.
+
+O PREFEITO DE MANAUS, no uso das atribuições que lhe são conferidas pelo art. 80, inc. IV, da Lei Orgânica do Município de Manaus,
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica desafetado da condição de bem de uso e gozo públicos municipal, passando a integrar a categoria dos bens dominicais, o imóvel de propriedade do município de Manaus, localizado nesta cidade, na rua São José, sem número, com acesso pela estrada do Aleixo, Km 5, Aleixo, com área de 23.000 m2 (vinte e três mil metros quadrados) e perímetro de 582,85 m (quinhentos e oitenta e dois vírgula oitenta e cinco metros), inscrito sob a matrícula nº 27.915 perante o Cartório do 1º Ofício do Registro de Imóveis desta Comarca, conforme os limites e confrontações: ao norte, com terras do patrimônio municipal, por linha quebrada de três elementos, sendo o primeiro (P3-P4) na distância de 92,62 m (noventa e dois vírgula sessenta e dois metros), no azimute de 40º26’39”; o segundo (P4-P5) na distância de 44,79 m (quarenta e quatro vírgula setenta e nove metros), no azimute de 76º56’56’’; o terceiro e último (P5-P6) na distância de 70,83 m (setenta vírgula oitenta e três metros), no azimute 111º34’46’’; ao sul, com terras do patrimônio municipal (P1-P2), por uma linha na distância de 166,47 m (cento e sessenta e seis vírgula quarenta e sete metros), no azimute 246º00’59’’; a leste, com a rua São José (P6-P1), por uma linha na distância de 95,55 m (noventa e cinco vírgula cinquenta e cinco metros), no azimute de 190º24’48’’; e a oeste, com terras do patrimônio municipal (P2-P3), por uma linha na distância de 112,59 m (cento e doze vírgula cinquenta e nove metros), no azimute 342º00’53’’.
+
+**Art. 2.º** Fica o Poder Executivo autorizado a alienar, mediante permuta, o imóvel descrito no art. 1º desta Lei com os lotes pertencentes ao Estado do Amazonas, a seguir descritos:
+
+I – Lote 1: localizado nesta cidade, na avenida Brasil, nº 2.971, Compensa, com área de 18.444,75 m2 (dezoito mil, quatrocentos e quarenta e quatro mil vírgula setenta e cinco metros quadrados) e perímetro de 523,71 m (quinhentos e vinte e três vírgula setenta e um metros) lineares, matriculado no 3º Ofício de Registro de Imóveis sob o nº 43.108, com os seguintes limites e confrontações: ao norte, com diversos moradores, por linha quebrada de dois elementos, sendo o primeiro de 111,69 m (cento e onze vírgula sessenta e nove metros), e o segundo de 47,02 m (quarenta e dois vírgula zero dois metros); ao sul, com a avenida Brasil, para onde faz frente, por linha quebrada de quatro elementos, sendo o primeiro de 42,02 m (quarenta e dois vírgula zero dois metros), o segundo de 51,65 m (cinquenta e um vírgula sessenta e cinco metros), o terceiro de 23,11 m (vinte e três vírgula onze metros) e o quarto e último de 37,44 m (trinta e sete vírgula quarenta e quatro metros); a leste, com a avenida Compensa, para onde também faz frente, por linha reta de 115,10 m (cento e quinze vírgula dez metros); a oeste, com Escola Municipal Júlia Bitencourt, por linha quebrada de dois elementos, sendo o primeiro de 45,50 m (quarenta e cinco vírgula cinquenta metros), e o segundo de 50,18 m (cinquenta vírgula dezoito metros) lineares.
+
+II – Lote 2: localizado nesta cidade, na rua Governador Vitório, sem número, Praça Dom Pedro II, Centro, conhecido como Cabaré Chinelo, com área de 436,61 m2 (quatrocentos e trinta e seis vírgula sessenta e um metros quadrados) e perímetro de 65,60 m (sessenta e cinco vírgula sessenta metros) lineares, com os seguintes limites e confrontações: ao norte, com a rua Frei José dos Inocentes, por uma linha reta entre os marcos M-03/M-04, no azimute de 111º40’06’’, na distância de 21,30 m (vinte e um vírgula trinta metros); ao sul, com a rua Henrique Antony, por uma linha reta entre os marcos M-01/M-02, no azimute de 291º40’06’’, na distância de 21,30 m (vinte e um vírgula trinta metros); a leste, com a rua Governador Vitório, por uma linha reta entre os marcos M-04/M-01, no azimute de 202º10’11’’, na distância de 20,50m (vinte vírgula cinquenta metros); a oeste, com ocupante não identificado, por uma linha reta entre os marcos M-02/M-03, no azimute de 22º10’11’’, na distância de 20,50 m (vinte vírgula cinquenta metros) lineares.
+
+**Art. 3.º** Os órgãos responsáveis pelo patrimônio dos entes federados adotarão as medidas necessárias à efetivação da presente permuta, ficando autorizados a efetuar eventuais adequações para o fiel cumprimento desta Lei.
+
+**Art. 4.º** Esta lei entra em vigor na data de sua publicação.
+
+Manaus, 20 de agosto de 2014.
+
+ARTHUR VIRGÍLIO DO CARMO RIBEIRO NETO Prefeito de Manaus
+
+LOURENÇO DOS SANTOS PEREIRA BRAGA Secretário Municipal Chefe da Casa Civil
+

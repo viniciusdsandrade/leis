@@ -1,14 +1,14 @@
 # Progresso
 
-Gerado em 22/12/2026 09:50:49 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 22/12/2026 10:38:36 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.606.060 documentos · 1.451.223 / ~12.898.365 nas séries com meta (11.3%) · 29.040 sem meta**
+**1.612.167 documentos · 1.457.330 / ~12.898.365 nas séries com meta (11.3%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 70.344 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 70.542 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
@@ -338,19 +338,19 @@ Diários oficiais e portais de órgãos e tribunais.
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-174.272 documentos · 161.291 / ~10.332.713 nas séries com meta (1.6%) · 12.981 sem meta
+180.379 documentos · 167.398 / ~10.332.713 nas séries com meta (1.6%) · 12.981 sem meta
 
 ### Legislação municipal
 
-174.272 documentos · 161.291 / ~10.332.713 nas séries com meta (1.6%) · 12.981 sem meta
+180.379 documentos · 167.398 / ~10.332.713 nas séries com meta (1.6%) · 12.981 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | 🟦 | Leis orgânicas municipais e suas emendas | 2.364 | 5.571 | `municipais/*/*/lei-organica`, `municipais/*/*/emendas-lei-organica` | diários das associações estaduais de municípios |
 | 🟦 | Planos diretores | 12 | 5.571 | `municipais/*/*/plano-diretor` | portais municipais |
-| 🟦 | Códigos tributários municipais | 14 | 5.571 | `municipais/*/*/codigo-tributario` | portais municipais |
-| 🟦 | Códigos de obras, posturas e zoneamento | 11 | 16.000 | `municipais/*/*/codigos` | portais municipais |
-| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 78.473 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
+| 🟦 | Códigos tributários municipais | 18 | 5.571 | `municipais/*/*/codigo-tributario` | portais municipais |
+| 🟦 | Códigos de obras, posturas e zoneamento | 14 | 16.000 | `municipais/*/*/codigos` | portais municipais |
+| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 84.573 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
 | — | Decretos legislativos municipais | 8.944 | desconhecida | `municipais/*/*/decretos-legislativos` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | — | Resoluções municipais | 4.037 | desconhecida | `municipais/*/*/resolucoes` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | 🟦 | Decretos municipais | 80.417 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |

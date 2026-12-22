@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8470"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8470/lei_no_6.425_2013.pdf"
 sha256_fonte: "b3ef70920ca8ad3fb45f30656e8d66b75403fbf1c1b93faeae21d98c91c4cc24"
-sha256_texto: "b79634049fca1243b7b5c6253601fcf5dfc8b1ac4d22a06c07a8d082248e12d1"
+sha256_texto: "e2a0e546b0570a642c96c43cde026b3e9da2317b64a519a81ead374bda25adcf"
 baixado_em: "2026-12-22"
 ---
 
@@ -26,7 +26,7 @@ O PREFEITO DO MUNICÍPIO DE NATAL FAÇO SABER que a Câmara Municipal de Natal a
 
 **Art. 1º** O vencimento base dos Professores e Educadores Infantis da Rede Municipal de Ensino será atualizado anualmente, no mês de janeiro, a partir do ano de 2014.
 
-**Parágrafo único.** A atualização de que trata o caput deste artigo será calculada utilizando-se o mesmo percentual definido nacionalmente, nos termos da Lei Federal nº 11.738, de 16 de julho de 2008 e suas alterações. (Expressão suprimida em razão de declaração de inconstitucionalidade parcial, com redução de texto, conforme acórdão proferido na ADI nº 0804281- 02.2021.8.20.0000 – TJRN, com interpretação conforme à Constituição)
+**Parágrafo único.** A atualização de que trata o caput deste artigo será calculada ~~utilizando-se o mesmo percentual definido nacionalmente,~~ nos termos da Lei Federal nº 11.738, de 16 de julho de 2008 e suas alterações. (Expressão suprimida em razão de declaração de inconstitucionalidade parcial, com redução de texto, conforme acórdão proferido na ADI nº 0804281- 02.2021.8.20.0000 – TJRN, com interpretação conforme à Constituição)
 
 **Art. 2º** As despesas decorrentes da presente Lei correrão à conta do Orçamento Geral do Município.
 

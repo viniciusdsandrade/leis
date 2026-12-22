@@ -163,7 +163,7 @@ ENTIDADE = re.compile(r"&(nbsp|amp|lt|gt|quot|#\d+|#x[0-9a-fA-F]+);")
 PREAMBULO = re.compile(
     r"(?i)^(?:o|a)\s+(?:prefeit|president|governador|vice|secret[áa]ri|c[âa]mara|assembl|mesa|ministr|diretor)"
     r"|no uso d[ae]s? (?:suas )?atribui|fa[çc]o saber|decreta\s*:|promulgo|resolve\s*:|sanciono")
-REVOGADA = re.compile(r"^(?:revogad|cancelad|anulad|caducad|extint|sem efeito|tornad[ao] sem efeito)")
+REVOGADA = re.compile(r"^(?:revogad|cancelad|anulad|caducad|extint|declarad[ao] (?:a )?inconstitucional|sem efeito|tornad[ao] sem efeito)")
 
 # Jurisprudência. Na ação com mais de uma decisão, vale a ementa da primeira desta ordem (a de app.js).
 DECISOES = ("MERITO", "REFERENDO", "MEDIDA_CAUTELAR", "QUESTAO_DE_ORDEM", "AGRAVO_REGIMENTAL",
