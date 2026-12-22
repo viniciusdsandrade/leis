@@ -193,6 +193,10 @@ e `sha256_texto` registram a proveniência do texto. Quando o texto vem de uma f
 ficha, como no exemplo, `fonte` continua apontando para a ficha oficial, `fonte_texto` aponta para
 a página do texto e `versao_texto` diz de onde ele veio.
 
+O OCR do próprio escâner separa às vezes as palavras letra a letra ("S e c r e t a r i a"), e a busca não as acha.
+`scripts/juntar_letras.py` junta essas letras quando elas formam palavras que os textos digitados da mesma pasta trazem; só os
+espaços mudam. Rode-o depois de coletar atos digitalizados.
+
 Várias fontes só dizem que a norma foi revogada numa nota no alto do texto. `scripts/situacao_da_nota.py` leva essa
 nota para `situacao` e marca `revogada: true`; rode-o depois de cada coleta. `vigente_fonte: false` quer dizer que a
 fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade ou efeitos cessados.
