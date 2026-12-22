@@ -35,13 +35,13 @@ Parágrafo Único - O abono de que trata este artigo não integrará o venciment
 
 Lei Nº 5.624, de 26 de maio de 1994, é fixado de acordo com o anexo II desta Lei.
 
-**§ 10** - Aos servidores beneficiados por este artigo PALÁCIO TAVARES BASTOS Praca D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57,020-908 - Maceió - Alagoas
+**§ 1º** - Aos servidores beneficiados por este artigo PALÁCIO TAVARES BASTOS Praca D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57,020-908 - Maceió - Alagoas
 
 -(02)-
 
 não se aplicam as disposições do artigo anterior.
 
-**§ 29** - O disposto no caput desse artigo tem efeito retroativo ao mês de junho.
+**§ 2º** - O disposto no caput desse artigo tem efeito retroativo ao mês de junho.
 
 **Art. 4º** - A instituição das faixas vencimentais pre vistas no artigo le destina-se exclusivamente para os efeitos desta Lei.
 

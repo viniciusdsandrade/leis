@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Os cargos de provimento em comissão do Quadro Permanente do Magistério, a que se refere o artigo 111, da Lei n° 4.218, de 15 de janeiro de 1981, - Anexo I, níveis MC-3, MC-4 e MC-5 ficam reclas sificados e incluidos no Grupo Ocupacional Direção e Assessoramento Superiores - DAS-100, respectivamente, nos símbolos DAS-4, DAS-5 e DAS-6.
 
-**§ 19** - São extintos os símbolos MC-6 e MC-7 dos car - gos de provimento em comissão do Quadro Permanente do Magistério, ficando a retribuição dos Administradores Escolares respectivos fixada em 90% e 80% do nível DAS-6.
+**§ 1º** - São extintos os símbolos MC-6 e MC-7 dos car - gos de provimento em comissão do Quadro Permanente do Magistério, ficando a retribuição dos Administradores Escolares respectivos fixada em 90% e 80% do nível DAS-6.
 
-**§ 29** - A retribuição dos demais cargos de provimento em comissão do Quadro Permanente do Magistério será fixada através de Decre to do Chefe do Poder Executivo, em valores percentuais, tomando-se como base-de-cálculo a gratificação pelo exercício de cargo em comissão atribuída ao nível DAS-6.
+**§ 2º** - A retribuição dos demais cargos de provimento em comissão do Quadro Permanente do Magistério será fixada através de Decre to do Chefe do Poder Executivo, em valores percentuais, tomando-se como base-de-cálculo a gratificação pelo exercício de cargo em comissão atribuída ao nível DAS-6.
 
 **Art. 2º** - O artigo 72, da Lei n° 4.218, de 15 de ja - neiro de 1981, passa a vigorar com a seguinte redação: " A coordenação de atividades administrativas - a nivel de Uni - dades Escolares, será exercida pelo Administrador Escolar e o Administrador Adjunto, quando houver, em obediência aos crité - rios a serem estabelecidos em Decreto do Chefe do Poder Executi vo ".
 

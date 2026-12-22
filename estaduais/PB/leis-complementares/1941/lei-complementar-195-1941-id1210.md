@@ -35,6 +35,6 @@ e) o funcionário mais idoso.
 
 **§ 1º** - Não serão considerados para os efeitos dêste arti go os filhos maiores e os que exercem atividade remunerada.
 
-**§ 22** - Também não será considerado para os mesmos efeitos, o estado de casado, desde que ambos os cônjuges sejam ser vidores do EstadoạẠỊ
+**§ 2º** - Também não será considerado para os mesmos efeitos, o estado de casado, desde que ambos os cônjuges sejam ser vidores do EstadoạẠỊ
 
 **Art. 2º** - Revogam-se as disposições em contrário. JOÃO PESSOA, d/4 de setembro de 1941, 53ª da Proclamação da República. Any baseny Taul Set = iniguel Faledodealun PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SICRETARIA DA INTERVENPORIA, 30-Setembro-1941 oficial administrativo cl. "K"

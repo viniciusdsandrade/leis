@@ -69,7 +69,7 @@ VI - SERVIÇOS AUXILIARES, designado pelo código SEAU-600, compreendendo um ele
 
 GOVERNO DO ESTADO DA PARAÍBA -4-
 
-**§ 29** - O servidor que for nomeado para cargo em comissão poderá optar entre a retribuição deste ou pelo próprio vencimento ou salário, acrescido da Gratificação de Exercício correspondente ao cargo em comissão.
+**§ 2º** - O servidor que for nomeado para cargo em comissão poderá optar entre a retribuição deste ou pelo próprio vencimento ou salário, acrescido da Gratificação de Exercício correspondente ao cargo em comissão.
 
 **Art. 6º** - Os níveis de vencimento, em número de 07 (sete), atribuídos às Categorias Funcionais de caráter permanente integrantes dos Grupos Ocupacionais referenciados nos Anexos III a VI serão calculados com um acréscimo constante de 58 (cinco por cento) sobre o nível imediatamente antecedente.
 
@@ -95,9 +95,9 @@ Educação e Cultura;
 
 III - tempo de serviço prestado ao Estado, à União ou ao Município.
 
-**§ 18** - Para efeito de classificação o item I prevalecerá sobre o item II e o item II sobre o item III. Per sistindo empate, prevalecerá o critério da maior idade.
+**§ 1º** - Para efeito de classificação o item I prevalecerá sobre o item II e o item II sobre o item III. Per sistindo empate, prevalecerá o critério da maior idade.
 
-**§ 28** - O tempo de serviço será computado em dias, tomando-se como data limite o dia 15 de março de 1990.
+**§ 2º** - O tempo de serviço será computado em dias, tomando-se como data limite o dia 15 de março de 1990.
 
 **Art. 12** - Os requerimentos deverão ser instruídos de conformidade com as disposições das normas disciplinadoras do enquadramento.
 

@@ -39,17 +39,17 @@ Publicada no DIÁRIC OFICIAI desta data. SECREIARIA DC GOVERNO, 29-Dezembro-1953
 
 **Parágrafo único** - À autoridade a quem fôr di rigida e requisição competiré prestar o auxilio reclamado , sem que lhe assista a faculdade de apreciar o mérito da sen tença ou do ato de cuja execução se tratar. Art, 68 - São considerados magistrados, para os efeitos legais, somente os desombargadores e juizes de di reito. SapItule II Ra Divisão Zudiciária Art, 78 - Para a administração de Justiça, o território do Estado, que constituirá uma só circunsoriçã o para o Tribunal de Justiça, divide-se em conarcas e distritos•
 
-**§ 19** - (VETADO). Cada comarca terá tan • tos distritos quantos as nocessidades judiciárias o exigi - rem e foron fixados en lei,
+**§ 1º** - (VETADO). Cada comarca terá tan • tos distritos quantos as nocessidades judiciárias o exigi - rem e foron fixados en lei,
 
-**§ 28** - Para os efeitos da administração da Justiça Militar, o território do Estado constituirá uma circunscrição judiciária, com séde na Capital. (Dec.-Lei ne 447, de 29 de setembro de 1943).
+**§ 2º** - Para os efeitos da administração da Justiça Militar, o território do Estado constituirá uma circunscrição judiciária, com séde na Capital. (Dec.-Lei ne 447, de 29 de setembro de 1943).
 
 **Art. 80** - Verificada a mudança de sede de cg marca, ao juiz que não quiser se transferir para a nova ou outra conarca de igual entrância, será facultado pedir disponibilidade, con vencinentos integrais, pela forma regula-
 
 - 3- regulada na Constituição Federal, Art, 98 - As comarcas são classificadas em três entrâncias, para efeito de nomeação, promoção e vencimentos dos Juizes.
 
-**§ 10** - São de 1ª entrância as comaroas de A lagoa Nova, Antenor Navarro, Bonito de Banta Pó, Frejo do Gruz, Cabaceiras, Calçara, Conceição, Taperoé, Cuité, Bape- rança, Soledade, Sante Luzia, Pilar, Gruz do Espírito Santo, Serraria, Teixeira, Sumé, Araruna, são José de Piranhas, PQ dras de Fôgo, P1lbes, Bolânos, Tirauna, Pirpirituba, Alago1- nha, Aroeiras, Malta e Pocinhos.
+**§ 1º** - São de 1ª entrância as comaroas de A lagoa Nova, Antenor Navarro, Bonito de Banta Pó, Frejo do Gruz, Cabaceiras, Calçara, Conceição, Taperoé, Cuité, Bape- rança, Soledade, Sante Luzia, Pilar, Gruz do Espírito Santo, Serraria, Teixeira, Sumé, Araruna, são José de Piranhas, PQ dras de Fôgo, P1lbes, Bolânos, Tirauna, Pirpirituba, Alago1- nha, Aroeiras, Malta e Pocinhos.
 
-**§ 20** - São de 2ª entrência as ccmarcas ..•(VE TADO), Itaporanga, Alagoa Grande, Bananeiras, Catolé do No - che, Cajazeiras, Ouarabira, Mamanguape, Monteiro, Patos, Pip có, Pioul, Prinossa Isabel, Banta Rita, São Joño do Carir1 , Sousa, Imbuzeiroe Arela. $ 30 - Bão de 3a entrência as comaroas de João Pessoa, Campina Orande+++ (VETADO). Arta 10 - Os juizes de direito são olassifion dos por entrância, segundo e comarca onde tenham juriadiçãos
+**§ 2º** - São de 2ª entrência as ccmarcas ..•(VE TADO), Itaporanga, Alagoa Grande, Bananeiras, Catolé do No - che, Cajazeiras, Ouarabira, Mamanguape, Monteiro, Patos, Pip có, Pioul, Prinossa Isabel, Banta Rita, São Joño do Carir1 , Sousa, Imbuzeiroe Arela. $ 30 - Bão de 3a entrência as comaroas de João Pessoa, Campina Orande+++ (VETADO). Arta 10 - Os juizes de direito são olassifion dos por entrância, segundo e comarca onde tenham juriadiçãos
 
 **Art. 11** - A superioridade de entrêneza não in porta en diversidade de atribuições dos respootivos juizass Art: 12 - As acuarone que se ariarem posteria. mente a esta lei; serão ele:s ficadas en la entrâncias Art, 13 - São órgãos do Poder Judletário do Estado:
 
@@ -85,9 +85,9 @@ VI - A Justiça Militar do Estado.
 
 - 6 -
 
-**§ 18** - O Tribunal Pleno, constituido pelas 18 e 2ª câmaras, reunidas, deliberará con a presença de, pelo menos, seia (6) votantes desempedidos.
+**§ 1º** - O Tribunal Pleno, constituido pelas 18 e 2ª câmaras, reunidas, deliberará con a presença de, pelo menos, seia (6) votantes desempedidos.
 
-**§ 22** - Compõer a 1a Câmara os cinco (5) desembarEa dores mais antigos e a 2a os cinco (5) mais novos. Deliberará of da Câmara con a presonça minima de três (3) votantes desimpedidos
+**§ 2º** - Compõer a 1a Câmara os cinco (5) desembarEa dores mais antigos e a 2a os cinco (5) mais novos. Deliberará of da Câmara con a presonça minima de três (3) votantes desimpedidos
 
 **§ 39** - A 3ª Câmara será composta do Presidente do Tribunal e dois (2) desembargadores, sorteados anualmente, un na 1a e outro na ?e Câmara.
 
@@ -249,7 +249,7 @@ Paragrafo unico - Qualquer promoção de juiz depende do exeraielo por dois (2) 
 
 § 1ª - Dentro de dez (10) dias da abertura da vaga de qualquer Comarca, deverac os Juizes interessados solicitar renoção, por moio do retição ou telegrama.
 
-**§ 20** - Decorrido o prazo de dez (10) dias, sem que haja candidatos à remoção, o Tribunal de Justiça providenciará pa ra o provimento da vaga por pfomoção ou concurso, conforme o caso. descÃe III Atribulcãos Gerais dos Juizes Art: 45 - Compete aos Juizes de direitor
+**§ 2º** - Decorrido o prazo de dez (10) dias, sem que haja candidatos à remoção, o Tribunal de Justiça providenciará pa ra o provimento da vaga por pfomoção ou concurso, conforme o caso. descÃe III Atribulcãos Gerais dos Juizes Art: 45 - Compete aos Juizes de direitor
 
 I - Deferir o compromisso e dar posse aos membros do Ministério Público e auxilleres de administração de Justica, na Compre:, restar-lhes o exercício no cargo e abrir, numerar, ru - bricar e encerrar os l1vros des respectivos cartórios}
 
@@ -433,15 +433,15 @@ IV - Puneionar cono preparador dos feitos eriminais , com exceção dos processo
 
 • 25 - atribuições constantes dostigo 45, nãs. I, II, III, PI e VII,
 
-**§ 10** - falhos, porém vedados
+**§ 1º** - falhos, porém vedados
 
 a) receber denáneia, proferir despachos de pronun- ela, sentenças definitivas ou decisões que importem, no cível ou ro orime, na terminação do feito ou em julgamento de qualquer ato ou inloidente dos procesacs, salvo as exceções constantes dos nos. I • III dêste: artigo;
 
 b) mandar arquivar incuéritos polioiais ou quais - quer exâmes ou vistorias; •) decidir os incidentes suscitados nos processos de habilitação de casamento.
 
-**§ 28** - Quando en exerefoio parcial, os suplentes e - xercerão suas atribuições em relação ao ato ou feito a que foram cha mados a funcionar,
+**§ 2º** - Quando en exerefoio parcial, os suplentes e - xercerão suas atribuições em relação ao ato ou feito a que foram cha mados a funcionar,
 
-**§ 39** - O suplente graduado em direito exercere todas as atribuições do Juiz Subatituido, exonto as privativas do Jade que tiver as garantias de vitalloledade, inameribilidade e irredutibilidade de vencimentos.
+**§ 3º** - O suplente graduado em direito exercere todas as atribuições do Juiz Subatituido, exonto as privativas do Jade que tiver as garantias de vitalloledade, inameribilidade e irredutibilidade de vencimentos.
 
 **Art. 62** - o suplente de juls, quando en exerofeio, te rá direito é percepção des custas e emolumentos contados no processo em que funcionar ... (VETADO). ParágraSo únioo - VEIADO.
 
@@ -485,11 +485,11 @@ VII - O Conselho Superior do Ministério Páblico, SapItula II De Miniatérie Ri
 
 **Art. 72** - O Sub-Procurador será nomeado pelo Chefe do Executivo ... (VETADO) conforme indicação do Conselho Superior de Ministério Público, adotados, alternadamente, os oritérios de nero- cimento e antiguidade. Art, T3 - En cada comarda, o representante do Minia- tério Público exereerá, oumulativamente, as funções de Curador de - ral de Menores Abandonados e Delinquentes, Orfãos e Interditos, Au- sentas, Resíduos e Mandações, Méldentes do Trabalho e Massas Pall - dase
 
-**§ 18** - Os pronotores da comeros de Capital, titula - res do cargo, subetituirão o Procurador Geral do Batado por Órdem ra mérica e o Procurador Goral da Republica, na forna de lel federal,
+**§ 1º** - Os pronotores da comeros de Capital, titula - res do cargo, subetituirão o Procurador Geral do Batado por Órdem ra mérica e o Procurador Goral da Republica, na forna de lel federal,
 
-**§ 28** - A Lieito aos representantes do Ministério Pá - blido o exercício da advocacia, respeitadas as proibigões legale.
+**§ 2º** - A Lieito aos representantes do Ministério Pá - blido o exercício da advocacia, respeitadas as proibigões legale.
 
-**§ 39** - Ser-lhes-á permitido desempenhar outros cargos por designação do Chefe do Covêrno, sem projulso das ventagens ines rentes à função afetiva, inolusive a contagen de tempo para afettade antiguidade na elasse e aposentadoria,
+**§ 3º** - Ser-lhes-á permitido desempenhar outros cargos por designação do Chefe do Covêrno, sem projulso das ventagens ines rentes à função afetiva, inolusive a contagen de tempo para afettade antiguidade na elasse e aposentadoria,
 
 **§ 48** - quando comissionados perderão os vencimentosdo cargo efetivo, malvo se optarem pelos nesnos. Art. T4 - o Chefe do Govêrno poderá designar qualquer Promotor para, interinamente, excreer eu funções eu ocuros de leual entranoia ou imediatamente superior, quando impedido o respentivo da tular por motivo de sérias, licença ou comisaão, Neste caso, o subg tituto perceberá venoimentos iguais ao do substituido.
 
@@ -507,9 +507,9 @@ e) sutiafazer as exigências feitas em geral para o ingresso no quadro do funcio
 
 d) ter idade inferior a 38 anos, se não fôr funaio. nário público en exerelaio! •) qui tagão do Corviço MIlItare
 
-**§ 18** - A comissão examinadora para efeito de aprova gão levará en consideração a idoneidade moral dos pendidatos,
+**§ 1º** - A comissão examinadora para efeito de aprova gão levará en consideração a idoneidade moral dos pendidatos,
 
-**§ 28** - a exigênoia de parte final de letra à podere ser dispensada se o candidato houver requerido sue inserição na di dem dos Advogados e o processo estiver en andamentos
+**§ 2º** - a exigênoia de parte final de letra à podere ser dispensada se o candidato houver requerido sue inserição na di dem dos Advogados e o processo estiver en andamentos
 
 **§ 39** - As provas do conourso serão esoritas e orais, • versarão sobre as seguintes natériasi
 
@@ -733,9 +733,9 @@ e) funcionar nas execuções criminais.
 
 **Art. 90** - Para os casos que escaparem à competência dos adjuntos, as comarcas de la entrância terão como promotor o da comarca nala próxima.
 
-**§ 18** - A comaros de Soledade será servida pelo 19p9 motor de Campina Grande e a de Cabaceiras pelo 29,
+**§ 1º** - A comaros de Soledade será servida pelo 19p9 motor de Campina Grande e a de Cabaceiras pelo 29,
 
-**§ 28** - Osadjuntos poderão solioitar do promotor informações e instruções relativas à administração da Justiça.
+**§ 2º** - Osadjuntos poderão solioitar do promotor informações e instruções relativas à administração da Justiça.
 
 **Art. 91** - Nas conaroas providas de promotor, o ad - junto sòmente exerceré as funções en carater de subetituição.
 
@@ -981,11 +981,11 @@ o) se os edifícios e suas dependências são higiênicos, soguros e aperelhados
 
 d) se os regulamentos concernentes à dimoipline e serviços dêsses ostabelecimentos são fielmente observados.
 
-**§ 10** - O Corregedor dará audiência aos prêsos e internados para roceber-lhes as queixas ou reclamações e providenciar a respeito;
+**§ 1º** - O Corregedor dará audiência aos prêsos e internados para roceber-lhes as queixas ou reclamações e providenciar a respeito;
 
-**§ 20** - Quando constatar a existência de coação manifes tamente ilegal, comunicará o fato ao representante do Ministério Pý blico local para que êste providencie como de direito (Código Processo penal, artico (54).
+**§ 2º** - Quando constatar a existência de coação manifes tamente ilegal, comunicará o fato ao representante do Ministério Pý blico local para que êste providencie como de direito (Código Processo penal, artico (54).
 
-**§ 30** - O Corregedor representará ao seoretário do Inte rior ou ao covernador do Estado sobre e falta de higiene, rogurança • deficiências outras que encontrar nas cadeias e estabelecimentos inspecionados, bem como sôbre os abusos e ominaões dos respectivos funcionários.
+**§ 3º** - O Corregedor representará ao seoretário do Inte rior ou ao covernador do Estado sobre e falta de higiene, rogurança • deficiências outras que encontrar nas cadeias e estabelecimentos inspecionados, bem como sôbre os abusos e ominaões dos respectivos funcionários.
 
 **Art. 110** - Compete ainda ao Corregedor:
 
@@ -1027,11 +1027,11 @@ d) para restituição, na forma do Regimento, de aus tas excessivas ou indevidam
 
 **Art. 113** -O Corregedor fará, anualmente, correição EL ral ordinária em doze (12) comarcas, pelo menos.
 
-**§ 18** - Além das correições periódicas ordinárias, o Correg dor procederá a quaisquer outras, de caráter especial, gerda ou pardiele, por determinação da J Câmara..
+**§ 1º** - Além das correições periódicas ordinárias, o Correg dor procederá a quaisquer outras, de caráter especial, gerda ou pardiele, por determinação da J Câmara..
 
-**§ 20** - A 3ª Cânara mandara proceder a correições especiais, ez-offiele, por provocação de qualquer de seus nembros, do seu Presidente, do Procurador Geral do Estado, ou para atender à re clamação de qualquer autoridade, funcionário ou pessos do povo.
+**§ 2º** - A 3ª Cânara mandara proceder a correições especiais, ez-offiele, por provocação de qualquer de seus nembros, do seu Presidente, do Procurador Geral do Estado, ou para atender à re clamação de qualquer autoridade, funcionário ou pessos do povo.
 
-**§ 30** - quando não partir do Presidente da 38 Câmara, o pedido de correição deverá ser devidamente justificado.
+**§ 3º** - quando não partir do Presidente da 38 Câmara, o pedido de correição deverá ser devidamente justificado.
 
 **Art. 114** - As correições serão feitassem prévio aviso e sem itineráriopré-estabelecido. Parágraro único - Em qualquer tempo, poderá o Corregedor voltar à Comares já impecionada, para vericioar se foram dera damente cumpridos os seus despachos e provimentos.
 
@@ -1043,7 +1043,7 @@ d) para restituição, na forma do Regimento, de aus tas excessivas ou indevidam
 
 **Art. 116** - O Corregedor terá à sua disposição os ofici ala de Justiça de qualquer comarca, o requisitaré, das autoridades locais, a fôrça necessária à realização das diligências que determi nar -
 
-**§ 18** - O promotos da comarca, en que se abrir a correi - ção, auxiliará os trabelhos de corregedoria. Havendo nais de um pro motor, funcionará aquele que o Corregedor designar.
+**§ 1º** - O promotos da comarca, en que se abrir a correi - ção, auxiliará os trabelhos de corregedoria. Havendo nais de um pro motor, funcionará aquele que o Corregedor designar.
 
 **§ 20** - O escrivão do juri será o escrivão de correição, salvo quanto ao cartório a seu cargo e ossos especiaia de impedinen to, en que será subetituido por outro escrivão ou funcionário desig nado pelo Corregedor, onde houver mais de um escrivão do juri, escolhera o Corregedor o que deva funcionar. Art, 117 - Haverá, no cartório de cada eserivão desoci reições, um 11Vro próprio deneminado PROTOCOLO DAS CORREIÇÕES, que verão lavrados os têrnos de audiência, vieltas e inspeções, • transcritos os despachos e provimentos do Corregedor • do juiz dedi reito, nos casos de correição permanente.
 
@@ -1081,9 +1081,9 @@ art. 123 - 1os serventuários e empregados da Justiga poderá o corregedor impor
 
 **Parágrafo único** - Verifioardo oniasões, abunos ou 1í regularidades de advogados, proviaionados ou solicitadores e funcio nários de Políola Judielária, o Corregedor, sen impor-lhe penas, ag municará o fato, reservadamente, ao Presidente da Ordem dos divora- dos ou ao Chefe do Roseutivo Eutadual, conforme a hipótese. Art, 12¾ - Na últina folha servida dos llvros, autoe e papela que examinar e achar en árden, o corregador porá sou "via- toi en correição que poderá ser inpresso en carimbo, nas tera sem - pra a data e rubrica autografadas.
 
-**§ 18** - Eneontrando irregularidades, menciona-las-e para que não naio se reprodusen, ou providenciará, quando fôr o os so, para que sejam sanadas por quem de direito.
+**§ 1º** - Eneontrando irregularidades, menciona-las-e para que não naio se reprodusen, ou providenciará, quando fôr o os so, para que sejam sanadas por quem de direito.
 
-**§ 29** - Havendo de impor pena, fa-lo-á en portaria ou provimento à parte.
+**§ 2º** - Havendo de impor pena, fa-lo-á en portaria ou provimento à parte.
 
 Art, 125 - Nos termos de visita e inspeção, serão mencionados, con individuação de numeros e especia, on autos, I1 ratos e papele examinados, e consignadas as condigõos de higiene • de organização do estabelecimento visitado e as providências to - madas a respeito. Art, 126 - Ha audiência final de correição, a que devem comparecer, sob notificação, todas as pessoas referidas no artigo 109, o corregedor publioará seus despachos e provimentos, fazendo inserir na ata os elogios de que se tornarem merecedores os julamo, do Maniatério Público e auxiliares da Justiça, o, eu ag culda, mandaré restituir todos os livros, autos e papeis que ain da estiveren en poder da corregedoria, mediante entrega das rela- gões visadas pelo escrivão. Ast, 227 - as quotas e os despachos serão lança - dos nos autos, livass e papeis examinados, o os provimentos serão expedidos em avulso, Parágrato intoo - As quotas servirão cono simples a dvertênela para as emendas e remissões; se despachos, para orde - nar qualquer diligência, e os provimentos, para a instrução funcionários e corrigendas de abusos, feros ou omissõne, con ou mes cominação de penas ou de ordes de instauração de processo de respon sabilidade.
 
@@ -1117,9 +1117,9 @@ IV - Ma inspeção e visita dos cartórios, cadela e demala estabelecimentos men
 
 - 63 -
 
-**§ 10** - Não serão mais concedidas provisões de advogados e solicitadores. Todaria, as provisões Já existentes poderão, no tem po de sua vigência, ser reformadas ou renevadas pelo prazo das autorizações anteriormente concedidas (Código Processo Civil, art.(l.050)
+**§ 1º** - Não serão mais concedidas provisões de advogados e solicitadores. Todaria, as provisões Já existentes poderão, no tem po de sua vigência, ser reformadas ou renevadas pelo prazo das autorizações anteriormente concedidas (Código Processo Civil, art.(l.050)
 
-**§ 20** - os estudantes de la ano de direito poderão, en - tretanto, obter carta de solicitador, nos termos da le1 vigente.
+**§ 2º** - os estudantes de la ano de direito poderão, en - tretanto, obter carta de solicitador, nos termos da le1 vigente.
 
 **Art. 138** - A inscrição de advogado, provisionado ou solicitador, soré comprovada pela carteira de identidade profissional, cuja exibição poderá, on qualquer oportunidade, ser exigida pelo juiz ou qualquer interessado. Capitule II Des meriatênciae 1udiolézia
 
@@ -1177,11 +1177,11 @@ e) un depositário publico judiolal, 8) um porteiro dos auditórios, que será t
 
 **§ 1** - O contador e partidor poderá aoumular as funções do distribuldor.
 
-**§ 20** - A função de porteiro dos auditórios será privati va dos ocupantes do cargo de Oficial de Justiça e caberá ao mais anti go da comaroa, quando houver maia de um, sendo remunerada com a grati ficação mensal de ($ 200,00 (dusentos cruzeiros),
+**§ 2º** - A função de porteiro dos auditórios será privati va dos ocupantes do cargo de Oficial de Justiça e caberá ao mais anti go da comaroa, quando houver maia de um, sendo remunerada com a grati ficação mensal de ($ 200,00 (dusentos cruzeiros),
 
 § 3ª - Os limites das cireunscrições dos cartórios do Registro Civil da Capital são definidos no Decreto Lei n° 961, de 28 de fevereiro de 1947, que continua em vigor naquilo em que não contra riar o disposto nesta Lel.
 
-**§ 40** - Fica criado o 4e Cartório de nascimentos e óbi - tos, nesta Capital, no bairro de Cruz das Armas, com os limites de sua circunscrição a começaren das ruas que ficam depois do Quartel do 158 M.I. e da rua Antônio Gones, antiga Pacote, inclusive a proprieda de Graça e aos limites con o município de Santa Rita, até a Ponte de Gramame, nos limites com o Distrito de Conde, donde voltará pela es - trada de rodagem, 'icando as propriedades a margem e do lado nascente, nos 11mites dessa sona, até aloançar o ric Jaguaribe, e dêste até as terras do mesmo Quartel do 159 A.I., no fim da primeira rua de Crus das Armas, que fioa no lado direito dêsse quartel.
+**§ 4º** - Fica criado o 4e Cartório de nascimentos e óbi - tos, nesta Capital, no bairro de Cruz das Armas, com os limites de sua circunscrição a começaren das ruas que ficam depois do Quartel do 158 M.I. e da rua Antônio Gones, antiga Pacote, inclusive a proprieda de Graça e aos limites con o município de Santa Rita, até a Ponte de Gramame, nos limites com o Distrito de Conde, donde voltará pela es - trada de rodagem, 'icando as propriedades a margem e do lado nascente, nos 11mites dessa sona, até aloançar o ric Jaguaribe, e dêste até as terras do mesmo Quartel do 159 A.I., no fim da primeira rua de Crus das Armas, que fioa no lado direito dêsse quartel.
 
 **Art. 149** - Em cada sédo de distrito existirá um cartóri o de Regiatro Civil de Nascimentos e Óbitos, e o seu ocupante será de nominado Or1o1al do Registro Civil com atribuições de Tabelião, poden do lavrar escrituras de valor até 0$ 50.000,00 Toinquenta n11 cruzei - ros).
 
@@ -1291,7 +1291,7 @@ VII - Outros feitos administrativos.
 
 **Art. 168** - Nos feitos en que a taxe Judiciaria côr devida, o distribuidos, sob pena de responsabilidade, não fará dig tribuição sem a prota do pagamento da metade daquela taxa, salvo a hipótese de gosar o autar de hienção ou benefieio de gratuldade. A distribuição poderá ser fisoalisada palo procurador da parte. art, 169 - Nenhum motivo poderé alegar o distribui - dor para reter ou denorar a distribulção, Esta deverá ser felta ato contínuo e de forma suceseira, à proporção que as patigões, autos ou papeis lhe foram apresentados.
 
-**§ 18** - Peita a diatribuição e o respeotivo registro, o distribuidor entregará imediatamente os papeis à parte ou ao Juiz competente.
+**§ 1º** - Peita a diatribuição e o respeotivo registro, o distribuidor entregará imediatamente os papeis à parte ou ao Juiz competente.
 
 - 74 -
 
@@ -1545,9 +1545,9 @@ I - De ll 120,00 (cento e vinte cruseiros) vinte e cin co (25) dias en cada nês
 
 II - De ($ 100,00 (com cruzeiros), os demais Julses, ao se deslocarem de suas comarcas para fins de subetituição, e os prono tores, quando tiverem de servir no juri ou en atos fora de séde, ou desta sairem no desempenho de suas funções. O total das diárias nun ca será inferior a @$ 200,00 (duzentos cruseires). Capitale II Lérias Art, 216 - As autoridades judioiárias e os serventuários de Justiça terão direito, respectivemente, a sesmenta (60) trinta [30) dias consecutivos de férias individuais por ano.
 
-**§ 18** - Não serão concedidas sérias individuais a quen contar menos de um ano de exercício no cargo ou função.
+**§ 1º** - Não serão concedidas sérias individuais a quen contar menos de um ano de exercício no cargo ou função.
 
-**§ 20** - Não haverá acumulação de férias.
+**§ 2º** - Não haverá acumulação de férias.
 
 **Art. 217** - Aos nagistrados e membros do Ministério pú blico que deixarem ou já houverem deixado de gosar férias individu - ais, será contado en dôbro o tempo destas, para todos o efeitos.
 
@@ -1671,21 +1671,21 @@ IV - O perdado de Loenge por motivo de acidente ou agressão não provocada no e
 
 decreto-led federal n° 1.510, de 15 de agosto de 29398 TI - O tempo de suspensão en virtude de processo eri- minal, quando não se verificar a condenação! PII - O tempo de disponibilidade e que o registrado não houver dado causa. Art, 248 - Haveré duas Lietas de entiguidade, relati vas, respectivamente, aos desembargadores e julses de dirento. Art, 249 - O Secretário do tribunal de Justiga orge- nizará, no prinoffio de cada ano e de acórdo con o modélo adotado, as Listas de antiguldade dos juizas de diretto, apresentando-se ate o dia 15 de narço ao Presidente, e êste, coitas as alteraçõos que ja] gar necessárias, as submeteré ao conhecimento das câmaras reunidas.
 
-**§ 10** - Para dar inteiro damprimento às disposigões dos te artigo, o Presidente do Iribunal poderé requiaitar das separtigões do Estado quaisquer informações ou meslorecimentos.
+**§ 1º** - Para dar inteiro damprimento às disposigões dos te artigo, o Presidente do Iribunal poderé requiaitar das separtigões do Estado quaisquer informações ou meslorecimentos.
 
-**§ 20** - Uma voz aprovada pelo Iribunal Plano, e Lieta será langada no livro competente e publioada no fegão Ofieial, até o dia 18 de abril, vigarando enquento não for subetituide pele que se organizar na revisão sertante, ressalradas, poréa, as alterações que resultarem do julgamento de reclanações. Art, 290 - Contra a l1sta de antiguidade, poderão os juizes que se julgarem prejudicados apresentar reclamações no prazo
+**§ 2º** - Uma voz aprovada pelo Iribunal Plano, e Lieta será langada no livro competente e publioada no fegão Ofieial, até o dia 18 de abril, vigarando enquento não for subetituide pele que se organizar na revisão sertante, ressalradas, poréa, as alterações que resultarem do julgamento de reclanações. Art, 290 - Contra a l1sta de antiguidade, poderão os juizes que se julgarem prejudicados apresentar reclamações no prazo
 
 -95 - de trinta (30) dias, a contar de sua pubLicação no óprão Oficial, Art, 751 - ha reclanações serão julgadas pelo Tribunal pleno, de acordo con o processo seguintes
 
-**§ 10** - Distribuida a roolaração, nandará o desembar gadorrelator das vista ao Procurador Ceral do Estado, pelo prazo de ainco (5) dias.
+**§ 1º** - Distribuida a roolaração, nandará o desembar gadorrelator das vista ao Procurador Ceral do Estado, pelo prazo de ainco (5) dias.
 
-**§ 28** - Apresentando o processo em nesa, nediante R2 dido de gula para fulfatento, se o Tribunal entender que a reolana gão é infundada, a Julgaré desde logo improoedentes se, porés, lhe parecerem duvidosos os notivos alegados, mandará ouvir os que poss san ter prejudieados pola decirão, narcando-lãos preso recoavel e enviando-lhes cópla da replanação e documentos que e instrulres, $ 38 - Piodo on prazos, con as respostas ou sen olas, leão os autos ao relator, que de novo ouvira o Procurador Ceral, $ 49 - Apresentados os autos en ness, o pedido sera dooldido à viste das provas obtidas, orienando o scórdão e retiti - cação da Ituta de entiguidade, ne julgar procedendo a roelenação. 1rt. 252 - Não serão admitidas questões de antigulda de, en relação aos contemplados nas listas de que trata o artigo 218, senão quando tiveren por fundamento alterações provenientes de fatas posteriores e penúltina revieão, Arte 453 - A liate de antiguldade dos desembargadore organisada e revista, anualnente, pelo Presidente de Iribunal de da tigan será lançada en Livro próprio polo socretário, até o dia 20 de narço, podendo oe interessados examina-la e apresenter roblemação até o dia 10 de abril. Parágrato único - Lo procesro de julgamento dan recla nagões dos desembarcadores, aplicar ne os dispoeitivos dos artigos 850 e 252, deixando pores, de votar o reclamente e o interesado se tiver sido ouvido. Arte 25l: - A antiguidade no Iribunal de Justiça, para efesto de composição de césara, diatribuição e passagem de autos
+**§ 2º** - Apresentando o processo em nesa, nediante R2 dido de gula para fulfatento, se o Tribunal entender que a reolana gão é infundada, a Julgaré desde logo improoedentes se, porés, lhe parecerem duvidosos os notivos alegados, mandará ouvir os que poss san ter prejudieados pola decirão, narcando-lãos preso recoavel e enviando-lhes cópla da replanação e documentos que e instrulres, $ 38 - Piodo on prazos, con as respostas ou sen olas, leão os autos ao relator, que de novo ouvira o Procurador Ceral, $ 49 - Apresentados os autos en ness, o pedido sera dooldido à viste das provas obtidas, orienando o scórdão e retiti - cação da Ituta de entiguidade, ne julgar procedendo a roelenação. 1rt. 252 - Não serão admitidas questões de antigulda de, en relação aos contemplados nas listas de que trata o artigo 218, senão quando tiveren por fundamento alterações provenientes de fatas posteriores e penúltina revieão, Arte 453 - A liate de antiguldade dos desembargadore organisada e revista, anualnente, pelo Presidente de Iribunal de da tigan será lançada en Livro próprio polo socretário, até o dia 20 de narço, podendo oe interessados examina-la e apresenter roblemação até o dia 10 de abril. Parágrato único - Lo procesro de julgamento dan recla nagões dos desembarcadores, aplicar ne os dispoeitivos dos artigos 850 e 252, deixando pores, de votar o reclamente e o interesado se tiver sido ouvido. Arte 25l: - A antiguidade no Iribunal de Justiça, para efesto de composição de césara, diatribuição e passagem de autos
 
 → 96 e subatituição de desembargadores, regular-so-a pela forna prevista no seu Regimento Interno.
 
 **Art. 255** - A apuração de tempo de servigo dos membros do Ministério Público e auxiliares da administração da Justiça para os efeitos de promoção, aposentadoria ou disponibilidade, reger-se-é pelas normas aplicáveis qos funcionários públicos, civís, em geral, ressalvadas as modificações constantes desta Lei.
 
-**§ 10** - A antiguidade dos promotores, para efeito de promoção, será apurada exclusivamente em função do Miniatério Público ou atividades judiciárias.
+**§ 1º** - A antiguidade dos promotores, para efeito de promoção, será apurada exclusivamente em função do Miniatério Público ou atividades judiciárias.
 
 § 2e Na contagem do tempo de serviço de promotores tem bém será considerada cono de efetivo exercício, para todo e qualquer e feito, a licença por motivo de moléstia, devidanente comprovada, não excedente de trinta (30) dias por ano. Capítule III Aposentadoria. dieronibilidade e perda de carRe
 
@@ -1739,11 +1739,11 @@ art. 270 - Não poderão servir conjuntamente no tribg nal de Justiga, ascendent
 
 - 100 - idoso, se a posse fôr da mesma data; se, porén fôr superveniente entre dois desembargadores, resolver-se-é contra o que der causa à incompati bilidade, ou se a nesna fôr imputada a ambos, contra o mais antigo do Tribunal, Art, 271 - Ne mesma comarca, não poderão servir conjun tamente com o Juiz e membros do Minstério Público, os parentes a que re refere o artigo 270. Parégrafo único - quando superveniente, será a incompa tibilidade resolvida contra o membro do Ministério Público que será re novido para outra comarca, ou se não fôr poseível a remoção, posto en disponibilidade, com vencimentos integrais até ser aproveitado. Art, 272 - Não poderão exercer ofício ou emprêgo de jua tiça no Tribunal de Justiça, os que forem parentes de qualquer dos desembargadores, nos termos do artigo 270.
 
-**§ 10** - Não poderão exercer ofício ou emprêgo de justiça na mesma comarca, os que, na forma do artigo 270, forem parentes de Juiz de direito ou do representante do Ministério Público.
+**§ 1º** - Não poderão exercer ofício ou emprêgo de justiça na mesma comarca, os que, na forma do artigo 270, forem parentes de Juiz de direito ou do representante do Ministério Público.
 
-**§ 20** - Respeitadas as altusções atuais, não poderão, do nesno nodo, exercer emprôgo da Justiça de lddûtica natureza no Tribu - nal de Justiça ou mesmo no Juizo, os que foren parentes entre aí, na forma do artigo 270, considerando-se ofícios ou emprêgo da mesma natureza os que tiverem identidade de função.
+**§ 2º** - Respeitadas as altusções atuais, não poderão, do nesno nodo, exercer emprôgo da Justiça de lddûtica natureza no Tribu - nal de Justiça ou mesmo no Juizo, os que foren parentes entre aí, na forma do artigo 270, considerando-se ofícios ou emprêgo da mesma natureza os que tiverem identidade de função.
 
-**§ 30** - A incompatibilidade previate no parágrafo antecedente não se aplica aos escreventes compromissados e sos sub-ofici - ala do Registro.
+**§ 3º** - A incompatibilidade previate no parágrafo antecedente não se aplica aos escreventes compromissados e sos sub-ofici - ala do Registro.
 
 § 4e - A incompatibilidade, em todos os casos a que se refere ôste artigo, será resolvida em prejuizo do titular do cargo não vitalício ou en prejuizo do último memende, art, 273 - 08 serventuarios ou empregados da Justiça não poderão funcionar em atos ou feitos em que seja advogado ou Procurador, parente seu, nos gráus mencionados no artigo 270.
 
@@ -1867,9 +1867,9 @@ IV - 4o Conselho Superior do Miniatério Publico, quan ẠỊies; to aos promoto
 
 § 1a - Nos casos de reincidência, o juiz aplicará ao infratos, além da penas de suspensão, a nulta de cem a quinhentos cru
 
-**§ 20** - 0 interessado poderá recorrer ao Procurador 0g zeiros. ral do Batado, que aplicará as penalidades-acina previstas, caso o Juiz não o tenha feito.
+**§ 2º** - 0 interessado poderá recorrer ao Procurador 0g zeiros. ral do Batado, que aplicará as penalidades-acina previstas, caso o Juiz não o tenha feito.
 
-**§ 30** - As mesmas penalidades serão aplicadas aos ser entuarios que deixaren ou se recusarem e praticar qualquer ato do
+**§ 3º** - As mesmas penalidades serão aplicadas aos ser entuarios que deixaren ou se recusarem e praticar qualquer ato do
 
 **Art. 299** - A advertência teré lugar nos casos de ne- sou offeio. gligência, indolência, spouxidão, ou faltas para as quale não hajam penas especiais especificadas em le1, Será aplicada sem publicidade ou por portaria, na qual se chamaré e atenção do infrator para e sal
 
@@ -1887,11 +1887,11 @@ I - De residênaia fóra de sede)
 
 II - De afastamento da séde sem passar o exerolaio.
 
-**§ 18** - Nos casos acima enumerados, a multa correspon derá ao desconto de tantos dias de vencimentos quantos forém os de ausenoia.
+**§ 1º** - Nos casos acima enumerados, a multa correspon derá ao desconto de tantos dias de vencimentos quantos forém os de ausenoia.
 
-**§ 28** - Quando não fixada expressamente en lei, a mol ta será de cinquenta a trezentos aruseiros. Art, 301 - da multas previstas nesta e em outras leda, importas pelas autoridades judiclárias, serão arrecadadas como renda do Estado.
+**§ 2º** - Quando não fixada expressamente en lei, a mol ta será de cinquenta a trezentos aruseiros. Art, 301 - da multas previstas nesta e em outras leda, importas pelas autoridades judiclárias, serão arrecadadas como renda do Estado.
 
-**§ 18** - à autoridade que impuser nulta, tornada irrevogável, fará as devidas comunicações, afin de ser descontada no prá meiro pagamento. dos vencimentos do multado.
+**§ 1º** - à autoridade que impuser nulta, tornada irrevogável, fará as devidas comunicações, afin de ser descontada no prá meiro pagamento. dos vencimentos do multado.
 
 **§ 20** - O chefe da repartição pagadora comunicara a e- cotivação da multa à autoridade que a hourer impôsto. $ 30 - 18 multas impontas a funcionarios que não por cebam remunerações pelos cofres públicos, se não forem pagas dentro de dez (20) dias, serão depois de inscritas na competente repartição fisoal do Estado, cobradas exeoutivamente. art, 302 - 0 afastamento terá lugar:
 
@@ -1953,11 +1953,11 @@ II - Oferecida a defêsa, ou sem ela, fino o prazo que correrá do recebimento d
 
 **Art. 313** - A comissão recatrá no juiz que fôr designa do pelo Tribunal de Justiça, mediante representação do Governador, de vidamente motivada.
 
-**§ 10** - Feita a indicação, o Governador designare o 1l 1z escolhido, a quer caberá presidir o inquérito.
+**§ 1º** - Feita a indicação, o Governador designare o 1l 1z escolhido, a quer caberá presidir o inquérito.
 
-**§ 20** - à competência da autoridade policial de comarca, quando Já iniciado o inquérito, cessáré com a presença do juiz de #ignado.
+**§ 2º** - à competência da autoridade policial de comarca, quando Já iniciado o inquérito, cessáré com a presença do juiz de #ignado.
 
-**§ 30** - Uma vez concluido, o inquerito será imediata - mente remetido ao juiz da comissão. Art, 314 - O juiz conissionado não poderá excusar-se salvo motivo relevante, a juizo do Fribunal. Não sendo aceito o noti vo alegado, deverá transportar-se, sem perda de tempo, para a comarca indicada.
+**§ 3º** - Uma vez concluido, o inquerito será imediata - mente remetido ao juiz da comissão. Art, 314 - O juiz conissionado não poderá excusar-se salvo motivo relevante, a juizo do Fribunal. Não sendo aceito o noti vo alegado, deverá transportar-se, sem perda de tempo, para a comarca indicada.
 
 **Art. 315** - Cabe ao juiz comissionado indicar ao Chefe do Executivo um dos promotores do Estado e nomear "ad hoc" o escrivão que com êle tem de servir, podendo, quanto ao últino, nomear qualquer pessoa de sua confiança,
 
@@ -1975,7 +1975,7 @@ art1go 214 - paragrafos 10 e 20. Art, 317 - A competência do Juiz comissionado,
 
 **Art. 320** - Os juizes, membros do Ministério Público e serventuário de Justiça residirão, permanentemente, na séde da comarca, não podendo dela se ausentar, salvo licença ou férias, ou outro ne tivo de fôrça maior, deviamente comprovado.
 
-**§ 16** - A transgressão do disposto neste artigo, importará na pena de responsabilidade, aplicada na forma desta le1.
+**§ 1º** - A transgressão do disposto neste artigo, importará na pena de responsabilidade, aplicada na forma desta le1.
 
 • 113 -
 

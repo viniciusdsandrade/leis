@@ -135,7 +135,7 @@ Seção 11 Da Aposentadoria
 
 **§ 2°** - O segurado em gozo de aposentadoria por inva lidez deve ser submetido a exame médico após cada período de 4 (qua - tro) anos, ou sempre que exigido pelo órgão competente.
 
-**§ 39** - Se constatada a cessação da invalidez, perde o segurado o direito ao benefício, sendo-lhe facultado voltar a contribuir com vistas a benefício futuro.
+**§ 3º** - Se constatada a cessação da invalidez, perde o segurado o direito ao benefício, sendo-lhe facultado voltar a contribuir com vistas a benefício futuro.
 
 **Art. 11** - O valor da aposentadoria é proporcional aos anos de contribui ção é calculada à razão de 1/24 (hum vinte e quatro avos) por ano, não podendo, porém, ser inferior a 50% (cinquenta por cento) da remuneração definida no artigo 18.
 

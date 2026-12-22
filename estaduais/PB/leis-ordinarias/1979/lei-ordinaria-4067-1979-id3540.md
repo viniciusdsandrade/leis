@@ -59,11 +59,11 @@ VI - outras transferências do Fundo de Desenvolvimen to do Estado da Paraíba -
 
 VII - os saldos de créditos, orçamentários ou não, exis tentes no Estado, em favor da CINEP - Companhia de Industrialização do Estado da Paraíba, oriundos da receita relativa à cota-par- te do Estado na arrecadação do Imposto Único sobre Minerais.
 
-**§ 19** - Os saldos financeiros não aplicados pelo FDPM até o último dia de cada exercício constituirão recursos do exercício seguin te .
+**§ 1º** - Os saldos financeiros não aplicados pelo FDPM até o último dia de cada exercício constituirão recursos do exercício seguin te .
 
 3.
 
-**§ 29** - Os recursos mencionados no "caput" deste ar tigo serão depositados no Banco do Estado da Paraíba S/A, em conta movimentada pela Companhia de Desenvolvimento de Recursos Minerais da Paraíba - CDRM/PB, em conformidade com o artigo 89 desta Lei.
+**§ 2º** - Os recursos mencionados no "caput" deste ar tigo serão depositados no Banco do Estado da Paraíba S/A, em conta movimentada pela Companhia de Desenvolvimento de Recursos Minerais da Paraíba - CDRM/PB, em conformidade com o artigo 89 desta Lei.
 
 **Art. 4º** - O Fundo de Desenvolvimento da Produção Mi neral - FDPM constituira uma subconta do Fundo de Desenvolvimento do Estado da Paraíba - FDE, nos termos do artigo 10, da Lei 3.916, de 14 de setembro de 1977.
 
@@ -75,9 +75,9 @@ Parágrafo Único - Nas operações poderá ser adotada uma clausula de risco, q
 
 **Art. 7º** - Correrão por conta do próprio Fundo as des pesas realizadas com a sua operação e administração, não podendo estas excederem, anualmente, a 10% (dez por cento) do total dos seus recursos financeiros.
 
-**§ 19** - A taxa de administração referida neste artigo poderá ser destacada mensalmente pela CDRM/PB, em duodécimos calculados à base de projeção de recursos do FDPM, aprovada pelo Go vernador do Estado.
+**§ 1º** - A taxa de administração referida neste artigo poderá ser destacada mensalmente pela CDRM/PB, em duodécimos calculados à base de projeção de recursos do FDPM, aprovada pelo Go vernador do Estado.
 
-**§ 29** - Caso os recursos destacados pela CDRM/PB, na forma do paragrafo anterior, excedam o percentual fixado no'caput" deste artigo, a CDRM/PB, escriturará a diferença para fazer a compensação no exercício seguinte.
+**§ 2º** - Caso os recursos destacados pela CDRM/PB, na forma do paragrafo anterior, excedam o percentual fixado no'caput" deste artigo, a CDRM/PB, escriturará a diferença para fazer a compensação no exercício seguinte.
 
 **Art. 8º** - Cabera à Companhia de Desenvolvimento de Recursos Minerais da Paraíba - CDRM/PB movimentar os recursos do Fundo, na qualidade de administradora do FDPM, que será dotado de
 
@@ -85,9 +85,9 @@ personalidade contabil, distinguindo-se a sua contabilidade da con tabilidade da
 
 **Art. 9º** - As operações de participação acionária em empresas públicas ou privadas só serão realizadas mediante prévia autorização do Conselho de Desenvolvimento Estadual - CDE.
 
-**§ 19** - As ações integralizadas com recursos do FDPM serão emitidas em nome da CDRM/PB.
+**§ 1º** - As ações integralizadas com recursos do FDPM serão emitidas em nome da CDRM/PB.
 
-**§ 29** - O valor nominativo das ações de que trata o parágrafo anterior sera incorporado ao capital da CDRM/PB como par ticipação acionária do Estado da Paraíba.
+**§ 2º** - O valor nominativo das ações de que trata o parágrafo anterior sera incorporado ao capital da CDRM/PB como par ticipação acionária do Estado da Paraíba.
 
 **Art. 10** - As normas de operação e funcionamento do FDPM, bem como suas alterações, serão propostas pela Secretaria da Indústria e do Comércio e somente entrarão em vigor após sua aprovação pelo Conselho de Desenvolvimento Estadual - CDE.
 
@@ -109,9 +109,9 @@ VI - as propostas de préfixação, redução ou inexigibilidade da correção m
 
 **Art. 12** - Os convênios com o Banco do Estado da Pa raiba S/A, de que trata o artigo 69, desta Lei, estabelecerão que as operações de financiamento com recursos do FDPM vencerão juros mãximos de 4% (quatro por cento) ao ano, acrescidos de correção mo netaria calculada com base na variação das Obrigações Reajustáveis do Tesouro Nacional - ORTN.
 
-**§ 10** - A correção monetária podera ser prefixada, re duzida ou não exigida, em função da importância do empreendimento para o desenvolvimento da indústria extrativa mineral do Estado, a juízo do Conselho de Desenvolvimento Estadual - CDE.
+**§ 1º** - A correção monetária podera ser prefixada, re duzida ou não exigida, em função da importância do empreendimento para o desenvolvimento da indústria extrativa mineral do Estado, a juízo do Conselho de Desenvolvimento Estadual - CDE.
 
-**§ 29** - O Banco do Estado da Paraíba S/A cobrara do mutuario final uma taxa adicional máxima de 2% (dois por cento), a
+**§ 2º** - O Banco do Estado da Paraíba S/A cobrara do mutuario final uma taxa adicional máxima de 2% (dois por cento), a
 
 título de "del credere".
 
@@ -183,15 +183,15 @@ Parágrafo Único - Poderá a CDRM/PB, caso a sua capacidade seja excedida pelas
 
 **Art. 22** - A sociedade tera um Conselho de Administração com três membros e uma Diretoria com até 3 (três) diretores, eleitos na forma da legislação aplicável às sociedades por ações, todos com mandatos de 2 (dois) anos, renováveis, e as atribuições fixadas pelo Estatuto.
 
-**§ 19** - Os diretores trabalharão em regime de tempo integral, ressalvado o exercício do magistério.
+**§ 1º** - Os diretores trabalharão em regime de tempo integral, ressalvado o exercício do magistério.
 
-**§ 29** - A Presidência e a Diretoria que tiver a seu cargo as operações técnicas da sociedade serão ocupadas, obrigatoriamente, por geólogos ou engenheiros de minas, devendo a escolha recair em profissionais de competência comprovada e de reputação ilibada.
+**§ 2º** - A Presidência e a Diretoria que tiver a seu cargo as operações técnicas da sociedade serão ocupadas, obrigatoriamente, por geólogos ou engenheiros de minas, devendo a escolha recair em profissionais de competência comprovada e de reputação ilibada.
 
 **Art. 23** - Para a execução dos seus serviços perma - nentes podera a sociedade contratar pessoal capacitado, sob o regi me da Consolidação das Leis do Trabalho (CLT) e em nenhuma hipótese seus funcionários poderão obter a condição de servidores públicos.
 
-**§ 19** - Os servidores do Governo do Estado, postos pelo Governador do Estado à disposição da sociedade, poderão ter seus vencimentos complementados pela mesma até o limite da remuneração fixada para os servidores de igual função admitidos na forma prevista no "caput" deste artigo.
+**§ 1º** - Os servidores do Governo do Estado, postos pelo Governador do Estado à disposição da sociedade, poderão ter seus vencimentos complementados pela mesma até o limite da remuneração fixada para os servidores de igual função admitidos na forma prevista no "caput" deste artigo.
 
-**§ 29** - Aos servidores da Companhia de Industrializa ção do Estado da Paraíba - CINEP que atualmente prestam serviços nas suas Divisões de Geologia e Mineração e de Economia Mineral se rá garantido seu aproveitamento no quadro de pessoal da CDRM/PB com o mesmo nível de vencimentos que vêm percebendo.
+**§ 2º** - Aos servidores da Companhia de Industrializa ção do Estado da Paraíba - CINEP que atualmente prestam serviços nas suas Divisões de Geologia e Mineração e de Economia Mineral se rá garantido seu aproveitamento no quadro de pessoal da CDRM/PB com o mesmo nível de vencimentos que vêm percebendo.
 
 **Art. 24** - A Assembléia Geral da sociedade somente poderã atribuir gratificações a funcionários no exercício em que seu lucro líquido for superior a 10% (dez por cento) do capital so cial.
 

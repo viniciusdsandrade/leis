@@ -23,11 +23,11 @@ CAPÍTULO DO QUADRO ADMINISTRATIVO
 
 **Art. 1º** - Reorganiza o Quadro Adminsitra tivo dos Servidores do Ministério Público do Estado, com seus Cargos de Provimento Efetivo e Cargos de Direção.
 
-**Art. 29** - Os Cargos de Provimento Efetivo terão suas vagas preenchidas mediante concurso público, cujo ônus será repassado aos candidatos, através de taxa de inscri ção fixada em regulamento próprio.
+**Art. 2º** - Os Cargos de Provimento Efetivo terão suas vagas preenchidas mediante concurso público, cujo ônus será repassado aos candidatos, através de taxa de inscri ção fixada em regulamento próprio.
 
-**Art. 30** - Os cargos e as funções de pro vimento em comissão, terão suas respectivas vagas preenchidas por titulares escolhidos pelo Procurador-Geral de Justiça, de livre nomeação e exoneração.
+**Art. 3º** - Os cargos e as funções de pro vimento em comissão, terão suas respectivas vagas preenchidas por titulares escolhidos pelo Procurador-Geral de Justiça, de livre nomeação e exoneração.
 
-**Art. 49** - Os Grupos Ocupacionais de Nível Médio e de Nível Auxiliar, dispostos, respectivamente, nos Ane xos III e IV, da Lei nº 76, de 03 de dezembro de 1985, altera dos pela Lei n° 280, de 30 de abril de 1990, passam a vigorar com a redação dos Anexos que integram esta Lei.
+**Art. 4º** - Os Grupos Ocupacionais de Nível Médio e de Nível Auxiliar, dispostos, respectivamente, nos Ane xos III e IV, da Lei nº 76, de 03 de dezembro de 1985, altera dos pela Lei n° 280, de 30 de abril de 1990, passam a vigorar com a redação dos Anexos que integram esta Lei.
 
 #### CAPÍTULO II DO ESTÁGIO PROBATÓRIO
 
@@ -39,7 +39,7 @@ ESTE TOM OFERE СОЛЕВИО DO ERIDO DE BOUDQUIV capieje go e DE 58 DE DESE DE
 
 até 02 (dois) anos, com objetivo de avaliar seu desempenho vi sando sua confirmação ou não na carreira para a qual foi nomea do •
 
-**§ 10** - São requisitos básicos a serem apu rados no estágio probatório:
+**§ 1º** - São requisitos básicos a serem apu rados no estágio probatório:
 
 I - assiduidade;
 

@@ -73,11 +73,11 @@ VII - Recursos provenientes de acordos, convênios, con tratos e ajustes celebra
 
 **Art. 6º** - O Secretario dos Transportes e Obras re - presentarã o Governador do Estado na celebração dos instrumentos pre vistos no inciso VII, do artigo anterior, devendo os planos e progra mas anuais de trabalho serem previamente aprovados pelo Conselho de Desenvolvimento Econômico.
 
-**Art. 79** - Ficam criados na Secretaria dos Transportes e Obras e distribuídos à SUDEMA/PB, un cargo de Diretor Superintendente e outro de Diretor Técnico, símbolo DAS-.2 e DAS-3, respectivamente. Parágrafo Onico - Os cargos referidos neste artigo serão exercidos, preferencialmente, por Engenheiros Sanitaristas, no meados pelo Governador do Estado, por indicação do Secretário dos Transportes e Obras,
+**Art. 7º** - Ficam criados na Secretaria dos Transportes e Obras e distribuídos à SUDEMA/PB, un cargo de Diretor Superintendente e outro de Diretor Técnico, símbolo DAS-.2 e DAS-3, respectivamente. Parágrafo Onico - Os cargos referidos neste artigo serão exercidos, preferencialmente, por Engenheiros Sanitaristas, no meados pelo Governador do Estado, por indicação do Secretário dos Transportes e Obras,
 
-**Art. 80** - O Pessoal Técnico e Administrativo da SUDEMA/PE sera regido pela Consolidação das Leis do Trabalho.
+**Art. 8º** - O Pessoal Técnico e Administrativo da SUDEMA/PE sera regido pela Consolidação das Leis do Trabalho.
 
-**Art. 90** - O Regulamento e a Estrutura Organizacional Básica da SUDEMA/PE serao baixados por Decreto do Chefe do Poder Executivo.
+**Art. 9º** - O Regulamento e a Estrutura Organizacional Básica da SUDEMA/PE serao baixados por Decreto do Chefe do Poder Executivo.
 
 **Art. 10** - A SUDEMA/PB é declarada de utilidade pública, gozarã dos favores da desapropriação por utilidade pública na forma da legislação vigente e seus atos constitutivos e modificações, assim como seus bens, receitas, serviços, direitos e operações, serão isentos de quaisquer tributos estaduais.
 

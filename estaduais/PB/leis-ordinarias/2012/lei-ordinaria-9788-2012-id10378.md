@@ -29,7 +29,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** A remuneração dos servidores ativos do Poder Judiciário Estadual, bem como os proventos dos servidores inativos e as pensões por morte, terão revisão geral anual, mediante Lei de iniciativa do Tribunal de Justiça.
 
-**§ 10** A revisão anual de que trata este artigo abrange os servidores ocupantes de cargos de provimento efetivo, os estáveis por força do disposto no art. 19, do Ato das Disposições Constitucionais Transitórias e os contratados na forma do art, 37, inciso IX. da Constituição Federal.
+**§ 1º** A revisão anual de que trata este artigo abrange os servidores ocupantes de cargos de provimento efetivo, os estáveis por força do disposto no art. 19, do Ato das Disposições Constitucionais Transitórias e os contratados na forma do art, 37, inciso IX. da Constituição Federal.
 
 **§ 2°** A data-base para a revisão, na fonua definida no caput deste artigo, será sempre o dia 10 de janeiro de cada ano.
 

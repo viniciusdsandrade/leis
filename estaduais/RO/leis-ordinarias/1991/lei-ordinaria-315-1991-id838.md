@@ -63,9 +63,9 @@ III - 20% (vinte por cento) para aplica ção em projetos na área de cultura e 
 
 IV - 20% (vinte por cento) para aplica ção em projetos na área do esportes e lazer.
 
-**§ 15** - Os projetos a que se refere es te artigo poderão abranger investimentos e despesas de custeios e manutenção, além de capacitação e desenvolvimento de recursos humanos.
+**§ 1º** - Os projetos a que se refere es te artigo poderão abranger investimentos e despesas de custeios e manutenção, além de capacitação e desenvolvimento de recursos humanos.
 
-**§ 29** - A análise de projetos será rea lizada por equipe técnica da Loteria Estadual de Rondônia- -LOTORO e, após receber a aprovação do Conselho de Administração da Loteria Estadual de Rondônia-LOTORO, deverá ser homologada pelo Governador do Estado. Art. 69 - Fica o Poder Executivo auto
+**§ 2º** - A análise de projetos será rea lizada por equipe técnica da Loteria Estadual de Rondônia- -LOTORO e, após receber a aprovação do Conselho de Administração da Loteria Estadual de Rondônia-LOTORO, deverá ser homologada pelo Governador do Estado. Art. 69 - Fica o Poder Executivo auto
 
 rizado a abrir crédito de Cr$ 10.000.000,00 (Dez milhões de cru zeiros) no presente orçamento do Estado para cobertura de despe sas iniciais da implantação e funcionamento da Loteria Estadual de Rondônia-LOTORO.
 

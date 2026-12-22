@@ -23,12 +23,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a contra tar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 616.566 (seiscentos e dezesseis mil quinhentas e sessenta e seis) Obrigações Reajustaveis do Tesouro Nacional - ORTN, destinado ao Programa de Saneamento Basico - -Implantação do Sistema e Melhoria de Abastecimento D'água e de Esgotos, cujo valor contratado em ORTN sera ajustado ao cruzeiro na data das liberações dos recursos financiados.
 
-**Art. 29** - As condições de financiamento, no que concerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
+**Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
 
-**Art. 30** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a vincular cotas-partes do Imposto Sobre Circulação de Mercadorias e/ou do Fundo de Participação dos Esta dos - FPE, obrigando-se a consignar anualmente em seu orçamento, duran te a vigência do contrato, parcelas das referidas cotas-partes sufici- entesã amortização do principal e acessórios resultantes do cumprimen-
+**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a vincular cotas-partes do Imposto Sobre Circulação de Mercadorias e/ou do Fundo de Participação dos Esta dos - FPE, obrigando-se a consignar anualmente em seu orçamento, duran te a vigência do contrato, parcelas das referidas cotas-partes sufici- entesã amortização do principal e acessórios resultantes do cumprimen-
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em061/9 17928 Funder
 
 f1.2. ESTADO DA PARAIBA to desta Lei.
 
-**Art. 40** - Esta Lei entrara em vigor a partir da data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da Re publica. ILSON LEITE BRAG) Governadok Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral
+**Art. 4º** - Esta Lei entrara em vigor a partir da data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da Re publica. ILSON LEITE BRAG) Governadok Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral

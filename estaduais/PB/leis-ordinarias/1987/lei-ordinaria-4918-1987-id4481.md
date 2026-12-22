@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Fls. 02
 
-**§ 18** - Os Alunos-a-Oficial dos 38, 28 e
+**§ 1º** - Os Alunos-a-Oficial dos 38, 28 e
 
 anos, farão jus ao Abono Pecuniário nos valores concedidos, res pectivamente, aos símbolos PM-6, PM-5 e PM-4. - O Abono Pecuniário será pago sob a
 
-**§ 28** forma de parcela autônoma dentro da remuneração dos Policiais-Mi litares - ativos - e não servirá de base-de-cálculo para a con cessão ou pagamento de qualquer vantagem.
+**§ 2º** forma de parcela autônoma dentro da remuneração dos Policiais-Mi litares - ativos - e não servirá de base-de-cálculo para a con cessão ou pagamento de qualquer vantagem.
 
-**§ 39** - O Abono Pecuniário não é incorporá vel à remuneração de inatividade.
+**§ 3º** - O Abono Pecuniário não é incorporá vel à remuneração de inatividade.
 
 **Art. 2º** - Os efeitos financeiros desta Lei são devidos a partir do mês de maio de 1987.
 

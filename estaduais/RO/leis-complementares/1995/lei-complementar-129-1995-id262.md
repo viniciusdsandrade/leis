@@ -24,7 +24,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 19** - O art. 33, da Lei Complemen 03 de novembro de 1993, fica acrescido de pará tar n° 94, de grafos, com a seguinte redação: "Art. 33 -
 
-**§ 10** - A admissão na carreira depende rá, cumulativamente, que o candidato:
+**§ 1º** - A admissão na carreira depende rá, cumulativamente, que o candidato:
 
 I - comprove gozar de ilibado conceito moral e de boa conduta social;
 
@@ -32,7 +32,7 @@ II - seja considerado apto em exame de sanidade fisica, realizado por junta méd
 
 III - seja considerado apto em exame psi cotécnico especifico, aplicado por psicólogos por meio de pro vas escritas, desenvolvidas para esse fim.
 
-**§ 20** - As informações a que se refere o inciso I e os laudos de avaliação médica e psicológica expe didos em face dos incisos II e III do parágrafo anterior, para que possam ensejar a eliminação do candidato, deverão ser ho mologados pela Comissão de Concurso, a que competirá, em últi ma instância, a apreciação de eventuais recursos, que serão Rua Dom Pedro II - 608 Palácio Getúlio Vargas - Centro GOVERNO DE RONDÔNIA Tel.: (069) 223-3000 - Fax: (069) 224-3520 CEP: 78900-000 - Porto Velho-RO UNIAO E TRABALHO
+**§ 2º** - As informações a que se refere o inciso I e os laudos de avaliação médica e psicológica expe didos em face dos incisos II e III do parágrafo anterior, para que possam ensejar a eliminação do candidato, deverão ser ho mologados pela Comissão de Concurso, a que competirá, em últi ma instância, a apreciação de eventuais recursos, que serão Rua Dom Pedro II - 608 Palácio Getúlio Vargas - Centro GOVERNO DE RONDÔNIA Tel.: (069) 223-3000 - Fax: (069) 224-3520 CEP: 78900-000 - Porto Velho-RO UNIAO E TRABALHO
 
 nº3286 do da 16106195 Ofielat Blárie Publicado no •
 

@@ -27,7 +27,7 @@ o GOVERNADOR 00 ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo dooreta 
 
 Art. ].O Fica criada, na forma desta Lei, a Ouvidoria do Ministério Público do Estado da Paralba, órgão autônomo que tem o objetivo de contribuir para elevar continuamente os padrões de transparência, presteza e segurança das atividades dos membros, órgãos e serviços auxiliares da Institu ição.
 
-**§ 10** A atividade da Ouvidoria atenderá aos princípios da legalidade, razoabilidade, proporcionalidade, impessoalidade, igualdade, motivação, publicidade, moralidade, eficiência e às demais normas que regem a administração pública.
+**§ 1º** A atividade da Ouvidoria atenderá aos princípios da legalidade, razoabilidade, proporcionalidade, impessoalidade, igualdade, motivação, publicidade, moralidade, eficiência e às demais normas que regem a administração pública.
 
 **§ 2°** A Ouvidoria deverá criar canais permanentes de comunicação e interlocução que permitam o recebimento de denúncias, reclamações, criticas, sugestões e elogios de cidadãos, entidades representativas, órgãos públicos e autoridades, bem corno a obtenção, por parte destes, de informações sobre ações desenvolvidas pela Instituição.
 

@@ -21,11 +21,11 @@ LEI N.° 4.911 , de 23 de dezembro de 19 86 Desdobra em classes Categorias Funci
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 19 - São desdobradas en três classes - A,B,C - as Cate- gotias Funcionais integrantes do Grupo Ocupacional OUTRAS ATIVIDADES DE NÍVEL SUPERIOR, Código ANS - 900, a que se refere a Lei nº 4.021, de 30 de novembro de 1978.
 
-**§ 19** - Vetado.
+**§ 1º** - Vetado.
 
 **§ 2º** - Vetado,
 
-**§ 39** - Vetado . Artigo 29 - As normas gerais, critérios e procedimentos para a concessão da ascenção às classes "B" e "C", das Categorias Funcionais do Grupo OUTRAS ATIVIDADES DE NÍVEL SUPERIOR, do Plano de Classificação de Cargos e Funções do Serviço Civil da Administração Direta do Poder Executivo, serão editadas em regulamento específico, a ser baixado mediante Decreto do Chefe do Poder Executivo, complementado por orientações Normativas do Secretário da Administração. Artigo 39 - Vetado. Artigo 49 - As funções de Natureza Permanente previstas no artigo 49 da Lei Complementar nº 25, de 01 de dezembro de 1981(......Vetado).
+**§ 3º** - Vetado . Artigo 29 - As normas gerais, critérios e procedimentos para a concessão da ascenção às classes "B" e "C", das Categorias Funcionais do Grupo OUTRAS ATIVIDADES DE NÍVEL SUPERIOR, do Plano de Classificação de Cargos e Funções do Serviço Civil da Administração Direta do Poder Executivo, serão editadas em regulamento específico, a ser baixado mediante Decreto do Chefe do Poder Executivo, complementado por orientações Normativas do Secretário da Administração. Artigo 39 - Vetado. Artigo 49 - As funções de Natureza Permanente previstas no artigo 49 da Lei Complementar nº 25, de 01 de dezembro de 1981(......Vetado).
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 251 12 / 1986 SECRETARIA DO GOVERNO Almeida
 

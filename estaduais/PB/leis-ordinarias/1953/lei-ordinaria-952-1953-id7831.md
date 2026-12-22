@@ -43,11 +43,11 @@ Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 17-Novembro-1953
 
 - 2
 
-**§ 10** - As atribuições de cada carreira serão definidas em regulamento.
+**§ 1º** - As atribuições de cada carreira serão definidas em regulamento.
 
-**§ 28** - Respeitada essa regulamentação, as atribuições inerentes a uma carreira podem ser cometidad, indistintamente, a os funcionários de suas diferentes classes.
+**§ 2º** - Respeitada essa regulamentação, as atribuições inerentes a uma carreira podem ser cometidad, indistintamente, a os funcionários de suas diferentes classes.
 
-**§ 38** - É vedado atribuir-se aos funcionários encargos ou serviços diferentes dos que os próprios de sua carreira ou cargo, e que como tais sejam definidos em leis ou regulamentos.
+**§ 3º** - É vedado atribuir-se aos funcionários encargos ou serviços diferentes dos que os próprios de sua carreira ou cargo, e que como tais sejam definidos em leis ou regulamentos.
 
 **Art. 88** - Quadro é un conjunto de carreiras e cargos 1 solados.
 
@@ -95,13 +95,13 @@ b) na vaga deixada pelo ocupante efetivo do cargo 1sg lado;
 
 c) em cargo vago de classe inicial de carreira, para o qual não haja candidato legalmente habilitado, atendido o disposto nos ítens I a VII e IX do art. 22.
 
-**§ 18** - O provimento interino não excederá dedois anos, exceto:
+**§ 1º** - O provimento interino não excederá dedois anos, exceto:
 
 a) abrindo-se concurso para o provimento do cargo, em cujo exercício o ocupante interino poderá permanecer até a homologa ção do mesmo;
 
 b) no caso de substituição em cargo isolado, cujo t1 tular esteja afastado por impedimento legal.
 
-**§ 20** - O funcionário interino só poderá ter exercício no cargo para o qual tenha sido nomeado.
+**§ 2º** - O funcionário interino só poderá ter exercício no cargo para o qual tenha sido nomeado.
 
 Art. 13g - A nomeação obedecerá à órden de classifica ção dos candidatos habilitados em concurso.
 
@@ -111,7 +111,7 @@ Art. 15: - Estágio probatório é o período de dois anos de efetivo exercício
 
 - 4 curso, e de cinco anos para os demais casos.
 
-**§ 10** - No período de estágio apurar-se-ão os seguintes requisitos:
+**§ 1º** - No período de estágio apurar-se-ão os seguintes requisitos:
 
 I - idoneidade moral;
 
@@ -121,17 +121,17 @@ III - disciplina;
 
 IV - eficiência.
 
-**§ 20** - Sem prejuizo da remessa periódica do boletim de merecimento ao Serviço de Pessoal, o diretor da repartição ou serviço em que sirva o funcionário sujeito ao estágio probatório , quatro mêses antes da terminação dêste, informará, reservadamente, ao Órgão de Pessoal sôbre o funcionário, tendo en vista os requisi tos enumerados nos ítens I a IV dêste artigo.
+**§ 2º** - Sem prejuizo da remessa periódica do boletim de merecimento ao Serviço de Pessoal, o diretor da repartição ou serviço em que sirva o funcionário sujeito ao estágio probatório , quatro mêses antes da terminação dêste, informará, reservadamente, ao Órgão de Pessoal sôbre o funcionário, tendo en vista os requisi tos enumerados nos ítens I a IV dêste artigo.
 
-**§ 30** - Em seguida, o Órgão de Pessoal formulará parg cer escrito, opinando sobre o merecimento do estagiário em relação a cada um dos requisitos e concluindo a favor ou contra a confirma ção.
+**§ 3º** - Em seguida, o Órgão de Pessoal formulará parg cer escrito, opinando sobre o merecimento do estagiário em relação a cada um dos requisitos e concluindo a favor ou contra a confirma ção.
 
-**§ 40** - Dêsse parecer, se contrário à confirmação, sg rá dada vista ao estagiário, pelo prazo de cinco dias.
+**§ 4º** - Dêsse parecer, se contrário à confirmação, sg rá dada vista ao estagiário, pelo prazo de cinco dias.
 
-**§ 58** - Julgando o parecer e a defêsa, o Secretário de Estado, se considerar aconselhável a exoneração do funcionário, en caminhará ao Governador do Estado o respectivo decreto.
+**§ 5º** - Julgando o parecer e a defêsa, o Secretário de Estado, se considerar aconselhável a exoneração do funcionário, en caminhará ao Governador do Estado o respectivo decreto.
 
-**§ 60** - Se o despacho do Secretario fôr favorável à permanência do funcionário, a confirmação não dependerá de qualquer novo ato.
+**§ 6º** - Se o despacho do Secretario fôr favorável à permanência do funcionário, a confirmação não dependerá de qualquer novo ato.
 
-**§ 70** - A apuração dos requisitos de que trata êste artigo deverá processar-se de modo que a exoneração do funciona - rio possa ser feita antes de findo o período de estagio.
+**§ 7º** - A apuração dos requisitos de que trata êste artigo deverá processar-se de modo que a exoneração do funciona - rio possa ser feita antes de findo o período de estagio.
 
 Art. 16: - O funcionário ocupante de cargo de car - reira não poderá ser nomeado interinamente para outro cargo de carreira ou isolado de provimento efetivo.
 
@@ -143,25 +143,25 @@ Art. 18: - A primeira investidura em cargo de carreira e noutros que a lei deter
 
 Art. 19% - O concurso será de provas ou de titulos, ou de provas e títulos, simultâneamente, na conformidade das leis e r9 gulamentos.
 
-**§ 18** - Quando o concurso fôr exclusivamente de títulos e o provimento depender de conclusão de curso especializado, a prova dêsse requisito considerar-se-á título preponderante, levando-se em conta a classificação obtida no concurso pelo candidato.
+**§ 1º** - Quando o concurso fôr exclusivamente de títulos e o provimento depender de conclusão de curso especializado, a prova dêsse requisito considerar-se-á título preponderante, levando-se em conta a classificação obtida no concurso pelo candidato.
 
-**§ 28** - Independerá de limite de idade a inscrição, em concurso, de ocupante de cargo ou função publica.
+**§ 2º** - Independerá de limite de idade a inscrição, em concurso, de ocupante de cargo ou função publica.
 
-**§ 38** - O ocupante interino de cargo cujo provimento de penda de habilitação, em concurso, será inscrito, "ex-officio" no pri meiro que se realizar.
+**§ 3º** - O ocupante interino de cargo cujo provimento de penda de habilitação, em concurso, será inscrito, "ex-officio" no pri meiro que se realizar.
 
-**§ 40** - A aprovação da inscrição dependerá do preenchimento, pelo interino, das exigências estabelecidas para o concurso.
+**§ 4º** - A aprovação da inscrição dependerá do preenchimento, pelo interino, das exigências estabelecidas para o concurso.
 
-**§ 58** - Aprovadas as inscrições, serão exonerados interinos que tenham deixado de cumprir o disposto no paragrafo ante rior.
+**§ 5º** - Aprovadas as inscrições, serão exonerados interinos que tenham deixado de cumprir o disposto no paragrafo ante rior.
 
-**§ 68** - VETADO.
+**§ 6º** - VETADO.
 
 - 6 -
 
-**§ 78** - Homologado o concurso, serão exonerados tôdos os interinos.
+**§ 7º** - Homologado o concurso, serão exonerados tôdos os interinos.
 
-**§ 80** - O prazo de validade dos concursos e os limi - tes de idade serão fixados nos regulamentos ou instruções.
+**§ 8º** - O prazo de validade dos concursos e os limi - tes de idade serão fixados nos regulamentos ou instruções.
 
-**§ 98** - O concurso, uma vez aberte, deverá estar hong logado no prazo de doze mêses.
+**§ 9º** - O concurso, uma vez aberte, deverá estar hong logado no prazo de doze mêses.
 
 Art. 20: - Encerradas as inscrições, legalmente processadas, para concurso à investidura de qualquer cargo, não se brirão novas antes de sua realização. SECÇÃO III Da posse
 
@@ -209,19 +209,19 @@ Art. 26i - A autoridade que der posse deverá verif1- car, sob pena de ser respo
 
 Art. 27% - A posse deverá verificar-se no prazo de trinta (30) dias, contados da data da publicação do decreto no ór gao oficial.
 
-**§ 18** - Este prazo poderá ser prorrogado, até sessenta (60) dias, por solicitação escrita do interessado e mediante ato fundamentado da autoridade competente.
+**§ 1º** - Este prazo poderá ser prorrogado, até sessenta (60) dias, por solicitação escrita do interessado e mediante ato fundamentado da autoridade competente.
 
 - 8 -
 
-**§ 28** - O prazo inicial para o funcionário em férias, ou licenciado, exceto no caso de licença para tratamento de inte - rêsses particulares, será contado da data em que voltar ao serviço.
+**§ 2º** - O prazo inicial para o funcionário em férias, ou licenciado, exceto no caso de licença para tratamento de inte - rêsses particulares, será contado da data em que voltar ao serviço.
 
-**§ 38** - Se a posse não se der dentro do prazo inicial e da prorrogação, será tornada sem efeito, por decreto, a nomeação.
+**§ 3º** - Se a posse não se der dentro do prazo inicial e da prorrogação, será tornada sem efeito, por decreto, a nomeação.
 
-**§ 48** - o funcionário, ao tomar posse, obriga-se a apresentar uma relação escrita dos bens e valores que constituem o seu património, a qual, antes de arquivada, será lançada em termo especial no livro de posse. SECÇÃO IV Da Fiança
+**§ 4º** - o funcionário, ao tomar posse, obriga-se a apresentar uma relação escrita dos bens e valores que constituem o seu património, a qual, antes de arquivada, será lançada em termo especial no livro de posse. SECÇÃO IV Da Fiança
 
 **Art. 28.** - O funcionário nomeado para cargo cujo pro vimento dependa de fiança não poderá entrar em exercício sem a pré via satisfação dessa exigência.
 
-**§ 18** - • fiança poderá ser prestada:
+**§ 1º** - • fiança poderá ser prestada:
 
 I - em dinheiro;
 
@@ -229,7 +229,7 @@ II - em títulos da Dívida Pública;
 
 III - em apólices de seguro de fidelidade funcional, I mitidas por instituto oficial ou emprêsa legalmente autorizada.
 
-**§ 20** - Não se admitirá o levantamento da fiança antes de tomadas as contas do funcionário. SECÇÃO Y Do exercicio
+**§ 2º** - Não se admitirá o levantamento da fiança antes de tomadas as contas do funcionário. SECÇÃO Y Do exercicio
 
 Art. 29% - O início, a interrupção e o reinício do g xercicio serão registrados no assentamento individual do funcionario.
 
@@ -245,9 +245,9 @@ I - da data da posse;
 
 II - da data da publicação oficial do ato, no caso de remoção.
 
-**§ 18** - Os prazos previstos neste artigo poderão ser prorrogados, por solicitação do interessado e a juizo da autoridade competente, desde que a prorrogação não exceda de trinta (30) dias.
+**§ 1º** - Os prazos previstos neste artigo poderão ser prorrogados, por solicitação do interessado e a juizo da autoridade competente, desde que a prorrogação não exceda de trinta (30) dias.
 
-**§ 20** - No caso de remoção, o prazo inicial para o fug cionário em férias ou licenciado, exceto no caso de l1cença para tratar de interêsses particulares, será contado da data em que voltar ao serviço.
+**§ 2º** - No caso de remoção, o prazo inicial para o fug cionário em férias ou licenciado, exceto no caso de l1cença para tratar de interêsses particulares, será contado da data em que voltar ao serviço.
 
 **Art. 326** - O candidato ou o funcionário que fôr provi do em cargo público deverá ter exercício na repartição em cuja lota ção houver claro.
 
@@ -277,11 +277,11 @@ Art. 40% - Salvo caso de absoluta conveniência, a Jul z0 do Chefe do Poder Exec
 
 Art. 4li - O funcionário prêso, preventivamente, pronunciado por crime comum ou funcional, ou condenado por crime ina - fiançável en processo no qual não haja pronúncia, será considerado afastado do exercício, até condenação ou absolvição, passada em jul gado.
 
-**§ 18** - Durante o afastamento, o funcionario perderá um terço do vencimento ou remuneração, tendo direito à diferença, for, afinal, absolvido.
+**§ 1º** - Durante o afastamento, o funcionario perderá um terço do vencimento ou remuneração, tendo direito à diferença, for, afinal, absolvido.
 
 - 11
 
-**§ 28** - No caso de condenação, e se esta não fôr de na tureza que determine a demissão do funcionário, continuará o mesmo afastado do exercício na forma dêste artigo, até o cumprimento total da pena, com direito, apenas, a um terço do vencimento ou remuneração.
+**§ 2º** - No caso de condenação, e se esta não fôr de na tureza que determine a demissão do funcionário, continuará o mesmo afastado do exercício na forma dêste artigo, até o cumprimento total da pena, com direito, apenas, a um terço do vencimento ou remuneração.
 
 #### CAPÍTULO III De Promoção
 
@@ -303,15 +303,15 @@ Art. 45% - Não poderá ser promovido, inclusive à clag se final de carreira qu
 
 Art. 47% - O merecimento será apurado, objetivamente, segundo o preenchimento de condições definidas em regulamento.
 
-**§ 18** - O merecimento é adquirido na classe; promovi do o funcionário, recomeçará a apuração do merecimento a contar do ingresso na nova classe.
+**§ 1º** - O merecimento é adquirido na classe; promovi do o funcionário, recomeçará a apuração do merecimento a contar do ingresso na nova classe.
 
-**§ 20** - O funcionário transferido para carreira da mes ma denominação, levará o merecimento apurado no cargo a que perten cia.
+**§ 2º** - O funcionário transferido para carreira da mes ma denominação, levará o merecimento apurado no cargo a que perten cia.
 
 Art. 48i - A antiguidade de classe sera determinada pelo tempo de efetivo exercício do funcionário na classe a que pertencer.
 
-**§ 10** - Havendo fusão de classes, a antiguidade abran gerá o efetivo exercício na classe anterior.
+**§ 1º** - Havendo fusão de classes, a antiguidade abran gerá o efetivo exercício na classe anterior.
 
-**§ 28** - Sera contado na antiguidade de classe o tempo de efetivo exercício como interino, desde que, entre êste e u provimento efetivo não tenha havido interrupção.
+**§ 2º** - Sera contado na antiguidade de classe o tempo de efetivo exercício como interino, desde que, entre êste e u provimento efetivo não tenha havido interrupção.
 
 Art.49% - A antiguidade de classe, no caso de trang ferência, a pedido, será contada da data em que o funcionário entrar em exercício na nova classe.
 
@@ -331,7 +331,7 @@ e) o mais idoso.
 
 - 13 -
 
-**§ 18** - Em igualdade de condições de merecimento, o de sempate será feito, observando-se:
+**§ 1º** - Em igualdade de condições de merecimento, o de sempate será feito, observando-se:
 
 I - ser o funcionário portador de título de curso su perior;
 
@@ -339,23 +339,23 @@ II - possuir certificado de Curso de Aperfeiçoamentodo D.S.P.;
 
 III - os critérios estabelecidos nêste artigo.
 
-**§ 20** - Não serão considerados, para efeito dêste arti go os filhos maiores e os que exerçam qualquer atividade remnerada.
+**§ 2º** - Não serão considerados, para efeito dêste arti go os filhos maiores e os que exerçam qualquer atividade remnerada.
 
-**§ 38** - Também não será considerado para o mesmo efeito o estado de casado, desde que ambos os cônjuges sejam servido - res publicos.
+**§ 3º** - Também não será considerado para o mesmo efeito o estado de casado, desde que ambos os cônjuges sejam servido - res publicos.
 
 Art. 51: - Será apurado em dias o tempo de exercíc1o na classe para efeito de antiguidade.
 
 Art. 52: - Não poderá ser promovido o funcionário que estiver suspenso disciplinar ou preventivamente.
 
-**§ 18** - No caso de promoção por antiguidade a vaga se ra preenchida pelo funcionário que se lhe seguir na classificação.
+**§ 1º** - No caso de promoção por antiguidade a vaga se ra preenchida pelo funcionário que se lhe seguir na classificação.
 
-**§ 20** - Se da averiguação dos fatos que determinarem a suspensão preventiva não resultar punição, ou se esta consistir na pena de advertência ou repreensão, o funcionário impedido por êste fato de ser promovido por antiguidade, terá a sua promoção na primeira vaga que se deva preencher por êste critério.
+**§ 2º** - Se da averiguação dos fatos que determinarem a suspensão preventiva não resultar punição, ou se esta consistir na pena de advertência ou repreensão, o funcionário impedido por êste fato de ser promovido por antiguidade, terá a sua promoção na primeira vaga que se deva preencher por êste critério.
 
 Art. 53: - Será declarado sem efeito, em beneficio da quele a quem cabia, de direito, a promoção, o ato que promover inde vidamente o funcionário.
 
-**§ 18** - O funcionário promovido indevidamente não fica ra obrigado a restituir o que a mais tiver recebido.
+**§ 1º** - O funcionário promovido indevidamente não fica ra obrigado a restituir o que a mais tiver recebido.
 
-**§ 20** - O funcionário a quem cabia a promoção será 1n denizado da diferença de vencimento ou remuneração a que tiver direito.
+**§ 2º** - O funcionário a quem cabia a promoção será 1n denizado da diferença de vencimento ou remuneração a que tiver direito.
 
 - 14 -
 
@@ -413,11 +413,11 @@ Art. 66: - A reintegração decorrerá de decisão adminig
 
 - 16 - trativa ou judiciária passada em julgado e determinara o ressarcimento de prejuizos decorrentes do afastamento.
 
-**§ 18** - A reintegração será feita no cargo anteriormente ocupado; se êste houver sido transformado, no cargo resul - tante da transformação; e, se extinto, em cargo de vencimento ou remuneração equivalente, respeitada a habilitação profissional.
+**§ 1º** - A reintegração será feita no cargo anteriormente ocupado; se êste houver sido transformado, no cargo resul - tante da transformação; e, se extinto, em cargo de vencimento ou remuneração equivalente, respeitada a habilitação profissional.
 
-**§ 28** - Não sendo possivel fazer a reintegração pela forma prescrita no parágrafo anterior, será o ex-funcionário posto em disponibilidade, no cargo que exercia, com provento igual vencimento ou remuneração que percebia na data do afastamento.
+**§ 2º** - Não sendo possivel fazer a reintegração pela forma prescrita no parágrafo anterior, será o ex-funcionário posto em disponibilidade, no cargo que exercia, com provento igual vencimento ou remuneração que percebia na data do afastamento.
 
-**§ 30** - O funcionário reintegrado será submetido i inspeção medica. Verificada a incapacidade para o exercicio da função, será aposentado no cargo em que houver sido reintegrado.
+**§ 3º** - O funcionário reintegrado será submetido i inspeção medica. Verificada a incapacidade para o exercicio da função, será aposentado no cargo em que houver sido reintegrado.
 
 #### CAPÍTULO VI Da readmissão
 
@@ -435,17 +435,17 @@ Art. 69% - A readmissão dependerá sempre de inspeção medica, que prove a cap
 
 Art. 70! - Os funcionários em disponibilidade terão preferência para o preenchimento das vagas que se verificarem no quadro do funcionalismo.
 
-**§ 10** - O aproveitamento far-se-á a pedido ou Mex-of ficio", respeitada sempre a habilitação profissional.
+**§ 1º** - O aproveitamento far-se-á a pedido ou Mex-of ficio", respeitada sempre a habilitação profissional.
 
-**§ 28** - O aproveitamento dar-se-á, tanto quanto possível, em cargo equivalente, por sua natureza e vencimento, ao que o funcionário ocupava quando foi posto em disponibilidade.
+**§ 2º** - O aproveitamento dar-se-á, tanto quanto possível, em cargo equivalente, por sua natureza e vencimento, ao que o funcionário ocupava quando foi posto em disponibilidade.
 
-**§ 38** - Se o aproveitamento se der em cargo de venci mento ou remuneração inferior ao provento da disponibilidade, te rá o funcionário direito a diferença.
+**§ 3º** - Se o aproveitamento se der em cargo de venci mento ou remuneração inferior ao provento da disponibilidade, te rá o funcionário direito a diferença.
 
-**§ 48** - Em nenhum caso poderá efetuar-se o aproveita mento sem que, mediante inspeção médica, fique provada a capacida de para o exercício da função.
+**§ 4º** - Em nenhum caso poderá efetuar-se o aproveita mento sem que, mediante inspeção médica, fique provada a capacida de para o exercício da função.
 
-**§ 58** - Se dentro dos prazos legais, o funcionárionão tomar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveitamento e cassada a disponibilidade, com perda de todos os direitos de sua anterior i tuação.
+**§ 5º** - Se dentro dos prazos legais, o funcionárionão tomar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveitamento e cassada a disponibilidade, com perda de todos os direitos de sua anterior i tuação.
 
-**§ 68** - Será aposentado no cargo anteriormente ocupa do, o funcionário em disponibilidade que for julgado incapaz, em inspeção médica. Para o calculo da aposentadoria, será levado em conta o período da disponibilidade.
+**§ 6º** - Será aposentado no cargo anteriormente ocupa do, o funcionário em disponibilidade que for julgado incapaz, em inspeção médica. Para o calculo da aposentadoria, será levado em conta o período da disponibilidade.
 
 **Art. 716** - Havendo mais de um concorrente à mesma va ga tera preferência o de maior tempo de disponibilidade e, no caso de empate, o de maior tempo de serviço publico.
 
@@ -455,21 +455,21 @@ Art. 72s - O funcionário posto en disponib1lidade na forma do artigo 201 dêste
 
 CAPÍTULO VIII Da reversão Art. T3: - Reversão é o ato pelo qual o aposentado re ingressa no serviço público, após verificação, em processo, de que não subsistem os motivos determinantes da aposentadoria.
 
-**§ 18** - A reversão far-se-á a pedido ou "ex-officio".
+**§ 1º** - A reversão far-se-á a pedido ou "ex-officio".
 
-**§ 28** - O aposentado não poderá reverter à atividade se contar mais de cinquenta e oito (58) anos de idade.
+**§ 2º** - O aposentado não poderá reverter à atividade se contar mais de cinquenta e oito (58) anos de idade.
 
-**§ 38** - Em nenhum caso poderá efetuar-se a reversão , sem que, mediante inspeção médica, fique provada a capacidade para o exercício da função.
+**§ 3º** - Em nenhum caso poderá efetuar-se a reversão , sem que, mediante inspeção médica, fique provada a capacidade para o exercício da função.
 
-**§ 48** - Será cassada a aposentadoria do funcionário que reverter e não tomar posse e entrar em exercícho dentro dos prazo s legais.
+**§ 4º** - Será cassada a aposentadoria do funcionário que reverter e não tomar posse e entrar em exercícho dentro dos prazo s legais.
 
 Art. 74i - A reversão far-se-á, de preferência ao meg mo cargo•
 
-**§ 18** - Em casos especiais, a juizo do Govêrno, e respeitada a habilitação profissional, podera o aposentado reverter ao serviço em outro cargo.
+**§ 1º** - Em casos especiais, a juizo do Govêrno, e respeitada a habilitação profissional, podera o aposentado reverter ao serviço em outro cargo.
 
-**§ 28** - A reversão "ex-officio", não poderá ter lugar em cargo de vencimento ou remuneração inferior ao provento da ina - tividade.
+**§ 2º** - A reversão "ex-officio", não poderá ter lugar em cargo de vencimento ou remuneração inferior ao provento da ina - tividade.
 
-**§ 30** - A reversão a pedido a cargo de carreira depen d e r a da existência da vaga que deva ser preenchida mediante pro moção por merecimento.
+**§ 3º** - A reversão a pedido a cargo de carreira depen d e r a da existência da vaga que deva ser preenchida mediante pro moção por merecimento.
 
 Art. 75s - A reversão dara direito, para nova aposen tadoria, a contagem do tempo en que o funcionário esteve aposentado •
 
@@ -491,13 +491,13 @@ Art. 79% - Só haverá substituição remunerada no impedimento legal ou tempor�
 
 **Art. 806** - A substituição remunerada dependerá da eZ pedição de ato da autoridade competente para nomear ou designar e só se efetuará quando imprescindível, em face das necessidades d o serviço.
 
-**§ 18** - O substituto, funcionário ou não, exercerá o cargo ou a função, enquanto durar o impedimento do respectivo ocu - pante, sem que nenhum direito lhe caiba de ser provido efetivamente no cargo.
+**§ 1º** - O substituto, funcionário ou não, exercerá o cargo ou a função, enquanto durar o impedimento do respectivo ocu - pante, sem que nenhum direito lhe caiba de ser provido efetivamente no cargo.
 
 - 20
 
-**§ 28** - O substituto, durante o tempo que exercer o cargo ou a função, terá direito a perceber o vencimento ou a grati ficação respectiva.
+**§ 2º** - O substituto, durante o tempo que exercer o cargo ou a função, terá direito a perceber o vencimento ou a grati ficação respectiva.
 
-**§ 38** - O substituto, se for funcionário, perderá, du rante o tempo da substituição, o vencimento ou remuneração do cargo que é ocupante efetivo, se pelo mesmo não optar. No caso de função gratificada, percebê-lo-á, cumulativamente, com a gratifica ção respectiva.
+**§ 3º** - O substituto, se for funcionário, perderá, du rante o tempo da substituição, o vencimento ou remuneração do cargo que é ocupante efetivo, se pelo mesmo não optar. No caso de função gratificada, percebê-lo-á, cumulativamente, com a gratifica ção respectiva.
 
 **Art. 818** - Os tesoureiros, em caso de impedimento 19 gal e temporário, serão substituidos pelos ajudantes de tesoureiro ou pessoa de sua confiança que indicarem, respondendo a sua fiança pela gestão do substituto.
 
@@ -539,7 +539,7 @@ g) nomeação para outro cargo;
 
 h) falecimento,
 
-**§ 18** - Dar-se-a a exoneração:
+**§ 1º** - Dar-se-a a exoneração:
 
 a) a pedido do funcionário;
 
@@ -555,7 +555,7 @@ e) quando o funcionário interino for inabilitado em con curso para provimento n
 
 I) quando o funcionario não entrar em exercício dentro do prazo legal.
 
-**§ 28** - A demissão será aplicada como penalidade:
+**§ 2º** - A demissão será aplicada como penalidade:
 
 Art. 88$ - A vacância será aplicada como penalidade:
 
@@ -591,9 +591,9 @@ Art. 90s - Quando se tratar de função gratificada, daI -se-á a vacância por 
 
 **Art. 916** - Será feita em dias a apuração do tempo de serviço.
 
-**§ 18** - O número de dias será convertido em anos, considerado o ano como de trezentos e sessenta e cinco (365) dias.
+**§ 1º** - O número de dias será convertido em anos, considerado o ano como de trezentos e sessenta e cinco (365) dias.
 
-**§ 28** - Feita a conversão, os dias restantes, até cento e oitenta e dois (182), não serão computados, arredondando- -se para um ano, quando excederem esse número, nos casos de calculo para efeito de aposentadoria.
+**§ 2º** - Feita a conversão, os dias restantes, até cento e oitenta e dois (182), não serão computados, arredondando- -se para um ano, quando excederem esse número, nos casos de calculo para efeito de aposentadoria.
 
 Art. 92% - Será considerado de efetivo exercício o a fastamento em virtude de:
 
@@ -655,9 +655,9 @@ I - dois anos de exercício, quando nomeado em virtu de de de concurso;
 
 II - cinco anos de exercicio, quando nomeado em caráter efetivo sem concurso.
 
-**§ 18** - Não adquirirá estabilidade, qualquer que seja o seu tempo de serviço, o funcionário nomeado em comissão.
+**§ 1º** - Não adquirirá estabilidade, qualquer que seja o seu tempo de serviço, o funcionário nomeado em comissão.
 
-**§ 28** - A estabilidade diz respeito ao serviço público e não ao cargo, ressalvando-se à administração o direito de aprovel tar o funcionário em outro cargo, de acôrdo com as suas aptidões.
+**§ 2º** - A estabilidade diz respeito ao serviço público e não ao cargo, ressalvando-se à administração o direito de aprovel tar o funcionário em outro cargo, de acôrdo com as suas aptidões.
 
 Art. 98i - O funcionário público perderá o cargo:
 
@@ -673,9 +673,9 @@ Art. 99: - O funcionario gosara obrigatoriamente trin ta (30) dias consecutivos 
 
 - 26
 
-**§ 18** - É proibido levar à conta de férias qualquer fa] ta ao trabalho.
+**§ 1º** - É proibido levar à conta de férias qualquer fa] ta ao trabalho.
 
-**§ 28** - Sòmente depois do primeiro ano de exercicio, ad quirirá o funcionário direito a férias.
+**§ 2º** - Sòmente depois do primeiro ano de exercicio, ad quirirá o funcionário direito a férias.
 
 Art. 100: - É proibida a acumulação de férias, salvo imperiosa necessidade de serviço e pelo maximo de dois anos.
 
@@ -687,9 +687,9 @@ Art. 103% - Durante as férias, o funcionário terá d1 - reito a todas as vanta
 
 Art. 104i - Será organizada, no mês de dezembro, a escala de férias para o ano seguinte, que poderá ser alterada de acôrdo com as conveniências do serviço.
 
-**§ 18** - O chefe da repartição ou do serviço não sera incluido na escala.
+**§ 1º** - O chefe da repartição ou do serviço não sera incluido na escala.
 
-**§ 28** - Organizada a escala, será esta imediatamente py blicada no Órgão Oficial.
+**§ 2º** - Organizada a escala, será esta imediatamente py blicada no Órgão Oficial.
 
 #### CAPÍTULO IV Das licenças SECÇÃO I Disposições preliminares
 
@@ -741,23 +741,23 @@ Art. 112% - Decorrido o prazo estabelecido no artigo anterior, o funcionário se
 
 **Art. 1156** - A licença para tratamento de saúde será a pedido ou "ex-officio".
 
-**§ 18** - Num e noutro caso, é indispensável a inspeção médica, que deverá se realizar, sempre que possível, na residência do funcionário.
+**§ 1º** - Num e noutro caso, é indispensável a inspeção médica, que deverá se realizar, sempre que possível, na residência do funcionário.
 
-**§ 28** - Para as licenças até trinta (30) dias, as inspeções deverão ser feitas por médicos oficiais, admitindo-se, quando assim não fôr possível, pela inexistência, dos mesmos no local, atestado passado por médico particular, con firna reconhecida.
+**§ 2º** - Para as licenças até trinta (30) dias, as inspeções deverão ser feitas por médicos oficiais, admitindo-se, quando assim não fôr possível, pela inexistência, dos mesmos no local, atestado passado por médico particular, con firna reconhecida.
 
-**§ 30** - As licenças superiores a trinta (30) dias só poderão ser concedidas mediante inspeção por junta médica. Excep- clonalmente, a juizo da administração, se não fôr conveniente a ida
+**§ 3º** - As licenças superiores a trinta (30) dias só poderão ser concedidas mediante inspeção por junta médica. Excep- clonalmente, a juizo da administração, se não fôr conveniente a ida
 
 - 29 - da junta médios à localidade de residência do funcionário, a prova de doença poderá ser feita mediante atestado médico, reservando - -se à administração a faculdade de exigir a inspeção por outro mé dico ou junta médica.
 
-**§ 40** - O atestado medico e o laudo da junta nenhum a referência farão ao nome ou à natureza da doença de que sofrer o funcionário, salvo se se tratar de lesões produzidas por acidente, de doença profissional ou de quaisquer das moléstias referidas no
+**§ 4º** - O atestado medico e o laudo da junta nenhum a referência farão ao nome ou à natureza da doença de que sofrer o funcionário, salvo se se tratar de lesões produzidas por acidente, de doença profissional ou de quaisquer das moléstias referidas no
 
 art. 120.
 
-**§ 58** - Verificando-se, em qualquer tempo, ter sid o gracioso o atestado ou o laudo da Junta, o Departamento do Serviço Público mandará o funcionário à nova inspeção. Constatada graciosidade do laudo ou atestado, o funcionário será suspenso por trinta (30) dias e demitido em caso de reincidência. Aplicar-se- -a a pena de demissão aos médicos, quando êstes forem funcionários.
+**§ 5º** - Verificando-se, em qualquer tempo, ter sid o gracioso o atestado ou o laudo da Junta, o Departamento do Serviço Público mandará o funcionário à nova inspeção. Constatada graciosidade do laudo ou atestado, o funcionário será suspenso por trinta (30) dias e demitido em caso de reincidência. Aplicar-se- -a a pena de demissão aos médicos, quando êstes forem funcionários.
 
-**§ 68** - O funcionário licenciado não poderá dedicar-se a qualquer atividade remunerada, sob pena de ser cassada a l1- cença, com perda total do vencimento ou remuneração, até que reag suma o cargo.
+**§ 6º** - O funcionário licenciado não poderá dedicar-se a qualquer atividade remunerada, sob pena de ser cassada a l1- cença, com perda total do vencimento ou remuneração, até que reag suma o cargo.
 
-**§ 78** - Requerida a licença, o Chefe do Serviço ou da Repartição a que estiver subordinado o funcionário, será obrigado a encaminhar o pedido, no prazo máximo de cinco (5) dias , incorrendo, se não o fizer, na penalidade a que se refere o artigo 229, iten II e, em caso de reincidência, na do item III do meg mo artigo.
+**§ 7º** - Requerida a licença, o Chefe do Serviço ou da Repartição a que estiver subordinado o funcionário, será obrigado a encaminhar o pedido, no prazo máximo de cinco (5) dias , incorrendo, se não o fizer, na penalidade a que se refere o artigo 229, iten II e, em caso de reincidência, na do item III do meg mo artigo.
 
 Art. 116s - O funcionário que, em qualquer caso, se recusar a inspeção médica, será punido com pena de suspensão.
 
@@ -767,13 +767,13 @@ Art. 116s - O funcionário que, em qualquer caso, se recusar a inspeção médic
 
 - 30 - ra direito a licença com vencimento ou remuneração.
 
-**§ 18** - Entende-ge por doença profissional a que se de va atribuir, como relação de efeito e causa, às condições inerentes ao serviço ou a fatos nele ocorridos.
+**§ 1º** - Entende-ge por doença profissional a que se de va atribuir, como relação de efeito e causa, às condições inerentes ao serviço ou a fatos nele ocorridos.
 
-**§ 28** - Acidente é o evento danoso que tenha como causa, mediata ou imediata, o exercício das atribuições inerentes ao cargo.
+**§ 2º** - Acidente é o evento danoso que tenha como causa, mediata ou imediata, o exercício das atribuições inerentes ao cargo.
 
-**§ 38** - Considera-se, também, acidente a agressão so - frida e não provocada pelo funcionário no exercício de suas atribui ções.
+**§ 3º** - Considera-se, também, acidente a agressão so - frida e não provocada pelo funcionário no exercício de suas atribui ções.
 
-**§ 48** - A comprovação do acidente, indispensável à con cessão da licença, deverá ser feita em processo regular, no prazo maximo de oito (8) dias.
+**§ 4º** - A comprovação do acidente, indispensável à con cessão da licença, deverá ser feita em processo regular, no prazo maximo de oito (8) dias.
 
 Art. 118g - Em caso de não ser homologada a 11cença , o funcionário será obrigado a reassumir o exercicio do cargo, sendo considerados como de falta justificada os dias em que deizou de con parecer ao serviço por êsse motivo, ficando, no caso, caracterizada a responsabilidade do médico atestante.
 
@@ -789,7 +789,7 @@ Art. 118g - Em caso de não ser homologada a 11cença , o funcionário será obr
 
 **Art. 122.** - O funcionário poderá obter licença por moti vo de doença na pessoa de ascendente, descedente, colateral, consan - guíneo ou afim até o 28 grau civil e do cônjuge do qual não esteja la galmente separado, desde que prove ser indispensável a sua assistên - cia pessoal e esta não possa ser prestada simultaneamente com o exercício do cargo.
 
-**§ 18** - Provar-se-a a doença mediante inspeção médica.
+**§ 1º** - Provar-se-a a doença mediante inspeção médica.
 
 **§ 2°** - VETADO. SECÇÃO IV Da licença à gestante
 
@@ -799,11 +799,11 @@ Art. 118g - Em caso de não ser homologada a 11cença , o funcionário será obr
 
 Art. 124i - Ao funcionário que fôr convocado para o serviço militar e outros encargos da segurança nacional será concg dida licença com vencimento ou remuneração.
 
-**§ 18** - A licença será concedida mediante comunicação do funcionário ao chefe da repartição ou do serviço, acompanhadade documento oficial que prove a incorporação.
+**§ 1º** - A licença será concedida mediante comunicação do funcionário ao chefe da repartição ou do serviço, acompanhadade documento oficial que prove a incorporação.
 
-**§ 28** - Do vencimento ou remuneração descontar-se-á a importância que o funcionário perceber na qualidade de incorporado, salvo se optar pelas vantagens do serviço militar.
+**§ 2º** - Do vencimento ou remuneração descontar-se-á a importância que o funcionário perceber na qualidade de incorporado, salvo se optar pelas vantagens do serviço militar.
 
-**§ 30** - Ao funcionário desincorporado conceder-se-a prazo, não excedente de trinta (30) dias, para que reassuma o exercício, sem perda do vencimento ou remuneração.
+**§ 3º** - Ao funcionário desincorporado conceder-se-a prazo, não excedente de trinta (30) dias, para que reassuma o exercício, sem perda do vencimento ou remuneração.
 
 Art. 125g - Ao funcionário oficial da reserva das fôrças armadas, será também concedida licença com vencimento ou re muneração, durante os estágios previstos pelos regulamentos milita res, quando pelo serviço militar não perceber qualquer vantagem pe cuniária.
 
@@ -811,11 +811,11 @@ Art. 125g - Ao funcionário oficial da reserva das fôrças armadas, será tamb�
 
 Art. 126€ - Depois de dois anos de efetivo exercício, o funcionário poderá obter licença sem vencimento ou remuneração, Pa ra tratar de interêsses particulares.
 
-**§ 10** - O requerente aguardará em exercício a conces - são da licença.
+**§ 1º** - O requerente aguardará em exercício a conces - são da licença.
 
 - 33 -
 
-**§ 20** - Sera negada a licença quando incoveniente ao 1n terêsse do serviços
+**§ 2º** - Sera negada a licença quando incoveniente ao 1n terêsse do serviços
 
 Art. 127% - Não se concederá a licença a funcioná r1o nomeado, removido ou transferido, antes de assumir o exercício.
 
@@ -827,11 +827,11 @@ Art. 130x - Quando o interêsse do serviço público o •- xigir, a licença po
 
 Art. 131f - 1 funcionária casada com funcionário esta - dual ou militar, terá direito a licença, sem vencimento ou remunera - ção, quando o marido fôr mandado servir, independente de solieitação, en outro ponto do Estado ou do território.
 
-**§ 18** - Existindo, no novo local de residência, repartição estadual, o funcionário será nela mentido, havendo claro, enquanto durar a sua permanência alí.
+**§ 1º** - Existindo, no novo local de residência, repartição estadual, o funcionário será nela mentido, havendo claro, enquanto durar a sua permanência alí.
 
-**§ 28** - A licença e a remoção dependerão de requerimento devidamente instruido.
+**§ 2º** - A licença e a remoção dependerão de requerimento devidamente instruido.
 
-**§ 38** - A licença vigorará pelo tempo que durar a comissão ou nova missão do marido. SECÇÃO VIII Da licença especial
+**§ 3º** - A licença vigorará pelo tempo que durar a comissão ou nova missão do marido. SECÇÃO VIII Da licença especial
 
 Art. 132% - Após cada decênio de efetivo exercicio, ao funcionário que a requerer, conceder-se-á licença especial de seis (6) mêses, com todos os direitos e vantagens do seu cargo efetivo, de • -
 
@@ -901,23 +901,23 @@ II - um terço do vencimento ou da remuneração diária,. quando comparecer ao 
 
 IV - dois terços do vencimento ou remuneração, duran te o período de afastamento em virtude de condenação, por sentença definitiva, à pena que não determine demissão.
 
-**§ 18** - No caso de faltas eucessivas serão computa - dos, para efeito de desconto, os domingos e feriados intercalados.
+**§ 1º** - No caso de faltas eucessivas serão computa - dos, para efeito de desconto, os domingos e feriados intercalados.
 
 - 37 -
 
-**§ 20** - o funcionário, que por doença não puder compare cer ao serviço, fica obrigado a fazer pronta comunicação de seu esta do ao chefe imediato, para o necessário exame médico e atestado.
+**§ 2º** - o funcionário, que por doença não puder compare cer ao serviço, fica obrigado a fazer pronta comunicação de seu esta do ao chefe imediato, para o necessário exame médico e atestado.
 
-**§ 30** - Se no atestado subscrito pelo médico que examinar o funcionário, estiver expressamente declarada a impossibilidade do comparecimento ao serviço, não perderá êle o vencimento ou a remi neração, desde que as faltas não excedam a três (3) durante o mês.
+**§ 3º** - Se no atestado subscrito pelo médico que examinar o funcionário, estiver expressamente declarada a impossibilidade do comparecimento ao serviço, não perderá êle o vencimento ou a remi neração, desde que as faltas não excedam a três (3) durante o mês.
 
 **Art. 141.** - Ponto é o registro pelo qual se verifica - rão, diàriamente, a entrada e saída do funcionário em serviço.
 
-**§ 18** - Nos registros de ponto deverão ser lançados todos os elementos necessários à apuração da frequência.
+**§ 1º** - Nos registros de ponto deverão ser lançados todos os elementos necessários à apuração da frequência.
 
-**§ 28** - Para registro do ponto serão usados, de prefe - rência, meios mecânicos.
+**§ 2º** - Para registro do ponto serão usados, de prefe - rência, meios mecânicos.
 
-**§ 38** - Salvo nos casos expressamente previstos neste Estatuto, é vedado dispensar o funcionário de registro de ponto e # bonar faltas ao serviço.
+**§ 3º** - Salvo nos casos expressamente previstos neste Estatuto, é vedado dispensar o funcionário de registro de ponto e # bonar faltas ao serviço.
 
-**§ 48** - A infração do disposto no parágrafo anterior de terminara a responsabilidade da autoridade que tiver expedido a ordem, sem prejuizo da ação disciplinar que fôr cabível.
+**§ 4º** - A infração do disposto no parágrafo anterior de terminara a responsabilidade da autoridade que tiver expedido a ordem, sem prejuizo da ação disciplinar que fôr cabível.
 
 Art. 1/2 • incisos - VETADO.
 
@@ -945,11 +945,11 @@ Art. 148: - Não caberá o desconto parcelado, quando o funcionário solicitar e
 
 Art. 149% - Sera concedida ajuda de custo ao funcionário que passar a ter exercício em nova sede.
 
-**§ 18** - A ajuda de custo destina-se à compenação das despesas de viagem e da nova instalação.
+**§ 1º** - A ajuda de custo destina-se à compenação das despesas de viagem e da nova instalação.
 
 - 39 -
 
-**§ 20** - Correrá à conta da Administração a despesa de transporte do funcionário e de sua família.
+**§ 2º** - Correrá à conta da Administração a despesa de transporte do funcionário e de sua família.
 
 Art. 150% - A ajuda de custo não excedera a importân cia correspondente a três (3) mêses do vencimento, salvo quando se tratar de viagem ao estrangeiro.
 
@@ -985,9 +985,9 @@ I - quando são se transportar para a nova séde no •
 
 II - quando antes de terminada a incumbência, regressar, pedir exoneração ou abandonar o serviço.
 
-**§ 18** - A restituição é de exclusiva responsabilidadepes soal e poderá ser feita parceladamente.
+**§ 1º** - A restituição é de exclusiva responsabilidadepes soal e poderá ser feita parceladamente.
 
-**§ 28** - Não haverá obrigação de restituir:
+**§ 2º** - Não haverá obrigação de restituir:
 
 a) quando o regresso do funcionário fôr determin a d o "ex-officio" ou por doença comprovada;
 
@@ -997,13 +997,13 @@ Art. 156: - O transporte do funcionário e sua familia , inclusive um serviçal,
 
 Art. 157% - Ao funcionário que se deslocar temporariamente da respectiva sede, no desempenho de suas atribuições poderá ser concedida, além do transporte, uma diária a título de indenização das despesas de alimentação e pousada.
 
-**§ 10** - Não será concedida diária ao funcionário removido ou transferido durante o período de trânsito.
+**§ 1º** - Não será concedida diária ao funcionário removido ou transferido durante o período de trânsito.
 
-**§ 28** - Não caberá a concessão da diária quando o deslocamento do funcionário constituir exigência permanente do cargo ou função.
+**§ 2º** - Não caberá a concessão da diária quando o deslocamento do funcionário constituir exigência permanente do cargo ou função.
 
-**§ 38** - Entende-se por séde a cidade, vila ou localida de, onde o funcionário tem exercício.
+**§ 3º** - Entende-se por séde a cidade, vila ou localida de, onde o funcionário tem exercício.
 
-**§ 48** - Não se aplica o disposto nêste artigo ao fun - cionário que se deslocar para fora do Estado.
+**§ 4º** - Não se aplica o disposto nêste artigo ao fun - cionário que se deslocar para fora do Estado.
 
 Art. 158g - A tabela de diárias bem como as autoridades que as concederão devem constar de regulamento expedido pelo
 
@@ -1035,9 +1035,9 @@ IV - VELADO.
 
 Art. 165% - Quando pai e mãe forem funcionários ou 1- nativos e viverem em comum, o salário-fanília será concedido ao pai.
 
-**§ 18** - Se não viverem em comum, será concedido ao que tiver os dependentes sob sua guarda.
+**§ 1º** - Se não viverem em comum, será concedido ao que tiver os dependentes sob sua guarda.
 
-**§ 28** - Se ambos os tiverem, será concedido a um e on tro dos pais, de acôrdo com a distribuição dos dependentes.
+**§ 2º** - Se ambos os tiverem, será concedido a um e on tro dos pais, de acôrdo com a distribuição dos dependentes.
 
 Art. 166: - Ao pai e à mãe equiparam-se o padrasto, a madrasta e, na falta déstes, os representantes legais dos incapazes.
 
@@ -1101,11 +1101,11 @@ I - prèviamente arbitrada pelo diretor da repartição
 
 II - paga por hora de trabalho prorrogado ou antecipa do •
 
-**§ 18** - A gratificação a que se refere o item I não excederá a um terço do vencimento ou remuneração mensal do funcio nario.
+**§ 1º** - A gratificação a que se refere o item I não excederá a um terço do vencimento ou remuneração mensal do funcio nario.
 
-**§ 28** - No caso do íten II a gratificação não excedo rá de un terço do vencimento ou remuneração de un dia e será calculada por hora de trabalho prorrogado ou antecipado e por tarefa.
+**§ 2º** - No caso do íten II a gratificação não excedo rá de un terço do vencimento ou remuneração de un dia e será calculada por hora de trabalho prorrogado ou antecipado e por tarefa.
 
-**§ 38** - VETADO. (inte o elpor porco ¿ de haro to).
+**§ 3º** - VETADO. (inte o elpor porco ¿ de haro to).
 
 Art. 179? - 1 designação para função gratifios
 
@@ -1147,9 +1147,9 @@ Art. 189: - À famflia do funcionário falecido, ainda que ao tempo da sua morte
 
 Art. 190: - Ao cônjuge ou na falta dêste à pessoa que provar ter feito despesas en virtude do falecimento do funcionário, será pago, mediante prova, o auxilio-funeral.
 
-**§ 18** - A despesa correrá pela dotação propria de car- g0, não podendo, por êsse motivo, o novo ocupante entrar em exercicio antes do transcurso de trinta (30) dias.
+**§ 1º** - A despesa correrá pela dotação propria de car- g0, não podendo, por êsse motivo, o novo ocupante entrar em exercicio antes do transcurso de trinta (30) dias.
 
-**§ 20** - O pagamento será efetuado pela respectiva re - partição pagadora, no dia em que lhe for apresentado o atestado de óbito pelo cônjuge ou pessoa a cujas expensas houver sido efetuado o funeral, ou procurador legalmente habilitado, feita a prova de iden tidade.
+**§ 2º** - O pagamento será efetuado pela respectiva re - partição pagadora, no dia em que lhe for apresentado o atestado de óbito pelo cônjuge ou pessoa a cujas expensas houver sido efetuado o funeral, ou procurador legalmente habilitado, feita a prova de iden tidade.
 
 Art. 191i - O Govêrno poderá conferir prêmios por 1n- termédio do órgão competente, dentro dos recursos orçamentários, aos funcionários autores de trabalhos considerados de interêsse publico, ou de utilidade para a administração.
 
@@ -1209,9 +1209,9 @@ VI - o recurso será dirigido à autoridade a que estiver imediatamento subordin
 
 VII - nenhum recurso podera ser encaminhado mais de uma vez à mesma autoridade.
 
-**§ 18** - A decisão final dos recursos, a que se refere êg te artigo, deverá ser dada dentro do prazo máximo de noventa (90) dias, contados da data do recebimento na repartição, e, uma vez proferida , será imediatamente publicada sob pena de responsabilidade do funcioná rio infrator.
+**§ 1º** - A decisão final dos recursos, a que se refere êg te artigo, deverá ser dada dentro do prazo máximo de noventa (90) dias, contados da data do recebimento na repartição, e, uma vez proferida , será imediatamente publicada sob pena de responsabilidade do funcioná rio infrator.
 
-**§ 20** - Os pedidos de reconsideração e os recursos não têm efeito suspensivos os que forem providos, porém, darão lugar às retificações necessárias, retroagindo os seus efeitos à data do ato Impugnado, desde que outra providência não determine a autoridade , quanto aos efeitos relativos ao passado.
+**§ 2º** - Os pedidos de reconsideração e os recursos não têm efeito suspensivos os que forem providos, porém, darão lugar às retificações necessárias, retroagindo os seus efeitos à data do ato Impugnado, desde que outra providência não determine a autoridade , quanto aos efeitos relativos ao passado.
 
 - 50 -
 
@@ -1267,13 +1267,13 @@ III - quando acometido de tuberenlose ativa, alienação
 
 § 2ª - Equipara-se a acidente a agressão sofrida e não provocada pelo funcionário no exercício de suas atribuições.
 
-**§ 30** - A prova do acidente será feita en processo espe cial, no prazo se oito (8) dias, prorrogável quando as circunstân - cias o exigirem, sob pena de suspensao.
+**§ 3º** - A prova do acidente será feita en processo espe cial, no prazo se oito (8) dias, prorrogável quando as circunstân - cias o exigirem, sob pena de suspensao.
 
 **§ 4º** - Entende-se por doença profissional a que decorrer das condições do serviço ou de fatos nele ocorridos, devendo o laudo médico estabelecer-lhe a rigorosa caracterização.
 
 § 5g - Ao funcionário interino aplicar-se-a o disposto neste artigo, quando invalidado nos têrmos dos Ítens II e III.
 
-**§ 60** - Ao funcionário efetivo aposentado em consequência de invalidez prevista nos itens II e III, do presente artigo, se rão extensivas as vantagens constantes do artigo 210.
+**§ 6º** - Ao funcionário efetivo aposentado em consequência de invalidez prevista nos itens II e III, do presente artigo, se rão extensivas as vantagens constantes do artigo 210.
 
 **Art. 206.** - O funcionário com quarenta (40) ou mais anos de serviço que, no último decênio da carreira, tenha exercido de maneira relevante, oficialmente consignada, cargo isolado, Anterina- mente, como substituto, durante um ano ou mais, sem interrupção, poderá aposentar-se con os vencimentos dêsse cargo, con as alterações, proventos e vantagens portinon tadoria.
 
@@ -1547,9 +1547,9 @@ V - aplicação indevida de dinheiros públicos;
 
 VI - ausência ao serviço, sem causa justificável, por mais de sessenta (60) dias, interpoladamente, durante o ano.
 
-**§ 18** - Considerar-se-á abandono do cargo o não comparecimento do funcionário por mais de trinta (30) dias consecutivos, "ex-vi" do artigo 37.
+**§ 1º** - Considerar-se-á abandono do cargo o não comparecimento do funcionário por mais de trinta (30) dias consecutivos, "ex-vi" do artigo 37.
 
-**§ 20** - A pena de demissão por ineficiência ou falta de aptidão para o serviço só será aplicada quando verificada a impossibilidade de readaptação.
+**§ 2º** - A pena de demissão por ineficiência ou falta de aptidão para o serviço só será aplicada quando verificada a impossibilidade de readaptação.
 
 Art. 24c. - Será aplicada a pena de demissão, a ben do serviço publico, ao funcionário que:
 
@@ -1617,11 +1617,11 @@ b) à cassação de aposentadoria ou disponibilidade.
 
 Art. 248: - Cabe, dentro das respectivas competências, aos Secretários de Estado, ordenar a prisão administrativa de tôdo ou qualquer responsável pelos dinheiros e valores pertencentes à Fa zenda Estadual ou que se acharem sob a guarda desta, nos casos d e alcance, remissão ou omissão em efetuar as entradas nos devidos pra ZOS •
 
-**§ 18** - A autoridade que ordenar a prisão comunicara o fato imediatamente à autoridade Judiciária competente, para os devi dos efeitos.
+**§ 1º** - A autoridade que ordenar a prisão comunicara o fato imediatamente à autoridade Judiciária competente, para os devi dos efeitos.
 
-**§ 28** - Os Secretários de Estado providenciarão no sen tido de ser iniciado com urgência e imediatamente concluido o pro - cesso da tomada de contas.
+**§ 2º** - Os Secretários de Estado providenciarão no sen tido de ser iniciado com urgência e imediatamente concluido o pro - cesso da tomada de contas.
 
-**§ 30** - A prisão administrativa não poderá exceder a no venta (90) dias.
+**§ 3º** - A prisão administrativa não poderá exceder a no venta (90) dias.
 
 #### CAPÍTULO VII Da suspensão preventiva
 
@@ -1643,17 +1643,17 @@ II - à diferença de vencimento ou remuneração e à contagem do tempo de serv
 
 **Art. 251.** - A autoridade que tiver ciência de irregularidade de serviço público é obrigada a promover-lhe a apuração imedia ta em processo administrativo, assegurando-se ao acusado ampla defê - sa •
 
-**§ 10** - O processo precederá à aplicação das penas de sus pensão por mais de trinta (30) dias, destituição de função, demissão e cassação de aposentadoria e disponibilidade.
+**§ 1º** - O processo precederá à aplicação das penas de sus pensão por mais de trinta (30) dias, destituição de função, demissão e cassação de aposentadoria e disponibilidade.
 
-**§ 28** - É facultado ao indiciado o direito de acompanhar o inquérito em tôdas as suas fases, podendo reinquirir as testemunhas arroladas pela Comissão.
+**§ 2º** - É facultado ao indiciado o direito de acompanhar o inquérito em tôdas as suas fases, podendo reinquirir as testemunhas arroladas pela Comissão.
 
 **Art. 252.** - São competente para determinar a instaura ção do processo administrativo: os Secretários de Estado, os diretores e os chefes de repartições ou serviços.
 
 Art. 253: - Promoverá o processo uma comissão de - signada pela autoridade que o houver determinado e composta de três funcionários ou extranumerários, não podendo a escolha recair e m servidores que sejam parentes até o tercelro gráu do indiciado o u seu inimigo.
 
-**§ 10** - Ao designar a comissão, a autoridade indicará dentre seus membros o respectivo presidente.
+**§ 1º** - Ao designar a comissão, a autoridade indicará dentre seus membros o respectivo presidente.
 
-**§ 20** - O presidente da comissão designará o funcionário ou extranumerário que devera servir de secretario.
+**§ 2º** - O presidente da comissão designará o funcionário ou extranumerário que devera servir de secretario.
 
 **Art. 254.** - A comissão, sempre que necessário, dedica rá tôdo o tempo aos trabalhos do inquérito, ficando seus membros, em tais casos, dispensados do serviço na repartição durante o curso das diligências e elaboração do relatório.
 
@@ -1663,39 +1663,39 @@ Art. 256: - A comissão procederá a tôdas as d1l1gên - cias convenientes, rec
 
 Art. 25? - Ultimada a instrução, citar-se-á o indi - clado para, no prazo de dez (10) dias, apresentar defêsa, sendo-lhe facultada vista do processo na Repartição, podendo juntar documen - tos, requerer exames periciais e arrolar testemunhas.
 
-**§ 18** - As provas requeridas pelo indiciado serão realizadas no prazo de cinco (5) dias, findo o qual se lhe concedera no va vista do inquérito, por igual prazo, para alegações finais. Aos peritos é facultado o prazo de três (3) dias, se solicitado, para a presentação de laudo.
+**§ 1º** - As provas requeridas pelo indiciado serão realizadas no prazo de cinco (5) dias, findo o qual se lhe concedera no va vista do inquérito, por igual prazo, para alegações finais. Aos peritos é facultado o prazo de três (3) dias, se solicitado, para a presentação de laudo.
 
 - 67-
 
-**§ 20** - Havendo dois ou mais indiciados o prazo para a presentação de defêsa será de vinte (20) dias.
+**§ 2º** - Havendo dois ou mais indiciados o prazo para a presentação de defêsa será de vinte (20) dias.
 
-**§ 38** - Achando-se o indiciado em lugar incerto, será citado por edital, com o prazo de quinze (15) dias.
+**§ 3º** - Achando-se o indiciado em lugar incerto, será citado por edital, com o prazo de quinze (15) dias.
 
-**§ 48** - O prazo de defêsa poderá ser prorrogado pelo dó bro, para as diligências reputadas imprescindíveis.
+**§ 4º** - O prazo de defêsa poderá ser prorrogado pelo dó bro, para as diligências reputadas imprescindíveis.
 
 **Art. 258.** - Será designado, "ex-officio", pelo pres1- dente da comissão, sempre que possível, funcionário da mesma classe e categoria para defender o indiciado revel.
 
 **Art. 259.** - Esgotado o prazo referido no artigo 251, a comissão apreciará a defêsa produzida, e, então, apresentará o seu relatório, dentro do prazo de dez dias.
 
-**§ 18** - Nêste relatório, a comissão apreciara, em relação a cada indiciado, separadamente, as irregularidades de que fôram acusados, as provas colhidas no inquérito, as razões de defê sa, propondo, então, justificadamente, a absolvição ou a punição , e indicando, nêste caso, a pena que couber.
+**§ 1º** - Nêste relatório, a comissão apreciara, em relação a cada indiciado, separadamente, as irregularidades de que fôram acusados, as provas colhidas no inquérito, as razões de defê sa, propondo, então, justificadamente, a absolvição ou a punição , e indicando, nêste caso, a pena que couber.
 
-**§ 20** - Devera, também, a comissão, em seu relatório, sugerir quaisquer outras providências que lhe pareçam de interesse do serviço público.
+**§ 2º** - Devera, também, a comissão, em seu relatório, sugerir quaisquer outras providências que lhe pareçam de interesse do serviço público.
 
 Art. 26c. - Apresentado o relatório, a conissão fica rá à disposição da autoridade que houver mandado instaurar o inqué rito, para a prestação de qualquer esclarecimento julgado necessário, dissolvendo-se dez (10) dias após a data em fôr proferido o julgamento.
 
 **Art. 261.** - Entregue o relatório da comissão, acompa nhado do processo, à autoridade que houver determinado a sua ins - tauração, essa autoridade deverá proferir o julgamento dentro do prazo improrrogável de vinte (20) dias, sob pena de responsabillag de •
 
-**§ 18** - Não decidido o processo no prazo deste artigo,
+**§ 1º** - Não decidido o processo no prazo deste artigo,
 
 - 68 - o indiciado reassumira, automaticamente, o exercício do cargo ou fun ção, aguardando aí o julgamento.
 
-**§ 28** - No caso de alcance ou malversação de dinheiros públicos, apurado em inquérito, o afastamento se prolongará até a de cisão final do processo administrativo.
+**§ 2º** - No caso de alcance ou malversação de dinheiros públicos, apurado em inquérito, o afastamento se prolongará até a de cisão final do processo administrativo.
 
 **Art. 262.** - Quando escaparem à sua alçada as penalidades e providências que lhe parecerem cabíveis, a autoridade que de - terminou a instauração do processo administrativo, propô-las-á, dentro do prazo marcado para julgamento, à autoridade competente.
 
-**§ 18** - Na hipótese dêste artigo, o prazo para julgamen to final, será de quinze (15) dias, improrrogável.
+**§ 1º** - Na hipótese dêste artigo, o prazo para julgamen to final, será de quinze (15) dias, improrrogável.
 
-**§ 28** - A autoridade julgadora promoverá, ainda, a expe dição dos atos decorrentes do julgamento e as providências necessá - rias a sua execução.
+**§ 2º** - A autoridade julgadora promoverá, ainda, a expe dição dos atos decorrentes do julgamento e as providências necessá - rias a sua execução.
 
 **Art. 263** - As decisões serão sempre publicadas no órgão oficial, dentro do prazo de oito (8) dias.
 
@@ -1747,9 +1747,9 @@ Art. 27!. - Na inicial o requerente pedirá dia e hora para inquirição das tes
 
 **Art. 276.** - Concluído o encargo da comissão, em prazo não excedente de sessenta (60) dias, sera o processo com o respectivo relatório, encaminhado ao Secretário que o julgará.
 
-**§ 18** - Caberá, entretanto, ao Chefe do Poder Executivo o Julgamento, quando do processo revisto houver resultado pena de de missao ou cassação de aposentadoria e disponibilidade.
+**§ 1º** - Caberá, entretanto, ao Chefe do Poder Executivo o Julgamento, quando do processo revisto houver resultado pena de de missao ou cassação de aposentadoria e disponibilidade.
 
-**§ 28** - O prazo para julgamento será de trinta (30)dias, podendo, antes, a autoridade determinar diligências, concluidas as quais se renovara o prazo.
+**§ 2º** - O prazo para julgamento será de trinta (30)dias, podendo, antes, a autoridade determinar diligências, concluidas as quais se renovara o prazo.
 
 **Art. 277.** - Julgada procedente a revisão, tornar-se-á sem efeito a penalidade imposta, restabelecendo-se todos os direi - tos por ela atingidos.
 
@@ -1817,11 +1817,11 @@ VI - os avós.
 
 **Art. 295.** - Nenhum imposto ou taxa gravará vencimento, remuneração ou gratificação do funcionário e o salário do extranume rário, bem como os atos ou títulos referentes è sua vida funcional.
 
-**§ 10** - Os proventos da disponibilidade e da aposentadoria não poderão, igualmente, sofrer qualquer desconto por cobrança de imposto ou taxa.
+**§ 1º** - Os proventos da disponibilidade e da aposentadoria não poderão, igualmente, sofrer qualquer desconto por cobrança de imposto ou taxa.
 
-**§ 28** - Não se inclui, para os efeitos déste artigo, o imposto de renda.
+**§ 2º** - Não se inclui, para os efeitos déste artigo, o imposto de renda.
 
-**§ 38** - A isençao não compreende os requerimentos ou recursos, nem as certidoes fornecidas para out ros fins
+**§ 3º** - A isençao não compreende os requerimentos ou recursos, nem as certidoes fornecidas para out ros fins
 
 **Art. 296** - Os funcionários públicos, no exercicio de suas atribuições, não estão sujeitos à ação penal por ofensa 1rroga- da em informações, pareceres ou quaisquer outros escritos de nature za administrativa, que, para ésse fim, são equiparados às alegações produzidas em juízo.
 
@@ -1853,9 +1853,9 @@ Art. 305X rIcam assogurados aos Coletores efetivos, fiscais de repda e agentes f
 
 **Art. 307** - As atuais funções dos extranumerários am parados pelo artigo 23 do Ato das Disposições Constitucionais Transitórias, passarão, como cargos, a integrar quadros especiais extin tos, suprimindo-se as funções correspondentes.
 
-**§ 18** - Para os fins dêste artigo, o Poder Executivo # presentará dentro de cento e vinte (120) dias a relação do pessoal amparado, respeitando a estrutura que anteriormente tinham nas séries funcionais, para respectiva aprovação por lei.
+**§ 1º** - Para os fins dêste artigo, o Poder Executivo # presentará dentro de cento e vinte (120) dias a relação do pessoal amparado, respeitando a estrutura que anteriormente tinham nas séries funcionais, para respectiva aprovação por lei.
 
-**§ 20** - Os demais extranumerarios serão mantidos na si tuação atual devendo, porém, o Executivo apresentar no prazo de de ze (12) mêses nova codificação, regulando as relações entre extranu merários e o Estado.
+**§ 2º** - Os demais extranumerarios serão mantidos na si tuação atual devendo, porém, o Executivo apresentar no prazo de de ze (12) mêses nova codificação, regulando as relações entre extranu merários e o Estado.
 
 **Art. 308** - O servidor que, ao ser promulgada a Constituição Federal, contava mais de cinco (5) anos de função pública, tera estabilidade no cargo que atualmente exerça, embora não sejado quadro dos funcionarios publicos.
 

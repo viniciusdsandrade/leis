@@ -35,7 +35,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 2º** O Programa de Aposentadoria Incentivada a que se refere esta Lei destina~se, exclusivamente. aos servidores efetivos integrantes do Quadro Permanente de Pessoal da Assembléia Legislativa do Estado da Paraíba e que já tenbam preenchidos os requisitos para aposentadoria integral - e não tenbam atingido a idade para aposentadoria compulsória - nos termos da Legislação em vigor.
 
-**§ 10** O prazo para adesão ao Programa será de 30 (trinta) dias, contados da publicação desta Lei. ~
+**§ 1º** O prazo para adesão ao Programa será de 30 (trinta) dias, contados da publicação desta Lei. ~
 
 **§ 2°** O pedido de Adesão ao Programa será feito em formulário,
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autcrizado a criar uma Escola Profissionalizante, a nivel de 20 Grau, para atendimento do grande número de candidatos a cursos de profissionalização carentes de oportunidades nessa area do ensino público.
 
-**Art. 29** - 0 estabelecimento autorizado no art. acima devera funcionar no Município de Bayeux. considerando-se ser o mesmo ponto e polo de referência entre as zonas norte e sul da Grande João Pessoa.
+**Art. 2º** - 0 estabelecimento autorizado no art. acima devera funcionar no Município de Bayeux. considerando-se ser o mesmo ponto e polo de referência entre as zonas norte e sul da Grande João Pessoa.
 
-**Art. 30** - Fica igualmente autorizado o Poder Exe - cutivo a firmar convênios, através da Secretaria da Educação e Cultu - ra, com orgãos federais, municipais ou entidades particulares para a breve agilização dos efeitos desta Lei, incluindo-se as Prefeituras in teressadas na iniciativa.
+**Art. 3º** - Fica igualmente autorizado o Poder Exe - cutivo a firmar convênios, através da Secretaria da Educação e Cultu - ra, com orgãos federais, municipais ou entidades particulares para a breve agilização dos efeitos desta Lei, incluindo-se as Prefeituras in teressadas na iniciativa.
 
 **Art. 49** - Fica o Poder Executivo com a incumbência do procedimento legal referente a abertura dos créditos necessarios ã execução desta Lei, revogando-se as disposições em contrário.
 

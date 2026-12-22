@@ -69,11 +69,11 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 39** - VETADO.
 
-**§ 19** - VETADO.
+**§ 1º** - VETADO.
 
-**§ 29** - VETADO.
+**§ 2º** - VETADO.
 
-**§ 39** - VETADO.
+**§ 3º** - VETADO.
 
 **Art. 49** - Incumbirá, ainda, à SETRAS a coordenação de todo o programa, dando-lhe denominação própria e baixando,após 60(sessenta) dias da publicação da presente lei, regulamento indispensável ao seu pleno funcionamento.
 
@@ -243,9 +243,9 @@ III - Classificação por Função, Programa, sub-programa, Projeto e Atividade;
 
 IV - Modalidade de Aplicação
 
-**§ 12** - A classificação a que se refere o inciso II, do "Caput" deste artigo, corresponde ao agrupamento de elementos de despesa.
+**§ 1º** - A classificação a que se refere o inciso II, do "Caput" deste artigo, corresponde ao agrupamento de elementos de despesa.
 
-**§ 29** - Os Projetos e Atividades descreverão objetiv e metas que caracterizem
+**§ 2º** - Os Projetos e Atividades descreverão objetiv e metas que caracterizem
 
 ~cl, l
 

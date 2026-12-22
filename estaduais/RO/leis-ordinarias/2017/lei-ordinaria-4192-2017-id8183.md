@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.192, de 29 de novembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 AutQr..:s.iq~~~~~~rV:-1!::1 D. O. nO oo«
 
 Assemb1eiaLegislativa do Estado de Rondônia
@@ -26,7 +28,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 10.** A utilização, por posto revendedor de combustível, de bomba de abastecimento adulterada ensejará, sem prejuízo das sanções previstas na legislação federal, a aplicação das seguintes penalidades administrativas:
+**Art. 1º.** A utilização, por posto revendedor de combustível, de bomba de abastecimento adulterada ensejará, sem prejuízo das sanções previstas na legislação federal, a aplicação das seguintes penalidades administrativas:
 
 I - multa no valor de R$ 15.000,00 (quinze mil reais) a R$ 50.00D,00 (cinquenta mil reais );
 
@@ -34,7 +36,7 @@ U - interdição do estabelecimento pelo período de 30 (trinta) dias; e
 
 Ill - cassação da eficácia da Inscrição Estadual de Rondônia e das licenças de fun- .. cionamento concedidas pelo Estado, em caso de reincidência. .
 
-**§ 10.** A multa prevista no inciso I será aplicada pelo órgão público fiscalizador competente, mediante procedimento administrativo, considerando a gravidade da infração, a capacidade econômica do infrator e a vantagem obtida, nos termos da Lei Federal n° 8.078 de 11 de setembro de 1990.
+**§ 1º.** A multa prevista no inciso I será aplicada pelo órgão público fiscalizador competente, mediante procedimento administrativo, considerando a gravidade da infração, a capacidade econômica do infrator e a vantagem obtida, nos termos da Lei Federal n° 8.078 de 11 de setembro de 1990.
 
 **§ 2°.** Para os efeitos desta Lei, considera-se bomba de abastecimento adulterada aquela que possuir qualquer mecanismo para fraudar a quantidade de combustível fornecida ao consumidor.
 

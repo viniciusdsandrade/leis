@@ -73,9 +73,9 @@ Do Órgão Incumbido da Fiscalização
 
 **Art. 8º** - Fica instituída, como órgão incumbido de fisca lizaçao, 1 (uma) Comissão Permanente, na Assembléia Legislativa, denomina da Comissão de Fiscalização e Controle.
 
-**§ 12** - Compete a. Mesa da Assembléia Legislativa fixar o número de integrantes da Comissão de Fiscalização e Controle, obedecendo na sua composição, o critério da proporcionalidade partidária.
+**§ 1º** - Compete a. Mesa da Assembléia Legislativa fixar o número de integrantes da Comissão de Fiscalização e Controle, obedecendo na sua composição, o critério da proporcionalidade partidária.
 
-**§ 22** - A indicação dos membros dessa Comissão obedecerá ãs normas regimentais que disciplinam a composição das Comissões Permanen tes da Assembléia Legislativa.
+**§ 2º** - A indicação dos membros dessa Comissão obedecerá ãs normas regimentais que disciplinam a composição das Comissões Permanen tes da Assembléia Legislativa.
 
 Das Atribuições do Órgão Fiscalização
 
@@ -89,13 +89,13 @@ III - requisitar documentos públicos necessários ã elucidação do fato, obje
 
 IV - providenciar a realização de perícia e diligên cias.
 
-**§ 12** - Somente o Presidente da Assembléia Legislativa p£ dera dirigir-se ao Governo do Estado para solicitar informações ou documen tos de interesse da Comissão de Fiscalização e Controle.
+**§ 1º** - Somente o Presidente da Assembléia Legislativa p£ dera dirigir-se ao Governo do Estado para solicitar informações ou documen tos de interesse da Comissão de Fiscalização e Controle.
 
-**§ 22** - Serão assinados prazos nao inferiores a 10 (dez) dias para cumprimento das convocações, da prestação de informações, requi siçao de documentos públicos e realização de diligências e perícias.
+**§ 2º** - Serão assinados prazos nao inferiores a 10 (dez) dias para cumprimento das convocações, da prestação de informações, requi siçao de documentos públicos e realização de diligências e perícias.
 
-**§ 32** - 0 descumprimento do disposto no parágrafo ante rior ensejará a apuração da responsabilidade do infrator, de acordo com a legislação processual pertinente.
+**§ 3º** - 0 descumprimento do disposto no parágrafo ante rior ensejará a apuração da responsabilidade do infrator, de acordo com a legislação processual pertinente.
 
-**§ 42** - Quanto se tratar de documentos de caráter sigil£ so, reservado ou confidencial, serão anunciados com estas classificações, as quais deverão ser rigorosamente observadas, sob pena de responsabilida de de quem os violar, apurada na forma da Lei.
+**§ 4º** - Quanto se tratar de documentos de caráter sigil£ so, reservado ou confidencial, serão anunciados com estas classificações, as quais deverão ser rigorosamente observadas, sob pena de responsabilida de de quem os violar, apurada na forma da Lei.
 
 **Art. 10** - Ao concluir a fiscalização, a Comissão de Fis\_ calizaçao e Controle fará relatório circunstanciado, com indicação, se for o caso, dos responsáveis e das providências cabíveis, devendo sobre o mesmo manifestar-se, por maioria de votos, o Plenário da Assembléia Legis lativa.
 

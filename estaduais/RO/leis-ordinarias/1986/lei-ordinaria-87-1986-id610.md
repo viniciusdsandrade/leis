@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 87, de 07 de janeiro de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N? 87 DE 07 DE JANEIRO DE 1986
 
 Disciplina a designação de Comandante-Geral da Polícia Militar e dá outras providên cias .
@@ -23,9 +25,9 @@ saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei: f
 
 **Art. 19** - O Comandante-Geral da Pol\_í cia Militar de Rondônia serã designado dentre seus Oficiais, pelo Governador do Estado, observada a Legislação Federal pertinente.
 
-**§ 19** - 0 oficial nomeado Comandante-Ge 3^ <•> ral, comissionado ou não, terã precedência hierárquica sobre os \* i oficiais de igual posto da corporação.
+**§ 1º** - 0 oficial nomeado Comandante-Ge 3^ <•> ral, comissionado ou não, terã precedência hierárquica sobre os \* i oficiais de igual posto da corporação.
 
-**§ 29** - 0 Comandante-Geral não poderá exercer o cargo por tempo superior a 4 (quatro) anos.
+**§ 2º** - 0 Comandante-Geral não poderá exercer o cargo por tempo superior a 4 (quatro) anos.
 
 Art. 29-0 oficial que houver exerci do o cargo de Comandante-Geral em caráter efetivo, não poderá ocupá-lo novamente, a não ser após o interregno de 8 (oito) anos, so lhe sendo possível exercer, na Polícia Militar, a função de As sessor Especial do Comandante-Geral para assuntos que lhe forem determinados.
 

@@ -203,7 +203,7 @@ Art. 3l - O julgamento a que se refere o artigo anterior será feito mediante o 
 
 **§ 5°** - No prazo de cinco (5) dias, a contar da afixação da lista a que se refere o parágrafo anterior, podem os funcionários apresentar suas reclamações, ao chefe de serviço, sobre o julgamento de seu merecimento. Apreciadas tais réclamações, o chefe de serviço mantera, ou não, o julgamento anterior,
 
-**§ 68** - Até o dia 15 dos mêses de feverciro, junho e outu bro, os boletins deverão ser encaminhados, diretamente, ao DeS. Po
+**§ 6º** - Até o dia 15 dos mêses de feverciro, junho e outu bro, os boletins deverão ser encaminhados, diretamente, ao DeS. Po
 
 **Art. 32** - O julgamento das condições de merecimento dos funcionários afastados da repartição onde lotados competirá a autoridade a que estiverem imediatamente subordinados.
 

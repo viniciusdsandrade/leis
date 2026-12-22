@@ -25,15 +25,15 @@ A ASSEMBL~IA LEGISLATIVA DO ESTADO DE RONDONIA, resolve:
 
 **Art. 2º** - A Comissão terá um Presidente, um Vi ce-Presidente, ~m Relator Geral e seis Relatores Adjuntos.
 
-**§ 19** - Os integrantes da Comissão serão designa dos pelo Presidente da AssembJ,éia, ouvidas as lideranças dos Partidos Politicos nela representados.
+**§ 1º** - Os integrantes da Comissão serão designa dos pelo Presidente da AssembJ,éia, ouvidas as lideranças dos Partidos Politicos nela representados.
 
-**§ 29** - O Presidente da Comissão submeterá ao Fre sidente da Assembléia,para o competente destaque de recursos, o orçamento de gastos, e bem assim o número e a qualidade do pessoal que deverá nela servir.
+**§ 2º** - O Presidente da Comissão submeterá ao Fre sidente da Assembléia,para o competente destaque de recursos, o orçamento de gastos, e bem assim o número e a qualidade do pessoal que deverá nela servir.
 
 **Art. 3º** - Para atingir os seus objetivos, a Co missão elaborará a metodologia que entender mais conveniente e a executará, dentro do calendário máximo de doze (12) meses, a partir da instalação, prevendo atividades que alcancem todos os municipios do Estado.
 
-**§ 19** - A metodologia e o calendário serão publ~ cados no Diário da Assembl~ia.
+**§ 1º** - A metodologia e o calendário serão publ~ cados no Diário da Assembl~ia.
 
-**§ 29** - Os documentos parciais e final produzidos pela Comissão serão igualmente publicados no Diário da Assem bl~ia.
+**§ 2º** - Os documentos parciais e final produzidos pela Comissão serão igualmente publicados no Diário da Assem bl~ia.
 
 **Art. 4º** - O Presidente da Assembl~ia resolverá a~ questões imprevistas resultantes da execução desta Resolu çao.
 

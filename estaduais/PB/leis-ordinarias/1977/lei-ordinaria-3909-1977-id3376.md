@@ -25,9 +25,9 @@ Título GENERALIDADES
 
 **Art. 1º** - O presente Estatuto regula a situação, obri gações, deveres, direitos e prerrogativas dos policiais-militares do Estado da Paraíba.
 
-**Art. 29** - A Polícia Militar, subordinada, diretamente, ao Governador do Estado e, operacionalmente, ao Secretário da Seguran ça Pública, é uma instituição destinada à manutenção da ordem pública no Estado, senão considerada força auxiliar do Exército,
+**Art. 2º** - A Polícia Militar, subordinada, diretamente, ao Governador do Estado e, operacionalmente, ao Secretário da Seguran ça Pública, é uma instituição destinada à manutenção da ordem pública no Estado, senão considerada força auxiliar do Exército,
 
-**Art. 30** - Os integrantes da Polícia Militar da Parafba, em razão da destinação constitucional da corporação e, em decor - rência das Leis vigentes, constituem uma categoria especial de servidores públicos estaduais e são denominados policiais-militares. 5 10 - Os policiais-militares encontram-se em uma das seguintes situações:
+**Art. 3º** - Os integrantes da Polícia Militar da Parafba, em razão da destinação constitucional da corporação e, em decor - rência das Leis vigentes, constituem uma categoria especial de servidores públicos estaduais e são denominados policiais-militares. 5 10 - Os policiais-militares encontram-se em uma das seguintes situações:
 
 a) na ativa:
 
@@ -43,15 +43,15 @@ I - da reserva remunerada, quando pertencem a reser va da Corporação e percebe
 
 II - Reformados, quando, tendo passado por uma das situações anteriores, estão dispensados, definitivamente, da presta ção de serviço na ativa, mas continuam a perceber remuneração do Es tado. ( 20 - Os policiais-militares de carreira são os que, no desempenho voluntãrio e permanente do serviço policial-militar, têm estabilidade assegurada ou presumida.
 
-**Art. 49** - O serviço policial-militar consiste no e- ercício de atividades inerentes a Polícia Militar e compreende todos os encargos previstos na legislação específica e relacionados com a manutenção da orden pública do Istado.
+**Art. 4º** - O serviço policial-militar consiste no e- ercício de atividades inerentes a Polícia Militar e compreende todos os encargos previstos na legislação específica e relacionados com a manutenção da orden pública do Istado.
 
-**Art. 50** - A carreira policial-nilitar é caracteriza da por atividade continuada e inteiramente devotada as finalidades da Policia Militar, denominada atividade policial-militar:
+**Art. 5º** - A carreira policial-nilitar é caracteriza da por atividade continuada e inteiramente devotada as finalidades da Policia Militar, denominada atividade policial-militar:
 
 **§ 10** - A carreira policial-militar é privativa do pessoal da ativa. Inicia-se com o ingresso na Polícia Militar e obedece à sequência de graus hierárquicos. 6 29 - É orivativa de brasileiro nato, a carreira de oficial da Polícia Militar.
 
-**Art. 69** - Os policiais-militares da reserva remunerada poderão ser convocados para o serviço ativo, en caráter transi tório e mediante aceitação voluntaria, por ato do Governador do Estado, desde que haja conveniência para o serviço.
+**Art. 6º** - Os policiais-militares da reserva remunerada poderão ser convocados para o serviço ativo, en caráter transi tório e mediante aceitação voluntaria, por ato do Governador do Estado, desde que haja conveniência para o serviço.
 
-**Art. 70** - São equivalentes as expressões "na ativa", "em atividade" ou "em atividade policial-militar", conferidas aos policiais-militares no desemenho de cargo, comissão, encargo, incumbência ou missão, sorviço ou atividade policial-militar, nas organizações policiais-militares, bem como en outros órgãos da União, \*. Estado e Município, quando previsto em Lei ou requlamento.
+**Art. 7º** - São equivalentes as expressões "na ativa", "em atividade" ou "em atividade policial-militar", conferidas aos policiais-militares no desemenho de cargo, comissão, encargo, incumbência ou missão, sorviço ou atividade policial-militar, nas organizações policiais-militares, bem como en outros órgãos da União, \*. Estado e Município, quando previsto em Lei ou requlamento.
 
 **Art. 8°** - A condição jurídica dos policiais-milita res é definida pelos dispositivos constitucionais, por este Es tatuto e legislação específica.
 
@@ -69,9 +69,9 @@ Art. 9ª - 0 disposto neste Estatuto aplica-se, no que couber, aos policiais-mil
 
 **§ 1°** - A hierarquia policial-militar é a ordenação da autoridade em niveis diferentes, dentro da estrutura da Polícia Militar. A ordenação se faz por postos ou graduações: Dentro de um mesmo posto ou de uma mesma graduação se faz pela antiguidade ou na graduação. O respeito à hierarquia é consu no posto bstanciado no espírito de acatamento a sequência de autoridade.
 
-**§ 28** - Disciplina é a rigorosa observância e o aca tamento integral das Leis, regulamentos, normas e disposições que fundamentam o organismo policial-militar e coordenam seu funcionamento regular e harmônico, traduzindo-o pelo perfeito cumprimento do dever por parte de todos e cada um dos componentes desse orga - nismo.
+**§ 2º** - Disciplina é a rigorosa observância e o aca tamento integral das Leis, regulamentos, normas e disposições que fundamentam o organismo policial-militar e coordenam seu funcionamento regular e harmônico, traduzindo-o pelo perfeito cumprimento do dever por parte de todos e cada um dos componentes desse orga - nismo.
 
-**§ 39** - A disciplina e o respeito à hierarquia de vem ser mantidos em todas as circunstâncias da vida, entre policiais-militares da ativa, da reserva remunerada e reformados.
+**§ 3º** - A disciplina e o respeito à hierarquia de vem ser mantidos em todas as circunstâncias da vida, entre policiais-militares da ativa, da reserva remunerada e reformados.
 
 **Art. 13** - Círculos hierárquicos são âmbitos de con vivência entre os policiais-militares da mesma categoria e têm a finalidade de desenvolver o espírito de camaradagem em ambiente de estima e confiança, sem prejuízo do respeito mútuo.
 
@@ -93,7 +93,7 @@ Art. 9ª - 0 disposto neste Estatuto aplica-se, no que couber, aos policiais-mil
 
 **§ 1°** - A antiguidade em cada posto ou graduação é contada a partir da data da assinatura do ato da respectiva pro moção, nomeação, declaração ou inclusão, salvo quando estiver taxativamente fixada outra data.
 
-**§ 29** - No caso de ser igual a antiguidade referida no paragrafo anterior, a antiguidade e estabelecida:
+**§ 2º** - No caso de ser igual a antiguidade referida no paragrafo anterior, a antiguidade e estabelecida:
 
 a) entre policiais-militares do nesmo quadro pela posição nas respoctivas escalas numéricas ou re gistros de que trata o Art. 17;
 
@@ -235,7 +235,7 @@ SEÇÃO 1 DO COMPROMISSO POLICIAL-MILITAR Art, 31 - Todo cidadão, após ingress
 
 **§ 1°** - A violação dos preceitos da ética poli cial-militar e tão mais grave quanto mais elevado for o grau hierárquico de quem a cometer.
 
-**§ 29** \* No concurso de crime militar e de trans gressão disciplinar será aplicada somente a pena relativa ao crime.
+**§ 2º** \* No concurso de crime militar e de trans gressão disciplinar será aplicada somente a pena relativa ao crime.
 
 **Art. 41** - A inobservância dos deveres especificados nas leis e regulamentos ou a falta de exação no cumpri mento dos mesmos acarreta ao policial-militar responsabilidade funcional, pecuniária, disciplinar ou penal, consoante a legis lação específica. Parágrafo Unico - A apuração da responsabilidade funcional, pecuniaria, disciplinar ou penal poderá con cluir pela incompatibilidade do policial-militar com o cargo ou pela incapacidade para o exercício das funções policiais-mi
 
@@ -243,7 +243,7 @@ SEÇÃO 1 DO COMPROMISSO POLICIAL-MILITAR Art, 31 - Todo cidadão, após ingress
 
 **Art. 42** - O policial-militar que, por sua atua ção se tornar incompatível com o cargo ou demonstar incapacida de no exercício das funções policiais-militares a ele inerentes será afastado do cargo.
 
-**§ 19** - São competentes para determinar o ime - diato afastamento do cargo ou o impedimento do exercício da fun ção:
+**§ 1º** - São competentes para determinar o ime - diato afastamento do cargo ou o impedimento do exercício da fun ção:
 
 a) o Governador do Estado;
 
@@ -399,7 +399,7 @@ d) para tratamento de saúde própria.
 
 **Art. 65** - A licença especial é a autorização para afastamento total do serviço, relativa a cada decênio de tempo de efetivo serviço prestado, concedida ao policial-militar que a requerer, sem que implique em qualquer restrição para sua carreira.
 
-**§ 18** - A licença especial tem a duração de
+**§ 1º** - A licença especial tem a duração de
 
 (seis) meses, podendo ser parcelada em 02 (dois) cu (três) meses por ano civil, quando solicitada pelo interessado e julgado con- M. Veniente pelo Comandante-Geral da Corporação.
 
@@ -437,7 +437,7 @@ d) para cumprimento de punição disciplinar, con forme regulado pelo Comandante
 
 e) em caso de pronúncia em processo criminal ou indiciação em inquérito policial militar, a juízo da autoridade que efetivar a pronúncia ou a indiciação.
 
-**§ 28** - A interrupção da licença para tratamento de pessoa da família, para cumprimento de pena disciplinar que importe em restrição da liberdade individual, sera regulada na legislação da Polícia Militar.
+**§ 2º** - A interrupção da licença para tratamento de pessoa da família, para cumprimento de pena disciplinar que importe em restrição da liberdade individual, sera regulada na legislação da Polícia Militar.
 
 CAPÍTULO 11 DAS PRERROGATIVAS
 
@@ -899,7 +899,7 @@ SEÇÃO VI DA DESERÇÃO Art, 115 - A deserção do policial-militar acarre ta u
 
 **§ 1°** - O desligamento do serviço ativo será feito 06 (seis) meses apôs a agregação por motivo de extravio.
 
-**§ 29** - Em caso de naufrágio, sinistro aéreo, catãs trofe, calamidade publica ou outros acidentes oficialmente reconne- cidos, o extravio ou o desaparecimento do policial-militar da ativa será considerado como falecimento, para fins deste Estatuto, tão lo go sejam esgotados os prazos máximos de possivel sobrevivência ou quando se dêem por encerradas as providências de salvamento,
+**§ 2º** - Em caso de naufrágio, sinistro aéreo, catãs trofe, calamidade publica ou outros acidentes oficialmente reconne- cidos, o extravio ou o desaparecimento do policial-militar da ativa será considerado como falecimento, para fins deste Estatuto, tão lo go sejam esgotados os prazos máximos de possivel sobrevivência ou quando se dêem por encerradas as providências de salvamento,
 
 **Art. 118** - O reaparecimento do policial-militar ex traviado ou desaparecido, ja desligado do serviço ativo, resulta em sua reinclusão e nova agregação, enquanto se apurarem as causas que deram origem a seu afastamento. Parágrafo Unico - O policial-militar reaparecido será submetido a Conselho de Justificação ou a Conselho de Discipli assim na, por decisão do Comandante Geral da Polícia Militar, se for julgado necessário.
 
@@ -981,7 +981,7 @@ e) decorrido em cumprimento de pena restritiva da liberdade, por sentença passa
 
 **§ 1º** - É vedado o casanento ao Aluno-Oficial PM e demais Praças enquanto estiverem sujcitos aos regulauentos dos órgãos de formação de oficiais, de graduados ou de praças, cujos requisitos para admissão, cxijan a condição de solteiro, salvo em ca sos excepcionais, a critério do Comandante Ceral da Corporação.
 
-**§ 28** - 0 casamento com hulher estrangeira somente poderá ser realizado após a autorização do Comandante Geral da Polícia Militar.
+**§ 2º** - 0 casamento com hulher estrangeira somente poderá ser realizado após a autorização do Comandante Geral da Polícia Militar.
 
 **Art. 129** - O Aluno-Oficial PM e demais praças que contrairem matrinônio em desacordo com o § 1º do artigo anterior serão excluídos sem dircito a qualquer remuneração ou indenização. CAPITULO V DAS RECOMPENSAS E DAS DISPENSAS DO SERVIÇO
 

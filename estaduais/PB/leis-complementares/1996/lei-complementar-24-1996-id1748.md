@@ -67,7 +67,7 @@ XI- Sistema de abastecimento d'água.
 
 § 3" - O requisito do inciso IV será fornecido pela Corregedoria Geral de Justiça.
 
-**§ 42** - Os requisitos dos incisos V, VII, IX e X, serão fornecidos pelas Secretarias de Estado da Segurança Pública e/ou Polícia Militar, da Saúde, das Finanças e da Educação.
+**§ 4º** - Os requisitos dos incisos V, VII, IX e X, serão fornecidos pelas Secretarias de Estado da Segurança Pública e/ou Polícia Militar, da Saúde, das Finanças e da Educação.
 
 § 5"- O requisito do inciso VI será fornecido pela Telecomunicações da Paraíba S/A - TELPA.
 

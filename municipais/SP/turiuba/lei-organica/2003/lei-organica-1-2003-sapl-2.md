@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.turiuba.sp.leg.br/norma/2"
 fonte_texto: "https://sapl.turiuba.sp.leg.br/media/sapl/public/normajuridica/2003/2/lei_organica_02_-_18-08-2003_28124530.pdf"
 sha256_fonte: "fd9dd86ca316cd273a4690a0444e386b36c95e264ccacdd837822863fd87a37f"
-sha256_texto: "f63535fa907cfada43fb5a4763ed175de53e5416cd3821d997dd979609cd53c4"
+sha256_texto: "04f41448b358b4f5257050488b81753c38ce261b06bca1d43d2d7016aaa785fc"
 baixado_em: "2026-10-15"
 ---
 
@@ -80,7 +80,7 @@ Art. 8°- E da competência comum da União, Estado e Município, o estabelecido
 
 Art. 10- O Poder Legislativo é exercido pela Camara Municipal, que se compõe de Vereadores eleitos nos termos da legislação vigente.
 
-**§19** - O número de Vereadores a Câmara Municipal será de 09 (nove) Vereadores.
+**§1º** - O número de Vereadores a Câmara Municipal será de 09 (nove) Vereadores.
 
 **§ 2°** - A Biblia Sagrada ficará exposta sobre a Mesa em todas as Sessões da Câmara Municipal. Sub-Seção I Cabe a Camara com Sanção do Prefeito
 
@@ -214,7 +214,7 @@ V - quando o decretar a Justiça Eleitoral, nos casos previstos na Constituiçã
 
 VI - que sofrer condenação criminal em sentença definitiva e irrecorrível.
 
-**§ 19** - E incompativel com o decoro parlamentar, além dos casos definidos no Regimento Interno, o abuso das prerrogativas asseguradas a membro da Câmara Municipal ou a percepção de vantagens indevidas.
+**§ 1º** - E incompativel com o decoro parlamentar, além dos casos definidos no Regimento Interno, o abuso das prerrogativas asseguradas a membro da Câmara Municipal ou a percepção de vantagens indevidas.
 
 **§ 2°** - O Vereador investido no cargo de Secretário Municipal ou Assessor equivalente não perderá o mandato, considerando-o automaticamente licenciado, podendo optar pela remuneração.
 
@@ -298,7 +298,7 @@ III - quando houver empate em qualquer votação no Plenário.
 
 IV- na apreciação de veto
 
-**§ 19** - Não poderá votar o Vereador que tiver interesse pessoal na deliberação, anulando-se a votação, se o seu voto for decisivo.
+**§ 1º** - Não poderá votar o Vereador que tiver interesse pessoal na deliberação, anulando-se a votação, se o seu voto for decisivo.
 
 **§ 2º** - O voto será sempre público nas deliberações da Câmara, exceto nos seguintes casos: 1 - no julgamento dos Vereadores, do Prefeito e do Vice-Prefeito;
 
@@ -310,13 +310,13 @@ IV - na votação de veto aposto pelo Prefeito. Sessão V Da Sessão Legislativa
 
 **Art. 29** - Independentemente de convocação, a sessão legislativa anual desenvolve-se de 1° de fevereiro a 30 de junho e de 1° de agosto a 15 de dezembro.
 
-**§ 19** - As reuniões marcadas para essas datas serão transferidas para o primeiro dias útil subsequente, quando recairem em sabados, domingos e feriados.
+**§ 1º** - As reuniões marcadas para essas datas serão transferidas para o primeiro dias útil subsequente, quando recairem em sabados, domingos e feriados.
 
 § 2ª - A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentarias.
 
 **§ 3°** - A Câmara se reunirá em Sessões ordinárias, extraordinárias ou solenes, conforme dispuser o seu regimento interno, e as remunerará de acordo com o estabelecido na legislação específica.
 
-**§ 49** - As Sessões extraordinárias serão convocadas pelo Presidente da Câmara em sessão ou fora dela, na forma regimental.
+**§ 4º** - As Sessões extraordinárias serão convocadas pelo Presidente da Câmara em sessão ou fora dela, na forma regimental.
 
 **Art. 30** - As Sessões da Câmara serão públicas, salvo deliberação em contrário tomada pela maioria de dois terços de seus membros, quando ocorrer motivo relevante de preservação do decoro parlamentar.
 
@@ -460,13 +460,13 @@ Câmara Municipal.
 
 **Art. 44** - A iniciativa popular poderá ser exercida pela apresentação a Câmara Municipal de projeto de lei subscrito por, no minimo, 5% (cinco por cento) do eleitorado municipal.
 
-**§ 19** - A proposta popular deverá ser articulada, exigindo-se, para seu recebimento, a identificação dos assinantes, mediante indicação do numero do respectivo titulo eleitoral.
+**§ 1º** - A proposta popular deverá ser articulada, exigindo-se, para seu recebimento, a identificação dos assinantes, mediante indicação do numero do respectivo titulo eleitoral.
 
-**§ 29** - A tramitação dos projetos de lei de iniciativa popular obedecera às normas relativas ao processo legislativo estabelecidas nesta lei.
+**§ 2º** - A tramitação dos projetos de lei de iniciativa popular obedecera às normas relativas ao processo legislativo estabelecidas nesta lei.
 
 **Art. 45** - O Prefeito poderá solicitar urgência para apreciação de Projetos de sua iniciativa considerados relevantes, os quais deverão ser apreciados no prazo de 45 (quarenta e cinco) cias.
 
-**§ 19** - Decorrido sem deliberação o prazo fixado no caput deste artigo, o projeto será obrigatoriamente incluido na ordem do dia para que se ultima sua votação, sobrestando-se a deliberação quanto aos demais assuntos.
+**§ 1º** - Decorrido sem deliberação o prazo fixado no caput deste artigo, o projeto será obrigatoriamente incluido na ordem do dia para que se ultima sua votação, sobrestando-se a deliberação quanto aos demais assuntos.
 
 **§ 2º** - O prazo referido neste artigo não corre nos periodos de recesso da Camara e não se aplica aos projetos de codificação.
 
@@ -476,19 +476,19 @@ Câmara Municipal.
 
 **Art. 47** - Se o Prefeito julgar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, veta-lo-a total ou parcialmente, no prazo de 15 (quinze) dias úteis contados da data do recebimento e comunicara, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara os motivos do veto.
 
-**§ 19** - O veto deverá ser sempre justificado e, quando parcial, abrangerá o texto integral de artigo, de parágrafo, de inciso ou de alinea.
+**§ 1º** - O veto deverá ser sempre justificado e, quando parcial, abrangerá o texto integral de artigo, de parágrafo, de inciso ou de alinea.
 
 § 2ª - As razões aduzidas no veto serão apreciadas no prazo de 30 (trinta) dias contados no seu recebimento, em uma única discussão).
 
-**§ 39** - O veto somente poderá ser rejeitado pela maioria absoluta dos Vereadores, realizada a votação em escrutinio secreto.
+**§ 3º** - O veto somente poderá ser rejeitado pela maioria absoluta dos Vereadores, realizada a votação em escrutinio secreto.
 
-**§ 49** - Esgotado sem deliberação o prazo previsto no paragrato 2° deste artigo, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.
+**§ 4º** - Esgotado sem deliberação o prazo previsto no paragrato 2° deste artigo, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.
 
-**§ 59** • Se o veto for rejeitado, o projeto será enviado ao Prefeito em 48 (quanta e oito) horas, para a promulgação.
+**§ 5º** • Se o veto for rejeitado, o projeto será enviado ao Prefeito em 48 (quanta e oito) horas, para a promulgação.
 
-**§ 69** - Se o Prefeito não promulgar a lei em 48 (quarenta e oito) horas, nos casos de sanção tácita ou rejeição de veto, o Presidente da Câmara a promulgará e, se este não o fizer, caberá ao Vice-Presidente, em igual prazo, fazê-lo.
+**§ 6º** - Se o Prefeito não promulgar a lei em 48 (quarenta e oito) horas, nos casos de sanção tácita ou rejeição de veto, o Presidente da Câmara a promulgará e, se este não o fizer, caberá ao Vice-Presidente, em igual prazo, fazê-lo.
 
-**§ 79** - A lei promulga nos termos do parágrafo anterior produzirá efeitos a partir de sua publicação. « 14 >
+**§ 7º** - A lei promulga nos termos do parágrafo anterior produzirá efeitos a partir de sua publicação. « 14 >
 
 **§ 8°** - Nos casos de veto parcial, as disposições aprovadas pela Câmara serão promulgadas pelo seu Presidente, com o mesmo número da
 
@@ -528,11 +528,11 @@ III - as contas do Municipio ficarão, durante 60 (sessenta dias), anualmente, �
 
 **Art. 53** - O Prefeito e o Vice-Prefeito prestarão compromisso, tomarão posse e assumirão o exercicio na sessão solene de instalação da Camara Municipal, no dia 1º de janeiro do ano subsequente à eleição.
 
-**§ 19** - Se, decorridos 10 (dez) dias da data fixada para a posse, o Prefeito ou Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
+**§ 1º** - Se, decorridos 10 (dez) dias da data fixada para a posse, o Prefeito ou Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
 
-**§ 29** - Enquanto não ocorrer a posse do Prefeito, assumirá o Vice- Prefeito e, na falta ou impedimento deste, o Presidente da Câmara.
+**§ 2º** - Enquanto não ocorrer a posse do Prefeito, assumirá o Vice- Prefeito e, na falta ou impedimento deste, o Presidente da Câmara.
 
-**§ 39** - No ato de posse e ao término do mandato, o Prefeito e o Vice- Prefeito farão declaração pública de seus bens, que será transcrita em livro próprio 5 49 - O Prefelto e o Vice-Prefeito, este quando remunerado, deverão desincompatibilizar-se, no ato da posse; quando não remunerado, o Vice- Prefeito cumprirá essa exigência ao assumir o exercicio.
+**§ 3º** - No ato de posse e ao término do mandato, o Prefeito e o Vice- Prefeito farão declaração pública de seus bens, que será transcrita em livro próprio 5 49 - O Prefelto e o Vice-Prefeito, este quando remunerado, deverão desincompatibilizar-se, no ato da posse; quando não remunerado, o Vice- Prefeito cumprirá essa exigência ao assumir o exercicio.
 
 **Art. 54** - O Prefeito não poderá, desde a posse sob pena de perda de cargo: 1 - firmar ou manter contrato com pessoa juridica de direito público municipal, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço publico, salvo quando o contrato obedecer a cláusulas uniformes;
 
@@ -658,7 +658,7 @@ Titulo III Da Organização do Governo Municipal Capitulo I Do Planejamento Muni
 
 **Art. 67** - O Municipio devera organizar a sua administração, exercer suas atividades e promover sua politica de desenvolvimento urbano dentro de um processo de planejamento permanente, atendendo aos objetivos e diretrizes estabelecidas no Plano Diretor e mediante adequado Sistema de Planejamento.
 
-**§ 19** - O Plano diretor é o instrumento orientador e básico dos processos de transformação do espaço urbano e de sua estrutura territorial, servindo de referência para todos os agentes públicos e privados que atuam na cidade.
+**§ 1º** - O Plano diretor é o instrumento orientador e básico dos processos de transformação do espaço urbano e de sua estrutura territorial, servindo de referência para todos os agentes públicos e privados que atuam na cidade.
 
 **§ 2º** - Sistema de Planejamento é o conjunto de órgãos, normas. recursos humanos e técnicos voltados à coordenação da ação planejada da administração municipal.
 
@@ -800,7 +800,7 @@ VI - contribuição de melhoria, decorrente de obra pública;
 
 VII - contribuição para o custeio de sistemas de previdência e assistência social.
 
-**§ 19** - O imposto previsto no inciso | será progressivo, na forma a ser estabelecida em lei, de modo a assegurar o cumprimento da função social da propriedade.
+**§ 1º** - O imposto previsto no inciso | será progressivo, na forma a ser estabelecida em lei, de modo a assegurar o cumprimento da função social da propriedade.
 
 **§ 2°** - O imposto previsto no inciso |:
 
@@ -808,7 +808,7 @@ a) não incide sobre a transmissão de bens ou direitos incorporados ao patrimô
 
 b) incide sobre imóveis situados na zona territorial do Município.
 
-**§ 39** - As taxas não poderão ter base de cálculo própria de impostos.
+**§ 3º** - As taxas não poderão ter base de cálculo própria de impostos.
 
 **§ 4°** - A contribuição prevista no inciso VIl será cobrada dos servidores municipais e em benefício destes. \* 25 >
 
@@ -860,13 +860,13 @@ II - as diretrizes orçamentárias:
 
 III - os orçamentos anuais.
 
-**§ 19** - A lei que instituir o plano plurianual estabelecerá, de forma setorizada, as diretrizes, objetivos e metas da Administração para as despesas de capital e outras delas, decorrentes, bem como as relativas aos programas de duração continuada.
+**§ 1º** - A lei que instituir o plano plurianual estabelecerá, de forma setorizada, as diretrizes, objetivos e metas da Administração para as despesas de capital e outras delas, decorrentes, bem como as relativas aos programas de duração continuada.
 
-**§ 29** - A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração, incluindo as despesas de capital para o exercício financeiro subseqüente, orientará a elaboração da lei orçamentária anual e dispora sobre as alterações na legislação tributária.
+**§ 2º** - A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração, incluindo as despesas de capital para o exercício financeiro subseqüente, orientará a elaboração da lei orçamentária anual e dispora sobre as alterações na legislação tributária.
 
-**§ 39** - O Poder Executivo publicará, até 30 (trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
+**§ 3º** - O Poder Executivo publicará, até 30 (trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
 
-**§ 49** - Os planos e programas setoriais serão elaborados em consonância com o plano plurianual.
+**§ 4º** - Os planos e programas setoriais serão elaborados em consonância com o plano plurianual.
 
 **Art. 101** - A lei orçamentária anual compreenderá: 1 - o orçamento fiscal referente aos Poderes Municipais, fundos, órgãos e entidades da administração direta e indireta inclusive fundações instituídas e mantidas pelo Poder Público:
 

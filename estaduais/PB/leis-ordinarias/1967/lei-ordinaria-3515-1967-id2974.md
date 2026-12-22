@@ -37,9 +37,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em311 12 → 1064ęŚ Rf. 100 / 0-1=12
 
 - 2 - que prestar o serviço, realizar a atividade ou formalizar o ato tributávol, sem o pagamento da taxa devida, rosponderá solidariamente com o sujeito passivo da obri gação tributária, inclusive pola multa cabível.
 
-**§ 28** - Quando, na conformidade das Tabelas desta lei, o pagamento da taxa dova ser dotuado monsalmento, o contribuinte poderá optar pelo regi me de recolhimento anual, com redução de 20% do montante devido, desde que faça o pagamento de una só vez até o último dia útil do mês anterior ao que se rofira o tributo.
+**§ 2º** - Quando, na conformidade das Tabelas desta lei, o pagamento da taxa dova ser dotuado monsalmento, o contribuinte poderá optar pelo regi me de recolhimento anual, com redução de 20% do montante devido, desde que faça o pagamento de una só vez até o último dia útil do mês anterior ao que se rofira o tributo.
 
-**§ 38** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 10% e 25%, rospectivamente, se optar polo rogimo de rocolhimento mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do més anterior ao que se roferir o tributo.
+**§ 3º** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 10% e 25%, rospectivamente, se optar polo rogimo de rocolhimento mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do més anterior ao que se roferir o tributo.
 
 **Art. 4°** - São isentos dos Taxas de Fiscalização e de utilização de Serviços Públicos:
 
@@ -101,7 +101,7 @@ IV - os que foron parte no ato sujeito à tributação, inclusivo en razão de c
 
 II - na decisão, administrativa ou judidal, para paganento da dívida.
 
-**§ 28** - A correção monetária será apurada:
+**§ 2º** - A correção monetária será apurada:
 
 I - pela repartição arrecadadora, no ato do rocolhimento do débito;
 
@@ -111,9 +111,9 @@ III - pola repartição competonto, quando da inscrição da dívi - das
 
 IV - polo contador do Juízo, quando da contagem dos autos.
 
-**§ 38** - is multas serão aplicadas sobre as importâncias corrigidas.
+**§ 3º** - is multas serão aplicadas sobre as importâncias corrigidas.
 
-**§ 48** - No resultado do cálculo da correção monetária, serão despresadas as frações inferioros a dez centavos.
+**§ 4º** - No resultado do cálculo da correção monetária, serão despresadas as frações inferioros a dez centavos.
 
 **Art. 11** - É o Poder Exccutivo autorizado a alterar a forma de pagamento das taxas e disciplinar os processos de arrecadação o fiscalização.
 

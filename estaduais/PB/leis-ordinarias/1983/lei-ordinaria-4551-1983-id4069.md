@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O Fundo é destinado a prover recursos para o atendimento de despesas eventuais e aparelhamento do Poder Judiciário, como reforço das respectivas verbas.
 
-**Art. 39** - Constituem recursos para o Fundo:
+**Art. 3º** - Constituem recursos para o Fundo:
 
 a) Rendimentos da taxa judiciária instituída pelo De - creto nọ 268, de 18.03.32, modificado pela Lei no 169, de 08.10.37;
 
@@ -39,10 +39,10 @@ f1.2. ESTADO DA PARAÍBA
 
 c) Outros recursos que lhe forem destinados.
 
-**Art. 40** - Os recursos do Fundo serão reco- Thidos em conta especial nas agencias do BANCO DO ESTADO DA PA Banco RAIBA S/A - PARAIBAN, e, na falta destas, em qualquer existente na comarca em que deva ocorrer o recoThimento.
+**Art. 4º** - Os recursos do Fundo serão reco- Thidos em conta especial nas agencias do BANCO DO ESTADO DA PA Banco RAIBA S/A - PARAIBAN, e, na falta destas, em qualquer existente na comarca em que deva ocorrer o recoThimento.
 
-**Art. 59** - 0 Tribunal de Justiça do Estado baixara resolução dispondo sobre a forma de movimentação dos recursos do Fundo pelo Colegiado, e sua aplicação.
+**Art. 5º** - 0 Tribunal de Justiça do Estado baixara resolução dispondo sobre a forma de movimentação dos recursos do Fundo pelo Colegiado, e sua aplicação.
 
-**Art. 60** - Anualmente, até 31 de março, o Co legiado apresentara ao Tribunal de Contas do Estado a prestação de contas do exercicio findo, observadas as normas reguladoras da materia.
+**Art. 6º** - Anualmente, até 31 de março, o Co legiado apresentara ao Tribunal de Contas do Estado a prestação de contas do exercicio findo, observadas as normas reguladoras da materia.
 
-**Art. 70** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1983; 950 da Proclamação da João Pessoa, 05 de dezembro República. WISON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1983; 950 da Proclamação da João Pessoa, 05 de dezembro República. WISON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça

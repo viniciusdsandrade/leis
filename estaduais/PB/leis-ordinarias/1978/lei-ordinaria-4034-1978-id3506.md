@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A Empresa Estadual de Pesquisa Agropecuaria da Paraíba - EMEPA/PB, terá Sede e Foro na Capital do Estado, podendo manter unidades técnicas e administrativas em qualquer ponto do Território Estadual.
 
-**Art. 39** - A EMPRESA terá por finalidade básica a pes quisa técnico-científica, a formação e treinamento do pessoal especia lizado para o desenvolvimento do setor agropecuãrio, competindo-lhe especialmente:
+**Art. 3º** - A EMPRESA terá por finalidade básica a pes quisa técnico-científica, a formação e treinamento do pessoal especia lizado para o desenvolvimento do setor agropecuãrio, competindo-lhe especialmente:
 
 I - Promover, planejar, estimular, supervisionar, co ordenar e executar atividades de pesquisas e experimentação no Estado da Paraíba, com o objetivo de produzir conhecimentos capazes de viabi lizar a execução de planos de desenvolvimento agropecuário do Estado;
 
@@ -41,13 +41,13 @@ IV - Exercer a coordenação técnica dos programas projetos de pesquisa agropec
 
 V - Prestar serviços de sua especialidade a qualquer entidade pública ou privada, mediante prévio ajuste.
 
-**§ 19** - As pesquisas de que trata o inciso I deste ar tigo abrangem os conhecimentos das ciências agronômicas e veterinã- rias, assim como da sociologia e economia rurais e da tecnologia de processamento de produtos agropecuários, podendo, ainda, em coopera - ção com as entidades próprias, estender-se a assuntos florestais, de pesca, de metereologia e outros compreendidos nas áreas de atuação da Secretaria de Agricultura e Abastecimento.
+**§ 1º** - As pesquisas de que trata o inciso I deste ar tigo abrangem os conhecimentos das ciências agronômicas e veterinã- rias, assim como da sociologia e economia rurais e da tecnologia de processamento de produtos agropecuários, podendo, ainda, em coopera - ção com as entidades próprias, estender-se a assuntos florestais, de pesca, de metereologia e outros compreendidos nas áreas de atuação da Secretaria de Agricultura e Abastecimento.
 
-**§ 29** - Visando à integração de esforços com a políti ca estabelecido para o setor pelo Governo Federal, a Empresa ajustará suas atividades aos objetivos, metas e planos desenvolvidos pela Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA, cumprindo-lhe, ainda, observar os principios estabelecidos no artigo 50 da Lei Federal nº 6.126, de 6 de novembro de 1974.
+**§ 2º** - Visando à integração de esforços com a políti ca estabelecido para o setor pelo Governo Federal, a Empresa ajustará suas atividades aos objetivos, metas e planos desenvolvidos pela Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA, cumprindo-lhe, ainda, observar os principios estabelecidos no artigo 50 da Lei Federal nº 6.126, de 6 de novembro de 1974.
 
-**Art. 40** - Para a consecução de suas finalidades, e facultado a Empresa desempenhar suas atividades mediante convênios ou contratos com entidades públicas ou privadas, nacionais, estrangeiras ou internacionais.
+**Art. 4º** - Para a consecução de suas finalidades, e facultado a Empresa desempenhar suas atividades mediante convênios ou contratos com entidades públicas ou privadas, nacionais, estrangeiras ou internacionais.
 
-**Art. 50** - As atividades técnicas a cargo da Empresa deverão ser substanciadas em Plano Estadual de Pesquisa Agropecuaria, capaz de favorecer a integração de suas iniciativas com:
+**Art. 5º** - As atividades técnicas a cargo da Empresa deverão ser substanciadas em Plano Estadual de Pesquisa Agropecuaria, capaz de favorecer a integração de suas iniciativas com:
 
 I - Os sistemas estaduais de planejamento, de produção e de abastecimento;
 
@@ -55,15 +55,15 @@ II - As facilidades existentes nos estabelecimentos de ensino superior correlato
 
 3 .
 
-**Art. 69** - Todas as atividades de pesquisa agropecua ria que o Estado executa serão transferidas à Empresa de Pesquisa A- gropecuária da Paraíba. Paragrafo Único - O Poder Executivo adotarã provi - dências para revisão de convênios firmados entre o Estado da Paraiba e outros órgãos e entidades, que tenham, também, como finalidade, a execução de pesquisas agropecuãrias, a fim de adapta-los aos objetivos desta Lei.
+**Art. 6º** - Todas as atividades de pesquisa agropecua ria que o Estado executa serão transferidas à Empresa de Pesquisa A- gropecuária da Paraíba. Paragrafo Único - O Poder Executivo adotarã provi - dências para revisão de convênios firmados entre o Estado da Paraiba e outros órgãos e entidades, que tenham, também, como finalidade, a execução de pesquisas agropecuãrias, a fim de adapta-los aos objetivos desta Lei.
 
-**Art. 79** - A elaboração e execução de projetos com - preendidos no ogjeto social da Empresa Paraibana de Pesquisa Agropecuária - EMEPA/PB, quando de iniciativa de órgãos e entidades da Administração Pública do Estado, Direta ou Indireta, só poderá ter curso após exame e aprovação por parte de Empresa, ficando condicionada a tal aprovação a alocação de recursos, quer próprios, quer externos, destinados ao aludido fim.
+**Art. 7º** - A elaboração e execução de projetos com - preendidos no ogjeto social da Empresa Paraibana de Pesquisa Agropecuária - EMEPA/PB, quando de iniciativa de órgãos e entidades da Administração Pública do Estado, Direta ou Indireta, só poderá ter curso após exame e aprovação por parte de Empresa, ficando condicionada a tal aprovação a alocação de recursos, quer próprios, quer externos, destinados ao aludido fim.
 
-**Art. 89** - Dos Estatutos da Empresa constarão, além das finalidades, o valor do capital inicial e a origem dos recursos destinados ao respectivo custeio, a composição da administração e do órgão de fiscalização, as competências de seus dirigentes e, se for o caso, o tipo de sociedade escolhida.
+**Art. 8º** - Dos Estatutos da Empresa constarão, além das finalidades, o valor do capital inicial e a origem dos recursos destinados ao respectivo custeio, a composição da administração e do órgão de fiscalização, as competências de seus dirigentes e, se for o caso, o tipo de sociedade escolhida.
 
 Parágrafo Único - A estrutura basica da Emrpesa sera definida em regimentos, a serem aprovados por sua administração.
 
-**Art. 99** - O capital inicial da Empresa, pertencente parcialmente ao Estado, será representado pelo valor de incorporação de bens móveis e imóveis de domínio do Estado da Paraíba, especial - mente os representados pelas fazendas experimentais e de produção, de Veludo, em Itaporanga; de Riacho dos Cavalos, em Riacho dos Cavalos; de Pendência, em Soledade; de Mangabeira, em João Pessoa; e de Puxi- nanã, no município de Puxinanã. PARÁGRAFO 19 - O Governador do Estado designará comissão para proceder ao inventário e avaliação dos bens referidos neste artigo, para efeito de incorporação ao capital da Empresa; PARÁGRAFO 29 - A incorporação de que trata o parã - grafo anterior operar-se-á por Decreto do Poder Executivo, tão logo sejam concluídos o inventário e a avaliação, no mesmo referido.
+**Art. 9º** - O capital inicial da Empresa, pertencente parcialmente ao Estado, será representado pelo valor de incorporação de bens móveis e imóveis de domínio do Estado da Paraíba, especial - mente os representados pelas fazendas experimentais e de produção, de Veludo, em Itaporanga; de Riacho dos Cavalos, em Riacho dos Cavalos; de Pendência, em Soledade; de Mangabeira, em João Pessoa; e de Puxi- nanã, no município de Puxinanã. PARÁGRAFO 19 - O Governador do Estado designará comissão para proceder ao inventário e avaliação dos bens referidos neste artigo, para efeito de incorporação ao capital da Empresa; PARÁGRAFO 29 - A incorporação de que trata o parã - grafo anterior operar-se-á por Decreto do Poder Executivo, tão logo sejam concluídos o inventário e a avaliação, no mesmo referido.
 
 4 . PARÁGRAFO 39 - Extinta a Empresa, seu patrimônio, re verterã ao Estado da Paraíba.
 

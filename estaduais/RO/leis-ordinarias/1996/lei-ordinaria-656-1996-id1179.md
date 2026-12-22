@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 656, de 22 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N2 656 DE 22 DE MAIO DE 1996.
@@ -31,13 +33,13 @@ f Porto Velho (3) Juizados Especiais cíveis e três (3) Juiza J..'- dos Especia
 
 \* .
 
-**§ 12** - o Juizado de Pequenas Causas de Porto Velho fica transformado em um dos Juizados Especiais Cíveis previstos no "caput" deste artigo.
+**§ 1º** - o Juizado de Pequenas Causas de Porto Velho fica transformado em um dos Juizados Especiais Cíveis previstos no "caput" deste artigo.
 
-**§ 22** - Respeitadas as titularidades em exercício, pelos juizados criados no "caput" deste artigo ou que vierem a ser instalados por transformação, nos termos do
+**§ 2º** - Respeitadas as titularidades em exercício, pelos juizados criados no "caput" deste artigo ou que vierem a ser instalados por transformação, nos termos do
 
 Art. 22, desta Lei, responderão juizes de terceira entrância, designados de forma cumulativa, ou, preferencialmente, juí i zes substitutos. -1
 
-**§ 32** - Ficam criados cinco (5) cargos de Juizes Substitutos na circunscrição da Capital.
+**§ 3º** - Ficam criados cinco (5) cargos de Juizes Substitutos na circunscrição da Capital.
 
 **Art. 32** - são extintos os Juizados de r b Pequenas Causas das Comarcas de Guajará-Mirim, Ariquemes, Ji- -Paraná, Caçoai e Vilhena, juntamente com os respectivos ca
 
@@ -53,9 +55,9 @@ gos de Diretor de Secretaria.
 
 **Art. 42** - a competência cível e crimi nal dos Juizados Especiais nas comarcas enumeradas no artigo anterior será exercida da seguinte forma:
 
-**§ 12** - A competência cível será exerci da pelo Juízo da Primeira Vara Cível de cada comarca mencio nada no "caput" do Art. 32, desta Lei.
+**§ 1º** - A competência cível será exerci da pelo Juízo da Primeira Vara Cível de cada comarca mencio nada no "caput" do Art. 32, desta Lei.
 
-**§ 22** - a competência criminal será exer cida pelo Juízo da Segunda Vara Criminal de cada comarca men cionada no "caput" do Art. 32, desta Lei, salvo a de Ji-Pa raná, cuja competência criminal será exercida pela Terceira Vara Criminal.
+**§ 2º** - a competência criminal será exer cida pelo Juízo da Segunda Vara Criminal de cada comarca men cionada no "caput" do Art. 32, desta Lei, salvo a de Ji-Pa raná, cuja competência criminal será exercida pela Terceira Vara Criminal.
 
 **Art. 52** - Nas comarcas de Rolim de Mou
 
@@ -65,15 +67,15 @@ ra, Ouro Preto do Oeste, Pimenta Bueno, Colorado do Oeste e Jaru, a competência
 
 **Art. 72** - Ficam criados Colégios Recur sais nas comarcas de Porto Velho e Ji-Paraná, que se regerão por regimento interno, com a competência prevista nos Arts. 41, § 12 e 82, da Lei Federal 9.099, de 26 de setembro de 1995.
 
-**§ 12** - o Colégio Recursal de Porto Ve lho tem competência territorial abrangendo as comarcas de Porto Velho, Ariquemes, Guajará-Mirim e Machadinho do Oeste.
+**§ 1º** - o Colégio Recursal de Porto Ve lho tem competência territorial abrangendo as comarcas de Porto Velho, Ariquemes, Guajará-Mirim e Machadinho do Oeste.
 
 •
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-**§ 22** - o Colégio Recursal de Ji-Paraná tem competência territorial abrangendo as comarcas de Jaru , Ouro Preto do Oeste, Presidente Mediei, Alvorada do Oeste, Rolim de Moura, Santa Luzia do Oeste, Costa Marques, Alta Floresta do Oeste, Caçoai, Vilhena, Pimenta Bueno, Espigão do Oeste, Colorado do Oeste e Cerejeiras.
+**§ 2º** - o Colégio Recursal de Ji-Paraná tem competência territorial abrangendo as comarcas de Jaru , Ouro Preto do Oeste, Presidente Mediei, Alvorada do Oeste, Rolim de Moura, Santa Luzia do Oeste, Costa Marques, Alta Floresta do Oeste, Caçoai, Vilhena, Pimenta Bueno, Espigão do Oeste, Colorado do Oeste e Cerejeiras.
 
-**§ 32** - Os Colégios Recursais utiliza rão a estrutura funcional e física da vara de seu componente mais antigo que se encarregará da distribuição dos recursos, elaboração de pauta e exercerá a presidência dos trabalhos.
+**§ 3º** - Os Colégios Recursais utiliza rão a estrutura funcional e física da vara de seu componente mais antigo que se encarregará da distribuição dos recursos, elaboração de pauta e exercerá a presidência dos trabalhos.
 
 Art. 82-0 Tribunal Pleno escolherá mediante proposta do Corregedor Geral da Justiça os Membros do Colégio Recursal.
 
@@ -87,11 +89,11 @@ Art. 82-0 Tribunal Pleno escolherá mediante proposta do Corregedor Geral da Jus
 
 **Art. 12** - Na comarca da Capital haverá no mínimo três (3) juizes .zes leigos e cinco (5) conciliadores que atenderão a todos os Juizados.
 
-**§ 12** - Para os juizados das comarcas de segunda entrância, haverá um (1) juiz leigo e dois (2) conciliadores.
+**§ 1º** - Para os juizados das comarcas de segunda entrância, haverá um (1) juiz leigo e dois (2) conciliadores.
 
 n
 
-**§ 22** - Para os juizados das comarcas de primeira entrância, haverá um conciliador.
+**§ 2º** - Para os juizados das comarcas de primeira entrância, haverá um conciliador.
 
 GOVERNO DO ESTADO DE RONDÔNIA 4
 

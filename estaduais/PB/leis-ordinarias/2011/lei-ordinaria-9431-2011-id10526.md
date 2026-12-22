@@ -103,7 +103,7 @@ Art 7° As dotações orçamentárias constantes nos orçamentos fiscal e da seg
 
 **Art. 8°** Na lei orçamentária, a discriminação da despesa, quanto à sua natureza, far -se-á por categoria econômica, esfera orçamentária, grupo de natureza de despesa, devendo esta ser detalhada, por modalidade de aplicação e fontes de recursos.
 
-**§ 10** A categoria econômica tem por finalidade identificar se a despesa é Corrente ou de Capital. As despesas correntes são as que não contribuem, diretamente, para a formação ou aquisição de um
+**§ 1º** A categoria econômica tem por finalidade identificar se a despesa é Corrente ou de Capital. As despesas correntes são as que não contribuem, diretamente, para a formação ou aquisição de um
 
 n bem de capital e as despesas de capital contribuem, diretamente, para a formação ou aquisição de um bem de capital~ ~
 
@@ -523,7 +523,7 @@ anexos, quando não seja possível a inserção no autógrafo elaborado pela Ass
 
 **Art. 68.** Se o Projeto de Lei Orçamentária Anual não for encaminhado para sanção até 31 de dezembro de 2011, a programação nele constante poderà ser executada até o limite mensal de um doze avos do total de cada dotação, na forma da proposta remetida ao Legislativo, até que seja sancionada e promulgada a respectiva Lei Orçamentària.
 
-**§ 10** Considerar-se-à antecipação de crédito à conta da Lei Orçamentária a utilização dos recursos autorizados neste artigo.
+**§ 1º** Considerar-se-à antecipação de crédito à conta da Lei Orçamentária a utilização dos recursos autorizados neste artigo.
 
 § 2" Não se incluem, no limite previsto no caput. as dotações para atendimento de despesas com:
 

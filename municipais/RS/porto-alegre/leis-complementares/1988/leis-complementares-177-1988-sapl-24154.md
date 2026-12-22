@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7301073010/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24154"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20177.pdf"
 sha256_fonte: "0aced265c43b367367792c050c03fa639d80ae380922efd82a74933f57ad788e"
-sha256_texto: "2da06a08ce516082ee3a97891b1685e538fe7c4cbf09d2574a236e5f74caa165"
+sha256_texto: "f1835c9d2293aa53afc527a181d37701c64830e03a91e04a96adfb5ef9caf9c7"
 baixado_em: "2026-12-07"
 ---
 
@@ -53,7 +53,7 @@ PREFEITURA MUNICIPAL DE PORTO ALEGRE ••..
 
 **§ 1º** - Para a aprovação do projeto arquitetônico e urbanístico deve-se assegurar acessos alternativos à área fora da Avenida Independência e Túnel e Elevada da Conceição.
 
-**§ 29** - Em caso de negativa da aprovação do Poder Executivo a projeto na Área Funcional citada, o mesmo será encami nhado à Câmara Municipal para decisão final.
+**§ 2º** - Em caso de negativa da aprovação do Poder Executivo a projeto na Área Funcional citada, o mesmo será encami nhado à Câmara Municipal para decisão final.
 
 **Art. 3º** - Fica o Executivo Municipal autorizado a receber, em doação, o prédio restaurado e o respectivo terreno do hospital da Sociedade Portuguesa de Beneficência, localizado naAv. Independência nº 270. =
 

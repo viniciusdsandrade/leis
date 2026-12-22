@@ -49,9 +49,9 @@ Art. 5º - V E T A D O .
 
 Art. 79-0 aluno matriculado sob regi\_ me de dependência, fica sujeito ao cumprimento dos conteúdos pro gramáticos, carga-horária e avaliações das resceptivas disciplinas, áreas de estudo ou atividades da série anterior, cumprindo-as em horário próprio, em turno diferente da série subseqüente a que es tá cursando.
 
-**§ 19** - a instituição do regime de ma trícula com dependência não implicará na elaboração de um novo ca lendário escolar.
+**§ 1º** - a instituição do regime de ma trícula com dependência não implicará na elaboração de um novo ca lendário escolar.
 
-**§29** - V E T A D O .
+**§2º** - V E T A D O .
 
 Art. 89-0 aluno beneficiado com o re
 

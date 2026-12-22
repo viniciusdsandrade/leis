@@ -97,9 +97,9 @@ In - no caso de ações não orçamentárias, incluir, excluir ou alterar açõe
 
 **Art. 12.** O Plano Plurianual e seus programas serão monitorados e anualmente avaliados.
 
-**§ 10** Para atender ao disposto neste artigo, o Poder Executivo instituirá Sistema de Monitoramento e Avaliação do Plano Plurianual 2008-2011, sob a coordenação do Órgão Central do Sistema Estadual de Planejamento, que deverá definir as diretrizes e orientações técnicas para sua operacionalização.
+**§ 1º** Para atender ao disposto neste artigo, o Poder Executivo instituirá Sistema de Monitoramento e Avaliação do Plano Plurianual 2008-2011, sob a coordenação do Órgão Central do Sistema Estadual de Planejamento, que deverá definir as diretrizes e orientações técnicas para sua operacionalização.
 
-**§ 20** O Poder Executivo enviará à Assembléia Legislativa, até o dia 30 de setembro de cada exercício, relatório de avaliação do Plano Plurianual.
+**§ 2º** O Poder Executivo enviará à Assembléia Legislativa, até o dia 30 de setembro de cada exercício, relatório de avaliação do Plano Plurianual.
 
 **Art. 13.** O Poder Executivo poderá firmar instrumentos de cooperação com Municípios, agrupados ou não por Regiões Geoadministrativas, definindo atribuições e responsabilidades das partes, com vistas à execução de programas e ações do Plano.
 

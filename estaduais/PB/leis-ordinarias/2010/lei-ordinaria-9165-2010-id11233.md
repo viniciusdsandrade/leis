@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATN A DO ESTADO DA PARAÍBA; Faço saber que o
 
 **Art. 1°** Fica criada, subordinada à Secretaria de Estado da Segurança e da Defesa Social, a Secretaria Executiva do Gabinete de Gestão integrada - GGL
 
-**§ 10** A Secretaria Executiva do Gabinete de Gestão Integrada - GGI funcionará no âmbito do Gábinete da Secretaria da Segurança e da Defesa Social e obedecerá aos objetivos estabelecidos no Plano Nacional de Segurança Pública.
+**§ 1º** A Secretaria Executiva do Gabinete de Gestão Integrada - GGI funcionará no âmbito do Gábinete da Secretaria da Segurança e da Defesa Social e obedecerá aos objetivos estabelecidos no Plano Nacional de Segurança Pública.
 
 **§2°** A Secretaria Executiva do Gabinete de Gestão Integrada - GGI integra a estrutura organizacional da Secretaria de Segurança e. da Defesa Social, sendo vinculada diretamente ao Secretário desta Pasta.
 

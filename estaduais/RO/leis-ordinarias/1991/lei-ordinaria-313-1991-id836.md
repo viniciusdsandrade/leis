@@ -33,7 +33,7 @@ trataçao de docentes, por tempo determinado, para atender a ne cessidade inadi�
 
 Lei Federal nQ 5692/71.
 
-**§ 19** - As contratações de que tra ta este artigo deverão obedecer a seguinte escala de preferên cia:
+**§ 1º** - As contratações de que tra ta este artigo deverão obedecer a seguinte escala de preferên cia:
 
 1 - Licenciatura Plena; 2 - Licenciatura Curta; 3 - Esquemas I e II; 4 - Habilitação de 2Q Grau Magisté rio; 5 - Logos I e II; 6 - profissionais liberais de ní vel superior; 7 - alunos dos últimos anos da Fa culdade, de preferência nos cursos de Licenciatura; 8 - formados em 2Q Grau; 9 - formados em 1Q Grau.
 

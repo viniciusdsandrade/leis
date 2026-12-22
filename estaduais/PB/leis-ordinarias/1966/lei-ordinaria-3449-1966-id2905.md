@@ -37,13 +37,13 @@ En/E1 -12
 
 **Art. 6º** - Os servidores do DSEC, indicados a prestar serviços à SAEIPA, poderão optar entro serem postos à sua disposição sem perda do vínculo funcional de servidor autárquico ou integrarem os quadros da empresa sob o regine da C.I.I.
 
-**§ 18** - Optando pela condição de servidor autárquico caberá à SAFIPA exclusivamente o pagamento dos seus vencimentos.
+**§ 1º** - Optando pela condição de servidor autárquico caberá à SAFIPA exclusivamente o pagamento dos seus vencimentos.
 
 **§ 2º** - Optando pelo regime da CLI os servidores terão direito à contagen de tempo do serviço autárquico anterior, até o máximo de cinco (5) anos, para o efeito de estabilidade e indenização, no caso de despedida.
 
-**§ 32** - A qualquer tempo a SAELPA poderá devolver ao serviço público estadual o servidor que optar pelo regime autarquico.
+**§ 3º** - A qualquer tempo a SAELPA poderá devolver ao serviço público estadual o servidor que optar pelo regime autarquico.
 
-**§ 49** - O servidor que optar pela condição autárquica poderá posteriornente optar pelo regime da CLT.
+**§ 4º** - O servidor que optar pela condição autárquica poderá posteriornente optar pelo regime da CLT.
 
 **Art. 7º** - A SAEIPA será sucessora das obrigações do DSEC para con o pessoal por êste admitido sob o regime da Legislação do Traba lho e que passar a prestar-lhe serviços na forna prevista na presente lei.
 

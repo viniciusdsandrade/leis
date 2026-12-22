@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 76, de 03 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^ GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N? 76 DE 03 DE DEZEMBRO DE 1985
@@ -77,13 +79,13 @@ v\_ J
 
 r QOVERNADORIA "^
 
-**§ 29** - Somente após dois anos de efetivo exerd cio, poderá o servidor concorrer ã progressão funcional , salvo se ne\_ nhum interessado tiver o interstício.
+**§ 2º** - Somente após dois anos de efetivo exerd cio, poderá o servidor concorrer ã progressão funcional , salvo se ne\_ nhum interessado tiver o interstício.
 
 **Art. 79** - Os servidores do Ministério Público terão direito ãs remunerações especificadas nas tabelas do Anexo V, que se rão automaticamente atualizadas quando as tabelas estaduais corres pondentes também o forem.
 
 § 1? - Os titulares de cargos cuja natureza ex\_i\_ ja singular especialização técnica, assim definidos no Regimento Iji terno da Procuradoria-Geral de Justiça, farão jus ã gratificação e\_s pecial de até quarenta por cento, calculada sobre os respectivos ven cimentos básicos.
 
-**§ 29** - Os motoristas do Ministério Público perce berão uma gratificação compensatória de até sessenta por cento, caj\_ culada sobre os vencimentos básicos respectivos.
+**§ 2º** - Os motoristas do Ministério Público perce berão uma gratificação compensatória de até sessenta por cento, caj\_ culada sobre os vencimentos básicos respectivos.
 
 Art. 89-0 funcionário nomeado para o exercício de cargo em comissão poderá optar pelo vencimento e demais vantagens do seu cargo efetivo, acrescido de gratificação correspondente a vinte por cento do valor do vencimento do cargo em comissão.
 
@@ -153,7 +155,7 @@ a Procuradoria-Geral de Justiça;
 
 b) Comissões Permanentes: encarregadas dos processos administrativo-disciplinares de servidores e dos procedimentos liei tatõrios, vinculadas â Secretaria-Ge ral .
 
-**§ 19** - 0 Gabinete do Procurador-Geral ê composto das seguintes unidades executivas:
+**§ 1º** - 0 Gabinete do Procurador-Geral ê composto das seguintes unidades executivas:
 
 1 - Centro de Atividades Extra-Judiciais;
 
@@ -167,7 +169,7 @@ V - Núcleo de Expediente do Gabinete;
 
 VI - Núcleos de Expediente das Procuradorias.
 
-**§ 29** - 0 Gabinete do Corregedor-Geral é composto das seguintes unidades executivas:
+**§ 2º** - 0 Gabinete do Corregedor-Geral é composto das seguintes unidades executivas:
 
 I - Centro de Controle Disciplinar;
 
@@ -181,7 +183,7 @@ V - Núcleo de Expediente do Gabinete;
 
 VI - Núcleos de Expediente das Promotorias.
 
-**§ 39** A Secr et aria-Ge ra1 é composta das seguiji tes unidades executivas
+**§ 3º** A Secr et aria-Ge ra1 é composta das seguiji tes unidades executivas
 
 I - Gabinete Auxiliar:
 
@@ -221,7 +223,7 @@ IV - Centro de Informática;
 
 V - Centro de Auditoria.
 
-**§49** - As Comissões Temporárias são as sequintes:
+**§4º** - As Comissões Temporárias são as sequintes:
 
 I - Comissão de Concurso para membros:
 
@@ -231,7 +233,7 @@ V.
 
 r GOVERNADORIA ^
 
-**§59** - As Comissões Permanentes sao as seguintes:
+**§5º** - As Comissões Permanentes sao as seguintes:
 
 I - Comissão Processante:
 

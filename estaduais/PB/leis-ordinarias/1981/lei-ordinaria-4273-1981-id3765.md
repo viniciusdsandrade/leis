@@ -337,7 +337,7 @@ f1. 13.
 
 #1. 14.
 
-**§ 29** - Do vencimento, descontar-se-á a importân cia que o funcionário perceber na qualidade de incorporado, salvo se optar pelas vantagens do serviço militar.
+**§ 2º** - Do vencimento, descontar-se-á a importân cia que o funcionário perceber na qualidade de incorporado, salvo se optar pelas vantagens do serviço militar.
 
 **§ 3º** - Ao funcionário desincorporado conceder-se -a prazo não excedente de trinta (30) dias, para que reassuma o exer cício, sem perda do vencimento.
 
@@ -981,7 +981,7 @@ X - Transgressões dos itens IV, IX, XI, XII, XIII, XIV, XV, XVI, XXXVIII, XL, X
 
 **§ 1°** - Podera ser ainda, aplicada a pena de demissão ocorrendo contumacia na prática de transgressões disciplinares, qualquer que seja a natureza.
 
-**§ 29** - O ato de demissão mencionará sempre causa da penalidade. deste 1e1. A apicação de penalidade, pelas trena gressões constantes desta Lei, não exclue o funcionpario da obriga - ção de indenizar o Estado pelos prejuízos causados.
+**§ 2º** - O ato de demissão mencionará sempre causa da penalidade. deste 1e1. A apicação de penalidade, pelas trena gressões constantes desta Lei, não exclue o funcionpario da obriga - ção de indenizar o Estado pelos prejuízos causados.
 
 **Art. 151** - Atenta a gravidade da falta, a demissão poderá ser aplicada com a nota "a bem do serviço público, a qual constará sempre dos atos de demissão fundada nos ítens I, II,III,VI e VII do artigo 149 desta Lei e nos itens IX, XLIII, e LI do artigo 131.
 

@@ -27,21 +27,21 @@ O Governador do Estado da Paraíba : Faço saber que nos têrmos do art. 60,inci
 
 **Art. 2º** - Para os efeitos do Art. 14 da Lei n° 3.900/7?, os cargos integrantes das classes que compõem as Categorias Funcionais do Grupo a que se refere esta Lei, distribuir-se-ão em cinco (05) níveis de vencimento.
 
-**Art. 39** - O Grupo Ocupacional Magistério será constituído das seguintes Categorias Funcionais: Professor - Código MAG-401 Supervisor de Ensino - Código MAG-402 Inspetor Técnico de Ensino - Código MAG-403 Orientador Educacional - Código MAG-404 Técnico em Educação - Código MAG-405 Assistente Social Escolar - Código MAG-406 Psicólogo Educacional - Çódigo MAG-407 Planejador Educacional - Código MAG-408
+**Art. 3º** - O Grupo Ocupacional Magistério será constituído das seguintes Categorias Funcionais: Professor - Código MAG-401 Supervisor de Ensino - Código MAG-402 Inspetor Técnico de Ensino - Código MAG-403 Orientador Educacional - Código MAG-404 Técnico em Educação - Código MAG-405 Assistente Social Escolar - Código MAG-406 Psicólogo Educacional - Çódigo MAG-407 Planejador Educacional - Código MAG-408
 
 11. 10 . 78 Rei o de 227-10-15-251078
 
 2.
 
-**Art. 40** - As Categorias Funcionais que integram o Grupo Magistério serão constituídas pelas seguintes Classes: Professor - Código MAG-401.1 Professor - Código MAG-401.2 Professor - Código MAG-401.3 Professor - Código MAG-401.4 Professor - Código MAG-401.5 Professor - Código MAG-401.6 Professor - Código MAG-401.7 Supervisor de Ensino - Código MAG-402.1 Supervisor de Ensino - Código MAG-402.2 Supervisor de Ensino - Código MAG-402.3 Supervisor de Ensino - Código MAG-402.4 Inspetor Técnico de Ensino - Código MAG-403.1 Inspetor Técnico de Ensino - Código MAG-403.2 Inspetor Técnico de Ensino - Codigo MAG-403.3 Orientador Educacional - Código MAG-404.1 Orientador Educacional - Código MAG-404.2 Orientador Educacional - Código MAG-404.3 Orientador Educacional - Código MAG-404.4 Técnico em Educação - Código MAG-405.1 Técnico em Educação - Codigo MAG-405.2 Técnico em Educação - Código MAG-405.3 Técnico em Educação - Código MAG-405.4 Assistente Social Escolar - Codigo MAG-406.1 Assistente Social Escolar - Código MAG-406.2 Assistente Social Escolar - Código MAG-406.3 Psicólogo Educacional - Código MAG-407.1 Psicólogo Educacional - Código MAG-407.2 Psicólogo Educacional - Código MAG-407.3 Planejador Educacional - Código MAG-408.1 Planejador Educacional - Código MAG-408.2 Planejador Educacional - Codigo MAG-408.3
+**Art. 4º** - As Categorias Funcionais que integram o Grupo Magistério serão constituídas pelas seguintes Classes: Professor - Código MAG-401.1 Professor - Código MAG-401.2 Professor - Código MAG-401.3 Professor - Código MAG-401.4 Professor - Código MAG-401.5 Professor - Código MAG-401.6 Professor - Código MAG-401.7 Supervisor de Ensino - Código MAG-402.1 Supervisor de Ensino - Código MAG-402.2 Supervisor de Ensino - Código MAG-402.3 Supervisor de Ensino - Código MAG-402.4 Inspetor Técnico de Ensino - Código MAG-403.1 Inspetor Técnico de Ensino - Código MAG-403.2 Inspetor Técnico de Ensino - Codigo MAG-403.3 Orientador Educacional - Código MAG-404.1 Orientador Educacional - Código MAG-404.2 Orientador Educacional - Código MAG-404.3 Orientador Educacional - Código MAG-404.4 Técnico em Educação - Código MAG-405.1 Técnico em Educação - Codigo MAG-405.2 Técnico em Educação - Código MAG-405.3 Técnico em Educação - Código MAG-405.4 Assistente Social Escolar - Codigo MAG-406.1 Assistente Social Escolar - Código MAG-406.2 Assistente Social Escolar - Código MAG-406.3 Psicólogo Educacional - Código MAG-407.1 Psicólogo Educacional - Código MAG-407.2 Psicólogo Educacional - Código MAG-407.3 Planejador Educacional - Código MAG-408.1 Planejador Educacional - Código MAG-408.2 Planejador Educacional - Codigo MAG-408.3
 
-**Art. 59** - O número de cargos e os valores de venci mento do Grupo Magistério são os constantes dos ANEXOS I e II desta Lei.
+**Art. 5º** - O número de cargos e os valores de venci mento do Grupo Magistério são os constantes dos ANEXOS I e II desta Lei.
 
 3.
 
 #### CAPÍTULO II DA TRANSPOSIÇÃO
 
-**Art. 69** - Passarão a integrar a Categoria Funcional Professor, de que trata o Art. 39 desta Lei, mediante transposição, os atuais ocupantes dos cargos de Professor Quadro Permanente do Magistério, observados os seguintes critérios:
+**Art. 6º** - Passarão a integrar a Categoria Funcional Professor, de que trata o Art. 39 desta Lei, mediante transposição, os atuais ocupantes dos cargos de Professor Quadro Permanente do Magistério, observados os seguintes critérios:
 
 I - Na Classe MAG-401.1: Automaticamente, os atuais ocupantes de cargo de Professor Classe "A".
 
@@ -55,7 +55,7 @@ V - Na Classe MAG-401.5: Automaticamente, os atuais ocupantes de Ажио cargo 
 
 4 .
 
-**Art. 79** - Passarão a integrar as demais cate gorias funcionais de que trata o Art. 39 desta Lei, mediante transposição, os atuais ocupantes de cargo de Especialista em Educação do Quadro Permanente do Magistério, observados os se ~ guintes critérios:
+**Art. 7º** - Passarão a integrar as demais cate gorias funcionais de que trata o Art. 39 desta Lei, mediante transposição, os atuais ocupantes de cargo de Especialista em Educação do Quadro Permanente do Magistério, observados os se ~ guintes critérios:
 
 I - Na Classe Supervisor de Ensino MAG-402.1: Automaticamente, os atuais ocupantes de cargo de Supervisor de Ensino de 19 Grau.
 
@@ -79,15 +79,15 @@ IX - Na Classe Planejador Educacional MAG-408.1: Automaticamente, os atuais ocup
 
 #### CAPÍTULO III DO PROVIMENTO DOS CARGOS
 
-**Art. 89** - O provimento dos cargos do Grupo Magisté rio, dar-se-á mediante concurso público de provas ou de provas
+**Art. 8º** - O provimento dos cargos do Grupo Magisté rio, dar-se-á mediante concurso público de provas ou de provas
 
 títulos, para as classes integrantes das categorias funcionais que compõem o grupo de que trata esta Lei.
 
-**§ 19** - Para inscrever-se no concurso referido neste artigo, o candidato devera apresentar documento que comprove a escolaridade exigida para a classe pleiteada e que tenha 18 (dezoi to) anos completos.
+**§ 1º** - Para inscrever-se no concurso referido neste artigo, o candidato devera apresentar documento que comprove a escolaridade exigida para a classe pleiteada e que tenha 18 (dezoi to) anos completos.
 
-**§ 29** - Os concursos serão realizados nos Distritos Geo-Administrativos onde existirem vagas nas classes integrantes das Categorias Funcionais do Grupo Magistério.
+**§ 2º** - Os concursos serão realizados nos Distritos Geo-Administrativos onde existirem vagas nas classes integrantes das Categorias Funcionais do Grupo Magistério.
 
-**Art. 99** - Para investidura no cargo de Professor - - Código MAG-401.4, exige-se habilitação específica de curso superior, a nível de graduação, representada por licenciatura de 19 Grau, mais curso de especialização na área específica com carga ho raria mínima de 240 (duzentas e quarenta) horas/aula.
+**Art. 9º** - Para investidura no cargo de Professor - - Código MAG-401.4, exige-se habilitação específica de curso superior, a nível de graduação, representada por licenciatura de 19 Grau, mais curso de especialização na área específica com carga ho raria mínima de 240 (duzentas e quarenta) horas/aula.
 
 **Art. 10** - Para investidura no cargo de Técnico em Educação-Código MAG-405.1, exige-se graduação em Pedagogia com habilitação em Administração Escolar, obtida em curso de licenciatura de curta duração.
 
@@ -217,9 +217,9 @@ Parágrafo Único - O funcionário só fará jus às vantagens decorrentes da as
 
 **Art. 26** - Dependendo da existência de vagas, fica assegurado o direito de enquadramento, no Grupo Magistério, àqueles que, admitidos anteriormente à vigência da Lei n° 3.813/75, para cargos ou funções do Magistério, venham a adquirir a qualificação exigida para o ingresso no Grupo de que trata esta Lei.
 
-**§ 19** - O pedido de enquadramento deverá ser precedido de requerimento dirigido ao Secretário da Administração quem caberã a decisão final.
+**§ 1º** - O pedido de enquadramento deverá ser precedido de requerimento dirigido ao Secretário da Administração quem caberã a decisão final.
 
-**§ 29** - As vantagens decorrentes do enquadramento serão devidas a partir da sua publicação no Diário Oficial.
+**§ 2º** - As vantagens decorrentes do enquadramento serão devidas a partir da sua publicação no Diário Oficial.
 
 **Art. 27** - É declarado extinto o Quadro Permanente do Magistério, permanecendo em vigor os dispositivos relativos ao Quadro Suplementar do Magistério o qual se extinguirá quando vaga-
 

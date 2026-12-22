@@ -143,7 +143,7 @@ CAPÍTULO 11 DOS ÓRGÃOS DA ADMINISTRAÇÃO SUPERIOR
 
 **Art. 6º** A Procuradoria-Geral de Justiça, órgão executivo de Administração Superior do Ministério Público, é dirigida pelo Procurador- Geral de Justiça, nomeado pelo Governador do Estado, dentre membros do Ministério Público em exercício há, pelo menos, cinco anos, maiores de trinta anos de idade e constantes de lista tríplice, escolhida pelos integrantes da carreira, para um mandato de dois anos, permitida uma recondução pelo mesmo processo.
 
-**§ 10** \_Os dois anos de mandato contam-se a partir da posse.
+**§ 1º** \_Os dois anos de mandato contam-se a partir da posse.
 
 § 2"- A eleição da lista tríplice far-se-á mediante voto plurinominal e secreto de todos os integrantes da carreira, vedado o voto postal ou por procuração.
 
@@ -457,7 +457,7 @@ I - o Procurador de Justiça que houver exercido as funções de Procurador-Gera
 
 **Art. 22.** O Conselho Superior do Miaistério Público se reunirá, semanalmente, e, extraordínariamente, por convocação do Procurador-Geral de Justiça ou de dois terços dos seus membros.
 
-**§ 10** • As deliberações do Conselho Superior do Ministério Público serão tomadas por maioria simples, presente mais da metade de seus integrantes, cabendo a seu Presidente, em caso de empate, o voto de qualidade, respeitadas as hipóteses de quorum qualificado previstas nesta Lei.
+**§ 1º** • As deliberações do Conselho Superior do Ministério Público serão tomadas por maioria simples, presente mais da metade de seus integrantes, cabendo a seu Presidente, em caso de empate, o voto de qualidade, respeitadas as hipóteses de quorum qualificado previstas nesta Lei.
 
 **§ 2°** - Aplicam-se aos membros do Conselho Superior do Ministério Público as hipóteses de impedimento e suspeição da lei processual civil.
 
@@ -539,15 +539,15 @@ X - exercer permanente fiscalização sobre o andamento dos feitos em que funcio
 
 XI - desempenhar outras atribuições que lhe forem conferidas por lei.
 
-**§ 10** \_ A organização dos serviços da Corregedoria será estabelecida em Regimento Interno elaborado pelo Corregedor-Geral, submetido à apreciação do Conselho Superior do Ministério Público.
+**§ 1º** \_ A organização dos serviços da Corregedoria será estabelecida em Regimento Interno elaborado pelo Corregedor-Geral, submetido à apreciação do Conselho Superior do Ministério Público.
 
-**§ 20** - Os cargos comissionados dos órgãos de apoio administrativo da Corregedoria-Geral serão providos após indicação do Corregedor-Geral do Ministério Público.
+**§ 2º** - Os cargos comissionados dos órgãos de apoio administrativo da Corregedoria-Geral serão providos após indicação do Corregedor-Geral do Ministério Público.
 
 **Art. 25** - O Corregedor-Geral do Ministério Público será eleito pelo Colégio de Procuradores de Justiça, em votação aberta, dentre os Procuradores de Justiça, para mandato de dois anos, permitida uma recondução por igual período e observado o mesmo procedimento.
 
-**§ 10** \_Em caso de empate, será considerado eleito, sucessivamente, o mais antigo na segunda instância, o mais antigo na carreira e o mais idoso.
+**§ 1º** \_Em caso de empate, será considerado eleito, sucessivamente, o mais antigo na segunda instância, o mais antigo na carreira e o mais idoso.
 
-**§ 20** - A eleição ocorrerá em período não superior a quarenta, nem inferior a trinta e cinco dias antes do término do mandato em curso, e o eleito
+**§ 2º** - A eleição ocorrerá em período não superior a quarenta, nem inferior a trinta e cinco dias antes do término do mandato em curso, e o eleito
 
 tomará posse no primeiro dia útil após o término do mandato fmdante e entrará no exercício perante o colegiado, no prazo legai.
 
@@ -607,7 +607,7 @@ Seçãoll Das Promotorias de Justiça
 
 **Art. 33.** As Promotorias de Justiça são órgãos de Administração do Ministério Público com, pelo menos, um cargo de Promotor de Justiça e serviços auxiliares necessários ao desempenho das funções que lhes forem cometidas nesta Lei.
 
-**§ 10** \_ As Promotorias de Justiça do Estado se classificam como Especializadas e Cumulativas e são as seguintes:
+**§ 1º** \_ As Promotorias de Justiça do Estado se classificam como Especializadas e Cumulativas e são as seguintes:
 
 I - na Comarca de João Pessoa: 01 (uma) Promotoria de Justiça Criminal, OI (uma) Promotoria de Justiça Cível, OI (uma) Promotoria de Justiça de Família e Sucessões, OI (uma) Promotoria de Justiça da Infáncia e da Juventude, 01 (uma) Promotoria de Justiça da Fazenda Pública, 01 (uma) Promotoria de Justiça dos Direitos Difusos e 01 (uma) Promotoria de Justiça Cumulativa;
 
@@ -721,7 +721,7 @@ XII - utilizar-se dos meios de comunicação do Estado, no interesse do serviço
 
 XIII - ter livre acesso a qualquer local público ou privado, respeitadas as nonnas constitucionais pertinentes à inviolabilidade do domicílio.
 
-**§ 10** \_ As notificações e requisições previstas neste artigo, quando tiverem como destinatários o Governador do Estado, os membros do Poder Legislativo, os desembargadores, os procuradores de justiça e os conselheiros do Tribunal de Contas do Estado, serão encaminhadas pelo Procurador-Geral de Justiça.
+**§ 1º** \_ As notificações e requisições previstas neste artigo, quando tiverem como destinatários o Governador do Estado, os membros do Poder Legislativo, os desembargadores, os procuradores de justiça e os conselheiros do Tribunal de Contas do Estado, serão encaminhadas pelo Procurador-Geral de Justiça.
 
 § 2°\_ Nenhuma autoridade poderá recusar ao Ministério Público, sob qualquer pretexto, à exceção de sigilo previsto em lei, informação, registro, dado ou documento, sem prejuízo da subsistência do caráter reservado do que lhe for fornecido.
 
@@ -775,9 +775,9 @@ XI - delegar a membro do Ministério Público suas funções de órgão de execu
 
 XII - exercer as atribuições previstas nas Constituições Federal e Estadual e em outras leis, bem como outras necessárias ao desempenho de seu cargo.
 
-**§ 10** \_ As atribuições previstas no inciso IX deste artigo serão exercidas pelo Procurador de Justiça mais antigo e desimpedido, quando a autoridade for o Procurador-Geral de Justiça.
+**§ 1º** \_ As atribuições previstas no inciso IX deste artigo serão exercidas pelo Procurador de Justiça mais antigo e desimpedido, quando a autoridade for o Procurador-Geral de Justiça.
 
-**§ 20** - O ato de determinar o arquivamento a que se refere o inciso VII deste artigo poderá ser revisto pelo Colégio de Procuradores de Justiça, por iniciativa da maioria e deliberação de dois terços dos seus integrantes.
+**§ 2º** - O ato de determinar o arquivamento a que se refere o inciso VII deste artigo poderá ser revisto pelo Colégio de Procuradores de Justiça, por iniciativa da maioria e deliberação de dois terços dos seus integrantes.
 
 ##### Seção III Do Colégio de Procuradores de Justiça
 
@@ -1079,7 +1079,7 @@ III - exercer outras atribuições previstas em lei.
 
 **Art. 56.** O Núcleo de Controle Externo da Atividade Policial, nos termos do art. 129, VII, da Constituição Federal, é órgão de execução, com sede na Capital e atribuições em todo o Estado da Paraíba, responsável pelo controle da atividade dos órgãos relacionados nos arts. 42 a 48 da Constituição Estadual;
 
-**§ 10** \_ O Núcleo será coordenado por um Procurador de Justiça ou por um Promotor de Justiça a mais elevada entrância, auxiliado por dois Promotores de Justiça designados pelo Procurador-Geral de Justiça, todos com atuação exclusiva;
+**§ 1º** \_ O Núcleo será coordenado por um Procurador de Justiça ou por um Promotor de Justiça a mais elevada entrância, auxiliado por dois Promotores de Justiça designados pelo Procurador-Geral de Justiça, todos com atuação exclusiva;
 
 **§ 2** 0 - A atuação do Núcleo, na esfera judicial, se dará em conjunto com o órgão do Ministério Público com atribuições específicas para o caso, com a concordância deste, sem prejuízo do exercício do controle difuso.
 
@@ -1697,7 +1697,7 @@ I - obrigatoriamente, se insubsistentes os motivos da aposentadoria em qualquer 
 
 II - facultativamente, a pedido, até o limite de idade previsto no § i deste artigo, se o interessado comprovar insubsistente o motivo de saúde que resultou na sua aposentadoria por invalidez.
 
-**§ 10** \_ A reversão ocorrerá na entrância ou instância em que se aposentou o membro do Ministério Público, em vaga a ser provida pelo critério de merecimento, classificando-se o reingresso na última posição da lista de antiguidade.
+**§ 1º** \_ A reversão ocorrerá na entrância ou instância em que se aposentou o membro do Ministério Público, em vaga a ser provida pelo critério de merecimento, classificando-se o reingresso na última posição da lista de antiguidade.
 
 § 2" - A reversão a pedido dependerá de decisão favorável do Conselho Superior do Ministério Público, por votação de dois terços de seus membros e não se aplicará a interessado com mais de sessenta e cinco anos de idade, subordinando-se sempre ao critério da administração quanto à conveniência e oportunidade.
 
@@ -1837,7 +1837,7 @@ XIX - ter direito a porte de arma, independente de qualquer ato formal de licen�
 
 **Art. 139.** Ao membro do Ministério Público será fornecida carteira funcional, em que será consignada sua validade como cédula de identidade e porte de arma, válidos em todo o território nacional, independente de qualquer ato formal de licença ou autorização.
 
-**§ 10** • Na carteira funcional também será consignado o direito, no âmbito do Estado, de livre trânsito e utilização de transportes, vias, estacionamentos abertos ao público, praças de esportes, casa de diversões e estabelecimentos congêneres, quando no uso de suas atribuições, podendo requisitar das autoridades policial, fiscal, sanitária e de trânsito as providências que se fizerem necessárias.
+**§ 1º** • Na carteira funcional também será consignado o direito, no âmbito do Estado, de livre trânsito e utilização de transportes, vias, estacionamentos abertos ao público, praças de esportes, casa de diversões e estabelecimentos congêneres, quando no uso de suas atribuições, podendo requisitar das autoridades policial, fiscal, sanitária e de trânsito as providências que se fizerem necessárias.
 
 § 2" • Na carteira funcional do inativo será consignado apenas o direito ao porte de arma.
 
@@ -1985,9 +1985,9 @@ XIII - Coordenadores de Promotoria.
 
 **Art. 153.** Ao membro do Ministério Público que se deslocar para fora da sede de sua lotação em serviço eventual serão pagas diárias, na forma que dispuser resolução do Colégio de Procuradores de Justiça.
 
-**§ 10** \_ A diária será concedida por dia de afastamento, sendo devida pela metade quando o deslocamento não exigir pernoite fora da sede.
+**§ 1º** \_ A diária será concedida por dia de afastamento, sendo devida pela metade quando o deslocamento não exigir pernoite fora da sede.
 
-**§ 20** • Na hipótese de o membro do Ministério Público retomar à sede, em prazo menor do que o previsto para o seu afastamento, restituirá as diárias recebidas em excesso no prazo de cinco dias.
+**§ 2º** • Na hipótese de o membro do Ministério Público retomar à sede, em prazo menor do que o previsto para o seu afastamento, restituirá as diárias recebidas em excesso no prazo de cinco dias.
 
 CAPÍTULom nos DIREITOS
 
@@ -2389,13 +2389,13 @@ III - deliberar, juntamente com os demais membros, sobre a realização das prov
 
 **Art. 221.** Esgotado o prazo de que trata o art. 216, a comlssao processante, em dez dias, apreciará os elementos do processo, apresentando o relatório, no qual proporá, fundamentadamente, a absolvição ou a punição do acusado, indicando a pena cabível.
 
-**§ 10** \_ Havendo divergências nas conclusões, ficará constando do relatório o voto discrepante.
+**§ 1º** \_ Havendo divergências nas conclusões, ficará constando do relatório o voto discrepante.
 
-**§ 20** - Juntado o relatório, serão os autos remetidos imediatamente ao órgão julgador.
+**§ 2º** - Juntado o relatório, serão os autos remetidos imediatamente ao órgão julgador.
 
 **Art. 222.** Nos casos em que a comissão processante concluir pela imposição de pena, o órgão julgador decidirá, no prazo de vinte dias, contados do recebimento dos autos.
 
-**§ 10** \_ Se o órgão julgador não se considerar habilitado a decidir, poderá converter o julgamento em diligência, devolvendo os autos à comissão processante para os fms que indicar, com prazo não superior a dez dias.
+**§ 1º** \_ Se o órgão julgador não se considerar habilitado a decidir, poderá converter o julgamento em diligência, devolvendo os autos à comissão processante para os fms que indicar, com prazo não superior a dez dias.
 
 § 2" - Retomando os autos, o órgão julgador decidirá em dez dias.
 

@@ -43,7 +43,7 @@ c) que sob o domínio particular encontrarem-se a- bandonadas pelos seus proprie
 
 d) de domínio presumido que não estejam amparadas por titulo legitimo.
 
-**Art. 49** - Serão reservadas e receberão adequada • conservação as areas necessarias:
+**Art. 4º** - Serão reservadas e receberão adequada • conservação as areas necessarias:
 
 a) à preservação dos recursos hídricos ou paisagis ticos;
 
@@ -63,29 +63,29 @@ LEI No 4500 setembro DE 1983. DE interessado que mencionara a localização, dim
 
 **§ 29** - Não poderão ter destinação diversa, nem serem alienadas as terras reservadas na forma do parágrafo anteri or, exceto quando a nova destinação ou transferência de domínio vier atender a fim público notāvel. CAPITULO III DAS TERRAS PARTICULARES
 
-**Art. 50** - São de dominio particular, as terras:
+**Art. 5º** - São de dominio particular, as terras:
 
 a) adquiridas legalmente;
 
 b) assim declaradas por sentença judicial transitado em julgado. Parágrafo Unico - O Estado reconhecera o dominio de quem comprove cadeia sucessõria interrupta por 15 (quinze) anos, devidamente registrada no Cartório de Registro Imobiliário competente.
 
-**Art. 60** - Quando um imóvel de dominio particular não estiver devidamente meterializado no solo, ou quando a demar cação apresentar irregularidades, deverá o seu titular requerer ã FUNDAP a correção topografica que serã executada as suas expen sas, por profissional ou firma credenciada, obedecendo as normas e critérios instituidos pelo orgão.
+**Art. 6º** - Quando um imóvel de dominio particular não estiver devidamente meterializado no solo, ou quando a demar cação apresentar irregularidades, deverá o seu titular requerer ã FUNDAP a correção topografica que serã executada as suas expen sas, por profissional ou firma credenciada, obedecendo as normas e critérios instituidos pelo orgão.
 
-**§ 10** - Ocorrendo uma das hipoteses previstas neste artigo, o interessado deverã promover a respectiva retificação cartorial nos termos da legislação pertinente.
+**§ 1º** - Ocorrendo uma das hipoteses previstas neste artigo, o interessado deverã promover a respectiva retificação cartorial nos termos da legislação pertinente.
 
 F1.04.
 
 LEI NỌ 4500 DE 01 DE setembro DE 1983
 
-**§ 20** - A critério da FUNDAP, observada a convenien cia administrativa, ou a capacidade econômica do titular do dominio, poderã a correção topográfica ser feita por iniciativa do or gão que fixarã critérios para a cobertura das despesas com a medi ção.
+**§ 2º** - A critério da FUNDAP, observada a convenien cia administrativa, ou a capacidade econômica do titular do dominio, poderã a correção topográfica ser feita por iniciativa do or gão que fixarã critérios para a cobertura das despesas com a medi ção.
 
-**§ 30** - Após à aprovação dos trabalhos topográficos, uma vez promovida a retificação de que trata o § 19, a FUNDAP expedira Termo de Reconhecimento ao requerente.
+**§ 3º** - Após à aprovação dos trabalhos topográficos, uma vez promovida a retificação de que trata o § 19, a FUNDAP expedira Termo de Reconhecimento ao requerente.
 
-**Art. 70** - Sempre que solicitado, todo proprietario de terras e obrigado a exibir o título respectivo ao Estado, para fins de exame sobre a sua regularidade e legitimidade. CAPITULO IV DAS TERRAS DEVOLUTAS
+**Art. 7º** - Sempre que solicitado, todo proprietario de terras e obrigado a exibir o título respectivo ao Estado, para fins de exame sobre a sua regularidade e legitimidade. CAPITULO IV DAS TERRAS DEVOLUTAS
 
 ##### Seção I - Da Definição
 
-**Art. 80** - Sao terras devolutas as que passaram ao dominio do Estado na conformidade do art. 64, da Constituição Fe deral de 24 de fevereiro de 1981, que não sendo próprias nem apli cadas a algum uso público estadual, não se incorporaram ao domi nio privado: a). Por força da Lei Imperial nọ 601, de 18 de se tembro de 1850, e seu regulamento, Decreto no 1.318, de 30 de ja neiro de 1854, e outras leis e decretos federais e estaduais per tinentes;
+**Art. 8º** - Sao terras devolutas as que passaram ao dominio do Estado na conformidade do art. 64, da Constituição Fe deral de 24 de fevereiro de 1981, que não sendo próprias nem apli cadas a algum uso público estadual, não se incorporaram ao domi nio privado: a). Por força da Lei Imperial nọ 601, de 18 de se tembro de 1850, e seu regulamento, Decreto no 1.318, de 30 de ja neiro de 1854, e outras leis e decretos federais e estaduais per tinentes;
 
 b) em virtude de alienação, concessão ou reconheci mento por parte do Estado;
 
@@ -101,7 +101,7 @@ d) por força de sentença declaratoria nos termos do art. 148, da Constituiçã
 
 ##### Seção II - Da Discriminação
 
-**Art. 90** - 0 processo discriminatório das terras de volutas estaduais serã regulado de conformidade com a legislação federal específica.
+**Art. 9º** - 0 processo discriminatório das terras de volutas estaduais serã regulado de conformidade com a legislação federal específica.
 
 **Art. 10** - A FUNDAP promoverã a apuração das terras devolutas do Estado, através do procedimento discriminatõrio ad ministrativo. Parãgrafo Unico - A discordância de qualquer termo na instância administrativa, implicarã na propositura da ação ju dicial, cobrando-se dos vencidos as custas a que houverem dado causa e participação "pro rata" das despesas da demarcação.
 
@@ -121,7 +121,7 @@ LEI NỌ 4500 DE 01 DE setembro DE 1983 que julgar necessário, a celebração d
 
 § 1Q - 0 processo de arrecadação será instruído com certidões que comprovem a inexistência de domínio privado, ex pedidas pelo Cartório do Registro de Imóveis competente, pelo Ser viço de Patrimônio da União, pelo órgão estadual específico e pe TO INCRA.
 
-**§ 29** - As certidões referidas no paragrafo anterio serão fornecidas no prazo de 30 (trinta) dias a contar do recebi mento do pedido, importando o silencio dos órgãos respectivos na presunção da inexistência de dominio privado sobre a área conside rada.
+**§ 2º** - As certidões referidas no paragrafo anterio serão fornecidas no prazo de 30 (trinta) dias a contar do recebi mento do pedido, importando o silencio dos órgãos respectivos na presunção da inexistência de dominio privado sobre a área conside rada.
 
 § 3Q - Responderão civilmente perante os terceiros prejudicados, os órgãos referidos no parágrafo l0, pelos danos re rultantes de informações inverídicas ou da omissão de que trata o parāgrafo anterior.
 
@@ -137,9 +137,9 @@ LEI N° 4500 DE setembro DE 1983 CAPITULO V DA DESTINAÇÃO DAS TERRAS POBLICAS
 
 **Art. 17** - 0 ocupante de terras públicas que não preencher um dos requisitos da legitimação, terá preferência para adquirir-lhe o dominio, dispensada a licitação, mediante o paga mento do valor da terra nua e das despesas de medição e demarca - ção.
 
-**§ 10** - A FUNDAP através de critérios normativos fi xarã a área a ser titulada, observada a capacidade de produção e ancianidade do ocupante, não podendo ultrapassar o limite dispos to no Parágrafo Unico do art. 171, da Constituição Federal.
+**§ 1º** - A FUNDAP através de critérios normativos fi xarã a área a ser titulada, observada a capacidade de produção e ancianidade do ocupante, não podendo ultrapassar o limite dispos to no Parágrafo Unico do art. 171, da Constituição Federal.
 
-**§ 20** - A regularização da ocupação de que trata es te artigo, consistirã na expedição de Título Definitivo de Propri edade (TDP), quando o pagamento for efetuado à vista. Neste caso, serão deduzidos 10% (dez por cento) do valor da terra nua.
+**§ 2º** - A regularização da ocupação de que trata es te artigo, consistirã na expedição de Título Definitivo de Propri edade (TDP), quando o pagamento for efetuado à vista. Neste caso, serão deduzidos 10% (dez por cento) do valor da terra nua.
 
 **Art. 18** - E facultado ao beneficiário, na forma do artigo anterior, optar pelo pagamento à prazo, sendo que este não
 
@@ -147,13 +147,13 @@ F1.08.
 
 LEI NỌ 4500 DE 01 DE setembro DE 1983 poderã ultrapassar a 10 (dez) parcelas anuais e sucessivas, a ju ros simples de 6% (seis por cento) ao ano.
 
-**§ 10** - Na forma de pagamento à prazo, será celebra do com o ocupante Contrato de Promessa de Compra e Venda (CPCV), no qual constarão as obrigações assumidas pelos contratantes.
+**§ 1º** - Na forma de pagamento à prazo, será celebra do com o ocupante Contrato de Promessa de Compra e Venda (CPCV), no qual constarão as obrigações assumidas pelos contratantes.
 
 § 2Q - Enquanto não for integralizado o pagamento do imovel, que poderá ser feito a qualquer tempo, é defeso sua transferência a terceiros, sem a prévia anuência da FUNDAP.
 
-**§ 30** - Sobrevindo o óbito do contratante especificado no parãgrafo 19, assegurar-se-ã aos seus herdeiros e sucesso res legais a extinção do débito para com o Estado.
+**§ 3º** - Sobrevindo o óbito do contratante especificado no parãgrafo 19, assegurar-se-ã aos seus herdeiros e sucesso res legais a extinção do débito para com o Estado.
 
-**§ 40** - Tornando-se o adquirente, na forma deste ar tigo, inadimplente no pagamento de 2 (duas) parcelas, poderá o Es tado rescindir o contrato e imitir-se sumariamente na posse do i movel, independente de interpelação judicial, indenizadas as ben feitorias úteis e necessárias avaliadas pela FUNDAP.
+**§ 4º** - Tornando-se o adquirente, na forma deste ar tigo, inadimplente no pagamento de 2 (duas) parcelas, poderá o Es tado rescindir o contrato e imitir-se sumariamente na posse do i movel, independente de interpelação judicial, indenizadas as ben feitorias úteis e necessárias avaliadas pela FUNDAP.
 
 **Art. 19** - Por iniciativa da FUNDAP, observado o in teresse público e o desenvolvimento sócio-econômico, poderão ser alienadas terras integrantes do patrimônio do Estado, mediante li citação nos termos da lei pertinente, ressalvadas as disposições desta lei.
 

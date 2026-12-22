@@ -27,17 +27,17 @@ Parágrafo Único - O tratamento estabelecido nesta Lei não exclui outros benef
 
 **Art. 2º** - Consideram-se micro-empresas, para os efeitos desta Lei, as pessoas jurídicas e as firmas individuais que tiverem obtido receita bruta anual, igual ou inferior a 4.000 (quatro mil) obrigações Reajustáveis do Tesouro Nacional (ORTNs).
 
-**§ 18** - Para os efeitos previstos no "caput" deste artigo, tomar-se-á por referência o valor da ORTN vigente no mês de janeiro do ano anterior (ano base), devendo a receita bruta anual ser apurada no período de 19 de janeiro a 31 de dezembro.
+**§ 1º** - Para os efeitos previstos no "caput" deste artigo, tomar-se-á por referência o valor da ORTN vigente no mês de janeiro do ano anterior (ano base), devendo a receita bruta anual ser apurada no período de 19 de janeiro a 31 de dezembro.
 
-**§ 29** - Anualmente, serão enquadradas no regime de que trata esta Lei, as empresas que tiverem realizado no ano anterior, receita bruta igual ou inferior a 4.000 (quatro mil) Obrigações Reajustáveis do Țesouro Nacional (ORTNs), vigente no mês de janeiro do ano base, respeitada a pro - porcionalidade prevista no parágrafo seguinte.
+**§ 2º** - Anualmente, serão enquadradas no regime de que trata esta Lei, as empresas que tiverem realizado no ano anterior, receita bruta igual ou inferior a 4.000 (quatro mil) Obrigações Reajustáveis do Țesouro Nacional (ORTNs), vigente no mês de janeiro do ano base, respeitada a pro - porcionalidade prevista no parágrafo seguinte.
 
-**§ 30** - No primeiro ano de atividade, o limite da re-
+**§ 3º** - No primeiro ano de atividade, o limite da re-
 
 REPUBLICADO NO D. OFICIAL DESTA DATA Em 27/ de / 1985 CECREIARIA DO GOVERNO
 
 ceita bruta será calculado proporcionalmente ao número de meses de - corridos entre o mês de início de atividade da empresa e 31 de dezem bro do mesmo ano.
 
-**§ 49** - A comprovação do valor da receita bruta, para fins do disposto neste artigo, sera feita anualmente, mediante a apresentação das notas de compras e comprovantes de despesa, com controle definido pelo Poder Executivo.
+**§ 4º** - A comprovação do valor da receita bruta, para fins do disposto neste artigo, sera feita anualmente, mediante a apresentação das notas de compras e comprovantes de despesa, com controle definido pelo Poder Executivo.
 
 **§ 5** 9 Em qualquer hipótese, para que a comprovação referida no parágrafo anterior seja aceita, o valor das saidas deverá registrar, sobre o valor das entradas das mercadorias durante o período, um valor adicionado, no minimo equivalente aos percentu - ais definidos pelo Poder Executivo.
 

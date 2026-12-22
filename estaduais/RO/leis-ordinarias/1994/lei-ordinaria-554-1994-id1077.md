@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 554, de 23 de março de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 —
 
 ^
@@ -31,7 +33,7 @@ operações de crédito interno de responsabilidade da admi nistração direta e
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo auto
+**Art. 1º** - Fica o Poder Executivo auto
 
 rizado, nos termos desta Lei, a contratar com a União Federal, o re financiamento de dívidas oriundas de operações de crédito interno, vencidas ou vincendas, junto a órgãos e entidades controlados dire ta ou indiretamente pela União, contraídas pelo Estado ou por suas autarquias, fundações públicas e empresas das quais detenha direta ou indiretamente o controle acionário.
 
@@ -59,9 +61,9 @@ Art. 49-0 Poder Executivo fica auto rizado a contratar o refinanciamento pelo pr
 
 **Art. 59** - Em garantia dos contratos de refinanciamento poderão ser oferecidas as receitas próprias do Esta do e de suas entidades controladas e quotas transferidas pela União, a que se referem os artigos 155, 157 e 159, incisos I "a" e II, da Constituição Federal, bem como outros bens ou direitos legalmente admitidos.
 
-**§ 19** - As receitas do Estado, próprias ou\\transferidas pela União, poderão ser vinculadas, em caráter com pléraentar, para garantia de refinanciamentos contratados diretamen te por erity-dade-s^controladas.
+**§ 1º** - As receitas do Estado, próprias ou\\transferidas pela União, poderão ser vinculadas, em caráter com pléraentar, para garantia de refinanciamentos contratados diretamen te por erity-dade-s^controladas.
 
-**§ 29** - Em caráter complementar, as re ceitas pVóprias de entidades controladas poderão constituir garan tia dos refinanciamentos a serem contratados pelo Estado.
+**§ 2º** - Em caráter complementar, as re ceitas pVóprias de entidades controladas poderão constituir garan tia dos refinanciamentos a serem contratados pelo Estado.
 
 **Art. 69** - Para cumprimento das obriga
 

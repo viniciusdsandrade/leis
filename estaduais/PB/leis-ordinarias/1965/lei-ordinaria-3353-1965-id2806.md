@@ -25,21 +25,21 @@ O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e 
 
 **Art. 2º** - Para cfeito de enquedrosento na escola especial de símbolos e voncinentos de corgos de nível universitário, o de professor ficará clascificado na letre b, do art. 4º, da Lei nº 3.347, já citada, correspon dente ao símbolo UI-}.
 
-**§ 18** - Os salários dos professores contretados licenciados
+**§ 1º** - Os salários dos professores contretados licenciados
 
 PUBLICADO NO D. OFICIAL DESTA DAJA Em. 3112-8-6511765 Em 3112-8-681 17605 Ry. u: 22-8:65
 
 - 2- eu Filosofia, Ciéncias e letras não serão inferiores aos vencinentos do sín bolo UL2, da escala especial refcrida nóste artico.
 
-**§ 28** - Os professores contratados, porém, que não possuan curso de Filosofia, Ciéncias e Letros, nas que fore: repulamente registra - dos no órgão comotente do lánistério de Educação e Cultura, perceberão salá rios correspondentes aos vencimentos do símbolo U-1.
+**§ 2º** - Os professores contratados, porém, que não possuan curso de Filosofia, Ciéncias e Letros, nas que fore: repulamente registra - dos no órgão comotente do lánistério de Educação e Cultura, perceberão salá rios correspondentes aos vencimentos do símbolo U-1.
 
-**§ 38** - Os professores que não possuan nenhum dos títulos mencionados nos 9§ 18 e 2º dêste artigo, noneados ou contratados, mas que es tejam autorizados a lecionar, pelo órgão conetente do finistório de Educa- ceo e Cultura perceberão remuneranão correspondento a dois tôrgo (2/3) dos vencinentos do símbolo UI-1.
+**§ 3º** - Os professores que não possuan nenhum dos títulos mencionados nos 9§ 18 e 2º dêste artigo, noneados ou contratados, mas que es tejam autorizados a lecionar, pelo órgão conetente do finistório de Educa- ceo e Cultura perceberão remuneranão correspondento a dois tôrgo (2/3) dos vencinentos do símbolo UI-1.
 
 **§ 4º** - Os Orientadores Educacionnis, equivarados por lei aos professores catedráticos, para efeito de enquedrarento no escala especial de sínbolos e vencimentos, ficarão classificados no forno déste ertico o seus perégrafos.
 
-**§ 58** - As Assistentes Sociais, que atualrente prestem serviços profissionais, sob contrato, terão seus salários equiparados aos vencj mentos dos cercos isolados, de provinento efetivo, e de nível universitário, de que tratei es erts. 48, letre "b" e 62 da Lei nº 3.347, de 21 de junho de 1965.
+**§ 5º** - As Assistentes Sociais, que atualrente prestem serviços profissionais, sob contrato, terão seus salários equiparados aos vencj mentos dos cercos isolados, de provinento efetivo, e de nível universitário, de que tratei es erts. 48, letre "b" e 62 da Lei nº 3.347, de 21 de junho de 1965.
 
-**§ 68** - Os professores de Arte Drematica, contretados pela Secretaria de Aducação, terño seus salários equiperados aos vencinentos dos carços isolados, de provinento efetivo e de nível uiversitério, de oue treta os ente. 49, letra "b" o 6ª da lei nº 3.347, de 21 de junho de 1965.
+**§ 6º** - Os professores de Arte Drematica, contretados pela Secretaria de Aducação, terño seus salários equiperados aos vencinentos dos carços isolados, de provinento efetivo e de nível uiversitério, de oue treta os ente. 49, letra "b" o 6ª da lei nº 3.347, de 21 de junho de 1965.
 
 **Art. 3º** - Atendendo è natureza estecial da atividade do ma fistério, a exigencia expressa no art. 9º da lei n° 3.347, de 21 de junho de 1965, adantar-se-é ens divorcos proectos en que se desdolro e responcabilida de do lestre, ficando estabelecido porén que será cricido do professor, pelo nenos, o dôbro de sue obrigação atual.
 

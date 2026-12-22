@@ -99,7 +99,7 @@ IV - prover sôbre a defesa da flora e da fauna;
 
 V - adotar medidas para prevenção e extinção de incêndios.
 
-**§ 18** - Sempre que conveniente ao interêsse público, a execução, pelo Estado, dos serviços mencionados neste artigo, terá caráter regional, com a participação dos municípios interessados, pela forma que fôr convencionada, na sua instalação e manu tenção.
+**§ 1º** - Sempre que conveniente ao interêsse público, a execução, pelo Estado, dos serviços mencionados neste artigo, terá caráter regional, com a participação dos municípios interessados, pela forma que fôr convencionada, na sua instalação e manu tenção.
 
 **§ 2°** - No desempenho de atividades administrativas inerentes à competência prevista neste artigo, evitar-se-á a duplicidade de serviços de igual natureza por órgãos estaduais e mu nicipeis.
 
@@ -175,7 +175,7 @@ m) outras matérias constitucionalmente permitidas.
 
 **§ 1º** - Quando, dentro do prezo de que trata a alínea "j", do inciso I, a Câmara funicipal não julgar as contas do Pre - feito e da Lesa, serão consideradas aprovadas as que tiverem parecer favorável do Tribunal de Contas do Estado e rejeitadas as que tiverem parecer contrário.
 
-**§ 28** - ... VETADO
+**§ 2º** - ... VETADO
 
 ##### Seção III Da instalação e da posso da Câmera
 
@@ -183,15 +183,15 @@ m) outras matérias constitucionalmente permitidas.
 
 - 8 - sequente à eleição, os vereadores se reunirão, em sessão solene, sob a presidência do mais votado entre os presentes, para compromisso e posse.
 
-**§ 12** - Estando presente a maioria absoluta dos vere adores proceder-se-á à eleição da Mesa.
+**§ 1º** - Estando presente a maioria absoluta dos vere adores proceder-se-á à eleição da Mesa.
 
-**§ 22** - Os vereadores que não tomarem posse na ses - são de que trata êste artigo, deverão fazê-lo, no prazo de 15 dias, perante o Presidente da Câmara.
+**§ 2º** - Os vereadores que não tomarem posse na ses - são de que trata êste artigo, deverão fazê-lo, no prazo de 15 dias, perante o Presidente da Câmara.
 
 **§ 3º** - Se, no prazo estabelecido no parágrafo anterior, a Câmara ainda não tiver elegido o seu Presidente, será com petente para deferir o compromisso e posse qualquer dos Juízes E- leitorais da Comarca.
 
-**§ 42** - Se qualquer dos vereadores deixar de tomar posse no prazo fixado neste artigo, sem justo motivo, aceito pela Câmara, será declarado extinto, pela Mesa, o respectivo mandato.
+**§ 4º** - Se qualquer dos vereadores deixar de tomar posse no prazo fixado neste artigo, sem justo motivo, aceito pela Câmara, será declarado extinto, pela Mesa, o respectivo mandato.
 
-**§ 58** - No ato da posse, os Vereadores deverão fazer declaração pública de bens, que será arquivada, constando da ata o seu resumo.
+**§ 5º** - No ato da posse, os Vereadores deverão fazer declaração pública de bens, que será arquivada, constando da ata o seu resumo.
 
 ##### Seção IV Das Reuniões da Câmara
 
@@ -211,7 +211,7 @@ II - extraordinariamente, quando convocada pelo Prefeito, sempre que o interêss
 
 **§ 1º** - Comprovada a impossibilidade de realização das sessões no recinto destinado a êsse fim, por falta de acesso ou por outra causa realmente impeditiva, poderão elas ser realiza das em local designado pela Mesa, fazendo-se constar da ata os mo tivos determinantes da transferência.
 
-**§ 20** - As sessões solenes poderao ser realizadas em qualquer local apropriado.
+**§ 2º** - As sessões solenes poderao ser realizadas em qualquer local apropriado.
 
 **Art. 14** - As sessões da Câmara sômente poderão ser abertas com a presença de um têrço, no mínimo, dos vereadores.
 
@@ -335,7 +335,7 @@ IX - promulgar as leis com sanção tácita ou cujo veto tenha sido rejeitado.
 
 **Art. 28** - O Vereador não perceberá remuneração pelo exercício do mandato, exceto nos casos previstos na Constituição da República, em que terá direito à percepção de subsídio nunca superi or à metade do fixado para os deputados estaduais.
 
-**§ 18** - O subsídio, dividido em parte fixa e parte variável, será estabeiecido no fim de cada legislatura para vigorar na subsequente.
+**§ 1º** - O subsídio, dividido em parte fixa e parte variável, será estabeiecido no fim de cada legislatura para vigorar na subsequente.
 
 **§ 2º** - O pagamento da parte variável do subsídio correspondera ao comparecimento efetivo do Vereador às sessões da câ - mara e à participação nas respectivas votações.
 
@@ -389,7 +389,7 @@ b) - independentemente de provocação, nos casos dos in cisos IV e V dêste art
 
 **Art. 32** - Ao vereador que solicitar, a Câmara conce derá licença, por prazo não superior a quatro meses, para tratamen to de saúde, mediante o competente atestado médico, ou, sem direi to à percepção de qubsídio, para desempenho de missão oficial.
 
-**§ 18** - Não será concedida licença requerida sem justificativa ou por prazo inferior a trinta dias.
+**§ 1º** - Não será concedida licença requerida sem justificativa ou por prazo inferior a trinta dias.
 
 **§ 2º** - O vereador que se investir em cargo de Secretário ou equivalente, na administração municipal, considerar-se-á licenciado a partir da data da posse no cargo. Artiại 33 - O funcionário público estadual ou munici - pal eleito vereador deverá:
 
@@ -409,13 +409,13 @@ II - afastar-se do serviço nos dias de sessão da Ca - mara, sem prejuizo dos v
 
 **Art. 37** - O Prefeito poderá enviar à Câmara projetos de lei sôbre qualquer matéria, os quais se o solicitar, deverão ger apreciados dentro de trinta dias, a contar do recebimento.
 
-**§ 10** - Se o Prefeito considerar urgente a matéria , poderá pedir que a apreciação do projeto se faça em quinze dias.
+**§ 1º** - Se o Prefeito considerar urgente a matéria , poderá pedir que a apreciação do projeto se faça em quinze dias.
 
-**§ 22** - Esgotados os prazos referidos neste artigo , sem que tenha havido deliberação, os projetos serão tidos como aprovados•
+**§ 2º** - Esgotados os prazos referidos neste artigo , sem que tenha havido deliberação, os projetos serão tidos como aprovados•
 
 **§ 3º** - Os prazos previstos neste artigo não corre m nos períodos de recesso da Câmara Municipal.
 
-**§ 49** - ‚E facultado ao Prefeito propor à Câmara Municipal a retificação de projetos que houver encaminhado, desde que não concluída sua votação.
+**§ 4º** - ‚E facultado ao Prefeito propor à Câmara Municipal a retificação de projetos que houver encaminhado, desde que não concluída sua votação.
 
 **Art. 38** - Aprovado o projeto de lei, será éle enviado ao Prefeito, que terá dez dias úteis, contados do seu recebimen to, para sancioná-lo. §' 18 - Decorrido o decênio, o silêncio do Prefeito im portará em sanção, cabendo ao Presidente da Câmara a promulgação da lei.
 
@@ -473,19 +473,19 @@ III - infringir qualquer das normas contidas no art. 29 desta lei.
 
 - 19 - definidas em lei federal, obedecerá ao rito estabelecido no presente artigo.
 
-**§ 10** - A denuncia escrita da infração poderá ser for mulada por qualquer eleitor, com a exposição dos fatos e a indica - ção das provas.
+**§ 1º** - A denuncia escrita da infração poderá ser for mulada por qualquer eleitor, com a exposição dos fatos e a indica - ção das provas.
 
-**§ 22** - Se o denunciante f&r Vereador, ficará impedido de votar sôbre a denúncia e de integrar a comissão processante , podendo, entretanto, completar quorum ao julgamento e praticar to - dos os atos de acusação.
+**§ 2º** - Se o denunciante f&r Vereador, ficará impedido de votar sôbre a denúncia e de integrar a comissão processante , podendo, entretanto, completar quorum ao julgamento e praticar to - dos os atos de acusação.
 
 § 3e - Se o denunciante fôr o Presidente da Câmara , passará a Presidência ao substituto legal, para os atos do proces - so, observando-se, quanto ao mais, o disposto no parágrafo anterior.
 
-**§ 42** - De posse da denúncia, o Presidente da Câmara, na primeira sessão, determinará sua leitura e consultará o Plenário sôbre o seu recebimento.
+**§ 4º** - De posse da denúncia, o Presidente da Câmara, na primeira sessão, determinará sua leitura e consultará o Plenário sôbre o seu recebimento.
 
 **§ 5º** - Decidido o recebimento, pelo voto da maioria' dos presentes, na mesma sessão será constituída a comissão proces - o s sante, com três vereadores sorteados entre os desimpedidos, quais desde logo elegerão o Presidente e o Relator.
 
-**§ 68** - Recebendo o proccsso, o Presidente da Comissão iniciará os trabalhos, dentro de cinco dias, remetendo ao denunciado cópia da denúncia e documentos que a instruirem e notificando-o para, no prazo de dez dias, apresentar defesa prévia, por escrito , indicar as provas que pretende produzir e arrolar testemunhas, até o náximo de dez.
+**§ 6º** - Recebendo o proccsso, o Presidente da Comissão iniciará os trabalhos, dentro de cinco dias, remetendo ao denunciado cópia da denúncia e documentos que a instruirem e notificando-o para, no prazo de dez dias, apresentar defesa prévia, por escrito , indicar as provas que pretende produzir e arrolar testemunhas, até o náximo de dez.
 
-**§ 78** - Se o denunciado estiver ausente do Município, a notificação far-se-≤ por edital, publicado duas vêzes no Diário O ficial do Estado, com intervalo de três dias, pelo nenos, entre una e outra publicação.
+**§ 7º** - Se o denunciado estiver ausente do Município, a notificação far-se-≤ por edital, publicado duas vêzes no Diário O ficial do Estado, com intervalo de três dias, pelo nenos, entre una e outra publicação.
 
 § 8e - Decorrido o prazo da defesa, a Conissão emiti rá parccor, dentro de cinco dias, opinando pelo prosseguimento ou arquivamento da denuncia.
 
@@ -585,7 +585,7 @@ XXVI - praticar todos os atos inerentes à função de Chefe do Executivo Munici
 
 o Presidente da Câmara.
 
-**§ 12** - O Prefeito nomeado será substituído pelo Pre sidente da Câmara, no caso de licença ou de vacência do cargo, enquanto perdurar a licença ou não tomar posse o sucessor.
+**§ 1º** - O Prefeito nomeado será substituído pelo Pre sidente da Câmara, no caso de licença ou de vacência do cargo, enquanto perdurar a licença ou não tomar posse o sucessor.
 
 **§ 2º** - O Prefeito, nomeado ou eleito, sômente poderá ausentar-se do lunicípio, sem transmitir o cargo ao substituto e sem licença da Câmara, por prazo não superior a 15 (quinze) dias.
 
@@ -595,9 +595,9 @@ o Presidente da Câmara.
 
 - 25
 
-**§ 12** - Os dados de população, para efeito do disposto neste artigo, são os correspondentes à data base do último censo.
+**§ 1º** - Os dados de população, para efeito do disposto neste artigo, são os correspondentes à data base do último censo.
 
-**§ 28** - O substituto do Prefeito, quando em exercício , perceberá subsídio igual ao daquele, vedada a percepção de qualquer outra retribuição paga pelos cofres municipais. Art.. 52 - Ao funcionário, estadual ou municipal, eleito ou nomeado Prefeito, é assegurado o direito de optar pelo vencimento ou remuneração do seu cargo efetivo.
+**§ 2º** - O substituto do Prefeito, quando em exercício , perceberá subsídio igual ao daquele, vedada a percepção de qualquer outra retribuição paga pelos cofres municipais. Art.. 52 - Ao funcionário, estadual ou municipal, eleito ou nomeado Prefeito, é assegurado o direito de optar pelo vencimento ou remuneração do seu cargo efetivo.
 
 **Art. 53** - O Prefeito, regularmente licenciado pela C&- mara, para tratamento de saúde ou afastamento a serviço do município terá direito à percepção do subsídio. TITULO III DA ADMINISTRAÇÃO LUNICIPAL
 
@@ -685,7 +685,7 @@ VI - contabilidade e finanças;
 
 VII - têrmos de responsabilidade.
 
-**§ 12** - Os livros serão abertos, rubricados e encerra dos polo Prefeito, ou pelo Fresidente da Cênera, conforne o caso , ou ainda por funcionério desigiedo per tal fin.
+**§ 1º** - Os livros serão abertos, rubricados e encerra dos polo Prefeito, ou pelo Fresidente da Cênera, conforne o caso , ou ainda por funcionério desigiedo per tal fin.
 
 **§ 2º** - Os livros referidos neste ortico poderão ser substituidos por fichas ou outro sistema, convenientemento autenti cedor.
 
@@ -703,9 +703,9 @@ VII - têrmos de responsabilidade.
 
 **Art. 68** - O uso de bens municipais por terceiros po derá ser feito mediante concessão ou permissão, conforne o aconselhe o interêsse publico.
 
-**§ 10** - A concessão de uso dependerá de lei e licita ção e far-se-á mediante contrato, sob pena de nulidade do ato.
+**§ 1º** - A concessão de uso dependerá de lei e licita ção e far-se-á mediante contrato, sob pena de nulidade do ato.
 
-**§ 29** - A permissão de uso será feita a título precá rio, por ato unilateral do Frefeito.
+**§ 2º** - A permissão de uso será feita a título precá rio, por ato unilateral do Frefeito.
 
 **Art. 69** - A utilização e administração dos bens públicos de uso especial, tais como mercados, matadouros, estações, recintos de espetáculos e campos de esportes, serão feites na forma das leis e regulamentos respectivos.
 
@@ -719,7 +719,7 @@ VII - têrmos de responsabilidade.
 
 **Art. 72** - A permissão de serviço, sempre a título precário, dependerá de ato unilateral do Prefeito, e a concessão será feita mediente autorização legislativa, licitação e contrato.
 
-**§ 19** - Serão nulas de pleno direito as permissões e as concessões, bem como quaisquer outros ajustes, feitos em desacôrdo com o estabelecido neste artigo.
+**§ 1º** - Serão nulas de pleno direito as permissões e as concessões, bem como quaisquer outros ajustes, feitos em desacôrdo com o estabelecido neste artigo.
 
 § 2ª - Os serviços permitidos ou concedidos ficarão sempre sujeitos à regulamentação e fiscalização do Município, incumbindo aos que os executem sua permanente atualização técnica e adequação às necessidades dos usuários.
 
@@ -863,9 +863,9 @@ III - delimitação da área com a descrição das respectivas divisas.
 
 **Art. 100** - Os distritos, s..lvo o da sede do município poderão ser administrados por Subprefeitos, diretamente subordinados ao Prefeito, por êste nomeados.
 
-**§ 18** - O cargo de Subprefeito será criado por lei e provido em comissão.
+**§ 1º** - O cargo de Subprefeito será criado por lei e provido em comissão.
 
-**§ 22** - O Subprefeito exercerá, nos limites do res - pectivo Distrito, as funções administrativas delegadas pelo Prefei to.
+**§ 2º** - O Subprefeito exercerá, nos limites do res - pectivo Distrito, as funções administrativas delegadas pelo Prefei to.
 
 #### Capítulo III Da instalação do Município
 
@@ -899,7 +899,7 @@ VI - O Tribunal de Justiça der provimento à representa
 
 - 37 - ção formulada pelo Procurador Geral da Justiça para assegurar a observância dos princípios da Constituição, aplicáveis aos municí pios, bem como para prover a execução da lei, ordem ou decisão judiciária, limitando-se o decreto do Goverador a suspender o ato impugnado, se essa medida bastar ao restabelecimento da normalida de;
 
-**§ 12** - A intervenção far-se-á por decreto do Governa dor, observados os seguintes requisitos:
+**§ 1º** - A intervenção far-se-á por decreto do Governa dor, observados os seguintes requisitos:
 
 I - comprovado o fato ou a conduta prevista nos inci sos I a IV, cêste artigo, o Goverador, de ofício ou mediante representação do interessado, decretará a intervenção e submeterá o
 
@@ -913,7 +913,7 @@ IV - O Interventor prestará contas dos seus atos ao Governador e da sua adminis
 
 V - no caso do inciso VI, dêste artigo, o Governador expedirá o decreto e comunicará ao Presidente do Tribunal de Justiça os efeitos da medida.
 
-**§ 28** - Cessados os motivos da intervenção, as autori dades municipais afastadas de suas funções, salvo impedimento legal, a elas reverterto, quando fôr o caso, sem prejuizo da apu - raçãoadministrativa, civil ou criminal, decorrente dos seus atos. TITULO VI DISPOSIÇÕES GERAIS E TRARSITORIAS
+**§ 2º** - Cessados os motivos da intervenção, as autori dades municipais afastadas de suas funções, salvo impedimento legal, a elas reverterto, quando fôr o caso, sem prejuizo da apu - raçãoadministrativa, civil ou criminal, decorrente dos seus atos. TITULO VI DISPOSIÇÕES GERAIS E TRARSITORIAS
 
 **Art. 106** - 0 nútero de verendores dos Lunicípios sômente serí alterado quando da prineira eleição aunicipal verifica da após a entrada em vigor desta lei.
 

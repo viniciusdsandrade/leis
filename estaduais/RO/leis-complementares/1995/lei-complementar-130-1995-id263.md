@@ -71,9 +71,9 @@ V - V E T A D O.
 
 **Art. 60** - A gratificação, ora insti tuíaa será regulamentada por Decreto do Chefe do Poder Executivo.
 
-**§ 10** - V E T A D O.
+**§ 1º** - V E T A D O.
 
-**§ 20** - Para efeito da concessao de tificação de produtividade instituída nesta Lei será exigido
+**§ 2º** - Para efeito da concessao de tificação de produtividade instituída nesta Lei será exigido
 
 .~,I.", ~?~ ~~""d ~~f --.:r,- GOVERNO DO ESTADO DE RONDÔNIA 03. professor assiduidade, cumprimento do horário de planejamento e participação de atividades pedagógicas.
 

@@ -33,21 +33,21 @@ Art. 4º - Cargo público é o conjunto de atri buições e responsabilidades de
 
 **Art. 3º** - Os servidores contratados sem con curso até a data da instituição do Regime Jurídico Onico, serão enquadrados nos planos de carreiras em quadro isolado e em extinção, os quais serão extintos a medida que vagarem.
 
-**§ 19** •- Os servidores de que trata este artigo não poderão ser prejudicados na sua remuneração que percebem, fazendo jus ainda a todas as vantagens inerentes
+**§ 1º** •- Os servidores de que trata este artigo não poderão ser prejudicados na sua remuneração que percebem, fazendo jus ainda a todas as vantagens inerentes
 
 \*
 
 aos do pessoal de carreira, sem contudo ter direito a progressão funcional.
 
-**§ 29** - Dentro de cento e vinte (120) dias, a Administração Direta, Autárquica ou Fundacional, abrirá con curso público, com inscrição obrigatória, dos servidores que trata este artigo, podendo concorrerem a cargo diferente do que exercem, na medida de suas habilitações, para que ascen dam aos cargos de carreira.
+**§ 2º** - Dentro de cento e vinte (120) dias, a Administração Direta, Autárquica ou Fundacional, abrirá con curso público, com inscrição obrigatória, dos servidores que trata este artigo, podendo concorrerem a cargo diferente do que exercem, na medida de suas habilitações, para que ascen dam aos cargos de carreira.
 
 **Art. 49** - Os servidores de cargos de provi mento temporário, são aqueles admitidos por prazo certo, para atender situação de urgência na área de saúde e educa ção, cuja duração não poderá ser por prazo superior a um ano, e somente poderá ser renovado ou readmitido uma vez.
 
-**§ 19** - A seleção dos servidores para os car gos de provimento temporários, serão realizadas com a parti cipação do sindicato da categoria, e terão vencimento e van tagem iguais aos de provimento efetivo, exceto estabilidade.
+**§ 1º** - A seleção dos servidores para os car gos de provimento temporários, serão realizadas com a parti cipação do sindicato da categoria, e terão vencimento e van tagem iguais aos de provimento efetivo, exceto estabilidade.
 
-**§ 29** - Sempre que houver necessidade de admi tir servidores de provimento temporário o Poder Executivo enviará mensagem ã Assembléia estabelecendo os cargos e quantidade de profissionais a serem admitidos, cujo projeto tramitará em regime de urgência urgentíssima.
+**§ 2º** - Sempre que houver necessidade de admi tir servidores de provimento temporário o Poder Executivo enviará mensagem ã Assembléia estabelecendo os cargos e quantidade de profissionais a serem admitidos, cujo projeto tramitará em regime de urgência urgentíssima.
 
-**§ 39** - Os cargos de provimento temporário extinguem-se automaticamente com o prazo de sua duração.
+**§ 3º** - Os cargos de provimento temporário extinguem-se automaticamente com o prazo de sua duração.
 
 **Art. 59** - Fica terminantemente vedado cometer, qualquer cargo público a pessoa admitida sem concurso, mesmo que seja contratada através de empresa de economia mista, e outras não abrangidas por este Regime Jurídico Onico, para prestarem serviços em qualquer órgão da Administração Di reta, Autárquica e Fundacional, configurando crime de res ponsabilidade tal prática.
 

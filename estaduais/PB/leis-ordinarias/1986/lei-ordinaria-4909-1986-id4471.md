@@ -41,11 +41,11 @@ Em 25: 12 / 496 Cana - =→ Edua
 
 **Art. 6º** - Fica a Secretaria da Administração, em articulação com a Procuradoria de Assistência Judiciária, autorizada a promover Concurso Interno, dentro do prazo de sessenta (60) dias, para os atuais integrantes do Grupo SAJ, cujo provimento inicial para a carreira haja ocorrido após a vigência da Lei nº 4.683/85.
 
-**§ 19** - O concurso será realizado através de Comissão composta por portaria conjunta do Secretário da Adminis - tração e do Procurador da Assistência Judiciária, aos quais caberá a sua homologação.
+**§ 1º** - O concurso será realizado através de Comissão composta por portaria conjunta do Secretário da Adminis - tração e do Procurador da Assistência Judiciária, aos quais caberá a sua homologação.
 
-**§ 29** - Os atuais integrantes do Grupo Serviço de Assistência Judiciária, enquadrados nas categorias que com - põem o referido Grupo, que possuam mais de dois (02) anos de servi ço público e/ou tenham adquirido estabilidade no serviço público, através de legislação anterior ficam desobrigados de prestação do Concurso Interno de que fala o "caput" deste artigo.
+**§ 2º** - Os atuais integrantes do Grupo Serviço de Assistência Judiciária, enquadrados nas categorias que com - põem o referido Grupo, que possuam mais de dois (02) anos de servi ço público e/ou tenham adquirido estabilidade no serviço público, através de legislação anterior ficam desobrigados de prestação do Concurso Interno de que fala o "caput" deste artigo.
 
-**§ 39** - Realizado o concurso de que trata este artigo, os aprovados, após apostilamento do respectivo título, terão fixados seus respectivos exercícios por ato Procurador da As sistência Judiciária e residirão, obrigatoriamente, nas localida - des indicadas.
+**§ 3º** - Realizado o concurso de que trata este artigo, os aprovados, após apostilamento do respectivo título, terão fixados seus respectivos exercícios por ato Procurador da As sistência Judiciária e residirão, obrigatoriamente, nas localida - des indicadas.
 
 **Art. 7º** - Ressalvados os direitos adquiridos, é vedado, na respectiva Comarca, aos integrantes do Grupo Serviço de Assistência Judiciária, a prática da advocacia que não se revis ta do caráter de assistência judiciária gratúita, sob pena de perda do cargo.
 

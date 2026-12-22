@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.374, de 27 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .,..- GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N° 1374. DE 27 DE JULHO DE 2004.
@@ -163,7 +165,7 @@ VI - amortização da dívida - 6.
 
 T GOVERNO DO ESr ADO DE RONDÔNIA GOVERNADO RIA
 
-**§ 10.** A Reserva de Contingência, prevista no inciso III do art. 5° da Lei Complementar n° 101, de 2000, será identificada pelo dígito 9 (nove) no que se refere ao grupo de natureza da despesa.
+**§ 1º.** A Reserva de Contingência, prevista no inciso III do art. 5° da Lei Complementar n° 101, de 2000, será identificada pelo dígito 9 (nove) no que se refere ao grupo de natureza da despesa.
 
 **§ 2°.** As unidades orçamentárias serão agrupadas em órgãos orçamentários, entendidos como sendo os de maior nível da classificação institucional.
 
@@ -423,7 +425,7 @@ a) 5% (cinco por cento), para Municípios com até 25.000 (vinte e cinco mil) ha
 
 b) 10% (dez por cento) para os demais.
 
-**§ 10.** Os limites mínimos de contrapartida fixados no inciso Il do caput deste artigo, poderão ser reduzidos quando os recursos transferidos pelo Estado:
+**§ 1º.** Os limites mínimos de contrapartida fixados no inciso Il do caput deste artigo, poderão ser reduzidos quando os recursos transferidos pelo Estado:
 
 I-forem oriundos de doações de organismos internacionais ou de governos estrangeiros;
 

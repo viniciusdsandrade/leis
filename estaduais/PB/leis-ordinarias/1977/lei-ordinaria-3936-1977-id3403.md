@@ -881,7 +881,7 @@ i) Concessão de direitos e vantagens. TITULO IX Da Regionalização Administrat
 
 38. cisório, ficam criadas, no Estado da Paraíba, nove (9) Distri tos Geo-Administrativos, objetivando interiorizar a ação executiva dos órgãos da Administração Direta e Autárquica.
 
-**§ 18** - Os Distritos Geo-Administrativos de que tra ta o "caput" deste artigo, terão como sede as cidades de João Pessoa, Campina Grande, Guarabira, Cuité, Monteiro, Patos, I taporanga, Cajazeiras e Catolé do Rocha.
+**§ 1º** - Os Distritos Geo-Administrativos de que tra ta o "caput" deste artigo, terão como sede as cidades de João Pessoa, Campina Grande, Guarabira, Cuité, Monteiro, Patos, I taporanga, Cajazeiras e Catolé do Rocha.
 
 **§ 2°** - O POder Executivo, mediante Decreto, delimi tará os Distritos Geo-Administrativos indicando os municípios que os integrarão.
 

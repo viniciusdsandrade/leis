@@ -35,7 +35,7 @@ Lei Federal n° 3.396, de 24 de Novembro de 1888.
 
 **§ 2°** - VETADO
 
-**§ 32** - VETADO
+**§ 3º** - VETADO
 
 **Art. 5º** - A redução de que trata o artigo anterior será re-
 

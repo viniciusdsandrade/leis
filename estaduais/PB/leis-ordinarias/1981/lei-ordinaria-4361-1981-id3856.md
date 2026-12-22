@@ -137,7 +137,7 @@ LEI N° 4.361 nos de efetivo exercício, computando-se para esse efeito, o tempo
 
 **§ 1°** - (VETADO)
 
-**§ 28** - (VETADO)
+**§ 2º** - (VETADO)
 
 **§ 3°** - (VETADO)
 

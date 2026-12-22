@@ -59,7 +59,7 @@ XXIV - apreciar e julgar, em última e definitiva instância, recursos interpost
 
 **Art. 89.** O ingresso na carreira do Ministério Público se dará no cargo de Promotor de Justiça Substituto, mediante aprovação prévia em concurso público de provas e títulos, organizado e realizado pela Procuradoria-Geral de Justiça, com a participação da Ordem dos Advogados do Brasil, compreendendo aquelas a preambular, a escrita, a oral, a de prática de tribuna c a avaliação conclusiva em curso de formação.
 
-**§ 10** omissis
+**§ 1º** omissis
 
 **§ 2°** Verificada a existência de vagas, o Procurador- Geral de Justiça convocará o Conselho Superior do Ministério Público para decidir sobre a abertura de concurso de ingresso para os cargos iniciais da carreira.
 

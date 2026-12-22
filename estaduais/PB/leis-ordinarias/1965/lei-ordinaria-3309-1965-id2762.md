@@ -25,17 +25,17 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O art. 47, da Lei nº 1.517, de 3 de setembro de 1956, passa a ter a seguinte redação: "Art. 47 - Ao receber a denúncia, o Presidente d a Comissão Especial providenciará para que a mesma seja publicada no Diá rio do Poder Legislativo, depois do que designará dia, local e hora para o interrogatório do acusado, o que se fará dentro de quinze (15) dias, contar do despacho do recebimento."
 
-**§ 19** - Quarenta e oito (48) horas após a publicação o ficial da denúncia e após a entrega, dentro dêsse prazo, de exemplares do Diário do Poder Legislativo a todos os deputados, serã a matéria in -
+**§ 1º** - Quarenta e oito (48) horas após a publicação o ficial da denúncia e após a entrega, dentro dêsse prazo, de exemplares do Diário do Poder Legislativo a todos os deputados, serã a matéria in -
 
 : 60
 
 - 2 - cluida, em primeiro lugar, na Ordem do Dia para uma discussão e votação únicas.
 
-**§ 29** - Sobre a denúncia poderá, nessa oportunida de, falar um representante de cada Partido, por vinte (20) minutos , permitida a cessão de tempo reservado aos oradores, que serão desig nados pelos líderes de bancada.
+**§ 2º** - Sobre a denúncia poderá, nessa oportunida de, falar um representante de cada Partido, por vinte (20) minutos , permitida a cessão de tempo reservado aos oradores, que serão desig nados pelos líderes de bancada.
 
 **§ 3º** - Ao relator da Comissão Especial é assegu rado o direito de falar uma (1) hora, antes ou depois dos demais ora - dores.
 
-**§ 49** - Encerrada a discussão e submetida a de - núncia a votação secreta, será ela, com a representação e os docu - mentos que a instruam, arquivada se não fôr considerada objeto de de liberação por dois terços (2/3) dos deputados que integram a Assem - bléia.ẠỗỌẠạ
+**§ 4º** - Encerrada a discussão e submetida a de - núncia a votação secreta, será ela, com a representação e os docu - mentos que a instruam, arquivada se não fôr considerada objeto de de liberação por dois terços (2/3) dos deputados que integram a Assem - bléia.ẠỗỌẠạ
 
 **Art. 3º** - O art. 53 passará a ter a seguinte redação: "Art. 53 - Decorridos os prazos de que fala o ar tigo anterior, com o libelo e com a contrariedade ou sem êles serão os autos remetidos ao Presidente da Comissão Especial, que marca - rá día para julgamento, dando imediata ciência do seu despacho ao Pre sidente da Assembléia, que convocará sessão especial para êsse fim. "
 

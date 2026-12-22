@@ -59,7 +59,7 @@ b) Diretoria Técnica
 
 las disposições do Estatuto dos Servidores Públicos Civis do Estado da Paraíba - Lei Complementar no 39, de 26 de dezembro de 1985, e demais normas atinentes aos Servidores Públicos em Geral.
 
-**§ 28** - Os cargos de provimento efetivo ne-
+**§ 2º** - Os cargos de provimento efetivo ne-
 
 cessários ao desenvolvimento das atividades fins da FUMEP, serão criados por Lei especifica de acordo com o plano de cargos geral do Poder Executivo.
 

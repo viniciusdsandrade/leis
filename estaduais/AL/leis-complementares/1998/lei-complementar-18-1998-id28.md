@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A Região Metropolitana de Maceió, é a unida de organizacional, geoeconômica, social e cultural constituida pelo agrupamento dos municípios de Barra de Santo Antônio, Barra de São Miguel: Coqueiro Sêco; Maceió; Marechal Deodoro; Messias; Pari pueira; Pilar; Rio Largo; Santa Luzia do Norte e Satuba, para integrar a organização, o planejamento e a execução de funções públi cas de interesse comum.
 
-**Art. 29** - A ampliação da Região Metropolitana de Maceió está condicionada ao atendimento dos seguintes requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência:
+**Art. 2º** - A ampliação da Região Metropolitana de Maceió está condicionada ao atendimento dos seguintes requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência:
 
 I - evidência ou tendência de conurbação;
 
@@ -33,7 +33,7 @@ III - existência de relação de integração funcional de natureza sócio-econ
 
 municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos agentes públicos, a R.M.M. poderá ser dividida em sub-regiões, devendo para tanto formar consórcios in termunicipais.
 
-**Art. 30** - Para os efeitos desta Lei, considera-se: - ámbito metropolitano, o território abrangudo pela Região Metropolitana de Macció, compreendendo a Cidade Matropolitana e a Zona Rural;
+**Art. 3º** - Para os efeitos desta Lei, considera-se: - ámbito metropolitano, o território abrangudo pela Região Metropolitana de Macció, compreendendo a Cidade Matropolitana e a Zona Rural;
 
 II - Cidade Metropolitana, o conjunto de áreas urbaniza- das, conurbado ou não, dentro do âmbito metropolitano;
 
@@ -137,9 +137,9 @@ Maceió. Parágrafo Unico - O Conselho de Desenvolvimento da Região Metropolita
 
 **§1°** - As deliberações do Conselho de Desenvolvimento da Re gião Metropolitana de Maceió serão sempre precedidas por manifesta ções formais das Câmaras Técnicas Setoriais.
 
-**§29** - As Câmaras Técnicas Setoriais serão compostas de 12 (doze) membros, sendo 06 (seis) representantes do setor público, 02 (dois) do segmento empresarial, 02 (dois) do segmento acadêmico-pro fissional e 02 (dois) da comunidade. 1751
+**§2º** - As Câmaras Técnicas Setoriais serão compostas de 12 (doze) membros, sendo 06 (seis) representantes do setor público, 02 (dois) do segmento empresarial, 02 (dois) do segmento acadêmico-pro fissional e 02 (dois) da comunidade. 1751
 
-**§39** - As Câmaras Técnicas Setoriais serão criadas e regula mentadas por Resolução do Conselho de Desenvolvimento da Região Metropolitana de Maceió.
+**§3º** - As Câmaras Técnicas Setoriais serão criadas e regula mentadas por Resolução do Conselho de Desenvolvimento da Região Metropolitana de Maceió.
 
 **§4º** - Cada Câmara será presidida por um dos seus membros, es colhidos em votação interna, homologada pelo Presidente do Conselho de Desenvolvimento da Região Metropolitana.
 

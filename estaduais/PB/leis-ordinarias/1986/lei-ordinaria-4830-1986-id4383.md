@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - É fixado em Cz$ 2.340,00 (dois mil, trezen tos e quarenta cruzados) o valor do soldo do Coronel - ativo e inati vo - símbolo PM-14, da Polícia Militar.
 
-**§ 19** - O valor do soldo dos demais postos ou gradua ções da Polícia Militar obedecerá aos índices de Escalonamento Verti cal fixados no Anexo a que se refere o artigo 112, e seu paragrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
+**§ 1º** - O valor do soldo dos demais postos ou gradua ções da Polícia Militar obedecerá aos índices de Escalonamento Verti cal fixados no Anexo a que se refere o artigo 112, e seu paragrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
 
-**§ 28** - A conversão em cruzados do valor do soldo dos Policiais-Militares - ativos e inativos - obedecerá, excepcionalmente, a conversão paritária de que trata o § 19, do artigo 18, do Decre to-Lei n° 2.284/86.
+**§ 2º** - A conversão em cruzados do valor do soldo dos Policiais-Militares - ativos e inativos - obedecerá, excepcionalmente, a conversão paritária de que trata o § 19, do artigo 18, do Decre to-Lei n° 2.284/86.
 
 17 06 86 Rup . 18.07.86
 
@@ -55,9 +55,9 @@ E. P. - Secretaria do Governo Fls. 03
 
 VIII - o valor da parcela correspondente à vantagem pessoal de que trata o artigo 58, parágrafo único, da : Lei n° 4.585/84, alterado pela Lei n8 4.647/84.
 
-**§ 18** - ... VETADO.
+**§ 1º** - ... VETADO.
 
-**§ 20** - Em face da aplicação uniforme dos dispositi vos do Decreto-Lei n° 2.284/86, os proventos dos servidores civis inativos serão expressos em cruzados, observando-se os mesmos indi ces de conversão aplicados aos servidores em atividade e respeita dos, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções estabelecidas no § 18, do artigo 73, da Constituição do Estado da Paraíba.
+**§ 2º** - Em face da aplicação uniforme dos dispositi vos do Decreto-Lei n° 2.284/86, os proventos dos servidores civis inativos serão expressos em cruzados, observando-se os mesmos indi ces de conversão aplicados aos servidores em atividade e respeita dos, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções estabelecidas no § 18, do artigo 73, da Constituição do Estado da Paraíba.
 
 **Art. 5º** - Os serventuários da justiça que passarem à inatividade a partir da vigência desta Lei, perceberão proventos expressos em cruzados de acordo com o Anexo XXIV, Tabela 1 a 4. Parágrafo Unico - Obedecida a respectiva classificação funcional, os serventuários da justiça aposentados terão seus proventos reajustados para os valores fixados no "caput" deste arti 90.
 
@@ -67,9 +67,9 @@ VIII - o valor da parcela correspondente à vantagem pessoal de que trata o arti
 
 E. P. - Secretaria do Governo Fls. 04 maticamente pela variação acumulada do IPC, toda vez que tal acumula ção atingir ou ultrapassar 20% (vinte por cento), observada a parte final do artigo 68.
 
-**§ 19** - 0 reajustamento extraordinário e automático instituído neste artigo será considerado como antecipação salarial , e incorporado à retribuição dos servidores nos reajustamentos futu ros, concedidos na data-base fixada no artigo 69.
+**§ 1º** - 0 reajustamento extraordinário e automático instituído neste artigo será considerado como antecipação salarial , e incorporado à retribuição dos servidores nos reajustamentos futu ros, concedidos na data-base fixada no artigo 69.
 
-**§ 28** - Para efeito de implantação do reajustamento tratado neste artigo, fica o Chefe do Poder Executivo autorizado a expedir, por Decreto, as tabelas explicativas referentes aos índices de reajustamento.
+**§ 2º** - Para efeito de implantação do reajustamento tratado neste artigo, fica o Chefe do Poder Executivo autorizado a expedir, por Decreto, as tabelas explicativas referentes aos índices de reajustamento.
 
 **Art. 8º** - É extinto o ciclo semestral para o reajus tamento geral dos servidores estaduais, instituídos pelo artigo 59, da Lei n° 4.780, de 10 de dezembro de 1985.
 
@@ -77,13 +77,13 @@ E. P. - Secretaria do Governo Fls. 04 maticamente pela variação acumulada do I
 
 **Art. 10** - O enquadramento de servidores estaduais em quadros, grupos ocupacionais ou regime jurídico diversos aos que pertencerem fica suspenso temporariamente, e somente poderá ser de ferido se não acarretar aumento de despesas para o erário estadual nem, em qualquer hipótese, constituir decesso salarial para o servi dor . situa
 
-**§ 18** - Excepcionalmente, e para atender a ções existentes à data desta Lei, as diferenças porventura verifica das a maior em processo de enquadramento constituir-se-ão em vanta gem pessoal, identificável nominalmente, reajustável e incorporável ao provento de aposentadoria, a qual será caracterizada por índice percentual em relação ao vencimento do cargo correspondente.
+**§ 1º** - Excepcionalmente, e para atender a ções existentes à data desta Lei, as diferenças porventura verifica das a maior em processo de enquadramento constituir-se-ão em vanta gem pessoal, identificável nominalmente, reajustável e incorporável ao provento de aposentadoria, a qual será caracterizada por índice percentual em relação ao vencimento do cargo correspondente.
 
-**§ 29** - O disposto no parágrafo anterior aplica-se à vantagem pessoal de que trata o artigo 59, parágrafo único, da
+**§ 2º** - O disposto no parágrafo anterior aplica-se à vantagem pessoal de que trata o artigo 59, parágrafo único, da
 
 Lei n° 4.585/84, alterado pela Lei n° 4.647/84.
 
-**§ 39** - Os procedimentos relativos a enquadramento de servidores estaduais com base na legislação atualmente em vigor, será reiniciado no prazo de 90 (noventa) dias, contados d data da
+**§ 3º** - Os procedimentos relativos a enquadramento de servidores estaduais com base na legislação atualmente em vigor, será reiniciado no prazo de 90 (noventa) dias, contados d data da
 
 E. P. - Secretaria do Governo Fls. 05 publicação desta Lei, na forma a ser definida em regulamento.
 

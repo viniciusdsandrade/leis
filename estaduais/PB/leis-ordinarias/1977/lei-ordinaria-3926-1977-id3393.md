@@ -63,9 +63,9 @@ em vigor no último mês de exercício. Parágrafo Unico - A partir da vigência
 
 **Art. 15** - Os salários dos servidores da Administração Direta do Poder Executivo e da Secretaria do Tribunal de Contas, contratados pelo regi me da Consolidação das Leis do Trabalho (CLT) ficam majorados em 30% (trinta por cento).
 
-**§ 19** - Não farão jus ao reajustamento previsto neste artigo, os servidores admitidos ou que tiverem seus contratos de trabalho renovados ha menos de um (1) ano, contado da vigência desta lei, exceto os que percebem sala rio inferior ao minimo vigente para o Estado.
+**§ 1º** - Não farão jus ao reajustamento previsto neste artigo, os servidores admitidos ou que tiverem seus contratos de trabalho renovados ha menos de um (1) ano, contado da vigência desta lei, exceto os que percebem sala rio inferior ao minimo vigente para o Estado.
 
-**§ 29** - No caso do parágrafo anterior, a majoração serã auto maticamente atribuída, à proporção que o servidor venha a completar um (1) ano da admissão ou da renovação do contrato.
+**§ 2º** - No caso do parágrafo anterior, a majoração serã auto maticamente atribuída, à proporção que o servidor venha a completar um (1) ano da admissão ou da renovação do contrato.
 
 **Art. 16** - Os valores das gratificações pela representação de gabinete são majorados em 30% (trinta por cento).
 

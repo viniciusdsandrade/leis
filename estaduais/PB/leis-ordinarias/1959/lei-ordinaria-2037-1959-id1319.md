@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criada a Taxa de Recuperação E conômica, à base de 3,50% (três e cinquenta centésimos por cen to), a ser cobrada nas transações de qualquer natureza realizadas no Estado da Paraíba, na forma da presente Lei.
 
-**§ 19** - O produto da taxa ora criada terá apli cação na execução do programa de Recuperação Econômica da Paraíba, dentro das diretrizes gerais da OPENO (Operação Mordes te) sob controle e fiscalização da Chefia do Executivo atra - vés do Conselho Estadual do Desenvolvimento.
+**§ 1º** - O produto da taxa ora criada terá apli cação na execução do programa de Recuperação Econômica da Paraíba, dentro das diretrizes gerais da OPENO (Operação Mordes te) sob controle e fiscalização da Chefia do Executivo atra - vés do Conselho Estadual do Desenvolvimento.
 
 § 2ª - O Poder Executivo depositara o produto líquido da arrecadação em estabelecimento oficial de crédito local, em conta especial, à disposição do programa mencionado no parágrafo anterior.
 

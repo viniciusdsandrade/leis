@@ -63,19 +63,19 @@ XXV - ..
 
 XXVI - apresentar à Assembléia Legislativa, anualmen te, até 30 (trinta) dias após a abertura da Sessão Legislativa subsequente ao exercício fi nenceiro, a prestação de contas de sua adminis tração, acompanhada de minucioso relatório de suas atividades no exercício anterior, deven do tais contas, como o relatório, merecerem Pa recer de uma Comissão Especial para esse fim designada, que, por sua vez, serão submetidos à apreciação e deliberação do Plenário da AS sembléia Legislativa.
 
-**§ 18** -
+**§ 1º** -
 
-**§ 28** -
+**§ 2º** -
 
-**§ 39** - A realização de auditorias financeiras e orga mentárias, inspeções e perícias - diretas ou indiretas - om órgãos da administração esta dual, quando revestirem a característica espe cial de controle prévio e concomitante pelo
+**§ 3º** - A realização de auditorias financeiras e orga mentárias, inspeções e perícias - diretas ou indiretas - om órgãos da administração esta dual, quando revestirem a característica espe cial de controle prévio e concomitante pelo
 
 Fls. 04 Tribunal de Contas, dependerá de autorização ou requisição da Assembléia Legislativa.
 
-**§ 49** - As inspeções ordinárias serão subsequentes realizadas de ofício, e destinar-se-ão aos es clarecimentos necessários sobre dúvidas e omis sões contidas nas respectivas contas.
+**§ 4º** - As inspeções ordinárias serão subsequentes realizadas de ofício, e destinar-se-ão aos es clarecimentos necessários sobre dúvidas e omis sões contidas nas respectivas contas.
 
-**§ 50** - As inspeções extraordinárias - prévias ou coco mitantes - serão realizadas por determinação da Presidência após a autorização da Assem bléia Legislativa, e destinar-se-ão a apuração de denúncias relativas a matéria de ordem financeira e orçamentária.
+**§ 5º** - As inspeções extraordinárias - prévias ou coco mitantes - serão realizadas por determinação da Presidência após a autorização da Assem bléia Legislativa, e destinar-se-ão a apuração de denúncias relativas a matéria de ordem financeira e orçamentária.
 
-**§ 69** - As inspeções especiais somente se realização por requisição da Assembléia Legislativa.
+**§ 6º** - As inspeções especiais somente se realização por requisição da Assembléia Legislativa.
 
 **Art. 30** - A auditoria financeira e orçamentária que será exercida subsequentemente sobre as contas das unidades administrativas dos três Poderes do Estado e das Prefeituras e Câmaras Municipais, tem por fim a fiscalização das pessoas sujei tas à jurisdição administrativa do Tribunal , conforme o disposto nos artigos 21 e 22 desta
 
@@ -95,9 +95,9 @@ Fls. 05 sabilidade administrativa, civil e penal do in frator.
 
 **Art. 32** - Nenhum processo, documento ou informação rela tiva a execução de atos de administração finan ceira e orçamentária poderá ser sonegado ao Tribunal em suas inspeções, sob qualquer pre texto.
 
-**§ 19** - Em caso de sonegação, o Tribunal concederá pra zo razoável para a apresentação da documenta ção ou informação desejada, e, não sendo aten dido, comunicará o fato a autoridade competen te do Poder do Estado ao qual estiver subordi nado o órgão inspecionado, para conhecer.
+**§ 1º** - Em caso de sonegação, o Tribunal concederá pra zo razoável para a apresentação da documenta ção ou informação desejada, e, não sendo aten dido, comunicará o fato a autoridade competen te do Poder do Estado ao qual estiver subordi nado o órgão inspecionado, para conhecer.
 
-**§ 29** - Persistindo o não atendimento o Tribunal repre sentará à Assembléia Legislativa ou Câmaras Mu nicipais, para as providências cabíveis.
+**§ 2º** - Persistindo o não atendimento o Tribunal repre sentará à Assembléia Legislativa ou Câmaras Mu nicipais, para as providências cabíveis.
 
 Art. 33
 

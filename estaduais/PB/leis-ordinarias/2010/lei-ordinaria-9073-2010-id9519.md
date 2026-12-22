@@ -57,9 +57,9 @@ b) das Comarcas de Bayeux, de Santa RIta, de Cabedelo, de Patos, de Sousa, de Gu
 
 c) das demais comarcas, por, no mínime, um Técnico Judiciário/Área Administrativa.
 
-**§ 10** A Central de Mandados será chefiada por um dos Técnicos Judiciário/Área Administrativa, lotado' na respectiva comarca, designado pela Presidência do Tribunal de Justiça, após'prévia indicação do diretor do fórum.
+**§ 1º** A Central de Mandados será chefiada por um dos Técnicos Judiciário/Área Administrativa, lotado' na respectiva comarca, designado pela Presidência do Tribunal de Justiça, após'prévia indicação do diretor do fórum.
 
-**§ 20** A critério da Administração, o Técnico Judiciário - ES]Jecialidade Execução· de Mandados - poderá atuar, internamente, nas Centrais de Mandado.
+**§ 2º** A critério da Administração, o Técnico Judiciário - ES]Jecialidade Execução· de Mandados - poderá atuar, internamente, nas Centrais de Mandado.
 
 III - as Centrais de Distribuição:
 

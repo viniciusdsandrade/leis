@@ -29,13 +29,13 @@ II - reprodutores e matrizes destinados melhoria da qualidade zootécnica do reb
 
 III - fertilizantes e corretivos destinados à recuperação da fertilidade do solo.
 
-**§ 19** - O financiamento poderá ser concedi do a produtor individual, quando se referir a custeio de culturas
+**§ 1º** - O financiamento poderá ser concedi do a produtor individual, quando se referir a custeio de culturas
 
 alimentares, paióis destinados à guarda da produção e a gado leitei ro.
 
-**§ 29** - A movimentação de fundos em decor rência desta Lei, far-se-á exclusivamente por intermédio do Banco do Estado de Rondônia S/A - BERON.
+**§ 2º** - A movimentação de fundos em decor rência desta Lei, far-se-á exclusivamente por intermédio do Banco do Estado de Rondônia S/A - BERON.
 
-**Art. 39** - Serão submetidos à prévia análi se e aprovação, os pedidos formulados por cooperativas, associações e grupos de agricultores, desde que contenham, no mínimo, as seguin tes informações:
+**Art. 3º** - Serão submetidos à prévia análi se e aprovação, os pedidos formulados por cooperativas, associações e grupos de agricultores, desde que contenham, no mínimo, as seguin tes informações:
 
 I - denominação da entidade representati va, se for o caso;
 
@@ -45,18 +45,18 @@ III - tipo de benefício pleiteado;
 
 IV - objetivo do benefício pleiteado,
 
-**Art. 40** - A administração do Fundo Esta dual de Apoio ao Pequeno Produtor Rural-FAPP, será exercida pela Se cretaria de Estado da Agricultura, cujo titular designara um grupo de servidores de elevado nível técnico para proceder à análise dos pedidos apresentados na forma do artigo 3º desta Lei.
+**Art. 4º** - A administração do Fundo Esta dual de Apoio ao Pequeno Produtor Rural-FAPP, será exercida pela Se cretaria de Estado da Agricultura, cujo titular designara um grupo de servidores de elevado nível técnico para proceder à análise dos pedidos apresentados na forma do artigo 3º desta Lei.
 
-**Art. 59** - O benefício de que trata esta Lei, uma vez aprovado pelo Secretário de Estado da Agricultura, se rá consubstanciado em convênio ou termo de acordo, segundo as nor mas estaduais pertinentes.
+**Art. 5º** - O benefício de que trata esta Lei, uma vez aprovado pelo Secretário de Estado da Agricultura, se rá consubstanciado em convênio ou termo de acordo, segundo as nor mas estaduais pertinentes.
 
-**Art. 69** - A movimentação e a prestação de contas do Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP obe decerão às normas da administração, na forma da legislação vigente.
+**Art. 6º** - A movimentação e a prestação de contas do Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP obe decerão às normas da administração, na forma da legislação vigente.
 
 **Parágrafo único** - O reembolso ao Fundo tadual de Apoio ao Pequeno Produtor Rural-FAPP poderá ser efetuado "in natura", se houver previsão no convênio ou termo de acordo.
 
-**Art. 79** - Os recursos destinados à execu ção da presente Lei serão os constantes do orçamento do Estado, cor respondentes a uma dotação nunca inferior a 5% (cinco por cento) do total da arrecadação estadual, bem como aqueles que forem obtidos através de convênio, doações, legados e contribuições.
+**Art. 7º** - Os recursos destinados à execu ção da presente Lei serão os constantes do orçamento do Estado, cor respondentes a uma dotação nunca inferior a 5% (cinco por cento) do total da arrecadação estadual, bem como aqueles que forem obtidos através de convênio, doações, legados e contribuições.
 
-**Art. 89** - O Poder Executivo regulamentará o Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP, dentro de 30 (trinta) dias, a partir da publicação da presente Lei.
+**Art. 8º** - O Poder Executivo regulamentará o Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP, dentro de 30 (trinta) dias, a partir da publicação da presente Lei.
 
-**Art. 99** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 9º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em con trário. Porto Velho, de novembro de 1,985. г1д.1 ANGELO ANGELIN Governador

@@ -65,7 +65,7 @@ IV - Grupo de Vencimentos D, que com preende os subgrupos de 1 a 4, corresponden
 
 **Parágrafo único** - Na aplicação das Ta belas de Vencimentos de que trata esta lei, o funcionário que for lo calizado em referência, cujo valor percebido seja superior ao fixado, terá este, nominalmente, identificado como vantagem pessoal, reajustá vel, sempre que houver majoração de caráter geral para o funcionalis mo estadual. DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
-**Art. 79** - As Tabelas de Vencimentos de que trata o parágrafo unico do art. 19, serão reajustados de acordo com a política salarial fixada na forma abaixo:
+**Art. 7º** - As Tabelas de Vencimentos de que trata o parágrafo unico do art. 19, serão reajustados de acordo com a política salarial fixada na forma abaixo:
 
 I - a data base para reajuste dos ven cimentos e proventos dos funcionários ativos e inativos do Poder Exe cutivo é 10 de majo de cada ano;
 
@@ -77,11 +77,11 @@ Ato de Disposições Transitórias da Constituição Federal;
 
 III - VETADO.
 
-**Art. 80** - Não será paga, sob qualquer pretexto, gratificação ou vantagem ao funcionário, além das determi nadas em Lei ou por decisão judicial, devendo os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela dar ciência imediata ao Tribunal de Contas do Es tado, sob pena de responsabilidade solidária.
+**Art. 8º** - Não será paga, sob qualquer pretexto, gratificação ou vantagem ao funcionário, além das determi nadas em Lei ou por decisão judicial, devendo os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela dar ciência imediata ao Tribunal de Contas do Es tado, sob pena de responsabilidade solidária.
 
 **Parágrafo único** - Os órgãos de contro le interno promoverão a responsabilidade dos dirigentes dos órgãos e entidades que permitirem a acumulação ilícita, para aplicação das san ções cabiveis.
 
-**Art. 90** - Constarão dos anexos, além dos vencimentos, as gratificações e vantagens a que fizerem jus ocupantes dos cargos em carreira segundo a Lei Complementar relativa aos Planos de Carreira e a do Estatuto dos Funcionários Públicos Civis do Estado de Rondônia.
+**Art. 9º** - Constarão dos anexos, além dos vencimentos, as gratificações e vantagens a que fizerem jus ocupantes dos cargos em carreira segundo a Lei Complementar relativa aos Planos de Carreira e a do Estatuto dos Funcionários Públicos Civis do Estado de Rondônia.
 
 **Art. 10** - 0 disposto no artigo anterior aplica-se no que couber aos Poderes Legislativo e Judiciário, Tribunal de Contas e Ministério Público.
 

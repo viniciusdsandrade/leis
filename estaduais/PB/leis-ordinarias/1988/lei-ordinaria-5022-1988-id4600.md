@@ -61,9 +61,9 @@ II - Os sucessivos exames gerais de personalida de e projetivos.
 
 Fls. 03 CAPITULO I DISPOSIÇÕES GERAIS colaboração
 
-**Art. 89** - A disciplina consiste na com a ordem, na obediência às determinações das autoridades e seus agentes e no desempenho do trabalho. Parágrafo Unico - A disciplina deve incentivar o condenado ao hábito da ordem e ao sentimento de respeito ao seme lhante.
+**Art. 8º** - A disciplina consiste na com a ordem, na obediência às determinações das autoridades e seus agentes e no desempenho do trabalho. Parágrafo Unico - A disciplina deve incentivar o condenado ao hábito da ordem e ao sentimento de respeito ao seme lhante.
 
-**Art. 90** - Não haverá falta nem sanção discipli nar sem expressa e anterior previsão legal ou regulamentar.
+**Art. 9º** - Não haverá falta nem sanção discipli nar sem expressa e anterior previsão legal ou regulamentar.
 
 #### CAPÍTULO II DAS FALTAS
 
@@ -137,15 +137,15 @@ I - na própria cela;
 
 II - em cela de segurança que contenha dormitó rio, aparelho sanitário e lavatório.
 
-**§ 19** - 0 isolamento não poderá exceder a
+**§ 1º** - 0 isolamento não poderá exceder a
 
 (trinta) dias;
 
-**§ 29** - O início do isolamento ser sempre comu nicado ao Juiz da Execução Penal;
+**§ 2º** - O início do isolamento ser sempre comu nicado ao Juiz da Execução Penal;
 
-**§ 39** - O condenado ou preso provisório, subme tido a isolamento, terá visita médica, com anotação de ficha, receberá banho de sol de, pelo menos, 01 (uma) hora por dia;
+**§ 3º** - O condenado ou preso provisório, subme tido a isolamento, terá visita médica, com anotação de ficha, receberá banho de sol de, pelo menos, 01 (uma) hora por dia;
 
-**§ 49** - A advertência verbal, a repreensão e suspensão ou restrição de direitos são aplicadas pelo Diretor do Estabelecimento; o isolamento, pelo Conselho Disciplinar.
+**§ 4º** - A advertência verbal, a repreensão e suspensão ou restrição de direitos são aplicadas pelo Diretor do Estabelecimento; o isolamento, pelo Conselho Disciplinar.
 
 **Art. 19** - No prontuário e na ficha individual do preso e do internado constarão as faltas cometidas e as san ções disciplinares impostas.
 
@@ -275,9 +275,9 @@ III - ter idoneidade moral e reconhecida aptidão, para o desempenho da função
 
 **Art. 41** - A escolha do pessoal administrativo e especializado, de instrução tecnica e de segurança, atenderá à vo cação, preparação profissional e antecedentes pessoais do candida to.
 
-**§ 19** - O ingresso do pessoal penitenciário, bem como a progressão e ascenção funcional dependerão de cursos espe cíficos de formação, procedendo-se à reciclagem periódica dos ser vidores em exercício.
+**§ 1º** - O ingresso do pessoal penitenciário, bem como a progressão e ascenção funcional dependerão de cursos espe cíficos de formação, procedendo-se à reciclagem periódica dos ser vidores em exercício.
 
-**§ 29** - No estabelecimento para mulher, somente se permitirá o trabalho de pessoal do sexo feminino, salvo, quan do se tratar de pessoal técnico especializado e de segurança ex terna. TITULO V DOS ESTABELECIMENTOS PENAIS
+**§ 2º** - No estabelecimento para mulher, somente se permitirá o trabalho de pessoal do sexo feminino, salvo, quan do se tratar de pessoal técnico especializado e de segurança ex terna. TITULO V DOS ESTABELECIMENTOS PENAIS
 
 **Art. 42** - Os estabelecimentos penais são as Pe
 
@@ -289,13 +289,13 @@ Fls. 10 nitenciárias, Colônias Agrícolas Industriais ou similares, Casa de Al
 
 **Art. 44** - Ficam criados, na Secretaria da Justi ça, serviços especiais de Assistência Médica e Para-Médica, Jurí dica, Psicológica, Religiosa e Assistência Social aos presidia rios.
 
-**§ 10** - Os serviços referidos neste artigo, fica rão subordinados à Coordenadoria do Sistema Penitenciário, na for ma prevista no Regulamento.
+**§ 1º** - Os serviços referidos neste artigo, fica rão subordinados à Coordenadoria do Sistema Penitenciário, na for ma prevista no Regulamento.
 
-**§ 29** - 0 provimento dos cargos será mediante concurso público de provas e titulos, submetidos ainda os ocupan tes, ao regime de dedicação exclusiva.
+**§ 2º** - 0 provimento dos cargos será mediante concurso público de provas e titulos, submetidos ainda os ocupan tes, ao regime de dedicação exclusiva.
 
 **§ 3º** - O servidor público, com exercício nos es tabelecimentos penitenciários e de internamento, que mantenha con tato direto e permanente, com presos e internados, fará jus à gra tificação de risco de vida, na forma prevista em Lei.
 
-**§ 49** - Em nenhuma hipótese poderá ser colocado a disposição de outro órgão, mesmo da Secretaria da Justiça, pessoal referido no parágrafo 3º do artigo 43.
+**§ 4º** - Em nenhuma hipótese poderá ser colocado a disposição de outro órgão, mesmo da Secretaria da Justiça, pessoal referido no parágrafo 3º do artigo 43.
 
 **Art. 45** - 0 Conselho Penitenciário dos Estados passará a integrar a estrutura da Secretaria da Justiça.
 

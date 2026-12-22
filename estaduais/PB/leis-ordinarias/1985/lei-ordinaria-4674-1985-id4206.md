@@ -21,15 +21,15 @@ LEI N.° 4.674 , de 09 de de 1985 janeiro Dispõe sobre a remuneração dos Po l
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 18 - O policial-militar que for reformado por incapacidade definitiva para o serviço, mediante laudo da Junta Médica da Corporação, terá seus proventos correspondentes ao soldo integral do posto ou da graduação do ato de reforma, com base na legislação em vigor, além das gratificações incorporáveis a que fizer jus. Artigo 29 - O policial-militar transferido para a reser va remunerada ou reformado e que venha a perceber remuneração inferior a quatro (4) vezes o soldo do posto ou da graduação, fará jus a uma complemen tação correspondente ao valor da diferença verificada.
 
-**§ 19** - A complementação instituída neste artigo só é de vida ao policial-militar enquadrado em qualquer das situações seguintes:
+**§ 1º** - A complementação instituída neste artigo só é de vida ao policial-militar enquadrado em qualquer das situações seguintes:
 
 I - transferido para a reserva remunerada, a pedido por contar trinta (30) ou mais anos de serviço;
 
 II - transferido para a reserva remunerada por ter atin gido o limite legal de idade do posto ou da graduação.
 
-**§ 28** - A vantagem prevista neste artigo será paga a tí tulo de Complementação de Proventos.
+**§ 2º** - A vantagem prevista neste artigo será paga a tí tulo de Complementação de Proventos.
 
-**§ 39** - A Complementação de Proventos é extensiva aos policiais-militares que já se encontram na inatividade, desde que enquadra dos em qualquer das situações previstas no § 18, deste artigo.
+**§ 3º** - A Complementação de Proventos é extensiva aos policiais-militares que já se encontram na inatividade, desde que enquadra dos em qualquer das situações previstas no § 18, deste artigo.
 
 Artigo 30 - 0 policial-militar que tenha exerci do exerça ou venha a exercer, por nomeação, o cargo de Comandante- Geral da Polícia Militar do Estado, ou de Secretário-Chefe do Gabinete Militar ou Casa Militar do Governador que esteja ou venha a in gressar na inatividade, terá direito a incorporar aos seus proven - tos o valor da gratificação de representação atribuída ao nível ou símbolo do cargo, desãe que o exercício compreenda período superior a um (1) ano.
 

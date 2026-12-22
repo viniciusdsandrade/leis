@@ -383,17 +383,17 @@ VI - Procuradorias Regionais
 
 VII - Departamento de Administração
 
-**§ 10** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercício, o qual substitui- ra o Advogado Geral do Estado em suas faltas e impedimentos.
+**§ 1º** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercício, o qual substitui- ra o Advogado Geral do Estado em suas faltas e impedimentos.
 
-**§ 29** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
+**§ 2º** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
 
-**§ 39** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas da Procuradoria Geral do Estado.
+**§ 3º** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas da Procuradoria Geral do Estado.
 
-**§ 49** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su gerindo medidas de racionalização e eficiência dos serviços, bem como para apurar as infrações disciplinares dos Procurado res do Estado.
+**§ 4º** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su gerindo medidas de racionalização e eficiência dos serviços, bem como para apurar as infrações disciplinares dos Procurado res do Estado.
 
-**§ 59** - O Centro de Estudos terá por finalidade o treinamento e o aperfeiçoamento do pessoal da Advocacia Geral do Estado, a organização e manutenção de biblioteca especializada, a edição de estudos jurídicos e boletins periódicos, bem como outras atividades de ordem jurídico-cultural do interesse do Sistema.
+**§ 5º** - O Centro de Estudos terá por finalidade o treinamento e o aperfeiçoamento do pessoal da Advocacia Geral do Estado, a organização e manutenção de biblioteca especializada, a edição de estudos jurídicos e boletins periódicos, bem como outras atividades de ordem jurídico-cultural do interesse do Sistema.
 
-**§ 69** - As Procuradorias Regionais exercerão, na circunscrição territorial respectiva, todas as funções atribuí - das à Procuradoria Geral do Estado. CAPITULO III DO ADVOGADO GERAL DO ESTADO
+**§ 6º** - As Procuradorias Regionais exercerão, na circunscrição territorial respectiva, todas as funções atribuí - das à Procuradoria Geral do Estado. CAPITULO III DO ADVOGADO GERAL DO ESTADO
 
 **Art. 12** - O Advogado Geral do Estado é o chefe da Advocacia Geral do Estado e da Procuradoria Geral do Estado , tendo prerrogativas e remuneração de Secretário do Estado.
 
@@ -411,13 +411,13 @@ VI - Procuradorias Regionais
 
 VII - Departamento de Administração
 
-**§ 19** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercício, o qual substituirá o Advogado Geral do Estado em suas faltas e impedimentos.
+**§ 1º** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercício, o qual substituirá o Advogado Geral do Estado em suas faltas e impedimentos.
 
-**§ 29** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
+**§ 2º** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
 
-**§ 39** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas da Procuradoria Geral do Estado.
+**§ 3º** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas da Procuradoria Geral do Estado.
 
-**§ 49** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su serviços, gerindo medidas de racionalização e eficiência dos bem como para apurar as infrações disciplinares dos Procurado res do Estado.
+**§ 4º** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su serviços, gerindo medidas de racionalização e eficiência dos bem como para apurar as infrações disciplinares dos Procurado res do Estado.
 
 **§ 59** - O Centro de Estudos terá por finalidade o treinamento e o aperfeiçoamento do pessoal da Advocacia Geral do Estado, a organização e manutenção de biblioteca especializada, a edição de estudos jurídicos e boletins periódicos, bem como outras atividades de ordem jurídico-cultural do interesse do Sistema.
 
@@ -441,17 +441,17 @@ VI - Procuradorias Regionais
 
 VII - Departamento de Administração
 
-**§ 10** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercicio, o qual substituirá o Advogado Geral do Estado em suas faltas e impedimentos.
+**§ 1º** - A Subprocuradoria Geral será chefiada pelo Advo gado Geral Adjunto, nomeado em comissão dentre Procuradores do Estado com mais de cinco anos de exercicio, o qual substituirá o Advogado Geral do Estado em suas faltas e impedimentos.
 
-**§ 29** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
+**§ 2º** - As Procuradorias especializadas serão chefiadas por Procurador, de preferência com mais de cinco anos de exer cicio.
 
-**§ 39** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas Procuradoria Geral do Estado.
+**§ 3º** - A Subprocuradoria Geral terá por incumbência a coordenação das Procuradorias Especializadas, a fim de garantir a devida harmonia no seu funcionamento, bem assim a orien tação e supervisão geral das atividades administrativas Procuradoria Geral do Estado.
 
-**§ 49** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su gerindo medidas de racionalização e eficiência dos serviços, bem como para apurar as infrações disciplinares dos Procurado res do Estado.
+**§ 4º** - Também integrará a estrutura da Procuradoria Ge ral do Estado a Corregedoria, com a finalidade de realizar correições em todos os órgãos da Advocacia Geral do Estado, su gerindo medidas de racionalização e eficiência dos serviços, bem como para apurar as infrações disciplinares dos Procurado res do Estado.
 
-**§ 59** - O Centro de Estudos terá por finalidade o treinamento e o aperfeiçoamento do pessoal da Advocacia Geral do Estado, a organização e manutenção de biblioteca especializada, a edição de estudos jurídicos e boletins periódicos, bem como outras atividades de ordem jurídico-cultural do interesse do Sistema.
+**§ 5º** - O Centro de Estudos terá por finalidade o treinamento e o aperfeiçoamento do pessoal da Advocacia Geral do Estado, a organização e manutenção de biblioteca especializada, a edição de estudos jurídicos e boletins periódicos, bem como outras atividades de ordem jurídico-cultural do interesse do Sistema.
 
-**§ 69** - As Procuradorias Regionais exercerão, na circunscrição territorial respectiva, todas as funções atribuí - das à Procuradoria Geral do Estado.
+**§ 6º** - As Procuradorias Regionais exercerão, na circunscrição territorial respectiva, todas as funções atribuí - das à Procuradoria Geral do Estado.
 
 #### CAPÍTULO III DO ADVOGADO GERAL DO ESTADO
 
@@ -589,7 +589,7 @@ XIII - Referendar atos e decretos assinados pelo Governador do Estado que se rel
 
 **Art. 18** - O ingresso na carreira dar-se-á mediante con curso público específico, de provas e títulos.
 
-**§ 19** - São requisitos para inscrição:
+**§ 1º** - São requisitos para inscrição:
 
 I) ser brasileiro; II) ser bacharel ou doutor em Direito com experiência profissional de pelo menos, três anos; III) estar quite com a justiça eleitoral; estar quite com o serviço militar; IV)
 
@@ -597,19 +597,19 @@ V) ter saúde física e mental;
 
 VI) ter idoneidade moral; VII) ser aprovado, previamente, em exame psicotécnico.
 
-**§ 29** - O concurso público compreenderá provas com ques tões teóricas e práticas, e avaliação de títulos, atribuídos pesos sete às provas e três aos títulos.
+**§ 2º** - O concurso público compreenderá provas com ques tões teóricas e práticas, e avaliação de títulos, atribuídos pesos sete às provas e três aos títulos.
 
-**§ 30** - As notas atribuídas nas provas e na avaliação dos títulos variarão de 0 a 10, considerando habilitado o can didato que obtiver, em cada uma, nota não inferior a 05 (cinco), e media superior a 06 (seis).
+**§ 3º** - As notas atribuídas nas provas e na avaliação dos títulos variarão de 0 a 10, considerando habilitado o can didato que obtiver, em cada uma, nota não inferior a 05 (cinco), e media superior a 06 (seis).
 
-**§ 49** - Na avaliação de títulos, somente serão computados :
+**§ 4º** - Na avaliação de títulos, somente serão computados :
 
 I) Título de Doutor em Direito conferido por estabelecimento superior de ensino oficial ou reconhecido, ou, ainda, por escola estrangeira com revalidação no Brasil; II) Título de docente, havido em concurso, em Faculda de de Direito Oficial ou reconhecida; III) Diploma ou certificado de conclusão de curso de especialização, mestrado, extensão universitária ou equivalen te, com duração de 02 (dois) anos, ministrado por Faculdade de Direito oficial ou reconhecida, ou por escola estrangeira de reconhecido valor; IV) Obra jurídica editada;
 
 V) Artigo, comentário ou parecer jurídico publicado; VI) Exercício de assistência judiciária.
 
-**§ 59** - O Concurso tem dois anos de validade, a partir da homologação, podendo ser prorrogado por mais um ano.
+**§ 5º** - O Concurso tem dois anos de validade, a partir da homologação, podendo ser prorrogado por mais um ano.
 
-**§ 69** - Durante o período de validade, poderão ser nomeados, pela ordem de classificação, candidatos aprovados em número não excedente ao dobro das vagas existentes na data da abertura do concurso.
+**§ 6º** - Durante o período de validade, poderão ser nomeados, pela ordem de classificação, candidatos aprovados em número não excedente ao dobro das vagas existentes na data da abertura do concurso.
 
 **Art. 19** - O concurso será obrigatoriamente realizado quando o número de vagas exceder a 10% (dez por cento) do Quadro.
 
@@ -697,21 +697,21 @@ Parágrafo Único - Aquele que não satisfizer os requisitos indicados neste art
 
 **Art. 24** - A movimentação na carreira ocorrerá median te promoção, atendidos os critérios, alternativamente, de me recimento e antiguidade.
 
-**§ 10** - É exigido interstício de 02 (dois) anos na clas se para a promoção.
+**§ 1º** - É exigido interstício de 02 (dois) anos na clas se para a promoção.
 
-**§ 29** - As promoções serão processadas anualmente, des de que se verifique a existência de vaga, na forma e época fixadas em regulamento.
+**§ 2º** - As promoções serão processadas anualmente, des de que se verifique a existência de vaga, na forma e época fixadas em regulamento.
 
-**§ 39** - As promoções por merecimento dependerão de habilitação em Curso de Aperfeiçoamento e verificação de títulos, bem como de avaliação de presteza e segurança no desempenho profissional.
+**§ 3º** - As promoções por merecimento dependerão de habilitação em Curso de Aperfeiçoamento e verificação de títulos, bem como de avaliação de presteza e segurança no desempenho profissional.
 
-**§ 49** - Será garantida a promoção àquele que figurar, por três vezes consecutivas, ou cinco alternadas, em listas de merecimento.
+**§ 4º** - Será garantida a promoção àquele que figurar, por três vezes consecutivas, ou cinco alternadas, em listas de merecimento.
 
 **Art. 25** - O membro da Advocacia Geral do Estado gozará férias individuais por sessenta dias, em cada ano.
 
-**§ 19** - As férias poderão ser gozadas por período de 30 (trinta) dias, ou integralmente, de acordo com o interesse do serviço.
+**§ 1º** - As férias poderão ser gozadas por período de 30 (trinta) dias, ou integralmente, de acordo com o interesse do serviço.
 
-**§ 29** - As férias não gozadas no período, por conveniência do serviço, deverão sê-lo, acumulada e obrigatoriamente, com as do período seguinte.
+**§ 2º** - As férias não gozadas no período, por conveniência do serviço, deverão sê-lo, acumulada e obrigatoriamente, com as do período seguinte.
 
-**§ 39** - Não poderá entrar em gozo de férias o membro da Advocacia Geral do Estado que tiver em seu poder processo por despachar ou que não esteja em dia com os demais servi ços que lhe forem cometidos.
+**§ 3º** - Não poderá entrar em gozo de férias o membro da Advocacia Geral do Estado que tiver em seu poder processo por despachar ou que não esteja em dia com os demais servi ços que lhe forem cometidos.
 
 **Art. 26** - A pedido do interessado, será contado em do bro, para fins de aposentadoria e disponibilidade, o período de licença-prêmio não gozada.
 

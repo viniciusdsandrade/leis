@@ -43,9 +43,9 @@ CAPiTULO 11 Da Doação de Terras a Pequenos Agricultores do PIVAS
 
 **§ 2º** ~ A reversão prevista no parágrafo anterior nela se ope!iHé-I caso a imóvel esteja hipotecado a instituições financeiras oficiais que l1clJarn prestAdo assistencia creditícia ao respectivo projeto público.
 
-**§ 32** ~ Se a instituição financeira pretender a imecliata sHtisfHÇ;-\O do seu crédito hipotecário em razão de inadimplência do pequeno agricultor devedor, devcrú ela notificar o Estado, trinta dias antes de promover a execuçüo forçJdiJ..
+**§ 3º** ~ Se a instituição financeira pretender a imecliata sHtisfHÇ;-\O do seu crédito hipotecário em razão de inadimplência do pequeno agricultor devedor, devcrú ela notificar o Estado, trinta dias antes de promover a execuçüo forçJdiJ..
 
-**§ 42** - O Estado notificado. pretendendo beneficiar-se ela reversibilidade prevista neste artigo, poderá, no prazo assinalado. olerecer él insti1uiçao financeira credora hipotecária, garantia suficiente para a substituiçao dél hipoteca
+**§ 4º** - O Estado notificado. pretendendo beneficiar-se ela reversibilidade prevista neste artigo, poderá, no prazo assinalado. olerecer él insti1uiçao financeira credora hipotecária, garantia suficiente para a substituiçao dél hipoteca
 
 **Art. 14** A doação dos imóveis prevista nesta Lei. para fins do Isenção tlibutária. deverá observar o disposto nos inCISOS 11 e IV da Lei EstildLl(l\ n' 5.123. de 27de Janeiro de 1989,
 

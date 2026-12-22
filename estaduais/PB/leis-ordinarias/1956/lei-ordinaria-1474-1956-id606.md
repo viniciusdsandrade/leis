@@ -73,11 +73,11 @@ I - Extranumerários Contratados:
 
 II - Extranumerários Diaristas: 1 Guarda R-5 1 Auxiliar de Serviço R-4 6 Encarregados de Serviço R-2
 
-**Art. 49** - As funções de Administrador serão subg tituidas pelos cargos de Diretor, padrão Q, ocupados por enge - nheiros civis, desde que o abastecimento atinja a um mínimo de 3.000 (três m11) derivações.
+**Art. 4º** - As funções de Administrador serão subg tituidas pelos cargos de Diretor, padrão Q, ocupados por enge - nheiros civis, desde que o abastecimento atinja a um mínimo de 3.000 (três m11) derivações.
 
-**Art. 50** - O Govêrno do Estado providenciará para que sejam organizados os regulamentos dos serviços ora criados •
+**Art. 5º** - O Govêrno do Estado providenciará para que sejam organizados os regulamentos dos serviços ora criados •
 
-**Art. 68** - Fica aberto o crédito de $ 270.000,00 (duzentos e setenta mil cruzeiros) para ocorrer às despesas de - correntes da presente lei, relativamente às funções não previstas no Orçamento para 1956.
+**Art. 6º** - Fica aberto o crédito de $ 270.000,00 (duzentos e setenta mil cruzeiros) para ocorrer às despesas de - correntes da presente lei, relativamente às funções não previstas no Orçamento para 1956.
 
 **Art. 7°** - Revogam-se as disposições em contra - rio•
 

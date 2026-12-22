@@ -77,7 +77,7 @@ IX - renovação do registro de indústria produtora, importadora, exportadora e
 
 **§ 3** 0 - Sempre que ocorrer alteração nas informações da documentação apresentada para cadastro do produto e registro da empresa. deve a firma responsável comunicar o fato a SEDAP/GODV, no prazo máximo de trinta dias, para averbaçãO das modificações.
 
-**§ 40** - Não será permitido o registro ou renovação de registro de estabelecimentos que não atendam às exigências legais para devolução das embalagens vazias, bem como a respectiva licença ambiental para funcionamento
+**§ 4º** - Não será permitido o registro ou renovação de registro de estabelecimentos que não atendam às exigências legais para devolução das embalagens vazias, bem como a respectiva licença ambiental para funcionamento
 
 Art. ao As amostras fiscais para análise laboratorial de resíduos químicos e biológicos de produtos vegetais, parte de vegetais e seus subprodutos. podem ser coletadas a qualquer tempo e hora, em quaisquer estabelecimentos
 

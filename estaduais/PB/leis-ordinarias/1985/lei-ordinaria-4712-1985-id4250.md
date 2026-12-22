@@ -39,16 +39,16 @@ VII - o industrial, comerciante ou outra categoria de contribuinte, quanto ao im
 
 VIII - o industrial, distribuidos, comerciante atacadista, ou produtor, quanto ao imposto devido nas operações sujeitas ao regime de substituição tributária, observadas as normas regulamentares.
 
-**§ 19** - 0 Poder Executivo fica autorizado a disciplinar, dentro de 60 (sessenta) dias desta Lei, a substituição tributaria nas saidas promovidas por industriais, comerciantes ou distribuidores, destinadas a comerciantes varejistas, podendo, com o objetivo de melhor racionalizar o sistema, excluir determinados ramos do comércio varejista ou estabelecimentos.
+**§ 1º** - 0 Poder Executivo fica autorizado a disciplinar, dentro de 60 (sessenta) dias desta Lei, a substituição tributaria nas saidas promovidas por industriais, comerciantes ou distribuidores, destinadas a comerciantes varejistas, podendo, com o objetivo de melhor racionalizar o sistema, excluir determinados ramos do comércio varejista ou estabelecimentos.
 
-**§ 29** - Quando da substituição tributária nas saidas para o comércio varejista, a margem estimada de lucro a que se refere a alínea "a", do § 11, do art. 10, terá como limite mínimo: - açúcar, cereais e cimento 15% (quinze por cento) 20% - charque, peixe seco (vinte por cento) - tijolo, telhas e outros produtos cerâmicos 25% (vinte e cinco por cento) - demais produtos .. 40% (quarenta por cento)
+**§ 2º** - Quando da substituição tributária nas saidas para o comércio varejista, a margem estimada de lucro a que se refere a alínea "a", do § 11, do art. 10, terá como limite mínimo: - açúcar, cereais e cimento 15% (quinze por cento) 20% - charque, peixe seco (vinte por cento) - tijolo, telhas e outros produtos cerâmicos 25% (vinte e cinco por cento) - demais produtos .. 40% (quarenta por cento)
 
-**§ 39** - Poderá, ainda, o Poder Executivo insti tuir substituição tributária em relação a produtos.
+**§ 3º** - Poderá, ainda, o Poder Executivo insti tuir substituição tributária em relação a produtos.
 
 3. ESTADO DA PARAÍBA
 
-**§ 49** - Continuam em vigor os regimes de sus pensão, diferimento e antecipação do imposto constante do Regulamento.
+**§ 4º** - Continuam em vigor os regimes de sus pensão, diferimento e antecipação do imposto constante do Regulamento.
 
-**§ 59** - 0 contribuinte substituto subroga-se em todos os direitos e obrigações do contribuinte originário.
+**§ 5º** - 0 contribuinte substituto subroga-se em todos os direitos e obrigações do contribuinte originário.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA en João Pessoa, 18 de junho de 1985; 979 da Proclamação da Repú blica. WILSON LEITE BRAGA Governador Pedro Adelson Guedes dos Santos Secretário das Finanças

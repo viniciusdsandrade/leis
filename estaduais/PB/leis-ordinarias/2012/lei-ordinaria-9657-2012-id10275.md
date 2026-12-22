@@ -159,7 +159,7 @@ II - Órgão Responsável; e \ li.....
 
 lU - Iniciativas que não demandem recursos orçamentários para sua execução.
 
-**§ 60** Os Programas de Gestão, Manutenção e Serviços ao Estado, somente poderão ser incluídos, excluídos e modificados por lei de alteração do PPA.
+**§ 6º** Os Programas de Gestão, Manutenção e Serviços ao Estado, somente poderão ser incluídos, excluídos e modificados por lei de alteração do PPA.
 
 **Art. 18.** Esta Lei entra em vigor na data de sua publicação.
 

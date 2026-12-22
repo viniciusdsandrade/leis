@@ -37,9 +37,9 @@ Faço saber que o Poder Legislativo decreta e eu san -
 
 **Art. 5º** - O Professor é obrigado a ministrar, no máxi mo, doze (12) aulas semanais de cada matéria de que é titular, podendo acumular até duas cadeiras, observadas a correlação de disciplinas e compatibilidade de horário estabelecidas na Lei.
 
-**§ 18** - As aulas de cada matéria que excederem o número de doze (12) serão remuneradas por hora de trabalho, segundo o cri tério que for aprovado pelo Governador do Estado, considerando-se como hora de trabalho cinquenta (50) minutos de aula durante o dia quarenta (40) à noite.
+**§ 1º** - As aulas de cada matéria que excederem o número de doze (12) serão remuneradas por hora de trabalho, segundo o cri tério que for aprovado pelo Governador do Estado, considerando-se como hora de trabalho cinquenta (50) minutos de aula durante o dia quarenta (40) à noite.
 
-**§ 22** - Para efeito de remuneração, consideram-se uma só disciplina: História Geral e do Brasil; Geografia Geral e do Bra - sil; Trabalhos Manuais e Economia Doméstica.
+**§ 2º** - Para efeito de remuneração, consideram-se uma só disciplina: História Geral e do Brasil; Geografia Geral e do Bra - sil; Trabalhos Manuais e Economia Doméstica.
 
 **Art. 6º** - Ficam criados un cargo de Diretor, padrão.. "N", e um cargo de Secretário, padrão "L", incluidos na tabela de iso lados de provimento em comissão, lotados no Colégio Estadual de Campi na Grande.
 

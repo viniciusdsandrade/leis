@@ -23,9 +23,9 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1º** - A Poligia Militar do Estado da Paraiba terá para o exercicio de 1949 o efetivo de 53 oficiais e 1.313 praças, distribuidos por um Estado-Maior, uma Companhia Extranumerária, serviço de Intendência, Serviç o de Saúde, Serviço de Transmissões e dpis Batalhões de In - fantaria. § unico - A Companhia de Bombeiros, subor dinada diretamente ao Comando Geral, terá, para o mesmo ex ercício, o seu efetivo de 4 oficiais e 8l praças, tudo conformidade com os quadros anexos.
 
-**Art. 29** - No orcamento do Estado será con signada verba para ocorrer ao pagamento dos vencimentos de ialmente existentes, 16 oficiais e 27 praças excedentesj: a preencher os ciaros de quadro efeti os quais vo, na medida das vagas que se verificarem naquele quadro.
+**Art. 2º** - No orcamento do Estado será con signada verba para ocorrer ao pagamento dos vencimentos de ialmente existentes, 16 oficiais e 27 praças excedentesj: a preencher os ciaros de quadro efeti os quais vo, na medida das vagas que se verificarem naquele quadro.
 
-**Art. 30** - Os oficiais e praças quando em diligência ou serviço de qualquer natureza, fora da séde de seu aquartelamento ou esteóionamento, por tempo m e 1 o r de
+**Art. 3º** - Os oficiais e praças quando em diligência ou serviço de qualquer natureza, fora da séde de seu aquartelamento ou esteóionamento, por tempo m e 1 o r de
 
 ESTADO DA PARAÍBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B. 24 horas, perceberão as seguinte diárias: Oficial superior 80,00 Capitao .... 60,00ł Oficial subalterno 50,00 Sub-Tenente... 30,00 Sargento 20,00 Cabo e Soldado 9,00 § único - As diligências e serviços fora éde do aquartelamento, de duração inferior a 24 ho darão direito a percepção de meia diária, uma vez que estejam por tempo maior de 6 horas.
 

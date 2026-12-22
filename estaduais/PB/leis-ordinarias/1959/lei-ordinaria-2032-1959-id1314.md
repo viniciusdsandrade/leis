@@ -67,9 +67,9 @@ lei deverão ficar sob custódia do Estado, serão obrigatòria - mente deposita
 
 **Art. 12** - O Banco será dirigido por um Conse - lho de Administração e por uma Diretoria.
 
-**§ 12** - Competirá ao Conselho de Administração, mediante proposta da Diretoria, tomar deliberações sôbre orçamentos, plano geral de organização, programas e planos gerais de operações e planos especiais que envolvam alienações patrimoniais e obrigações de grande vulto, aprovados em instancia final pelo Conselho Estadual do Desenvolvimento através de parecer de seus órgaos técnicos.
+**§ 1º** - Competirá ao Conselho de Administração, mediante proposta da Diretoria, tomar deliberações sôbre orçamentos, plano geral de organização, programas e planos gerais de operações e planos especiais que envolvam alienações patrimoniais e obrigações de grande vulto, aprovados em instancia final pelo Conselho Estadual do Desenvolvimento através de parecer de seus órgaos técnicos.
 
-**§ 28** - O Conselho de Administração, sob a presidência do Secretário das Finanças, será composto do Presidente da Diretoria do Banco, do Secretário Geral do Conselho Estadual do Desenvolvimento e de um representante de cada dez por cento (10%) do capital social subscrito por pessoas físi cas ou jurídicas que não sejam estaduais de direito público.
+**§ 2º** - O Conselho de Administração, sob a presidência do Secretário das Finanças, será composto do Presidente da Diretoria do Banco, do Secretário Geral do Conselho Estadual do Desenvolvimento e de um representante de cada dez por cento (10%) do capital social subscrito por pessoas físi cas ou jurídicas que não sejam estaduais de direito público.
 
 - 5-
 

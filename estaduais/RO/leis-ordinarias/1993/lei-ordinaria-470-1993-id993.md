@@ -29,7 +29,7 @@ Art. 1º - Fica instituído, nas Escolas Esta duais de 1Q e 2Q graus, na primeir
 
 **§ 1°** - Os dois primeiros dias da semana, ficam reservados para estudo, debates e planejamento de ativi dades, envolvendo professores, diretores, coordenadores pe dagógicos e psicólogos, lotados na Escola.
 
-**§ 29** - Os três dias subseqüentes, destinar-se- ão ao desenvolvimento de atividades na escola, envolvendo o corpo docente e discente, visando ao conhecimento dos direi tos e obrigações da criança e do adolescente, bem como os direitos e obrigações do Estado, da Família e da Sociedade.
+**§ 2º** - Os três dias subseqüentes, destinar-se- ão ao desenvolvimento de atividades na escola, envolvendo o corpo docente e discente, visando ao conhecimento dos direi tos e obrigações da criança e do adolescente, bem como os direitos e obrigações do Estado, da Família e da Sociedade.
 
 **§ 3°** - O último dia da semana, na sede de cada Município, haverá um debate público, envolvendo representan tes de alunos de 1° e 2Q Graus, do Ministério Público, dos magistrados, das APPs e outras, sob a coordenação da Secre taria de Estado da Educação - SEDUC, tendo como tema, o re ferido Estatuto, quando serão estabelecidas prioridades de ordem prática para a aplicação da referida Lei.
 

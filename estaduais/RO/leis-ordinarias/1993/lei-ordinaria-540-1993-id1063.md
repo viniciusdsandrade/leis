@@ -26,7 +26,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 Art. 1º - A Gratificação de Incentivo às Atividades de Engenharia de que trata o Decreto Estadual n° 5655, de 10 de agosto de 1992, alterado pelos Decretos nQs 5752, de 09 de dezembro de 1992 e 5824, de 26 de fevereiro de 1993, fica es tendida aos ocupantes dos cargos de Médico Veterinário e Zootec nista, pertencentes ao Grupo Ocupacional-ANS 300, Códigos 337 e 354, respectivamente.
 
-**§ 19** - A gratificação corresponderá ao va lor de CR$ 51.894,48 (Cinqüenta e um mil, oitocentos e noventa e quatro cruzeiros reais e quarenta e oito centavos) e será reajus tada sempre à mesma época e nos mesmos índices que os reajustes concedidos aos servidores públicos.
+**§ 1º** - A gratificação corresponderá ao va lor de CR$ 51.894,48 (Cinqüenta e um mil, oitocentos e noventa e quatro cruzeiros reais e quarenta e oito centavos) e será reajus tada sempre à mesma época e nos mesmos índices que os reajustes concedidos aos servidores públicos.
 
 § 2Q - Somente farão jús a referida grati\_ ficação os servidores no exercício das funções de seu cargo efe tivo.
 

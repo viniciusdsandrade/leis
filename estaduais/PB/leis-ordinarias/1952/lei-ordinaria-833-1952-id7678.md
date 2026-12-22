@@ -23,7 +23,7 @@ LEI Nº 833, de 24 de novembro de 1952. Autoriza o Executivo Nunicipal de Santa 
 
 **Art. 2º** - Para garantia do empréstimo a Prefeitura de Santa Rita emitirá mil apólices ao portador, aos juros de 10% ( dez por cento), no valor nomiral de C$ 1.000,00 (mil cruzeiros) cada uma.
 
-**§ 19** - As apólices terao a responsabilidade solidária do Estado da Paraíba e, caucionadas na Caixa Iconômica Federal, des -
+**§ 1º** - As apólices terao a responsabilidade solidária do Estado da Paraíba e, caucionadas na Caixa Iconômica Federal, des -
 
 - 168 - tinar-se-ao a servir como garantia do empréstimo.
 

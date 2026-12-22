@@ -25,9 +25,9 @@ O Governador do Estado do Piaui FAÇO saber que o Poder Legislativo decreta e eu
 
 art. 18, § 49, da Constituição Federal, e art. 30, I, II, III, e 19, 29, 30 e 49, da Constituição Estadual.
 
-**§ 19** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
+**§ 1º** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
 
-**§ 29** - A lei de criação do Município mencionará:
+**§ 2º** - A lei de criação do Município mencionará:
 
 I - o topônimo;
 
@@ -45,9 +45,9 @@ O Governador do Estado do Piaui FAÇO saber que o Poder Legislativo decreta e eu
 
 art. 18, § 49, da Constituição Federal, e art. 30, I, II, III, e 19, 29, 30 e 49, da Constituição Estadual.
 
-**§ 19** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
+**§ 1º** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
 
-**§ 29** - A lei de criação do Município mencionará:
+**§ 2º** - A lei de criação do Município mencionará:
 
 I - o topônimo;
 
@@ -65,9 +65,9 @@ O Governador do Estado do Piaui FAÇO saber que o Poder Legislativo decreta e eu
 
 art. 18, § 49, da Constituição Federal, e art. 30, I, II, III, e 19, 29, 30 e 49, da Constituição Estadual.
 
-**§ 19** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
+**§ 1º** - A lei de criação do Município deverá ser aprovada por dois terços dos Deputados.
 
-**§ 29** - A lei de criação do Município mencionará:
+**§ 2º** - A lei de criação do Município mencionará:
 
 I - o topônimo;
 
@@ -315,11 +315,11 @@ Parágrafo Único - A consulta plebiscitária somente será válida se dela part
 
 Art. 1l - Somente será admitida a elaboração de lei de criação de Municípios se os povoados, datas ou zonas consultados plebiscitariamente tiverem apresentado resultado favora vel, pelo voto da maioria absoluta dos votantes. . 03.
 
-**§ 19** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
+**§ 1º** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
 
 lei de criação, sendo-lhes assegurado o direito de permanecerem no Município-tronco.
 
-**§ 29** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde se ja que a área territorial composta pelos que o tenham aprovado contínua e atenda aos requisitos do Art. 29. CAPITULO IV Dos limites
+**§ 2º** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde se ja que a área territorial composta pelos que o tenham aprovado contínua e atenda aos requisitos do Art. 29. CAPITULO IV Dos limites
 
 **Art. 12** - Os limites do novo Município serão cla- acompanharão ros, precisos e continuos e, sempre que possível, acidentes geográficos naturais, facilmente identificaveis.
 
@@ -341,11 +341,11 @@ Parágrafo Único - Na criação de distritos ou alterações de áreas, será u
 
 **Art. 15** - A Assembléia Legislativa, dentro de trin ta dias do recebimento do processo instruído, o apreciará em Ple- nario. • 04.
 
-**§ 19** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
+**§ 1º** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
 
 lei de criação, sendo-lhes assegurado o direito de permanecerem no Município-tronco.
 
-**§ 29** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde se ja que a área territorial composta pelos que o tenham aprovado contínua e atenda aos requisitos do Art. 29. CAPITULO IV Dos limites
+**§ 2º** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde se ja que a área territorial composta pelos que o tenham aprovado contínua e atenda aos requisitos do Art. 29. CAPITULO IV Dos limites
 
 **Art. 12** - Os limites do novo Município serão cla- acompanharão ros, precisos e continuos e, sempre que possível, acidentes geográficos naturais, facilmente identificaveis.
 
@@ -395,11 +395,11 @@ Parágrafo Único - Na criação de distritos ou alterações de áreas, será u
 
 **Art. 15** - A Assembléia Legislativa, dentro de trin ta dias do recebimento do processo instruído, o apreciará em Plenário. • 04.
 
-**§ 19** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
+**§ 1º** - Os povoados, datas ou zonas que tiverem re jeitado a criação do novo Município não poderão ser incluídos na
 
 lei de criação, sendo-lhes assegurado o direito de permanecerem no Município-tronco.
 
-**§ 29** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde que a área territorial composta pelos que o tenham aprovado seja contínua e atenda aos requisitos do Art. 20.
+**§ 2º** - Admite-se a criação de novo Município ainda que alguns dos povoados, datas ou zonas o tenham rejeitado, desde que a área territorial composta pelos que o tenham aprovado seja contínua e atenda aos requisitos do Art. 20.
 
 #### CAPÍTULO IV Dos limites
 
@@ -421,9 +421,9 @@ Parágrafo Único - Na criação de distritos ou alterações de áreas, será u
 
 **Art. 15** - A Assembleia Legislativa, dentro de trin ta dias do recebimento do processo instruído, o apreciará em Plenário. . 04 .
 
-**§ 10** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 2º, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
+**§ 1º** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 2º, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
 
-**§ 29** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
+**§ 2º** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
 
 I - projeto de lei, elaborado no prazo máximo de trinta dias, para tramitação regular; ou
 
@@ -441,9 +441,9 @@ III - mapa do perimetro urbano;
 
 IV - memorial descritivo do perímetro urbano.
 
-**§ 19** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
+**§ 1º** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
 
-**§ 29** - Sera liminarmente indeferida a represen tação não instruida com a documentação.
+**§ 2º** - Sera liminarmente indeferida a represen tação não instruida com a documentação.
 
 ##### Seção III Do processo de criação resultante de fusão
 
@@ -453,9 +453,9 @@ I - a documentação a que se refere o
 
 art. 49 e o artigo anterior; . 05.
 
-**§ 10** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 2º, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
+**§ 1º** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 2º, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
 
-**§ 29** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
+**§ 2º** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
 
 I - projeto de lei, elaborado no prazo máximo de trinta dias, para tramitação regular; ou
 
@@ -473,9 +473,9 @@ III - mapa do perimetro urbano;
 
 IV - memorial descritivo do perímetro urbano.
 
-**§ 19** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
+**§ 1º** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
 
-**§ 29** - Sera liminarmente indeferida a represen tação não instruida com a documentação.
+**§ 2º** - Sera liminarmente indeferida a represen tação não instruida com a documentação.
 
 ##### Seção III Do processo de criação resultante de fusão
 
@@ -517,9 +517,9 @@ I - a documentação a que se refere o
 
 art. 49 e o artigo anterior; .05.
 
-**§ 10** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 29, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
+**§ 1º** - A Mesa da Assembléia Legislativa solicitará à Fundação Instituto Brasileiro de Geografia e Estatística- IBGE, ou outro órgão oficial, a apuração dos requisitos estabele cidos nos incisos I a III do Art. 29, devendo a instituição pres tar essas informações no prazo máximo de sessenta dias, a contar do recebimento.
 
-**§ 20** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
+**§ 2º** - Atendidas essas providências, será deter minada a consulta plebiscitária, seguindo-se:
 
 I - projeto de lei, elaborado no prazo máximo de trinta dias, para tramitação regular; ou
 
@@ -537,9 +537,9 @@ III - mapa do perimetro urbano;
 
 IV - memorial descritivo do perímetro urbano.
 
-**§ 19** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
+**§ 1º** - A representação será encaminhada à Mesa da Assembléia Legislativa mediante requerimento de, pelo menos, um Deputado Estadual.
 
-**§ 29** - Será liminarmente indeferida a represen tação não instruida com a documentação.
+**§ 2º** - Será liminarmente indeferida a represen tação não instruida com a documentação.
 
 ##### Seção III Do processo de criação resultante de fusão
 
@@ -565,7 +565,7 @@ Parágrafo Único - Será liminarmente indeferido o requerimento à falta de qua
 
 **Art. 20** - A instalação do Município ocorrerá por ocasião da posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo realizado em todo o País.
 
-**§ 19** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
+**§ 1º** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
 
 I - até o segundo dia útil do primeiro periodo legislativo, a proposta de lei de diretrizes orçamentárias;
 
@@ -589,7 +589,7 @@ III - certidões das Câmaras Municipais sobre os julgamentos de aprovação das
 
 **Art. 20** - A instalação do Município ocorrerá por ocasião da posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo realizado em todo o País.
 
-**§ 19** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercicio seguinte:
+**§ 1º** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercicio seguinte:
 
 I - até o segundo dia útil do primeiro período legislativo, a proposta de lei de diretrizes orçamentarias;
 
@@ -615,15 +615,15 @@ Parágrafo Único - Será liminarmente indeferido o requerimento à falta de qua
 
 **Art. 20** - A instalação do Município ocorrerá por ocasião da posse do Prefeito, Vice-Prefeito e Vereadores, elei-- tos em pleito direto e simultâneo realizado em todo o País.
 
-**§ 19** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
+**§ 1º** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
 
 I - até o segundo dia útil do primeiro periodo legislativo, a proposta de lei de diretrizes orçamentárias;
 
 II - quinze dias após a aprovação da lei de diretrizes, a proposta de lei de orçamento do exercício.
 
-**§ 29** - Até sua instalação, o território do novo Município continuará a ser administrado pelo Prefeito do Municipio-tronco.
+**§ 2º** - Até sua instalação, o território do novo Município continuará a ser administrado pelo Prefeito do Municipio-tronco.
 
-**§ 39** - No caso de Municipio criado pelo desmembramento territorial de mais de um Município, a administração caberá aos Prefeitos dos Municipios de origem nas respectivas áreas desmembradas. . 06.
+**§ 3º** - No caso de Municipio criado pelo desmembramento territorial de mais de um Município, a administração caberá aos Prefeitos dos Municipios de origem nas respectivas áreas desmembradas. . 06.
 
 II - certificado de auditoria fornecido pe lo Tribunal de Contas do Estado que comprove a regularidade das prestações de contas do último exercício;
 
@@ -641,15 +641,15 @@ Parágrafo Único - Será liminarmente indeferido o requerimento à falta de qua
 
 **Art. 20** - A instalação do Município ocorrerá por ocasião da posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo realizado em todo o País.
 
-**§ 19** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
+**§ 1º** - Instalado o Município, o Prefeito remeterá à Câmara Municipal, sem prejuizo de iguais providências para o exercício seguinte:
 
 I - até o segundo dia útil do primeiro periodo legislativo, a proposta de lei de diretrizes orçamentárias;
 
 II - quinze dias após a aprovação da lei de diretrizes, a proposta de lei de orçamento do exercício.
 
-**§ 29** - Até sua instalação, o território do novo Município continuará a ser administrado pelo Prefeito do Município-tronco.
+**§ 2º** - Até sua instalação, o território do novo Município continuará a ser administrado pelo Prefeito do Município-tronco.
 
-**§ 39** - No caso de Município criado pelo desmembramento territorial de mais de um Município, a administração caberá aos Prefeitos dos Municípios de origem nas respectivas áreas desmembradas. . 06.
+**§ 3º** - No caso de Município criado pelo desmembramento territorial de mais de um Município, a administração caberá aos Prefeitos dos Municípios de origem nas respectivas áreas desmembradas. . 06.
 
 **Art. 21** - Até que tenha legislação própria, vigora rá no novo Município a legislação do Município-tronco, vigente à data de sua emancipação, e, quando resultante de fusão, a lei que resultar do acordo entre as Câmaras dos Municípios fusionados.
 
@@ -709,9 +709,9 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 
-**§ 19** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
+**§ 1º** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
 
-**§ 29** - Terá prioridade, nos termos regimentais, tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
+**§ 2º** - Terá prioridade, nos termos regimentais, tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
 
 **Art. 30** - Revogadas as disposições em contrário, es ta Lei Complementar entrará em vigor na data de sua publicação. PALACIO PIRAJA, em Teresina (PI), J° dedutubro de 1991. GOVERNADOR DO ESTADO SECRETAtO DE COVERNO
 
@@ -721,9 +721,9 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 
-**§ 19** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
+**§ 1º** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
 
-**§ 29** - Terá prioridade, nos termos regimentais, tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
+**§ 2º** - Terá prioridade, nos termos regimentais, tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
 
 **Art. 30** - Revogadas as disposições em contrário, es ta Lei Complementar entrará em vigor na data de sua publicação. PALACIO PIRAJA, em Teresina (PI), J° dedutubro de 1991. Neli! GOVERNADOR DO ESTADO SECRETARTO DE GOVERNO
 
@@ -733,9 +733,9 @@ III - demarcação dos limites, observado, no que couber, o disposto no artigo 1
 
 **Art. 29** - As localidades referidas no Art. 35, I e II, do Ato das Disposições Transitórias da Constituição do Estado do Piauí, por representação assinada, no mínimo, por cem eleito res ou através de Deputado Estadual, Governador do Estado ou de Comissão Permanente da Assembléia Legislativa, e instruída com os documentos exigidos nos incisos I a IV do Art. 16, deverão compro var os requisitos previstos nas Constituições Estadual e Federal e nesta Lei, no prazo estabelecido pela legislação eleitoral.
 
-**§ 19** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
+**§ 1º** - A Mesa Diretora da Assembléia Legislativa, após a realização da consulta plebiscitária com resultado favorável à emancipação, no prazo de quinze dias, apresentará os cor respondentes projetos de lei.
 
-**§ 29** - Terá prioridade, nos termos regimentais, a tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
+**§ 2º** - Terá prioridade, nos termos regimentais, a tramitação dos projetos de lei que tratarem da emancipação política-administrativa dessas localidades.
 
 **Art. 30** - Revogadas as disposições em contrário, es ta Lei Complementar entrará em vigor na data de sua publicação. PALACIO PIRAJA, em Teresina (PI), jº dedutubro de 1991. GOVERNADOR DO ESTADO SECRETARTO DE COVERNO
 

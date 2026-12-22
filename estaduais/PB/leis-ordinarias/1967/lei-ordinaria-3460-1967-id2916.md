@@ -27,9 +27,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA 17/// 1927 bep.com
 
 - 2 - cruzeiros (Cr$ 1, 000) cada.
 
-**§ 19** - Assegurada a posição majoritária do Estado no capital votante, poderão participar do capital social, através de ações ordinárias ou preferenciais, pessoas física, entidades privadas e entida des públicas federais, estaduais e municipais.
+**§ 1º** - Assegurada a posição majoritária do Estado no capital votante, poderão participar do capital social, através de ações ordinárias ou preferenciais, pessoas física, entidades privadas e entida des públicas federais, estaduais e municipais.
 
-**§ 29** - O Governo do Estado assegurará o dividendo mínimo de 6% (seis por cento) às pessoas físicas ou jurídicas de direito privado possuidores de ações da COPASA, bem como aos subscritores do capital inicial da companhia.
+**§ 2º** - O Governo do Estado assegurará o dividendo mínimo de 6% (seis por cento) às pessoas físicas ou jurídicas de direito privado possuidores de ações da COPASA, bem como aos subscritores do capital inicial da companhia.
 
 **Art. 49** - Os dividendos que couberem ao Estado se rão aplicados:
 
@@ -71,9 +71,9 @@ f) a reorganizar a Secretaria da Agricultura, Indústria e Comércio, em funçã
 
 **§ 1°** - O sistema de remuneração do pessoal da COPASA bem como os honorários de sua Diretoria serão propostos à Assembléia Geral, depois de aprovados pelo Governador do Estado, nos termos fixados pelo regimento interno da companhia. § g9 O pessoal de Departamentosou serviços extin tos nos termos do art. 7º, alínea f, desta lei, poderá ser aproveitado nos quadros da COPASA, sempre que satisfaça às exigencias estabelecidas para admissão de pessoal pala sociedade;
 
-**§ 39** - Dentro de noventa dias a contar da constituição da COPASA, sua diretoria, através do Secretário da Agricultura, In dústria e Comércio, encaminhará ao Chefe do Poder Executivo o quadro de pessoal da entidade, para aprovação, e a relação dos servidores referidos no parágrafo anterior, indicando os que têm condições para pres tar serviços à COPASA.
+**§ 3º** - Dentro de noventa dias a contar da constituição da COPASA, sua diretoria, através do Secretário da Agricultura, In dústria e Comércio, encaminhará ao Chefe do Poder Executivo o quadro de pessoal da entidade, para aprovação, e a relação dos servidores referidos no parágrafo anterior, indicando os que têm condições para pres tar serviços à COPASA.
 
-**§ 49** - O pessoal da COPASA que for admitido a prestar serviços à COPASA poderá optar, em qualquer época, entre ser posto à disposição da Sociedade, sem perda de vínculo funcional de servi dor público, ou integrar os quadros da COPASA, sob o regime da legisla ção trabalhista.
+**§ 4º** - O pessoal da COPASA que for admitido a prestar serviços à COPASA poderá optar, em qualquer época, entre ser posto à disposição da Sociedade, sem perda de vínculo funcional de servi dor público, ou integrar os quadros da COPASA, sob o regime da legisla ção trabalhista.
 
 **§ 5** 0- O regime disciplinar do pessoal que optar pe la permanência do vínculo funcional referido no parágrafo anterior será
 

@@ -647,11 +647,11 @@ II - realizar perícias em indiciados com suspeita de desordens ou anomalias men
 
 III - realizar outras competências atribuídas em lei específica.
 
-**§ 10** - Executat-se-ão nas dependências da Penitenciária de Teresina em seções especiais, as penas dos condenados é prisão simples devendo ser adotadas medidas que evitem contatos dêstes entre sí e dos mesmos com os reclu sOS •
+**§ 1º** - Executat-se-ão nas dependências da Penitenciária de Teresina em seções especiais, as penas dos condenados é prisão simples devendo ser adotadas medidas que evitem contatos dêstes entre sí e dos mesmos com os reclu sOS •
 
-**§ 20** - Os indivíduos sujeitos a prisão especial inferida no artigo 295 e seus incisos, do Código Penal Brasileiro, quando não recolhidos a quartéis, serão custodiados em seção especial, a éste fin destinado, da Penitenciária.
+**§ 2º** - Os indivíduos sujeitos a prisão especial inferida no artigo 295 e seus incisos, do Código Penal Brasileiro, quando não recolhidos a quartéis, serão custodiados em seção especial, a éste fin destinado, da Penitenciária.
 
-**§ 30** - Os indivíduos sujeitos a custódia prévia ou definitiva e que ne cessitem de internamento hospitalar, sê-los-ão em hospital do Estado obede- decidas as cautelas legais. § Le - Os condenados às penas de detenção e prisão simples submeter-se ão a programas de recuperação elaborados pela diretoria do estabelecimento' penal, atendidas as disposições legais, até que sejam criados estabelecimen tos apropriados.
+**§ 3º** - Os indivíduos sujeitos a custódia prévia ou definitiva e que ne cessitem de internamento hospitalar, sê-los-ão em hospital do Estado obede- decidas as cautelas legais. § Le - Os condenados às penas de detenção e prisão simples submeter-se ão a programas de recuperação elaborados pela diretoria do estabelecimento' penal, atendidas as disposições legais, até que sejam criados estabelecimen tos apropriados.
 
 **Art. 24** - Ao Serviço de Assistência aos Menores, compete:
 

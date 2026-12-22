@@ -67,13 +67,13 @@ IV - o demonstrativo dos indicadores relativos aos gastos vinculados constitucio
 
 V - os demonstrativos regionalizados da realização das metas.
 
-**§ 10** Os relatórios de que trata o caput deste artigo deverão ser entregues até o último dia útil do mês posterior ao encerramento de cada bimestre.
+**§ 1º** Os relatórios de que trata o caput deste artigo deverão ser entregues até o último dia útil do mês posterior ao encerramento de cada bimestre.
 
 **§ 2°** A comissão da Assembleia Legislativa encarregada de examinar as leis orçamentárias deverá em um prazo de 30 dias emitir parecer sobre os relatórios de que trata o caput deste artigo e que, a cada quadrimestre, também recairá sobre o Relatório de Gestão Fiscal, previsto no art 54, da Lei Complementar 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 11.** Até o dia 15 de abril de cada ano o Poder Executivo encaminhará à Assembleia Legislativa relatório fisico-financeiro anual da execução do orçamento do ano anterior, com apresentação analítica das receitas e despesas, sendo que estas últimas detalhadas por programa e por projeto/atividade, e dos resultados alcançados pelas ações do setor público, por meio da comparação enlre os indicadores e as metas propostos no orçamento para cada programa e projeto/atividade, e os resultados alcançados.
 
-**§ 10** O relatório de que trata o caput deste artigo deverá conter uma avaliação do cumprimento das metas orçamentárias e fiscais.
+**§ 1º** O relatório de que trata o caput deste artigo deverá conter uma avaliação do cumprimento das metas orçamentárias e fiscais.
 
 § 2" O re latório anual deverá de forma destacada apresentar os gastos autorizados e os efetivamente realizados, aqui entendido como sendo despesas liquidadas, das prioridades fixadas por processo de consulta popular.
 

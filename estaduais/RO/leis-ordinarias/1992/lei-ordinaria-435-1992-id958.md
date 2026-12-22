@@ -97,21 +97,21 @@ X - um representante da Superintendência da Polícia Federal;
 
 XI - um jurista de comprovada experiência em assuntos de entorpecentes, indicado pela Ordem dos Advogados do Brasil - OAB/RO.
 
-**Art. 49** - Os membros do Conselho e seus res pectivos suplentes, indicados pelo Secretário de Estado da Justi ça e Defesa da Cidadania e designados pelo Governador do Estado, te rão mandato de três (03) anos e poderão ser reconduzidos ao car go.
+**Art. 4º** - Os membros do Conselho e seus res pectivos suplentes, indicados pelo Secretário de Estado da Justi ça e Defesa da Cidadania e designados pelo Governador do Estado, te rão mandato de três (03) anos e poderão ser reconduzidos ao car go.
 
-**Art. 50** - O Conselho será presidido por um mesmo critério de escolha estabe de seus membros, adotando-se lecido no artigo anterior.
+**Art. 5º** - O Conselho será presidido por um mesmo critério de escolha estabe de seus membros, adotando-se lecido no artigo anterior.
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
 04.
 
-**Art. 69** - Os membros do Conselho farão jus a uma gratificaçao correspondente a F.G.-7, por 04 (quatro) ses sões ordinárias mensais a que comparecerem. $ 10 - O Presidente do Conselho fara jus a mesma gratificação, com acréscimo de trinta por cento (30%) so bre a importância estipulada no "caput" deste artigo, a título de representação.
+**Art. 6º** - Os membros do Conselho farão jus a uma gratificaçao correspondente a F.G.-7, por 04 (quatro) ses sões ordinárias mensais a que comparecerem. $ 10 - O Presidente do Conselho fara jus a mesma gratificação, com acréscimo de trinta por cento (30%) so bre a importância estipulada no "caput" deste artigo, a título de representação.
 
 **§ 29** - A Secretária Executiva do Conselho terá direito a uma gratificação correspondente à metada da F.G.-7 devida aos Conselheiros, por sessão a que comparecer, observado o limite estabelecido no "caput" deste artigo.
 
 **Art. 7º** - A função de Conselheiro constitui serviço publico relevante, tendo o seu exercício prioridade bre o de qualquer cargo público, exercido cumulativamente.
 
-**Art. 89** - Compete ao Conselho Estadual de Entorpecentes:
+**Art. 8º** - Compete ao Conselho Estadual de Entorpecentes:
 
 I - exercer a função de órgão normativo no âmbito restrito dos objetivos enumerados no artigo 20, devendo as suas decisões serem cumpridas pelos órgãos da administração estadual e municipal integrantes do Sistema, sob pena de respon sabilidade de seus dirigentes;
 
@@ -119,7 +119,7 @@ II - conceder a autorização de que trata o artigo 8º, do Decreto n° 78.992, 
 
 III - propor a política estadual de combate aos entorpecentes e exercer outras funções a serem determinadas em Regimento Interno, a ser elaborado pelo Conselho e aprovado por ato do Governador do Estado.
 
-**Art. 90** - O Conselho Estadual de Entorpecen tes receberá apoio técnico, administrativo e financeiro do Gover no do Estado de Rondônia, atrayés da Secretaria de Estado da Jus tiça e Defesa da Cidadania.
+**Art. 9º** - O Conselho Estadual de Entorpecen tes receberá apoio técnico, administrativo e financeiro do Gover no do Estado de Rondônia, atrayés da Secretaria de Estado da Jus tiça e Defesa da Cidadania.
 
 GOVERNO DO ESTADO DE RONDONIA
 

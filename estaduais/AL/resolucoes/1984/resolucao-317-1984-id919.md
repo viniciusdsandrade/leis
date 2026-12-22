@@ -47,7 +47,7 @@ IX - Redação Final, composta de 3 mombros.
 
 F1.02 ítem III - Tomar iniciativa na elaboração de posições li gadas aos estudos de tais problemas. Ítem IV - Acompanhar as atividades de Secretaria de Esta do, entidade autérquica ou paraestatal, relacionadas com a sua especialização.
 
-**§ 19** - À Comissão de Constituição, Justiça e Fixação de' Força compete manifestar¿se sobre todos os assuntos quan to ao seu aspecto constitucional, legal e jurídico e sobre o mérito das proposições nos casos de:
+**§ 1º** - À Comissão de Constituição, Justiça e Fixação de' Força compete manifestar¿se sobre todos os assuntos quan to ao seu aspecto constitucional, legal e jurídico e sobre o mérito das proposições nos casos de:
 
 I - Reforma da Constituição;
 
@@ -63,15 +63,15 @@ VI - Licença ao Governador para interromper o exercicio de suas Punções ou au
 
 **§ 2°** - Compete à Comissão de Orçamento, Finanças, Economia e Planejamento opinar sobre a matéria tributária e empréstimo público; quanto ao aspecto financeiro sobre todas as proposições, inclusive aquela da competência privativa de outras Comissões; que concorram para aumenta: ou diminuir' a despesa ou receita pública, subsídio e verba de represen tação do Governador e Vice-Governador; sobre a prestação ' de contas do Governador do Estado e do Poder Legislativo' ato s do Tribunal de Contas; sobre a fiscalização da execução orgamentaria, sobre o projeto de Lei Orçamentária, em todos os seus aspectos, os projetos referentes a abertura' de crédito; sobre proposições e assuntos relativos ao co - mércio, à indústria e ao plenejamento, sobre o orçamento ! plurianual de investimentos; sobre a organização ou reorge nização de repartições da administração direta ou indireta aplicadas a esses fins.
 
-**§ 39** - Compete à Comissão de Educação, Cultura, Esportes e Turismo, opinar sobre proposições e assuntos relativos à ' educação e instrução pública e particular; assuntos que di gam respeito à Cultura, inclusive artíetica; sobre assuntos relacionados ao esporte e à recreação; proposição que digam respeito ao Turismo em geral, e a organização ou reorganização de repartição da administração direta ou indireta aplicadas a esses fins.
+**§ 3º** - Compete à Comissão de Educação, Cultura, Esportes e Turismo, opinar sobre proposições e assuntos relativos à ' educação e instrução pública e particular; assuntos que di gam respeito à Cultura, inclusive artíetica; sobre assuntos relacionados ao esporte e à recreação; proposição que digam respeito ao Turismo em geral, e a organização ou reorganização de repartição da administração direta ou indireta aplicadas a esses fins.
 
-**§ 49** - Compete à Comissão de Agricultura e Pecuária opinar sobre assuntos relativos à Amianit.=
+**§ 4º** - Compete à Comissão de Agricultura e Pecuária opinar sobre assuntos relativos à Amianit.=
 
 F1.03 repartições da administração direta ou indireta aplicadas a esses fins.
 
 **§ 5º** - Compete a Comissão de Saúde, Higiene e Meio Ambien te opinar sobre assuntos relativos a defesa, assistência, e educação sanitária; sobre proposições e assuntos relativos à defesa do Meio Ambiente, bem como à organização ou reorganização de repartições de administração direta ou in direta aplicadas a eeses fins.
 
-**§ 60** - Compete à Comissão de Transportes, Comunicações, Ser viços e Obras Públicas opinar sobre assuntos e proposições relativas ao transporte e ao Trânsito bem como às Comunicações; sobre Serviços e Obras Públicas e ao seu uso e gozo; concessão de uso de bens públicos; concessão de serviços públicos , interrupçao, suspensao ou alteraçao de empreend. mentos publicos; assuntos que se refiram a energia ou de ou tras fontes; sobre à organização ou reorganização de repartições da Administração direta ou indireta aplicadas a esses fins.
+**§ 6º** - Compete à Comissão de Transportes, Comunicações, Ser viços e Obras Públicas opinar sobre assuntos e proposições relativas ao transporte e ao Trânsito bem como às Comunicações; sobre Serviços e Obras Públicas e ao seu uso e gozo; concessão de uso de bens públicos; concessão de serviços públicos , interrupçao, suspensao ou alteraçao de empreend. mentos publicos; assuntos que se refiram a energia ou de ou tras fontes; sobre à organização ou reorganização de repartições da Administração direta ou indireta aplicadas a esses fins.
 
 **§ 7º** - Compete à Comissão de Administração Pública, Segurança e Relações do Trabalho e Assuntos Municipais opinar sobre assuntos e proposições relativas aos servidores públicos civís e seu regime jurídico; provimentos de cargos públicos , estabilidade, aposentadoria, criação, extinção ou transforma ção de cargos, carreiras ou Punções; sobre assuntos relativos à Segurança Pública; e a Polícia Militar; assuntos relacionados a relações do Trabalho; opinar sobre assuntos proposiçoes relativas a divisao Territorial Administrativa' do Estado e Organização Municipal, bem como sobre todos os assuntos diretamente relacionados com os municipios, bem ! como à organização ou reorganização de repartições da Administração direta ou indireta aplicadas a esses fins.
 

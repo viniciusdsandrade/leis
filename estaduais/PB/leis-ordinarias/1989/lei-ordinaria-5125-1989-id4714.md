@@ -51,9 +51,9 @@ b) aplicarem integralm ente, no País, os seus recursos, na manutençã o dos ob
 
 c) manterem escrituraç ão de suas receitas e despesas em livros revestido s de formalidad es capazes de assegurar sua exatidão.
 
-**§ 19** - Na falta de cumprimen to do disposto nas alineas "a", "b" e "e", do inciso IV deste artigo, a autoridad e com petente suspenderá a aplicação do benefício .
+**§ 1º** - Na falta de cumprimen to do disposto nas alineas "a", "b" e "e", do inciso IV deste artigo, a autoridad e com petente suspenderá a aplicação do benefício .
 
-**§ 29** - O disposto neste artigo não exclui a atribuição da qualidade de responsáv el, nem dispensa da prática de atos que assegurem o cumprimen to de obrigaçõe s tributária s por parte de terceiros .
+**§ 2º** - O disposto neste artigo não exclui a atribuição da qualidade de responsáv el, nem dispensa da prática de atos que assegurem o cumprimen to de obrigaçõe s tributária s por parte de terceiros .
 
 **Art. 4º** - São isentos do imposto:
 
@@ -63,7 +63,7 @@ II - os proprietá rios de ve-iculos automotor es, em relação a tratores e má
 
 **Art. 5º** - A Base de cálculo do imposto e o va lor venal do veículo automotor . Na fixação do valor venal serao consi-
 
-**§ 19** - derados os seguintes elementos referente s ao veículo automotor :
+**§ 1º** - derados os seguintes elementos referente s ao veículo automotor :
 
 a) o preço usualment e praticado no mercado do Estado;
 
@@ -81,9 +81,9 @@ f) a dimensão ou o modelo.
 
 li GOVERNO 00 'STAOO OA PARAIBA J
 
-**§ 29** - o valor venal do veiculo novo e o preço comercial, na data da aquisição, fixado pelos órgãos competentes ou, na sua falta, o preço não inferior ao do mercado , constante do documento representativo da transmissão de propri~ dade.
+**§ 2º** - o valor venal do veiculo novo e o preço comercial, na data da aquisição, fixado pelos órgãos competentes ou, na sua falta, o preço não inferior ao do mercado , constante do documento representativo da transmissão de propri~ dade.
 
-**§ 39** - O valor venal do veículo automotor de origem estrangeira e o fixado pela autoridade federal competente, por ocasião do desembaraço aduaneiro:
+**§ 3º** - O valor venal do veículo automotor de origem estrangeira e o fixado pela autoridade federal competente, por ocasião do desembaraço aduaneiro:
 
 **Art. 6º** - O valor do imposto constará de tabela anualmente expedida pelo Secretario das Finanças.
 
@@ -127,11 +127,11 @@ II - facilitar a açao fiscal, franquea~ dcà fiscalização, seus estabelecimen
 
 **Art. 13** - O pagamento do imposto poderá ser efetuado de uma so vez ou em até 03 (trés) parcelas mensais e sucessivas, em agência do Banco do Estado da Paraíba S/A-PARAIBAN, observado o disposto no art. 69 desta Lei.
 
-**§ 19** - O pagamento de que trata este artigo precederá o registro inicial do veiculo automotor ou a renovação da licença para trafegar ou para ser utilizado segundo a destinação. ~--
+**§ 1º** - O pagamento de que trata este artigo precederá o registro inicial do veiculo automotor ou a renovação da licença para trafegar ou para ser utilizado segundo a destinação. ~--
 
 - GOVERNO DO ESTADO DA PARAIBA 5
 
-**§ 29** - Na hipóte se de veícul o automo tor transferido para este Estado , não sera exigid o o pagame nto do imposto desde que comprG vadame nte quitado no Estado de origem .
+**§ 2º** - Na hipóte se de veícul o automo tor transferido para este Estado , não sera exigid o o pagame nto do imposto desde que comprG vadame nte quitado no Estado de origem .
 
 **Art. 14** - o pagame nto inicia l do imposto incidente sobre a proprie dade de v e1-culo s automo tores de proced ência estran geira será efetuad o por ocasião do desemb araço aduane iro.
 

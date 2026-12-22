@@ -99,9 +99,9 @@ anexos I e II serao reajustado s nas mesmas condições estabelec idas para os f
 
 **Art. 15** - No prazo de cento e vinte (120) dias contados da publicação da presente lei, os atuais titulares das ser ventias judiciais não estatizada s poderão optar pelo regime de remu neraçao pelos cofres públicos.
 
-**§ 19** - Inocorrend o a opção prevista neste artigo, os auxiliare s, escrevent es e substituto s não serão beneficia - dos pela presente Lei.
+**§ 1º** - Inocorrend o a opção prevista neste artigo, os auxiliare s, escrevent es e substituto s não serão beneficia - dos pela presente Lei.
 
-**§ 29** - Fica assegurad a uma retribuiçã onunca inferior ao estabelec ido nesta Lei, paga pelo titular da serventia judicial que não optar no prazo prevista no "caput" deste artigo, aos auxuliare s escrevent es e substituto s.
+**§ 2º** - Fica assegurad a uma retribuiçã onunca inferior ao estabelec ido nesta Lei, paga pelo titular da serventia judicial que não optar no prazo prevista no "caput" deste artigo, aos auxuliare s escrevent es e substituto s.
 
 **Art. 16** - Os Escrivães nao titulados percebe- rao venciment os vinte pontos percentua is inferiores aos graduados em Direito, ressalvada a situação dos atuais ocupantes das serventias judiciais .
 

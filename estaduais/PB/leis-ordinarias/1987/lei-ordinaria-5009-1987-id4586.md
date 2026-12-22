@@ -37,14 +37,14 @@ Parágrafo Único - As vagas remanescentes das categorias funcionais de que trat
 
 **Art. 3º** - Os cargos que compõem as categorias funcionais do Grupo Polícia Civil são desdobrados em quatro clas ses: A, B, C e Especial.
 
-**Art. 49** - Fica extinta a categoria funcional de Técnico de Investigações.
+**Art. 4º** - Fica extinta a categoria funcional de Técnico de Investigações.
 
-**Art. 50** - Os cargos de Perito de Trânsito rão extintos à medida em que vagarem.
+**Art. 5º** - Os cargos de Perito de Trânsito rão extintos à medida em que vagarem.
 
-**Art. 69** - O enquadramento a que se refere
+**Art. 6º** - O enquadramento a que se refere
 
 art. 29 desta Lei regulamentado através de Decreto do Poder Execu tivo.
 
-**Art. 79** - Esta lei entra em vigor na data de sua publicação.
+**Art. 7º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 89** - Revogam-se as disposições em contra rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de dezembro de 1987; 990 da Proclamação da Repú blica. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Antonio Flávio Toscano Moura Secretário da Segurança Pública Manoel Sales Sobrinho Secretário da Administração Suciano aithas Luciano Mariz Maia Secretário do Governo
+**Art. 8º** - Revogam-se as disposições em contra rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de dezembro de 1987; 990 da Proclamação da Repú blica. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Antonio Flávio Toscano Moura Secretário da Segurança Pública Manoel Sales Sobrinho Secretário da Administração Suciano aithas Luciano Mariz Maia Secretário do Governo

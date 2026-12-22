@@ -17,7 +17,7 @@ def norma(corpo, aviso=AVISO, arquivo="https://x.gov.br/a.pdf"):
 
 class Sequencia(unittest.TestCase):
     def test_numeros(self):
-        for numeros, certos in (([18, 28, 38], {0: 1, 1: 2, 2: 3}), ([1, 28, 3, 4], {1: 2}), ([8, 98, 10], {1: 9}), ([10, 2, 3], {0: 1}), ([10, 20, 10, 20], {0: 1, 1: 2, 2: 1, 3: 2}), ([5, 68, 72, 8], {1: 6, 2: 7}),
+        for numeros, certos in (([18, 28, 38], {0: 1, 1: 2, 2: 3}), ([1, 28, 3, 4], {1: 2}), ([8, 98, 10], {1: 9}), ([10, 2, 3], {0: 1}), ([10, 20, 10, 20], {0: 1, 1: 2, 2: 1, 3: 2}), ([19, 29, 30, 49], {0: 1, 1: 2, 2: 3, 3: 4}), ([5, 68, 72, 8], {1: 6, 2: 7}),
                                 ([10, 11, 12], {}), ([9, 10, 11], {}), ([1, 2, 29, 30, 3], {}), ([1, 29, 49], {}), ([10], {}), ([19, 19], {})):
             self.assertEqual(o.certos(numeros), certos, numeros)
         self.assertEqual(o.certos([1, 2, 3, 45], fecha=False), {})
@@ -28,6 +28,11 @@ class Sequencia(unittest.TestCase):
 
     def test_o_ordinal_lido_como_letra(self):
         self.assertEqual(o.corrigir("Art. 1Q - Fica.\n\nArt. 28 - Fica.\n\nArt. 3? - Esta Lei.\n"), ("Art. 1º - Fica.\n\nArt. 2º - Fica.\n\nArt. 3? - Esta Lei.\n", 2))
+
+    def test_paragrafos_de_cada_artigo(self):
+        corpo = "Art. 1º Fica.\n\n**§ 19** Um, do § 29.\n\n§ 29 - Dois.\n\nArt. 2º Fica.\n\n§ 10 Um.\n\n§ 2º Dois.\n\nArt. 3º O § 12 da Lei:\n\n§ 12 Doze.\n"
+        certo = "Art. 1º Fica.\n\n**§ 1º** Um, do § 29.\n\n§ 2º - Dois.\n\nArt. 2º Fica.\n\n§ 1º Um.\n\n§ 2º Dois.\n\nArt. 3º O § 12 da Lei:\n\n§ 12 Doze.\n"
+        self.assertEqual(o.corrigir(corpo), (certo, 3))
 
     def test_o_ultimo_artigo_precisa_ter_cara_de_fecho(self):
         citado = "Art. 1º A lei muda.\n\nArt. 2º O art. 35 fica assim:\n\nArt. 35 O servidor terá férias.\n"

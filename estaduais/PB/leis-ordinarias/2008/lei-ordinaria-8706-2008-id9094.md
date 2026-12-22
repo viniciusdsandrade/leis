@@ -129,7 +129,7 @@ IV - os órgãos e entidades de segurança alimentar do Estado e Municípios;
 
 V - as instituições privadas, com ou sem fins lucrativos, que manifestem interesse na adesão e que respeitem os critérios, princípios e diretrizes do SESAN.
 
-**§ 10** A Conferência Estadual de Segurança Alimentar e Nutricional será precedida de conferências sub-regionais e/ou municipais, que deverão ser convocadas e organizadas pelo CONSEA-PB, órgãos e entidades congêneres das sub-regiões e municípios, onde serão escolhidos os delegados para a Conferência Estaduali
+**§ 1º** A Conferência Estadual de Segurança Alimentar e Nutricional será precedida de conferências sub-regionais e/ou municipais, que deverão ser convocadas e organizadas pelo CONSEA-PB, órgãos e entidades congêneres das sub-regiões e municípios, onde serão escolhidos os delegados para a Conferência Estaduali
 
 ESTADO DA PARAÍUA
 

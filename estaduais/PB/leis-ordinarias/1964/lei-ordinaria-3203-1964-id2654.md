@@ -61,7 +61,7 @@ III - Órgão fiscal: Junta de Tomada de Contas
 
 #### CAPÍTULO III Do Conselho Portuario
 
-**Art. 79** - 0 Conselho Portuário tem a seguinte consti-
+**Art. 7º** - 0 Conselho Portuário tem a seguinte consti-
 
 - 4 - tuição: um presidente; a) um representante da Secretaria das Finanças; b) um representante da Secretaria de Viação e Obras c) Públicas; um representante da Imprensa; d) um representante da Federação do Comércio da Pa- e) raíba;
 
@@ -69,17 +69,17 @@ f) um representante da Federação das Indústrias da Paraíba;
 
 g) o Superintendente da APC.
 
-**§ 12** - Os membros do Conselho Portuário serão brasileiros e de idoneidade e competência reconhecida.
+**§ 1º** - Os membros do Conselho Portuário serão brasileiros e de idoneidade e competência reconhecida.
 
-**§ 20** - O presidente será engenheiro, estranho aos qua dros do Pôrto de Cabedêlo, e de livre escolha do Governador do Estado.
+**§ 2º** - O presidente será engenheiro, estranho aos qua dros do Pôrto de Cabedêlo, e de livre escolha do Governador do Estado.
 
-**§ 30** - Os demais membros serão também designados pe- 10 Governador do Estado, para um mandato de 3 (três) anos, mediante indicação, em listas trinômines das entidades representadas.
+**§ 3º** - Os demais membros serão também designados pe- 10 Governador do Estado, para um mandato de 3 (três) anos, mediante indicação, em listas trinômines das entidades representadas.
 
-**§ 40** - 0 Conselho Portuário elaborará seu regimento Interno, que será aprovado pelo Governador do Estado.
+**§ 4º** - 0 Conselho Portuário elaborará seu regimento Interno, que será aprovado pelo Governador do Estado.
 
-**Art. 80** - 0 Conselho Portuário será secretariado por um dos funcionários da APC, escolhido pelo Presidente.
+**Art. 8º** - 0 Conselho Portuário será secretariado por um dos funcionários da APC, escolhido pelo Presidente.
 
-**Art. 99** - Ao Conselho Portuário compete deliberar sô bre:
+**Art. 9º** - Ao Conselho Portuário compete deliberar sô bre:
 
 a) a regulamentação da lei orgânica da APC;
 
@@ -91,23 +91,23 @@ m) as providências sugeridas pelo Consêlho de Administração ou pela Junta de
 
 o) seu regimento interno;
 
-**§ 12** - Compete, igualmente, ao Conselho Portuário, co nhecer as atas da Junta de Tomada de Contas.
+**§ 1º** - Compete, igualmente, ao Conselho Portuário, co nhecer as atas da Junta de Tomada de Contas.
 
-**§ 20** - As deliberações concernentes aos assuntos referidos nas alíneas 1 e n dêste artigo, serão finais.
+**§ 2º** - As deliberações concernentes aos assuntos referidos nas alíneas 1 e n dêste artigo, serão finais.
 
 **§ 3º** - As deliberações relativas aos demais assuntos referidos nêste artigo serão encaminhados ao Secretário de Viação e Obras Públicas, que as submeterá, com parecer, à homologação do Governador do Estado.
 
-**§ 40** - O Conselho Portuário deliberará com a presença de metade mais um de seus membros, pelo menos, e o Presidente terá além do voto comum, o de qualidade.
+**§ 4º** - O Conselho Portuário deliberará com a presença de metade mais um de seus membros, pelo menos, e o Presidente terá além do voto comum, o de qualidade.
 
-**§ 50** - O Superintendente não terá direito a voto nas reuniões do Consêlho.
+**§ 5º** - O Superintendente não terá direito a voto nas reuniões do Consêlho.
 
 **Art. 10** - O Conselho Portuário reunir-se-á, ordinà - riamente, de oito em oito dias, podendo ser convocado extraordinà riamente pelo Presidente.
 
 - 6 -
 
-**§ 10** - Nos casos de impedimento do Presidente, o Superintendente da APC, poderá convocar extraordinàriamente o Conselho.
+**§ 1º** - Nos casos de impedimento do Presidente, o Superintendente da APC, poderá convocar extraordinàriamente o Conselho.
 
-**§ 20** - Será eleito um presidente ad-hoc para a reuni ão do Conselho, caso ausente o Presidente.
+**§ 2º** - Será eleito um presidente ad-hoc para a reuni ão do Conselho, caso ausente o Presidente.
 
 § 3ª - Com permissão ou a convite do Presidente, po derão participar da reunião do Conselho Portuário, sem direito voto, pessoas julgadas capazes de esclarecer matéria constante da ordem do dia.
 
@@ -129,7 +129,7 @@ d) Procurador Jurídico.
 
 **§ 1º** - O Superintendente é o presidente nato do Conselho de Administração.
 
-**§ 20** - Os trabalhos do Conselho de Administração se-
+**§ 2º** - Os trabalhos do Conselho de Administração se-
 
 - 7 - rão secretariados por um funcionário da APC, de livre escolha do su perintendente.
 
@@ -187,11 +187,11 @@ a) o engenheiro-chefe do Oitavo Distrito do Departa - mento Nacional de Portos e
 
 b) um representante do Tribunal de Contas da União; um representante do Governo do Estado da Paraíba. c)
 
-**§ 12** - A Junta será presidida pelo Engenheiro-Chefedo
+**§ 1º** - A Junta será presidida pelo Engenheiro-Chefedo
 
 - 10 - Oitavo Distrito do Departamento Nacional de Portos e Vias Navegá - veis.
 
-**§ 20** - 0 representante do Tribunal de Contas será in dicado anualmente por aquêle órgão, mediante requisição do D.N.P. V.N.
+**§ 2º** - 0 representante do Tribunal de Contas será in dicado anualmente por aquêle órgão, mediante requisição do D.N.P. V.N.
 
 **§ 3º** - O representante do Govèrno do Estado da Parai ba será um contador do Quadro do Serviço Público Civil do Estado designado pelo Governador.
 
@@ -235,9 +235,9 @@ c) na remuneração do capital suprido pelo concessio nário, e como tal reconhe
 
 **Art. 23** - O Quadro Permanente do Pessoal da APC é o constante do Decreto Executivo nº 3.473, de 12 de dezembro de 1963 e só poderá ser alterado por lei.
 
-**§ 10** - Além do Quadro Permanente, a Administração do Pôrto de Cabedelo poderá contar com um grupo de pessoal transitó - rio, denominado de obras, admitido para a execução de tarefas espe ciais, atendendo a rigorosa necessidade do serviço, com salário nun ca superior ao salário mínimo em vigor na Região.
+**§ 1º** - Além do Quadro Permanente, a Administração do Pôrto de Cabedelo poderá contar com um grupo de pessoal transitó - rio, denominado de obras, admitido para a execução de tarefas espe ciais, atendendo a rigorosa necessidade do serviço, com salário nun ca superior ao salário mínimo em vigor na Região.
 
-**§ 20** - A Portaria de admissão dêsse pessoal, determi nará a natureza do serviço a ser prestado, findo o qual será pro - cessada a respectiva dispensa, sem gozar o interessado de quaisquer direitos ou vantagens.
+**§ 2º** - A Portaria de admissão dêsse pessoal, determi nará a natureza do serviço a ser prestado, findo o qual será pro - cessada a respectiva dispensa, sem gozar o interessado de quaisquer direitos ou vantagens.
 
 **§ 3º** - Poderá, ainda, a APC celebrar contratos 1nd1- viduais de trabalho para o desempenho de atividades técnico-profis sionais ou técnico-científicas, quando a exigência do serviço o im puser.
 
@@ -265,13 +265,13 @@ c) na remuneração do capital suprido pelo concessio nário, e como tal reconhe
 
 § 1l - A intervenção será feita por tempo determinado e dependerá da cxpedição de decreto executivo devidamente fundamentado.
 
-**§ 28** - Enquanto perdurar êsse contrôle, a autoridade interventora, que deverá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a que couber a dire ção administrativa da Autarquia, devendo praticar os atos que coube rem inclusive os de natureza disciplinar.
+**§ 2º** - Enquanto perdurar êsse contrôle, a autoridade interventora, que deverá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a que couber a dire ção administrativa da Autarquia, devendo praticar os atos que coube rem inclusive os de natureza disciplinar.
 
-**§ 30** - No decurso da intervenção, fica suspenso qualquer outro contrôle sôbre a Autarquia.
+**§ 3º** - No decurso da intervenção, fica suspenso qualquer outro contrôle sôbre a Autarquia.
 
 **§ 4º** - A autoridade interventora ficará diretamente subordinada ao Chefe do Governo.
 
-**§ 50** - Alén das atribuições administrativas que compe tem à autoridade substituida, incumbirá à autoridade interventora:
+**§ 5º** - Alén das atribuições administrativas que compe tem à autoridade substituida, incumbirá à autoridade interventora:
 
 a) apresentar relatórios parciais e o final de sua gestão, sugerindo as medidas que lhe parecerem ne cessárias à normalidade eficiência dos serviços; propôr, diretamente, aos Secretários de istado, a b) designação de auxiliares e peritos cujo concurso julgue indispensável.
 

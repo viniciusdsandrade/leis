@@ -163,9 +163,9 @@ III - Menores;
 
 IV - Juri e Execuções Criminais.
 
-**§ 19** - A jurisdição das Varas Distritais nas vias que delimitam seu território abrange todo o leito dessas vias, e os imóveis que lhe sejam fronteiros.
+**§ 1º** - A jurisdição das Varas Distritais nas vias que delimitam seu território abrange todo o leito dessas vias, e os imóveis que lhe sejam fronteiros.
 
-**§ 29** - Entre as Varas Distritais confinantes a competência será firmada por prevenção.
+**§ 2º** - Entre as Varas Distritais confinantes a competência será firmada por prevenção.
 
 **Art. 5º** - Compete, ainda, aos Juízes de Direito das Varas Distritais:
 

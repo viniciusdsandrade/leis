@@ -79,17 +79,17 @@ VII - 50% (cinquenta por cento) de se guros efetuados pelo Banco do Estado de Ro
 
 VIII - rendas de outras origens como as de bilheterias, festas beneficentes, e outras promoções do gênero.
 
-**Art. 69** - VETADO. $ 1° - VETADO.
+**Art. 6º** - VETADO. $ 1° - VETADO.
 
 **§ 2º** - VETADO.
 
-**Art. 70** - Em caso de extinção ,
+**Art. 7º** - Em caso de extinção ,
 
 04- bens e direitos da Fundação, depois de satisfeitos os compromissos financeiros assumidos com terceiros, serão incorporados ao patrimó nio do Estado.
 
 #### CAPÍTULO III ESTRUTURA BÁSICA, COMPOSIÇÃO E COMPETÊNCIA DOS ÓRGÃOS se constituirá
 
-**Art. 89** - A Fundação dos seguintes órgãos:
+**Art. 8º** - A Fundação dos seguintes órgãos:
 
 I - Conselho Deliberativo;
 
@@ -97,7 +97,7 @@ II - Conselho Curador;
 
 III - Diretoria Executiva.
 
-**Art. 99** - O Conselho Deliberativo se rá presidido pelo Presidente da Fundação e será constituído por 8 membros, sendo 04 de livre escolha do Senhor Governador e 04 esco lhidos pelos Deputados da Assembléia Legislativa.
+**Art. 9º** - O Conselho Deliberativo se rá presidido pelo Presidente da Fundação e será constituído por 8 membros, sendo 04 de livre escolha do Senhor Governador e 04 esco lhidos pelos Deputados da Assembléia Legislativa.
 
 **§ 10** - Cada membro do Conselho Deli berativo terá um suplente, que o substituira em seus impedimentos eventuais. $ 29 - O mandato dos membros do Con selho Deliberativo será de 3 (três) anos, permitida a recondução por mais um ano.
 
@@ -105,7 +105,7 @@ III - Diretoria Executiva.
 
 05.
 
-**§ 40** - As decisões serão tomadas por maioria de votos, cabendo ao Presidente, ainda, o voto de qualida de .
+**§ 4º** - As decisões serão tomadas por maioria de votos, cabendo ao Presidente, ainda, o voto de qualida de .
 
 **Art. 10** - O Conselho Curador será composto por 3 (três) membros, e igual número de suplentes de li vre escolha do Governador do Estado e por ele designados , dentre profissionais de nível superior, nas áreas de Economia, Contabili dade, Administração de Empresas, Direito e Assistência Social, de ilibada reputação e notória especialização. $ 19 - 0 mandato dos membros do selho Curador será de 3 (três) anos, permitida a recondução, por mais um ano.
 

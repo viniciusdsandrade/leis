@@ -27,15 +27,15 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 3°** - O Departamento Estadual de Trânsito - DETRAN deverá realizar ampla campanha educativa, vi sando orientar o público quanto ao objeto da presente Lei.
 
-**Art. 49** - Aos proprietários ou conduto res, que transitarem com veículos sem estarem usando o equipa mento obrigatório do cinto de segurança e/ou transportando me nor no banco dianteiro, aplicar-se-á a penalidade de multa de 01 (um) salário mínimo.
+**Art. 4º** - Aos proprietários ou conduto res, que transitarem com veículos sem estarem usando o equipa mento obrigatório do cinto de segurança e/ou transportando me nor no banco dianteiro, aplicar-se-á a penalidade de multa de 01 (um) salário mínimo.
 
 3380 de dia 31 1/0 V. 95 Oficial Diáno Pubicado
 
 02.
 
-**Art. 50** - O Poder Executivo regulamenta rá a presente Lei no prazo de 30 (trinta) dias, a contar da da ta de sua publicação.
+**Art. 5º** - O Poder Executivo regulamenta rá a presente Lei no prazo de 30 (trinta) dias, a contar da da ta de sua publicação.
 
-**Art. 69** - A penalidade de multa previs ta no Art. 49, só poderá ser aplicada após 90 (noventa) ( dias da publicação desta Lei.
+**Art. 6º** - A penalidade de multa previs ta no Art. 49, só poderá ser aplicada após 90 (noventa) ( dias da publicação desta Lei.
 
 **Art. 7º** - Esta Lei entra em vigor na da ta de sua publicação.
 

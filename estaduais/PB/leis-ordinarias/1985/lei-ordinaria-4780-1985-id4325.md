@@ -103,11 +103,11 @@ Fls. 06 ESTADO DA PARAIBA (dois
 
 **Art. 4º** - E fixado em CR$ 2.325.270 cruzei milhões, trezentos e vinte e cinco mil e duzentos e setenta ros) o valor do soldo do Coronel - ativo e inativo -, símbolo PM-14, da Polícia Militar.
 
-**§ 18** - 0 valor do soldo dos demais ou graduações da Polícia Militar obedecera aos indices de Escalona mento Vertical fixados no Anexo a que se refere o artigo 112, e seu
+**§ 1º** - 0 valor do soldo dos demais ou graduações da Polícia Militar obedecera aos indices de Escalona mento Vertical fixados no Anexo a que se refere o artigo 112, e seu
 
 parágrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
 
-**§ 28** - Cessa, em relação a cada beneficiário, e a partir da vigência desta Lei, o pagamento da Etapa Escalonada concedida aos Policiais-Militares, ficando, em consequência, revoga do o parágrafo único do artigo 28, da Lei n° 4.713, de 19 de junho de 1985.
+**§ 2º** - Cessa, em relação a cada beneficiário, e a partir da vigência desta Lei, o pagamento da Etapa Escalonada concedida aos Policiais-Militares, ficando, em consequência, revoga do o parágrafo único do artigo 28, da Lei n° 4.713, de 19 de junho de 1985.
 
 **Art. 5º** - A partir da vigência desta Lei, os valores dos padrões, referências, níveis e símbolos de vencimento , gratificações, auxílios, proventos e pensões especiais dos servidores civis e militares do Estado, serão reajustados semestralmente , nos meses de maio e novembro de cada ano.
 

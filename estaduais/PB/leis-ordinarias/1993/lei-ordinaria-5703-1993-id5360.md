@@ -75,13 +75,13 @@ II - .. ....
 
 **Art. 3º** - Ficam transformados em cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, TAF-502.2, do Grupo Tributação, Arrecadação e Fiscalização, TAF-500, os cargos referidos no Anexo II, desta Lei.
 
-**§ 18** - Os cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, resultantes da transformação
+**§ 1º** - Os cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, resultantes da transformação
 
 -3-
 
 que se refere o caput deste artigo, ficam providos pelos ocupantes dos cargos transformados, desde que credenciados na forma do Art. 109 da Lei 4.125, de 27 de dezembro de 1979, até a data referida no art. 18 do Ato das Disposições Constitucionais Transitórias da Constituição Federal.
 
-**§ 29** - 0 quantitativo do cargo de Auxiliar
+**§ 2º** - 0 quantitativo do cargo de Auxiliar
 
 de Fiscalização de Mercadorias em Trânsito estabelecido no Anexo I, considera os cargos transformados, dando-se a distribuição por classes, dos ocupantes referidos no Parágrafo anterior, na forma da Lei nº 5.360, de 17 de janeiro de 1991.
 

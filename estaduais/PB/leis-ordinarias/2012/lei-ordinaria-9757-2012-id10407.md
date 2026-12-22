@@ -43,7 +43,7 @@ autoridade administrativa a que se encontra vinculado o processo, através de pr
 
 **Art. 4º** Deverão ser destinados 10% (dez por cento) dos assentos disponíveis, nos locais de espera de atendimento ao público, para as pessoas mencionadas no art. 10 •
 
-**§ 10** Os assentos de que trata este artigo serão diferenciados dos demais através da cor verde.
+**§ 1º** Os assentos de que trata este artigo serão diferenciados dos demais através da cor verde.
 
 § 2" Nos locais onde a Administração Pública não dispuser de assentos para a espera do público deverão ser oferecidos assentos em número suficiente para atender as pessoas mencionadas no art. 10 de forma confortável.
 

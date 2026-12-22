@@ -43,11 +43,11 @@ Ili GOVERNO DO E•TADO OA PARAIBA Fls. 02
 
 Lei no 4.988, de 11.12.87 e 30, da Lei 5.073, de 23.08.88, so mente será atribuída àqueles servidores que efetivamente este jam no exercício de suas atividades funcionais comprovado atra ves de declaração expedida pelo chefe imediato e, nos termos da Portaria no 028, de 10.02.89, pelo deputado.
 
-**Art. 69** - Os cargos em canissão classificados caro PL-DAE-1,e PL-DAE-2,terão, a partir da viqê.>:lcia desta Lei, os símbolos Pl·-DSAE-1,e PL-DSAE-2,enqu::i.•.lrands:?\_ se no primeiro os Diretores de Departamentos e no segundo Diretores de Divis::i:s, Ass. de Relações P)Íblicfis,Assessores Técnicos e Assessor de ImpreE\_ sa da Presidência, extintos os símbolos PL-DAE-3 e PL-DAE-4.
+**Art. 6º** - Os cargos em canissão classificados caro PL-DAE-1,e PL-DAE-2,terão, a partir da viqê.>:lcia desta Lei, os símbolos Pl·-DSAE-1,e PL-DSAE-2,enqu::i.•.lrands:?\_ se no primeiro os Diretores de Departamentos e no segundo Diretores de Divis::i:s, Ass. de Relações P)Íblicfis,Assessores Técnicos e Assessor de ImpreE\_ sa da Presidência, extintos os símbolos PL-DAE-3 e PL-DAE-4.
 
-**Art. 70** - O Grupo Ocupacional PL-SJ-301 terá os mesmos coeficientes de reajuste atribuído ao Grupo Serviços Jurídicos SEJ-300 do Poder Executivo.
+**Art. 7º** - O Grupo Ocupacional PL-SJ-301 terá os mesmos coeficientes de reajuste atribuído ao Grupo Serviços Jurídicos SEJ-300 do Poder Executivo.
 
-**Art. 80** - Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de lO de mar ço. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de março de 19891 1010 da Proclamação da RepQ blica.
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de lO de mar ço. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de março de 19891 1010 da Proclamação da RepQ blica.
 
 J~.1Ly,,- TARctsro DE MIRANDA BURITY GOVERNADOR
 

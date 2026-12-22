@@ -113,7 +113,7 @@ XII - executar outras atividades correlatas.
 
 ###### SUBSEÇÃO I DO DEPARTAMENTO MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS
 
-**Art. 89** - Ao Departamento de Administração e Finanças, compete:
+**Art. 8º** - Ao Departamento de Administração e Finanças, compete:
 
 04.
 
@@ -137,7 +137,7 @@ X - executar outras atividades correlatas.
 
 ###### SUBSEÇÃO II DO DEPARTAMENTO MUNICIPAL DE SERVIÇOS SOCIAIS
 
-**Art. 90** - Ao Departamento Municipal de Ser viços Sociais, compete:
+**Art. 9º** - Ao Departamento Municipal de Ser viços Sociais, compete:
 
 I - desenvolver as atividades relacionadas com a Educação à nível de Primeiro Grau, no âmbito do Municí pio;
 

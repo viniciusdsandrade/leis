@@ -163,9 +163,9 @@ Gabinete do Governador didas de urgência, além de julgar os recursos nas açõ
 
 **Art. 12** - O Conselho da Magistratura Es tadual, Órgão permanente de disciplina do Poder Judiciário, compõe- -se do Presidente do Tribunal de Justiça, que o presidirá, do Vice- -Presidente, do Corregedor-Geral da Justiça e dos dois desembargado res mais antigos.
 
-**§ 10** - O Conselho reunir-se-á uma vez por mês e, extraordinariamente, quando convocado pelo Presidente.
+**§ 1º** - O Conselho reunir-se-á uma vez por mês e, extraordinariamente, quando convocado pelo Presidente.
 
-**§ 29** - Junto ao Conselho oficiará o Pro curador-Geral de Justiça.
+**§ 2º** - Junto ao Conselho oficiará o Pro curador-Geral de Justiça.
 
 **§ 39** - Para a constituição de "quorum" convocar-se-á o desembargador mais antigo.
 
@@ -193,9 +193,9 @@ VIII - julgar recursos interpostos contra as decisões dos juízes da infância 
 
 **Art. 14** - Poderá o Conselho da Magistra tura, quando necessário, declarar em regime de exceção Comarca ou Vara, por prazo razoável, e designar juízes para, com o titular, exercerem jurisdição.
 
-**§ 10** - É facultado ao Conselho a redis tribuição dos feitos e serviços em atraso ou acumulados dentre OS juízes.
+**§ 1º** - É facultado ao Conselho a redis tribuição dos feitos e serviços em atraso ou acumulados dentre OS juízes.
 
-**§ 20** - Salvo disposição em contrário, a distribuição das representações e demais expedientes ao Conselho, independentemente de sessão, será feita entre seus membros, inclusi ve o Presidente, na ordem cronológica e escala crescente.
+**§ 2º** - Salvo disposição em contrário, a distribuição das representações e demais expedientes ao Conselho, independentemente de sessão, será feita entre seus membros, inclusi ve o Presidente, na ordem cronológica e escala crescente.
 
 09.
 
@@ -229,9 +229,9 @@ III - apreciar, nos períodos de férias coletivas, pedido de liminar e mandado 
 
 **Art. 22** - O Corregedor-Geral da Justi ça promoverá correição, anualmente, em pelo menos cinquenta por cen to das Comarcas do Estado, sem prejuízo das correições e inspeções extraordinárias que entender necessárias.
 
-**§ 10** - A Corregedoria-Geral da Justiça, para o exercício de suas atividades, disporá, sempre, dos meios ma teriais que se fizerem necessarios.
+**§ 1º** - A Corregedoria-Geral da Justiça, para o exercício de suas atividades, disporá, sempre, dos meios ma teriais que se fizerem necessarios.
 
-**§ 20** - Do resultado da correição extra ordinária ou inspeção, o Corregedor-Geral da Justiça apresentara cir cunstanciado relatório ao Tribunal Pleno.
+**§ 2º** - Do resultado da correição extra ordinária ou inspeção, o Corregedor-Geral da Justiça apresentara cir cunstanciado relatório ao Tribunal Pleno.
 
 **Art. 23** - A competência do Corregedor- -Geral da Justiça será definida no Regimento Interno do Tribunal.
 
@@ -273,13 +273,13 @@ Gabinete do Govemador podera convida-lo, por oficio reservado, informando o cont
 
 **Art. 35** - Os Juízes Titulares, em suas ausências ou impedimentos, serão substituídos por outro de igual en trância, segundo provimento da Corregedoria-Geral da Justiça.
 
-**§ 10** - Cada Juiz Titular, em escala su cessiva, terá substituto automático.
+**§ 1º** - Cada Juiz Titular, em escala su cessiva, terá substituto automático.
 
-**§ 20** - Ocorrendo ausência ou impedimen to dos juizes constantes da escala, ou por conveniência e interesse da Justiça, o substituto sera degignado pelo Corregedor-Geral da Jus tiça.
+**§ 2º** - Ocorrendo ausência ou impedimen to dos juizes constantes da escala, ou por conveniência e interesse da Justiça, o substituto sera degignado pelo Corregedor-Geral da Jus tiça.
 
-**§ 39** - 0 substituto natural referido no § l0 conservará a jurisdição da Comarca ou Vara que houver assu mido, enquanto não cessar o motivo que determinou a sua substitui ção, embora, durante esta, desapareçam os impedimentos dos juizes que o antecediam na ordem de substituição.
+**§ 3º** - 0 substituto natural referido no § l0 conservará a jurisdição da Comarca ou Vara que houver assu mido, enquanto não cessar o motivo que determinou a sua substitui ção, embora, durante esta, desapareçam os impedimentos dos juizes que o antecediam na ordem de substituição.
 
-**§ 49** - Observada a ordem, o substituto despachará no processo que lhe for apresentado, à vista de certidão
+**§ 4º** - Observada a ordem, o substituto despachará no processo que lhe for apresentado, à vista de certidão
 
 13.
 
@@ -341,7 +341,7 @@ I - pelo Juiz-Auditor e pelos Conse lhos de Justiça em primeiro grau;
 
 II - pelo Tribunal de Justiça em segun do grau.
 
-**§ 19** - Compete à Justiça Militar pro cessar e julgar os crimes militares definidos em lei, praticados por oficiais e praças da Polícia Militar do Estado e conexos.
+**§ 1º** - Compete à Justiça Militar pro cessar e julgar os crimes militares definidos em lei, praticados por oficiais e praças da Polícia Militar do Estado e conexos.
 
 **§ 29** - A administração da Justiça Mili tar terá uma Auditoria com sede na Capital e jurisdição em todo Estado, composta de um Juiz-Auditor, auxiliado por escrivão, escri vão. substituto, técnico judiciário ou escrevente e oficial de jus tiça.
 
@@ -455,7 +455,7 @@ islativa
 
 **§ 3º** - Os proventos dos magistrados que se aposentarem voluntariamente com o minimo de trinta anos de servi ço, serão equivalentes à sua remuneração, acrescida de 10% (dez por cento) .
 
-**§ 40** - É assegurada ao magistrado a gra tificação pelo exercício, em caráter cumulativo, de Comarca ou Vara, fixada em vinte por cento (20%) dos vencimentos do cargo de que é ti tular, para cada trinta dias, qualquer que seja o número de cumula ções.
+**§ 4º** - É assegurada ao magistrado a gra tificação pelo exercício, em caráter cumulativo, de Comarca ou Vara, fixada em vinte por cento (20%) dos vencimentos do cargo de que é ti tular, para cada trinta dias, qualquer que seja o número de cumula ções.
 
 **§ 59** - Ao Presidente do Tribunal de Jus tiça será devida verba de representação de 25% (vinte e cinco por cento) e ao Vice-Presidente e ao Corregedor-Geral da Justiça, 20% (vinte por cento) dos vencimentos, enquanto perdurar o exercíco da função temporaria.
 
@@ -639,13 +639,13 @@ II - ocorrer aumento populacional que justifique desdobramento, ou por interesse
 
 **Art. 88** - A criação de Distrito Judi ciário dar-se-á por resolução do Tribunal de Justiça, que indepen derá da existência de distrito administrativo.
 
-**§ 10** - Cada Comarca terá tantos distri tos quantos necessários ao serviço Judiciário, cuja atividade será exercida em caráter privado, integrando o foro extrajudicial.
+**§ 1º** - Cada Comarca terá tantos distri tos quantos necessários ao serviço Judiciário, cuja atividade será exercida em caráter privado, integrando o foro extrajudicial.
 
-**§ 20** - Sera obrigatoriamente Distrito Judiciário todo Municipio que não for sede de Comarca, e possuira Juiz de Paz e oficial do registro civil das pessoas naturais, que acumulará as funções de oficial de casamento e tabelião de notas.
+**§ 2º** - Sera obrigatoriamente Distrito Judiciário todo Municipio que não for sede de Comarca, e possuira Juiz de Paz e oficial do registro civil das pessoas naturais, que acumulará as funções de oficial de casamento e tabelião de notas.
 
-**§ 30** - A instalação do Distrito Judicia rio será feita pelo Juiz de Direito em exercício na direção do Fo rum da Comarca a que pertencer ou pelo seu substituto legal.
+**§ 3º** - A instalação do Distrito Judicia rio será feita pelo Juiz de Direito em exercício na direção do Fo rum da Comarca a que pertencer ou pelo seu substituto legal.
 
-**§ 40** - O Juiz Diretor do Forum da Co marca poderá nomear o Juiz de Paz e o Oficial do Cartório de Distri to, em caráter provisório, pelo prazo de até seis (6) meses, deven do o primeiro ser funcionário público de conduta ilibada e o segun do, se possível, servidor da Justiça.
+**§ 4º** - O Juiz Diretor do Forum da Co marca poderá nomear o Juiz de Paz e o Oficial do Cartório de Distri to, em caráter provisório, pelo prazo de até seis (6) meses, deven do o primeiro ser funcionário público de conduta ilibada e o segun do, se possível, servidor da Justiça.
 
 **§ 50** - O prazo a que se refere o § an terior poderá ser prorrogado por iqual período, mediante ato ao pi,
 
@@ -897,17 +897,17 @@ V - os Cartórios de Registros de PIO testos de Títulos Cambiais.
 
 Gabinete do Govemador 42.
 
-**§ 10** - Toda Comarca terá, no minimo , uma unidade de cada cartório ou serventia extrajudicial.
+**§ 1º** - Toda Comarca terá, no minimo , uma unidade de cada cartório ou serventia extrajudicial.
 
-**§ 20** - Nas Comarcas de Primeira Entrân cia o foro extrajudicial funcionará em cartório ou serventia única, enquanto as unidades isoladas se mostrarem deficitárias para o exer cício em caráter privado.
+**§ 2º** - Nas Comarcas de Primeira Entrân cia o foro extrajudicial funcionará em cartório ou serventia única, enquanto as unidades isoladas se mostrarem deficitárias para o exer cício em caráter privado.
 
-**§ 30** - Na forma do "caput" as serven tias únicas referidas no parágrafo anterior, tão logo o permitam , serão desmembradas para funcionamento e existência em duas unidades, a saber:
+**§ 3º** - Na forma do "caput" as serven tias únicas referidas no parágrafo anterior, tão logo o permitam , serão desmembradas para funcionamento e existência em duas unidades, a saber:
 
 I - Tabelionato de Notas e Anexo do Re gistro Civil das Pessoas Naturais;
 
 II - Registro de Imóveis e Anexos dos Registros de Protestos, Titulos e Documentos e de Pessoas Jurídicas.
 
-**§ 40** - As unidades de cartórios extra judiciais serão criadas por lei de iniciativa do Poder Judiciário e toda Comarca elevada à Segunda Entrância, necessariamente, deve dis por das unidades das serventias com existência e funcionamento em caráter isolado.
+**§ 4º** - As unidades de cartórios extra judiciais serão criadas por lei de iniciativa do Poder Judiciário e toda Comarca elevada à Segunda Entrância, necessariamente, deve dis por das unidades das serventias com existência e funcionamento em caráter isolado.
 
 **Art. 118** - Os serventuários do foro ex trajudicial, dos ofícios privatizados, serão remunerados pelos emo lumentos cobrados e resultantes dos serviços prestados, competin do-lhe arcar com os ônus decorrentes da atividade, inclusive previ denciários e trabalhistas, próprios e dos seus empregados.
 

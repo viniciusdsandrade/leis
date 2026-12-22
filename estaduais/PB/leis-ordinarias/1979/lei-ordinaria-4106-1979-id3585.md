@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 15** - O Tribunal de Justiça, órgão supremo do Po der Judiciário, com sede na Capital e jurisdição em todo o territó - rio do Estado, se compõe de quinze (15) Desembargadores.
 
-**§ 19** - A escolha dos Desembargadores e a majoração de seu número obedecerão ao que dispoem a Constituição da República e a Lei Orgânica da Magistratura Nacional.
+**§ 1º** - A escolha dos Desembargadores e a majoração de seu número obedecerão ao que dispoem a Constituição da República e a Lei Orgânica da Magistratura Nacional.
 
 F1.2
 

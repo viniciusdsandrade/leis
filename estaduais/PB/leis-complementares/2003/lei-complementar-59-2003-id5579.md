@@ -33,9 +33,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1º** - Fica criada a Região Metropolitana de João Pessoa, integrada pelos Municípios de Bayeux, Cabedelo, Conde, Cruz do Espírito Santo, João Pessoa, Lucena, Mamanguape, Rio Tinto e Santa Rita, na forma prevista no art. 24 da Constitu ição do Estado da Paraiba.
 
-**§ 10** - Em até trin ta dias após a publicação desta Lei , os Mun icipios listados no caput deste art igo deverão, por seus Prefeitos, comunicar a conco rd ância em participar da Região Metropolitana ora criada , sob pena de exclusão .
+**§ 1º** - Em até trin ta dias após a publicação desta Lei , os Mun icipios listados no caput deste art igo deverão, por seus Prefeitos, comunicar a conco rd ância em participar da Região Metropolitana ora criada , sob pena de exclusão .
 
-**§ 20** - Os Municipios que vierem a ser co nstitu idos a partir da fusão ou do desmembramento dos Municip ios ciladas neste ariigo, respeitado os disposto no art. 24 , da Constituição Estadual, passarão a compor, automaticamente, a Região Metropolitana de João pessoa~
+**§ 2º** - Os Municipios que vierem a ser co nstitu idos a partir da fusão ou do desmembramento dos Municip ios ciladas neste ariigo, respeitado os disposto no art. 24 , da Constituição Estadual, passarão a compor, automaticamente, a Região Metropolitana de João pessoa~
 
 ·~ "'-;'''''"Í< . . i!
 
@@ -81,7 +81,7 @@ ESTADO DA PARAíBA
 
 **Art. 4°** - O Conselho de Desenvolvimento da Região Metropolitana de João Pessoa deliberara por maioria simples ou por quo rum especial. nos term os do reg imento. a ser aprovado pelo Conselho.
 
-**§ 10** - O Conselho só podera deliberar com a presença da maioria absoluta dos seus integrantes .
+**§ 1º** - O Conselho só podera deliberar com a presença da maioria absoluta dos seus integrantes .
 
 **§ 2** 0 - Na hipótese de empate. o Presid ente tera direito a voto, pa ra efeito de desempate.
 
@@ -119,7 +119,7 @@ Parágrafo Único O Conselho reunlr-se-á . trimestra lm ente, em sessões ordin
 
 ~ -- ESTADO DA PARAis A •
 
-**§ 30** - Mediante convênio firmado pelo Governo do Estado, a aplicação dos recursos, vinculados a ações de interesse da Região Metropolitana de João Pessoa, poderá ser realizada pelo Consórcio de Desenvolvimento Intermunicipal da Região Metropolitana de João Pessoa - CONDIAM - PB .
+**§ 3º** - Mediante convênio firmado pelo Governo do Estado, a aplicação dos recursos, vinculados a ações de interesse da Região Metropolitana de João Pessoa, poderá ser realizada pelo Consórcio de Desenvolvimento Intermunicipal da Região Metropolitana de João Pessoa - CONDIAM - PB .
 
 **Art. 10** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

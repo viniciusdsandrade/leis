@@ -41,11 +41,11 @@ Publicado no dia 12 de dezembro corrente no DI- ÁRIO OFICIAL. Secretaria de Gov
 
 **Art. 3º** - Haverá unidade de tesouraria nos órgãos da administração estadual.
 
-**§ 12** - As rendas de qualquer natureza pertencentes ao Estado, serão, em cada município, recolhidas Recebedoria ou Coletoria Estadual respectiva.
+**§ 1º** - As rendas de qualquer natureza pertencentes ao Estado, serão, em cada município, recolhidas Recebedoria ou Coletoria Estadual respectiva.
 
-**§ 22** - Na Capital, as rendas provenientes de impostos, inclusive suprimento de sêlos para vendas autori zadas, taxas e contribuições de qualquer espécie, serão re colhidas à Recebedoria de João Pessoa.
+**§ 2º** - Na Capital, as rendas provenientes de impostos, inclusive suprimento de sêlos para vendas autori zadas, taxas e contribuições de qualquer espécie, serão re colhidas à Recebedoria de João Pessoa.
 
-**§ 30** - As rendas dos serviços industriais serão arrecadadas pelas respectivas tesourarias e recolhidas, nos prasos regulamentares, até o máximo de trinta dias, à Tesouraria da Recebedoria de Joao Pessoa.
+**§ 3º** - As rendas dos serviços industriais serão arrecadadas pelas respectivas tesourarias e recolhidas, nos prasos regulamentares, até o máximo de trinta dias, à Tesouraria da Recebedoria de Joao Pessoa.
 
 **Art. 4º** - E' criada a Estação Fiscal de Alhan dra, órgão integrante da Recebedoria de João Pessoa, com - preendendo a circunscrição da Coletoria Estadual de Pitim- bú, ora extinta. Parágrafo unico - A Estação Fiscal de Alhan - ara terá um chefe e un escrivão e funcionará como repartição arrecadadora, com a mesma finalidade e competência a- tribuidas às Coletorias Estaduais, ficando, porém, diretamente subordinada à Recebedoria de João Pessoa, para efeito de recolhimento das rendas arrecadadas.
 

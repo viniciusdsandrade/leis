@@ -103,13 +103,13 @@ II - serão extintos 70% (setenta por cen to) dos cargos ou empregos de provimen
 
 III - os cargos ou empregos civis de provjl mento efetivo, cuja vacância ocorrer no exercício de 1991,poderão ser preenchidos até o limite de 70% (setenta por cento).
 
-**§ 19** - Para efeito de cálculo do dispojs to no inciso I deste artigo, não serão considerados os gastos com ina tivos e pensionistas segurados do regime geral da Previdência Social.
+**§ 1º** - Para efeito de cálculo do dispojs to no inciso I deste artigo, não serão considerados os gastos com ina tivos e pensionistas segurados do regime geral da Previdência Social.
 
-**§ 29** - a extinção dos cargos e empregos de provimento efetivo, a que se refere o inciso II deste artigo, se rá prerrogativa dos chefes do Poderes Executivo, Legislativo e Judi\_ ciário considerados os setores prioritários.
+**§ 2º** - a extinção dos cargos e empregos de provimento efetivo, a que se refere o inciso II deste artigo, se rá prerrogativa dos chefes do Poderes Executivo, Legislativo e Judi\_ ciário considerados os setores prioritários.
 
-**§ 39** - A partir de 19 de janeiro de 1991 até a data de publicação do decreto a que se refere o parágrafo ante rior, não poderá ser preenchido nenhum cargo ou emprego de provimen to efetivo a que se refere o inciso II deste artigo.
+**§ 3º** - A partir de 19 de janeiro de 1991 até a data de publicação do decreto a que se refere o parágrafo ante rior, não poderá ser preenchido nenhum cargo ou emprego de provimen to efetivo a que se refere o inciso II deste artigo.
 
-**§ 49** - A mensagem que encaminhar o proje to de lei à Assembléia Legislativa será acompanhada de relação nomi nal de todos os servidores ou empregados, com respectivos cargo, em prego ou função e a correspondente remuneração total de cada servi dor, constantes da folha de pagamento do mês de agosto de 1990, por órgão, fundos, entidades da administração indireta, fundações insti tuídas e mantidas pelo Poder Público, empresas públicas e sociedades de economia mista incluídas nos orçamentos fiscal e da seguridade so cial.
+**§ 4º** - A mensagem que encaminhar o proje to de lei à Assembléia Legislativa será acompanhada de relação nomi nal de todos os servidores ou empregados, com respectivos cargo, em prego ou função e a correspondente remuneração total de cada servi dor, constantes da folha de pagamento do mês de agosto de 1990, por órgão, fundos, entidades da administração indireta, fundações insti tuídas e mantidas pelo Poder Público, empresas públicas e sociedades de economia mista incluídas nos orçamentos fiscal e da seguridade so cial.
 
 59 - Acompanhará, ainda, a mensagem que encaminhar o projeto tàé lei\ orçamentária, quadro demonstrativo re sumindo as despesas a\que se refeVe o parágrafo anterior, consideradas também as relativas ao pessoal mrlitar, por órgão, fundos, entidades da administração indireta, autarquias e fundações instituídas e man tidas pelo Poder Público, empresas públicas e sociedades de economia
 
@@ -303,7 +303,7 @@ VIII - prioridade a projetos de agricultu ra e agroindústria.
 
 § 3Q - Os empréstimos e financiamentos das agências financeiras oficiais de fomento serão concedidos com cri\_ térios de remuneração que, pelo menos, lhes preservem o valor, não po dendo ser inferiores aos custos de colocação dos títulos da dívida pú blica estadual, exceto quando houver autorização específica em lei.
 
-**§ 49** - Sem prejuízo das demais regulamen tares, as agências oficiais s^melate poderão conceder empréstimos e fi\_ nanciamentos a municípios que atendam às condições previstas no arti go 16, inclusive seus inciseis e parágrafos.
+**§ 4º** - Sem prejuízo das demais regulamen tares, as agências oficiais s^melate poderão conceder empréstimos e fi\_ nanciamentos a municípios que atendam às condições previstas no arti go 16, inclusive seus inciseis e parágrafos.
 
 #### CAPÍTULO V
 
@@ -317,7 +317,7 @@ I - o orçamento a que pertence;
 
 II - a natureza da despesa, obedecendo a classificação constante do artigo 12 e 15 da Lei nQ 4320, de 17 de março de 1964.
 
-**§ 10** - As despesas e as receitas dos or çamentos fiscal e da seguridade social, bem como do conjunto dos dois orçamentos, serão apresentadas de forma sintética e agregada, eviden ciando o "déficit" ou o "superávit" corrente e o total de cada um dos orçamentos.
+**§ 1º** - As despesas e as receitas dos or çamentos fiscal e da seguridade social, bem como do conjunto dos dois orçamentos, serão apresentadas de forma sintética e agregada, eviden ciando o "déficit" ou o "superávit" corrente e o total de cada um dos orçamentos.
 
 § 2Q - A Lei Orçamentária incluirá, den tre outros, demonstrativos:
 
@@ -327,7 +327,7 @@ II - da natureza da despesa, para cada ór gão;
 
 III - da despesa por fonte de recursos, pa ra cada órgão.
 
-**§ 39** - Além do disposto no "caput" deste artigo, resumo geral das despesas dos orçamentos fiscal e da segurida de social, bem como do conjunto dos dois orçamento será apresentado obedecendo forma semelhante /ãf\_pXevista no Anexo II, da Lei nQ 4320, de 17 de março de 1964.
+**§ 3º** - Além do disposto no "caput" deste artigo, resumo geral das despesas dos orçamentos fiscal e da segurida de social, bem como do conjunto dos dois orçamento será apresentado obedecendo forma semelhante /ãf\_pXevista no Anexo II, da Lei nQ 4320, de 17 de março de 1964.
 
 **§ 4°** V As categorias de programação de que trata o "caput" deste artigo seVão identificadas por projetos ou atividades, os quais serão integrados por título e descritor que ca racterize as respectivas metas\ou a ação pública esperada.
 

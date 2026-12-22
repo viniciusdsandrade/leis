@@ -33,9 +33,9 @@ II - pelas doações e contribuições de pessoas de direito público e de direi
 
 III - pelos bens e direitos que venham a ser adquiridos com recursos próprios.
 
-**§ 19** - Os bens e direitos da Fundação serão utilizados exclusivamente na conservação dos seus obje tivos.
+**§ 1º** - Os bens e direitos da Fundação serão utilizados exclusivamente na conservação dos seus obje tivos.
 
-**§ 29** - No caso de extinção da Fundação seus bei\s ens e. direitos rpassarão a integrar o patrimônio do e. direitos Es\_ \ A tado."
+**§ 2º** - No caso de extinção da Fundação seus bei\s ens e. direitos rpassarão a integrar o patrimônio do e. direitos Es\_ \ A tado."
 
 nutri. \* »\*\*,\_ -y
 

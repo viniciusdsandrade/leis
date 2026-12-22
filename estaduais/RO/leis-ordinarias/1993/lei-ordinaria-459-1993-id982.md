@@ -23,12 +23,12 @@ O Governador do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente 
 
 **Art. 1º** - Fica instituida a obrigatoriedade registro em Carteira de Identidade o fato de ser o seu porta dor doador de órgãos, por ocasião de seu falecimento.
 
-**Art. 29** - O registro da opção do portador em ser ou não doador de órgãos, sera procedido por ocasião da expedi ção da Carteira de Identidade.
+**Art. 2º** - O registro da opção do portador em ser ou não doador de órgãos, sera procedido por ocasião da expedi ção da Carteira de Identidade.
 
 **§ 19** - No ato serão esclarecidas quais as vanta gens dos doadores pela opção da doação. $ 20 - A doação será espontânea, de livre deci são do portador da Carteira de Identidade.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 49** - Revogam-se as disposições em contrá rio. ASSEMBLÉIA LEGISLATIVÁ, 06 de janeiro de 1993.
+**Art. 4º** - Revogam-se as disposições em contrá rio. ASSEMBLÉIA LEGISLATIVÁ, 06 de janeiro de 1993.
 
 1º2.699 do dia 201011.93 Oficial Diário Pubicado no

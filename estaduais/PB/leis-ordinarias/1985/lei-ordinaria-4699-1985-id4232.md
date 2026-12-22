@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Nenhum servidor civil ativo ou inativo da Secretaria da Assembléia Legislativa, perceberá, a partir de 19 de maio de 1985, vencimento, salário ou provento inferior ao salário mínimo fixa do pelo Governo Federal.
 
-**§ 19** - Sempre que ocorrer diferença a menor entre o vencimento, salário ou provento do servidor estadual e o valor do salá - rio mínimo federal, os que se encontrarem nesta situação farão jus a um Abono Provisório mensal, que atinja em cada caso aquele valor.
+**§ 1º** - Sempre que ocorrer diferença a menor entre o vencimento, salário ou provento do servidor estadual e o valor do salá - rio mínimo federal, os que se encontrarem nesta situação farão jus a um Abono Provisório mensal, que atinja em cada caso aquele valor.
 
-**§ 29** - O abono de que trata este artigo será pago a
+**§ 2º** - O abono de que trata este artigo será pago a
 
 título de Complementação Salarial, e prevalecerá até a concessão do reajustamento semestral subsequente ao da fixação do salário mínimo federal.
 

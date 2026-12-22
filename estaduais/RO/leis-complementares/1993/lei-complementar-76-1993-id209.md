@@ -77,9 +77,9 @@ XIV - exercer a supervisão dos serviços de segurança privada;
 
 XV - exercer a fiscalização de jogos e diversões públicas expedindo o competente alvará.
 
-**§ 19** - A competência conferida à Polícia Civil por esta Lei Complementar, não exclui a possibilidade de exercer atribuições conferidas em outras leis.
+**§ 1º** - A competência conferida à Polícia Civil por esta Lei Complementar, não exclui a possibilidade de exercer atribuições conferidas em outras leis.
 
-**§ 22** - Evidenciado, no curso de Inquérito Po- infração penal militar, os autos configuração de serão imediatamente remetidos à autoridade competente.
+**§ 2º** - Evidenciado, no curso de Inquérito Po- infração penal militar, os autos configuração de serão imediatamente remetidos à autoridade competente.
 
 **§ 39** - Depois de ordenado o arquivamento do inquérito policial por falta de base para a denúncia, poderá policial proceder novas investigações, a autoridade se de outras provas tiver notícia.
 
@@ -157,11 +157,11 @@ III - lealdade, e
 
 IV - respeito à hierarquia.
 
-**§ 10** - Os responsáveis pelas unidades policiais encaminharão ao Diretor-Geral da Polícia Civil, semestralmente a contar do início do exercício, ficha individual de acompanhamento de desempenho do servidor policial durante o estágio probatório.
+**§ 1º** - Os responsáveis pelas unidades policiais encaminharão ao Diretor-Geral da Polícia Civil, semestralmente a contar do início do exercício, ficha individual de acompanhamento de desempenho do servidor policial durante o estágio probatório.
 
-**§ 20** - Quando o servidor policial em estágio probatório não preencher os requisitos enumerados neste ar- imediato, sob pena de responsabili- seu chefe tigo, devera provocar perante o Conselho Superior de Po- funcional, dade lícia Civil, a instauração do competente processo disciplinar .
+**§ 2º** - Quando o servidor policial em estágio probatório não preencher os requisitos enumerados neste ar- imediato, sob pena de responsabili- seu chefe tigo, devera provocar perante o Conselho Superior de Po- funcional, dade lícia Civil, a instauração do competente processo disciplinar .
 
-**§ 39** - O Conselho Superior de Policia Civil designará Comissão Especial, integrada por três (03) servi- civis, estáveis e presidida por delegado de dores policiais polícia, sem prejuízo das respectivas funções, para proceder o processo referido no paragrafo anterior, que se confirmara estabelecido no art. 67 e seguintes, desta Lei Com- no rito plementar. $ 40 - O servidor policial civil não aprovado no estágio probatorio que gozar de estabilidade no serviço publico sera reconduzido ao cargo anteriormente ocupado.
+**§ 3º** - O Conselho Superior de Policia Civil designará Comissão Especial, integrada por três (03) servi- civis, estáveis e presidida por delegado de dores policiais polícia, sem prejuízo das respectivas funções, para proceder o processo referido no paragrafo anterior, que se confirmara estabelecido no art. 67 e seguintes, desta Lei Com- no rito plementar. $ 40 - O servidor policial civil não aprovado no estágio probatorio que gozar de estabilidade no serviço publico sera reconduzido ao cargo anteriormente ocupado.
 
 #### CAPÍTULO IV DA RELOTAÇÃO
 
@@ -227,9 +227,9 @@ ASSEMBLEIA LEGISLATIVA
 
 **Art. 30** responsabilidade, - Nos crimes de quando do processo de julgamento do servidor policial civi. competir ao Juíz de primeiro gru justificação que façam a queixa ou a denúncia será instruída com documentos presumir a existência do delito, ou com declaração fundamen- impossibilidade de apresentação de quaisquer dessas tada da provas.
 
-**§ 10** - Estando a denúncia ou a queixa con- neste artigo, o Juízo mandará autuá-la e forme previsto notificação do responder, por ordenara acusado a para escrito, dentro do prazo de 15 (quinze) dias.
+**§ 1º** - Estando a denúncia ou a queixa con- neste artigo, o Juízo mandará autuá-la e forme previsto notificação do responder, por ordenara acusado a para escrito, dentro do prazo de 15 (quinze) dias.
 
-**§ 29** - Recebida a denúncia, a instrução cri- do processo obedecerá o disposto nos minal e demais termos e II,
+**§ 2º** - Recebida a denúncia, a instrução cri- do processo obedecerá o disposto nos minal e demais termos e II,
 
 ### Título I, do Livro II do Código de
 
@@ -407,9 +407,9 @@ IV - qualquer erro de cálculo ou redução contra a fazenda Estadual.
 
 **Art. 42** - A responsabilidade sera apurada através de processos administrativos.
 
-**§ 10** - Tendo havido ma fe, o servidor policial civil, nos casos de indenização à Fazenda Estadual, fica obrigado a repor de uma única vez a importância aos cofres públicos, não obstante outras penalidades cabíveis.
+**§ 1º** - Tendo havido ma fe, o servidor policial civil, nos casos de indenização à Fazenda Estadual, fica obrigado a repor de uma única vez a importância aos cofres públicos, não obstante outras penalidades cabíveis.
 
-**§ 20** - Não tendo havido má fé, a importância da indenização poderá ser descontada do vencimento ou remuneração, não excedendo o desconto à décima (10a) parte do ficando sujeito à penalidade de repreens a, se valor deste, primário; suspensão, se reincidente. $ 39 - Tratando-se de dano causado a tercei- o servidor policial civil perante à Fazenda ros, respondera Pública Estadual, à ação regressiva proposta depois de tran- a decisão que condenar o Estado a indenizar sitar em julgado o terceiro prejudicado. 43 - Será igualmente responsabilizado o Art. servidor policial civil que, fora dos casos expressamente cometer à previstos nas leis, regulamentos e regimentos, à repartições, no desempenho de encargos pessoas estranhas aos seus subordinados, de forma pro- que lhe competirem ou gressiva contra o servidor responsável.
+**§ 2º** - Não tendo havido má fé, a importância da indenização poderá ser descontada do vencimento ou remuneração, não excedendo o desconto à décima (10a) parte do ficando sujeito à penalidade de repreens a, se valor deste, primário; suspensão, se reincidente. $ 39 - Tratando-se de dano causado a tercei- o servidor policial civil perante à Fazenda ros, respondera Pública Estadual, à ação regressiva proposta depois de tran- a decisão que condenar o Estado a indenizar sitar em julgado o terceiro prejudicado. 43 - Será igualmente responsabilizado o Art. servidor policial civil que, fora dos casos expressamente cometer à previstos nas leis, regulamentos e regimentos, à repartições, no desempenho de encargos pessoas estranhas aos seus subordinados, de forma pro- que lhe competirem ou gressiva contra o servidor responsável.
 
 **Art. 44** - A responsabilidade penal abrange as infrações imputadas ao servidor policial civil nessa qualidade.
 
@@ -567,11 +567,11 @@ Geral da Polícia Civil o pessoal, material e do- ao Diretor cumentos necessári
 
 **Parágrafo único** - Neste caso, o prazo de (8) dias, se apenas um sindicado, e de defesa será de oito um, e começará a correr da mais de dezoito (18) dias, ser diligências, intimidados das data conclusac da OS sindicados. 75 - Não apresentando o indiciado defesa Art. no prazo legal, será considerado revel, caso em que a comissão nomeará um defensor para defendê-lo.
 
-**§ 10** - O defensor nomeado terá o prazo de três (3) dias contados a partir da ciência de sua nomeação, para oferecer a defesa.
+**§ 1º** - O defensor nomeado terá o prazo de três (3) dias contados a partir da ciência de sua nomeação, para oferecer a defesa.
 
-**§ 20** - Será permitida a presença de defensor constituído pelo indiciado no curso da instauração do processo, assegurado ao mesmo o direito de formular perguntas a testemunhas através do presidente da Comissão.
+**§ 2º** - Será permitida a presença de defensor constituído pelo indiciado no curso da instauração do processo, assegurado ao mesmo o direito de formular perguntas a testemunhas através do presidente da Comissão.
 
-**§ 39** - São irrecorríveis as decisões adota- curso da instauração pela Comissão de Processo Dis- das, no ciplinar. anexada aos autos mediante termo, após o que a comissão ela-
+**§ 3º** - São irrecorríveis as decisões adota- curso da instauração pela Comissão de Processo Dis- das, no ciplinar. anexada aos autos mediante termo, após o que a comissão ela-
 
 **Art. 76** - Recebida a defesa, borará relatório com o histórico dos trabalhos realizados e em relação a cada indiciado a apreciara, isoladamente, irregularidade de que foi acusado e as provas recolhidas nc responeabilidade ou pentatusindiciano, neste último caso, a isenção de processo, propondo,
 
@@ -597,13 +597,13 @@ a penalidade que couber ou as medidas que entender adequadas.
 
 **Art. 83** - Preso preventivamente, em flagrante ou em virtude de pronuncia, o servidor policial civil permanecera em prisão especial durante o curso da ação penal, e até que a sentença transite em julgado.
 
-**§ 10** - O servidor policial civil, nas condições deste artigo, ficará recolhido em cela especial, sendo-lhe defesa exercer qualquer atividade funcional ou sair da unidade, sem expressa autorização do Juiz de Direito a cuja disposição se encontre.
+**§ 1º** - O servidor policial civil, nas condições deste artigo, ficará recolhido em cela especial, sendo-lhe defesa exercer qualquer atividade funcional ou sair da unidade, sem expressa autorização do Juiz de Direito a cuja disposição se encontre.
 
-**§ 29** - Publicado no Diário Oficial o ato de o ex-servidor policial civil encaminhado, demissão, será desde logo, ao estabelecimento penal que for determinado, onde permanecerá em sala especial, sem qualquer contato com mesmo regime e, uma vez os demais presos não sujeitos ao condenado, cumprirá que lhe haja sido imposta nas condições do parágrafo seguinte.
+**§ 2º** - Publicado no Diário Oficial o ato de o ex-servidor policial civil encaminhado, demissão, será desde logo, ao estabelecimento penal que for determinado, onde permanecerá em sala especial, sem qualquer contato com mesmo regime e, uma vez os demais presos não sujeitos ao condenado, cumprirá que lhe haja sido imposta nas condições do parágrafo seguinte.
 
-**§ 39** - Transitada em julgado a setença condenatória, será o servidor policial encaminhado ao estabelecimento prisional onde cumprirá a pena em dependência isolada abrangidos por esse regime, mas su- dos demais presos, não Jeitos a um sistema disciplinar próprio.
+**§ 3º** - Transitada em julgado a setença condenatória, será o servidor policial encaminhado ao estabelecimento prisional onde cumprirá a pena em dependência isolada abrangidos por esse regime, mas su- dos demais presos, não Jeitos a um sistema disciplinar próprio.
 
-**§ 49** - Será assegurado ao servidor assistência jurídica, do cargo ou função policial, sob pena de inde- quando submetido a processo judicial em razão do exercício nização das despesas havidas com a referida defesa. CAPITULO VII DO RECURSO
+**§ 4º** - Será assegurado ao servidor assistência jurídica, do cargo ou função policial, sob pena de inde- quando submetido a processo judicial em razão do exercício nização das despesas havidas com a referida defesa. CAPITULO VII DO RECURSO
 
 **Art. 84** - Caberá recurso, em petição fundamentada, no prazo de cinco (5) dias, contados da data da publicação da deliberação punitiva ou de proposta de aplicação de pena, ao Conselho Superior de Policia Civil.
 
@@ -623,9 +623,9 @@ III - omissão ou equívoco do dispositivo de lei.
 
 **Art. 88** - A qualquer tempo, pode ser requerida a revisão de processo disciplinar de que haja resultado aduzidas circunstâncias su- pena disciplinar, quando forem cetíveis de modificar o julgamento.
 
-**§ 10** - Não constitui fundamento para revisão a simples alegação de injustiça da penalidade.
+**§ 1º** - Não constitui fundamento para revisão a simples alegação de injustiça da penalidade.
 
-**§ 20** - Será inferido "in limine" o pedido, se não for devidamente fundamentado. $ 30 - A revisão poderá ser requerida pelo ou ascendente do servidor policial ci- conjuge, descendente Vu insa este houvex falecido ou tiver sido declarado ausente - O pedido será dirigido ao Presi-
+**§ 2º** - Será inferido "in limine" o pedido, se não for devidamente fundamentado. $ 30 - A revisão poderá ser requerida pelo ou ascendente do servidor policial ci- conjuge, descendente Vu insa este houvex falecido ou tiver sido declarado ausente - O pedido será dirigido ao Presi-
 
 **Art. 89** dente do Conselho Superior da Polícia Civil, que, se o defe- comissão para proceder a revisão pleiteada, rir designara observando o disposto nesta Lei Complementar. único - Não poderá ser membro da Paragrafo comissão revisora, quem tiver participado da comissão dis-
 
@@ -663,9 +663,9 @@ ridade competente dela tomar conhecimento da existência da transgressao.
 
 **Art. 96** - Os integrantes do Grupo Atividades Civil terão regime especial de trabalho, em base de Polícia de vencimentos fixados e atualizados por lei, levando-se em natureza específica das funções e condições para o conta a exercicio, os riscos a ela inerentes, a irregularidade dos horários de trabalhos, sujeitos a plantões noturnos e bem como a proibição legal chamados a do qualquer hora, exercício de outras atividades remuneradas, ressalvado a de Magistério.
 
-**§ 19** - A jornada de trabalho e de quarenta (40) horas semanais e os horários normais de trabalho serão fixados em regimento interno. os serviços realizados em forma
+**§ 1º** - A jornada de trabalho e de quarenta (40) horas semanais e os horários normais de trabalho serão fixados em regimento interno. os serviços realizados em forma
 
-**§ 29** - Para de rodízio ou dependente de escala, o horário de trabalho, serão fixados na medida bem como os periodos de descanso, das necessidades do serviço policial e da natureza das funções.
+**§ 2º** - Para de rodízio ou dependente de escala, o horário de trabalho, serão fixados na medida bem como os periodos de descanso, das necessidades do serviço policial e da natureza das funções.
 
 **Art. 97** - As unidades policiais civis, centralizadas ou não, sujeitam-se ao disciplinamento, nos termos seguintes:
 

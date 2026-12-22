@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 41158/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25134"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20204.pdf"
 sha256_fonte: "dca1aee52e96bf583efea354573d10357e7f8a0b4266e50eeece8f5aef2d8a0b"
-sha256_texto: "ec40e3fd79f890c0af05c12621d6150890a8e547cc9a5e1fba2e12abbaae32cb"
+sha256_texto: "8208ad5ab0966dbe5ac5011e0410e51d5024073523f875124d012dc386abac46"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,15 +36,15 @@ I - o arte 4º passa a ter a seguinte redação: "Art. 42 - A taxa de Coleta de 
 
 L
 
-**§ 12** - Excluem-se da isenção deste artigo o box, o espaço~estacionamento e a área projetada de gleba.
+**§ 1º** - Excluem-se da isenção deste artigo o box, o espaço~estacionamento e a área projetada de gleba.
 
-**§ 22** - O prédio beneficiado pela isenção deste artigo, desde que situado na 31 Divisão Fiscal, fica isento, também, do pagamento da Taxa de Coleta de Lixo."
+**§ 2º** - O prédio beneficiado pela isenção deste artigo, desde que situado na 31 Divisão Fiscal, fica isento, também, do pagamento da Taxa de Coleta de Lixo."
 
 **Art. 5º** - O artigo 32 da Lei Complementar n2 194, de 29 de dezembro de 1988, passa a ter a seguinte redação: "Art. 32 - Fica isento de pagamento do Imposto Ter ritorial Urbano o terreno de até 600m2 de área real, com testad~ inferior a 20,00m, destinado à construção da casa própria, com va lor venal, em 1990, de até NCz$ 50.000,00 (cinqüenta mil cruzado; novos) e cujo proprietário possua mais um imóvel predial, que use como moradia.
 
-**§ 12** - Exclui-se do benefIcio deste artigo o terre no situado na li Divisão Fiscal e seus núcleos.
+**§ 1º** - Exclui-se do benefIcio deste artigo o terre no situado na li Divisão Fiscal e seus núcleos.
 
-**§ 22** - Para usufruir o benefIcio deste artigo o pro prietário deverá requerê-Io até 30 de março de 1990." -
+**§ 2º** - Para usufruir o benefIcio deste artigo o pro prietário deverá requerê-Io até 30 de março de 1990." -
 
 **Art. 6** - Ao valor do metro quadrado de terrenos com área igualou superior a 10.000m2, situados na 31 Divisão Fis cal, é concedido um desconto de 45% em relação ao valor do metr~ quadrado estipulado para a face de quarteirão pela qual estejamc~ dastrados na Secretaria Municipal da Fazenda.
 

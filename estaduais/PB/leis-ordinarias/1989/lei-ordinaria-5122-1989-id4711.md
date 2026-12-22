@@ -79,11 +79,11 @@ XIII - a arrematação em leilão ou a aquisição em licitação, promovidas pe
 
 XIV - a adjudicação ou arrematação, em hasta pu - blica, de mercadoria de contribuinte .
 
-**§ 19** - Na hipótese do inciso X, deste artigo, se o serviço for prestado mediante ficha, cartão ou assemelhados , considera-se ocorrido o fato gerador quando do fornecimento des - ses instrumentos ao usuário.
+**§ 1º** - Na hipótese do inciso X, deste artigo, se o serviço for prestado mediante ficha, cartão ou assemelhados , considera-se ocorrido o fato gerador quando do fornecimento des - ses instrumentos ao usuário.
 
-**§ 29** - Equipara-se à entrada no estabelecime nto importador a. transmissão de propriedade ou a transferênci a de mer cadoria, quando esta não transitar pelo respectivo estabelecime n- to.
+**§ 2º** - Equipara-se à entrada no estabelecime nto importador a. transmissão de propriedade ou a transferênci a de mer cadoria, quando esta não transitar pelo respectivo estabelecime n- to.
 
-**§ 39** - Equipara-se à saída:
+**§ 3º** - Equipara-se à saída:
 
 I - a transmissão da propriedade de mercadoria, decorrente de alienação onerosa ou gratuita de titulo que a repr~ sente, ou a sua transferênci a, mesmo que não haja circulação fisi ca;
 
@@ -103,7 +103,7 @@ b) partic ular, nao perten cente este a quem te - nha promov ido a matanç a.
 
 VI - o consum o ou a integra ção ao ativo fixo de mercad oria produz ida pelo próprio estabel ecimen to ou adquir ida p~ ra indust rializa ção ou comerc ializaç ão.
 
-**§ 49** - Para os efeito s desta Lei, consid era-se:
+**§ 4º** - Para os efeito s desta Lei, consid era-se:
 
 I - saída do estabel ecimen to a mercad oria constante do estoqu e final na data de encerra mento de suas ativida des;
 
@@ -127,7 +127,7 @@ ou, ainda, em se tratando de mercadoria, pelo próprio vendedor, por via rodovi�
 
 VII - serviço de comunicação, a geração ou emissão, transmissão, retransmissão, repetição, ampliação ou recepção de comunicação ou.mensagem de qualquer natureza, através de som,imagem ou correspondência realizada por qualquer processo, inclusive postagem de encomendas, ainda que iniciada ou prestada no exterior.
 
-**§ 59** - Compreende-se no conceito de mercadoria a energia elétrica, os combustíveis líquidos e gasosos, os lubrifican tes e minerais do Pais.
+**§ 5º** - Compreende-se no conceito de mercadoria a energia elétrica, os combustíveis líquidos e gasosos, os lubrifican tes e minerais do Pais.
 
 **Art. 4º** - ~ irrelevante, para a caracterização da incidência:
 
@@ -139,9 +139,9 @@ III - o fato de urna mesma pessoa atuar simultaneamente, com estabelecirnen tos 
 
 IV - o fato de a operação realizar-se entre estabele cimentos do mesmo titular.
 
-**§ 19** - O fato de a escrituração indicar insuficiência de caixa, suprimentos a caixa não comprovados ou a manutenção no passivo, de obrigações já pagas ou inexistentes, bem corno a ocorren eia de entrada de mercadorias não contabilizadas, autorizam a pre sunção de omissão de saldas de mercadorias tributáveis sem pagamento de imposto, ressalvadas ao contribuinte a prova da improcedência da presunçao,
+**§ 1º** - O fato de a escrituração indicar insuficiência de caixa, suprimentos a caixa não comprovados ou a manutenção no passivo, de obrigações já pagas ou inexistentes, bem corno a ocorren eia de entrada de mercadorias não contabilizadas, autorizam a pre sunção de omissão de saldas de mercadorias tributáveis sem pagamento de imposto, ressalvadas ao contribuinte a prova da improcedência da presunçao,
 
-§ 29.- A presunção de que cuida o parágrafo anterior~ plica-se, igualmente, a qualquer situação em que a soma das despesas, pagamentos de títulos, salários, retiradas, pró-labore, serviços de terceiros, aquisição de bens em geral e outras aplicações do contribuinte seja superior à receita do estabelecimento.
+§ 2º.- A presunção de que cuida o parágrafo anterior~ plica-se, igualmente, a qualquer situação em que a soma das despesas, pagamentos de títulos, salários, retiradas, pró-labore, serviços de terceiros, aquisição de bens em geral e outras aplicações do contribuinte seja superior à receita do estabelecimento.
 
 Ili . \* GOVERNO 00 ESTACO OA PARAISA
 
@@ -171,11 +171,11 @@ VI - resultante de comodato, locação ou arrenda- mente mercantil;
 
 VII - de remessa de mercadoria destinada a arma - zero geral ou depósito fechado e de retorno ao estabelecimento reme tente, quando situados no território do Estado.
 
-**§19** - Na hipótese do inciso I do "caput" deste artigo, tornar-se-á exigivel o imposto quando a mercadoria export~
+**§1º** - Na hipótese do inciso I do "caput" deste artigo, tornar-se-á exigivel o imposto quando a mercadoria export~
 
 da for reintroduzida no mercado interno.
 
-**§ 29** - Para efeito do inciso I, semj-elabcn1do e:
+**§ 2º** - Para efeito do inciso I, semj-elabcn1do e:
 
 I - o produto de qualquer origem que, submetido a industrialização, se possa constituir em insumo agropecuário ou
 
@@ -195,11 +195,11 @@ d) fragmentação, pulverização, lapidação, classificação, concentração 
 
 e) resfriamento e congelamento.
 
-**§ 39** - Excluem-se das disposições do § 29, inci so I, as peças, partes e componentes, assim entendidos os produtos que não dependam de qualquer forma de industrialização, além de montagem, para integrarem o novo produto.
+**§ 3º** - Excluem-se das disposições do § 29, inci so I, as peças, partes e componentes, assim entendidos os produtos que não dependam de qualquer forma de industrialização, além de montagem, para integrarem o novo produto.
 
-**§ 49** - A definição a que se refere o § 29 al - cança os produtos relacionados em convênio especifico que estabele cera, inclusive, os respectivos niveis de tributação.
+**§ 4º** - A definição a que se refere o § 29 al - cança os produtos relacionados em convênio especifico que estabele cera, inclusive, os respectivos niveis de tributação.
 
-**§ 59** - o disposto no inciso IV do "Caput" deste artigo nao se aplica as operações relativas à circulação das seguintes mercadorias:
+**§ 5º** - o disposto no inciso IV do "Caput" deste artigo nao se aplica as operações relativas à circulação das seguintes mercadorias:
 
 I - livros em branco ou apenas pautado, bem como os utilizados para escrituração de qualquer natureza;
 
@@ -209,23 +209,23 @@ II agendas e similares;
 
 III - catálogos, listas e outros impressos que contenham propaganda comercial.
 
-**§ 69** - A não-incidênc ia relativament e ao arren <lamento mercantil de que trata o inciso VI, do "Caput" deste arti go, nao alcança a operação de venda decorrente do exercício da opção de compra pelo arrendatário .
+**§ 6º** - A não-incidênc ia relativament e ao arren <lamento mercantil de que trata o inciso VI, do "Caput" deste arti go, nao alcança a operação de venda decorrente do exercício da opção de compra pelo arrendatário .
 
-**§ 79** - Considera-se industrializa ção qualquer operaçao de que resulte alteração da natureza, funcionament o, ut~ lização, acabamento, apresentação ou aperfeiçoame nto do produto.
+**§ 7º** - Considera-se industrializa ção qualquer operaçao de que resulte alteração da natureza, funcionament o, ut~ lização, acabamento, apresentação ou aperfeiçoame nto do produto.
 
-**§ 89** - Ocorrendo duas ou mais operações de ciE culação com a mesma mercadoria no território nacional, tendo o e~ terior como destino final, apenas a última será considerada expoE tação para efeito de não incidência do imposto.
+**§ 8º** - Ocorrendo duas ou mais operações de ciE culação com a mesma mercadoria no território nacional, tendo o e~ terior como destino final, apenas a última será considerada expoE tação para efeito de não incidência do imposto.
 
-**§ 99** - Incluem-se entre as hipóteses de nao incidência previstas neste artigo a prestação de serviços de radiodifusão sonora e de televisão.
+**§ 9º** - Incluem-se entre as hipóteses de nao incidência previstas neste artigo a prestação de serviços de radiodifusão sonora e de televisão.
 
 ##### Seção III DAS ISENÇÕES, INCENTIVOS E BENEFÍCIOS FISCAIS
 
 **Art. 6º** - As isenções, incentivos e benefícios fiscais do imposto serao concedidos ou revogados, mediante convênio celebrado nos termos de lei complementar .
 
-**§ 19** - O regulamento indicará os benef icios vi gentes, fazendo referência ao convênio que os instituiu.
+**§ 1º** - O regulamento indicará os benef icios vi gentes, fazendo referência ao convênio que os instituiu.
 
-**§ 29** - Quando o reconhecimen to do beneficio do imposto depender de condição, não sendo esta satisfeita, o imposto sera considerado devido no momento em que ocorreu a operaçao ou a prestação.
+**§ 2º** - Quando o reconhecimen to do beneficio do imposto depender de condição, não sendo esta satisfeita, o imposto sera considerado devido no momento em que ocorreu a operaçao ou a prestação.
 
-**§ 39** - (VETADO) .
+**§ 3º** - (VETADO) .
 
 **Art. 7º** - A concessão de qualquer beneficio nao dispensa o contribuinte do cumprimento de obrigações acessó rias.
 
@@ -243,9 +243,9 @@ Parágrafo unico - O regulamen to indicará esses eventos, fazendo referência a
 
 **Art. 9º** - Dar-se-á o diferimen to, quando o lançamento e pagamento do imposto incidente sobre determina da opera ção ou prestação forem adiados para uma etapa posterior atribuin do-se a responsab ilidade pelo pagamento do imposto diferido ao adquirente ou destinatá rio da mercadori a, ou usuário do serviço, na qualidade de contribui nte substituto , vinculado à etapa posterior .
 
-**§ 19** - O regulamen to poderá submeter ao regime de diferimen to, operações ou prestaçõe s, estabelece ndo o momento em que devam ocorrer o lançament o e pagamento do imposto e atribuindo a responsab ilidade, por substituiç ão, a qualquer contribui nte vinculado ao momento final do diferimen to.
+**§ 1º** - O regulamen to poderá submeter ao regime de diferimen to, operações ou prestaçõe s, estabelece ndo o momento em que devam ocorrer o lançament o e pagamento do imposto e atribuindo a responsab ilidade, por substituiç ão, a qualquer contribui nte vinculado ao momento final do diferimen to.
 
-**§ 29** - Ocorrido o momento final previsto para o diferimen to, sera exigido o imposto diferido, independe ntemente de qualquer circunstâ ncia superveni ente e ainda que a operação final do diferimen to não esteja sujeita ao pagamento do imposto ou, por qualquer evento, essa operação tenha ficado impossibi litada de se efetivar
+**§ 2º** - Ocorrido o momento final previsto para o diferimen to, sera exigido o imposto diferido, independe ntemente de qualquer circunstâ ncia superveni ente e ainda que a operação final do diferimen to não esteja sujeita ao pagamento do imposto ou, por qualquer evento, essa operação tenha ficado impossibi litada de se efetivar
 
 **Art. 10** - O regulamen to poderá estabelec er exigências e condições para autorizar o contribui nte a operar no reg~ me de diferimen to.
 
@@ -327,7 +327,7 @@ II - o preço FOB estabelecime nto industri al a vista, caso o remetente seja in
 
 § 2Q - Na hipótese do inciso III, caso o estabelecimento remetente não efetue vendasa outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.
 
-**§ 30** - Nas hipóteses deste artigo, caso o es- belecimento remetente não tenha efetuado operações de venda da mercadoria objeto da operação, aplica-se a regra do art. 17.
+**§ 3º** - Nas hipóteses deste artigo, caso o es- belecimento remetente não tenha efetuado operações de venda da mercadoria objeto da operação, aplica-se a regra do art. 17.
 
 **Art. 17** - Na saida de mercadoria para estabel~ cimento localizado em outro Estado, pertencente ao mesmo titular, a base de cálculo do imposto e:
 
@@ -537,17 +537,17 @@ II - produtor, extrator, gerador, inclusive de e nergia, industrial, distribuido
 
 III - contratante de serviço ou terceiro que participe da prestação de serviços de transporte interestadual e in - termunicipal e de comunicação.
 
-**§ 19** - O regime de substituição tributárianas operaçoes interestaduais dependerá de acordo entre este Estado e as demais unidades da Federação interessadas.
+**§ 1º** - O regime de substituição tributárianas operaçoes interestaduais dependerá de acordo entre este Estado e as demais unidades da Federação interessadas.
 
-**§ 29** - O contribuinte substituto sobroga-se em todas as obrigações do contribuinte substituído, relativamente às operaçoes internas.
+**§ 2º** - O contribuinte substituto sobroga-se em todas as obrigações do contribuinte substituído, relativamente às operaçoes internas.
 
-**§ 39** - Asubstituição tributária nao exclui a responsabilidade do contribuinte substituído, na hipótese de o documento fiscal próprio não indicar o .valor do imposto, objeto da substituição tributária.
+**§ 3º** - Asubstituição tributária nao exclui a responsabilidade do contribuinte substituído, na hipótese de o documento fiscal próprio não indicar o .valor do imposto, objeto da substituição tributária.
 
 **Art. 39** - A responsabilidade pelo imposto devido nas operaçoes entre o associado e a Cooperativa de Produtores de que faça parte, situada neste Estado, fica transferida para a destinatária.
 
-**§ 19** - o disposto neste artigo é aplicável as mercadorias remetidas pelo estabelecimento de Cooperativa de Prod~ tores para estabelecimento, neste Estado, da própria Cooperativa, de Cooperativa Central ou de Federação de Cooperativas de que a Cooperativa remetente faça parte.
+**§ 1º** - o disposto neste artigo é aplicável as mercadorias remetidas pelo estabelecimento de Cooperativa de Prod~ tores para estabelecimento, neste Estado, da própria Cooperativa, de Cooperativa Central ou de Federação de Cooperativas de que a Cooperativa remetente faça parte.
 
-**§ 29** - O imposto devido pelas saídas menciona - das neste artigo será recolhido pela destinatária, na condição
+**§ 2º** - O imposto devido pelas saídas menciona - das neste artigo será recolhido pela destinatária, na condição
 
 GOVERNO DO ESTADO DA PARAÍBA 21
 
@@ -789,9 +789,9 @@ Seçã o II DA CORREÇÃO MONETÁRIA
 
 **Art. 63** - A corre çao mone tária será efetu adac an base na t'abe la em vigo r na data da efeti va liqui daçã o do débi to, cons idera ndo- se termo inic ial o mes em que houv er expi rado o prazo norm al para reco lhim ento , ou prazo cons tante de Auto de Infra ção para recol hime nto de mult a por descu mpri ment o de obrig ação aces só- ria.
 
-**§ 19** - A corre ção abran gerá o perío do em que a cobr ança este ja suspe nsa por qual quer ato do cont ribu inte na esfe - ra adm inist rativ a ou judi cial, ressa lvad a a prim eira instâ ncia admini strat iva em proc esso de cons ulta.
+**§ 1º** - A corre ção abran gerá o perío do em que a cobr ança este ja suspe nsa por qual quer ato do cont ribu inte na esfe - ra adm inist rativ a ou judi cial, ressa lvad a a prim eira instâ ncia admini strat iva em proc esso de cons ulta.
 
-**§ 29** - A corre ção mone tária aplic a-se també m aos débi tos parc elad os, relat ivam ente às pres taçõ es vinc enda s.
+**§ 2º** - A corre ção mone tária aplic a-se també m aos débi tos parc elad os, relat ivam ente às pres taçõ es vinc enda s.
 
 **Art. 64** - Some nte o depó sito em dinh eiro da im- portã ncia exig ida, a part ir de quan do efeti vado , evita rá ou sust a-
 
@@ -803,9 +803,9 @@ ra a correçao monetária do débito.
 
 Lei Federal n9 858/69, artigo 19 ).
 
-**§ 19** - Se esses débitos não forem liquidados a- té 30 (trinta) dias após o término do prazo previsto neste artigo, a correção monetária será calculada até a data do pagamento, incl~ indo o periodo em que esteve suspensa (Dec.Lei n9 858/69 de 11.09. 69, artigo 19 § 19).
+**§ 1º** - Se esses débitos não forem liquidados a- té 30 (trinta) dias após o término do prazo previsto neste artigo, a correção monetária será calculada até a data do pagamento, incl~ indo o periodo em que esteve suspensa (Dec.Lei n9 858/69 de 11.09. 69, artigo 19 § 19).
 
-**§ 29** - o pedido de concordata suspensiva nao in terferirá na fluência dos prazos fixados neste artigo.
+**§ 2º** - o pedido de concordata suspensiva nao in terferirá na fluência dos prazos fixados neste artigo.
 
 **Art. 66** - A correção monetária será calculada pela repartição arrecadadora , na forma que dispuser o regulamento.
 
@@ -821,15 +821,15 @@ DA RESTITUIÇÃO
 
 **Art. 68** - As quantias indevidament e recolhidas aos cofres do Estado serão restituidas a requerimento do contribuinte, desde que este comprove que o respectivo encargo financei ro não foi transferido a terceiro, ou, no caso de tê-lo recebido de outrem, estar por este devidamente autorizado a recebê-lo.
 
-**§ 19** - O terceiro que fizer prova de lhe haver sido transferido o encargo financeiro do imposto pago pelo contr~ buinte, subroga-se no direito daquele à respectiva restituição.
+**§ 1º** - O terceiro que fizer prova de lhe haver sido transferido o encargo financeiro do imposto pago pelo contr~ buinte, subroga-se no direito daquele à respectiva restituição.
 
-**§ 29** -- O imposto indevidament e recolhido, a partir da vigência desta Lei, terá seu valor corrigido em função da variação do poder aquisitivo da moeda, segundo coeficientes f~ xados pelo órgão federal competente e adotados para correçao dos
+**§ 2º** -- O imposto indevidament e recolhido, a partir da vigência desta Lei, terá seu valor corrigido em função da variação do poder aquisitivo da moeda, segundo coeficientes f~ xados pelo órgão federal competente e adotados para correçao dos
 
 li GOVERNO 00 ESTAOO DA PARAIBA 31.
 
 débitos fiscais.
 
-**§ 39** - A correçao monetária de que trata o par~
+**§ 3º** - A correçao monetária de que trata o par~
 
 grafo anterior sera calculada mensalmente, com base na tabela em vigor na data da efetivação da restituição em moeda corrente ou na data em que for autorizado o crédito para pagamentos futuros do imposto, conforme o caso, considerando-se termo inicial o mês se - guinte ao em que ficaram apuradas a liquidez e certeza da importá~ eia a restituir.
 
@@ -931,9 +931,9 @@ Parágrafo ünico - ... (VETADO).
 
 **Art. 78** - Serão apreendidas e apresentadas à r~ partição competente, mediante as formalidades legais, as mercado - rias, notas fiscais, livros e demais documentos em contravenção às disposições da legislação do imposto e todas as coisas móveis que forem necessárias à comprovação da infração.
 
-**§ 19** - Se não for possível efetuar a remoçãodas mercadorias ou objetos apreendidos, o apreensor, tomadas as necessárias cautelas, incumbirá de sua guarda ou depósito, pessoa idônea, que poderá ser o próprio infrator, mediante termo de depósito.
+**§ 1º** - Se não for possível efetuar a remoçãodas mercadorias ou objetos apreendidos, o apreensor, tomadas as necessárias cautelas, incumbirá de sua guarda ou depósito, pessoa idônea, que poderá ser o próprio infrator, mediante termo de depósito.
 
-**§ 29** - Se as provas das faltas existentes em li vros ou documentos fiscais ou comerciais, ou verificada através de les, independer de verificação da mercadoria, será feita a apreensão somente do documento que contiver a infração ou que comprovar a sua existência.
+**§ 2º** - Se as provas das faltas existentes em li vros ou documentos fiscais ou comerciais, ou verificada através de les, independer de verificação da mercadoria, será feita a apreensão somente do documento que contiver a infração ou que comprovar a sua existência.
 
 **Art. 79** - Havendo prova ou fundada suspeita de que as mercadorias, objetos e livros fiscais se encontram em residência particular ou em dependência de estabelecime nto comercial,
 
@@ -945,17 +945,17 @@ industr ial, produto r, profissi onal ou qualque r outro utilizad o como moradia
 
 **Art. 80** - No caso de suspeita de estarem em situação irregula r as mercado rias que devam ser expedid as nas esta- çoes de transpo rtes ferroviá rio, rodoviá rio, aéreo, fluvial ou ma rítimo, serão tomadas as medidas necessá rias à retenção dos volu - mes até que se proceda a verifica ção.
 
-**§ 19** No caso de ausência da fiscaliz ação a e~ presa transpor tadora se encarreg ará de comunic ar o fato ao órgão fiscaliz ador mais próximo , aguardan do as providê ncias legais.
+**§ 1º** No caso de ausência da fiscaliz ação a e~ presa transpor tadora se encarreg ará de comunic ar o fato ao órgão fiscaliz ador mais próximo , aguardan do as providê ncias legais.
 
-**§ 29** - Se a suspeita ocorrer na ocasião da descarga, a empresa transpor tadora agirá pela forma indicada no final deste artigo e no seu § 10.
+**§ 2º** - Se a suspeita ocorrer na ocasião da descarga, a empresa transpor tadora agirá pela forma indicada no final deste artigo e no seu § 10.
 
 **Art. 81** - As mercado rias apreend idas poderão ser restituí das antes do julgamen to definiti vo do processo , a requerimento da parte, depois de sanadas as irregula ridades que motivara m a apreensã o e mediante depósito , na repartiç ão compete nte, do valor do imposto e do máximo da multa aplicáve l ou prestaçã o de fian ça idônea quando cabível , ficando retidos os espécim es necessá rios ao esclarec imento do processo .
 
-**§ 19** - As mercado rias apreend idas que não forem retidas depois de decorrid o o prazo da intimaçã o do julgame nto definitivo do processo , que terá tramitaç ão urgente e prioritá ria, conside rar-se-ã o abandon adas e serão vendida s em leilão na forma do regulam ento.
+**§ 1º** - As mercado rias apreend idas que não forem retidas depois de decorrid o o prazo da intimaçã o do julgame nto definitivo do processo , que terá tramitaç ão urgente e prioritá ria, conside rar-se-ã o abandon adas e serão vendida s em leilão na forma do regulam ento.
 
-**§ 29** - Conside rar-se-ã o igualme nte abandon adas as mercado rias de fácil deterior ação, cuja liberaçã o não tenha sido providen ciada no prazo de 72 (setenta e duas) horas da lavratura do termo de apreensã o, se outro menor nao for fixado pelo apre- ensor, à vista de sua natureza ou estado.
+**§ 2º** - Conside rar-se-ã o igualme nte abandon adas as mercado rias de fácil deterior ação, cuja liberaçã o não tenha sido providen ciada no prazo de 72 (setenta e duas) horas da lavratura do termo de apreensã o, se outro menor nao for fixado pelo apre- ensor, à vista de sua natureza ou estado.
 
-**§ 39** - Os produtos falsific ados, adultera dos ou deterior ados serão 1nue111zados logo que a decisão do processo tiver passado em julgado.
+**§ 3º** - Os produtos falsific ados, adultera dos ou deterior ados serão 1nue111zados logo que a decisão do processo tiver passado em julgado.
 
 **Art. 82** - As mercado rias e os objetos apreend i-
 
@@ -977,11 +977,11 @@ mente, no todo ou em parte;
 
 III - o valor do acréscimo de que trata o artigo 89.
 
-**§ 19** - As multas são cumulativas quando result~ rem concomitantemente do não cumprimento das obrigações tributá - rias acessória e principal.
+**§ 1º** - As multas são cumulativas quando result~ rem concomitantemente do não cumprimento das obrigações tributá - rias acessória e principal.
 
-**§ 29** - O pagamento de multa não dispensa a exigência do imposto, quando devido, e a imposição de outras penalid~ des.
+**§ 2º** - O pagamento de multa não dispensa a exigência do imposto, quando devido, e a imposição de outras penalid~ des.
 
-**§ 39** - As multas por descumprimento de obriga - ções acessórias poderão ser reduzidas ou canceladas pelos órgãos julgadores administrativos, desde que fique provado que as infra - ções tenham sido praticadas sem dolo, má -fé, fraude ou simulação e não impliquem em falta de recolhimento do imposto.
+**§ 3º** - As multas por descumprimento de obriga - ções acessórias poderão ser reduzidas ou canceladas pelos órgãos julgadores administrativos, desde que fique provado que as infra - ções tenham sido praticadas sem dolo, má -fé, fraude ou simulação e não impliquem em falta de recolhimento do imposto.
 
 **Art. 84** - A multa para a qual se adotará o critério referido no inciso III do artigo 83, é fixada em 300% (tre - zentos por cento) do valor do acréscimo e será aplicada aos que r~ colherem o imposto devido, fora do prazo legal, espontaneamente, sem a multa de mora correspondente.
 
@@ -1285,9 +1285,9 @@ III - com a lavratura de auto de infração ou de representação;
 
 IV - com qualquer outro ato escrito de servi dor fazendário, próprio de sua atividade funcional específica , a partir de quando o fiscalizado for cientificado.
 
-**§10** - O início do procedimento alcança todos aqueles que estejam diretamente envolvidos nas infraçõespoE ventura apuradas no decorrer da ação fiscal, e somente abrange os atos que lhe forem anteriores.
+**§1º** - O início do procedimento alcança todos aqueles que estejam diretamente envolvidos nas infraçõespoE ventura apuradas no decorrer da ação fiscal, e somente abrange os atos que lhe forem anteriores.
 
-**§20** - Os trabalhos deverão ser concluídos no prazo estabelecido no regulamento.
+**§2º** - Os trabalhos deverão ser concluídos no prazo estabelecido no regulamento.
 
 **Art. 105** - A lavratura de auto de infração ou de representação é de competência dos Agentes Fiscais da Fazenda Estadual, com exercício nas repartições fiscais, conforme as infrações sejam apuradas nos serviços externo e interno de fiscalização, na forma do regulamento.
 
@@ -1549,9 +1549,9 @@ V - se tratar de indagação versando sobre esp~ cie que já tenha sido objeto d
 
 VI - versar sobre espécie já decidida por solução com efeito normativo e adotada em Resolução.
 
-**§ 19** - Proferido o despacho de solução à con - sulta e cientificado o consulente, desaparece a espontaneidade prevista neste artigo.
+**§ 1º** - Proferido o despacho de solução à con - sulta e cientificado o consulente, desaparece a espontaneidade prevista neste artigo.
 
-**§ 29** - A adoção da solução dada à consulta não exime o consulente das sanções cabiveis, se já hoU11Ter se consum~ do o ilicito tributário à data de sua protocolização na repartição competente.
+**§ 2º** - A adoção da solução dada à consulta não exime o consulente das sanções cabiveis, se já hoU11Ter se consum~ do o ilicito tributário à data de sua protocolização na repartição competente.
 
 ##### Seção II
 
@@ -1633,9 +1633,9 @@ II - dois conselhei ros indicados pelo Secretári o das Finanças, dentre cidad�
 
 III - os demais, por indicação das Federaçõe s da Indústria e do Comércio, deste Estado, dentre Bacharéis em Direito de ilibada reputação , escolhido s em lista tríplice um para cada en tidade representa da.
 
-**§ 19** - recusando a indicação o Chefe do Poder Executivo fixará prazo para apresentaç ão de nova lista.
+**§ 1º** - recusando a indicação o Chefe do Poder Executivo fixará prazo para apresentaç ão de nova lista.
 
-**§ 29** - a cada conselhei ro correspon de um suple~ te adotados os mesmos critérios da indicação , escolha e nomeação.
+**§ 2º** - a cada conselhei ro correspon de um suple~ te adotados os mesmos critérios da indicação , escolha e nomeação.
 
 **Art. 162** - O Secretário das Finanças designará um Procurado r da Fazenda para, sem prejuízo de suas funções, as - sessorar os trabalhos do Conselho de Recursos Fiscais.
 
@@ -1699,13 +1699,13 @@ XI - quaisquer outras entidades ou pessoas em razão de seu cargo, oficio, funç
 
 **Art. 173** - Constitui infração toda a ação ou omissão voluntária ou involuntária, que importe em inobservância, por parte de pessoa natural ou juridica, de norma estabelecida por lei, por regulamento ou pelos atos administrativos' de caráter normativo destinados a complementá-los.
 
-**§ 19** Respondem pela infração, conjunta ' ou isolamente, todos os que, de qualquer forma concorrerem p~
+**§ 1º** Respondem pela infração, conjunta ' ou isolamente, todos os que, de qualquer forma concorrerem p~
 
 ra sua prática, ou dela se beneficiarem e, em especial, o pr~
 
 prietário de veiculo ou seu responsárel, quando esta decorrer do exercicio de atividade própria do mesmo.
 
-**§ 29** responsabilidade independe da in tenção do agente ou responsável e da efetividade, natureza ou extenção dos efeitos do ato.
+**§ 2º** responsabilidade independe da in tenção do agente ou responsável e da efetividade, natureza ou extenção dos efeitos do ato.
 
 Art. lY• 'Interpreta-se a legislação tributária definidora de penalidade de maneira favorável ao acusado, desde que haja dúvida quanto a:
 

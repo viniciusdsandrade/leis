@@ -967,15 +967,15 @@ XI - desempenhar outras atribuições que lhe forem conferidas por Lei.
 
 **Art. 26** - o Corregedor-Geral do Ministério Público será eleito pelo Colégio de Procuradores de Justiça, dentre os Procuradores de Justiça, para mandato de (dois) anos , permitida uma recondução, observado o mesmo procedimento.
 
-**§ 10** - O Corregedor-Geral tomará posse perante o Colégio de Procuradores de Justiça.
+**§ 1º** - O Corregedor-Geral tomará posse perante o Colégio de Procuradores de Justiça.
 
-**§ 20** - O Corregedor-Geral é membro nato do Conselho Superior do Ministério Público.
+**§ 2º** - O Corregedor-Geral é membro nato do Conselho Superior do Ministério Público.
 
-**§ 30** - O Corregedor-Geral somente poderá ser destituído de suas funções pelo voto de, no mínimo, dois terços dos membro\_ do Colégio de Procuradores de Justiça, nos casos previstos no artigo 12 desta Lei.
+**§ 3º** - O Corregedor-Geral somente poderá ser destituído de suas funções pelo voto de, no mínimo, dois terços dos membro\_ do Colégio de Procuradores de Justiça, nos casos previstos no artigo 12 desta Lei.
 
-**§ 40** - Em caso de renúncia ou impedimento do Corregedor-Geral por mais de 60 (sessenta) dias consecutivos, o Colégio de Procuradores de Justiça realizará nova eleiçd:o.
+**§ 4º** - Em caso de renúncia ou impedimento do Corregedor-Geral por mais de 60 (sessenta) dias consecutivos, o Colégio de Procuradores de Justiça realizará nova eleiçd:o.
 
-**§ 50** - Nas faltas ou impedimentos, o Corregedor-Geral será substituído por um Procurador de Justiça desi~
+**§ 5º** - Nas faltas ou impedimentos, o Corregedor-Geral será substituído por um Procurador de Justiça desi~
 
 nado pelo Procurador-Geral de Justiça.
 
@@ -999,13 +999,13 @@ DAS PROCURADORIAS DE JUSTIÇA
 
 **Art. 28** - As Procuradorias de Justiça são órgãos de administração do Ministério Público, com cargos de Procurador de Justiça e serviços auxiliares necessários ao desempenho das funções que lhe forem cometidas nesta Lei.
 
-**§ 19** - ~ obrigatória a presença de Procurador de Justiça nas sessões de julgamento dos processos da respectiva Procuradoria de Justiça, sendo-lhe assegurado o uso da palavra, quando julgar necessário, e intervir para sustentação oral nos feitos em que o Ministério Público for parte ou atue como fiscal da Lei.
+**§ 1º** - ~ obrigatória a presença de Procurador de Justiça nas sessões de julgamento dos processos da respectiva Procuradoria de Justiça, sendo-lhe assegurado o uso da palavra, quando julgar necessário, e intervir para sustentação oral nos feitos em que o Ministério Público for parte ou atue como fiscal da Lei.
 
-**§ 29** - Os Procuradores de Justiça exercerão inspeção permanente nos serviços dos Promotores de Justiça, nos autos em que oficiem, remetendo seus relatórios à Corregedoria - Geral do Ministério Público.
+**§ 2º** - Os Procuradores de Justiça exercerão inspeção permanente nos serviços dos Promotores de Justiça, nos autos em que oficiem, remetendo seus relatórios à Corregedoria - Geral do Ministério Público.
 
-**§ 39** - Os Procuradores de Justiça se distin- guem, em cada Procuradoria de Justiça, pela ordem numérica ascendente, observada a antiguidade no cargo.
+**§ 3º** - Os Procuradores de Justiça se distin- guem, em cada Procuradoria de Justiça, pela ordem numérica ascendente, observada a antiguidade no cargo.
 
-**§ 49** - Os Procuradores de Justiça terão residência obrigatória na capital do Estado.
+**§ 4º** - Os Procuradores de Justiça terão residência obrigatória na capital do Estado.
 
 **Art. 29** - As Procuradorias de Justiça, classificadas segundo a natureza de seu campo de atuação, são:
 
@@ -1151,9 +1151,9 @@ III - manter permanente contato e intercâmbio com entidades públicas ou privad
 
 **Art. 43** - Resolução do Colégio de Procuradores de Justiça definirá, em ordem numérica crescente e de acordo com a matéria de sua especificidade, quantos e quais deverão ser os Centros de Apoio Operacional, fixando-lhes os limites de atuação.
 
-**§ 19** - Em matéria específica de direitos difusos, as Comarcas de João Pessoa e de Campina Grande deverão ter, cada uma, um Centro de Apoio Operacional.
+**§ 1º** - Em matéria específica de direitos difusos, as Comarcas de João Pessoa e de Campina Grande deverão ter, cada uma, um Centro de Apoio Operacional.
 
-**§ 29** - Somente mediante proposta do Procurador-Geral de Justiça poderá o Colégio de Procuradores de Justiça deliberar sobre a criação de Centro de Apoio Operacional.
+**§ 2º** - Somente mediante proposta do Procurador-Geral de Justiça poderá o Colégio de Procuradores de Justiça deliberar sobre a criação de Centro de Apoio Operacional.
 
 ##### SEÇÃO II
 
@@ -1929,13 +1929,13 @@ CAPITULO II DO CONCURSO DE INGRESSO
 
 **Art. 82** - O ingresso na carreira do Ministério Público dar-se-á no cargo de Promotor de Justiça de 19 entrância, mediante aprovação prévia em concurso público de provas e títulos, organizado e realizado pela Procuradoria Geral de Justiça, com a participação da Ordem dos Advogados do Brasil, compreende~ do aquelas a preambular, a escrita, a oral e a de prática de tribuna.
 
-**§ 19** - ~ obrigatória a abertura do concurso de ingresso quando o número de vagas exceder a 1/5 (um quinto) dos cargos iniciais da carreira e, facultativamente, a juízo do Conse lho Superior do Ministério Público.
+**§ 1º** - ~ obrigatória a abertura do concurso de ingresso quando o número de vagas exceder a 1/5 (um quinto) dos cargos iniciais da carreira e, facultativamente, a juízo do Conse lho Superior do Ministério Público.
 
-**§ 29** - Verificada a existência das vagas,o Pr~ curador-Geral de Justiça convocará o Conselho Superior tério Público para elaboração do Edital de abertura.
+**§ 2º** - Verificada a existência das vagas,o Pr~ curador-Geral de Justiça convocará o Conselho Superior tério Público para elaboração do Edital de abertura.
 
 -60-
 
-**§ 39** - O concurso abrangerá as vagas existentes e as que o::o:rreromdurante o prazo de sua validade.
+**§ 3º** - O concurso abrangerá as vagas existentes e as que o::o:rreromdurante o prazo de sua validade.
 
 **Art. 83** - O programa do concurso versará sobre as seguintes matérias:
 
@@ -1967,19 +1967,19 @@ f) Código de Organização Judiciária do Estado.
 
 **Art. 84** - A Comissão Examinadora deverá ser constituída do Procurador-Geral de Justiça, que será o seu Presidente, de 03 (três) membros indicados pelo Conselho Superior do Ministério Público, e do Presidente da Ordem dos Advogados do Bra sil, Seção da Paraíba, ou Advogado por ele indicado.
 
-**§ 19** - A Comissão Examinadora funcionará na se de da Procuradoria-Geral de Justiça, sendo as suas decisões tomadas por maioria absoluta.
+**§ 1º** - A Comissão Examinadora funcionará na se de da Procuradoria-Geral de Justiça, sendo as suas decisões tomadas por maioria absoluta.
 
-**§ 29** - Não pode integrar a Comissão Examinadora, ou de qualquer modo intervir no concurso, pessoa que tenha com qualquer candidato inscrito relação de parentesco, até o 39 grau, ou quaisquer outras arroladas entre os impedimentos especificados em lei (arts. 135 e 138 do Código de Processo Civil).
+**§ 2º** - Não pode integrar a Comissão Examinadora, ou de qualquer modo intervir no concurso, pessoa que tenha com qualquer candidato inscrito relação de parentesco, até o 39 grau, ou quaisquer outras arroladas entre os impedimentos especificados em lei (arts. 135 e 138 do Código de Processo Civil).
 
-**§ 39** - No impedimento do Procurador-Geral de Justiça, será este substituído por um Procurador de Justiça, indi cado pelo Conselho Superior do Ministério P- lico, o qual exercera a presidência da Comissão.
+**§ 3º** - No impedimento do Procurador-Geral de Justiça, será este substituído por um Procurador de Justiça, indi cado pelo Conselho Superior do Ministério P- lico, o qual exercera a presidência da Comissão.
 
 -61-
 
 **Art. 85** - A inscrição preliminar para o concurso ficará aberta durante 15 (quinze) dias contínuos, com Edital publicado na íntegra no Diário da Justiça e, por extrato, 03 (três) vezes em jornal de grande circulação.
 
-**§ 19** - O prazo de que trata este artigosera contado a partir da publicação do edital no Diário da Justiça.
+**§ 1º** - O prazo de que trata este artigosera contado a partir da publicação do edital no Diário da Justiça.
 
-**§ 29** - O Edital mencionará os requisitosexi- gidos para a inscrição definitiva, as condições para o provimento do cargo, o programa de cada matéria, as modalidades de p~ova e a pontuação mínima exigida, os títulos suscetíveis de apresentação e os critérios de sua valoração, o dia e a hora do encer- rarnento da inscrição, bem corno outros esclarecimentos relativos ao concurso.
+**§ 2º** - O Edital mencionará os requisitosexi- gidos para a inscrição definitiva, as condições para o provimento do cargo, o programa de cada matéria, as modalidades de p~ova e a pontuação mínima exigida, os títulos suscetíveis de apresentação e os critérios de sua valoração, o dia e a hora do encer- rarnento da inscrição, bem corno outros esclarecimentos relativos ao concurso.
 
 **Art. 86** - A inscrição definitiva dar-se-á no prazo de 15 (quinze) dias contados da publicação no Diário da Jus tiça da relação dos aprovados na prova preambular, na qual devem ser preenchidos todos os requisitos constantes do artigo seguinte.
 
@@ -1997,17 +1997,17 @@ V - possuir idoneidade moral e não registrar antecedentes criminais;
 
 VI - gozar de higidez física e mental.
 
-**§ 19** - A critério do Conselho Superior do Ministério Público, poderá ser exigido do candidato o título de habilitação em curso oficial de preparação para o Ministério co.
+**§ 1º** - A critério do Conselho Superior do Ministério Público, poderá ser exigido do candidato o título de habilitação em curso oficial de preparação para o Ministério co.
 
 -62-
 
-**§ 29** - A prova da inexistência de antecedentes criminais sera feita mediante certificado fornecido pela Justiça e polícia dos Estados em que o candidato houver residido nos últi mos cinco anos, podendo a Comissão do Concurso realizar investigações sobre a conduta do candidato.
+**§ 2º** - A prova da inexistência de antecedentes criminais sera feita mediante certificado fornecido pela Justiça e polícia dos Estados em que o candidato houver residido nos últi mos cinco anos, podendo a Comissão do Concurso realizar investigações sobre a conduta do candidato.
 
-**§ 39** - No pedido de inscrição definitiva, ou em documento à parte, o candidato indicará as comarcas onde haja exercido a advocacia, cargo do Ministério Público, da Magistratura, de Polícia ou qualquer outra ativiàade pública ou privada,bem como o período de permanência em cada uma delas.
+**§ 3º** - No pedido de inscrição definitiva, ou em documento à parte, o candidato indicará as comarcas onde haja exercido a advocacia, cargo do Ministério Público, da Magistratura, de Polícia ou qualquer outra ativiàade pública ou privada,bem como o período de permanência em cada uma delas.
 
-**§ 49** - O exame psicotécnico será exigido dos aprovados na prova preambular, devendo ser realizado por uma Comissão de Psicólogos, à qual competirá decidir se efetivará o exa me através de baterias de teste ou de entrevistas.
+**§ 4º** - O exame psicotécnico será exigido dos aprovados na prova preambular, devendo ser realizado por uma Comissão de Psicólogos, à qual competirá decidir se efetivará o exa me através de baterias de teste ou de entrevistas.
 
-**§ 59** - Precederá o deferimento da inscrição d~
+**§ 5º** - Precederá o deferimento da inscrição d~
 
 finitiva a entrevista de cada candidato pela Comissão do Concurso e o exame de saúde procedido pelo serviço médico da Procuradoria Geral de Justiça.
 
@@ -2033,9 +2033,9 @@ IV - Prática de tribuna, também eliminatória, que constará de sustentação 
 
 **Art. 91** - Serão atribuídas notas de zero a dez a cada uma das provas, obedecendo-se, quanto à valorização da pr~ va de títulos, à regulamentação baixada pelo Conselho Superior do Ministério Público, no Edital de abertura de concurso.
 
-**§ 19** - No julgamento das provas do concurso ca da um dos membros da Comissão Examinadora atribuirá, separadamente, sua nota.
+**§ 1º** - No julgamento das provas do concurso ca da um dos membros da Comissão Examinadora atribuirá, separadamente, sua nota.
 
-**§ 29** - Considerar-se-á aprovado o candidato que obtiver em cada prova e na média global notas não inferiores a 5,0 (cinco), não sendo eliminatória a prova de títulos.
+**§ 2º** - Considerar-se-á aprovado o candidato que obtiver em cada prova e na média global notas não inferiores a 5,0 (cinco), não sendo eliminatória a prova de títulos.
 
 **Art. 92** - Apreciada a regularidade do concurso, o Conselho Superior do Ministério Público o homologará.
 
@@ -2063,7 +2063,7 @@ III - Os demais membros do Ministério Público,p~ rante o Procurador Geral de J
 
 **Art. 98** - O prazo para o início do exercício, em qualquer caso, é de 30 (trinta) dias, contados da posse ou da data do ato de remoção, reversão, reintegração ou aproveitamento.
 
-**§ 19** - O decurso do prazo para início do exercício, sem que este se tenha verificado, importa:
+**§ 1º** - O decurso do prazo para início do exercício, sem que este se tenha verificado, importa:
 
 I - Em perda do cargo, nos casos de nomeação, reversão, reintegração, aproveitamento do membro istério PÚ blico em disponibilidade e remoção ex-ofício;
 
@@ -2071,9 +2071,9 @@ I - Em perda do cargo, nos casos de nomeação, reversão, reintegração, aprov
 
 II - Em revogação do ato de promoção ou remo- çao.
 
-**§ 29** - Ocorrendo motivo justo, o membro do Ministério Público poderá requerer ao Procurador~Geral de Justiça prorrogação do prazo para o inicio do exercicio que não poderá ser superior a 30 (trinta) dias.
+**§ 2º** - Ocorrendo motivo justo, o membro do Ministério Público poderá requerer ao Procurador~Geral de Justiça prorrogação do prazo para o inicio do exercicio que não poderá ser superior a 30 (trinta) dias.
 
-**§ 39** - Em qualquer hipótese, o membro do Minis tério Público é obrigado a comunicar ao Procurador-Geral de Justi ça, no mesmo dia, por telegrama ou sob registro postal, o inicio do exercicio no cargo.
+**§ 3º** - Em qualquer hipótese, o membro do Minis tério Público é obrigado a comunicar ao Procurador-Geral de Justi ça, no mesmo dia, por telegrama ou sob registro postal, o inicio do exercicio no cargo.
 
 **Art. 99** - O membro do Ministério Público em exercicio de cargo de confiança ou, quando afastado de suas funções nos casos previstos em lei, deverá reassumir o exercicio do seu cargo no prazo de 08 (oito) dias, contados da data do ato que determinar o seu desligamento ou fizer cessar o afastamento.
 
@@ -2093,11 +2093,11 @@ II - disciplina;
 
 III - dedicação ao trabalho; IV eficiência no desempenho das funções.
 
-**§ 19** - Se a conclusão do relatório fordesfa- vorável a confirmação, o Conselho Superior do Ministério Público ouvirá, no prazo de 10 (dez) dias, o Promotor de Justiça interessado, que exercerá ampla defesa, podendo requerer provas e assistir à sessão de julgamento.
+**§ 1º** - Se a conclusão do relatório fordesfa- vorável a confirmação, o Conselho Superior do Ministério Público ouvirá, no prazo de 10 (dez) dias, o Promotor de Justiça interessado, que exercerá ampla defesa, podendo requerer provas e assistir à sessão de julgamento.
 
-**§ 29** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas requeridas, o Conselho Superior do Mi nistério Público, após sustentação oral facultada ao Promotor de Justiça interessado pelo tempo de 30 (trinta) minutos, decidirá pelo voto de dois terços de seus membros, excluído da votação o Corregedor-Geral.
+**§ 2º** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas requeridas, o Conselho Superior do Mi nistério Público, após sustentação oral facultada ao Promotor de Justiça interessado pelo tempo de 30 (trinta) minutos, decidirá pelo voto de dois terços de seus membros, excluído da votação o Corregedor-Geral.
 
-**§ 39** - Os membros do Conselho Superior do Ministério Público e do Colégio de Procuradores poderão impugnar, por escrito e motivadamente, a proposta de confirmação contida no relatório do Corregedor-Geral do Ministério Público.
+**§ 3º** - Os membros do Conselho Superior do Ministério Público e do Colégio de Procuradores poderão impugnar, por escrito e motivadamente, a proposta de confirmação contida no relatório do Corregedor-Geral do Ministério Público.
 
 40 - O prazo para impugnação será § de 15 dias, a contar do recebimento do relatório pelo Conselho Superior, aplicando-se, no que couber, os parágrafos anteriores, inclusive quanto à vedação do direito de voto ao impugnante.
 
@@ -2117,9 +2117,9 @@ III - dedicação ao trabalho; IV eficiência no desempenho das funções.
 
 **Art. 103** - O provimento derivado das vagas que se verificarem na carreira do Ministério Público far-se-á mediante processo de remoçao e promoção, bem como mediante reversão,con vocação, reintegração, aproveitamento e substituição.
 
-**§ 10** - Para cada vaga destinada ao preenchimen to por promoçao ou remoção, o Conselho Superior do Ministério Público expedirá, no prazo de 10 (dez) dias, Editais distintos e su cessivos, com indicação do cargo correspondente à vaga a ser preenchida.
+**§ 1º** - Para cada vaga destinada ao preenchimen to por promoçao ou remoção, o Conselho Superior do Ministério Público expedirá, no prazo de 10 (dez) dias, Editais distintos e su cessivos, com indicação do cargo correspondente à vaga a ser preenchida.
 
-**§ 20** - A remoçao voluntária precederá ao processo para o provimento inicial da carreira e à promoção por mere cimento.
+**§ 2º** - A remoçao voluntária precederá ao processo para o provimento inicial da carreira e à promoção por mere cimento.
 
 ##### SEÇÃO II DAS REMOÇÕES
 
@@ -2251,11 +2251,11 @@ IV - os títulos que o membro do Ministério Público julgou capazes de atestar 
 
 **Art. 120** - A reintegração, que decorrerá de sentença transitada em julgado, é o retorno do membro do Ministério Público ao cargo, com ressarcimento dos vencimentos e vantagens deixados de perceber em razão do afastamento, inclusive a contagem do tempo de serviço.
 
-**§ 10** - Achando-se provido o cargo no qual foi reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade remunerada, até posterior aproveitamento.
+**§ 1º** - Achando-se provido o cargo no qual foi reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade remunerada, até posterior aproveitamento.
 
-**§ 20** - Extinto o cargo e nao existindo,na mesma entrância ou categoria, vaga a ser ocupada pelo reintegrado,s~ rã ele posto em disponibilidade remunerada, ou aproveitado, nos termos desta lei, facultando-se-lhe a escolha da sede onde aguardará aproveitamento.
+**§ 2º** - Extinto o cargo e nao existindo,na mesma entrância ou categoria, vaga a ser ocupada pelo reintegrado,s~ rã ele posto em disponibilidade remunerada, ou aproveitado, nos termos desta lei, facultando-se-lhe a escolha da sede onde aguardará aproveitamento.
 
-**§ 30** - O membro do Ministério Público reintegrado sera submetido à inspeção médica e, se considerado incapaz, será aposentado compulsoriamente, com as vantagens a que teria di reito se efetivada a reintegração.
+**§ 3º** - O membro do Ministério Público reintegrado sera submetido à inspeção médica e, se considerado incapaz, será aposentado compulsoriamente, com as vantagens a que teria di reito se efetivada a reintegração.
 
 ##### SEÇÃO V DA REVERSÃO
 
@@ -2263,19 +2263,19 @@ IV - os títulos que o membro do Ministério Público julgou capazes de atestar 
 
 dido ou de ofício, quando insubsistentes os motivos da aposentadoria.
 
-**§ 10** - A reversão dar-se-á na entrância em que se aposentou o membro do Ministério Público, em vaga a ser provida pelo critério de merecimento.
+**§ 1º** - A reversão dar-se-á na entrância em que se aposentou o membro do Ministério Público, em vaga a ser provida pelo critério de merecimento.
 
-**§ 20** - A reversão a pedido dependerá de deci- sao favorável do Conselho Superior do Ministério Público e não se aplicará a interessado com mais de 65 (sessenta e cinco) anos de idade.
+**§ 2º** - A reversão a pedido dependerá de deci- sao favorável do Conselho Superior do Ministério Público e não se aplicará a interessado com mais de 65 (sessenta e cinco) anos de idade.
 
-**§ 30** - O membro do Ministério Público que houver revertido somente poderá ser promovido após o interstício de 02 (dois) anos de efetivo exercício na entrância, salvo na tese do artigo 114.
+**§ 3º** - O membro do Ministério Público que houver revertido somente poderá ser promovido após o interstício de 02 (dois) anos de efetivo exercício na entrância, salvo na tese do artigo 114.
 
 -73-
 
-**§ 40** - Na reversão ex-ofício nao sera obedecido o limite estabelecido no parágrafo anterior, se a aposentad2 ria tiver sido decretada por motivo de incapacidade física ou men tal e se verifique, posteriormente, o desaparecimento da causa de terminante da medida.
+**§ 4º** - Na reversão ex-ofício nao sera obedecido o limite estabelecido no parágrafo anterior, se a aposentad2 ria tiver sido decretada por motivo de incapacidade física ou men tal e se verifique, posteriormente, o desaparecimento da causa de terminante da medida.
 
-**§ 50** - Será cassada a aposentadoria se o aposentado não comparecer à inspeção de saúde, na reversão ex-ofí- cio, ou não assumiu o exercício no prazo legal.
+**§ 5º** - Será cassada a aposentadoria se o aposentado não comparecer à inspeção de saúde, na reversão ex-ofí- cio, ou não assumiu o exercício no prazo legal.
 
-**§ 60** - O membro do Ministério Público que tenha obtido sua reversao não poderá ser aposentado novamente sem que haja decorrido 05 (cinco) anos do exercício, salvo por motivo de saúde.
+**§ 6º** - O membro do Ministério Público que tenha obtido sua reversao não poderá ser aposentado novamente sem que haja decorrido 05 (cinco) anos do exercício, salvo por motivo de saúde.
 
 ##### SEÇÃO VI DO APROVEITAMENTO
 
@@ -2347,7 +2347,7 @@ II - inamovibilidade, salvo por motivo de in teresse pÚblico;
 
 III - irredutibilidade de vencimentos.
 
-**§ 19** - O membro vitalício do Ministério PÚ blico somente perderá o cargo por sentença judicial transitada em julgado, proferida em aç~o civil própria, nos seguintes casos:
+**§ 1º** - O membro vitalício do Ministério PÚ blico somente perderá o cargo por sentença judicial transitada em julgado, proferida em aç~o civil própria, nos seguintes casos:
 
 I - prática de crime incompatível com o exer cÍcio do cargo, após decis~o judicial transitada em julgado;
 
@@ -2585,9 +2585,9 @@ exigir pernoite fora da sede.
 
 paga importância equivalente a um mes dos vencimentos ou proventos que percebia para atender às despesas de funeral e luto.
 
-**§ 12** - Na falta das pessoas enumeradas,quem houver custeado o funeral do membro do Ministério PÚblico será indenizado da despesa feita até o montante a que se refere este artigo.
+**§ 1º** - Na falta das pessoas enumeradas,quem houver custeado o funeral do membro do Ministério PÚblico será indenizado da despesa feita até o montante a que se refere este artigo.
 
-**§ 22** - A despesa correrá pela dotaç~ pró pria do cargo e o pagamento será efetuado pela repartiç~o pagadora, mediante a apresentação da certid~o de Óbito e, no caso do parágrafo anterior, dos comprovantes de despesa.
+**§ 2º** - A despesa correrá pela dotaç~ pró pria do cargo e o pagamento será efetuado pela repartiç~o pagadora, mediante a apresentação da certid~o de Óbito e, no caso do parágrafo anterior, dos comprovantes de despesa.
 
 #### CAPÍTULO VI DO SALÁRIO FAMILIA
 
@@ -2875,15 +2875,15 @@ Justiça, oralmente ou por escrito, em caráter reservado, as reco mendaç9es ou
 
 **Art. 196** - A correiç~o ordinária será efetu ada pelo Corregedor-Geral ou pelos Promotores-Corregedores para verificar a regularidade do serviço, a eficiência e a pontualidade dos membros do Ministério PÚblico, no exercício de suas fun ç9es, bem como o cumprimento das obrigaç9es legais e das determi- naç9es da Procuradoria-Geral e da Corregedoria-Geral.
 
-**§ 19** - A Corregedoria-Geral realizará, anual mente, no interior, correiç9es ordinárias em, no mínimo 1/3 ( um terço) das Comarcas.
+**§ 1º** - A Corregedoria-Geral realizará, anual mente, no interior, correiç9es ordinárias em, no mínimo 1/3 ( um terço) das Comarcas.
 
-**§ 22** - A correiç?o ordinária realizada em Procuradorias somente será procedida pelo Corregedor-Geral.
+**§ 2º** - A correiç?o ordinária realizada em Procuradorias somente será procedida pelo Corregedor-Geral.
 
 **Art. 197** - A correiç~o extraordinária sera realizada pelo Corregedor-Geral ou pelos Promotores-Corregedores, de oficio, por determinaç?o da Procuradoria-Geral de Justiça, do colégio de Procuradores ou do Conselho Superior do Ministério PÚ blico.
 
-**§ 19** - Concluída a correiç?o, o Corregedor - Geral apresentará ao Procurador-Geral e ao Órg~o que a houver d~ terminado relatório circunstanciado, mencionando os fatos observ~ dos, as providências adotadas e propondo as de caráter discipli - nar ou administrativo, que excedam suas atribuiç9es, bem como in formando sobre os aspectos da conduta social, intelectual e funci onal dos Procuradores e Promotores de Justiça.
+**§ 1º** - Concluída a correiç?o, o Corregedor - Geral apresentará ao Procurador-Geral e ao Órg~o que a houver d~ terminado relatório circunstanciado, mencionando os fatos observ~ dos, as providências adotadas e propondo as de caráter discipli - nar ou administrativo, que excedam suas atribuiç9es, bem como in formando sobre os aspectos da conduta social, intelectual e funci onal dos Procuradores e Promotores de Justiça.
 
-**§ 29** - O relatório da correiç~o será sempre levado ao conhecimento do Conselho Superior do Ministério PÚblico e do Colégio de Procuradores na primeira sess~o que ocorrer após a sua elaboraç~o.
+**§ 2º** - O relatório da correiç~o será sempre levado ao conhecimento do Conselho Superior do Ministério PÚblico e do Colégio de Procuradores na primeira sess~o que ocorrer após a sua elaboraç~o.
 
 -98-
 
@@ -2905,9 +2905,9 @@ II - advertência;
 
 III - censura; IV suspens~o até 120 (cento e vinte)dias; V demiss~o; VI disponibilidade.
 
-**§ 12** - A pena de demiss~o e aplicável apenas a Promotor de Justiça n~o vitalicio, a de disponibilidade exclus! vamente a membro do Ministério Público vitalício e as demais a qualquer membro da Instituiç~o.
+**§ 1º** - A pena de demiss~o e aplicável apenas a Promotor de Justiça n~o vitalicio, a de disponibilidade exclus! vamente a membro do Ministério Público vitalício e as demais a qualquer membro da Instituiç~o.
 
-**§ 22** - Na aplicaç~o das penas disciplinares, considerar-se-~o a natu1oa&"• • gravidade da infraç~o,os danos que dela provierem para o serviço e os antecedentes do infrator
+**§ 2º** - Na aplicaç~o das penas disciplinares, considerar-se-~o a natu1oa&"• • gravidade da infraç~o,os danos que dela provierem para o serviço e os antecedentes do infrator
 
 -99-
 
@@ -2999,9 +2999,9 @@ de perda do cargo.
 
 corridos dois anos do trânsito em julgado da decisão que as apl~ cou, desde que nesse período n~o haja sofrido outra puni9iÍDdisci- plinar.
 
-**§ 12** - A reabilitação, nos demais casos, a' exceç~o da pena de demissão, somente poderá ser obtida decorridos cinco anos do trânsito em julgado da decisão que as aplicou, de~ de que, nesse período, n~o haja sofrido outra punição discipli - nar.
+**§ 1º** - A reabilitação, nos demais casos, a' exceç~o da pena de demissão, somente poderá ser obtida decorridos cinco anos do trânsito em julgado da decisão que as aplicou, de~ de que, nesse período, n~o haja sofrido outra punição discipli - nar.
 
-**§ 22** - Do deferimento haverá recurso de ofício para o Colégio de Procuradores de Justiça e, do indeferimento, caberá recurso voluntário.
+**§ 2º** - Do deferimento haverá recurso de ofício para o Colégio de Procuradores de Justiça e, do indeferimento, caberá recurso voluntário.
 
 #### CAPÍTULO II DO PROCESSO DISCIPLINAR
 
@@ -3067,11 +3067,11 @@ V - encerrada a instrução, o Presidente ela borará relatório conclusivo pelo
 
 **Art. 222** - O processo administrativo será presidido pelo Corregedor Geral do Ministério Público, integrando a Comissão Processante um Promotor Corregedor e um Promotor de Justiça de categoria igual ou superior ao indiciado.
 
-**§ 19** - O Promotor de Justiça a que se refere o caput será indicado pelo Corregedor Geral e designado pelo Procurador Geral de Justiça.
+**§ 1º** - O Promotor de Justiça a que se refere o caput será indicado pelo Corregedor Geral e designado pelo Procurador Geral de Justiça.
 
-**§ 29** - Quando o acusado for Procurador de Justiça, o processo será presidido pelo Procurador Geral de Justiça, que designará dois Procuradores de Justiça para comporem a Comissão.
+**§ 2º** - Quando o acusado for Procurador de Justiça, o processo será presidido pelo Procurador Geral de Justiça, que designará dois Procuradores de Justiça para comporem a Comissão.
 
-**§ 39** - Quando o acusado for o Procurador Geral de Justiça, os autos serão encaminhados ao Colégio de Procuradores de Justiça, na forma do artigo 12.
+**§ 3º** - Quando o acusado for o Procurador Geral de Justiça, os autos serão encaminhados ao Colégio de Procuradores de Justiça, na forma do artigo 12.
 
 **Art. 223** O processo administrativo iniciar-se-á dentro de dois dias após a constituição da comissão e deverá estar concluído dentro de 60 (sessenta) dias, prorrogáveis mais trinta dias, a juízo da autoridade processante, à vista proposta fundamentada do Presidente.
 
@@ -3081,19 +3081,19 @@ V - encerrada a instrução, o Presidente ela borará relatório conclusivo pelo
 
 **Art. 224** - Logo que receber a portaria de instauração do processo, os autos da sindicância com a súmula da acu sação ou peças informativas, o Presidente convocará os membros p~ ra a instalação dos trabalhos, ocasião em que será compromissado o Secretário e se fará a autuação, deliberar-se-á sobre a realiz~ ção das provas e diligências necessárias à comprovação dos fatos e de sua autoria, designando-se data para audiência do denunciante, se houver, e do acusado, lavrando-se ata circunstanciada.
 
-**§ 19** - O Presidente mandará intimar o denunciante e citar o acusado, com antecedência mínima de 05 (cinco) dias, com a entrega de cópia da Portaria, do relatório final da sindicância, da súmula da acusação e da ata de deliberação.
+**§ 1º** - O Presidente mandará intimar o denunciante e citar o acusado, com antecedência mínima de 05 (cinco) dias, com a entrega de cópia da Portaria, do relatório final da sindicância, da súmula da acusação e da ata de deliberação.
 
-**§ 29** - Se o acusado não for encontrado ou furtar-se à citação, far-se-á esta por Edital, com prazo de 05 (cinco) dias, publicado uma vez no Diário da Justiça.
+**§ 2º** - Se o acusado não for encontrado ou furtar-se à citação, far-se-á esta por Edital, com prazo de 05 (cinco) dias, publicado uma vez no Diário da Justiça.
 
-**§ 39** - Se o acusado não atender à citação por edital, sera declarado revel, designando-se, para promover-lhe a defesa, membro do Ministério Público, de categoria igual ou superior, o qual não poderá se escusar da incumbência, sem justo moti vo.
+**§ 3º** - Se o acusado não atender à citação por edital, sera declarado revel, designando-se, para promover-lhe a defesa, membro do Ministério Público, de categoria igual ou superior, o qual não poderá se escusar da incumbência, sem justo moti vo.
 
-**§ 49** - O acusado, depois de citado, não poderá, sob pena de prosseguir o processo à sua revelia, deixar de comparecer, sem justo motivo, aos atos processuais para os quais tenha sido regularmente intimado.
+**§ 4º** - O acusado, depois de citado, não poderá, sob pena de prosseguir o processo à sua revelia, deixar de comparecer, sem justo motivo, aos atos processuais para os quais tenha sido regularmente intimado.
 
-**§ 59** - A todo tempo o acusado revel poderá constituir procurador, que substituirá o membro do Ministério Público designado.
+**§ 5º** - A todo tempo o acusado revel poderá constituir procurador, que substituirá o membro do Ministério Público designado.
 
-**§ 69** - Nesta fase, os autos poderão ser vistos pelo acusado ou seu procurador em mãos do secretário da cernis são.
+**§ 6º** - Nesta fase, os autos poderão ser vistos pelo acusado ou seu procurador em mãos do secretário da cernis são.
 
-**§ 79** - Se a autoridade processante verificar que a presença do acusado poderá influir no ânimo do denunciante ou de testemunha, de modo que prejudique a verdade do depoimento, solicitará a sua retirada, prosseguindo na inquirição com a sença de seu defensor, devendo constar do termo a ocorrência motivos que a determinaram.
+**§ 7º** - Se a autoridade processante verificar que a presença do acusado poderá influir no ânimo do denunciante ou de testemunha, de modo que prejudique a verdade do depoimento, solicitará a sua retirada, prosseguindo na inquirição com a sença de seu defensor, devendo constar do termo a ocorrência motivos que a determinaram.
 
 -107-
 
@@ -3103,11 +3103,11 @@ Parágrafo Único - No prazo da defesa prévia. os autos ficarão a disposição
 
 **Art. 226** - Findo o prazo, o Presidente desij nará audiência para inquirição das testemunhas de acusaçao e da defesa, mandando intimá-las e bem assim o acusado e seu procura - dor.
 
-**§ 12** - O acusado poderá arrolar até cinco testemunhas.
+**§ 1º** - O acusado poderá arrolar até cinco testemunhas.
 
-**§ 22** - Prevendo a impossibilidade de inquirir todas as testemunhas numa só audiência, o Presidente poderá,desde logo, designar tantas quantas forem necessárias.
+**§ 2º** - Prevendo a impossibilidade de inquirir todas as testemunhas numa só audiência, o Presidente poderá,desde logo, designar tantas quantas forem necessárias.
 
-**§ 32** - Na ausência ocasional do defensor do acusado, o Presidente da Comsis~o designará um defensor dativo, respeitando o disposto no parágrafo 52 do art. 224, desta Lei.
+**§ 3º** - Na ausência ocasional do defensor do acusado, o Presidente da Comsis~o designará um defensor dativo, respeitando o disposto no parágrafo 52 do art. 224, desta Lei.
 
 **Art.227** - Finda a produção da prova testemunhal, e na própria audiência, o Presidente, de oficio, por propo~ ta de membro da comissão ou a requerimento do acusado, determinará a complementação das provas, se necessário, sanadas as eventuais falhas, no prazo de 03 (três) dias.
 
@@ -3125,17 +3125,17 @@ Parágrafo Único - No prazo da defesa prévia. os autos ficarão a disposição
 
 **Art. 233** - Esgotado o prazo de que trata o artigo 228, a Comissão, em 10 (dez) dias, apreciará os elementos do processo, apresentando o relatório no qual proporá, justificadamente, a absolvição ou a punição do acusado, indicando a pena cabível e seu fundamento legal.
 
-**§ 12** - Havendo divergências nas conclus9es , ficará constando do relatório o voto de cada membro da comissão.
+**§ 1º** - Havendo divergências nas conclus9es , ficará constando do relatório o voto de cada membro da comissão.
 
-**§ 22** - Juntado o relatório, ser~o os autos remetidos, desde logo, ao Órgão julgador.
+**§ 2º** - Juntado o relatório, ser~o os autos remetidos, desde logo, ao Órgão julgador.
 
 **Art. 234** - Nos casos em que a comissão OP! nar pela imposição de pena, o Órgão julgador decidirá no prazo de 20 (vinte) dias, contados do recebimento dos autos.
 
 , -
 
-**§ 12** - Se o org~o - julgador n~o se considerar habilitado a decidir poderá converter o julgamento em diligência, devolvendo os autos à comissão para os fins que indicar, com prazo não superior a 10 (dez) dias.
+**§ 1º** - Se o org~o - julgador n~o se considerar habilitado a decidir poderá converter o julgamento em diligência, devolvendo os autos à comissão para os fins que indicar, com prazo não superior a 10 (dez) dias.
 
-**§ 22** - Retornando os autos, o , - julgador org~o
+**§ 2º** - Retornando os autos, o , - julgador org~o
 
 decidirá em 10 (dez) dias.
 

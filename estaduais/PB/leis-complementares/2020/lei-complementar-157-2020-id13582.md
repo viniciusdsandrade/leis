@@ -87,7 +87,7 @@ CAPíTULO m PATRIMÔNIO
 
 **Art. 6°** A PB Saúde terá seu patrimônio constituído por bens móveis e imóveis, valores financeiros, direitos e outros bens constantes desta Lei, ainda, pelos bens que lhe forem destinados por atos do Chefe do Poder Executivo estadual , por doações, ou pelos que venham a ser adquiridos por sua própria receita corrente.
 
-**§ 10** O uso dos bens da PB Saúde estará restri to á consecução de sua finalidade, podendo ser alienados mediante autorização específica do Chefe do Poder Executivo estadual.
+**§ 1º** O uso dos bens da PB Saúde estará restri to á consecução de sua finalidade, podendo ser alienados mediante autorização específica do Chefe do Poder Executivo estadual.
 
 **§ 2°** Somente será admitida a doação de bens à PB Saúde que estejam livres de quaisquer ônus e/ou embaraços legais excetuando-se os eventuais encargos relacionados ao uso do referido bem em atenção à finalidade definida pela PB Saúde e pelo doador.
 
@@ -245,7 +245,7 @@ I - padronização do objeto da contratação, dos instrumentos convocatórios e
 
 IV - adoção preferencial das modalidades de licitação denominada pregão ou pregão eletrônico, observada a legislação federal e estadual. para a aquisição de bens e serviços comuns, assim considerados aqueles cUJos padrões de desempenho e qualidade possam ser objetivamente defini dos pelo edital, por meio de especi licações usuais no mercado.
 
-**§ 10** Sem prej uízo da observância do disposto na legislação federal, o regulamento da PB Saúde poderá prever a inexigibilidade de procedimento licitatório para contratação de especialistas e empresas especializadas para a execução de trabalhos técnicos ou científicos, e para os seguintes serviços técnicos:
+**§ 1º** Sem prej uízo da observância do disposto na legislação federal, o regulamento da PB Saúde poderá prever a inexigibilidade de procedimento licitatório para contratação de especialistas e empresas especializadas para a execução de trabalhos técnicos ou científicos, e para os seguintes serviços técnicos:
 
 executivos;
 
@@ -293,7 +293,7 @@ VII - os registros das despesas nos regimes de caixa e de competência.
 
 **Art. 28.** A gestão financeira da PB Saúde deverá assegura r a perenidade e a sustentabil idade da Fundação Paraibana de Gestão em Saúde PB Saúde.
 
-**§ 10** O Conselho de Administração alocará parte das reccitas auferid as pela PB Saúde à formação de reservas com vistas ao seguinte:
+**§ 1º** O Conselho de Administração alocará parte das reccitas auferid as pela PB Saúde à formação de reservas com vistas ao seguinte:
 
 [ - prover cobertura de despesas oriundas de obrigações trabalhistas. tributárias e previdenciárias para suportar custos com a extinção, redução de escopo e/ou interrupção parcial da execução dos contratos; 11 realizar investimento futuro na melhoria das condições dc funci onamento da PB Saúde c no aprimoranlento da qualidade da prestação dos serviços de saúde; III reali zar atividades de ensino, pesquisa e inovação em saúde, nos termos da Lei Federal na 10.973, de 02 de dezembro de 2004; e IV provisionar recursos para eventual pagamento dc passivos que possam vir a ser impostos por decisões judicia is condenatórias.
 

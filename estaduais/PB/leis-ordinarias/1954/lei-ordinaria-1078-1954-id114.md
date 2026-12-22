@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **§ 1º** - Excetuam-se as proposições de criação ou majoração de impostos ou concessões de favores, as quais não poderão ser discutidas ou votadas com urgencia.
 
-**§ 28** - Nenhum. projeto de lei será admitido sen que tenha a respectiva ementa, precisamente elucidativa do seu ob jetivo. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 19 de novembro de 1954, 660 da Proclamação da Repúbl1- ca•
+**§ 2º** - Nenhum. projeto de lei será admitido sen que tenha a respectiva ementa, precisamente elucidativa do seu ob jetivo. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 19 de novembro de 1954, 660 da Proclamação da Repúbl1- ca•
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 25.11.1954 SECRETÁRIO DO GOVERNO

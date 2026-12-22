@@ -27,9 +27,9 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 41** - As nomeações de novos médicos deverão ser feitas exclusivamente para a 2ª zona.
 
-**§ 12** - Excetuam-se os portadores de curso de saúde pu blica que, a critério da Secretaria de Saúde, serão localizados qualquer município, sem preocupação de zona.
+**§ 1º** - Excetuam-se os portadores de curso de saúde pu blica que, a critério da Secretaria de Saúde, serão localizados qualquer município, sem preocupação de zona.
 
-**§ 28** - Os médicos nomeados para a 2ª zona poderão ser transferidos para a lª após um estagio de pelo menos três (3) anos e
+**§ 2º** - Os médicos nomeados para a 2ª zona poderão ser transferidos para a lª após um estagio de pelo menos três (3) anos e
 
 PUBLICADO NO D.O. LESTA LATA F 20/ 5 / 1959
 
@@ -41,7 +41,7 @@ apresentação de três (3) trabalhos de interêsse para a saúde pública.
 
 **§ 1º** - O médico se obrigará a residir no munici - pio para onde foi nomeado e atenderá gratuitamente à população pº bre no horário estabelecido para o seu expediente.
 
-**§ 22** - A transferência para a 1ª zona ou para qual quer cidade onde já exista mais de um médico, em atividade, im - piloa na perda da gratificação.
+**§ 2º** - A transferência para a 1ª zona ou para qual quer cidade onde já exista mais de um médico, em atividade, im - piloa na perda da gratificação.
 
 **§ 3º** - O médico nomeado de acôrdo com a present e
 

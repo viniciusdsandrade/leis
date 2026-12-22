@@ -51,9 +51,9 @@ g) a forma e modalidade de pagamento dos salarios do pessoal;
 
 h) quaisquer assuntos referentes à economi a e a administração do D.S.E.C. submetidos pelo Diretor à su a apreciação.
 
-**§ 10** - As deliberações do Conselho Adminig trativo serão tomadas por maioria relativa de votos dos membros presentes, cabendo ao presidente, no caso de empate, além do voto comum, o de desempate.
+**§ 1º** - As deliberações do Conselho Adminig trativo serão tomadas por maioria relativa de votos dos membros presentes, cabendo ao presidente, no caso de empate, além do voto comum, o de desempate.
 
-**§ 20** - Os membros do Conselho Administrati vo perceberão uma gratificação de $ 100,00 (cem cruzeiros) por sessão a que comparecerem, até o máximo de 0$ 500,00 (qu1 nhentos cruzeiros).
+**§ 2º** - Os membros do Conselho Administrati vo perceberão uma gratificação de $ 100,00 (cem cruzeiros) por sessão a que comparecerem, até o máximo de 0$ 500,00 (qu1 nhentos cruzeiros).
 
 **Art. 62** - À vista do relatório e prestação de contas do Diretor, cujos documentos serão devidamente exa minados, o Conselho Administrativo apresentará um março de cada ano o relatório circunstanciado da gestão administrativa do D.S.E.C. no exercício anterior, o qual será encaminhado pelo Secretário da A ricultura, Viação e Obras Públicas ao Governador do Estado, com o parecer do Conselho, relativo a aprovação da mesma ou da responsabilidade do Diretor no ca so de irregularidades comprovadas.
 

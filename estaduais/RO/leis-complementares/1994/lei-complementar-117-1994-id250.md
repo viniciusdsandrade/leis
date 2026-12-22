@@ -63,15 +63,15 @@ VIII - prestar orientação e assistência jurídica aos juridicamente necessita
 
 IX - promover a defesa em processo admi. ministrativo ao necessitado ou revel.
 
-**§ 19** - A Defensoria Pública, por seus membros, poderá representar a parte, judicial ou administrati vãmente, independente de instrumento procuratório e patrocinar todos os atos de procedimento ou de processo, inclusive os re cursais, ressalvados os casos para os quais a lei exija pode res especiais.
+**§ 1º** - A Defensoria Pública, por seus membros, poderá representar a parte, judicial ou administrati vãmente, independente de instrumento procuratório e patrocinar todos os atos de procedimento ou de processo, inclusive os re cursais, ressalvados os casos para os quais a lei exija pode res especiais.
 
-**§ 29** - As funções institucionais da De fensoria Pública serão exercidas inclusive contra as Pessoas Jurídicas de Direito Público.
+**§ 2º** - As funções institucionais da De fensoria Pública serão exercidas inclusive contra as Pessoas Jurídicas de Direito Público.
 
-**§ 39** - A Defensoria Pública fica auto rizada a celebrar convênios com órgãos e entidades federais, estaduais ou municipais, para a execução dos seus serviços.
+**§ 3º** - A Defensoria Pública fica auto rizada a celebrar convênios com órgãos e entidades federais, estaduais ou municipais, para a execução dos seus serviços.
 
-**§ 49** - É assegurada a gratuidade de pu blicação de Editais e assuntos de interesse da Defensoria Pú blica, perante a Imprensa Oficial do Estado.
+**§ 4º** - É assegurada a gratuidade de pu blicação de Editais e assuntos de interesse da Defensoria Pú blica, perante a Imprensa Oficial do Estado.
 
-**§ 59** - A Defensoria Pública comporá e será representada, obrigatoriamente, nos conselhos abaixo rela cionados:
+**§ 5º** - A Defensoria Pública comporá e será representada, obrigatoriamente, nos conselhos abaixo rela cionados:
 
 I - Conselho de Segurança Pública, re presentada pelo Defensor Público-Geral;
 
@@ -97,7 +97,7 @@ Art. 4º - A Defensoria Pública elabora rá sua proposta orçamentária dentro 
 
 **Art. 5º** - Fica criado o Fundo Especial da Defensoria Pública (FUNDEP), com a finalidade de suprir às necessidades de serviço e patrocinar o desenvolvimento cultu ral dos membros da instituição.
 
-**§ 19** - Constituirão receita do Fundo Especial os recursos próprios da Defensoria Pública não vincu lados ao orçamento anual e as verbas de sucumbência de ações em que a Defensoria Pública tenha funcionado.
+**§ 1º** - Constituirão receita do Fundo Especial os recursos próprios da Defensoria Pública não vincu lados ao orçamento anual e as verbas de sucumbência de ações em que a Defensoria Pública tenha funcionado.
 
 § 2Q - 0 Fundo Especial previsto neste artigo será regulamentado pelo Conselho Superior da Defensoria Pública, que o administrará, na forma do Regimento Interno da Defensoria Pública.
 
@@ -151,9 +151,9 @@ do Estado terá por Chefe o Defensor Público-Geral, nomeado pe\_ Io Governador 
 
 pela maioria absoluta da Assembléia Legislativa do Estado,para um mandato de dois (02) anos, permitida uma (01) recondução.
 
-**§ 19** - o Defensor Público-Geral terá as mesmas prerrogativas e privilégios de Secretário de Estado.
+**§ 1º** - o Defensor Público-Geral terá as mesmas prerrogativas e privilégios de Secretário de Estado.
 
-**§ 29** - o Defensor Público-Geral será substituído nas suas faltas, licenças, férias e impedimentos, pelo Subdefendor Público-Geral, nomeado pelo Governador do Es^ tado, dentre os integrantes da carreira, escolhido pelo Conse lho Superior na forma do "caput" deste artigo, para mandato de 02 (dois) anos.
+**§ 2º** - o Defensor Público-Geral será substituído nas suas faltas, licenças, férias e impedimentos, pelo Subdefendor Público-Geral, nomeado pelo Governador do Es^ tado, dentre os integrantes da carreira, escolhido pelo Conse lho Superior na forma do "caput" deste artigo, para mandato de 02 (dois) anos.
 
 **Art. 8º** - Compete ao Defensor Público- -Geral:
 
@@ -331,9 +331,9 @@ XVI - exercer outras atribuições previs tas em lei;
 
 XVII - decidir os casos omissos; e XVIII - aprovar os Regulamentos e Regimen tos Internos necessários ao funcionamento dos órgãos da Defen soria Pública.
 
-**§ 19** - 0 ato de remoção, disponibilida de e a aposentadoria do Defensor Público, por interesse públj. co fundar-se-á em decisão por voto de 2/3 (dois terços) do Con selho Superior, assegurado o contraditório e a ampla defesa.
+**§ 1º** - 0 ato de remoção, disponibilida de e a aposentadoria do Defensor Público, por interesse públj. co fundar-se-á em decisão por voto de 2/3 (dois terços) do Con selho Superior, assegurado o contraditório e a ampla defesa.
 
-**§ 29** - As decisões administrativas do Conselho Superior serão sempre motivadas, sendo as disciplina res tomadas pelo voto da maioria absoluta dos seus membros, as segurado o contraditório e ampla defesa.
+**§ 2º** - As decisões administrativas do Conselho Superior serão sempre motivadas, sendo as disciplina res tomadas pelo voto da maioria absoluta dos seus membros, as segurado o contraditório e ampla defesa.
 
 ##### SEÇÃO I IV
 
@@ -519,7 +519,7 @@ DA CONSTITUIÇÃO DA CARREIRA
 
 títulos, na classe inicial, com as garantias e vedações estabe lecidas na Constituição da República.
 
-**§ 19** - Sempre que o número de cargos va gos for igual ou excedente a 10% (dez por cento) dos existentes na classe inicial da carreira, proceder-se-ã abertura de con curso.
+**§ 1º** - Sempre que o número de cargos va gos for igual ou excedente a 10% (dez por cento) dos existentes na classe inicial da carreira, proceder-se-ã abertura de con curso.
 
 § 2Q - Os Defensores Públicos são está veis apôs 02 (dois) anos de efetivo exercício, sujeitos a está gio probatório, na forma da lei.
 
@@ -615,7 +615,7 @@ Art. 37-0 Defensor Público, a contar da data em que entrar em exercício, se su
 
 **§ 4°** - Se a decisão for pela confirma ção, compete ao Defensor Público-Geral expedir o respectivo ato declaratório, caso contrário o Defensor Público será exonerado por ato do Governador do Estado.
 
-**§ 59** - 0 Conselho Superior proferirá decisão antes do Defensor Público completar 02 (dois) anos de exercício.
+**§ 5º** - 0 Conselho Superior proferirá decisão antes do Defensor Público completar 02 (dois) anos de exercício.
 
 Art. 38-0 Defensor só poderá afastar- -se do exercício do cargo por motivo de férias ou de licença para tratamento de saúde, caso em que o estágio probatório não se suspende.
 

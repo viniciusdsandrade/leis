@@ -27,9 +27,9 @@ Faço saber que a Assembléia Legislativa decretou, o Go vernador do Estado sanc
 
 **Art. 2º** - Para os efeitos desta Lei entende-se por publi cidade obrigatória, a divulgação oficial do ato para conhecimento público e início de seus efeitos externos.
 
-**§ 12** - A publicidade da administração publica abrange toda a atuação estatal, sob o aspecto de divulgação de seus atos, como tam bem a propiciação de conhecimento da conduta interna de seus agentes.
+**§ 1º** - A publicidade da administração publica abrange toda a atuação estatal, sob o aspecto de divulgação de seus atos, como tam bem a propiciação de conhecimento da conduta interna de seus agentes.
 
-**§ 22** - A publicidade de que trata o "caput" deste artigo atinge a divulgação dos atos concluídos e em formação, os processos em an damento, os pareceres dos órgãos técnicos e jurídicos, os despachos inter mediários e finais, as atas de julgamento das licitações e os contratos com quaisquer interessados, bem como os comprovantes das despesas e as prestações de contas, submetidas aos órgãos competentes.
+**§ 2º** - A publicidade de que trata o "caput" deste artigo atinge a divulgação dos atos concluídos e em formação, os processos em an damento, os pareceres dos órgãos técnicos e jurídicos, os despachos inter mediários e finais, as atas de julgamento das licitações e os contratos com quaisquer interessados, bem como os comprovantes das despesas e as prestações de contas, submetidas aos órgãos competentes.
 
 **Art. 3º** - A publicação que produz efeito jurídico é a do órgão oficial da Administração.
 

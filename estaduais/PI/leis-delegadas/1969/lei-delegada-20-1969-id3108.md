@@ -117,9 +117,9 @@ f) a despesa prevísta para o exercício em que se refere a propos ca •
 
 XIII - estudo para o cálculo da previsão da receita.
 
-**§ 10** - É facultado ao Poder Executivo optar pela integração na lei de orçamento das estimativas de despesa por programas e fusão dos anexos previs tos nos incisos VI e VII do presente artigo.
+**§ 1º** - É facultado ao Poder Executivo optar pela integração na lei de orçamento das estimativas de despesa por programas e fusão dos anexos previs tos nos incisos VI e VII do presente artigo.
 
-**§ 20** - 'onstará da proposta de cada unidade orçamentária e de cada entidade de administração indireta descrição suscinta de suas principais finalidades, com indicação da respectiva legislação.
+**§ 2º** - 'onstará da proposta de cada unidade orçamentária e de cada entidade de administração indireta descrição suscinta de suas principais finalidades, com indicação da respectiva legislação.
 
 **Art. 49** - A elaboração da proposta de orçamento programa atende aos se guintes princípios:
 
@@ -143,9 +143,9 @@ VII - a despesa é discriminada en quadros distintos com relação a ca da unida
 
 XIII - estudo para o cálculo da previsão da receita.
 
-**§ 10** - É facultado ao Poder Executivo optar pela integração na lei de orçamento das estimativas de despesa por programas e fusão dos anexos previs tos nos incisos VI e VII do presente artigo.
+**§ 1º** - É facultado ao Poder Executivo optar pela integração na lei de orçamento das estimativas de despesa por programas e fusão dos anexos previs tos nos incisos VI e VII do presente artigo.
 
-**§ 20** - Constará da proposta de cada unidade orçamentária e de cada entidade da administração indireta descrição suscinta de suas principais finalidades, com indicação da respectiva legislação.
+**§ 2º** - Constará da proposta de cada unidade orçamentária e de cada entidade da administração indireta descrição suscinta de suas principais finalidades, com indicação da respectiva legislação.
 
 **Art. 49** - A elaboração da proposta de orçamento programa atende aos se geuintes princípios:
 
@@ -175,19 +175,19 @@ IX - os programos especisis de trabalho que, por sua natureza, não possan cumpr
 
 X - a previsão da receita abrangerá tôdas as rendas e suprimentos de fundos, inclusive o produto de operações de crédito e se bascará na análise da evolução e perspectivas dos fatos de orden econônica e financeira;
 
-**§ 10** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
+**§ 1º** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
 
-**§ 20** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
+**§ 2º** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
 
 **§ 3º** - Juntamente com a proposta de Orçamento o Poder Executivo submeterá ao Poder Legislativo as modificações na legislação da receita necessárias para que o total da despesa autorizada não exceda a prevista.
 
-**§ 40** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
+**§ 4º** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
 
-**§ 59** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
+**§ 5º** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
 
-**§ 62** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
+**§ 6º** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
 
-**§ 70** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
+**§ 7º** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
 
 **Art. 58** - As propostas parciais de orçamento da Assembléia Legislati va, Poder Judiciário e Tribunal de Contas deverão ser encaminhadas até 15 de julho de cada exercício ao órgão central de orçamento, para serem incluí das na proposta geral do Estado.
 
@@ -199,19 +199,19 @@ IX - os programos especisis de trabalho que, por sua natureza, não possan cumpr
 
 X - a previsão da receita abrangerá tôdas as rendas e suprimentos de fundos, inclusive o produto de operações de crédito e se bascará na análise da evolução e perspectivas dos fatos de orden econônica e financeira;
 
-**§ 10** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
+**§ 1º** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
 
-**§ 20** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
+**§ 2º** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
 
 **§ 3º** - Juntamente com a proposta de Orçamento o Poder Executivo submeterá ao Poder Legislativo as modificações na legislação da receita necessárias para que o total da despesa autorizada não exceda a prevista.
 
-**§ 40** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
+**§ 4º** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
 
-**§ 59** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
+**§ 5º** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
 
-**§ 62** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
+**§ 6º** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
 
-**§ 70** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
+**§ 7º** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
 
 **Art. 58** - As propostas parciais de orçamento da Assembléia Legislati va, Poder Judiciário e Tribunal de Contas deverão ser encaminhadas até 15 de julho de cada exercício ao órgão central de orçamento, para serem incluí das na proposta geral do Estado.
 
@@ -223,19 +223,19 @@ IX - os programos especisis de trabalho que, por sua natureza, não possan cumpr
 
 X - a previsão da receita abrangerá tôdas as rendas e suprimentos de fundos, inclusive o produto de operações de crédito e se bascará na análise da evolução e perspectivas dos fatos de orden econônica e financeira;
 
-**§ 10** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
+**§ 1º** - O órgão central de orçamento, anualmente, por ocesião da elaboração da proposta, fixará as unidades orgementárias.
 
-**§ 20** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
+**§ 2º** - 0 disposto no inciso IV deste artigo não se aplica às despe - sas que, nos térmos da Constituição do Estado, geven correr a conta de creditos extraordinários.
 
 **§ 3º** - Juntamente com a proposta de Orçamento o Poder Executivo submeterá ao Poder Legislativo as modificações na legislação da receita necessárias para que o total da despesa autorizada não exceda a prevista.
 
-**§ 40** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
+**§ 4º** - As despesas de capital obedecerão a orçamentos plurianuais,na forma que fôr prevista en lei complenentar da Constituição do Brasil e nes-
 
-**§ 59** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
+**§ 5º** - As receitas e despesas das entidades da administração indire- excluídas apenas as que não recebam subvenções ou transferências à conta do orçamento, serão nele incluídos mediante dotações globais, não importando o fato en prejuízo da autononia que lhes é assegurada na gestão de 1 seus recursos, nos tôrnos da legislação específica.
 
-**§ 62** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
+**§ 6º** - Nenhun projeto, prograna, obra ou despesa, cuja execução se prolongue além de un exercício finunceiro, poderá ter verba consignada no orçamento plurianual de investinentos ou sem prévia lei que o autorize fixe o montante das verbas que anualmente constarão do orçamento, durante ' todo o prazo de sua execução.
 
-**§ 70** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
+**§ 7º** - É obrigatória a inclusão na proposta de orçamento, inclusive no das entidades da adainistração indireta, de verba necessária ao pagamento de seus débitos em virtude de sentenças judiciárias e constantes de precatórias apresentados até 10 de julho.
 
 **Art. 58** - As propostas parciais de orçamento da Assembléia Legislati va, Poder Judiciário e Tribunal de Contas deverão ser encaminhadas até 15 de julho de cada exercício ao órgão central de orçamento, para serem incluí das na proposta geral do Estado.
 
@@ -259,13 +259,13 @@ Art. 6l - A proposta orçamentária será encaminhada ao Legislativo no prazo fi
 
 #### CAPÍTULO I Da "laboração da Lei de Orçamento
 
-**Art. 79** - Se não receber a proposta no prazo estabelecido na Constituição do Estado, considerar-se-á prorrogado o orçamento vigente para o exer cício inediato.
+**Art. 7º** - Se não receber a proposta no prazo estabelecido na Constituição do Estado, considerar-se-á prorrogado o orçamento vigente para o exer cício inediato.
 
-**Art. 80** - Não serão objeto de deliberação emendas ao projeto de Lei
+**Art. 8º** - Não serão objeto de deliberação emendas ao projeto de Lei
 
 -L- de Orçamento das quais decorra aumento da despesa global ou de cada órgão , projeto pu programa ou as que visem midificar o seu montante, natureza e ob jeto.
 
-**Art. 92** - O projeto de Lei de Orçamento sòmente sofrerá emendas nas Co missões da Assembléia Legislativa, considerando-se final o pronuncimento ' por elas oferecido, salvo se um têrço dos membros da Assembléia pedir ao " Presidente a votação em plenário, sem discussão de emenda aprovada o rejeitada nas comissões.
+**Art. 9º** - O projeto de Lei de Orçamento sòmente sofrerá emendas nas Co missões da Assembléia Legislativa, considerando-se final o pronuncimento ' por elas oferecido, salvo se um têrço dos membros da Assembléia pedir ao " Presidente a votação em plenário, sem discussão de emenda aprovada o rejeitada nas comissões.
 
 **Art. 10** - Ao Poder Executivo será facultado enviar mensagem à Assemblé 1a propondo a retificação do projeto de Lei de Orçamento, desde que não esteja concluída a votação do sub-anexo a ser alterado.
 
@@ -273,7 +273,7 @@ Art. 6l - A proposta orçamentária será encaminhada ao Legislativo no prazo fi
 
 Art. 1] - A Lei de Orçamento contará, em anexo, a discriminação da receita e da despesa, de forma a evidenciar a política econônico-financeira é o programa de trabalho do Govêrno, obedecidos os princípios de unidade, uni versalidade e anualidade.
 
-**§ 10** - Integram a Lei de Orçamento os anexos previstos nos incisos II a IV do art. 4º.
+**§ 1º** - Integram a Lei de Orçamento os anexos previstos nos incisos II a IV do art. 4º.
 
 **§ 29** - Acompanham a Lei de Orgamento os anexos previstos nos incisos V e VII a X do art. 42.
 
@@ -295,7 +295,7 @@ de Orçamento das quais decorra aumento da despesa global ou de cada órgão , p
 
 **Art. 14** - A Lei de Orçamento contará, em anexo, a discriminação da receita e da despesa, de forma a evidenciar a política econônico-financeira é o programa de trabalho do Govêrno, obedecidos os princípios de unidade, uni versalidade e anualidade.
 
-**§ 18** - Integram a Lei de Organento os anexos previstos nos incisos II a IV do art. 49.
+**§ 1º** - Integram a Lei de Organento os anexos previstos nos incisos II a IV do art. 49.
 
 **§ 29** - Acompanham a Lei de Orçamento os anexos previstos nos incisos Y e VII a X do art. 4º.
 
@@ -387,9 +387,9 @@ III - auxílios para investimentos que se devam incorporar ao patrino nio das em
 
 **Art. 18** - Na lei de orçamento a discrininação da despesa far-se-á, no mínimo, por elemento.
 
-**§ 10** - Entende-se por elemento o desdobramento da classificação da des pesa com pessoal, material, serviços de terceiros, e outros meios de que se vale a adainistração publica para consecução de seus. fins.
+**§ 1º** - Entende-se por elemento o desdobramento da classificação da des pesa com pessoal, material, serviços de terceiros, e outros meios de que se vale a adainistração publica para consecução de seus. fins.
 
-**§ 20** - Para efeito de classificação da despesa, considera-se material permanente e de duração superior a dois anos. CAPITULO III Do Orçamento Plurianual
+**§ 2º** - Para efeito de classificação da despesa, considera-se material permanente e de duração superior a dois anos. CAPITULO III Do Orçamento Plurianual
 
 **Art. 19** - O Poder Executivo elaborará Plano uadrienal de Govêrno que será submetido ao Poder Legislativo até o dia 15 de setembro do exercício ' de posse do Governador.
 
@@ -413,7 +413,7 @@ III - auxílios para investimentos que se devam incorporar ao patrino nio das em
 
 § 1e - Entende-se por elemento o desdobranento da classificação da des pesa com pessoal, material, serviços de terceiros, e outros meios de que se vale a adninistração pública para consecução de seus. fins.
 
-**§ 20** - Para efeito de classificação da despesa, considera-se material permanente e de duração superior a dois anos.
+**§ 2º** - Para efeito de classificação da despesa, considera-se material permanente e de duração superior a dois anos.
 
 #### CAPÍTULO III Do Orçamento Plurianual
 
@@ -441,9 +441,9 @@ IV - a inclusão de tôdas as despesas de capital relativas aoa três Poderes, �
 
 V - discrininação em separado dos projetos em execução e dos proje tos em formulação, indicando o exercício previsto para início e conclusão ' de cada qual dêles.
 
-**§ 18** - 0 Orçamento Plurianual devera ser aprovado até 30 de novembrodo excrcício em que fôr apresentado o Plano de Govérno.
+**§ 1º** - 0 Orçamento Plurianual devera ser aprovado até 30 de novembrodo excrcício em que fôr apresentado o Plano de Govérno.
 
-**§ 20** - O Orçamento Plurianual de Investimentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à assen - bléia Legislativa, mediante:
+**§ 2º** - O Orçamento Plurianual de Investimentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à assen - bléia Legislativa, mediante:
 
 I - inclusão de novos projetos;
 
@@ -461,9 +461,9 @@ IV - a inclusão de todas as despesas de capital relativas aoa tres Poderes, ór
 
 V - discrininação em separado dos projetos em execução e dos proje tos em formulação, indicando o exercício previsto para início e conclusão ' de cada qual déles.
 
-**§ 18** - 0 Organento Plurianual deverá ser aprovado até 30 de novembro do exercício em que fôr apresentado o Plano de Govêrno.
+**§ 1º** - 0 Organento Plurianual deverá ser aprovado até 30 de novembro do exercício em que fôr apresentado o Plano de Govêrno.
 
-**§ 20** - O Orçamento Plurianual de Investimentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à Assen - bléia Legislativa, mediante:
+**§ 2º** - O Orçamento Plurianual de Investimentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à Assen - bléia Legislativa, mediante:
 
 I - inclusão de novos projetos;
 
@@ -481,9 +481,9 @@ IV - a inclusao de todas as despesas de capital relativas aoa tres Poderes, órg
 
 V - discriminação em separado dos projetos em execução e dos proje tos em formulação, indicando o exorcício previsto para início e conclusão ' de cada qual déles.
 
-**§ 18** - 0 Orgamento Plurianual devera ser aprovado até 30 de novembro do exorcício em que fôr apresentado o Plano de Govêrno.
+**§ 1º** - 0 Orgamento Plurianual devera ser aprovado até 30 de novembro do exorcício em que fôr apresentado o Plano de Govêrno.
 
-**§ 20** - O Orçamento Plurianual de Investinentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à Assen - bléia Legislativa, mediante:
+**§ 2º** - O Orçamento Plurianual de Investinentos poderá ser reajustado a nualmente e até a data da remessa da Proposta Geral de Orçamento à Assen - bléia Legislativa, mediante:
 
 I - inclusão de novos projetos;
 
@@ -499,47 +499,11 @@ I - ao limite dos créditos dos elementos de capital fixados para o sub-programa
 
 II - ao montante de recursos a serem aplicados nos projetos pre - vistos no Orçamento Plurianual de Investimentos.
 
-**§ 49** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
+**§ 4º** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
 
-**§ 58** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
+**§ 5º** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
 
-**§ 68** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
-
-### TÍTULO IV Da Execução Orçamentária
-
-#### CAPÍTULO I Do Exercício Financeiro
-
-**Art. 22** - O exercício finonceiro coincidirá com o ano civil. DArt. 23 - Pertencem ao exercício financeiro:
-
-I - as receitas nelo arrecadadas;
-
-II - as despesas nele legalmente empenhadas.
-
-**Art. 24** - Reverte à dotação a importância de despesa anulada no exercí cio; quando a anulação ocorrer após o seu encerramento, considerar-se-á receita do ano em que se éfetivar.
-
-**Art. 25** - As importancias relativas a tributos, multas e créditos da Fazenda Pública, lençados mas não cobrados ou não recolhidos no exercício de origem, constituem dívida ativa, a partir da deta de sua criação.
-
-**Parágrafo único** - A Dívida Ativa será regulada em lei especial, Art.,26 - As importâncias dos tributos e demais rendas não sujeitas a lançamentos ou não lançadas, serão escrituradas como receita do exercício ' em que foren arrecadadas, nas respectivas rubricas organentárias, desde que, até o ato do recebimento, não tenham sido escrituradas como dívida ativa.
-
-**Art. 27** - Se, no curso do exercício financeiro, a execução orçamentá - ria demonstrar a possibilidade deficit suporior a 10% ) dez por cento) do to tal da receita estimada, o Poder Executivo deverá propor ao Poder Legislati vo as medidas necessárias para restabelecer o equilíbrio orçamentário.
-
-II - alteração dos existentes;
-
-III - exclusão dos não iniciados, comprovadamente inoportunos ou inconvenientes;
-
-IV - retificação dos valôres das despesas previstas.
-
-§ 3e - No decorrer do exercício financeiro poderá o Poder Executivo al terar o Organento Plurianual de Investimentos no parte referente ao exercício em curso, atendendo:
-
-I - ao limite dos créditos dos elementos de capital fixados para o sub-programa;
-
-II - ao montante de recursos a serem aplicados nos projetos pre - vistos no Orçamento Plurianual de Investimentos.
-
-**§ 49** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
-
-**§ 58** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
-
-**§ 68** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
+**§ 6º** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
 
 ### TÍTULO IV Da Execução Orçamentária
 
@@ -571,11 +535,47 @@ I - ao limite dos créditos dos elementos de capital fixados para o sub-programa
 
 II - ao montante de recursos a serem aplicados nos projetos pre - vistos no Orçamento Plurianual de Investimentos.
 
-**§ 49** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
+**§ 4º** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
 
-**§ 58** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
+**§ 5º** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
 
-**§ 68** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
+**§ 6º** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
+
+### TÍTULO IV Da Execução Orçamentária
+
+#### CAPÍTULO I Do Exercício Financeiro
+
+**Art. 22** - O exercício finonceiro coincidirá com o ano civil. DArt. 23 - Pertencem ao exercício financeiro:
+
+I - as receitas nelo arrecadadas;
+
+II - as despesas nele legalmente empenhadas.
+
+**Art. 24** - Reverte à dotação a importância de despesa anulada no exercí cio; quando a anulação ocorrer após o seu encerramento, considerar-se-á receita do ano em que se éfetivar.
+
+**Art. 25** - As importancias relativas a tributos, multas e créditos da Fazenda Pública, lençados mas não cobrados ou não recolhidos no exercício de origem, constituem dívida ativa, a partir da deta de sua criação.
+
+**Parágrafo único** - A Dívida Ativa será regulada em lei especial, Art.,26 - As importâncias dos tributos e demais rendas não sujeitas a lançamentos ou não lançadas, serão escrituradas como receita do exercício ' em que foren arrecadadas, nas respectivas rubricas organentárias, desde que, até o ato do recebimento, não tenham sido escrituradas como dívida ativa.
+
+**Art. 27** - Se, no curso do exercício financeiro, a execução orçamentá - ria demonstrar a possibilidade deficit suporior a 10% ) dez por cento) do to tal da receita estimada, o Poder Executivo deverá propor ao Poder Legislati vo as medidas necessárias para restabelecer o equilíbrio orçamentário.
+
+II - alteração dos existentes;
+
+III - exclusão dos não iniciados, comprovadamente inoportunos ou inconvenientes;
+
+IV - retificação dos valôres das despesas previstas.
+
+§ 3e - No decorrer do exercício financeiro poderá o Poder Executivo al terar o Organento Plurianual de Investimentos no parte referente ao exercício em curso, atendendo:
+
+I - ao limite dos créditos dos elementos de capital fixados para o sub-programa;
+
+II - ao montante de recursos a serem aplicados nos projetos pre - vistos no Orçamento Plurianual de Investimentos.
+
+**§ 4º** - O ato do Poder Executivo que alterar o Orgemento Plurianual de Investimentos deverá conter a justificativa de alteração, salvo no caso pre visto no inciso IV do §2e, dêste artigo.
+
+**§ 5º** - A autorização em eli especial de créditos adicionais para despe sas de capital implica na alteração do Organento Plurianual de Investimen - tos e está sujeita ao disposto no parágrafo anterior.
+
+**§ 6º** - A Proposta Geral de Orgamento Anual, quando fôr o caso, levará em conta os acréscimos dos custos dos investimentos previstos.
 
 ### TÍTULO IV Da Execução Orçamentária
 
@@ -657,7 +657,7 @@ IV - tôdas as outras rendas ou proventos que decorram de direitos ' pré-existe
 
 **Art. 39** - Até quinze dias após a publicação da Lei de Orgamento o Go - vernador aprovará o orçamento analítico, destinado a possibilitar melhor contrôle dos adninistradores, o qual discriminará no mínimo por subelenen - tos, as dotações orçamentárias do exercício.
 
-**§ 10** - O oeçamento analítico podera ser alterado nos meses de julho e outubro, por Decreto do Chefe do Executivo, observados os limites das dotações e dos elementos e o comportamento da execução orçamentaria.
+**§ 1º** - O oeçamento analítico podera ser alterado nos meses de julho e outubro, por Decreto do Chefe do Executivo, observados os limites das dotações e dos elementos e o comportamento da execução orçamentaria.
 
 **§ 2º** - O elemento "Serviços em Regime de Programação Especial" será ¡ desdobrado, no orçamento analítico, em elementos, segundo o esquema geral de despesa, reservada ao Secretário de Estado ou dirigente de órgão diretanen- te subordinada ao Governador, sob cuja jurisdição estiver a repartição destinatária, a competência para distribuí-lo por sub-elementos.
 
@@ -675,9 +675,9 @@ IV - tôdas as outras rendas ou proventos que decorram de direitos ' pré-existe
 
 **Art. 39** - Até quinze dias após a publicação da Lei de Orçamento o Go - vernador aprovará o orçamento analítico, destinado a possibilitar melhor contrôle dos administradores, o qual discriminará no mínimo por subelemen - tos, as dotações orçamentárias do exercício.
 
-**§ 19** - O oeçamento analítico poderá ser alterado nos meses de julho e outubro, por Decreto do Chefe do Executivo, observados os limites das dotações e dos elementos e o comportamento da execução orçanentária.
+**§ 1º** - O oeçamento analítico poderá ser alterado nos meses de julho e outubro, por Decreto do Chefe do Executivo, observados os limites das dotações e dos elementos e o comportamento da execução orçanentária.
 
-**§ 22** - O elemento "Serviços em Regime de Progranação Especial" será ' desdobrado, no orçamento analítico, em elementos, segundo o esquema geral de despesa, reservada ao Secretário de Estado ou dirigente de órgão diretanen- te subordinada ao Governador, sob cuja jurisdição estiver a repartição destinatária, a competência para distribuí-lo por sub-elementos.
+**§ 2º** - O elemento "Serviços em Regime de Progranação Especial" será ' desdobrado, no orçamento analítico, em elementos, segundo o esquema geral de despesa, reservada ao Secretário de Estado ou dirigente de órgão diretanen- te subordinada ao Governador, sob cuja jurisdição estiver a repartição destinatária, a competência para distribuí-lo por sub-elementos.
 
 **Art. 40** - O orçanento analítico dos Poderes Legislativo e Judiciário e o Tribunal de Contas serão aprovados por seus Presidentes.
 
@@ -797,15 +797,15 @@ V - praticar outros atos necessários à realização da despesa.
 
 **Art. 50** - É vedada a realização de despesas sem prévio empenho.
 
-**§ 18** - O empenho não poderá exceder o limite dos créditos concedidos.
+**§ 1º** - O empenho não poderá exceder o limite dos créditos concedidos.
 
-**§ 20** - Em casos especiais, previstos na legislação específica, poderá ser dispensada a emissão da nota de empenho.
+**§ 2º** - Em casos especiais, previstos na legislação específica, poderá ser dispensada a emissão da nota de empenho.
 
-**§ 30** - Será feito por estimativa o empenho da despesa cujo montante se possa determinar.
+**§ 3º** - Será feito por estimativa o empenho da despesa cujo montante se possa determinar.
 
-**§ 49** - É permitido o empenho global de despesas contratuais e outras, sujeitas e parcelamento.
+**§ 4º** - É permitido o empenho global de despesas contratuais e outras, sujeitas e parcelamento.
 
-**§ 52** - Os empenhos relativos a despesas com o fornecimento de bens ou serviços serão precedidos de tomada de preços ou concorrência pública, en ' têrmos do disposto nesta lei.
+**§ 5º** - Os empenhos relativos a despesas com o fornecimento de bens ou serviços serão precedidos de tomada de preços ou concorrência pública, en ' têrmos do disposto nesta lei.
 
 **Art. 51** - Autorizam a anulação do empenho:
 
@@ -817,11 +817,11 @@ I - pelo órgão competente para a liquidação da despesa, a verificação da i
 
 **Art. 50** - É vedada a realização de despesas sem prévio empenho.
 
-**§ 10** - O empenho não poderá exceder o limite dos créditos concedidos.
+**§ 1º** - O empenho não poderá exceder o limite dos créditos concedidos.
 
-**§ 28** - Em casos especiais, previstos na legislação específica, poderá ser dispensada a enissão da nota de empenho.
+**§ 2º** - Em casos especiais, previstos na legislação específica, poderá ser dispensada a enissão da nota de empenho.
 
-**§ 38** - Será feito por estimativa o empenho da despesa cujo montante se possa determinar.
+**§ 3º** - Será feito por estimativa o empenho da despesa cujo montante se possa determinar.
 
 **§ 49** - É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelemento.
 
@@ -841,7 +841,7 @@ II - pela autoridade enitente, quando não tenha sido prestado o servie go ou re
 
 **Art. 52** - A liquidação da despesa empenhada consiste na verificação de sua legitimidade e conformidade con os preceitos reguladores de seu processamento•
 
-**§ 18** - A verificação mencionada neste artigo tem por fim a apurar:
+**§ 1º** - A verificação mencionada neste artigo tem por fim a apurar:
 
 I - a origem e objeto do que se deve pagar;
 
@@ -849,7 +849,7 @@ II - a importância exara a pagar;
 
 III - a quen se deve pagar a importância para extinguir a obrigação.
 
-**§ 22** - \* liquidação da despesa por fornecinentos feitos ou serviços ' prestados tem por base:
+**§ 2º** - \* liquidação da despesa por fornecinentos feitos ou serviços ' prestados tem por base:
 
 I - o contrato, ajuste ou acôrdo respectivo;
 
@@ -859,9 +859,9 @@ III - os comprovantes da entrega do material ou da prestação efetiv. va do ser
 
 **Art. 53** - A autorização do pagamento é o despacho exarado por autorida competente, determinando que e despesa seja paga.
 
-**§ 19** - A autorização de paganento de despesas só pode ser exarada en 1 documentos processados pelos serviços de contabilidade.
+**§ 1º** - A autorização de paganento de despesas só pode ser exarada en 1 documentos processados pelos serviços de contabilidade.
 
-**§ 29** - É lícito aos administradores de dotações orça entárias sustar o pagamento de qualquer despesa, motivadamente, até que seja comprovada sua regularidade.
+**§ 2º** - É lícito aos administradores de dotações orça entárias sustar o pagamento de qualquer despesa, motivadamente, até que seja comprovada sua regularidade.
 
 **Art. 54** - A Contadoria Geral do Estado levará a débito dos responsáveis as despesas cuja realização contraria as exigências legais e regulamentares, devendo o lancamento respectivo indicar expressamente os seus nomes.
 
@@ -929,9 +929,9 @@ VII - com aquisição de animais.
 
 **Art. 60** - O adiantanento só pode atender a pagamento de serviços ou for necimentos realizados a partir da data de seu recebimento.
 
-**§ 10** - As despesas necessárias à aplicação do adiantamento que venham a ser realizadas pelo responsável correrão por conta do quatitativo recebido.
+**§ 1º** - As despesas necessárias à aplicação do adiantamento que venham a ser realizadas pelo responsável correrão por conta do quatitativo recebido.
 
-**§ 20** - Os pagamentos serão feitos por meio de cheques nominais, salvo os que devan ser feitos onde não exista agência bancária ou nos casos de impos sibilidade ou inconveniência manifesta nos têrmos do disposto nesta Seção.
+**§ 2º** - Os pagamentos serão feitos por meio de cheques nominais, salvo os que devan ser feitos onde não exista agência bancária ou nos casos de impos sibilidade ou inconveniência manifesta nos têrmos do disposto nesta Seção.
 
 **Art. 61** - O adiantamento 'o escriturado a débito en conta corrente do ' responsavel.
 
@@ -941,9 +941,9 @@ VII - com aquisição de animais.
 
 **Art. 63** - Consideram-se restos a pagar as despesas empenhadas, mas não pagas até o encerramento do exercício financeiro.
 
-**§ 10** - As despesas relativas a empenhos enitidos à conta de créditos con vigência plurianual que não tenham sido pagas no exercício só sorão computa dos como restos a pagar no último ano da vigência do crédito.
+**§ 1º** - As despesas relativas a empenhos enitidos à conta de créditos con vigência plurianual que não tenham sido pagas no exercício só sorão computa dos como restos a pagar no último ano da vigência do crédito.
 
-**§ 20** - Os restos a pagar poderão ser atendidos à conta de dotação específica consignada no orçamento, discriminada por elenentos obodecida, sem - pre que possível, a orden cronológica.
+**§ 2º** - Os restos a pagar poderão ser atendidos à conta de dotação específica consignada no orçamento, discriminada por elenentos obodecida, sem - pre que possível, a orden cronológica.
 
 § 3ª - A despesa empenhada mas não paga dentro do exercício financeiro será considerada, para efeito escritural, como efetivanente realizada à con ta do crédito respectivo e relacionada como resto a pagar em conta nominati va do credor.
 
@@ -1015,9 +1015,9 @@ IV - o produto de opcrações de créditos autorizados, em forme que, juridicame
 
 **Art. 59** - A lei que autorizar a abertura de crédito adicional classifi cará a despesa por elemento e função.
 
-**§ 19** - A rogra prevista neste ertigo não se aplica às autorizações cons tantes da Lei de Orçamento.
+**§ 1º** - A rogra prevista neste ertigo não se aplica às autorizações cons tantes da Lei de Orçamento.
 
-**§ 29** - Tratando-se de crédito suplementar ou especial, a lei menciona rá a nodalidade de obtenção dos recursos, indicando os clorentos sôbre quais devo incidir a anulação de dotação, quando fôr o caso.
+**§ 2º** - Tratando-se de crédito suplementar ou especial, a lei menciona rá a nodalidade de obtenção dos recursos, indicando os clorentos sôbre quais devo incidir a anulação de dotação, quando fôr o caso.
 
 **Art. 70** - Os créditos extraordinários serão abertos por decreto do che fe do Poder Executivo que delo dará inediato conhecimento ao Poder logisla- tivo.
 
@@ -1027,7 +1027,7 @@ IV - o produto de opcrações de créditos autorizados, em forme que, juridicame
 
 -10- da da exposição justificativa.
 
-**§ 10** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
+**§ 1º** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
 
 I - o superavit financeiro apurado en balanço patrimonial do exer cício anterior;
 
@@ -1037,7 +1037,7 @@ III - os resultados de anulação parcial ou total de dotações orça - mentár
 
 IV - o produto de operações de créditos autorizados, em forma que, juridicanente, possibilite ao Poder Executivo realizá-lo.
 
-**§ 29** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
+**§ 2º** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
 
 § 3ª - Entende-se por excesso de arrecadação, para os fins déste artigo, o saldo positivo das diferenças, acumuladas nês a nês, entre a arrecada ção prevista e a realizada, considerendo-se, ainda, a tendência do exercí - cio•
 
@@ -1055,7 +1055,7 @@ IV - o produto de operações de créditos autorizados, em forma que, juridicane
 
 -10- da da exposição justificativa.
 
-**§ 10** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
+**§ 1º** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
 
 I - o superavit financeiro apurado en balanço patrimonial do exer cício anterior;
 
@@ -1065,7 +1065,7 @@ III - os resultados de anulação parcial ou total de dotações orça - mentár
 
 IV - o produto de operações de créditos autorizados, em forma que, juridicanente, possibilite ao Poder Executivo realizá-lo.
 
-**§ 29** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
+**§ 2º** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
 
 § 3ª - Entende-se por excesso de arrecadação, para os fins déste artigo, o saldo positivo das diferenças, acumuladas nês a nês, entre a arrecada ção prevista e a realizada, considerendo-se, ainda, a tendência do exercí - cio•
 
@@ -1083,7 +1083,7 @@ IV - o produto de operações de créditos autorizados, em forma que, juridicane
 
 -10- da da exposição justificativa.
 
-**§ 10** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
+**§ 1º** - Consideram-se recursos, para o fim déste artigo, desde que não comprometidos:
 
 I - o superavit financeiro apurado en balanço patrimonial do exer cício anterior;
 
@@ -1093,7 +1093,7 @@ III - os resultados de anulação parcial ou total de dotações orça - mentár
 
 IV - o produto de operações de créditos autorizados, em forma que, juridicanente, possibilite ao Poder Executivo realizá-lo.
 
-**§ 29** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
+**§ 2º** - Intende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, d nda, os saldos dos créditos adícionais transferidos e as operações de créditos a êles vinculadas.
 
 § 3ª - Entende-se por excesso de arrecadação, para os fins déste artigo, o saldo positivo das diferenças, acumuladas nês a nês, entre a arrecada ção prevista e a realizada, considerendo-se, ainda, a tendência do exercí - cio•
 
@@ -1115,9 +1115,9 @@ IV - o produto de operações de créditos autorizados, em forma que, juridicane
 
 § 1a - O valor das subvenções, sempre que possível, será calculado com base em unidades de serviços efetivanente prestados ou postos à disposição dos interessados, obedecidos os padrões mínimos de eficiência prèviamente ' determinados.
 
-**§ 28** - O Poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
+**§ 2º** - O Poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
 
-**§ 30** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
+**§ 3º** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
 
 **Art. 73** - O registro será concedido a instituições cujas condições de funcionamento sejam julgadas satisfatórias pelos órgãos oficiais de fiscali
 
@@ -1127,9 +1127,9 @@ IV - o produto de operações de créditos autorizados, em forma que, juridicane
 
 § 1a - O valor das subvenções, sempre que possível, será calculado com base em unidades de serviços efetivanente prestados ou postos à disposição dos interessados, obedecidos os padrões mínimos de eficiência prèviamente ' determinados.
 
-**§ 28** - O Poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
+**§ 2º** - O Poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
 
-**§ 30** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
+**§ 3º** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
 
 **Art. 73** - O registro será concedido a instituições cujas condições de funcionamento sejam julgadas satisfatórias pelos órgãos oficiais de fiscali
 
@@ -1139,9 +1139,9 @@ IV - o produto de operações de créditos autorizados, em forma que, juridicane
 
 § 1a - O valor das subvenções, sempre que possível, será calculado com base em unidades de serviços efetivanente prestados ou postos è disposição dos interessados, obedecidos os padrões mínimos de eficiência préviamente ' determinados.
 
-**§ 20** - o poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
+**§ 2º** - o poder Executivo fixará anualmente, por decreto, o valor das u nidades de serviço mencionados neste artigo.
 
-**§ 32** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
+**§ 3º** - O registro da entidade nos órgãos próprios do Estado será condi ção indispensável para os fins do presente artigo.
 
 **Art. 73** - 0 registro será concedido e instituições cujas condições de funcionamento sejam julgadas satisfatórias polos órgãos oficiais de fiscali
 
@@ -1163,13 +1163,13 @@ V - que tenham tido suas contas desaprovadas;
 
 **Art. 75** - A cobertura dos deficit de manutenção das emprêsas públicas, de natureza autárquica ou não, far-se-á mediante subvenções econômicas, expressamente incluídas nas despesas correntes do orçamento do Estado.
 
-**§ 12** - Consideram-se, igualmente, como subvenções econôuicas:
+**§ 1º** - Consideram-se, igualmente, como subvenções econôuicas:
 
 a) as dotações destinadas a cobrir a diferença entre os preços de mercado e os preços de revenda, pelo Govêrno, de gêneros alimentícios ou ou tros materiais;
 
 b) as dotações destinadas ao pagamento de bonificações a produtores de determinados gêneros ou materiais.
 
-**§ 20** - As subvenções são calculadas em unidades de custo.
+**§ 2º** - As subvenções são calculadas em unidades de custo.
 
 **Art. 76** - O pagamento de subvenções econômicas não se efetivará sem a prestação de contas dos responsáveis quanto a subvenções anteriormente concedidas.
 
@@ -1195,7 +1195,7 @@ III - quanto ao cumprimento da programação do trabalho, aos órgãos setoriais
 
 **Art. 79** - O contrôle a cargo da Assembléia Legislativa, com auxílio do Tribunal de Contas, nos têrmos da Constituição Estadual, for-se-á por auditagem, sem a existência de órgão, delegação, representação ou junta na estrutura dos órgãos fiscalizados.
 
-**§ 19** - A auditoria financeira e orçamentária será exercida sôbre tôdas as contas das unidades administrativas dos tres Poderes do Estado, os quais, para ésse fim, remeterão ao Tribunal de Contas demonstrações contabeis, nos térmos da regulamentação desta lei.
+**§ 1º** - A auditoria financeira e orçamentária será exercida sôbre tôdas as contas das unidades administrativas dos tres Poderes do Estado, os quais, para ésse fim, remeterão ao Tribunal de Contas demonstrações contabeis, nos térmos da regulamentação desta lei.
 
 **§ 2º** - A fiscalização financeira e orçamentária limitar-se-á à regular ridade e legalidade da despesa e receita pública, sendo vedada a apreciação do merito de qualquer.
 
@@ -1223,7 +1223,7 @@ III - quanto ao cumprimento da programação do trabalho, aos órgãos setoriais
 
 **Art. 79** - O contrôle a cargo da Assembléia Legislativa, com auxílio do Tribunal de Contas, nos têrmos da Constituição Estadual, for-se-á por auditagem, sem a existência de órgão, delegação, representação ou junta na estrutura dos órgãos fiscalizados.
 
-**§ 19** - A auditoria financeira e orçamentária será exercida sôbre tôdas as contas das unidades administrativas dos tres Poderes do Estado, os quais, para ésse fim, remeterão ao Tribunal de Contas demonstrações contabeis, nos térmos da regulamentação desta lei.
+**§ 1º** - A auditoria financeira e orçamentária será exercida sôbre tôdas as contas das unidades administrativas dos tres Poderes do Estado, os quais, para ésse fim, remeterão ao Tribunal de Contas demonstrações contabeis, nos térmos da regulamentação desta lei.
 
 **§ 2º** - A fiscalização financeira e orçamentária limitar-se-á à regular ridade e legalidade da despesa e receita pública, sendo vedada a apreciação do merito de qualquer.
 
@@ -1241,9 +1241,9 @@ I - quanto à legalidade dos atos, à Assembléia Legislativa, diretamente e com
 
 III - quanto ao cumprimento da programação do trabalho, aos órgãos setoriais e central de orçamento.
 
-**§ 10** - Incumbe à Contadoria Geral do Estado verificar a exata observan cia dos limites dos créditos e das cotas trimestrais atribuídas a cada unidade orçamentária, dentro do sistema que fôr instituído para êsse fim.
+**§ 1º** - Incumbe à Contadoria Geral do Estado verificar a exata observan cia dos limites dos créditos e das cotas trimestrais atribuídas a cada unidade orçamentária, dentro do sistema que fôr instituído para êsse fim.
 
-**§ 20** - Em cada unidade responsável pela administração de créditos proceder-se-á sempre ao contrôle déstes.
+**§ 2º** - Em cada unidade responsável pela administração de créditos proceder-se-á sempre ao contrôle déstes.
 
 **Art. 79** - O contrôle a cargo da Assembléia Legislativa, com auxílio do Tribunal de Contas, nos têrmos da Constituição Estadual, far-se-á por auditagem, sem a existência de órgão, delegação, representação ou junta na estrutura dos órgãos fiscalizados. - A auditoria financeira e orçamentária será exercida sôbre tôdas
 
@@ -1327,11 +1327,11 @@ III - nos casos de norte ou prisão do responsável, ou quando êle a bandone o 
 
 IV - em outra qualquer circunstância, a juizo das autoridades ' competentes.
 
-**§ 18** - Sao competentes para determinar a tomada de contes o Fribunal d Contas, ou Secretários de Estado e os dirigentes de órgãos diretanente suboy dinados ao Governador.
+**§ 1º** - Sao competentes para determinar a tomada de contes o Fribunal d Contas, ou Secretários de Estado e os dirigentes de órgãos diretanente suboy dinados ao Governador.
 
-**§ 20** - Quando a tonada de contas não seja de iniciativa do fribunal de Contas crigir-se-á a participação de órgão de auditoria.
+**§ 2º** - Quando a tonada de contas não seja de iniciativa do fribunal de Contas crigir-se-á a participação de órgão de auditoria.
 
-**§ 30** - Consideran-se de alcanco:
+**§ 3º** - Consideran-se de alcanco:
 
 I - os saldos em poder dos responsáveis, enceto os que possan ser transferidos;
 
@@ -1357,9 +1357,9 @@ CAPÍTULO TIT Contratos
 
 - 13- ‚IV - em outra qualquer circunstância, a juizo das autoridades competentes.
 
-**§ 10** - Sao competentes para deterninar a tomada de contas o Tribunal d Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subo] dinados ao Governador.
+**§ 1º** - Sao competentes para deterninar a tomada de contas o Tribunal d Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subo] dinados ao Governador.
 
-**§ 20** - Quando a tomada de contas não seja da iniciativa do Tribunal de Contas ezigir-se-á a participação de órgão de auditoria.
+**§ 2º** - Quando a tomada de contas não seja da iniciativa do Tribunal de Contas ezigir-se-á a participação de órgão de auditoria.
 
 **§ 3º** - Consideran-se de alcance:
 
@@ -1387,41 +1387,11 @@ VII - as diferenças a favor da Fazenda Pública nas operações de débito e cr
 
 - 13- ‚IV - em outra qualquer circunstância, a juizo das autoridades competentes.
 
-**§ 10** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
+**§ 1º** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
 
-**§ 20** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
+**§ 2º** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
 
-**§ 30** - Consideram-se de alcance:
-
-I - os saldos em poder dos responséveis, ezceto os que possan ser transferidos;
-
-II - as rendas arrecadadas não escrituradas convenientemente ou não recolhidas regularmente;
-
-III - as despesas glosadas por terem sido impugnadas;
-
-IV - as diferenças verificadas para menos nos docunentos de re - ceita e para mais nos de despesa;
-
-V - os adiantamentos aplicados de modo diverso do fin para que foram requisitados ou que não tenham sido devidanente comprovados;
-
-VI - as faltas verificadas em valores materiais ou de efeitos de qualquer espécie confiados è guarda dos responsáveis;
-
-VII - as diferenças a favor da Fazenda Pública nas operações de débito e crédito dos fundos especiais.
-
-**Art. 88** - Os responsáveis cujas contas tenham sido desaprovadas pelo ' Tribunal de Contas ficen impedidos de continuar no exercício de suas funções entrega de qualquer recurso ao órgão ou entidade: respectiva, dada sob considerar-se em alcance a autoridade que autorizar o pagatento. de
-
-#### CAPÍTULO III Contratos
-
-**Art. 89** - Os contratos celebrados pelo Estado e relativos a fornecinen tos, parcelado ou a têrno, de nateriais de obras públicas, de prestação ou locação de serviços, locação de coisas, os que importem aquisição ou alienação de bens ou por qualquer forma determinarem renda ou consțituiren ônus pa ra os cofres públicos, obedecerão ao disposto no presente capítulo.
-
-**Parágrafo único** - Todos os contratos de que resulten receita ou despesa para o Estado devem ser preceidos de licitação.
-
-- 13- ‚IV - em outra qualquer circunstância, a juizo das autoridades competentes.
-
-**§ 10** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
-
-**§ 20** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
-
-**§ 30** - Consideram-se de alcance:
+**§ 3º** - Consideram-se de alcance:
 
 I - os saldos em poder dos responséveis, ezceto os que possan ser transferidos;
 
@@ -1447,11 +1417,41 @@ VII - as diferenças a favor da Fazenda Pública nas operações de débito e cr
 
 - 13- ‚IV - em outra qualquer circunstância, a juizo das autoridades competentes.
 
-**§ 10** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
+**§ 1º** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
 
-**§ 20** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
+**§ 2º** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
 
-**§ 30** - Consideram-se de alcance:
+**§ 3º** - Consideram-se de alcance:
+
+I - os saldos em poder dos responséveis, ezceto os que possan ser transferidos;
+
+II - as rendas arrecadadas não escrituradas convenientemente ou não recolhidas regularmente;
+
+III - as despesas glosadas por terem sido impugnadas;
+
+IV - as diferenças verificadas para menos nos docunentos de re - ceita e para mais nos de despesa;
+
+V - os adiantamentos aplicados de modo diverso do fin para que foram requisitados ou que não tenham sido devidanente comprovados;
+
+VI - as faltas verificadas em valores materiais ou de efeitos de qualquer espécie confiados è guarda dos responsáveis;
+
+VII - as diferenças a favor da Fazenda Pública nas operações de débito e crédito dos fundos especiais.
+
+**Art. 88** - Os responsáveis cujas contas tenham sido desaprovadas pelo ' Tribunal de Contas ficen impedidos de continuar no exercício de suas funções entrega de qualquer recurso ao órgão ou entidade: respectiva, dada sob considerar-se em alcance a autoridade que autorizar o pagatento. de
+
+#### CAPÍTULO III Contratos
+
+**Art. 89** - Os contratos celebrados pelo Estado e relativos a fornecinen tos, parcelado ou a têrno, de nateriais de obras públicas, de prestação ou locação de serviços, locação de coisas, os que importem aquisição ou alienação de bens ou por qualquer forma determinarem renda ou consțituiren ônus pa ra os cofres públicos, obedecerão ao disposto no presente capítulo.
+
+**Parágrafo único** - Todos os contratos de que resulten receita ou despesa para o Estado devem ser preceidos de licitação.
+
+- 13- ‚IV - em outra qualquer circunstância, a juizo das autoridades competentes.
+
+**§ 1º** - Sao competentes para determinar a tomada de contas o Tribunal de Contas, ou Secretários de Estado e os dirigentes de órgãos diretamente subor dinados ao Governador.
+
+**§ 2º** - Quando a tomada de contas nao seja da iniciativa do Tribunal de Contas exigir-se-a a participação de órgão de auditoria.
+
+**§ 3º** - Consideram-se de alcance:
 
 I - os saldos em poder dos responséveis, ezceto os que possan ser transferidos;
 
@@ -1771,47 +1771,9 @@ V - o Saldo Patrimonial;
 
 VI - as Contas de Compensação.
 
-**§ 19** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
+**§ 1º** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
 
-**§ 28** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
-
-**§ 38** - 0 Passivo Financeiro compreende os compronissos exigíveis cujo pa genento independa de autorização orgamentária. § Le - O Passivo Permanente compreende as dívidas fundadas e outras que dependam de autorizagão legislativa para amortização ou resgate.
-
-**§ 59** - Nas Contas de Compensação são registrados os bens, valores, obrigações e situações não compreendidos nos parágrefos anteriores e que, direta ou indiretamente possas vir a afetar o patrimônio.
-
-**Art. 112** - A avaliogão dos elementos patrimoninis obedece às normas se - guintes:
-
-I - os débitos e créditos ben como os títulos de renda, pelo seu va
-
-Segão II Balanços
-
-**Art. 107** - Os resultados gerais do exercício são demonstrados no Balanço rgamentário, Balanço Financeiro, Balanço Patrinonial, Denonstração das Varia ções Patrimoniais, até o dia 1l de março do exercício seguinte.
-
-**Art. 108** - 0 Balanço Organentário demonstra as receitas e despesas pre - vistas em confronto con as realizadas.
-
-**Art. 109** - O Balnaço Financoiro demonstra a receita e a despesa orgamentária, ben como os recebinentos e os paganentos de natureza extra-orçanentá - ria, conjugados com os saldos em espécie provenientes do exercício anterior,e os que se transferem para o exercício seguinte.
-
-**Parágrafo único** - Os restos a pagar do exercício são computados na recei ta extra-orçamentária para compensar sua inclusão na despesa orgamentária.
-
-**Art. 110** - A Denonstração das Variações Patrimoniais evidencia as altera ções verificadas no patrimônio resultantes ou independentes da exccução orçamentária e indica o resultado patrimonial do exercício.
-
-**Art. 111** - 0 Balanço Patrinonial demonstra:
-
-I - o Ativo Financeiro;
-
-II - o Ativo Permanente;
-
-III - o Passivo Financeiro;
-
-IV - o Passivo Permanente;
-
-V - o Saldo Patrimonial;
-
-VI - as Contas de Compensação.
-
-**§ 19** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
-
-**§ 28** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
+**§ 2º** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
 
 **§ 38** - 0 Passivo Financeiro compreende os compronissos exigíveis cujo pa genento independa de autorização orgamentária. § Le - O Passivo Permanente compreende as dívidas fundadas e outras que dependam de autorizagão legislativa para amortização ou resgate.
 
@@ -1847,9 +1809,47 @@ V - o Saldo Patrimonial;
 
 VI - as Contas de Compensação.
 
-**§ 19** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
+**§ 1º** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
 
-**§ 28** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
+**§ 2º** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
+
+**§ 38** - 0 Passivo Financeiro compreende os compronissos exigíveis cujo pa genento independa de autorização orgamentária. § Le - O Passivo Permanente compreende as dívidas fundadas e outras que dependam de autorizagão legislativa para amortização ou resgate.
+
+**§ 59** - Nas Contas de Compensação são registrados os bens, valores, obrigações e situações não compreendidos nos parágrefos anteriores e que, direta ou indiretamente possas vir a afetar o patrimônio.
+
+**Art. 112** - A avaliogão dos elementos patrimoninis obedece às normas se - guintes:
+
+I - os débitos e créditos ben como os títulos de renda, pelo seu va
+
+Segão II Balanços
+
+**Art. 107** - Os resultados gerais do exercício são demonstrados no Balanço rgamentário, Balanço Financeiro, Balanço Patrinonial, Denonstração das Varia ções Patrimoniais, até o dia 1l de março do exercício seguinte.
+
+**Art. 108** - 0 Balanço Organentário demonstra as receitas e despesas pre - vistas em confronto con as realizadas.
+
+**Art. 109** - O Balnaço Financoiro demonstra a receita e a despesa orgamentária, ben como os recebinentos e os paganentos de natureza extra-orçanentá - ria, conjugados com os saldos em espécie provenientes do exercício anterior,e os que se transferem para o exercício seguinte.
+
+**Parágrafo único** - Os restos a pagar do exercício são computados na recei ta extra-orçamentária para compensar sua inclusão na despesa orgamentária.
+
+**Art. 110** - A Denonstração das Variações Patrimoniais evidencia as altera ções verificadas no patrimônio resultantes ou independentes da exccução orçamentária e indica o resultado patrimonial do exercício.
+
+**Art. 111** - 0 Balanço Patrinonial demonstra:
+
+I - o Ativo Financeiro;
+
+II - o Ativo Permanente;
+
+III - o Passivo Financeiro;
+
+IV - o Passivo Permanente;
+
+V - o Saldo Patrimonial;
+
+VI - as Contas de Compensação.
+
+**§ 1º** - O Ativo Financeiro compreende os créditos e valores realizáveis independentemente de autorização orgimentária e os valores nunerários.
+
+**§ 2º** - O ativo Permenente compreende os bens, créditos e valores cuja no bilização ou alienação dependa de autorização legislativa.
 
 **§ 38** - 0 Passivo Financeiro compreende os compronissos exigíveis cujo pa genento independa de autorização orgamentária. § Le - O Passivo Permanente compreende as dívidas fundadas e outras que dependam de autorizagão legislativa para amortização ou resgate.
 
@@ -1865,23 +1865,9 @@ II - os bens móveis e imóveis, pelo valor da aquisição sou polo cus to de pr
 
 III - os bens de almoxarifado, polo preço módio pondorado das con - pras •
 
-**§ 10** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
+**§ 1º** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
 
-**§ 20** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
-
-**Art. 113** - A Contadoria Geral organiza e publica o balanço consolidado das contas do Estado, suas autarquias e outras entidades mencionadas no arti go 114.
-
-**Parágrafo único** - O balanço consolidado é publicado até o dia 15 de junho de cada exercicio.
-
-- 16- lor nominal, feita a conversão, quando en moeda estrangeira à taxa de chubio vigente na data do balnaço;
-
-II - os bens móveis e imóveis, pelo valor da aquisição sou polo cus to de produção ou de construção;
-
-III - os bens de almoxarifado, polo preço módio pondorado das con - pras •
-
-**§ 10** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
-
-**§ 20** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
+**§ 2º** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
 
 **Art. 113** - A Contadoria Geral organiza e publica o balanço consolidado das contas do Estado, suas autarquias e outras entidades mencionadas no arti go 114.
 
@@ -1893,9 +1879,23 @@ II - os bens móveis e imóveis, pelo valor da aquisição sou polo cus to de pr
 
 III - os bens de almoxarifado, polo preço módio pondorado das con - pras •
 
-**§ 10** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
+**§ 1º** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
 
-**§ 20** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
+**§ 2º** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
+
+**Art. 113** - A Contadoria Geral organiza e publica o balanço consolidado das contas do Estado, suas autarquias e outras entidades mencionadas no arti go 114.
+
+**Parágrafo único** - O balanço consolidado é publicado até o dia 15 de junho de cada exercicio.
+
+- 16- lor nominal, feita a conversão, quando en moeda estrangeira à taxa de chubio vigente na data do balnaço;
+
+II - os bens móveis e imóveis, pelo valor da aquisição sou polo cus to de produção ou de construção;
+
+III - os bens de almoxarifado, polo preço módio pondorado das con - pras •
+
+**§ 1º** - Os valores e espécie, assim como os débitos e créditos, quando! em moeda estrangeira, devon figurar ao lado das correspondentes importâncias em moeda nacional.
+
+**§ 2º** - As variações resultantes da conversão dos débitos, créditos e va lores en espécie são lovadas à conta patrimonial. • § 30 - Podem ser feitas reavaliação dos bens móveis e imóveis segundo os critérios fixados pelo Poder Executivo.
 
 **Art. 113** - A Contadoria Geral organiza e publica o balanço consolidado das contas do Estado, suas autarquias e outras entidades mencionadas no arti go 114.
 
@@ -1913,9 +1913,9 @@ I - como receita, salvo disposição legal em contrário, do saldo pos sitivo pr
 
 II - como subvenção econômica, na receița do orçamento da bendficiá- ria, salvo disposição legal en contrário, do saldo negativo previsto entre os totais das receitas e despesas.
 
-**§ 10** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas e despesa e transferência de capital daquêles.
+**§ 1º** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas e despesa e transferência de capital daquêles.
 
-**§ 20** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
+**§ 2º** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
 
 **Art. 116** - Os orçamentos e balanços das entidades compreendidas neste 1
 
@@ -1949,9 +1949,9 @@ I - como receita, salvo disposição legal em contrário, do saldo pos sitivo pr
 
 II - como subvenção econômica, na receița do orçamento da bendficiá- ria, salvo disposição legal en contrário, do saldo negativo previsto entre os totais das receitas e despesas.
 
-**§ 10** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas e despesa e transferência de capital daquêles.
+**§ 1º** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas e despesa e transferência de capital daquêles.
 
-**§ 20** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
+**§ 2º** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
 
 **Art. 116** - Os orçamentos e balanços das entidades compreendidas neste 1
 
@@ -1985,9 +1985,9 @@ I - como receita, salvo disposição legal em contrário, do saldo pos sitivo pr
 
 II - como subvenção econômica, na receita do organento da bendficia- ria, salvo disposição legal en contrário, do saldo negativo previsto entre os totais das receitas e despesas.
 
-**§ 10** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas o despesa e transferência de capital daquêles.
+**§ 1º** - Os investimentos ou inversões financeiras do Estado realizados pr intermédio das entidades aludidas, serão classificados como receita destas o despesa e transferência de capital daquêles.
 
-**§ 20** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
+**§ 2º** - As previsões para depreciação serão computadas para efeito de apuração do saldo líquido das mencionadas entidades.
 
 **Art. 116** - Os orçamentos e balanços das entidades compreendidas neste 1
 
@@ -2135,11 +2135,11 @@ VI - descrição e justificação do programa de Govérno a ser financiado pelo 
 
 **Art. 126** - Os títulos da dívida pública do Estado, nos limites das res - pectivas emissões, podem ser distribuídos em séries autônomas, com juros variáveis, prefixados de acôrdo com a destinação do empréstimo.
 
-**§ 10** - É vedado a desigualdade de juros dentro da mesma série e destinação.
+**§ 1º** - É vedado a desigualdade de juros dentro da mesma série e destinação.
 
-**§ 20** - Os títulos de uma mesma série podem ter vencimento em prazos vari áveis, de conformidade com os respectivos planos de emissão.
+**§ 2º** - Os títulos de uma mesma série podem ter vencimento em prazos vari áveis, de conformidade com os respectivos planos de emissão.
 
-**§ 30** - É permitida a rotatividade dessas operações, respeitados, obrigat toriamente, o limite máximo da circulação e o prazo de resgate, fixados em lei. •Art. 127 - Os títulos do Estado podem ser nominativos ou ao portador, en dossáveis ou não, alináveis ou inalienáveis.
+**§ 3º** - É permitida a rotatividade dessas operações, respeitados, obrigat toriamente, o limite máximo da circulação e o prazo de resgate, fixados em lei. •Art. 127 - Os títulos do Estado podem ser nominativos ou ao portador, en dossáveis ou não, alináveis ou inalienáveis.
 
 **Parágrafo único** - Para facilitar o resgate, os títulos podem ser emitidos com cupóes de amortização e de juros.
 
@@ -2165,9 +2165,9 @@ VI - descrição e justificação do programa de Govêrno a ser financiado pelo 
 
 **Art. 126** - Os títulos da dívida pública do Estado, nos limites das res - pectivas emissões, poden ser distribuídos en séries autônomas, com juros variáveis, prefixados de acôrdo com a destinação do empréstimo.
 
-**§ 10** - É vedado a desigualdade de juros dentro da mesma série e destina-
+**§ 1º** - É vedado a desigualdade de juros dentro da mesma série e destina-
 
-**§ 20** - Os títulos de uma mesma série podem ter vencimento em prazos vari áveis, de conformidade con os respectivos planos de emissão.
+**§ 2º** - Os títulos de uma mesma série podem ter vencimento em prazos vari áveis, de conformidade con os respectivos planos de emissão.
 
 **§ 3º** - É pernitida a rotatividade dessas operações, respeitados, obrigat tòriamente, o linite máximo da circulação e o prazo de resgate, fixados em lei. ..Art. 127 - Os títulos do Estado podem ser nominativos ou ao portador, en dossáveis ou não, al ináveis ou inalienáveis.
 
@@ -2207,9 +2207,9 @@ I - por consolidação, quando passar a dívida flutuante à dívida fun dada;
 
 II - por conversão, com a transformação de um crédito en outro, en vittude de lei ou convenção;
 
-**§ 10** - A Conversão verifica-se por troca, guardados nos novos títulos, no mínino, os mesmos valôres e condições.
+**§ 1º** - A Conversão verifica-se por troca, guardados nos novos títulos, no mínino, os mesmos valôres e condições.
 
-**§ 20** - Os títulos convertidos reputam-se resgatados e serão incinera - dos •
+**§ 2º** - Os títulos convertidos reputam-se resgatados e serão incinera - dos •
 
 **Art. 133** - Os empréstimos públicos extinguem-se:
 
@@ -2247,9 +2247,9 @@ I - por consolidação, quando passar a dívida flutuante à dívida fun dada;
 
 II - por conversão, com a transformação de um crédito en outro, en vittude de lei ou convenção;
 
-**§ 10** - A Conversão verifica-se por troca, guardados nos novos títulos, no mínino, os mesmos valôres e condições.
+**§ 1º** - A Conversão verifica-se por troca, guardados nos novos títulos, no mínino, os mesmos valôres e condições.
 
-**§ 20** - Os títulos convertidos reputam-se resgatados e serão incinera - dos •
+**§ 2º** - Os títulos convertidos reputam-se resgatados e serão incinera - dos •
 
 **Art. 133** - Os empréstimos públicos extinguem-se:
 
@@ -2703,11 +2703,11 @@ II - realizar perícias em indiciados com suspeita de desordens ou anomalias men
 
 III - realizar outras competências atribuídas em lei específica.
 
-**§ 10** - Executat-se-ão nas dependências da Penitenciária de Teresina em seções especiais, as penas dos condenados é prisão simples devendo ser adotadas medidas que evitem contatos dêstes entre sí e dos mesnos com os reclu SOS •
+**§ 1º** - Executat-se-ão nas dependências da Penitenciária de Teresina em seções especiais, as penas dos condenados é prisão simples devendo ser adotadas medidas que evitem contatos dêstes entre sí e dos mesnos com os reclu SOS •
 
-**§ 20** - Os indivíduos sujeitos a prisão especial inferida no artigo 295 e seus incisos, do Código Penal Brasileiro, quando não recolhidos a quartéis, serão custodiados em seção especial, a éste fim destinado, da Penitenciária.
+**§ 2º** - Os indivíduos sujeitos a prisão especial inferida no artigo 295 e seus incisos, do Código Penal Brasileiro, quando não recolhidos a quartéis, serão custodiados em seção especial, a éste fim destinado, da Penitenciária.
 
-**§ 30** - Os indivíduos sujeitos a custódia prévia ou definitiva e que ne cessitem de internamento hospitalar, sê-los-ão em hospital do Estado obede- decidas as cautelas legais.
+**§ 3º** - Os indivíduos sujeitos a custódia prévia ou definitiva e que ne cessitem de internamento hospitalar, sê-los-ão em hospital do Estado obede- decidas as cautelas legais.
 
 **§ 4º** - Os condenados às penas de detenção e prisão simples submeter-se ão a programas de recuperação elaborados pela diretoria do estabelecinento' penal, atendidas as disposições legais, até que sejam criados estabelecinen tos apropriados.
 

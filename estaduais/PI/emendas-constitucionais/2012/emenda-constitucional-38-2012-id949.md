@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 38, de 13 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Diário Oficial 6 Teresina(PI) - Quinta-feira, 10 de janeiro de 2013 • N o 7
 
 ATOS DO PODER EXECUTIVO SECRETARIADE EDUCAÇÃO E CULTURA
@@ -39,9 +41,9 @@ seguintes dispositivos:
 
 **Art. 90** .
 
-**§ 10** Os titulares dos orgaos de controle interno dos Poderes do Estado e municipios serao nomeados dentre os integrantes do quadro efctivo de cada Poder e instiruicao, nos funbitos estadual e municipal, com mandato de tres anos.
+**§ 1º** Os titulares dos orgaos de controle interno dos Poderes do Estado e municipios serao nomeados dentre os integrantes do quadro efctivo de cada Poder e instiruicao, nos funbitos estadual e municipal, com mandato de tres anos.
 
-**§ 20** A de tituicao do cargo de Controlador antes do termino do mandato prcvisto no §10 somente se dara atraves de processo administrative em que se apure [alta grave aos deveres constirucionais e dcsrespeito a Lei Organica do istema de Controle Interno a ser regulamentado.
+**§ 2º** A de tituicao do cargo de Controlador antes do termino do mandato prcvisto no §10 somente se dara atraves de processo administrative em que se apure [alta grave aos deveres constirucionais e dcsrespeito a Lei Organica do istema de Controle Interno a ser regulamentado.
 
 **Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicacao.
 

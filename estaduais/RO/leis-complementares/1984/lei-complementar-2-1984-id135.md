@@ -89,19 +89,19 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA fls.4 Os Funcionários Públicos Civ
 
 **Art. 5º** A primeira investidura em cargo do Quadro Permanente do Serviço Público Civil do Poder Executivo far-se-á sempre na referência inicial das classes iniciais das res pectivas categorias funcionais.
 
-**Art. 69** A jornada de trabalho dos servido res do Estado será de 40 (quarenta) horas semanais de trabalho.
+**Art. 6º** A jornada de trabalho dos servido res do Estado será de 40 (quarenta) horas semanais de trabalho.
 
 **Parágrafo único.** As exceções à regra pre vistas no "caput" deste artigo, serão disciplinadas através dos atos do Poder Executivo que regulamentarão os diversos Grupos Ocupacio nais.
 
 #### CAPÍTULO II Dos Grupos Ocupacionais
 
-**Art. 70** A estrutura base dos Grupos Ocupa cionais que compõem o Quadro Permanente e a Tabela de Empregos do Serviço Público Civil do Estado são as constantes dos Anexos I e II, desta Lei Complementar.
+**Art. 7º** A estrutura base dos Grupos Ocupa cionais que compõem o Quadro Permanente e a Tabela de Empregos do Serviço Público Civil do Estado são as constantes dos Anexos I e II, desta Lei Complementar.
 
 **Parágrafo único.** A estrutura base dos Gru pos Ocupacionais é composta de categorias funcionais e plano de carreira para cargos e empregos.
 
-**Art. 80** As categorias funcionais são desdo bradas em classes, e estas em cargos ou empregos.
+**Art. 8º** As categorias funcionais são desdo bradas em classes, e estas em cargos ou empregos.
 
-**Art. 90** As correlações entre as categorias funcionais criadas ou transformadas por esta Lei Complementar, com as criadas pelo Decreto-lei n° 23, de 25 de agosto de 1982, são as constantes do Anexo III.
+**Art. 9º** As correlações entre as categorias funcionais criadas ou transformadas por esta Lei Complementar, com as criadas pelo Decreto-lei n° 23, de 25 de agosto de 1982, são as constantes do Anexo III.
 
 **Art. 10** Cada Grupo Ocupacional, abrangen do várias atividades ou funções, segundo a correlação e afinidade, a natureza dos trabalhos ou nível de conhecimentos aplicados, com preendera:
 
@@ -137,9 +137,9 @@ XIII - Técnico-Científico Especializado: empre gos a nível de assessoramento 
 
 **Art. 11** Os decretos que disciplinarem Grupos Ocupacionais terão sob a forma de Anexos as especificações das categorias funcionais que os compõem.
 
-**§ 10** Entende-se por especificações de ca tegorias funcionais, para os efeitos desta Lei Complementar, a dife renciação de cada uma relativamente às atribuições, responsabilida des e dificuldades do trabalho, bem como às qualificações exigíveis para o provimento dos cargos/empregos que as integram.
+**§ 1º** Entende-se por especificações de ca tegorias funcionais, para os efeitos desta Lei Complementar, a dife renciação de cada uma relativamente às atribuições, responsabilida des e dificuldades do trabalho, bem como às qualificações exigíveis para o provimento dos cargos/empregos que as integram.
 
-**§ 20** As especificações das categorias fun cionais contêm a denominação do grupo e da categoria funcional, có digo, classes, descrição analítica das atribuições, forma de provi mento, e qualificações essenciais para o recrutamento e outras ca racterísticas especiais.
+**§ 2º** As especificações das categorias fun cionais contêm a denominação do grupo e da categoria funcional, có digo, classes, descrição analítica das atribuições, forma de provi mento, e qualificações essenciais para o recrutamento e outras ca racterísticas especiais.
 
 #### CAPÍTULO III Dos Níveis de Vencimentos e Salários
 
@@ -325,13 +325,13 @@ II - Categorias funcionais com 4 (quatro) classes, o enquadramento dar-se-á da 
 
 **Art. 46** Os atuais Professores de Ensino de 10 e 2º Graus, que não possuem a escolaridade exigida para in gresso nas classes de A a D, ficarão em Quadro Suplementar, em ex tinção.
 
-**§ 19** Caberá ao Poder Executivo, através da Secretaria de Estado da Educação, dentro de cinco anos, promover a habilitação a nível de segundo grau, aos Professores de 19 e 29 Graus do Quadro Suplementar.
+**§ 1º** Caberá ao Poder Executivo, através da Secretaria de Estado da Educação, dentro de cinco anos, promover a habilitação a nível de segundo grau, aos Professores de 19 e 29 Graus do Quadro Suplementar.
 
 **§ 2º** Será de responsabilidade exclusiva dos servidores do Quadro Suplementar, habilitarem-se a nível de 3º
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA Fls. 15 Grau. Os servidores, do Quadro Suplementar,
 
-**§ 30** a medida que adquiram a escolaridade exigida, passarão a ocupar as classes correspondentes no Grupo Magistério, através de acesso, res peitado o limite de vagas.
+**§ 3º** a medida que adquiram a escolaridade exigida, passarão a ocupar as classes correspondentes no Grupo Magistério, através de acesso, res peitado o limite de vagas.
 
 **Art. 47** A inclusão dos atuais empregos na sistematica do Plano de Classificação de Cargos e Empregos far-se-á por Grupo Ocupacional, através de ato de competência do Chefe do Po der Executivo.
 

@@ -109,13 +109,13 @@ Pessoa Idosa'· CEDDPI tem um suplente,
 
 Direitos da Pessoa Idosa· CEOOP1, será de dois (2) anos, permitida recondução por igual período.
 
-**§ 60** O Presidente e o Vice-Presidente do Conselho Estadual de Defesa dos Direitos da Pessoa Idosa - CEOOPI serão eleitos pelos membros nomeados e serão empossados na primeira reunião do Colegiado.
+**§ 6º** O Presidente e o Vice-Presidente do Conselho Estadual de Defesa dos Direitos da Pessoa Idosa - CEOOPI serão eleitos pelos membros nomeados e serão empossados na primeira reunião do Colegiado.
 
 **§ 7** O Secretário Executivo do Conselho Estadual de Defesa dos
 
 Direitos da Pessoa Idosa - CEDOPI será de livre designação do seu Presidente.
 
-**§ 82** O Secretário Executivo do CEDOPI fará jus, em retribuiçào aos serviços prestados, a uma emuneração mensal equivalente ao menor salário pago ao servidor do quadro efetivo do Governo do Estado.
+**§ 8º** O Secretário Executivo do CEDOPI fará jus, em retribuiçào aos serviços prestados, a uma emuneração mensal equivalente ao menor salário pago ao servidor do quadro efetivo do Governo do Estado.
 
 **§ 9** 0 Perderá o mandato, vedada a recondução para o mesmo período o membro do Conselho Estadual da Defesa dos Direitos da Pessoa Idosa que, no exercício da titularidade, faltar a (3) três reuniões consecutivas ou (6) seis alterna'das, salvo 58 apresentar justificativa na reunião subsequente, e aprovada pela plenário do Conselho.
 

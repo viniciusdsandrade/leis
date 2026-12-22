@@ -29,21 +29,21 @@ Art. 3e - O Govêrno do Estado providenciará os meios ne cessários a que o edu
 
 **Art. 4º** - Ficam criados vinte (20) cargos de Catedrático, Padrão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, e correspondentes às diversas cadeiras, devendo tais- nomeações serem feitas à medida que as mesmas funcionem.
 
-**§ 19** - Para o ato da nomeação, serão exigidos dos candidatos os requesitos da Lei orgânica do Ensino Secundário e legisla ção complementar.
+**§ 1º** - Para o ato da nomeação, serão exigidos dos candidatos os requesitos da Lei orgânica do Ensino Secundário e legisla ção complementar.
 
-**§ 28** - O Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoantes faz e m os estabelecimentos estaduais de ensino secundário.
+**§ 2º** - O Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoantes faz e m os estabelecimentos estaduais de ensino secundário.
 
 PUBLICADO NO DO. in f71 2
 
 - 2 -
 
-**§ 32** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores... (VETADO).
+**§ 3º** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores... (VETADO).
 
 **Art. 5º** - O corpo administrativo compor-ge-á de um Diretor, cargo em comissão, Padrão "T", de um Secretário, Padrão "P" e de um Bibliotecário Arquivista, Padrão "M", cargos 1sola - dos de provimento efetivo.
 
 **§ 1º** - As nomeações em caráter interino dependerão das condições específicas dos candidatos.
 
-**§ 28** - Demais funcionários imprescindíveis, serão apro veitados dos Quadros do Funcionalismo Público Estadual.
+**§ 2º** - Demais funcionários imprescindíveis, serão apro veitados dos Quadros do Funcionalismo Público Estadual.
 
 **Art. 6º** - O Ginásio Estadual de Souza, será inteiramen te gratuito, não sendo permitida a cobrança de taxas.
 

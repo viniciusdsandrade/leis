@@ -153,7 +153,7 @@ o) 139 salário, com base na re muneração integral;
 
 V - a acompanhar o cônjuge, se policial-militar, quando transferido, designado para curso, ou serviço de interesse policial-militar.
 
-**§ 19** -
+**§ 1º** -
 
 I - O Oficial que contar mais de trinta anos de serviço, se do sexo masculino, e vinte e cinco anos, se do sexo feminino, quando transferido para a inativida de, terá seus proventos calculados sobre o soldo corresponden te ao posto imediato, se na Polícia Militar existir posto supe rior ao seu, mesmo que de outro Quadro. Se ocupante do último posto da hierarquia da Polícia Militar o Oficial terá seus pro ventos calculados tomando-se por base o soldo do seu próprio posto, acrescido do percentual fixado em legislação peculiar.
 
@@ -161,7 +161,7 @@ II - Os Subtenentes, quando transfe ridos para a inatividade, terão os provento
 
 III - As demais Praças que contem mais de trinta ane~s de serviço, se do sexo masculino, ou vinte e cinco anos de servVço, se do sexo feminino, ao serem transfe ridas dará a inatividade, terão os proventos calculados sobre o soldo correspondente à graduação imediatamente superior.
 
-**§ 29** -
+**§ 2º** -
 
 V - mãe, viúva desde que não rece ba remuneração e viva sob o mesmo teto;
 
@@ -193,11 +193,11 @@ GOVERNO DO ESTADO DE RONDÔNIA 08.
 
 denizaçoes incorporáveis.
 
-**§ 19** - o policial-militar fará jus,ainda a outros direitos pecuniários, em casos especiais.
+**§ 1º** - o policial-militar fará jus,ainda a outros direitos pecuniários, em casos especiais.
 
-**§ 29** - Quando ocorrer convocação da Poli. cia Militar pelo Governo Federal para assegurar â Corporação o nível necessário de adestramento e disciplina, a remuneração dos policiais-militares em princípio, continuará a cargo do Es\_ tado de Rondônia.
+**§ 2º** - Quando ocorrer convocação da Poli. cia Militar pelo Governo Federal para assegurar â Corporação o nível necessário de adestramento e disciplina, a remuneração dos policiais-militares em princípio, continuará a cargo do Es\_ tado de Rondônia.
 
-**§39** - V E T A D O .
+**§3º** - V E T A D O .
 
 V Art. 58 - Os proventos da inatividade se rão corrigidos sempre que ocorrerem modificações nos vencimen tos dos policiais-militares em serviço ativo.
 

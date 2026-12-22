@@ -55,7 +55,7 @@ r \ o . 1 \*7 \ ,r- VI\* í JKfl Mt h -?y í <^J> <c & - . \* \* 7 fp^
 
 XII - Combatente, para soldado PM.
 
-**§ 19** - Quando a inatividade for decor rente de incapacidade definitiva prevista nos incisos I, II, III e IV do artigo 99 do Decreto-Lei n9 09-A, de 09 de março de 1982, o policial-militar fará jus à remuneração integral do grau hierár quico imediato ao que possui na ativa, respeitado o disposto no
+**§ 1º** - Quando a inatividade for decor rente de incapacidade definitiva prevista nos incisos I, II, III e IV do artigo 99 do Decreto-Lei n9 09-A, de 09 de março de 1982, o policial-militar fará jus à remuneração integral do grau hierár quico imediato ao que possui na ativa, respeitado o disposto no
 
 **§ 29** do artigo 101 do aludido diploma legal,
 

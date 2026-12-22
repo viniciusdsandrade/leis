@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3302/1997 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29319"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%208141.pdf"
 sha256_fonte: "a5bff5a3b9c2c0ab9dc95e679660a2267458491dc3d192172717757231f4c5c6"
-sha256_texto: "677d05a1a25933d52b3f84a0ccd680f95ef1910fede0a00a467dab9cd1573c68"
+sha256_texto: "c9b5291ff159a0905d1bd7aaab7d1d79cd3c57a5854301499ce7b19c0a7c3a90"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribu
 
 **Art. 2º.** Os estabelecimentos referidos no artigo anterior ficam sujeitos ao registro obrigatório junto ao Poder Executivo do Município de Porto Alegre.
 
-**§ 19.** A concessão do registro aos estabelecimentos de acordo com o art. 1º desta Lei fica condicionada à aprovação prévia das respectivas instalações técnicas, sanitárias e de construção.
+**§ 1º.** A concessão do registro aos estabelecimentos de acordo com o art. 1º desta Lei fica condicionada à aprovação prévia das respectivas instalações técnicas, sanitárias e de construção.
 
 **§ 2º.** As normas para concessão do registro serão estabelecidas pelo Po der Executivo do Município de Porto Alegre, através da Secretaria Municipal de Esportes, Recreação e Lazer (SME) e pelo Conselho Municipal de Desporto.
 
@@ -44,7 +44,7 @@ PLL AV. LOUREIRO DA SILVA, 255 - FONE 228-6055 RIO GRANDE DO SUL - 02 -
 
 **Art. 4º.** Todo estabelecimento definido no art. 1º desta Lei contara, obrigatoriamente, com um profissional graduado ou bacharel em Educação Física, que será o Coordenador Técnico responsável pelo registro, funcionamento e pela orientação e supervisão dos demais profissionais que ali atuarem.
 
-**§ 19.** A vinculação do Coordenador Técnico e dos demais profissionais atuantes nos estabelecimentos será regida pela CLT (Consolidação das Leis do Trabalho).
+**§ 1º.** A vinculação do Coordenador Técnico e dos demais profissionais atuantes nos estabelecimentos será regida pela CLT (Consolidação das Leis do Trabalho).
 
 **§ 2º.** É permitida a contratação de acadêmicos de Educação Física, devidamente matriculados em Faculdade de Educação Física, reconhecida pelo órgão responsável do Ministério da Educação, em regime de estágio e atendendo à legislação vigente.
 

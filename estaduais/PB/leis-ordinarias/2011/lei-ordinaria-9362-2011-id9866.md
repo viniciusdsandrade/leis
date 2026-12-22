@@ -35,9 +35,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. 2" O não cumprimento desta Lei por parte dos bancos e instituições financeiras congêneres acarretará em multa diária no importe de R$ 1.000,00 (um mil reais) a ser creditado na conta do Fundo Estadual de Defesa dos Direitos do Consumidor (FEDDC).
 
-**§ 10** O Procon Estadual, responsável pelo cumprimento desta Lei, lavrará auto de infração impondo o pagamento da multa diária que trata o caput deste artigo.
+**§ 1º** O Procon Estadual, responsável pelo cumprimento desta Lei, lavrará auto de infração impondo o pagamento da multa diária que trata o caput deste artigo.
 
-**§ 20** Transcorridos 30 (trinta) dias após o lavramento do primeiro auto de infração, deverá o Procon Estadual retornar ás instalações do banco ou instituição, financeira e promover o fechamento temporário do mesmo, caso não haja sido cumprido o que d'ina o Art.
+**§ 2º** Transcorridos 30 (trinta) dias após o lavramento do primeiro auto de infração, deverá o Procon Estadual retornar ás instalações do banco ou instituição, financeira e promover o fechamento temporário do mesmo, caso não haja sido cumprido o que d'ina o Art.
 
 10 desta Lei, sem prejuízo à continuidade da multa diária imposta no caput deste artigo.
 

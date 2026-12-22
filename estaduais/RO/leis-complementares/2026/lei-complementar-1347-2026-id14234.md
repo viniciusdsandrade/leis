@@ -103,9 +103,9 @@ A amiga do rondoniense
 
 **Art. 12.** Os empreendimentos, pessoas físicas ou jurídicas, que adquiriram imóveis, direitos possessórios, arrendaram áreas, celebraram contratos de parceria rural ou, nos últimos 30 (trinta) anos, adquiriram produção rural oriunda da ocupação e exploração de atividades consolidadas, amparadas em documentação oficial expedida por órgãos ou entidades da administração pública, terão assegurada a presunção de boa-fé objetiva, cabendo a apuração individualizada de eventual responsabilidade, vedada a responsabilização automática.
 
-**§ 12** Considerando a legitimidade das atividades desenvolvidas na região e o respaldo documental oficial que garantiu a circulação de produtos e o desenvolvimento econômico e social, ficam nulos de pleno direito todas as multas, autos de infração e penalidades administrativas aplicadas em razão de eventual alteração ou degradação ambiental da área, não podendo produzir efeitos jurídicos ou financeiros.
+**§ 1º** Considerando a legitimidade das atividades desenvolvidas na região e o respaldo documental oficial que garantiu a circulação de produtos e o desenvolvimento econômico e social, ficam nulos de pleno direito todas as multas, autos de infração e penalidades administrativas aplicadas em razão de eventual alteração ou degradação ambiental da área, não podendo produzir efeitos jurídicos ou financeiros.
 
-**§ 22** Perdem objeto todas as ações civis públicas ou quaisquer outras medidas judiciais ou administrativas que busquem a responsabilização dos empreendimentos e das pessoas físicas adquirentes de produção rural, dos ocupantes consolidados, do estado de Rondônia e de seus agentes públicos, resguardando-se a segurança jurídica e afastando-se qualquer sanção decorrente da exploração da área, realizada sob anuência estatal.
+**§ 2º** Perdem objeto todas as ações civis públicas ou quaisquer outras medidas judiciais ou administrativas que busquem a responsabilização dos empreendimentos e das pessoas físicas adquirentes de produção rural, dos ocupantes consolidados, do estado de Rondônia e de seus agentes públicos, resguardando-se a segurança jurídica e afastando-se qualquer sanção decorrente da exploração da área, realizada sob anuência estatal.
 
 **Art. 13.** Os ocupantes consolidados passam a usufruir dos direitos previstos nesta Lei Complementar a partir do recebimento da autorização de uso diferenciado temporária.
 
@@ -113,11 +113,11 @@ PALÁCIO MARC5CHAL R0NOON ,• . ,
 
 Ã •Irt.7.3 tC,
 
-**§ 12** O desatendimento ao termo de compromisso, bem como aos demais requisitos desta Lei Complementar, ensejará a perda imediata dos benefícios nela previstos.
+**§ 1º** O desatendimento ao termo de compromisso, bem como aos demais requisitos desta Lei Complementar, ensejará a perda imediata dos benefícios nela previstos.
 
-**§ 22** Os produtos oriundos da ESEC — UMIRIZAL poderão ser adquiridos por empresas, para fins de comercialização CU produção, desde que o produtor comprove estar inscrito no PERAD-ESEC UMIRIZAL.
+**§ 2º** Os produtos oriundos da ESEC — UMIRIZAL poderão ser adquiridos por empresas, para fins de comercialização CU produção, desde que o produtor comprove estar inscrito no PERAD-ESEC UMIRIZAL.
 
-**§ 32** Na eventualidade de perda da autorização específica de uso diferenciado temporário, o Estado deverá publicar, em diário, a perda da referida autorização.
+**§ 3º** Na eventualidade de perda da autorização específica de uso diferenciado temporário, o Estado deverá publicar, em diário, a perda da referida autorização.
 
 **Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

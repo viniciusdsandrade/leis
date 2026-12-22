@@ -89,7 +89,7 @@ LEI N° 5.556, DE 13 DE JUNHO DE 2023. Parte Vetada pelo Governador do Estado e 
 
 **Art. 6º** Em caso de descumprimento desta Lei, o infrator estará sujeito à multa no valor equivalente de 200 (duzentas) Unidades Padrão Fiscal de Rondônia - UPF/RO a 2.000 (duas mil) Unidades Padrão Fiscal de Rondônia - UPF/RO, bem como, a impossibilidade de realizar eventos públicos que dependam de autorização ou de nada a opor de poder público estadual, e de seus órgãos, pelo prazo de 5 (cinco) anos.
 
-**§ 19** A mesma penalidade se aplica caso receba verba pública para determinado evento, e posteriormente, quando de sua realização, venha a promover a sexualização de crianças e
+**§ 1º** A mesma penalidade se aplica caso receba verba pública para determinado evento, e posteriormente, quando de sua realização, venha a promover a sexualização de crianças e
 
 **§ 2°** Para se estabelecer o valor da multa a ser aplicada, será considerado: - a magnitude do evento; "¡ o seu impacto na sociedade ESA DO RONDONIENSE HA
 

@@ -81,7 +81,7 @@ III - Fundação Publica - entidade, criaaa em decorrência de lei específica, 
 
 V - Entidades Paraestatais, sao pessoas jurídicas de direito privado, cuja criação é autorizada por Lei, com patrimônio público ou misto, para realização de atividades, obras ou serviços, de interesse coletivo, sob normas e controle do Estado.
 
-**§ 30** - As entidades componentes da Administração Pública Indireta vinculam-se à Secretaria, em cuja área de competência estiver enquadrada a sua PrinclPaV ^™\*' \* sem prejuízo da respectiva autonomia, de forma a possibííitar a supervisão eavaliação do seu comportamento legal e desempenho econômico-financeiro, em cotejo com os objetivos do Estado.
+**§ 3º** - As entidades componentes da Administração Pública Indireta vinculam-se à Secretaria, em cuja área de competência estiver enquadrada a sua PrinclPaV ^™\*' \* sem prejuízo da respectiva autonomia, de forma a possibííitar a supervisão eavaliação do seu comportamento legal e desempenho econômico-financeiro, em cotejo com os objetivos do Estado.
 
 **Art. 70** - Aos órgãos e entidades que compõem a Adminsitraçã Pública Estadual, no cumprimento dos ^eres, obrigações, direitos e poderes, que lhes sa° ^plicito ou explicitamente deferidos pela legislação e, com intuito de viabilizar a produção de bens e serviços indlsPensa^s a8 necessidades da população, incumbe o exercício das seguintes funções:
 

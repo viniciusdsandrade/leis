@@ -51,7 +51,7 @@ II - Após 8 (oito) horas contínuas de condução diurna;
 
 III - Após 4 (quatro) horas contínuas de condução noturna, compreendida entre 19h e 5h.
 
-**§ 12** O revezamento poderá ser realizado por outro condutor habilitado ou mediante parada para descanso mínimo de 2 (duas) horas.
+**§ 1º** O revezamento poderá ser realizado por outro condutor habilitado ou mediante parada para descanso mínimo de 2 (duas) horas.
 
 **§ 2°** A jornada de trabalho dos motoristas deve observar, ainda, as normas relativas à segurança e medicina do trabalho, especialmente quanto à necessidade de repouso e alimentação.
 

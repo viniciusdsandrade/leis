@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta 
 
 **§ 1º** - 0 reajustanento de preços somente se aplica às nedições de obras e serviços executados a partir de 1° de junho de 1974.
 
-**§ 28** - Os indices de reajustamento não poderão exceder os fixados pela Fundação Getúlio Vargas e publicados pela revista 'Conjuntura Econômica".
+**§ 2º** - Os indices de reajustamento não poderão exceder os fixados pela Fundação Getúlio Vargas e publicados pela revista 'Conjuntura Econômica".
 
 **§ 3º** - En cada medição de obras ou serviços executados será feito o cálculo do reajustamento, cujo valor ficará retido pelo órgão contratante, até a conclusão das obras.
 
-**§ 49** - A retenção de que trata o parágrafo anterior poderá ser substituída pela caução ca letras do Tesouro la-
+**§ 4º** - A retenção de que trata o parágrafo anterior poderá ser substituída pela caução ca letras do Tesouro la-
 
 - 2 - cional, de igual valor.
 

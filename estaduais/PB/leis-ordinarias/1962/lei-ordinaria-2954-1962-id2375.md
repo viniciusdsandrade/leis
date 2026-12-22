@@ -113,9 +113,9 @@ g) o Diretor Geral do DER.
 
 **§ 3º** - O Diretor Geral do DER é membro nato do Con selho Rodoviário.
 
-**§ 40** - Os demais membros serão nomeados pelo Gover nador do Estado, para um mandato de três (3) anos, mediante indi cação dos órgãos e entidades representados.
+**§ 4º** - Os demais membros serão nomeados pelo Gover nador do Estado, para um mandato de três (3) anos, mediante indi cação dos órgãos e entidades representados.
 
-**§ 58** - O Governador do Estado ao nomear os membros do Conselho Rodoviário designará, também, os respectivos suplentes •
+**§ 5º** - O Governador do Estado ao nomear os membros do Conselho Rodoviário designará, também, os respectivos suplentes •
 
 **Art. 7º** - Ao Conselho Rodoviário compete:
 
@@ -149,7 +149,7 @@ n) os recursos interpostos pelos concorrentes quanto no julgamento de suas propo
 
 o) a contratação de serviços nos casos especiais pre vistos nas normas para Adjudicação de Serviços.
 
-**§ 18** - Os pareceres, as propostas ou recomendaç o e s do Conselho Rodoviário sôbre as matérias especificadas no ítem I serão encaminhados ao Governador do Estado, por intermédio do Se cretário da Viação e Obras Públtoss.
+**§ 1º** - Os pareceres, as propostas ou recomendaç o e s do Conselho Rodoviário sôbre as matérias especificadas no ítem I serão encaminhados ao Governador do Estado, por intermédio do Se cretário da Viação e Obras Públtoss.
 
 **§ 2º** - As deliberações do Conselho Rodoviário sôbre quaisquer dos assuntos especificados no ítem II serão obrigatória
 
@@ -165,7 +165,7 @@ o) a contratação de serviços nos casos especiais pre vistos nas normas para A
 
 **§ 1º** - No caso de impedimento ou falta do Pre sidente, o Conselho Rodoviário reunir-se-á, extraordinàriamen te, por convocação do Diretor Geral do DER.
 
-**§ 22** - Nas ausências do Presidente, as reuniões do Conselho serão presididas por um dos membros presentes, eleito pelos adis. CAPITULO IV Do Conselho de Administração
+**§ 2º** - Nas ausências do Presidente, as reuniões do Conselho serão presididas por um dos membros presentes, eleito pelos adis. CAPITULO IV Do Conselho de Administração
 
 - 7 -
 
@@ -213,13 +213,13 @@ b) um representante da Contadoria Geral do Estado;
 
 c) um representante da Secção de Tomada de Contas da Secretaria das Finanças.
 
-**§ 12** - O representante da Secretaria da Viação e Obras Públicas deverá ser portador de título universitário e não pertencer aos Quadros do DER.
+**§ 1º** - O representante da Secretaria da Viação e Obras Públicas deverá ser portador de título universitário e não pertencer aos Quadros do DER.
 
 **§ 2º** - O representante da Contadoria Geral do Es tado deverá ser Contador ou Bacharel em Ciências Contábeis.
 
-**§ 38** - O representante da Secção de Tomada de Con tas, da Secretaria das Finanças, deverá, de preferência, ser Bacharel em Ciências Jurídicas e Sociais.
+**§ 3º** - O representante da Secção de Tomada de Con tas, da Secretaria das Finanças, deverá, de preferência, ser Bacharel em Ciências Jurídicas e Sociais.
 
-**§ 42** - Os membros da Comissao de Contrôle de Contas serão designados pelos titulares das Secretarias de Estado re presentadas.
+**§ 4º** - Os membros da Comissao de Contrôle de Contas serão designados pelos titulares das Secretarias de Estado re presentadas.
 
 **Art. 15** - A Comissão de Contrôle compete:
 

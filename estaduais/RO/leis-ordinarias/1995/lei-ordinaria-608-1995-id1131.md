@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - Fica o Poder Executivo, auto rizado a abrir crédito adicional especial no valor de R$ 520.000,00 (quinhentos e vinte mil reais), destinado a custear, no presente exercício, as necessidades orçamentárias que advi rem da execução da presente Lei.
 
-**§ 10** - Para sua execução, fica criado o P/A denominado "Pagamento do Parcelamento do FGTS - Poder Exe cutivo", inserindo ao mesmo, o Elemento de Despesa 3190.13.00- Obrigações Patronais, ao qual deverá ser consignado o valor aci ma .
+**§ 1º** - Para sua execução, fica criado o P/A denominado "Pagamento do Parcelamento do FGTS - Poder Exe cutivo", inserindo ao mesmo, o Elemento de Despesa 3190.13.00- Obrigações Patronais, ao qual deverá ser consignado o valor aci ma .
 
 #3280 do dia 071 06195 Oficiat Diário Pubicado
 
 02.
 
-**§ 20** - Os recursos necessários à aber tura do presente crédito, serão provenientes de anulação nas seguintes dotações: R$ 520.000,00 (quinhentos e vinte mil reais) no P/A 2109 - Participação dos Municípios no Produto da Arreca dação do ICMS/IPVA/IPI, Elemento de Despesa 3440.41.00 - Trasfe rências a Municípios.
+**§ 2º** - Os recursos necessários à aber tura do presente crédito, serão provenientes de anulação nas seguintes dotações: R$ 520.000,00 (quinhentos e vinte mil reais) no P/A 2109 - Participação dos Municípios no Produto da Arreca dação do ICMS/IPVA/IPI, Elemento de Despesa 3440.41.00 - Trasfe rências a Municípios.
 
 **Art. 49** - Esta Lei entra em vigor na da ta de sua publicação.
 

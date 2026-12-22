@@ -33,7 +33,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 2º** Fica reajustado, em 3% (três por cento), o vencimento dos servidores públicos estaduais ocupantes de cargos ou empregos públicos de provimento efetivo, dos estáveis por força do disposto no Art. ! 9 da ADCT e dos servidores contratados na forma do Art. 37, IX, da Constituição Federal, bem como os soldos dos servidores militares estaduais e o salário dos empregados das empresas estatais dependentes, com o mesmo índice.
 
-**§ 10** A Gratificação de Habilitação dos Servidores Militares do Estado, a Gratificação de Risco de Vida, a VPNl e o valor pago a título de quinquênios ou anuênios ficam reajustadas em 3% (três por cento).
+**§ 1º** A Gratificação de Habilitação dos Servidores Militares do Estado, a Gratificação de Risco de Vida, a VPNl e o valor pago a título de quinquênios ou anuênios ficam reajustadas em 3% (três por cento).
 
 **§ 2°** A forma de pagamento do adicional estabelecida pelo
 

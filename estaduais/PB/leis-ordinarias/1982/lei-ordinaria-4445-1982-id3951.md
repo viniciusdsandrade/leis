@@ -75,9 +75,9 @@ III - Bens móveis e imóveis adquiridos com recursos próprios;
 
 IV - Doações de órgãos públicos ou privados, nacionais e estrangeiros.
 
-**§ 10** - O Chefe do Poder Executivo autorizará, no ato constitutivo da Fundação CEPA/PB, a doação dos bens móveis imóveis, que o Estado dará para constituição do seu patrimônio ini cial.
+**§ 1º** - O Chefe do Poder Executivo autorizará, no ato constitutivo da Fundação CEPA/PB, a doação dos bens móveis imóveis, que o Estado dará para constituição do seu patrimônio ini cial.
 
-**§ 20** - O Secretário da Agricultura e Abasteci - mento designará uma Comissão que procederá a indicação, discrimina Fundação ção e avaliação dos bens do Estado que serão doados à CEPA/PB para sua constituição.
+**§ 2º** - O Secretário da Agricultura e Abasteci - mento designará uma Comissão que procederá a indicação, discrimina Fundação ção e avaliação dos bens do Estado que serão doados à CEPA/PB para sua constituição.
 
 **Art. 7º** - A receita da Fundação CEPA/PB será constituído de:
 

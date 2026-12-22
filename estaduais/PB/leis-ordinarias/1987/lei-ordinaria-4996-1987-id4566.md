@@ -45,9 +45,9 @@ PUBLICADO NO D. OFICIAL PUTA PATA 1m24/12 / 1987 SECRETARIA DO GOVERNO
 
 c) manterem escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegu - rar sua exatidão.
 
-**§ 19** - Na falta de cumprimento do disposto nas alíneas "a#', "b" e "c", do ítem III deste artigo, a autoridade com petente pode suspender a aplicação do benefício.
+**§ 1º** - Na falta de cumprimento do disposto nas alíneas "a#', "b" e "c", do ítem III deste artigo, a autoridade com petente pode suspender a aplicação do benefício.
 
-**§ 29** - 0 disposto neste artigo não exclui a atribuição da qualidade de responsável, nem dispensa da prática de atos que assegurem o cumprimento de obrigações tributárias por par te de terceiros.
+**§ 2º** - 0 disposto neste artigo não exclui a atribuição da qualidade de responsável, nem dispensa da prática de atos que assegurem o cumprimento de obrigações tributárias por par te de terceiros.
 
 **Art. 4º** - O imposto não incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja re gistrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legis lação pertinente.
 
@@ -73,15 +73,15 @@ II - o fiduciante ou possuidor direto, em rela - ção ao imposto referente à p
 
 **Art. 9º** - A base de cálculo do imposto é o va - lor venal do veículo automotor.
 
-**§ 19** - Na fixação do valor venal serão considerados os seguintes elementos referentes ao veículo automotor: o preço usualmente praticado no mercado a) do Estado; os preços médios aferidos por publica - b) ções especializadas;
+**§ 1º** - Na fixação do valor venal serão considerados os seguintes elementos referentes ao veículo automotor: o preço usualmente praticado no mercado a) do Estado; os preços médios aferidos por publica - b) ções especializadas;
 
 c) a potência e a capacidade máxima de tração; o ano de fabricação; d) o peso, as cilindradas e o número de ei e) xOs ; o tipo de combustível usado;
 
 g) a dimensão ou o modelo.
 
-**§ 29** - O valor venal de veículo novo é o preço comercial, na data da aquisição, fixado pelos órgãos competentes ou, na sua falta, o preço não inferior ao de mercado, constante do documento representativo da transmissão da propriedade.
+**§ 2º** - O valor venal de veículo novo é o preço comercial, na data da aquisição, fixado pelos órgãos competentes ou, na sua falta, o preço não inferior ao de mercado, constante do documento representativo da transmissão da propriedade.
 
-**§ 39** - 0 valor venal do veículo automotor origem estrangeira é o fixado pela autoridade federal competente por ocasião do desembaraço aduaneiro.
+**§ 3º** - 0 valor venal do veículo automotor origem estrangeira é o fixado pela autoridade federal competente por ocasião do desembaraço aduaneiro.
 
 **Art. 10** - As alíquotas do imposto são:
 
@@ -109,9 +109,9 @@ Parágrafo Único - No caso de veículo automotor novo, o imposto calculado sera
 
 **Art. 13** - O imposto será pago em estabelecimen to bancário autorizado, na forma e prazos estabelecidos em regulamento, e procederá o registro inicial do veículo automotor ou a re novação da licença para trafegar, ou para ser utilizado segundo a destinação.
 
-**§ 18** - O pagamento inicial do imposto incidente sobre a propriedade de veículos automotores de procedência es - trangeira sera efetuado por ocasião do desembaraço aduaneiro.
+**§ 1º** - O pagamento inicial do imposto incidente sobre a propriedade de veículos automotores de procedência es - trangeira sera efetuado por ocasião do desembaraço aduaneiro.
 
-**§ 29** - Na hipótese de veículo automotor transferido para este Estado, não será exigido o pagamento do imposto comprovadamente quitado no Estado de origem.
+**§ 2º** - Na hipótese de veículo automotor transferido para este Estado, não será exigido o pagamento do imposto comprovadamente quitado no Estado de origem.
 
 **Art. 14** - O produto da arrecadação do imposto regulado por esta Lei será distribuído na forma seguinte:
 
@@ -121,9 +121,9 @@ I - 50% (cinquenta por cento) para o Município onde estiver licenciado o veícu
 
 II - 20% (vinte por cento) para o Fundo Especial de Segurança Pública - FESP.
 
-**§ 19** - O Fundo Especial de Segurança Pública - FESP, destinará 70% (setenta por cento) do valor recebido para des pesas de investimento e 30% (trinta por cento) para despesas de custeio.
+**§ 1º** - O Fundo Especial de Segurança Pública - FESP, destinará 70% (setenta por cento) do valor recebido para des pesas de investimento e 30% (trinta por cento) para despesas de custeio.
 
-**§ 29** - As parcelas pertencentes ao Municipio se rão creditadas em conta especial, à sua ordem, aberta no PARAIBAN S/A, na agência da sede do município ou próximo desta, na forma e prazos estabelecidos pelo regulamento.
+**§ 2º** - As parcelas pertencentes ao Municipio se rão creditadas em conta especial, à sua ordem, aberta no PARAIBAN S/A, na agência da sede do município ou próximo desta, na forma e prazos estabelecidos pelo regulamento.
 
 III - 30% (trinta por cento) constituirão receita do Estado.
 

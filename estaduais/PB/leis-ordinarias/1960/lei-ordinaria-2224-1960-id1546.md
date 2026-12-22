@@ -49,9 +49,9 @@ i) No padrão I, os cargos de Orientadores Educacionais, lotados na Secretaria d
 
 j) Na classe inicial da carreira de Médico, do Quadro Permanente do Estado, os Médicos Veterinários.
 
-**§ 19** - O cargo de Procurador do Domínio do Estado, fica equiparado, para efeito de vencimentos, aos Promotores das Co- mercas de 3ª entrância.
+**§ 1º** - O cargo de Procurador do Domínio do Estado, fica equiparado, para efeito de vencimentos, aos Promotores das Co- mercas de 3ª entrância.
 
-**§ 22** - Os Promotores Públicos do Estado ficam equipara dos, nos seus vencimentos, aos Juizes de Direito da Comarca de entrância imediatamente inferior.
+**§ 2º** - Os Promotores Públicos do Estado ficam equipara dos, nos seus vencimentos, aos Juizes de Direito da Comarca de entrância imediatamente inferior.
 
 **Art. 3º** - Os salários família e espôsa ficam eleva dos para C 200,00 (duzentos cruzeiros) e 02 300,00 (trezentos cru- geiros), respectivamente.
 

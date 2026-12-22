@@ -57,7 +57,7 @@ VI - faz publicar, anualmente, a demonstração de contas de subvenção e auxí
 
 § 1? 0 Deputado que propuser a medida de que trata esta Lei, terá que instruir o projeto com a documentação que prove o atendimento das exigências deste artigo.
 
-**§ 29** A Assembléia Legislativa julgará a auten ticidade da documentação apresentada, que prova os requisitos exigi dos nos incisos I a IV.
+**§ 2º** A Assembléia Legislativa julgará a auten ticidade da documentação apresentada, que prova os requisitos exigi dos nos incisos I a IV.
 
 Artigo 3º As entidades declaradas de útil ida de pública, salvo motivo de força maior, ficam obrigadas a apresen tar ate o dia 30 de abril de cada ano, relatório circunstanciados dos serviços que houverem prestados ã coletividade, no ano anterior, de vidamente comprovado, no demonstrativo da receita e da despesa rea lizadas no período, ainda que não tenham sido subvencionadas pelo Poder Público.
 

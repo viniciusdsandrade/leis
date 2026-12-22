@@ -25,7 +25,7 @@ o PRESIDENTE DA ASSEMBLtLA LEGJSLA T1VA DO ESTADO DA PARAÍBA Faz saber que a As
 
 Art. r A institúição da participação da população deverá ocorrer dentro de um processo de democracia direta, voluntária e universal, nas regiões geoadministrativas do Estado da Paraíba, nas etapas de elaboração, definição e acompanhamento da execução do Plano Plurianual, Lci de Diretrizes Orçamentárias c Lei Orçanleotária Anual da administração Pl' blica direta, indireta, inclusive das fundações, sociedades de economia mista e autarquias estaduais.
 
-**§ 10** A participação direta e voluntária dos cidadãos e cidadãs, com caráter deliberativo, se dará em assembleias públicas nos municípios que compõem cada uma das regiões, discutindo, definindo e priorizando os programas de desenvolvimento, obras e serviços públicos r gionais dc carátcr geral.
+**§ 1º** A participação direta e voluntária dos cidadãos e cidadãs, com caráter deliberativo, se dará em assembleias públicas nos municípios que compõem cada uma das regiões, discutindo, definindo e priorizando os programas de desenvolvimento, obras e serviços públicos r gionais dc carátcr geral.
 
 **§ 2°** Nas assembleias públicas, a população elegerá os delegados, proporcionalmente ao número de participantes, que representarão o município nas plenárias regionais, onde serão eleitos os conselheiros do Orçamento Democrático Estadual.
 

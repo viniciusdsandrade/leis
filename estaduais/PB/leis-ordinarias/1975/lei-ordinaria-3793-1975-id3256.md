@@ -127,11 +127,11 @@ Parágrafo Único - Para efeito de aposentadoria, se rá contado em dobro o temp
 
 **§ 1º** - A homologação sera submetida ao iribunal de Contas que julgará de sua legalidade, juntamente com a do ato de aposentadoria.
 
-**§ 22** - Enquanto não for julgada a legalidade da aposentadoria, o aposentado perceberá proventos provisórios de acordo com o calculo homologado.
+**§ 2º** - Enquanto não for julgada a legalidade da aposentadoria, o aposentado perceberá proventos provisórios de acordo com o calculo homologado.
 
 **§ 3º** - Se do julgamento, pelo Tribunal de Contas, resultar diferença para mais ou para menos do montante proviso - riamente percebido, far-se-á desconto ou acréscimo aos proventos definitivos, visando a sua correção.
 
-**§ 48** - Ho verso do título de aposentadoria, trans crever-se-á, obrigatoriamente, o cálculo definitivo dos proventos, na conformidade da decisão final do Tribunal de Contas. CAPITULO VII DAS PENSÕES
+**§ 4º** - Ho verso do título de aposentadoria, trans crever-se-á, obrigatoriamente, o cálculo definitivo dos proventos, na conformidade da decisão final do Tribunal de Contas. CAPITULO VII DAS PENSÕES
 
 **Art. 26** - O Instituto de Previdência do Estado da Paraíba-IPur, fixará a pensão devida a cada beneficiário do magistrado falecido, na conformidade da legislação em vigor. 0B4
 

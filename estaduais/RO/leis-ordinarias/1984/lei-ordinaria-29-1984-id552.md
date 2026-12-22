@@ -37,7 +37,7 @@ e) macaxeira, batata-doce, inhame, arroz;
 
 f) os produtos resultantes de transformações como: farinha de mandioca, farinha de ta\_ pioca, beiju, amido e farelo de arroz, fa\_ rinha de peixe, chocolate, gele ia de ca^ cau , fubã.
 
-**§ 19** Esses alimentos serão ministrados em quantidades compatíveis a uma alimentação rica em calorias, de alto
+**§ 1º** Esses alimentos serão ministrados em quantidades compatíveis a uma alimentação rica em calorias, de alto
 
 n
 
@@ -47,13 +47,13 @@ rft 8\*1 \*P .-«£ 5>
 
 valor protéico, através da assistência de nutricionista.
 
-**§ 29** A enumeração dos produtos estabelece dos neste Artigo nao ê taxativa, mas exemplificativa, podendo se rem adicionados ã alimentação escolar outros produtos regionais de razoáveis teor protéico.
+**§ 2º** A enumeração dos produtos estabelece dos neste Artigo nao ê taxativa, mas exemplificativa, podendo se rem adicionados ã alimentação escolar outros produtos regionais de razoáveis teor protéico.
 
 **Art. 2º** £ obrigatório o registro de acejj\_ tabilidade ou rejeição desses produtos inseridos na alimentação es^ colar, para análise de compati bi 1ização com os hábitos da popula^ ção usuária desses alimentos de tal forma que o grau de recusa ou - de aceitabilidade possa ser amplamente diagnosticado através de exames estatísticos.
 
-**§ 19** 0 controle e avaliação da aceitabilj^ dade ou rejeição dos alimentos, que farão parte do cardápio da a~\i\_ mentação escolar nos estabelecimentos de ensino em Rondônia, serão divulgados pelo responsável da orientação nutricional, publicados trimestralmente no Diário Oficial do Estado de Rondônia.
+**§ 1º** 0 controle e avaliação da aceitabilj^ dade ou rejeição dos alimentos, que farão parte do cardápio da a~\i\_ mentação escolar nos estabelecimentos de ensino em Rondônia, serão divulgados pelo responsável da orientação nutricional, publicados trimestralmente no Diário Oficial do Estado de Rondônia.
 
-**§ 29** Na medida em que houver maior aceita^ ção dos alimentos regionais adicionados ã alimentação escolar c£ mo supletiva das necessidades nutricionais do pré-escolar e esco^ lar, a eles será dada maior prioridade, objetivando, contudo,dete\_r minar as causas de inaceitabilidade dos demais, para maior e me lhor correção da dieta alimentar do escolar.
+**§ 2º** Na medida em que houver maior aceita^ ção dos alimentos regionais adicionados ã alimentação escolar c£ mo supletiva das necessidades nutricionais do pré-escolar e esco^ lar, a eles será dada maior prioridade, objetivando, contudo,dete\_r minar as causas de inaceitabilidade dos demais, para maior e me lhor correção da dieta alimentar do escolar.
 
 **Art. 3º** A educação alimentar, corn a final\_i\_ dade de mobilizar, integrar e orientar a comunidade quanto aos pr<D blemas alimentares, será realizada nos próprios estabelecimentos de ensino, com a presença de crianças em idade escolar, matriculadas ou não nos estabelecimentos de ensino, e de seus responsável' s,atra vés de plano básico a ser proposto e aprovado pela Secretaria de Estado da Educação de Rondônia e demais Órgãos incumbidos de tal mi ster.
 

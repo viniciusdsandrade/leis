@@ -49,9 +49,9 @@ Lei n° 3.364/65; observado o disposto no ar tigo 89, da Lei n° 4.908, de 23 de
 
 **Parágrafo único** - Decreto do Chefe do Poder Exe cutivo regulamentará a concessão e o pagamento da Gratificação de Assessoria Especial, observado o disposto no "caput" deste artigo. Artigo 12 - Não será admitida na legislação de pessoal do Estado a vinculação do Salário Mínimo federal a qual - quer forma de retribuição dos seus servidores. Artigo 13 - Os efeitos financeiros desta Lei não são devidos aos servidores dos Poderes Executivo, Legislativo e Judiciário, bem como aos membros da Magistratura, do Ministério Público, e Conselheiros do Tribunal de Contas do Estado que percebam, atualmente, retribuição total superior a 50 (cinquenta) vezes o piso salarial mínimo, CZ$ 82,100,00 (oitenta e dois mil e cem cruza - dos), fixados no artigo 28.
 
-**§ 18** - Aplica-se o disposto no "caput" deste artigo aos que, em decorrência dos beneficios concedidos nesta Lei, venham a ultrapassar o teto por ele fixado.
+**§ 1º** - Aplica-se o disposto no "caput" deste artigo aos que, em decorrência dos beneficios concedidos nesta Lei, venham a ultrapassar o teto por ele fixado.
 
-**§ 29** - Para os efeitos desta Lei, entende-se como retribuição total o valor bruto lançado na folha de pagamento mensal em favor de cada integrante do universo funcional a que alude o "caput" deste artigo.
+**§ 2º** - Para os efeitos desta Lei, entende-se como retribuição total o valor bruto lançado na folha de pagamento mensal em favor de cada integrante do universo funcional a que alude o "caput" deste artigo.
 
 - 4 Artigo 14 - A aplicação do disposto no artigo precedente observará, relativamente a cada situação funcional, o se guinte:
 

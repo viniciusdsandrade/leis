@@ -31,9 +31,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** A farda, uniforme, distintivo e insígnia da Polícia Militar, Polícia Civil, Corpo de Bombeiros e dos demais Órgãos de Segurança Pública do Estado da Paraíba somente poderão ser vendidos.ao próprio Órgão, a Corporação, ao Servidor ou Militar dele integrante.
 
-**§ 10.** A venda direta dos produtos relacionados no caput deste artigo a servidor ou militar depende de autorização expressa do Orgão ou da Corporação a que pertença.
+**§ 1º.** A venda direta dos produtos relacionados no caput deste artigo a servidor ou militar depende de autorização expressa do Orgão ou da Corporação a que pertença.
 
-**§ 20** • Os produtos mencionados no caput receberão marcação numérica de identificação na confecção ou fabricação.
+**§ 2º** • Os produtos mencionados no caput receberão marcação numérica de identificação na confecção ou fabricação.
 
 **§ 3** 0 • Após a vida útil e uso regular dos produtos mencionados no caput, estes não poderão ser doados.
 

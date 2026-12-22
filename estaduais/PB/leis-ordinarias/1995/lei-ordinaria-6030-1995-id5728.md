@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - O vencimento dos cargos efetivos e em comissão do Quadro de Serviços Auxiliares do Ministério Público é reajustado em 9,128 (nove virgula doze por cento), a partir de 1º de janeiro de 1995.
 
-**§ 18** - O valor correspondente ao reajuste refe-
+**§ 1º** - O valor correspondente ao reajuste refe-
 
 rente ao mês de janeiro de 1995 será pago em duas (02) parcelas iguais, nos meses de fevereiro e março, respectivamente.
 
-**§ 28** - A aplicação do reajuste estabelecido nes
+**§ 2º** - A aplicação do reajuste estabelecido nes
 
 ta Lei extingue a parcela a que se refere o parágrafo único
 

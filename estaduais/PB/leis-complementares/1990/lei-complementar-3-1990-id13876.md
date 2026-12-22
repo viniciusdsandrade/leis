@@ -91,13 +91,13 @@ pela terceira vez consecutiva ou pela quinta vez alternada-
 
 **Art. 69** - Verificada a vaga para o preenchit o , quer por promoçao, quer por remoçao , os interessados deve- Zi:;. r equerer 1 independentemente do critério desse preenchimento .
 
-**§ 19** - Sendo o preenchimento pelo critério erecimento 1 os interessados manifestar - se-ão pelo provimento ~ \_r omotoria de Justiça vaga , mediante requerimento dirigido ao ~\_esidente do Conselho Superior do Ministério Piiblico , instruído a s declarações referidas nos itens I a IV do Parágrafo único Ar t . 70.
+**§ 1º** - Sendo o preenchimento pelo critério erecimento 1 os interessados manifestar - se-ão pelo provimento ~ \_r omotoria de Justiça vaga , mediante requerimento dirigido ao ~\_esidente do Conselho Superior do Ministério Piiblico , instruído a s declarações referidas nos itens I a IV do Parágrafo único Ar t . 70.
 
-**§ 29** - Sendo o preenchimento pelo critério antiguidade , a escolha fixar- se--á no nome do Promotor de Justimais antigo na lista de antiguidade , que tenha se manifestado - eressado pelo provimento da Promotoria de Justiça vaga, observa o disposto no Art . 63, § 39 .
+**§ 2º** - Sendo o preenchimento pelo critério antiguidade , a escolha fixar- se--á no nome do Promotor de Justimais antigo na lista de antiguidade , que tenha se manifestado - eressado pelo provimento da Promotoria de Justiça vaga, observa o disposto no Art . 63, § 39 .
 
-**§ 39** - O edital mencionará se o preenchi- 2nt o- sera por promoçao ou remoção e por qual dos critérios , sendo ~~ixado em local visível na Procuradoria Geral de Justiça .
+**§ 3º** - O edital mencionará se o preenchi- 2nt o- sera por promoçao ou remoção e por qual dos critérios , sendo ~~ixado em local visível na Procuradoria Geral de Justiça .
 
-**§ 49** - Vagando 1 simultaneamente, cargos ser preenchidos por cr~térios diferentes , o Conselho Su- - ~ior do Ministério Público deliberará , antes da expedição do edi \_a\_\_ , para atender ao disposto no parágrafo anterior .
+**§ 4º** - Vagando 1 simultaneamente, cargos ser preenchidos por cr~térios diferentes , o Conselho Su- - ~ior do Ministério Público deliberará , antes da expedição do edi \_a\_\_ , para atender ao disposto no parágrafo anterior .
 
 **Art. 70** - Em caso de preenchimento pelo cri- -~rio de merecimento , quer na promoção , quer na remoção, o Conse- Superior do Ministério Público, findo o prazo do edital de va- ;:.. e ia e resolvida alguma impugnação ou reclàmação quanto aos ins- \_:to s, indicará, dentre estes, tr~s nomes , sempre que possível .
 

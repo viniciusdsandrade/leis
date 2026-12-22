@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Os valores dos vencimentos básicos dos cargos de provimento efetivo dos Serviços Auxiliares do Ministério Público ficam reajustados em 1008 (cem por cento) a partir de 1º de novembro de 1993.
 
-**§ 19** - No mês de outubro, será acrescido às remunerações dos servidores o valor correspondente a 1008 (cem por cento) do respectivo vencimento básico, como antecipação do reajuste a que se refere o caput deste artigo.
+**§ 1º** - No mês de outubro, será acrescido às remunerações dos servidores o valor correspondente a 1008 (cem por cento) do respectivo vencimento básico, como antecipação do reajuste a que se refere o caput deste artigo.
 
-**§ 29** - Fica mantido o benefício de que trata o $ 28 do art. 19, da Lei ne 5.779, de 13 de agosto de 1993, obedecidos os mesmos índices percentuais que vêm sendo aplicados sobre o vencimento básico de cada servidor.
+**§ 2º** - Fica mantido o benefício de que trata o $ 28 do art. 19, da Lei ne 5.779, de 13 de agosto de 1993, obedecidos os mesmos índices percentuais que vêm sendo aplicados sobre o vencimento básico de cada servidor.
 
 **Art. 2º** - Os vencimentos básicos dos cargos de pro vimento em comissão ficam reajustados conforme tabela em anexo.
 

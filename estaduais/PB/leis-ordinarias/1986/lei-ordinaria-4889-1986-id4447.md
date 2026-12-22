@@ -143,11 +143,11 @@ Fls. 04
 
 **Art. 4º** - Consoante o estabelecido na Lei 3.907, de 14 de julho de 1977, fica instituido, por esta Lei o Qua dro de Oficiais Bombeiros Militares - (Q0BM).
 
-**§ 19** - O Q0BM é composto por oficiais possui dores de CFO/BM e, por opção, de oficiais do Q0PM, tendo preceden cia entre os optantes, os portadores de Cursos ou Estágios, em ati vidades de Bombeiros Militares.
+**§ 1º** - O Q0BM é composto por oficiais possui dores de CFO/BM e, por opção, de oficiais do Q0PM, tendo preceden cia entre os optantes, os portadores de Cursos ou Estágios, em ati vidades de Bombeiros Militares.
 
-**§ 28** - Fica concedido o prazo de 90 ( noventa) dias a contar da publicação desta Lei, para o exercício da opção de que trata o parágrafo anterior, vedado o retorno ao Quadro de origem.
+**§ 2º** - Fica concedido o prazo de 90 ( noventa) dias a contar da publicação desta Lei, para o exercício da opção de que trata o parágrafo anterior, vedado o retorno ao Quadro de origem.
 
-**§ 39** - 0 Oficial do Quadro de Oficiais Bombei ros Militares ocupante do último posto do seu Quadro, concorrerá à promoção ao posto de Coronel no Quadro de Oficiais Policiais-Milita res (Q0PM), obedecidas as formalidades previstas pela Lei n° 3.908, de 14 de julho de 1977.
+**§ 3º** - 0 Oficial do Quadro de Oficiais Bombei ros Militares ocupante do último posto do seu Quadro, concorrerá à promoção ao posto de Coronel no Quadro de Oficiais Policiais-Milita res (Q0PM), obedecidas as formalidades previstas pela Lei n° 3.908, de 14 de julho de 1977.
 
 **Art. 5º** - O Comando do Centro Hospitalar será atribuído ao posto de Coronel QOSPM, previsto nesta Lei.
 

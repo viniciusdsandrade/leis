@@ -39,8 +39,8 @@ II - retribuição, a soma das importâncias recebi das em razão de vínculo es
 
 Lei o salário-família, as diárias, a retribuição pela participação em órgãos colegiados, a ajuda de custo, a gratificação de Natal ou 130 salário, e a contribuição previdenciária.
 
-**Art. 49** - Nas hipóteses de acumulação constitu - cionalmente admitida, o limite estabelecido no artigo 10 será ob servado em relação a cada cargo, emprego ou função.
+**Art. 4º** - Nas hipóteses de acumulação constitu - cionalmente admitida, o limite estabelecido no artigo 10 será ob servado em relação a cada cargo, emprego ou função.
 
-**Art. 50** - Aos órgãos integrantes do sistema de controle interno do Poder Executivo, Legislativo e Judiciário, e ao Tribunal de Contas do Estado, incumbe a fiscalização das medi das previstas nesta Lei, propondo a apuração da responsabilidade , em caso de violação.
+**Art. 5º** - Aos órgãos integrantes do sistema de controle interno do Poder Executivo, Legislativo e Judiciário, e ao Tribunal de Contas do Estado, incumbe a fiscalização das medi das previstas nesta Lei, propondo a apuração da responsabilidade , em caso de violação.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, revogados os artigos 13 e 14 da Lei nº 4.914 de 18 de maio de 1987, e demais disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro de 1987: 990 da Proclamação da República. erudio da hica DEP. JOSE FERNANDES DE LIMA PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTA DO DA PARAÍBA ançaramanitha Luciano Mariz Mai Secretario do Governo
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogados os artigos 13 e 14 da Lei nº 4.914 de 18 de maio de 1987, e demais disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro de 1987: 990 da Proclamação da República. erudio da hica DEP. JOSE FERNANDES DE LIMA PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTA DO DA PARAÍBA ançaramanitha Luciano Mariz Mai Secretario do Governo

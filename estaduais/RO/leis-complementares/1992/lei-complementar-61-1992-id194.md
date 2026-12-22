@@ -187,7 +187,7 @@ Do Fundo de Desenvolvimento Agropecuário e Florestal do Estado de Rondônia - F
 
 Ar. 89 - Fica instituído o Fundo de De senvolvimento Agropecuário e Florestal do Estado de Rondônia- FUNDAGRO, como instrumento financeiro, para viabilizar a im plementação das ações previstas no art. 79 desta Lei Complemen tar.
 
-**§ 19** - Constituirão recursos do Fundo de Desenvolvimento Agropecuário e Florestal do Estado de Ron dônia - FUNDAGRO:
+**§ 1º** - Constituirão recursos do Fundo de Desenvolvimento Agropecuário e Florestal do Estado de Ron dônia - FUNDAGRO:
 
 I - dotação orçamentária específica;
 
@@ -199,13 +199,13 @@ IV - juros, dividendos, indenizações e qualquer outra receita decorrente da ap
 
 V - recursos remanescentes do FUNDAGRO, FAPP, FUNDES, e outros créditos a receber, inclusive os crédi tos resultantes dos programas de fomento rural já executados nos exercício^ &e 1991 e 1992; y VI - outras receitas eventuais.
 
-**§ 29** - Os recursos de que trata o inc\_i so I, § 19, destte artigo, serão de 4% (quatro por cento) das receitas correntes apuradas em balancete do trimestre anterior, a serem repassados, trimestralmente, pela Secretaria de Estado
+**§ 2º** - Os recursos de que trata o inc\_i so I, § 19, destte artigo, serão de 4% (quatro por cento) das receitas correntes apuradas em balancete do trimestre anterior, a serem repassados, trimestralmente, pela Secretaria de Estado
 
 GOVERNADORIA 08
 
 da Fazenda - SEFAZ, ã conta específica do FUNDAGRO no Banco do Estado de Rondônia S.A.
 
-**§ 39** - Os insumos em geral, máquinas e equipamentos destinados aos setores agropecuário , florestal e pesqueiro , gozarão da redução de até 70% (setenta por cen to) no pagamento do Imposto sobre Circulação de Mercadorias e Serviços.
+**§ 3º** - Os insumos em geral, máquinas e equipamentos destinados aos setores agropecuário , florestal e pesqueiro , gozarão da redução de até 70% (setenta por cen to) no pagamento do Imposto sobre Circulação de Mercadorias e Serviços.
 
 #### CAPÍTULO III
 

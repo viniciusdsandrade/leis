@@ -43,7 +43,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 9/ 11 / 1263 Eur 20.11. 63
 
 **Art. 7º** - O "I.S.E.M.", além do fim previsto no artigo 29, estabelecerá outros cursos especiais ou de emergência, desde que as neces sidades presentes o aconselhem e suas possibilidades, o permitam.
 
-**§ 19** - Dentro dêsse novo aspecto de suas finalidades, pode rá organizar, entre outros:
+**§ 1º** - Dentro dêsse novo aspecto de suas finalidades, pode rá organizar, entre outros:
 
 a) curso de formação do professor primário de Canto Orfeônico , com duração de três anos, o qual obedecerá a critérios, currículos e trabalho letivo especiais e será destinado exclusivamente aos professores com exercício nas escolas primárias, quando titulados através de diplomas de curso normal ou certificados de cursos de especialização nesse ramo;
 
@@ -55,9 +55,9 @@ c) curso para professores de Educação Artística;
 
 d) curso de nível colegial (29 cíclo médio), distribuído em três séries, que, além de disciplinas de cultura geral, contenha outras de estudos musicais e práticas educativas (para candidatos que tenham concluido qualquer curso de 19 cíclo).
 
-**§ 28** - Os cursos referidos nas alíneas a e b anteriores só funcionarão enquanto se verificar insuficiência de professores registrados me - diante diploma do curso principal do Instituto Superior de Educação Musical ou do antigo Conservatório de Canto Orfeônico e se destinarão exclusivamente a candidatos do interior do Estado.
+**§ 2º** - Os cursos referidos nas alíneas a e b anteriores só funcionarão enquanto se verificar insuficiência de professores registrados me - diante diploma do curso principal do Instituto Superior de Educação Musical ou do antigo Conservatório de Canto Orfeônico e se destinarão exclusivamente a candidatos do interior do Estado.
 
-**§ 39** - O curso citado na alínea d será, para todos os efeti - vos, equivalentes aos cursos colegiais de qualquer gênero.
+**§ 3º** - O curso citado na alínea d será, para todos os efeti - vos, equivalentes aos cursos colegiais de qualquer gênero.
 
 **Art. 8º** - Todos os cursos referidos na presente Lei, bem como outros que venham a ser criados, quanto à duração, currículos, seriação, programas, etc., e ainda o regimento interno do I.S. E.M. e regimentos com - plementares de seus diversos departamentos, serão organizados pelo Conselho Estadual de Educação e aprovados por decreto do Senhor Governador do Estado.
 
@@ -67,19 +67,19 @@ d) curso de nível colegial (29 cíclo médio), distribuído em três séries, q
 
 **§ 1º** - Enquanto os serviços atinentes ao I.S. E.M. não a tingirem a plenitude de seu desenvolvimento, pela direção de todos os seus cur sos responderá, obedecidos os requisitos recomendados em lei e sem onus pa ra o Estado, o Diretor da Divisão de Educação Artística.
 
-**§ 29** - O restante pessoal administrativo será aproveitado entre os servidores lotados na mesma Divisão.
+**§ 2º** - O restante pessoal administrativo será aproveitado entre os servidores lotados na mesma Divisão.
 
-**§ 39** - Gozarão de preferência para efeito de preenchimento das cadeiras que comporão o curso superior do I.S. E.M. os atuais professo res do Conservatório de Canto Orfeônico da Paraíba, considerados os seus títu los e dentro do critério de igualdade ou correlação de assuntos e programas, particularidades que serão estudadas pelo Conselho Estadual de Educação, in - cumbindo ao Secretário de Educação e Cultura propor o citado preenchimen - to de acôrdo com as sugestões daquele órgão consultivo.
+**§ 3º** - Gozarão de preferência para efeito de preenchimento das cadeiras que comporão o curso superior do I.S. E.M. os atuais professo res do Conservatório de Canto Orfeônico da Paraíba, considerados os seus títu los e dentro do critério de igualdade ou correlação de assuntos e programas, particularidades que serão estudadas pelo Conselho Estadual de Educação, in - cumbindo ao Secretário de Educação e Cultura propor o citado preenchimen - to de acôrdo com as sugestões daquele órgão consultivo.
 
 **Art. 109** - Os Professores Catedráticos do 1.S. E.M. pode rão lecionar disciplinas constantes nos currículos dos vários outros cursos alí ministrados, mediante gratificação por aula, equivalente a 1,5 % de seus vencimentos, desde que haja afinidade de matéria ou estejam habilitados legalmen te para o seu exercício.
 
-**§ 19** - O número máximo obrigatório de aulas do profes - sor em sua cadeira sera de nove (9) semanais, pagas as excedentes de acôrdo com a proporção acima especificada.
+**§ 1º** - O número máximo obrigatório de aulas do profes - sor em sua cadeira sera de nove (9) semanais, pagas as excedentes de acôrdo com a proporção acima especificada.
 
-**§ 29** - As disciplinas isoladas de cultura geral, ou exceden tes do quadro de catedráticos, serão lecionadas por pessoal contratado, se pos suidor de autorização legal e com remuneração baseada no valor do vencimento
+**§ 2º** - As disciplinas isoladas de cultura geral, ou exceden tes do quadro de catedráticos, serão lecionadas por pessoal contratado, se pos suidor de autorização legal e com remuneração baseada no valor do vencimento
 
 #>>¿7 - 5 - do catedrático, vigorante nos Colégios Estaduais ou no próprio cřuso superior do I.S. E. M., conforme o nível das mesmas.
 
-**§ 39** - Os proventos de técnicos especializados que venham a ser contratados para a Escola de Música Antenor Navarro, terão fixação variável, de acôrdo com as características e montante das obrigações que lhes se - jam inerentes, não prevalecendo as limitações padronizadas.
+**§ 3º** - Os proventos de técnicos especializados que venham a ser contratados para a Escola de Música Antenor Navarro, terão fixação variável, de acôrdo com as características e montante das obrigações que lhes se - jam inerentes, não prevalecendo as limitações padronizadas.
 
 **Art. 11** - Para atender às despesas decorrentes desta Lei , sejam relativas aos cargos criados, professores contratados ou técnicos especi alizados, bem como equipamento e obras, fica o Govêrno do Estado autorizado a abrir os créditos necessários, até o limite de quinze milhões de cruzeiros ... (Cr$ 15.000. 000, 00, os quais reforçarão as verbas orçamentárias próprias à Divisão de Educação Artística.
 

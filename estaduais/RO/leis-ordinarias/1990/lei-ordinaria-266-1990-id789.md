@@ -25,10 +25,10 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDONIA: Faço saber que 
 
 **Art. 2º** - A Fundação tem sede e foro na cidade de Porto Velho, podendo, em consequencia do seu interesse sociocultural, criar Delegacias, Escritorios de Representação ou Pos tos em quaisquer cidades do Estado.
 
-**Art. 39** - Compete ao Poder Executivo tomar as providências indispensáveis à execução da Presente Lei, adotan do as medidas necessárias à implantação definitiva da Fundação. de
+**Art. 3º** - Compete ao Poder Executivo tomar as providências indispensáveis à execução da Presente Lei, adotan do as medidas necessárias à implantação definitiva da Fundação. de
 
-**Art. 40** - Esta Lei entra em vigor na data sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrá rio. ASSEMBLÉIA LEGISLATIVA, 02 de abril de 1990. Deputado Oswaldo Piana Presidente
+**Art. 5º** - Revogam-se as disposições em contrá rio. ASSEMBLÉIA LEGISLATIVA, 02 de abril de 1990. Deputado Oswaldo Piana Presidente
 
 .... .... Oficial 1:2017 do dia 10 104190 Diário Pub'Icado no

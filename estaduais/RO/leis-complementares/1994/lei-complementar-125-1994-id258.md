@@ -49,26 +49,26 @@ j) TABELA DE VENCIMENTOS - Grupo Magis tério - MAG-500.
 
 **Parágrafo único** - V E T A D O .
 
-**Art. 29** - O disposto no artigo anterior aplica-se, no que couber, aos vencimentos dos servidores das Autarquias e Fundações do Poder Executivo e aos proventos da inatividade e pensões, mediante ato do Chefe do Poder.
+**Art. 2º** - O disposto no artigo anterior aplica-se, no que couber, aos vencimentos dos servidores das Autarquias e Fundações do Poder Executivo e aos proventos da inatividade e pensões, mediante ato do Chefe do Poder.
 
 **Parágrafo único** - V E T A D O .
 
-**Art. 30** - As Tabelas Salariais do Anexo IV da Lei Complementar n° 67, de 09 de dezembro de 1992, que contém os vencimentos básicos, gratificações de representação e funções gratificadas dos servidores públicos estaduais, ci vis e militares da Administração Direta do Poder Executivo, Autarquias e Fundações ficam reajustadas no percentual de 15% (quinze por cento), a partir de 1º de dezembro do corrente ano.
+**Art. 3º** - As Tabelas Salariais do Anexo IV da Lei Complementar n° 67, de 09 de dezembro de 1992, que contém os vencimentos básicos, gratificações de representação e funções gratificadas dos servidores públicos estaduais, ci vis e militares da Administração Direta do Poder Executivo, Autarquias e Fundações ficam reajustadas no percentual de 15% (quinze por cento), a partir de 1º de dezembro do corrente ano.
 
 **Parágrafo único** - O reajuste de que tra ta este artigo é extensivo aos servidores públicos civis, ati Poder vos, inativos e pensionistas do Poder Legislativo, do Judiciário, Ministério Público e Tribunal de Contas.
 
-**Art. 49** = A gratificação de produtivida de fiscal devida aos integrantes do Grupo Tributação, Arrecada ção e Fisco, na forma do "caput" do Artigo 35, da Lei Comple mentar n° 67, de 09 de dezembro de 1992, fica alterada para R$ 0,98 (noventa e oito centavos), por ponto.
+**Art. 4º** = A gratificação de produtivida de fiscal devida aos integrantes do Grupo Tributação, Arrecada ção e Fisco, na forma do "caput" do Artigo 35, da Lei Comple mentar n° 67, de 09 de dezembro de 1992, fica alterada para R$ 0,98 (noventa e oito centavos), por ponto.
 
 03. GOVERNO DO ESTADO DÈ RONDÔNIA Gabinete do Governador
 
-**Art. 59** - A Gratificação de Produtivida de dos ocupantes do cargo de Assistente Jurídico lotados, e em efetivo exercício na Divisão de Legislação de Pessoal-DLP e Comissão Permanente de Processo Administrativo Disciplinar - CPPAD, da Secretaria de Estado da Administração de Rondônia, é fixada em R$ 0,98 (noventa e oito centavos) por ponto, até limite mensal de 1.200 (mil e duzentos) pontos.
+**Art. 5º** - A Gratificação de Produtivida de dos ocupantes do cargo de Assistente Jurídico lotados, e em efetivo exercício na Divisão de Legislação de Pessoal-DLP e Comissão Permanente de Processo Administrativo Disciplinar - CPPAD, da Secretaria de Estado da Administração de Rondônia, é fixada em R$ 0,98 (noventa e oito centavos) por ponto, até limite mensal de 1.200 (mil e duzentos) pontos.
 
-**Art. 69** - Os Poderes e Instituições, no prazo de até 06 (seis) meses, estabelecerão entre si, tabela única de vencimentos básico, resguardada as vantagens pessoais.
+**Art. 6º** - Os Poderes e Instituições, no prazo de até 06 (seis) meses, estabelecerão entre si, tabela única de vencimentos básico, resguardada as vantagens pessoais.
 
-**Art. 79** - O Chefe do Poder Executivo, no prazo de 60 (sessenta) dias, nomeará Comissão Única, compos ta de 01 (um) representante indicado por cada Poder, a fim de acompanhar o processo de implementação de isonomia entre os Po deres.
+**Art. 7º** - O Chefe do Poder Executivo, no prazo de 60 (sessenta) dias, nomeará Comissão Única, compos ta de 01 (um) representante indicado por cada Poder, a fim de acompanhar o processo de implementação de isonomia entre os Po deres.
 
-**Art. 89** - As despesas decorrentes da exe cução desta Lei Complementar correrão por conta das dotações orçamentárias próprias do Estado.
+**Art. 8º** - As despesas decorrentes da exe cução desta Lei Complementar correrão por conta das dotações orçamentárias próprias do Estado.
 
-**Art. 99** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de dezembro de 1994.
+**Art. 9º** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de dezembro de 1994.
 
 **Art. 10** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 15 de dezembro de 1994, 1060 da República. PIANA FILHO OSWALDO Governador

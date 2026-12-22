@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 308, de 21 de abril de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 30 DE 15 DE ABRIL DE 1991.
 
 Cria Arquivo Público de Ron dônia, e dá outras providên cias.
@@ -23,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 \*, lho, com autonomia financeira, administrativa e patrimonial, subor dinado diretamente ao Governador do Estado.
 
-Art. 2Q - O Arquivo Público de Rondônia exercerá a sua ação de todo o Estado de Rondônia, competindo-lhe com exclusividade:
+Art. 2º - O Arquivo Público de Rondônia exercerá a sua ação de todo o Estado de Rondônia, competindo-lhe com exclusividade:
 
 I - localizar, resolver, reunir, recupe rar, organizar e preservar a documentação pública em geral, centra lizando-a, a fim de que possa ser utilizada, pesquisada e divulga da, ppr qualquer forma, com o objetivo de resguardar a memória do Estad^ e sua gente;
 
@@ -45,9 +47,9 @@ VII - manter uma biblioteca de apoio.
 
 **Art. 39** - É criado o cargo de Dire tor do Arquivo Público de Rondônia, de provimento em comissão, pa ra a sua administração.
 
-**§ 19** - Para o exercício do cargo de Diretor será exigido o diploma ou certificado de conclusão de cur so superior , passado por escola oficialmente reconhecida e com experiência de, pelo menos 02 ( dois ) anos na área.
+**§ 1º** - Para o exercício do cargo de Diretor será exigido o diploma ou certificado de conclusão de cur so superior , passado por escola oficialmente reconhecida e com experiência de, pelo menos 02 ( dois ) anos na área.
 
-**§ 29** - a remuneração do cargo em co missão a que se refere este artigo terá valor igual ao CDS-2.
+**§ 2º** - a remuneração do cargo em co missão a que se refere este artigo terá valor igual ao CDS-2.
 
 Art. 49-0 Arquivo Público terá [uadro próprio de servidores, admitidos mediante prévio concurso, legundo as normas do seu regulamento.
 
@@ -95,15 +97,15 @@ Art. 12-0 Governo do Estado promo verá também a aquisição dos documentos que
 
 **Art. 14** - Os arquivos públicos são identificados como correntes, intermediários e permanentes.
 
-**§ 19** - são arquivos correntes os conjuntos de documentos em curso, ou que, mesmo sem movimentação , se constituem em objeto de consultas freqüentes, cabendo a sua administração ao órgão a que estejam vinculados.
+**§ 1º** - são arquivos correntes os conjuntos de documentos em curso, ou que, mesmo sem movimentação , se constituem em objeto de consultas freqüentes, cabendo a sua administração ao órgão a que estejam vinculados.
 
-**§ 29** - são arquivos intermedia rios os conjuntos de documentos procedentes de arquivos correntes e que aguardam destinação final em depósitos de armazenagem tem porária.
+**§ 2º** - são arquivos intermedia rios os conjuntos de documentos procedentes de arquivos correntes e que aguardam destinação final em depósitos de armazenagem tem porária.
 
 »
 
 05.
 
-**§ 39** - são arquivos permanentes os conjuntos de documentos de valor probatório e informativo que de vam ser preservados, respeitada a sua destinação final.
+**§ 3º** - são arquivos permanentes os conjuntos de documentos de valor probatório e informativo que de vam ser preservados, respeitada a sua destinação final.
 
 **Art. 17** - Os documentos integrantes de arquivos permanentes, na forma em que foram definidos no § 39 do artigo anterior, não poderão, sob qualquer circunstância ou pre texto, ser eliminados ou destruídos.
 

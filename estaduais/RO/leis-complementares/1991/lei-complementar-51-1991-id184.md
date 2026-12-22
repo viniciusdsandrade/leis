@@ -29,7 +29,7 @@ II - auxiliar nas Promotorias de Justi ça. $ 1º - As designações dos Promoto
 
 **§ 3º** - A remoção do Promotor de Justi ça Substituto, de uma para outra área territorial, dependerá de ato do Procurador-Geral de Justiça, ouvido o Conselho Superior.
 
-**§ 40** - As áreas territoriais, para efeito de atuação dos Promotores de Justiça Substitutos, serão delimitadas por ato do Procurador-Geral de Justiço, ouvido o Con selho Superior".
+**§ 4º** - As áreas territoriais, para efeito de atuação dos Promotores de Justiça Substitutos, serão delimitadas por ato do Procurador-Geral de Justiço, ouvido o Con selho Superior".
 
 n°9421 do dia 29 / 11 /P1 PubIcado Diário Oficial
 

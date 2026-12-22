@@ -43,11 +43,11 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 1°** Ficam instituídas as Diretrizes Gerais para a Política Estadual de Apoio à Infraestrutura de Acesso e Escoamento de Produção Rural, denominada "Diretrizes do Programa Caminho Rural", com o objetivo de fixar os parâmetros e metas estaduais para o fomento econômico e estímulo à melhoria de vias internas em propriedades rurais.
 
-**§ 12** O auxílio de que trata o caput deste artigo será desenvolvido em parceria com os produtores rurais, com vistas à execução de serviços de patrolamento, encascalhamento e melhoria de vias internas para a manutenção, conservação e escoamento da produção.
+**§ 1º** O auxílio de que trata o caput deste artigo será desenvolvido em parceria com os produtores rurais, com vistas à execução de serviços de patrolamento, encascalhamento e melhoria de vias internas para a manutenção, conservação e escoamento da produção.
 
 **§ 2°** O serviço será executado conforme cronograma anual do respectivo Programa, por meio de máquinas e equipamentos do estado de Rondônia.
 
-**§ 39** O serviço não poderá ultrapassar 1.000 (mil) metros de extensão linear por propriedade rural assistida, dentro do mesmo ano fiscal.
+**§ 3º** O serviço não poderá ultrapassar 1.000 (mil) metros de extensão linear por propriedade rural assistida, dentro do mesmo ano fiscal.
 
 **Art. 2°** A execução das atividades do programa observará rigorosamente o cronograma estabelecido pelo órgão executor, levando em consideração os critérios de disponibilidade operacional.
 

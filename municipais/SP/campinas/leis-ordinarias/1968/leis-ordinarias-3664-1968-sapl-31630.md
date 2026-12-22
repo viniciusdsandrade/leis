@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 23991 - PLO 28
 fonte: "https://sapl.campinas.sp.leg.br/norma/31630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1968/31630/31630_texto_integral.pdf"
 sha256_fonte: "481e6dffa93d68c36c728069e0fd0aac45427f9cd6aad29f298257d31078f180"
-sha256_texto: "b37d418f3b1a0adb1c3f44f1f41660797a5ad973fbc7d91d39f1bff0b79c30f1"
+sha256_texto: "ed066ceadb8921a558ef9dd69ed5ddb36736aec9e4edfff6cf6701fffc059fb5"
 baixado_em: "2026-10-30"
 ---
 
@@ -71,11 +71,11 @@ IV - Cursos de treinamento correlacionados com as atribuições do cargo.
 
 **§ 4º** - O merecimento é adquirido ña classe.
 
-**§ 52** - Não será classificado para promoção ou acesso o servidor que não obtiver, em cada uma das provas, pelo menos 50% (cinquenta por cento) do seu valor total.
+**§ 5º** - Não será classificado para promoção ou acesso o servidor que não obtiver, em cada uma das provas, pelo menos 50% (cinquenta por cento) do seu valor total.
 
-**§ 68** - Para concorrer à promoção ou ao acesso o funcionário deverá satisfazer os requisitos mínimos para provimento da classe a que concorrer (Anexo V) .
+**§ 6º** - Para concorrer à promoção ou ao acesso o funcionário deverá satisfazer os requisitos mínimos para provimento da classe a que concorrer (Anexo V) .
 
-**§ 79** - É de 730 (setecentos e trinta) dias de efetivo exercício na classe o interstício mínimo para concorrer à promoção ou ao acesso • Artigo 20 - O Prefeito Municipal constituirá Comissão de Promoção para apurar o merecimento dos funcionários, a qual se reunirá nos meses de março e setembro de cada ano, sempre que existirem cargos vagos que devam ser providos por promoção ou acesso.
+**§ 7º** - É de 730 (setecentos e trinta) dias de efetivo exercício na classe o interstício mínimo para concorrer à promoção ou ao acesso • Artigo 20 - O Prefeito Municipal constituirá Comissão de Promoção para apurar o merecimento dos funcionários, a qual se reunirá nos meses de março e setembro de cada ano, sempre que existirem cargos vagos que devam ser providos por promoção ou acesso.
 
 **§ 1º** - A Comissão de Promoção organizará para cada classe uma lista de funcionários classificados para promoção e acesso por ordem de classificação obtida nas provas ( § 1º, artigo 19) e no boletim de merecimento ( § 2º, artigo 19), a qual terá validade de 2 (dois) anos, contados da data de sua publicação.
 
@@ -301,9 +301,9 @@ f1s.16.
 
 **§ 4º** - Os ex-ocupantes dos postos de 2º sargento equiparam- de fotógrafo-laboratorista I. se aos $ 5º - Os ex-ocupantes do pôsto de 3º sargento equiparam-se aos de Escriturário-Datilógrafo III.
 
-**§ 69** - Os ex-ocupantes do pôsto de cabo equiparam-se aos de Fiscal.
+**§ 6º** - Os ex-ocupantes do pôsto de cabo equiparam-se aos de Fiscal.
 
-**§ 79** - Os ex-ocupantes do pôsto de soldado equiparam-se aos de Escriturário-Datilografo II. Artigo 85 - Fica assegurado aos atuais Chefe de Divisão da Contabilidade e Despesa, Chefe de Sub-'Divisão da Contadoria, transformados em Assistentes de Finanças e aos Contadores portadores de diploma de Técnico em Contabilidade, o direito de ocuparem o cargo de Contador-Chefe, nível "B". Artigo 86 - Ficam revogadas as disposições em contrário e especialmente as leis nºs, 2811, de 16 de janeiro de 1963, 2.958, de 27 de dezembro de 1963, 2969, de 30 de dezembro de 1963, 1822, de 21 de outubro de 1957, 1.888, de 13 de junho de 1958, 2.583, de 18 de outubro de 1961, 3.133, de 23 de novembro de 1964, 2.156, de 24 de setembro de 1959, 3.587, de 9 de maio de 1967 e 3.649, de 1ll de março de 1968. Artigo 87 - As despesas com a execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessár Artigo 88 - Esta Lei entrará em vigor em 1º de abril de 1968. Paço Municipal de Campinas, aos.....de •de 1968. PREFEITO MUNICIPAL. CAMPINAS, 29 DE ABRII DE 1968. Passentan SANTINI. ROMEU Presidente. alun eus SATIM DR. FERES Secretario. 5 C FORTUNATO GA 2º Secretario.
+**§ 7º** - Os ex-ocupantes do pôsto de soldado equiparam-se aos de Escriturário-Datilografo II. Artigo 85 - Fica assegurado aos atuais Chefe de Divisão da Contabilidade e Despesa, Chefe de Sub-'Divisão da Contadoria, transformados em Assistentes de Finanças e aos Contadores portadores de diploma de Técnico em Contabilidade, o direito de ocuparem o cargo de Contador-Chefe, nível "B". Artigo 86 - Ficam revogadas as disposições em contrário e especialmente as leis nºs, 2811, de 16 de janeiro de 1963, 2.958, de 27 de dezembro de 1963, 2969, de 30 de dezembro de 1963, 1822, de 21 de outubro de 1957, 1.888, de 13 de junho de 1958, 2.583, de 18 de outubro de 1961, 3.133, de 23 de novembro de 1964, 2.156, de 24 de setembro de 1959, 3.587, de 9 de maio de 1967 e 3.649, de 1ll de março de 1968. Artigo 87 - As despesas com a execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessár Artigo 88 - Esta Lei entrará em vigor em 1º de abril de 1968. Paço Municipal de Campinas, aos.....de •de 1968. PREFEITO MUNICIPAL. CAMPINAS, 29 DE ABRII DE 1968. Passentan SANTINI. ROMEU Presidente. alun eus SATIM DR. FERES Secretario. 5 C FORTUNATO GA 2º Secretario.
 
 saudra Camara Muricipal de атрига)
 

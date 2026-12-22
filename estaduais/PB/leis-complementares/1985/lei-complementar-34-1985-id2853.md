@@ -27,9 +27,9 @@ O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta
 
 **Art. 48** -
 
-**§ 19** -
+**§ 1º** -
 
-**§ 28** -
+**§ 2º** -
 
 I -
 
@@ -45,27 +45,27 @@ VI -
 
 VII -
 
-**§ 39** -
+**§ 3º** -
 
-**§ 49** - •
+**§ 4º** - •
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em\_041 pereirad 1923 outeide
 
 02.
 
-§ 58
+§ 5º
 
-§ 68
+§ 6º
 
-§ 78
+§ 7º
 
 Art. 82
 
-**§ 19** - Não poderá reverter o aposentado que con tar mais de 65 (sessenta e cinco) anos de idade.
+**§ 1º** - Não poderá reverter o aposentado que con tar mais de 65 (sessenta e cinco) anos de idade.
 
-§ 28
+§ 2º
 
-**§ 38** -
+**§ 3º** -
 
 **Art. 29** - Ficam criados 06 (seis) cargos de Promotor de Justiça de terceira entrância, na Comarca de João Pessoa e 02 (dois) cargos de Promotor de Justiça, de terceira entrância, na Comarca de Campina Grande.
 

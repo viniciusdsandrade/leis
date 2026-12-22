@@ -207,7 +207,7 @@ ESTADO DA PARAlsA
 
 ESTADO DA PARAíBA
 
-**§ 10** O Corpo de Bombeiros Militar tem o prazo de 10 (dez) dias para realizar inspeção nas edificações, a partir da data de protocolo do requerimento mencionado no "caput" deste artigo, podendo ser prorrogado por mais lO (dez) dias.
+**§ 1º** O Corpo de Bombeiros Militar tem o prazo de 10 (dez) dias para realizar inspeção nas edificações, a partir da data de protocolo do requerimento mencionado no "caput" deste artigo, podendo ser prorrogado por mais lO (dez) dias.
 
 § 2" Nas áreas de risco, a inspeção acontecerá em decorrência de fatores naturais, humanos ou mistos.
 
@@ -215,7 +215,7 @@ ESTADO DA PARAíBA
 
 **Art. 15.** Na inspeção das edificações, será elaborado pel" Vistoriador o Laudo Técnico de Vistoria (LTV) fazendo nele constar o cumprimento das exigências estabelecidas nesta Lei, nas NT's e em outras normas de segurança contra incêndio e pânico aplicadas pelo CI:lMPB.
 
-**§ 10** Verificado, na inspeção, o cumprimento das exigências, o CBMPB emitirá O Certificado de Aprovação à pessoa fisica ou IUrídica responsável, a qualquer título, pela edificação ou por sua administração, o qual:
+**§ 1º** Verificado, na inspeção, o cumprimento das exigências, o CBMPB emitirá O Certificado de Aprovação à pessoa fisica ou IUrídica responsável, a qualquer título, pela edificação ou por sua administração, o qual:
 
 I - terá validade por até OI (um) ano, a contar do dia da emissão;
 
@@ -253,7 +253,7 @@ houver recusa ou impossibilidade em assiná-lo, o Vistoriador certificará a oco
 
 **Art. 18.** A competência para instauração do pro\Cedimento administrativo é do Diretor de Atividades Técnicas ou do Comandante da Unidade da área onde se registrou a infração.
 
-**§ 10** As autoridades previstas no "caput" deste artigo, em conformidade com o previsto no Art. 2°, mc. VI, da Lei 8.444/07, determinarão a instauração do procedimento administrativo.
+**§ 1º** As autoridades previstas no "caput" deste artigo, em conformidade com o previsto no Art. 2°, mc. VI, da Lei 8.444/07, determinarão a instauração do procedimento administrativo.
 
 **§ 2°** Instaurado o procedimento, o autuado será not1iicado por ciência no processo, via postal com aviso de recebimento (AR) ou outro meio que assegure a certeza da ciência, para apresentar suas razóes de defesa.
 
@@ -279,7 +279,7 @@ IV - fazer-se assistir, facultativamente, por advogado legitimamente constituíd
 
 **Art. 23.** A autoridade competente que preside o procedimento determinará, no ato de homologação do auto de infração, a notitlcação do interessado para ciência da decisão.
 
-**§ 10** Devem ser objeto de notitlcação os atos do procedimento de que resultem, para o interessado, imposição de deveres, ônus e sanções.
+**§ 1º** Devem ser objeto de notitlcação os atos do procedimento de que resultem, para o interessado, imposição de deveres, ônus e sanções.
 
 § 2" A notitlcação deverá conter:
 
@@ -513,7 +513,7 @@ Seção m Do Conselho Técnico Deliberativo
 
 **Art. 44.** O Conselho Técnico Deliberativo será composto por três Oficiais e presidido por Oficial Superior.
 
-**§ 10** Caberá ao Comandante Geral do Corpo Jc Bombeiros Mílitar a nomeação dos membros do Conselho Técníco - Deliberativo.
+**§ 1º** Caberá ao Comandante Geral do Corpo Jc Bombeiros Mílitar a nomeação dos membros do Conselho Técníco - Deliberativo.
 
 § 2" O Conselho Técnico Deliberativo poderá requisitar apoio técnico, quando da análise e julgamento procedimentos administrativos e em outras situações que necessitem de parecer na área da segurança contra incêndio, explosão e controle pânico.
 

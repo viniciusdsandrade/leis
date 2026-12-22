@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 42415/1988 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24430"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20182.pdf"
 sha256_fonte: "20943b614d297ac4b78e827d659e371d31d14065ee347b4decae4be8ff11d8bd"
-sha256_texto: "f8402d9198f9a9dbc34ffec2f949dbcae0984bd16593f50766c84bfa7b559099"
+sha256_texto: "6e9410527b192b231310250bed579ac9db4851c9b579d01a7fcf3178120ff214"
 baixado_em: "2026-12-07"
 ---
 
@@ -37,13 +37,13 @@ LEI COMPLEMENTAR Nº 182 Dispoe sobre a urbanizaçao da orla do Rio Guaiba, entr
 
 **Art. 4º** - Fica autorizado para concessão de uso as áreas EE1, EE2, EE3, EE5, EE6, EE7, EE8, EE9, EE10, EE11 e EE12.
 
-**§ 19** - As atividades e equipamentos admitidos nas referidas áreas, objeto de concessão de uso, serão as previstas no item 5.4. do Anexo I. ..... 042415.88.8x NCR DOE 03-10-88 33
+**§ 1º** - As atividades e equipamentos admitidos nas referidas áreas, objeto de concessão de uso, serão as previstas no item 5.4. do Anexo I. ..... 042415.88.8x NCR DOE 03-10-88 33
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE
 
 **§ 2°** - Fica destinada à instalação da Delegacia da Capitania dos Portos a área EE4, por concessão. os requisitos para concessão de uso,
 
-**§ 39** - Entre constará a apresentação do Projeto dentro das diretrizes do Pro jeto Básico e Paisagístico da orla do rio Guaíba - Projeto Praia do Guaíba.
+**§ 3º** - Entre constará a apresentação do Projeto dentro das diretrizes do Pro jeto Básico e Paisagístico da orla do rio Guaíba - Projeto Praia do Guaíba.
 
 **Art. 5º** - A urbanização decorrente desta Lei rege Urba- Regime
 

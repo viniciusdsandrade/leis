@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa de
 
 **Art. 4º** - As gratificações e os mencionados no art. 19, serão reajustados no mesmo período e índi ces da Administração Direta do Estado.
 
-**Art. 59** - As despesas decorrentes da apli cação desta Lei, correrão à conta da dotação orçamentária própria, suplementada, se necessário.
+**Art. 5º** - As despesas decorrentes da apli cação desta Lei, correrão à conta da dotação orçamentária própria, suplementada, se necessário.
 
 Offcial do dia 14 / 04/P2 Diário Pub'Icado nº2513
 
@@ -37,9 +37,9 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 02.
 
-**Art. 60** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 19 de fe vereiro de 1992.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 19 de fe vereiro de 1992.
 
-**Art. 70** - Revogam-se as disposições em con trário. Governo do Estado de Rondônia, Palácio do em 10 de abril de 1992, 1049 da República. OSWALDO PIANA FILHO Governador
+**Art. 7º** - Revogam-se as disposições em con trário. Governo do Estado de Rondônia, Palácio do em 10 de abril de 1992, 1049 da República. OSWALDO PIANA FILHO Governador
 
 RONDÔNIA GOVERNO DO ESTADO DE
 

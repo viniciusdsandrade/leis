@@ -89,13 +89,13 @@ VII - a saída de vasilhames vazios em devolução ao estabeleci mento de origem
 
 - 4 =
 
-**§ 19** - A alíquota que vier a ser fixada poderá ser reajus tada, no 19 semestre do exercicio de 1967, de acôrdo com os resultados da arrecadaçã, ... (VETADO).
+**§ 1º** - A alíquota que vier a ser fixada poderá ser reajus tada, no 19 semestre do exercicio de 1967, de acôrdo com os resultados da arrecadaçã, ... (VETADO).
 
-**§ 29** - Nos casos de saída de mercadoria para outro Estado a alíquota aplicável não excederá o limite fixado pelo Senado Federal.
+**§ 2º** - Nos casos de saída de mercadoria para outro Estado a alíquota aplicável não excederá o limite fixado pelo Senado Federal.
 
 § 3Q - Para efeito de determinação da alíquota aplicavel, será considerada operação intera a venda a consumidor, qualquer que seja o lugar de seu domicílio.
 
-**Art. 69** - À base de cálculo do impôsto é:
+**Art. 6º** - À base de cálculo do impôsto é:
 
 I - o preço da mercadoria, inclusive despesas acessórias debitadas ao destinatário ou comprador, nos casos de saída a título oneroso;
 
@@ -111,11 +111,11 @@ V - nos demais casos, o preço vigente para a mercadoria similar, no mercado ata
 
 - 5 - e incertos.
 
-**Art. 70** - O montante de impôsto sôbre produtos industrializados, de competência da União, são integra a base de cálculo definida no artigo anterior:
+**Art. 7º** - O montante de impôsto sôbre produtos industrializados, de competência da União, são integra a base de cálculo definida no artigo anterior:
 
 I - quando a operação constitua fato gerador de: ambos os tributos; II . no caso previsto no art. 53, $ 10, inciso II, do Códi go Tributário Nacional.
 
-**Art. 89** - Quando o industrial ou comerciante atacadista fôr também responsável pelo tributo, na qualidade de contribuinte substituto, o impôsto será calculado sôbre:
+**Art. 8º** - Quando o industrial ou comerciante atacadista fôr também responsável pelo tributo, na qualidade de contribuinte substituto, o impôsto será calculado sôbre:
 
 I - o preço de venda no varejo, excluído o impôsto sôbre produtos industrializados, no caso de mercadorias compreendidas no inciso II do art. 79;
 
@@ -125,7 +125,7 @@ III - o preço de venda do industrial ou comerciante ataca - dista, acrescido de
 
 **Parágrafo único** - As notas fiscais, para os efeitos deste artigo, consignarão, destacadamente, o valor tributável da operação do industrial ou comerciante atacadista e o da operação do contribuinte substituído.
 
-**Art. 99** - O impôsto poderá ser calculado sôbre o valor es timado da venda do contribuinte quando:
+**Art. 9º** - O impôsto poderá ser calculado sôbre o valor es timado da venda do contribuinte quando:
 
 I - o estabelecimento realizar operações tributáveis em valor total mensal inferior a 10 vêzes o maior salário mínimo em vigor no Estado:
 
@@ -135,7 +135,7 @@ III - a critério da autoridade fiscal, se tornar convenien-
 
 - 6 - te para defesa do interêsse do fisco.
 
-**§ 19** - Para efeito de estimativa do valor das vendas a au toridade fiscal tera em conta;
+**§ 1º** - Para efeito de estimativa do valor das vendas a au toridade fiscal tera em conta;
 
 I - o período mais significativo para o tipo de atividade do contribuinte;
 
@@ -145,7 +145,7 @@ III - a média das despesas fixas no período anterior;
 
 IV - o lucro estimado, calculado sôbre os valôres constantes dos incisos II e III.
 
-**§ 29** - O valor estimado das vendas constará de ato da autoridade fiscal, para períocos determinados e servirá como limite mínimo de tributação ou como base definitva para o período, conforme esteja o contribuinte obrigado ou dispensado da escrita fiscal.
+**§ 2º** - O valor estimado das vendas constará de ato da autoridade fiscal, para períocos determinados e servirá como limite mínimo de tributação ou como base definitva para o período, conforme esteja o contribuinte obrigado ou dispensado da escrita fiscal.
 
 #### CAPÍTULO IV Do Recolhimento do Impôsto
 
@@ -197,11 +197,11 @@ II - qualquer possuidor com relação à mercadoria cuja posse mantiver para fin
 
 III - o leiloeiro, com relação à mercadoria que vender por conta alheia.
 
-**§ 19** - Poderá, ainda, o Poder Executivo atribuir a condição de contribuinte substituto aos industriais e comerciantes atacadistas, em
+**§ 1º** - Poderá, ainda, o Poder Executivo atribuir a condição de contribuinte substituto aos industriais e comerciantes atacadistas, em
 
 -9 - relação as vendas efetuadas aos comerciantes varejistas, inclusive feirantes e ambulantes.
 
-**§ 29** - O contribuinte substituto sub-roga-se em todos os direitos e obrigações do contribuinte originário.
+**§ 2º** - O contribuinte substituto sub-roga-se em todos os direitos e obrigações do contribuinte originário.
 
 #### CAPÍTULO VI Da Restituição
 
@@ -237,7 +237,7 @@ IX - valor do impôsto devido;
 
 x - nome do impressor, seu endereço, inscrição no Estado, quantidades de talões e de notas fiscais, série, número da primeira e da últi ma nota impressa, mês e ano da impressão, número e data da autorização para impressão e neme da repartição que a concedeu.
 
-**§ 19** - A utilização e autenticação das notas-fiscais obedecerão as normas que forem estabelecidas em regulamento.
+**§ 1º** - A utilização e autenticação das notas-fiscais obedecerão as normas que forem estabelecidas em regulamento.
 
 **§ 29** - As Notas-Fiscais constituirão talonário de no máxi mo 50 (cinquenta) exemplares de numeração contínua, que deverá ser reiniciada quando atingir 999.999. $ 39 - O Poder Executivo poderá permitir a emissão de notas-fiscais avulsas, nos casos e na forma estabelecidos no regulamento.
 
@@ -271,11 +271,11 @@ GOVERNO DA PARAÍBA - 12 -
 
 **Art. 29** - Cada estabelecimento, seja matriz, fifial, depósito, agência ou representante, terá escrituração fiscal propria, vedad a sua centralização, inclusive no estabelecimento matriz.
 
-**§ 19** - Os livros e os documentos que serviram de base à sua escrituração serão conservados durante o prazo de cinco anos nos próprios estabelecimentos para serem exibidos à fiscalização, quando exigidos.
+**§ 1º** - Os livros e os documentos que serviram de base à sua escrituração serão conservados durante o prazo de cinco anos nos próprios estabelecimentos para serem exibidos à fiscalização, quando exigidos.
 
 § 2¢ - Nos casos de transferência de firma ou local, fei tas as necessárias anotações, continuarão a ser usados os mesmos livros fis cais, salvo motivo especial, a critério da repartição fiscalizadora.
 
-**§ 30** - O prazo previsto no parágrafo primeiro dêste artigo interrompe-se por qualquer exigência fiscal relacionada com as opera - ções a que se refiram os livros ou os documentos ou com os créditos tributá rios dêles decorrentes.
+**§ 3º** - O prazo previsto no parágrafo primeiro dêste artigo interrompe-se por qualquer exigência fiscal relacionada com as opera - ções a que se refiram os livros ou os documentos ou com os créditos tributá rios dêles decorrentes.
 
 **Art. 30** - A escrituração dos livros será mantida rigoro samente em dia, devendo o lançamento de documentos fiscais relativos a en - trada ou à saída de mercadoria estar formalizada no prazo máximo de 3 (três) dias, contado da emissao do documento fiscal de saída ou do recebimento do documento fiscal de entrada.
 
@@ -365,9 +365,9 @@ II - Expedii Nota Fiscal para acompanhar a mercadoria saída do estabelecimento.
 
 **Art. 44** - As mercadorias transportadas por emprêsas ferro viárias, em vagões arrendados, com carga sob responsabilidade do arrendatário, serão conduzidos da estação ferroviária a seu destino acompanhadas da Nota Fiscal de origem.
 
-**§ 10** - Havendo impossibilidade do transporte em uma só viagem, a mercadoria retirada será acompanhada de memorando expedido pelo pro prietário da mercadoria ao chefe da estação ferroviária e da Nota Fiscal de origem.
+**§ 1º** - Havendo impossibilidade do transporte em uma só viagem, a mercadoria retirada será acompanhada de memorando expedido pelo pro prietário da mercadoria ao chefe da estação ferroviária e da Nota Fiscal de origem.
 
-**§ 20** - O memorando a que se refere o parágrafo anterior será expedido em ¿ vias, segundo modêlo fixado em regulamento, ficando a za via arquivada na estação ferroviária e a la, depois de visada, em poder do responsável pelo veículo.
+**§ 2º** - O memorando a que se refere o parágrafo anterior será expedido em ¿ vias, segundo modêlo fixado em regulamento, ficando a za via arquivada na estação ferroviária e a la, depois de visada, em poder do responsável pelo veículo.
 
 **Art. 45** - Quando o transporte de mercadorias constantes de um mesmo documento fiscal exigir a utilização de dois ou mais veículos, o documento fiscal deverá acompanhar o primeiro veículo, devendo constar do manifesto de cada um a quantidade e características da mercadoria transporta da, o número e data da Nota Fiscal de origem.
 
@@ -375,7 +375,7 @@ II - Expedii Nota Fiscal para acompanhar a mercadoria saída do estabelecimento.
 
 **Art. 46** - Os contribuintes definidos nesta lei, os Armazéns Gerais e as emprêsas de transporte são obrigados a inscrever seus estabelecimentos na repartição fiscal de sua jurisdição.
 
-**§ 19** - A inscrição consistira no preenchimento de formulário de modêlo próprio que será acompanhado da documentação exigida pelo regulamento.
+**§ 1º** - A inscrição consistira no preenchimento de formulário de modêlo próprio que será acompanhado da documentação exigida pelo regulamento.
 
 § 2Q - Para identificação do contribuinte sera adotado sistema de numeração adequado, podendo ser utilizado o número de inscrição previsto no Cadastro Geral de Contribuintes instituído pelo Govêrno Federal nos termos da lei n° 4.503, de 30 de novembro de 1964.
 
@@ -493,19 +493,19 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 **Art. 63** - Serão apreendidas e apresentadas à repartição competente, mediante as formalidades legais, as Mercadorias, Notas Fiscais e quias em contravenção as disposições da legislação do impôsto de circulação e tôdas as coisas móveis que forem necessárias à comprovação das infrações.
 
-**§ 19** - Se não fôr possível efetuar a remoção das mercado - rias ou objetos apreendidos, o apreensor, tomadas as necessárias cuatelas, incumbirá da sua guarda ou depósito pessoa idônea ou o próprio infrator, mediante têrmo de depósito.
+**§ 1º** - Se não fôr possível efetuar a remoção das mercado - rias ou objetos apreendidos, o apreensor, tomadas as necessárias cuatelas, incumbirá da sua guarda ou depósito pessoa idônea ou o próprio infrator, mediante têrmo de depósito.
 
-**§ 29** - Se a prova das faltas existentes em livros ou documentos, fiscais ou comerciais, ou verificadas através dêles, independer da verificação da mercadoria, será feita a apreenção somente do documento que conte ver a infração ou que comprovar a sua existência.
+**§ 2º** - Se a prova das faltas existentes em livros ou documentos, fiscais ou comerciais, ou verificadas através dêles, independer da verificação da mercadoria, será feita a apreenção somente do documento que conte ver a infração ou que comprovar a sua existência.
 
 **Art. 64** - Havendo prova ou suspeita fundada, de que as coisas a que se refere o artigo anterior se encontram em residência particular ou em dependência de estabelecimento comercial, industrial, profissional ou qualquer outro utilizado como moradia, tomadas as necessárias cautelas para evi - tar a sua remoção clandestina será promovida a busca e apreensão judicial, se o morador ou detenter, pessoalmente intimado, recusar-se a fazer a sua entrega.
 
 **Art. 65** - No caso de suspeita de estarem em situação irregular as mercadorias que devam ser expedidas nas estações de emprêsas ferroviá rias, fluviais, maritinas ou aéreas, serão tomadas, pela emprêsa transportadora, as medidas necessárias à retenção dos volumes na estação do destino.
 
-**§ 10** - As emprêsas a que se refere êste artigo farão imedi ata comunicação do fato ao órgão fiscalizador do lugar de destino e aquardarão
+**§ 1º** - As emprêsas a que se refere êste artigo farão imedi ata comunicação do fato ao órgão fiscalizador do lugar de destino e aquardarão
 
 - 23 - durente cinco dias úteis, as providências respectivas.
 
-**§ 20** - Se a suspeita ocorrer na ocasião da descarga, a emprêsa transportadora agirá pela forma indicada no final dêste artigo e no seu parágrafo 10.
+**§ 2º** - Se a suspeita ocorrer na ocasião da descarga, a emprêsa transportadora agirá pela forma indicada no final dêste artigo e no seu parágrafo 10.
 
 **Art. 66** - As mercadorias apreendidas poderão ser restitui das antes do julgamento definitivo do processo, a requerimento da parte, depois de sanadas as irregularidades que notivaram a apreensão e mediante depósi to, na repartição competente, do valor do impôsto e do máximo da multa aplicá vel, ou prestação de fiança idónea, quando cabível, ficando retidos os espéci mes necessários ao esclarecimento do processo.
 

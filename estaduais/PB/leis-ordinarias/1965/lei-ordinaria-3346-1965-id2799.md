@@ -31,11 +31,11 @@ PUBLICADO NO D. OFICIAL DESTA DAJA En 221 765 Raspens: 22-8:65g
 
 - 2 - jetivos, de modo que as atividades-fins, ou de administração espe cifica, da RTP permaneçam controladas e supervisionadas pela Secre taria de Educação e Cultura, entrosando-se, estreita e harmônica - mente, con as suas atividades-meios, ou de administração geral, co mo unidade burocratica. Art. Iº - Os atuais cargos e funções, lotados n a RIP, serão enquadrados, de acôrdo com a classificarão estabelecida no Anexo II, aproveitados os servidores que já vêm exercendo funções correspondentes na emissora oficial.
 
-**§ 12** - No prazo de trinta (70) dias, a contar da publicação desta Lei, o Poder Executivo expedirá Decreto estabelecen do o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
+**§ 1º** - No prazo de trinta (70) dias, a contar da publicação desta Lei, o Poder Executivo expedirá Decreto estabelecen do o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
-**§ 22** - O enquadramento referido no parágrafo proce - dente será levado a efeito por um Grupo de Trabalho, designado pe lo Chefe do Executivo e constituido de dois (?) funcionários está veis da Secretaria de Educação e Cultura, de reconhecida experiência e tirocínio de administração no Servico Público, sob a presi - dência de um tecnico da Secretaria de Estado da Administracao Geral.
+**§ 2º** - O enquadramento referido no parágrafo proce - dente será levado a efeito por um Grupo de Trabalho, designado pe lo Chefe do Executivo e constituido de dois (?) funcionários está veis da Secretaria de Educação e Cultura, de reconhecida experiência e tirocínio de administração no Servico Público, sob a presi - dência de um tecnico da Secretaria de Estado da Administracao Geral.
 
-**§ 30** - No enquadramento, serão observados os crité - rios de natureza, complexidade e grau de responsabilidade das tare fas especificamente atribuidas, atualmente, a cada servidor. § Le - Uma vez publicado o Decreto de enquadramento, o órgão competente da Secretaria de Estado da Administrarao Geral fará a apostila declaratória da classificarão dos títulos dos servidores nominalmente relacionados.
+**§ 3º** - No enquadramento, serão observados os crité - rios de natureza, complexidade e grau de responsabilidade das tare fas especificamente atribuidas, atualmente, a cada servidor. § Le - Uma vez publicado o Decreto de enquadramento, o órgão competente da Secretaria de Estado da Administrarao Geral fará a apostila declaratória da classificarão dos títulos dos servidores nominalmente relacionados.
 
 Art. 5e - Para efeito de revisão de proventos, assegu rada em virtude da Lei no 1.851, de 10 de setembro de 1958, serão igualmente, apostilados os títulos dos servidores que já se encon-
 

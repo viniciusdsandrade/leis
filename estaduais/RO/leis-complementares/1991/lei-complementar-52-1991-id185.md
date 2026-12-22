@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA, fa ço saber que a Assembléia Legislativa d
 
 **§ 3º** - Os resultados decorrentes das aproximações sucessivas de que trata o parágrafo anterior, se rão submetidas à aprovação do Poder Legislativo Estadual.
 
-**§ 40** - Os investimentos públicos e pri vados, no Estado de Rondônia, deverão ser aplicados em conso nância com as diretrizes do Zoneamento Sócio-Econômico-Ecoló gico de Rondônia.
+**§ 4º** - Os investimentos públicos e pri vados, no Estado de Rondônia, deverão ser aplicados em conso nância com as diretrizes do Zoneamento Sócio-Econômico-Ecoló gico de Rondônia.
 
 **Art. 2º** - A primeira aproximação do Zo
 
@@ -71,21 +71,21 @@ VI - Zona 6 - Caracterizada pela restri ção ou impossibilidde de propriedades 
 
 06- propriatórios.
 
-**Art. 49** - Caberá ao Poder Executivo a implantação propriamente dita da primeira aproximação do Zonea mento Sócio-Econômico-Ecológico de Rondônia, bem como de suas aproximações sucessivas, bem assim, a implementação das ações requeridas quanto à disposição prática do aproveitamento ra cional da oferta ambiental de cada zona, através de manejo au to-sustentado dos recursos naturais, obedecendo os critérios de conservação e preservação da natureza, articulando-se, no que couber, com organismos públicos federais, organizações não governamentais nacionais, estrangeiras e a sociedade civil or ganizada.
+**Art. 4º** - Caberá ao Poder Executivo a implantação propriamente dita da primeira aproximação do Zonea mento Sócio-Econômico-Ecológico de Rondônia, bem como de suas aproximações sucessivas, bem assim, a implementação das ações requeridas quanto à disposição prática do aproveitamento ra cional da oferta ambiental de cada zona, através de manejo au to-sustentado dos recursos naturais, obedecendo os critérios de conservação e preservação da natureza, articulando-se, no que couber, com organismos públicos federais, organizações não governamentais nacionais, estrangeiras e a sociedade civil or ganizada.
 
 **Parágrafo único** - Fica a Secretaria de Estado do Planejamento e Coordenação Geral - SEPLAN, responsá vel pela promoção das aproximações sucessivas do zoneamento, referidas no $ 20 do art 10 desta Lei Complementar, assim co mo, pelo ordenamento e destinação dos recursos fundiários, em articulações com os órgãos públicos federais e estaduais afins e o concurso da sociedade civil organizada.
 
-**Art. 50** - Nos termos do artigo 228, da Constituição Estadual, são áreas de permanente interesse eco lógico do Estado, cujos atributos essenciais serão preservados, as unidades de preservação e conservação de âmbito federal, le galmente instituídas em Rondônia.
+**Art. 5º** - Nos termos do artigo 228, da Constituição Estadual, são áreas de permanente interesse eco lógico do Estado, cujos atributos essenciais serão preservados, as unidades de preservação e conservação de âmbito federal, le galmente instituídas em Rondônia.
 
 **Parágrafo único** - O Estado, através da Secretaria de Estado do Planejamento e Coordenação Geral-SEPIAN, em articulação com os órgãos federais competentes, poderá pro mover a delimitação e demarcação topográfica das áreas das uni dades de preservação e conservação federais que ainda não ti verem seus limites definidos e materializados em campo, bem como a manutenção das picadas topográficas nos perímetros de limitados de suas superfícies.
 
-**Art. 60** - De acordo com o disposto artigo 18 das Disposições Constitucionais Transitórias da Cons tituição Estadual, o Poder Executivo implantará, implementará e gerenciará as unidades de preservação e conservação, de âm
+**Art. 6º** - De acordo com o disposto artigo 18 das Disposições Constitucionais Transitórias da Cons tituição Estadual, o Poder Executivo implantará, implementará e gerenciará as unidades de preservação e conservação, de âm
 
 07. bito Estadual, cujas áreas estão preconizadas na primeira apro ximação do Zoneamento Sócio-Econômico-Ecológico de Rondônia, definidas no mapa citado no $ 1º do art. 19 desta Lei Comple mentar.
 
 **Parágrafo único** - As áreas das unidades de preservação e conservação de que trata este artigo serão delimitadas e demarcadas topograficamente, observando o dispos to nesta Lei Complementar, bem como os procedimentos e normas técnicas e legais vigentes, quanto aos serviços topográficos.
 
-**Art. 79** - O Poder Executivo regulamen tará a presente Lei Complementar, quanto à sua execução, e no prazo de 60 (sessenta) dias.
+**Art. 7º** - O Poder Executivo regulamen tará a presente Lei Complementar, quanto à sua execução, e no prazo de 60 (sessenta) dias.
 
 **Art. 89** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - A gratificação de que trata o "caput" deste artigo é apenas extensiva aos servidores estaduais estatutários, e que estejam diretamente envolvidos no atendimento pedagógico, na vigilância e na recuperação social do adolescente.
 
-**Art. 29** - Fica o Poder Executivo autoriza do a expedir decreto fixando a lotação numérica, por categoria funcional, dos servidores que fazem jús à gratificação de que tra ta a presente Lei Complementar.
+**Art. 2º** - Fica o Poder Executivo autoriza do a expedir decreto fixando a lotação numérica, por categoria funcional, dos servidores que fazem jús à gratificação de que tra ta a presente Lei Complementar.
 
-**Art. 30** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, de 1993, 105° da República. 30 de dezembro em OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, de 1993, 105° da República. 30 de dezembro em OSWALDO PIANA FILHO Governador
 
 12931 10 dia 30,12 125ł Pubicado no Diárlo Oficial

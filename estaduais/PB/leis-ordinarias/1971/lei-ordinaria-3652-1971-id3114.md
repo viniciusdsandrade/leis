@@ -35,13 +35,13 @@ Artigo 38 - Observado o disposto no artigo 58, inciso IV e § 12, o provimento d
 
 - 2 - so público de provas, no qual sômente poderão inscrever-se candidatos que tenham, pelo menos, Curso de Primeiro Ciclo de Nível Mé dio Completo e tenham sido préviamente aprovados em exame psico - técnico realizado para éste fim. Artigo 49 - O provimento dos cargos das Classes "AF-2", "AF-3", AF-4" e "AF-5" será feito mediante promoção,
 
-**§ 19** - A promoção poderá ocorrer por antiguidade , por merecimento simples e por merecimento absoluto, observado, em qualquer hipótese, o interstício mínimo de dois anos, na classe, contados do enquadramento de que trata esta Lei.
+**§ 1º** - A promoção poderá ocorrer por antiguidade , por merecimento simples e por merecimento absoluto, observado, em qualquer hipótese, o interstício mínimo de dois anos, na classe, contados do enquadramento de que trata esta Lei.
 
 **§ 2º** - 0 merecimento simples será apurado através de critérios que ponderem a assiduidade, a exação no cumprimento do dever, a produção, a produtividade, o esfôrço de aperfeiçoamen to do servidor e outros atributos funcionais.
 
-**§ 32** - Quando o número de candidatos ultrapassar o de cargos a serem providos por merecimento simples, deverá ser re alizada prova escrita de seleção entre os concorrentes.
+**§ 3º** - Quando o número de candidatos ultrapassar o de cargos a serem providos por merecimento simples, deverá ser re alizada prova escrita de seleção entre os concorrentes.
 
-**§ 42** - O merecimento absoluto será aferido através de prova escrita de conhecimentos e de pratica de serviço, na for ma definida em regulamento.
+**§ 4º** - O merecimento absoluto será aferido através de prova escrita de conhecimentos e de pratica de serviço, na for ma definida em regulamento.
 
 **§ 5º** - As promoções serão feitas, obrigatóriamente, até fim do primeiro semestre de cada ano.
 
@@ -49,7 +49,7 @@ Artigo 38 - Observado o disposto no artigo 58, inciso IV e § 12, o provimento d
 
 **§ 7º** - A promoção à Classe "AF-}" será feita, por antiguidade e merecimento simples, para os ocupantes da Classe "AF-2", que comprovem possuir curso de Primeiro Ciclo de Nível Mé dio Completo, e, por merecimento absoluto, para os ocupantes d a Classe "AF-1", que comprovem o mesmo nível de escolarização.
 
-**§ 82** - A promoção à Classe "AF-4" será feita, por antiguidade e merecimento simples, para os ocupantes da Classe
+**§ 8º** - A promoção à Classe "AF-4" será feita, por antiguidade e merecimento simples, para os ocupantes da Classe
 
 - 3 - "AF-3" que comproven possuir Curso de Segundo Ciclo Médio Completo e, por merecimento absoluto, para os ocupantes da Classe "AP-2" , que comprovem o mesmo nível de escolarização.
 

@@ -27,7 +27,7 @@ Art. 1ª - Fica criado, nêste Estado, o Ginásio Estadual de Guarabira, situado
 
 **Art. 31** - Ficam criados treze (13) cargos de Professor Catedrático, de provimento efetivo, (... VETADOQ), padrão "N", e correspondentes às cadeiras das diversas séries, devendo o poder publico fazer as nomeações à medida que funcionem as mesmas.
 
-**§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos previstos na Lei Organica do Ensino Secunda - rio•
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos previstos na Lei Organica do Ensino Secunda - rio•
 
 § 2e - Os catedráticos estão obrigados a ministrar nove (9) aulas semanais, sendo paga a aula excedente à razão de C$60,00(mog senta cruzeiros).
 
@@ -41,9 +41,9 @@ PUBLICADO NO D.O. DESTA PATA Rep. Ет.
 
 **Art. 5º** - O Ginásio Estadual de Guarabira instalar-se-á no prédio da Escola Técnica de Comércio "Santo Antônio" de Guarabira .
 
-**§ 12** - Não é permitida a cobrança de taxas seja qual fôr a sua natureza.
+**§ 1º** - Não é permitida a cobrança de taxas seja qual fôr a sua natureza.
 
-**§ 22** - ••• (VETADO).
+**§ 2º** - ••• (VETADO).
 
 **Art. 6º** - Fica o Govêrno do Estado autorizado a abrir crédito especial paña cobertura das despesas previstas na pre - sente Lei.
 

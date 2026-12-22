@@ -27,7 +27,7 @@ Art. 2ª - Fica autorizado o Govêrno do Estado a construir o prédio para sua i
 
 **Art. 4º** - Ficam criados treze (13) cargos de Professores Catedráticos, de provimento efetivo, respectivos às cátedras de que são fundadores, padrão "N", e correspon - dentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações (VETADO) .
 
-**§ 18** - Para o ato da nomeação serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do En sino Secundário.
+**§ 1º** - Para o ato da nomeação serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do En sino Secundário.
 
 **§ 2º** - Os professores estão obrigados a ministrar nove (9) aulas semanais, sendo-lhes paga a aula exceden te de acôrdo como se paga aos ditos Colégios Estaduais de Jo
 
@@ -41,11 +41,11 @@ ao Pessoa e de Campina Grande.
 
 **Art. 6º** - O Ginásio Estadual de Santa Rita instalar-se-á (VETADO) ... de conformidade com o que dispõe a presente Lei.
 
-**§ 18** - Poderá o Govêrno do Estado fazer acôr do com o Prefeito do Município, para em conjunto, manteren o Ginásio Estadual de Santa Rita.
+**§ 1º** - Poderá o Govêrno do Estado fazer acôr do com o Prefeito do Município, para em conjunto, manteren o Ginásio Estadual de Santa Rita.
 
 **§ 2º** - O Ginásio Estadual de Santa Rita será inteiramente gratuito, a modêlo do que ocorre con os Co légios Estadual de João Pessoa e de Campina Grande.
 
-**§ 38** - Não será permitida a cobrança de ta - xas, sejam quais forem a sua natureza.
+**§ 3º** - Não será permitida a cobrança de ta - xas, sejam quais forem a sua natureza.
 
 **Art. 7º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial para ocorrer com as despesas decorrentes com a execução da presente Lei.
 

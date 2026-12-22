@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3284932849/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25748"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20242.pdf"
 sha256_fonte: "0c78bb34074740c3f28fc88b9839cf0b98df4a843aea942d36a7a85f95e18726"
-sha256_texto: "924f046853f3db8ab67b491a77be27a3d45629371d95457ac00b61f128fb2d89"
+sha256_texto: "72137f05d99c9e7366492e948f9ec32e8d75564311e1fbae8adfc2b2eb5a7345"
 baixado_em: "2026-12-07"
 ---
 
@@ -101,17 +101,17 @@ L
 
 **Art. 5º** - O Direito Real rle (Iso spr:-linrlivirllJ:J]i7.8- do, preservando formas coletivas de titulaç~o e org8njzaç~0 rio ~s paço territorial, e concedido pelo prazo de trinta anos, prorrog~ do sempre que necessário.
 
-**§ 12** - Poderá ser concedi do o Di rei t:on"'~a]rJr~ Ihr) ~m em forma de fração ideal de terreno compreendida como a d ivi S.90d0 espaço entre os moradores.
+**§ 1º** - Poderá ser concedi do o Di rei t:on"'~a]rJr~ Ihr) ~m em forma de fração ideal de terreno compreendida como a d ivi S.90d0 espaço entre os moradores.
 
-**§ 22** - No caso da concessão em form8 rJe fr:'lç~qirlr~8] de terreno, caberá à organização de todos os moradores a a~ministração do espaço.
+**§ 2º** - No caso da concessão em form8 rJe fr:'lç~qirlr~8] de terreno, caberá à organização de todos os moradores a a~ministração do espaço.
 
-**§ 32** - A urbanização do eSl'aço, cO]0t:iv0 fi08r8 8 cargo da municipalidade.
+**§ 3º** - A urbanização do eSl'aço, cO]0t:iv0 fi08r8 8 cargo da municipalidade.
 
 **§ 4º** - A concessão do Direito Real de Uso ser~ acom panhada pela União das Associaç~es dos Moradores de Porto A]0~r~.
 
-**§ 52** - A concessão do Direito Real de IJso r'cs0Jv":r'- -se-á antes de seu termo, em favor da Administração Municil'81, se o beneficiário transferir, transmitir, ceder o imóvel a terceirr)s, 8. qualquer titulo, ou tornar-se proprietário de imóvel.
+**§ 5º** - A concessão do Direito Real de IJso r'cs0Jv":r'- -se-á antes de seu termo, em favor da Administração Municil'81, se o beneficiário transferir, transmitir, ceder o imóvel a terceirr)s, 8. qualquer titulo, ou tornar-se proprietário de imóvel.
 
-**§ 62** - Nas situaç~es previstas no parágrafo an~eri0r ou em caso de desuso, abandono e renúncia do beneficiário, à Administração Municipal fica reservado o direito de decidir sobre nova concessão, nos termos desta Lei.
+**§ 6º** - Nas situaç~es previstas no parágrafo an~eri0r ou em caso de desuso, abandono e renúncia do beneficiário, à Administração Municipal fica reservado o direito de decidir sobre nova concessão, nos termos desta Lei.
 
 **§ 7º** - VETADO.
 
@@ -141,9 +141,9 @@ Ato c1élsDisposições Or'!!,nntcns Cí'r'aise 'l'rnnsll:(H'lrl~:, o IIJ'HlÍr;
 
 iniciara o processo de urbanização das áreas.
 
-**§ 12** ~ No processo de concepção, elahoração, planp.- jamento e implementação da urbanização, ~ assegurada a participa ção dos interesses atrav~s de suas entidades comunitárias r~pr~= sentativas.
+**§ 1º** ~ No processo de concepção, elahoração, planp.- jamento e implementação da urbanização, ~ assegurada a participa ção dos interesses atrav~s de suas entidades comunitárias r~pr~= sentativas.
 
-**§ 22** - Na demarcação dos lotes, o Poder F:xec1Jt:ivo P. a comunidada da área poderão avaliar a possiblidade de rp.s0rvar es paços para a implantação de áreas verdes e equipamentos urbanos.-
+**§ 2º** - Na demarcação dos lotes, o Poder F:xec1Jt:ivo P. a comunidada da área poderão avaliar a possiblidade de rp.s0rvar es paços para a implantação de áreas verdes e equipamentos urbanos.-
 
 **Art. 92** - No processo de urbanização das áreas, l~i especifica determinará para as áreas funcionais os 1JSOS p~rmj~j- dos, como os indices de aproveitamento e outros indicadores urba- nisticos a vigorar na mesma. Parágrafo ~nico - Buscar-se-á respeitar, quando d~ interesse da comunidade, as atividades econ~micas locais vinculadas á moradia, como pequenas atividades comerciais, ind~stria do- m~stica, artesanato, oficinas de serviço e outros. A r t. 1O - Os d i s P o s i t i vos ri e s t a L p. j a p 1 i ~a m- s ..-~ ::) ~ - reas pertencentes ~ classe de bens dorniniais de proprip.dadp. plp.n8 ou de direitos reais do Municipio, de suas autarquias, fundaç~~s, empresas p~blicas e sociedades de economia mista.
 

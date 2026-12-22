@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Promulgada em 5 de abri
 fonte: "https://sapl.piresdorio.go.leg.br/norma/671"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/1990/671/lei_organica_municipal_05_de_abril_1990.pdf"
 sha256_fonte: "41cb212b33b5e9cf858b96ea7cfee120cefed0cb0d35822499af73400a21e077"
-sha256_texto: "28c7581ac4d8da5d673d10c32b9b23f23aaf35a437c2432a650471f31c039df9"
+sha256_texto: "1fbea819339ad59c678508c4d0695efb545299b6f86526bae101a97b54fba5a5"
 baixado_em: "2026-10-15"
 ---
 
@@ -381,7 +381,7 @@ político-administrativa do Município
 
 **§ 3º** - Os distritos e subdistritos, sendo de vila a sua ca" tegoria, têm o nome da respectiva sede.
 
-**§ 49** - A criação, fusão, desmembramento, incorporação e a supressão de distritos obedecerão à legislação estadual.
+**§ 4º** - A criação, fusão, desmembramento, incorporação e a supressão de distritos obedecerão à legislação estadual.
 
 **§ 5º** - Os limites do território do Município só poderão ser alterados na forma de lei estadual e quando seja preservado a unidade histórico-cultural do ambiente urbano.
 
@@ -935,7 +935,7 @@ d) aos sessenta e cinco anos de idade, se homem, sessenta, se mulher, com proven
 
 **§ 3º** - O tempo de serviço público federal, pal ou prestado na iniciativa privada será computado integralmente para os efeitos de aposentadoria e de disponibilidade.
 
-**§ 49** - Os proventos de aposentadoria serão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos - 22 -
+**§ 4º** - Os proventos de aposentadoria serão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos - 22 -
 
 servidores ativos, sendo também estendidos aos inativos quaisquer benefícios ou vantagens concedidos aos servidores ativos, inclusive quando decorrentes da transformação ou reclassificação de cargo ou função em que se deu a aposentadoria, na forma da lei.
 
@@ -1195,7 +1195,7 @@ VII - que fixar residência fora do Município;
 
 VIII - que deixar de tomar posse no prazo previsto nesta lei.
 
-**§ 19** - É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas ao Vereador, ou a percepção de vantagens indevidas.
+**§ 1º** - É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas ao Vereador, ou a percepção de vantagens indevidas.
 
 **§ 2º** - extingue-se o mandato, e assim o será declarado pelo Presidente da Câmara, quando ocorrer falecimento ou renúncia por escrito do Vereador. casos dos incisos I, II, VI e VII, a perda será
 
@@ -1251,13 +1251,13 @@ lei .
 
 **§ 2º** - Se algum suplente partidário não atender à convocação, ela será dirigida a outros suplentes do mesmo partido, pela ordem de votação obtida, até que se efetive a apresentação e posse de algum deles. S 3º - A convocação será dirigida ao suplente do partido ou coligação pela qual foi eleito e diplomado o titular.
 
-**§ 49** - Ocorrendo vaga e não havendo suplente, o Presidente da Câmara comunicará o fato, dentro de quarenta e oito horas, ao Tribunal Regional Eleitoral, para que seja feita eleição para preenchê-la, se faltarem quinze meses ou mais para o término do mandato.
+**§ 4º** - Ocorrendo vaga e não havendo suplente, o Presidente da Câmara comunicará o fato, dentro de quarenta e oito horas, ao Tribunal Regional Eleitoral, para que seja feita eleição para preenchê-la, se faltarem quinze meses ou mais para o término do mandato.
 
 **§ 5º** - O eleito nos termos do parágrafo anterior tomará posse de até três dias após a diplomação, para completar o tempo restante duração do cargo vago.
 
 **§ 6º** - O compromisso e a posse dos suplentes ocorrerão apenas na primeira vez em que se apresentarem para o exercício do mandato serão observadas as mesmas formalidades indicadas para a posse dos Vereadores.
 
-**§ 79** - O suplente, para licenciar-se, precisa antes tomar POSSeiẠạii
+**§ 7º** - O suplente, para licenciar-se, precisa antes tomar POSSeiẠạii
 
 **Art. 82** - O suplente, no exercício do mandato, fará juz à remuneração devida qualquer Vereador, na forma regulada no regimento interno.
 
@@ -1681,7 +1681,7 @@ VII - ser alfabetizado.
 
 **§ 1º** - Ocorrendo a vacância no terceiro ano do período de governo, a eleição para ambos os cargos será feita trinta dias depois de aberta a última vaga, pela Câmara Municipal, na forma da lei.
 
-**§ 29** - Ocorrendo a vacância no último ano do período de governo, observar-se-á a regra do § 2º do art. 112 desta lei. 9 3º - Em qualquer dos casos, os eleitos completarão o período de seus antecessores.
+**§ 2º** - Ocorrendo a vacância no último ano do período de governo, observar-se-á a regra do § 2º do art. 112 desta lei. 9 3º - Em qualquer dos casos, os eleitos completarão o período de seus antecessores.
 
 **Art. 114** - O Prefeito Municipal e o Vice-Prefeito não poderão:
 
@@ -1861,7 +1861,7 @@ II - tratamento de doença, devidamente comprovada.
 
 **§ 2°** - O Prefeito licenciado para tratar de interesse particular perderá a remuneração. ao Vice-Prefeito,
 
-**§ 39** - O disposto neste artigo aplica-se quando no exercício do cargo de Prefeito.
+**§ 3º** - O disposto neste artigo aplica-se quando no exercício do cargo de Prefeito.
 
 ##### Seção IV Dos Secretários Municipais
 
@@ -2041,7 +2041,7 @@ I - não incide sobre a transmissão de bens ou direitos patrimônio de pessoa j
 
 II - compete ao Município da situação do bem.
 
-**§ 29** - Lei complementar federal fixará as alíquotas máximas dos impostos previstos nos incis os III e IV, e poderá excluir da incidência do imposto previsto no inciso IV as exportações de serviços para o exteriorạiạ
+**§ 2º** - Lei complementar federal fixará as alíquotas máximas dos impostos previstos nos incis os III e IV, e poderá excluir da incidência do imposto previsto no inciso IV as exportações de serviços para o exteriorạiạ
 
 ##### Seção IV Da Participação do MunicÍpio nos Tributos Federais e Estaduais
 
@@ -2175,7 +2175,7 @@ VIII - a utilização, sem autorização legislativa específica, de recursos do
 
 IX - a instituição de fundos de qualquer natureza sem prévia autorização legislativa.
 
-**§ 19** - Nenhum investimento que ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+**§ 1º** - Nenhum investimento que ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
 
 **§ 2º** - Os créditos especiais e extraordinários terão vigên- exercício financeiro em que forem autorizados, salvo se o ato cia no de autorização for promulgado nos últimos quatro meses daquele exer- - 65 -
 
@@ -2309,7 +2309,7 @@ IV - ação danosa ao meio ambiente. - O Município não permitirá o monopólio
 
 **§ 8º** - O Município estimulará e incentivará o cooperativismc e o associativismo, como formas de desenvolvimento sócio-econômico e assegurará o estabelecido nos $5 2º e 49 do art. 174 da Constituiçãc Federal, para as atividades de garimpo em seu território.
 
-**§ 99** - O Município dispensará às microempresas e às empresas assim definidas em lei, tratamento jurídico dife- porte, de pequeno - 70 -
+**§ 9º** - O Município dispensará às microempresas e às empresas assim definidas em lei, tratamento jurídico dife- porte, de pequeno - 70 -
 
 renciado, visando a incentivá-las pela simplificação de suas obrigações, ou pela redução ou eliminação destas por meio de lei.
 
@@ -2659,7 +2659,7 @@ V - dignidade e qualidade do atendimento. 9 28 - O dever do Município não isen
 
 **§ 3º** - As ações e serviços de saúde são de relevância pública, cabendo ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser fei- serviços públicos e, complementarmente, ta, preferencialmente, por por serviços privados. vedada qualquer tipo de cobrança ao usuário pela
 
-**§ 49** - É prestação de serviços de assistência à saúde mantidos pelo Poder Público ou de serviços privados contratados ou conveniados com o Sistema Único de Saúde.
+**§ 4º** - É prestação de serviços de assistência à saúde mantidos pelo Poder Público ou de serviços privados contratados ou conveniados com o Sistema Único de Saúde.
 
 **§ 5º** - São vedadas:
 

@@ -31,21 +31,21 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 4º** - Fican criados vinte cargos de Catedrático, pa drão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, correspondentes às diversas cadeiras, devendo tais nomeações serem feitas à medida que as mesmas venham a funcionar.
 
-**§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos de que trata a Lei Orgânica do Ensino Secundário.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos de que trata a Lei Orgânica do Ensino Secundário.
 
-**§ 22** - 0 Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de Ensino Secundário.
+**§ 2º** - 0 Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de Ensino Secundário.
 
 CALO MO BO LESTA CATA 28: 10 /1961
 
 GOVERNO DA PARAÍBA
 
-**§ 38** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de "pro-labore".
+**§ 3º** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de "pro-labore".
 
 **Art. 5º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Padrão "r", de um Secretário, Padrão "R" e de um Bibliotecário-Arquivista, Padrao "M", cargos isolados de provimento efetivo.
 
 **§ 1º** - As nomeaçoes em carater efetivo dependerão das condiçoes especificas dos candidatos.
 
-**§ 28** - Demais funcionários imprescindíveis serao aproveitados dos Quadros do Funcionalismo Publico Estadual.
+**§ 2º** - Demais funcionários imprescindíveis serao aproveitados dos Quadros do Funcionalismo Publico Estadual.
 
 **Art. 6º** - O Colégio Estadual de Cajazeiras será inteiramente gratuito, nao sendo permitida a cobrança de taxas.
 

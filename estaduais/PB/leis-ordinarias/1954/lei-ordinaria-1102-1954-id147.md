@@ -29,7 +29,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **§ 1º** - Essa remuneração se compoe de dois ter ços (2/3) dos vencimentos do padrão, acrescido de quotas propor cionais, até o máximo de vinte (20), obedecendo à escala cons - tante da Le1 n° 250, de 9 de dezembro de 1948, e de acôrdo com a tabela anexa.
 
-**§ 20** - As despesas constantes da presente Lei
+**§ 2º** - As despesas constantes da presente Lei
 
 Publicada no DIARIC CFICIAL desta data. GABINETE CIVIL, 10-dezembro-1954
 

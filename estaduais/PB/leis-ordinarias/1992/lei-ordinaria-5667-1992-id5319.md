@@ -33,13 +33,13 @@ CARNIE CIVIL DO GOVEGNADOR
 
 -2-
 
-**§ 18** - A diferença do valor das 02 (duas) Aeronaves do Estado da Paraíba, em relação ao valor da Aeronave que será adquirida pelo Poder público da firma ARISTEK - Comércio e Aeronáutica Ltda., serão pagas pelo Estado da Paraíba, à mencionada Empresa, da seguinte forma:
+**§ 1º** - A diferença do valor das 02 (duas) Aeronaves do Estado da Paraíba, em relação ao valor da Aeronave que será adquirida pelo Poder público da firma ARISTEK - Comércio e Aeronáutica Ltda., serão pagas pelo Estado da Paraíba, à mencionada Empresa, da seguinte forma:
 
 I - O valor de Cr$ 1.114.417.500,00 (hum bilhão, cento e quatorze milhões, quatrocentos e dezessete mil e quinhen tos cruzeiros), será pago, em moeda corrente nacional, na data da entrega da Aeronave CHEYENNE III ao Governo do Estado da pacaiba, no Aeroporto Castro Pinto, no Hangar pertencente ao Estado e após a aprovação técnica da Comissão designada pelo Governo.
 
 II - O restante do pagamento será feito em 10 (dez) parcelas mensais de igual valor, devidamente corrigidas pe la TR ou por outro índice oficial que porventura vier a substituí-la, por determinação legal, vencendo-se a primeira 05 (cinco) meses após o pagamento da parcela inicial referida no inciso I.
 
-**§ 28** - Poderá o Estado da Paraíba, se lhe convier, iniciar o pagamento das parcelas previstas no inciso II, do parágrafo primeiro, do art. 29, antes de decorrido o prazo de carência de 05 (cinco) meses, estabelecido neste artigo.
+**§ 2º** - Poderá o Estado da Paraíba, se lhe convier, iniciar o pagamento das parcelas previstas no inciso II, do parágrafo primeiro, do art. 29, antes de decorrido o prazo de carência de 05 (cinco) meses, estabelecido neste artigo.
 
 **Art. 3º** - Ficam revogadas as disposições gerais ou especiais que disponham em contrário ou de forma diversa à ma téria contida na presente Lei.
 

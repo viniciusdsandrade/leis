@@ -53,7 +53,7 @@ III - Escrevente, Símbolo PJ-SFJ-103, privativo de possuidores de curso de 20 g
 
 IV - Oficial de Serventia, Símbolo PJ-SFJ-104, privativo de detentores de curso de nível médio, a quem compete distribuir, obrigatória e alternadamente, todos os processos entre Juízes e Escrivães; contar as custas e emolumentos nos processos e atos judiciais, de acordo com o Regimento; proceder à contagem de rendimento, juros e cálculos que se fizerem necessários; fazer as contas, cálculos ou verificação determinadas pelo Juiz; registrar em livro próprio, aberto, numerado e rubricado pelo Juiz, as contas das custas; proceder às partilhas judiciais; e além de outras correlatas cometidas pela autoridade superior.
 
-**§ 10** - Os cargos efetivos compreendem uma série de trinta e cinco referências horizontais, correspondendo cada uma ao acréscimo de um por cento (1%) sobre o vencimento imediatamente anterior, iniciando no segundo ano de efetivo exercício até o trigésimo quinto, de forma automática, considerado como adicional por tempo de serviço.
+**§ 1º** - Os cargos efetivos compreendem uma série de trinta e cinco referências horizontais, correspondendo cada uma ao acréscimo de um por cento (1%) sobre o vencimento imediatamente anterior, iniciando no segundo ano de efetivo exercício até o trigésimo quinto, de forma automática, considerado como adicional por tempo de serviço.
 
 **§ 20** - Os cargos desdobram-se em três (03) categorias, progressivamente de 1ª a 3ª, com quantidade definida em cada uma, equivalendo à entrância judicial respectiva, podendo, nas 2ª e 3ª entrâncias, serem preenchidos, na forma desta Lei, con siderando-se:
 

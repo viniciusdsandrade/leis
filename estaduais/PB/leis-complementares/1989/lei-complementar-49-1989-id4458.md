@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - O Adicional por tempo de Serviço, previsto no art, 161, da Lei Complementar n° 39, de 26 de dezembro de 1985, será de vido aos membros do Ministério Publico, Procuradores do Estado e Advoga dos de Ofício à razão de 1% (hum por cento), incidente sobre o valor do vencimento e da representação, por ano de serviço público, até o máximo de 35 ...VETADO. será
 
-**§ 19** - A vantagem de que trata este artigo somente concedida a partir do segundo ano de serviço prestado ao Estado.
+**§ 1º** - A vantagem de que trata este artigo somente concedida a partir do segundo ano de serviço prestado ao Estado.
 
-**§ 28** - ... VETADO o cálculo do adicional não será cumula tivo nem servirá para a concessão de quaisquer outras vantagens.
+**§ 2º** - ... VETADO o cálculo do adicional não será cumula tivo nem servirá para a concessão de quaisquer outras vantagens.
 
-**§ 39** - VETADO.
+**§ 3º** - VETADO.
 
 **Art. 2º** - As classes que compõem as categorias funcio - nais Procuradores do Estado e Advogado de Ofício, terão nível único, não se lhes aplicando, em consequência, o d i s p o s t o n o s artigos 340, da Lei Complementar n° 39/85, e 38, da Lei 4.780, de 10 de dezembro de 1985 ...VETADO.
 

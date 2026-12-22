@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 (trinta) anos de serviço, exceto o que se encontre no último posto graduação do seu quadro, poderá ser promovido ao posto ou graduação superior, independentemente de vaga.
 
-**§ 19** - O policial-militar promovido nas condições des te artigo, será no mesmo ato, agregado ao seu quadro, ficando à disposição da Diretoria de Pessoal da Corporação.
+**§ 1º** - O policial-militar promovido nas condições des te artigo, será no mesmo ato, agregado ao seu quadro, ficando à disposição da Diretoria de Pessoal da Corporação.
 
-**§ 28** - O policial-militar, agregado nas condições definidas no parágrafo anterior, será transferido, "ex-officio" ou a pedido, para a Reserva Remunerada, no prazo de 30 (trinta) dias, a contar da data da sua promoção.
+**§ 2º** - O policial-militar, agregado nas condições definidas no parágrafo anterior, será transferido, "ex-officio" ou a pedido, para a Reserva Remunerada, no prazo de 30 (trinta) dias, a contar da data da sua promoção.
 
-**§ 38** - Para fazer jus à promoção de que trata o "caput" deste artigo, o policial-militar deverá contar, no mínimo, 03 (três) anos de efetivo serviço no posto ou graduação.
+**§ 3º** - Para fazer jus à promoção de que trata o "caput" deste artigo, o policial-militar deverá contar, no mínimo, 03 (três) anos de efetivo serviço no posto ou graduação.
 
 **Art. 29** - As promoções referidas no artigo anterior, serão processadas nas épocas de promoções, fixadas em lei ou regulamen - tos, e deverão ser requeridas pelos interessados, até o dia 30 (trinta) do mês em que as promoções serão efetuadas. Parágrafo Unico - Os policiais-militares considerados inabilitados pelas Comissões de Promoções, para o acesso ao posto ou gra
 

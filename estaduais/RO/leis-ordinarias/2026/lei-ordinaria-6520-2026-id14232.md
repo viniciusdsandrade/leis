@@ -59,7 +59,7 @@ II - por meio de distribuição direta de materiais escolares adquiridos pela Se
 
 **Art. 6º** A compra dos materiais escolares somente poderá ser realizada em papelarias sediadas no estado de Rondônia e previamente credenciadas pela Administração Pública estadual.
 
-**§ 12** Para fins de credenciamento no Programa, as empresas deverão apresentar obrigatoriamente:
+**§ 1º** Para fins de credenciamento no Programa, as empresas deverão apresentar obrigatoriamente:
 
 I - alvará de funcionamento vigente;
 
@@ -79,7 +79,7 @@ VI - atendimento às exigências previstas em edital de chamamento público, con
 
 Lei n2 14.133, de 12 de abril de 2021 — Lei de Licitações e Contratos Administrativos e demais normas aplicáveis.
 
-**§ 22** O valor do benefício somente poderá ser utilizado nas papelarias previamente cadastradas pela Seduc, sendo vedada sua utilização em qualquer outro tipo de estabelecimento.
+**§ 2º** O valor do benefício somente poderá ser utilizado nas papelarias previamente cadastradas pela Seduc, sendo vedada sua utilização em qualquer outro tipo de estabelecimento.
 
 **Art. 7º** O valor disponível no cartão poderá ser utilizado em mais de uma papelaria credenciada, conforme a livre escolha do beneficiário, observado o prazo e as condições estabelecidas.
 

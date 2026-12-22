@@ -37,9 +37,9 @@ VI - municípios de cinquenta mil e um cem mil eleitores: dezenove (19) Vereador
 
 VII - município com mais de cem mil eleito res: vinte e um (21) Vereadores.
 
-**§ 19** - O número de Vereadores, em cada Legisla tura, sera alterado automaticamente, de acordo com o disposto neste Artigo, tendo em vista o total de eleitores inscritos até 31 de dezembro do ano anterior ao da no Município elei ção .
+**§ 1º** - O número de Vereadores, em cada Legisla tura, sera alterado automaticamente, de acordo com o disposto neste Artigo, tendo em vista o total de eleitores inscritos até 31 de dezembro do ano anterior ao da no Município elei ção .
 
-**§ 29** - Os Municípios que alcançarem mais de 1.000.000 (um milhão) de habitantes terão 33 (trinta e três) Vereadores.
+**§ 2º** - Os Municípios que alcançarem mais de 1.000.000 (um milhão) de habitantes terão 33 (trinta e três) Vereadores.
 
 **Art. 2º** - Ficam revogados os Artigos 17 e 18 e respectivos incisos do Decreto-Lei Estadual n° 6, de 31 de dezembro de 1981.
 

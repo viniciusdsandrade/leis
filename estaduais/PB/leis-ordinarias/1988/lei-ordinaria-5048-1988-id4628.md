@@ -85,9 +85,9 @@ IV - rendas de qualquer de suas atividades, bens serviços.
 
 **Art. 11** - O pessoal da Fundação será admitido sob o regime da Consolidação das Leis do Trabalho (CLT), após aprovação em concurso público a ser regulamentado por decreto do Chefe do Poder Executivo.
 
-**§ 19** - O quadro de pessoal da Fundação, e suas alterações, será aprovado mediante decreto do Chefe do Poder Executivo.
+**§ 1º** - O quadro de pessoal da Fundação, e suas alterações, será aprovado mediante decreto do Chefe do Poder Executivo.
 
-**§ 29** - Aos servidores da Administração Direta, Direta Descentralizada e Indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos respectivos car gos e empregos, considerando-se como de efetivo exercício no ór - gão de origem, o tempo de serviço nela prestado.
+**§ 2º** - Aos servidores da Administração Direta, Direta Descentralizada e Indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos respectivos car gos e empregos, considerando-se como de efetivo exercício no ór - gão de origem, o tempo de serviço nela prestado.
 
 **Art. 12** - O Governador do Estado designará uma Co missão de três. 1031 membros para, no prazo máximo de noventa (90) dias, elaborar o Estatuto da Fundação e promover os atos necessários a sua constituição e registro, na forma da lei civil.
 

@@ -59,13 +59,13 @@ VI - Órgãos Descentralizados: Regiões de Insino Capitulo I Do Órgão de Assi
 
 ##### Seção II Da Procuradoria Jurídica
 
-**Art. 59** - 1. Procuradoria Jurídica exerce suas atribui - ções em articulação permanente com a Consultoria Jurídica do Istado e os denais ór çãos integrantes da estrutura da secretaria, no estudo das questões compreendidas ' en sua área de competência. Canítulo III Dos Grãos de Orientação Mormativa
+**Art. 5º** - 1. Procuradoria Jurídica exerce suas atribui - ções em articulação permanente com a Consultoria Jurídica do Istado e os denais ór çãos integrantes da estrutura da secretaria, no estudo das questões compreendidas ' en sua área de competência. Canítulo III Dos Grãos de Orientação Mormativa
 
-**Art. 60** - Os Orgãos de Orientação Nomativa são regidos pelo disposto nas leis e reculamentos estaduais respectivos, resquardada a competên cia específica a cada un atrimida nos têrmos da legislação federal pertinente.
+**Art. 6º** - Os Orgãos de Orientação Nomativa são regidos pelo disposto nas leis e reculamentos estaduais respectivos, resquardada a competên cia específica a cada un atrimida nos têrmos da legislação federal pertinente.
 
 #### Capítulo IV Dos Orgãos Centrais de Atividades-Fins reção I Do Departamento de Frucação Primária
 
-**Art. 70** - o pepartanento de Educação Primária compreen- ce: Divisão de Curriculo e Supervisão visão de revenipo recolar rivisão de Assistência focial ao Iscolar
+**Art. 7º** - o pepartanento de Educação Primária compreen- ce: Divisão de Curriculo e Supervisão visão de revenipo recolar rivisão de Assistência focial ao Iscolar
 
 ##### Seção II Do Departamento de Inducação de Base
 

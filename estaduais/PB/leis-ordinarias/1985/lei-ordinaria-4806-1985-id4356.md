@@ -49,13 +49,13 @@ Lei aprovada pela Assembléia, visando acompanhar o tratamento uni forme do impo
 
 **Art. 6º** - O imposto será cobrado anualmente, vedada a incidência de qualquer outro tributo sobre a circulação de veículos.
 
-**§ 19** - Para efeito de recolhimento do impos to o Regulamento estabelecerá local, prazo e forma de pagamento , inclusive seu parcelamento em até cinco quotas mensais, iguais e sucessivas.
+**§ 1º** - Para efeito de recolhimento do impos to o Regulamento estabelecerá local, prazo e forma de pagamento , inclusive seu parcelamento em até cinco quotas mensais, iguais e sucessivas.
 
-**§ 29** - Para fins de lançamento e arrecadação do imposto, considerar-se-á como ano o período de doze meses subse quentes à data do primeiro registro e licencimento no Estado.
+**§ 2º** - Para fins de lançamento e arrecadação do imposto, considerar-se-á como ano o período de doze meses subse quentes à data do primeiro registro e licencimento no Estado.
 
-**§ 39** - O pagamento do imposto precederá sem pre o registro inicial do veículo ou a renovação anual da licença para circular, conforme previsto no Regulamento.
+**§ 3º** - O pagamento do imposto precederá sem pre o registro inicial do veículo ou a renovação anual da licença para circular, conforme previsto no Regulamento.
 
-**§ 49** - 0 pagamento do imposto relativo aos veículos de procedência estrangeira far-se-á por ocasião do seu desembaraço aduaneiro.
+**§ 4º** - 0 pagamento do imposto relativo aos veículos de procedência estrangeira far-se-á por ocasião do seu desembaraço aduaneiro.
 
 **Art. 7º** - No exercicio de 1986, o imposto se rá cobrado com base na tabela única de valores constantes do anexo a esta Lei.
 

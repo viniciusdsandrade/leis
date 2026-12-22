@@ -53,13 +53,13 @@ to, por antecipação da Receita, até o limite de 25% (vinte e cin ‚co por ce
 
 **Art. 6º** - O Poder Executivo é autorizado a abrir créditos suplementares até o limite de 40% (quarenta , por cento) do total da despesa fixada nesta Lei, utilizando como re cursos os definidos nos Artigos 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fe vereiro de 1971.
 
-**§ 19** - Não se incluem nos limites deste Artigo os créditos abertos com recursos colocados à disposição do Estado pela União ou outras Entidades, Nacionais ou Estrangeiras, com destinação especifica e que não tenham sido previstos no Orçamen to, observados os limites dos referidos recursos.
+**§ 1º** - Não se incluem nos limites deste Artigo os créditos abertos com recursos colocados à disposição do Estado pela União ou outras Entidades, Nacionais ou Estrangeiras, com destinação especifica e que não tenham sido previstos no Orçamen to, observados os limites dos referidos recursos.
 
-**§ 29** - Serão suplementares, pelo valor do cesso de arrecadação sobre a previsão orçamentária os créditos or çamentários que correspondem a aplicação do produto das receitas vinculadas.
+**§ 2º** - Serão suplementares, pelo valor do cesso de arrecadação sobre a previsão orçamentária os créditos or çamentários que correspondem a aplicação do produto das receitas vinculadas.
 
-**§ 39** - 0 Poder Executivo poderá abrir créditos especiais ou suplementares nos orçamentos das Autarquias e Funda ções instituídas pelo Poder Público, até o limite das dotações consignadas nos órgãos transferidores.
+**§ 3º** - 0 Poder Executivo poderá abrir créditos especiais ou suplementares nos orçamentos das Autarquias e Funda ções instituídas pelo Poder Público, até o limite das dotações consignadas nos órgãos transferidores.
 
-**§ 49** - Ficam dispensados os Decretos de Abertu ra de créditos nos casos em que a Lei determina a entrega, em for ma automática, dos produtos dessas Receitas aos órgãos, Entidades ou Fundos a que estiverem vinculados, observados os limites da efetiva arrecadação de caixa no exercício.
+**§ 4º** - Ficam dispensados os Decretos de Abertu ra de créditos nos casos em que a Lei determina a entrega, em for ma automática, dos produtos dessas Receitas aos órgãos, Entidades ou Fundos a que estiverem vinculados, observados os limites da efetiva arrecadação de caixa no exercício.
 
 **Art. 7º** - As Despesas à conta de recursos de
 

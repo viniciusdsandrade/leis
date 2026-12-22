@@ -39,9 +39,9 @@ I - prova escrita de conhecimentos teo lógicos e cultura geral
 
 II - entrevista por uma Comissão nomeada pelo Comando Geral das Corporações, assegurada e presença de pelo me nos um Pastor Membro do Conselho de Ministros Evangélicos do Estado de Rondônia.
 
-**Art. 39** - Os Capelães devidamente apro vados investir-se-ão das Patentes de 2º Tenente; 1º Tenente; Capitão e Major, sucessivamente.
+**Art. 3º** - Os Capelães devidamente apro vados investir-se-ão das Patentes de 2º Tenente; 1º Tenente; Capitão e Major, sucessivamente.
 
-**Art. 40** - Efetuar-se-á a designação de um Capelão Evangélico para cada Batalhão da Polícia Militar do Estado de Rondônia com prerrogativas de trabalho extensivos a Hospitais e Pre sidios.
+**Art. 4º** - Efetuar-se-á a designação de um Capelão Evangélico para cada Batalhão da Polícia Militar do Estado de Rondônia com prerrogativas de trabalho extensivos a Hospitais e Pre sidios.
 
 **Art. 5º** - Os procedimentos mencionados nos Arts. 30 e 40 aplicar-se-ão também aos Capelães Católicos.
 

@@ -41,9 +41,9 @@ d) Divisão de Urbanismo, Planejamento e Estudos, responsável pela as sistênci
 
 e) Divisão de Organização de Administração Municipal, a fim de pres - tar assistência no tocante aos problemas de aplicação da moderna técnica adminis trativa, inclusive o da formação e aperfeiçoamento do pessoal dos quadros municipais.
 
-**§ 19** - Para efeito de administração interna, ficam criados o Serviço de Biblioteca e Documentação e o Serviço de Administração.
+**§ 1º** - Para efeito de administração interna, ficam criados o Serviço de Biblioteca e Documentação e o Serviço de Administração.
 
-**§ 29** - O Serviço de Administração compreende:
+**§ 2º** - O Serviço de Administração compreende:
 
 a) Secção de Pessoal;
 
@@ -53,7 +53,7 @@ c) Secção de Mecanografia;
 
 d) Portaria.
 
-**§ 39** - A Divisão de Assistência Orçamentária e Contabil com preende:
+**§ 3º** - A Divisão de Assistência Orçamentária e Contabil com preende:
 
 a) Secção de Assistência Orçamentária;
 

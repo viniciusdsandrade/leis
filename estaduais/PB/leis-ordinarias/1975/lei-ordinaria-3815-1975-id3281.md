@@ -27,9 +27,9 @@ Lei e por istatutos aprovados por Decreto do Governador do Estado.
 
 **Art. 2º** - A Fundação Estadual do Bem Estar do Lenor "Alice de Almeida" (TEBENA), dotada de autonomia administrativa e financeira, terá sede e foro na cidade de João Pessoa, com jurisdição em todo o território do Estado da Paraíba.
 
-**§ 12** - A Fundação Estadual do Bem Estar do Vienor "Alice de Almeida" (FuBEMA) terá personalidade jurídica de direi to privado, a partir da inscrição, no Cartório do Registro Civil das Pessoas Jurídicas da Capital do Estado, de su ato constitutivo, com o qual serão apresentados os Estatutos e o decreto que o apro var.
+**§ 1º** - A Fundação Estadual do Bem Estar do Vienor "Alice de Almeida" (FuBEMA) terá personalidade jurídica de direi to privado, a partir da inscrição, no Cartório do Registro Civil das Pessoas Jurídicas da Capital do Estado, de su ato constitutivo, com o qual serão apresentados os Estatutos e o decreto que o apro var.
 
-**§ 22** - O Estado representar-se-á, no ato da constituição, pelo Secrétário do Trabalho e Serviços Sociais.
+**§ 2º** - O Estado representar-se-á, no ato da constituição, pelo Secrétário do Trabalho e Serviços Sociais.
 
 05 12 S6
 
@@ -53,9 +53,9 @@ g) por outros bens por ela adquiridos;
 
 h) pelas rendas agroindustriais provenientes das atividades desenvolvidas na Escola Profissional "Presidente João Pessoa" (PINDOBAL) e nas demais instituições pertencentes PEBEMA.
 
-**§ 19** - A FEBEMA incentivará a participação de recursos privados na forma e no disposto na legislação federal.
+**§ 1º** - A FEBEMA incentivará a participação de recursos privados na forma e no disposto na legislação federal.
 
-**§ 28** - Os bens, rendas e serviços da FEBUMA são 1 sentos de tributos estaduais.
+**§ 2º** - Os bens, rendas e serviços da FEBUMA são 1 sentos de tributos estaduais.
 
 **Art. 42** - A FUBIMA executará, na área de sua ju - risdição, a Política Nacional do Bem istar do Henor, nos termos da Lei Federal nº 4.513, de 12 de dezembro de 1964.
 

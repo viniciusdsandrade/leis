@@ -27,15 +27,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - É fixado em Cx$ 52,00 (cinquenta e dois cruza dos) o valor de cada cota do Auxílio-Família.
 
-**Art. 49** - Os efeitos financeiros desta Lei são devidos a partir do dia 10 de janeiro de 1988.
+**Art. 4º** - Os efeitos financeiros desta Lei são devidos a partir do dia 10 de janeiro de 1988.
 
-**Art. 50** - Revogadas as disposições em contrário.
+**Art. 5º** - Revogadas as disposições em contrário.
 
 PUBLIC DO NO D. OFICIAL PIA DITA Em 12 / 12 / 19 87 SECRETARIA O GOVERNO
 
 Fls. 02
 
-**Art. 60** - Esta Lei entra em vigor na data de sua pu blicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1987; 990 da Proclamação da República. Pessoa, 11 Tan \_Pit TARCÍSIO DE MIRANDA BURATY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Manoel Sales Sobrinho Secretário da Administração Luciano Mariz Maia Secretário do Governo
+**Art. 6º** - Esta Lei entra em vigor na data de sua pu blicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1987; 990 da Proclamação da República. Pessoa, 11 Tan \_Pit TARCÍSIO DE MIRANDA BURATY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Manoel Sales Sobrinho Secretário da Administração Luciano Mariz Maia Secretário do Governo
 
 TOTAL 82.253,00 68.441,00ł GRATIFICAÇÃO 67.253,00 58.441,00 GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIAIS SECRETARIA DO TRIBUNAL DE JUSTIÇA VENCIMENTO 10.000,00 15.000,00 CÓDIGO: TJ-DAE
 

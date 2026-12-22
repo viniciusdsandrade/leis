@@ -119,7 +119,7 @@ V - omissis.
 
 **Art. 77.** omissis
 
-**§ 10** Das decisões da Comissão de Concurso cabe recurso, no prazo de 02 (dois) dias, para a própria Comissão, cm única instância.
+**§ 1º** Das decisões da Comissão de Concurso cabe recurso, no prazo de 02 (dois) dias, para a própria Comissão, cm única instância.
 
 **§ 2** omissis
 
@@ -143,7 +143,7 @@ d) a h) om issis. li(
 
 **Art. 96.** omissis.
 
-**§ 10** Será selecionado na prova preambular o candidato que obtiver nota que o classifique dentro do número máximo de candidatos admitidos à prova escrita, conforme definido no edital do concurso, sem prejuízo da hipótese de empate na última colocação.
+**§ 1º** Será selecionado na prova preambular o candidato que obtiver nota que o classifique dentro do número máximo de candidatos admitidos à prova escrita, conforme definido no edital do concurso, sem prejuízo da hipótese de empate na última colocação.
 
 **§ 2** 0 O exame psicotécnico, de caráter eliminatório, será realizado após a prova escrita por especialistas idôneos que apresentarão um laudo com critério objetivo e fundamentado.
 
@@ -153,7 +153,7 @@ d) a h) om issis. li(
 
 **Art. 98.** omissis
 
-**§ 10** omissis
+**§ 1º** omissis
 
 **§ 2** Sem prejuízo do disposto no § lOdo art. 96, considerar-se-á aprovado o candidato que, cumulativamente obtiver:
 

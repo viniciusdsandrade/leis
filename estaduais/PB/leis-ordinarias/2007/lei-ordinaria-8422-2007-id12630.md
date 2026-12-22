@@ -35,7 +35,7 @@ Art. 1· Os teatros, salas de cinema, cultura e casas de espetáculos e shows ar
 
 Lei deverão igualmente se adaptarem com vista.o; à acessibilidade e ao uso dos usuários cadeirantes. com base na NBR 9050 da Associação Brasileira de Normas Técnicas.
 
-**§ 10** Estarão desobrigados do cumprimento da presente Lei, total ou parcialmente, aqueles estabelecimentos que apresentarem laudo técnico, firmado por profissional habilitado, ~
+**§ 1º** Estarão desobrigados do cumprimento da presente Lei, total ou parcialmente, aqueles estabelecimentos que apresentarem laudo técnico, firmado por profissional habilitado, ~
 
 comprovando a impossibilidade de adaptação para os fins previstos nesta Lei.
 

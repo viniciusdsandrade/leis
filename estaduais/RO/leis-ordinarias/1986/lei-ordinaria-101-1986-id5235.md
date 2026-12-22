@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 101, de 14 de maio de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N2 101 DE 14 DE MAIO DE 1986. £\*-
 
 \C
@@ -209,9 +211,9 @@ I - Em caráter efetivo, quando mediante concurso público, para a classe inicia
 
 Funções de Assessoramento Parlamentar, Secretaria, Assistência e Chefia Intermediária.
 
-**§ 12** - a mesa Diretora da Assembléia Legis lativa, ao transformar e classificar os cargos em comissão e/ ou funções gratificadas, tomará como base os princípios de hierarquia funcional, analogia das funções, importância, vulto e complexida de das respectivas atribuições.
+**§ 1º** - a mesa Diretora da Assembléia Legis lativa, ao transformar e classificar os cargos em comissão e/ ou funções gratificadas, tomará como base os princípios de hierarquia funcional, analogia das funções, importância, vulto e complexida de das respectivas atribuições.
 
-**§ 22** \_ Na regulamentação determinar-se-à cor respondincia fundamental entre a atribuição do cargo efetivo e as da função de confiança para cujo exercício for designado o servidor.
+**§ 2º** \_ Na regulamentação determinar-se-à cor respondincia fundamental entre a atribuição do cargo efetivo e as da função de confiança para cujo exercício for designado o servidor.
 
 **Art. 20** - A nomeação para o cargo de provi, mento em comissão reger-se-á pelo critério de confiança, sendo de livre nomeação e exoneração do Presidente da Assembléia Legisla tiva.
 

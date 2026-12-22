@@ -37,13 +37,13 @@ Onde se lê: LEI N° 4.167, de 1° de setembro de 1980 Leia-se: LEI N° 4.167, d
 
 **Art. 5º** - São fixados, de acordo com as Tabelas 1, 2 e 3 do Anexo XI, os valores de retribuição do Grupo Tributação, Arrecadação e Fiscalização, os dos cargos de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal Contas do Estado, bem assim os de Técnico de Controle Interno Auxiliar de Controle Interno da Secretaria das Finanças.
 
-**Art. 69** - Os cargos integrantes dos Grupos Outras Atividades de Nível Superior (ANS) da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a ter os níveis de retribuição reajustados na forma das Tabelas 1, 2 e 3 do Anexo XII.
+**Art. 6º** - Os cargos integrantes dos Grupos Outras Atividades de Nível Superior (ANS) da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a ter os níveis de retribuição reajustados na forma das Tabelas 1, 2 e 3 do Anexo XII.
 
-**Art. 70** - São reajustados, na forma das Tabelas 1, 2 e 3 do Anexo XIII, os valores de retribuição dos cargos inte grantes dos Quadros Suplementares da Administração Direta do Poder Executivo e do Grupo Magistério.
+**Art. 7º** - São reajustados, na forma das Tabelas 1, 2 e 3 do Anexo XIII, os valores de retribuição dos cargos inte grantes dos Quadros Suplementares da Administração Direta do Poder Executivo e do Grupo Magistério.
 
-**Art. 89** - Fica o subsídio Vitalício dos Ex-Gover nadores, a que se refere a Emenda Constitucional n° 19/80, reajus tado para o valor estabelecido no Anexo XIV.
+**Art. 8º** - Fica o subsídio Vitalício dos Ex-Gover nadores, a que se refere a Emenda Constitucional n° 19/80, reajus tado para o valor estabelecido no Anexo XIV.
 
-**Art. 99** - O soldo dos policiais-militares, ativos e reformados, fica reajustado de acordo com a Tabela Unica do
+**Art. 9º** - O soldo dos policiais-militares, ativos e reformados, fica reajustado de acordo com a Tabela Unica do
 
 Anexo XV, observado o escalonamento vertical previsto no art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
 

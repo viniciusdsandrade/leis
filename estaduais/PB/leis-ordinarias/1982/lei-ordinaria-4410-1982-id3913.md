@@ -51,7 +51,7 @@ ESTADO DA PARAÍBA 2. Agregado para exercer atividade ou função estranha à Po
 
 **Art. 80** - 0 policial-militar, considerado desaparecido ou extraviado em caso de calamidade pública, no desempenho de qualquer serviço ou operação policial-militar, terá o soldo pago aos que teriam direito à pensão respectiva.
 
-**§ 12** - No caso previsto neste artigo, decorridos 06 (seis) meses, far-se-á a habilitação dos beneficiários na forma da Lei, cessando o pagamento do soldo.
+**§ 1º** - No caso previsto neste artigo, decorridos 06 (seis) meses, far-se-á a habilitação dos beneficiários na forma da Lei, cessando o pagamento do soldo.
 
 **§ 2º** - Verificando-se o reaparecimento do policial- nilitar e apuradas as causas do seu afastamento, caber-lhe-á, se for o caso, o pagamento da diferença entre o soldo a que faria jus se tivesse permanecido em serviço e a pensão recebida pelos beneficiários.
 
@@ -113,9 +113,9 @@ Parágrafo Único - A gratificação a que se refere este artigo, será calculad
 
 ESTADO DA PARAÍBA nas de cursos ou estágios promovidos pelos estabelecimentos de en sino da Corporação.
 
-**§ 10** - A gratificação de que trata este artico, no dera ser estendida ao policial-militar que seja designado para o exercício de atividades do nagistério, em cursos ou estagios nas demais Unidades da Corporação.
+**§ 1º** - A gratificação de que trata este artico, no dera ser estendida ao policial-militar que seja designado para o exercício de atividades do nagistério, em cursos ou estagios nas demais Unidades da Corporação.
 
-**§ 20** - A gratificação estabelecida neste artigo, se rá atribuída ao policial-militar, do início ao término de cada curso ou estágio.
+**§ 2º** - A gratificação estabelecida neste artigo, se rá atribuída ao policial-militar, do início ao término de cada curso ou estágio.
 
 **Art. 24** - A gratificação de magistério, na forma fixada pelo artigo anterior, é calculada en 45% (quarenta e cinco graduação, por cento) sobre a soma base de cálculo, do posto ou instituída pelo artiço 18 desta Lei.
 
@@ -159,7 +159,7 @@ b) Diária de Pousada. 3 1e - A Diária de Alinentação é iqual a un dia e mei
 
 § 3e - O policial-militar quando baixado para trata mento da própria saúde, en unidade hospitaler da rede particular ou oficial, tera direito aos valores atribuidos às Diárias de Alimentação e Pousada, para custeio das despesas decorrentes do seu internamento.
 
-**§ 40** - Os valores a que se refere o parágrafo anterior, serão devidos ao policial-militar, a partir do dia do seu in ternamento até a sua alta definitiva. 1 52 - O Conandante Geral da Corporação, baixará nor nas complenentares para a consecução do que estabelecem os parágra fos 3º e 42, deste artigo. movidenciar
+**§ 4º** - Os valores a que se refere o parágrafo anterior, serão devidos ao policial-militar, a partir do dia do seu in ternamento até a sua alta definitiva. 1 52 - O Conandante Geral da Corporação, baixará nor nas complenentares para a consecução do que estabelecem os parágra fos 3º e 42, deste artigo. movidenciar
 
 **Art. 29** - Compete ao Comandante da OPF
 
@@ -205,9 +205,9 @@ Parágrafo Único - de o policial-militar for promovido, contando antiguidade de
 
 **Art. 42** - 0 policial-militar, nas novimentações por interesse do serviço, tem direito a transporte de residência a resi dência, por conta do Istado, nele compreendidas a passagens e trans ladação da bagagen, inclusive móveis e utensfiios domésticos, se nu dar-se em obsorvância as prescrições legais e regulamentares.
 
-**§ 10** - Se as movimentações importaren na mudança de sede, com depondente, a este se estende o mesno direito deste arti-
+**§ 1º** - Se as movimentações importaren na mudança de sede, com depondente, a este se estende o mesno direito deste arti-
 
-**§ 20** - O policial-militar da ativa terá direito ainda a transporte por conta do istado, quando tiver de efetuar deslocamento fora da sede de sua or nos seguintes casos:
+**§ 2º** - O policial-militar da ativa terá direito ainda a transporte por conta do istado, quando tiver de efetuar deslocamento fora da sede de sua or nos seguintes casos:
 
 13.
 
@@ -217,9 +217,9 @@ b) Concurso para ingresso en Academias, Cursos ou Centro de Pormação, Especial
 
 c) Baixa em organização hospitalar, ou alta desta em virtude de prescrição nédica competente, ou ainda, realização de inspeção de saúde.
 
-**§ 32** - O policial-militar com dependente, amparado por este artigo, terá inda direito ao transporte de ur empregado do méstico.
+**§ 3º** - O policial-militar com dependente, amparado por este artigo, terá inda direito ao transporte de ur empregado do méstico.
 
-**§ 40** - Quando o transporte não for realizado son res ponsabilidade do Estado, o policial-militar será idenizado da quantia correspondente às despesas decorrentes dos direitos a que se re forem este artigo e seus parágrafos. 8 50 - 0 disposto neste artigo aplica-se ao inativo quando convocado para exercer função na atividade.
+**§ 4º** - Quando o transporte não for realizado son res ponsabilidade do Estado, o policial-militar será idenizado da quantia correspondente às despesas decorrentes dos direitos a que se re forem este artigo e seus parágrafos. 8 50 - 0 disposto neste artigo aplica-se ao inativo quando convocado para exercer função na atividade.
 
 **Art. 43** - Para efeito da concessão de transporte, con sideran-se dependentes do policial-militar os indicados no artigo 117 desta Ici: § le - Os dependentes do policial-militar, com direi to ao transporte, por conta do Estado, que não puderem acompanhá-lo na nesma viagem, por qualquer motivo, poderão fazê-lo a contar de 30 (trinta) dias antes e até 06 (seis) meses após o deslocamento do policial-militar.
 
@@ -311,9 +311,9 @@ Parágrafo Único - Somente o policial-militar efeti- vanente ligado à OPH prev
 
 **Art. 59** - O Salário-Ponflia é o auxílio en dinheiro pa Go ao Policial-Militar para custecr, en parte, a educação e assistência a seus filhos e outros dependentes, no valor e nas condições previstas na legiolação específica.
 
-**§ 10** - O Salário-Família é assegurado do policial-mili tar da ativa, da reserva renunerada ou refomado, nas nesmas cordi ções e bases estabelecidas na legiolação estadual, para os servidores publicos em geral.
+**§ 1º** - O Salário-Família é assegurado do policial-mili tar da ativa, da reserva renunerada ou refomado, nas nesmas cordi ções e bases estabelecidas na legiolação estadual, para os servidores publicos em geral.
 
-**§ 29** - O Salário-Fenflia é isento de tributação e não sofro desconto de qualquer naturena.
+**§ 2º** - O Salário-Fenflia é isento de tributação e não sofro desconto de qualquer naturena.
 
 ##### SEÇÃO II DA ASSISICACIA INDICO-TOSPIFALAD
 
@@ -385,9 +385,9 @@ Parágrafo Único - Idêntico benefício assiste aos nomeados Oficiais PM ou Sar
 
 **Art. 79** - Ao Oficial PM, Subtenente PM e Sargento PH, será concedido anualmente, o quantitativo correspondente ao valor de O1 (um) soldo do posto ou graduação, para a aquisição de uniformes.
 
-**§ 12** - A concessão prevista neste artigo, far-se-á me diante plano elaborado pela Diretoria de Finanças, aprovado pelo comandante Geral da Corporação.
+**§ 1º** - A concessão prevista neste artigo, far-se-á me diante plano elaborado pela Diretoria de Finanças, aprovado pelo comandante Geral da Corporação.
 
-**§ 22** - O disposto neste artigo, independerá de requerimento dos interessados.
+**§ 2º** - O disposto neste artigo, independerá de requerimento dos interessados.
 
 ### TÍTULO III DA REMUNERAÇÃO DO POLICIAL-MILITAR NA INATIVIDADE CAPITULO I DA REMUNERAÇÃO E OUTROS DIREITOS
 
@@ -475,9 +475,9 @@ Parágrafo Único - O Oficial da Polícia Militar nas condições deste artigo, 
 
 **Art. 93** - São consideradas vantagens incorporáveis: 1. Gratificação de tempo de serviço; e, 2. Indenizações de moradia, representação e habilitação policial-militar.
 
-**§ 10** - A base de cálculo para o pagamento das vanta gens previstas neste artigo, dos auxilios e de outros direitos dos policiais-militares na inatividade remunerada, será o valor do sol do ou das quotas de soldo a que esses militares fizeren jus na ina tividade, acrescido do valor da gratificação de tempo de serviço, ressalvados os direitos adquiridos.
+**§ 1º** - A base de cálculo para o pagamento das vanta gens previstas neste artigo, dos auxilios e de outros direitos dos policiais-militares na inatividade remunerada, será o valor do sol do ou das quotas de soldo a que esses militares fizeren jus na ina tividade, acrescido do valor da gratificação de tempo de serviço, ressalvados os direitos adquiridos.
 
-**§ 22** - Ao policial-militar que, tenha exercido, exer ça ou venha a exercer cargo em comissão ou função gratificada, ao ser transferido para a inatividade terá incluído em seus proventos o valor da representação ou gratificação atribuída ao símbolo ou nível do respectivo cargo ou função, previstos em lei.
+**§ 2º** - Ao policial-militar que, tenha exercido, exer ça ou venha a exercer cargo em comissão ou função gratificada, ao ser transferido para a inatividade terá incluído em seus proventos o valor da representação ou gratificação atribuída ao símbolo ou nível do respectivo cargo ou função, previstos em lei.
 
 **§ 3º** - Os benefícios de que trata o parágrafo anterior somente serão concedidos se: 1. Houver exercício consecutivo durante 05 (cinco) anos; ou 2. Houver exercicio alternado durante 10 (dez) anos, sendo neste caso, computada a representação ou gratificação de maior valor, desde que lhe corresponda un exercicio minimo de 02 (dois) anos.
 

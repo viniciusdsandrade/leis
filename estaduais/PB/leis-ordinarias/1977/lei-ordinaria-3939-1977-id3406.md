@@ -63,7 +63,7 @@ Parágrafo Único - Excetuam-se das condições deste artigo os casos de retroat
 
 **Art. 8°** - O policial-militar, considerado desaparecido ou extraviado em caso de calamidade pública, no desempenho de qualquer serviço ou operação policial-militar, terá o soldo pago aos que teriam direito à pensão respectiva.
 
-**§ 18** - No caso previsto neste artigo, decorridos 06 (seis ) meses, far-se-á habilitação dos beneficiários na forma da Lei, cessando o pagamento do soldo;
+**§ 1º** - No caso previsto neste artigo, decorridos 06 (seis ) meses, far-se-á habilitação dos beneficiários na forma da Lei, cessando o pagamento do soldo;
 
 **§ 2°** - Verificando-se o reaparecimento do policial-militar' e apuradas as causas do seu afastamento, caber-lhe-á, se for o caso, pagamento da diferença entre o soldo a que faria jus se tivesse permaneci do em serviço e a pensão recebida pelos beneficiários.
 
@@ -245,7 +245,7 @@ c) baixa em organização hospitalar, ou alta desta, em vir tude de prescrição
 
 **§ 1°** - Os dependentes dopolicial-militar, com direito ao trans porte, por conta do Estado, que não puderem acompanhá-lo na mesma viagem, por qualquer motivo, poderão fazê-lo a contar de 30 (trinta) dias antes e até 06 (seis) meses após o deslocamento do policial-militar.
 
-**§ 28** - Quando o policial-militar falecer em serviço, seus de pendentes terão direito, até 06 (seis) meses após o falecimento, ao trans porte, por conta do Estado para localidade do território paraibano em que fixarem residência.
+**§ 2º** - Quando o policial-militar falecer em serviço, seus de pendentes terão direito, até 06 (seis) meses após o falecimento, ao trans porte, por conta do Estado para localidade do território paraibano em que fixarem residência.
 
 ##### SEÇÃO V Da Representação
 
@@ -461,7 +461,7 @@ Parágrafo Único - Não se aplicam as disposições do presente ar tigo ao poli
 
 **§ 1°** - Por ocasião da apresentação o policial-militar de que trata este artigo terá direito a um auxílio para aquisição de uniforme, cor - respondente ao valor do soldo de seu posto ou graduação.
 
-**§ 28** - O policial-militar de que trata este artigo, ao retor nar à inatividade, terá sua remuneração recalculada em função do novo cômputo de tempo de serviço e das novas situações alcançadas pelas atividades que exerceu, de acordo com a legislação em vigor.
+**§ 2º** - O policial-militar de que trata este artigo, ao retor nar à inatividade, terá sua remuneração recalculada em função do novo cômputo de tempo de serviço e das novas situações alcançadas pelas atividades que exerceu, de acordo com a legislação em vigor.
 
 **Art. 95** - O policial-militar que retornar à ativa, ou for reincluído, fará jus à remuneração na forma estipulada nesta Lei para as situações equivalentes, na conformidade de que for estabelecida no ato de re - torno ou reinclusão. Parágrafo Onico - Se o policial-militar fizer jus a pagamento relativos a períodos anteriores à data do retorno ou reinclusão, receberá a diferença entre a importância apurada no ato de ajuste de contas e a recebida dos cofres públicos a título de remuneração, pensão ou vantagens, nos mesmos períodos.
 

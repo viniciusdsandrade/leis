@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ao funcionário público estadual, fica assegurado o direito de adicionar ao seu tempo de serviço, para efeito de aposentadoria e dis ponibilidade, o perfodo de trabalho prestado,... (VETADO), a entidade hoje configurada, legalmente, como sociedade de economia mista, desde que delas seja o Governo do Estado participante majoritário.
 
-**§ 19** - Nos termos da Lei Federal nº 3.841, de 15 de dezembro de 1960, será computado, consequentemente, para os mesmos efeitos deste dispositivo, o tempo de serviço prestado aquelas entidades, anteriormente ao ato de admissão no cargo ou função, pelo servidor, seja qual for a sua catego - ria funcional, a natureza do trabalho executado e a respectiva relação jurídica ou de dependência.
+**§ 1º** - Nos termos da Lei Federal nº 3.841, de 15 de dezembro de 1960, será computado, consequentemente, para os mesmos efeitos deste dispositivo, o tempo de serviço prestado aquelas entidades, anteriormente ao ato de admissão no cargo ou função, pelo servidor, seja qual for a sua catego - ria funcional, a natureza do trabalho executado e a respectiva relação jurídica ou de dependência.
 
-**§ 29** - A averbação do tempo de serviço será feita, pelo 8r- gão competente de pessoal da Administração Estadual, com fundamento nos informes, dados e registros existentes nas referidas entidades, através de certi
+**§ 2º** - A averbação do tempo de serviço será feita, pelo 8r- gão competente de pessoal da Administração Estadual, com fundamento nos informes, dados e registros existentes nas referidas entidades, através de certi
 
 DESTA DATA 10112 1.65 Rep em 31. 3.66
 

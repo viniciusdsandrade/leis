@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 70, de 03 de março de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RESOLUÇÃO N° 70/99
 
 Altera e acrescenta dispositivos da Resolução n° 32, de 21 de agosto de 1990.
@@ -57,13 +59,13 @@ xn - Comissão de Direitos Humanos, com 05 (cinco) membros.
 
 **Art. 95** - Líder é o porta-voz de uma representação partidária ou do Governo e o intermediário autorizado entre eles e os órgãos da Assembléia.
 
-**§ 10** - As representações partidárias deverão indicar à Mesa Diretora, após a instalação da legislatura, em documento subscrito pela maioria dos Deputados que as integram, os seus Líderes e seus Vice-Líderes.
+**§ 1º** - As representações partidárias deverão indicar à Mesa Diretora, após a instalação da legislatura, em documento subscrito pela maioria dos Deputados que as integram, os seus Líderes e seus Vice-Líderes.
 
-**§ 20** - Os Líderes permanecerão no exercício de suas funções até que nova indicação venha a ser feita pela respectiva representação.
+**§ 2º** - Os Líderes permanecerão no exercício de suas funções até que nova indicação venha a ser feita pela respectiva representação.
 
-**§ 30** - Os Líderes serão substituídos nas suas faltas, impedimentos ou ausências do plenário, pelos respectivos Vice-Líderes.
+**§ 3º** - Os Líderes serão substituídos nas suas faltas, impedimentos ou ausências do plenário, pelos respectivos Vice-Líderes.
 
-**§ 40** - Os Líderes e Vice-Líderes não poderão integrar a Mesa Diretora."
+**§ 4º** - Os Líderes e Vice-Líderes não poderão integrar a Mesa Diretora."
 
 **Art. 20** - Esta Resolução entra em vigor na data de sua aprovação.
 

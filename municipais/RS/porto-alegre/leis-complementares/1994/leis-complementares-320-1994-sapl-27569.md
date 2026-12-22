@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1146111461/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27569"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20320.pdf"
 sha256_fonte: "3725899f77438e572f06e358c2dfb4e6934d7141353adae7bf8b6b6385ebfd23"
-sha256_texto: "ec54a6f488fff041050ae33de055771e5827be203fa6b05d9455d7cbe54028ad"
+sha256_texto: "a1db36fc53ae85a8f55aabd363154327c9c7b5a021e8d51c5687eeaae1ace76c"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,7 +50,7 @@ Lei Complementar.
 
 **Art. 6º** - É permitida a denominação de logradouros irregulares ou c ladestinos de uso público, não implicando oficialização do logradouro de que se tratar, e destinando-se, exclusivamente, para fins de possibili tar a identificação da residência dos municipes e orientar os serviços públicos implantados na área.
 
-**§12** - As certidões expedidas pela municipalidade, que possuam qualquer referência aos logradouros denominados na forma deste artigo, conterão referência expressa ao seu caráter irregular ou clandestino, bem como aos objetivos especificos de sua denominação.
+**§1º** - As certidões expedidas pela municipalidade, que possuam qualquer referência aos logradouros denominados na forma deste artigo, conterão referência expressa ao seu caráter irregular ou clandestino, bem como aos objetivos especificos de sua denominação.
 
 **§2º** - Ficam vedadas, em qualquer hipótese, até a oficialização dos logradouros denominados na forma deste artigo, a expedição de certidões para fins de averbação da abertura de rua no oficio Imobiliário competente, na forma da legislação relativa aos registros públicos.
 

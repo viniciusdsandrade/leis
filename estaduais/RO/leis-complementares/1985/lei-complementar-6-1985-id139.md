@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 6, de 25 de outubro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORiA
 
 LEI COMPLEMENTAR N? 06 DE 25 DE OUTUBRO DE 1985 -
@@ -37,9 +39,9 @@ II - defender os direitos individuais indispo níveis, os interesses sociais dif
 
 III - promover a ação penal pública, bem como a ação civil pública, nos termos da lei.
 
-**§ 19** - 0 Ministério Público é exercido em nome da sociedade e sua atuação pode ser provocada por qualquer do povo. v\*. J
+**§ 1º** - 0 Ministério Público é exercido em nome da sociedade e sua atuação pode ser provocada por qualquer do povo. v\*. J
 
-**§ 29** - É vedado o exercício das funções do Mini£ tério Públ ico e o uso de seu nome a pessoas ou órgãos a ele estra nhos .
+**§ 2º** - É vedado o exercício das funções do Mini£ tério Públ ico e o uso de seu nome a pessoas ou órgãos a ele estra nhos .
 
 ### TÍTULO II
 
@@ -165,7 +167,7 @@ Art. 15-0 Procurador-Geral de Justiça será automa ticamente substituído em su
 
 **Art. 17** - 0 Colégio de Procuradores reunir-se-á, or dinariamente, uma vez por mês, em dia e hora previamente estabele cidos e, extraordinariamente, quando convocado pelo seu Presidente ou por um terço de seus membros.
 
-**§ 19** - É obrigatório o comparecimento dos Procu radores de Justiça ãs reuniões do Colégio, das quais se lavrará ata na forma regimental.
+**§ 1º** - É obrigatório o comparecimento dos Procu radores de Justiça ãs reuniões do Colégio, das quais se lavrará ata na forma regimental.
 
 ^. J
 
@@ -177,11 +179,11 @@ r~
 
 **Art. 18** - Quando o número de Procuradores de Just\_i\_ ça exceder a quarenta, para exercer as atribuições do Colégio de Procuradores será constituído um Õrgão Especial tendo como limite máximo este número.
 
-**§ 19** - 0 õrgão Especial será constituído de modo que metade dele seja integrada pelos Procuradores de Justiça mais antigos e a outra metade eleita pelos demais.
+**§ 1º** - 0 õrgão Especial será constituído de modo que metade dele seja integrada pelos Procuradores de Justiça mais antigos e a outra metade eleita pelos demais.
 
-**§ 29** - A eleição realizar-se-á na primeira quin zena de dezembro dos anos ímpares, obedecendo as disposições conti das no artigo 21 e seus parágrafos.
+**§ 2º** - A eleição realizar-se-á na primeira quin zena de dezembro dos anos ímpares, obedecendo as disposições conti das no artigo 21 e seus parágrafos.
 
-**§ 39** - Os integrantes do Õrgão Especial que fo rem eleitos terão mandato de dois anos, cujo exercício e posse re gular-se-ão pelas normas do artigo 23 e seu parágrafo único.
+**§ 3º** - Os integrantes do Õrgão Especial que fo rem eleitos terão mandato de dois anos, cujo exercício e posse re gular-se-ão pelas normas do artigo 23 e seu parágrafo único.
 
 ##### Seção III Do Conselho Superior do Ministério Público
 
@@ -199,11 +201,11 @@ no parágrafo único do artigo 16.
 
 **Art. 2** 1 - A eleição realizar-se-á na sede da Procu radoria-Gera 1 de Justiça, conforme instruções baixadas pelo Col£ gio de Procuradores e publicadas no Diário Oficial com antecedêjn cia mínima de quinze dias.
 
-**§ 19** - 0 voto é pessoal, secreto e obrigatório, não sendo permitido votar por procuração ou por portador, mas admj\_ tindo-se a via postal, desde que o voto seja recebido até o ence\_r ramento da eleição.
+**§ 1º** - 0 voto é pessoal, secreto e obrigatório, não sendo permitido votar por procuração ou por portador, mas admj\_ tindo-se a via postal, desde que o voto seja recebido até o ence\_r ramento da eleição.
 
-**§ 29** - Terminado o pleito será imediatamente rea lizada a apuração pública dos votos, finda a qual os resultados se rão proclamados.
+**§ 2º** - Terminado o pleito será imediatamente rea lizada a apuração pública dos votos, finda a qual os resultados se rão proclamados.
 
-**§ 39** - No caso de empate será favorecido o Procu rador de Justiça mais antigo no cargo.
+**§ 3º** - No caso de empate será favorecido o Procu rador de Justiça mais antigo no cargo.
 
 **Art. 22** - São inelegíveis para o Conselho Superior do Ministério Público, além do Proeurador-Gera1 e do Corregedor, os membros que renunciarem ã e1egibi1idade e os que o integrem ou já o tenham integrado, enquanto todos os Procuradores de Justiça não fizerem parte dele.
 
@@ -273,13 +275,13 @@ Art. 35- Aplicam-se aos servidores do Ministério Pú blico, integrantes do quad
 
 Art. 3^ - A Comissão de Concurso, órgão auxiliar de natureza transitória, incumbida da organização do Concurso e sele ção de candidatos para o ingresso na carreira, será presidida pelo Procurador-Geral de Justiça, integrando-a, também, o Co rregedor-Ge\_ ral do Ministério Público e quatro Procuradores de Justiça, além de um membro do Conselho da Ordem dos Advogados do Brasil , secção de Rondônia.
 
-**§ 19** - Não poderá participar da Comissão parente consanguíneo ou afim de qualquer candidato, até o terceiro grau, inclusive.
+**§ 1º** - Não poderá participar da Comissão parente consanguíneo ou afim de qualquer candidato, até o terceiro grau, inclusive.
 
 V\*. ,J
 
-**§ 29** - Na mesma sessão em que o Conselho Supe\_ rior do Ministério Público indicar os Procuradores de Justiça que integrarão a Comissão de Concurso, escolherá também os seus respec ti vos substitutos.
+**§ 2º** - Na mesma sessão em que o Conselho Supe\_ rior do Ministério Público indicar os Procuradores de Justiça que integrarão a Comissão de Concurso, escolherá também os seus respec ti vos substitutos.
 
-**§ 39** - 0 Procurador-Geral de Justiça oficiará ao Presidente do Conselho Seccional da Ordem dos Advogados do Brasil para que indique, no prazo de dez dias, o seu representante e even tua 1 substituto.
+**§ 3º** - 0 Procurador-Geral de Justiça oficiará ao Presidente do Conselho Seccional da Ordem dos Advogados do Brasil para que indique, no prazo de dez dias, o seu representante e even tua 1 substituto.
 
 **Art. 37** - As decisões da Comissão de Concurso serão tomadas por maioria absoluta, cabendo ao seu presidente o voto de desempate .
 
@@ -287,11 +289,11 @@ V\*. ,J
 
 **Art. 38** - Os Estagiários do Ministério Público, au xiliares dos Promotores de Justiça, serão designados pelo Procura dor-Geral , segundo as necessidades do serviço e a pedido dos mem bros do Ministério Público junto aos quais devam servir, dentre advogados recém- forma dos e alunos dos dois últimos anos de faculda\_ de de direito oficial ou oficialmente reconhecida.
 
-**§ 19** - Os Estagiários serão selecionados median te testes de capacidade e a conclusão do período de estágio valerá como título no concurso para ingresso na carreira do Ministério Pú b1 i co.
+**§ 1º** - Os Estagiários serão selecionados median te testes de capacidade e a conclusão do período de estágio valerá como título no concurso para ingresso na carreira do Ministério Pú b1 i co.
 
-**§ 29** - Os Estagiários classificados, de idoneida de moral comprovada, serão admitidos para um período não inferior a um e não superior a dois anos e poderão receber ajuda de custo cujo valor será fixado pelo Procurador-Geral de Justiça, ouvido o Colégio de Procuradores.
+**§ 2º** - Os Estagiários classificados, de idoneida de moral comprovada, serão admitidos para um período não inferior a um e não superior a dois anos e poderão receber ajuda de custo cujo valor será fixado pelo Procurador-Geral de Justiça, ouvido o Colégio de Procuradores.
 
-**§ 39** - Os Estagiários poderão ser dispensados a qualquer tempo, a pedido do membro do Ministério Público junto ao qual servirem, do Corregedor-Geral ou a juízo do Procurador-Geral
+**§ 3º** - Os Estagiários poderão ser dispensados a qualquer tempo, a pedido do membro do Ministério Público junto ao qual servirem, do Corregedor-Geral ou a juízo do Procurador-Geral
 
 V.. .J
 
@@ -927,9 +929,9 @@ V.- .J
 
 **Art. 48** - A carreira do Ministério Público inicia-se no cargo de Promotor de Justiça Substituto de primeira entrâjn cia, provido mediante concurso público de provas e títulos, cuja realização far-se-á, a juízo do Procurador-Geral de Justiça e em época por ele determinada, de acordo com o regulamento aprovado pe\_ Io Conselho Superior.
 
-**§ 19** - Havendo também vagas nas classes ou eji trâncias mais elevadas, os aprovados serão desde logo nomeados pa\_ ra os respectivos cargos, observada a ordem de classificação no concurso, de acordo com a hierarquia estabelecida no artigo 58.
+**§ 1º** - Havendo também vagas nas classes ou eji trâncias mais elevadas, os aprovados serão desde logo nomeados pa\_ ra os respectivos cargos, observada a ordem de classificação no concurso, de acordo com a hierarquia estabelecida no artigo 58.
 
-**§ 29** - Será obrigatória a abertura imediata do concurso, quando o número de vagas for superior ás existentes no cargo inicial da carreira.
+**§ 2º** - Será obrigatória a abertura imediata do concurso, quando o número de vagas for superior ás existentes no cargo inicial da carreira.
 
 Art. h3 - São requisitos essenciais para o ingresso na carreira do Ministério Público:
 
@@ -959,9 +961,9 @@ Ar t. 5 1 - Encerradas as provas a Comissão Organiza^ dora, em sessão secreta,
 
 **Art. 52** - 0 ato homo1ogatório do concurso, que será publicado no Diário Oficial, fixará a data limite para que os can didatos aprovados, obedecido o critério de classificação, façam a escolha dos cargos iniciais nas comarcas onde existirem vagas.
 
-**§ 19** - 0 candidato aprovado que, por qualquer motivo, não manifestar sua preferência, no prazo fixado, perderá o direito de escolha, cabendo ao Procurador-Geral a indicação.
+**§ 1º** - 0 candidato aprovado que, por qualquer motivo, não manifestar sua preferência, no prazo fixado, perderá o direito de escolha, cabendo ao Procurador-Geral a indicação.
 
-**§ 29** - Nos dez dias subsequentes, o Procurador- Geral enviará ao Governador do Estado a lista dos aprovados e das vagas escolhidas, para as respectivas nomeações.
+**§ 2º** - Nos dez dias subsequentes, o Procurador- Geral enviará ao Governador do Estado a lista dos aprovados e das vagas escolhidas, para as respectivas nomeações.
 
 § 3? - Se o número de vagas exceder ao dos candi datos aprovados o Procurador-Geral, atendendo ao interesse do ser viço, poderá escolher as que não serão preenchidas.
 
@@ -975,9 +977,9 @@ DA POSSE, DO COMPROMISSO E DO EXERCÍCIO
 
 **Art. 5** 3 - Os Promotores de Justiça em início de car reira deverão tomar posse dentro de quinze dias, a contar da publj\_ cação do decreto de nomeação no Diário Oficial do Estado, podendo o prazo ser prorrogado por motivo relevante ou de força maior.
 
-**§ 19** - A cerimônia de posse será realizada em ca ráter solene, perante o Conselho Superior do Ministério Público, devendo os nomeados se comprometer a desempenhar com retidão as funções institucionais definidas nos incisos I, II e III do artigo 39.
+**§ 1º** - A cerimônia de posse será realizada em ca ráter solene, perante o Conselho Superior do Ministério Público, devendo os nomeados se comprometer a desempenhar com retidão as funções institucionais definidas nos incisos I, II e III do artigo 39.
 
-**§ 29** - Até o ato da posse, o nomeado deverá apre\_ sentar a declaração de seus bens.
+**§ 2º** - Até o ato da posse, o nomeado deverá apre\_ sentar a declaração de seus bens.
 
 Ar t. 5k - Os integrantes do Ministério Público deve\_ rio entrar em exercício dentro de quinze dias, contados:
 
@@ -985,11 +987,11 @@ I - da data da posse, para os membros que e\_s tiverem em início de carreira;
 
 II - da data da publicação do decreto de promo ção ou remoção, independentemente de novo compromisso, para os demais.
 
-**§ 19** - 0 prazo de trânsito disciplinado neste a£ tigo, poderá ser prorrogado a critério do Procurador-Geral que tam bém poderá, se assim exigir o interesse do serviço, determinar que o exercício se inicie desde logo.
+**§ 1º** - 0 prazo de trânsito disciplinado neste a£ tigo, poderá ser prorrogado a critério do Procurador-Geral que tam bém poderá, se assim exigir o interesse do serviço, determinar que o exercício se inicie desde logo.
 
-**§ 29** - Não fará jus ao período de trânsito, de vendo assumir incontinenti as novas funções, o Promotor de Justiça removido ou promovido na mesma comarca.
+**§ 2º** - Não fará jus ao período de trânsito, de vendo assumir incontinenti as novas funções, o Promotor de Justiça removido ou promovido na mesma comarca.
 
-**§ 39** - Quando removido ou promovido durante o go zo de recesso, férias ou licença, o prazo para o membro do Ministé rio Público entrar em exercício contar-se-ã do término do respecti vo be ne f íc io.
+**§ 3º** - Quando removido ou promovido durante o go zo de recesso, férias ou licença, o prazo para o membro do Ministé rio Público entrar em exercício contar-se-ã do término do respecti vo be ne f íc io.
 
 V.. .J
 
@@ -1007,11 +1009,11 @@ Ar t. 55 - Nos dois primeiros anos de exercício no cargo, o membro do Ministér
 
 **Art. 56** - 0 Corregedor-Geral do Ministério Público, até sessenta dias antes de decorrido o biênio, encaminhará ao Con selho Superior do Ministério Público relatório circunstanciado so bre a atuação pessoal e funcional dos Promotores em estágio proba tório, opinando pela sua confirmação ou não na carreira.
 
-**§ 19** - Qualquer membro do Conselho Superior pode rá impugnar, por escrito e motivadamente, a proposta de confirma ção do Corregedor-Geral, no prazo de cinco dias, contados da ses são na qual o relatório for apresentado.
+**§ 1º** - Qualquer membro do Conselho Superior pode rá impugnar, por escrito e motivadamente, a proposta de confirma ção do Corregedor-Geral, no prazo de cinco dias, contados da ses são na qual o relatório for apresentado.
 
-**§ 29** - Se a conclusão do relatório for desfavorá vel ou se houver impugnação, o Corregedor-Geral ouvirá imediatamente o Promotor interessado, podendo este, no prazo de cinco dias, apre sentar a defesa que tiver e requerer a produção de provas, as quais serão indeferidas de plano, se manifestamente prote 1atórias.
+**§ 2º** - Se a conclusão do relatório for desfavorá vel ou se houver impugnação, o Corregedor-Geral ouvirá imediatamente o Promotor interessado, podendo este, no prazo de cinco dias, apre sentar a defesa que tiver e requerer a produção de provas, as quais serão indeferidas de plano, se manifestamente prote 1atórias.
 
-**§ 39** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas deferidas, o interessado será ouvido pelo Conselho Superior, que, a seguir, decidirá pelo voto da maioria absoluta de seus membros. ^. .J
+**§ 3º** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas deferidas, o interessado será ouvido pelo Conselho Superior, que, a seguir, decidirá pelo voto da maioria absoluta de seus membros. ^. .J
 
 § k9 - Se a decisão for contrária ã confirma ção, não comportará recurso, devendo o Procurador-Geral dar ciên cia imediata ao Governador do Estado, para fins de exoneração ou dem is s ão.
 
@@ -1079,11 +1081,11 @@ k5
 
 figurado em lista anterior de promoção por merecimento, não poderá ser excluído da seguinte, salvo se, em votação preliminar, o Conse lho Superior assim o decidir pela maioria absoluta de seus membros.
 
-**§ 19** - Não havendo rejeição preliminar, a vota ção será feita apenas para completar a lista, sendo obrigatória a promoção de quem figurar pela quinta vez consecutiva em lista de me re c i me n to .
+**§ 1º** - Não havendo rejeição preliminar, a vota ção será feita apenas para completar a lista, sendo obrigatória a promoção de quem figurar pela quinta vez consecutiva em lista de me re c i me n to .
 
-**§ 29** - Havendo mais de um candidato com o direj\_ to ã promoção obrigatória, será promovido aquele que figurou em lista maior número de vezes e no caso de empate, a escolha recairá no mais antigo.
+**§ 2º** - Havendo mais de um candidato com o direj\_ to ã promoção obrigatória, será promovido aquele que figurou em lista maior número de vezes e no caso de empate, a escolha recairá no mais antigo.
 
-**§ 39** - Havendo mais de um cargo vago, far-se-á uma lista para cada um, observadas as disposições anteriores.
+**§ 3º** - Havendo mais de um cargo vago, far-se-á uma lista para cada um, observadas as disposições anteriores.
 
 Art. Gk - Somente pode concorrer ã remoção ou â pro moção o membro do Ministério Público que:
 
@@ -1139,11 +1141,11 @@ V - aquele que for mais idoso.
 
 Ar t. 69 - Anualmente, no mês de fevereiro, serão p\_u blicados no Diário Oficial os quadros de antigüidade dos membros do Ministério Público, com as alterações ocorridas no ano anterior e por eles será aferida a precedência de cada um, para os efeitos desta lei complementar, até que sejam modificados no ano seguinte.
 
-**§ 19** - Qualquer membro do Ministério Público po\_ dera reclamar ao Conselho Superior a sua posição no respectivo quadro, dentro de dez dias contados da publicação.
+**§ 1º** - Qualquer membro do Ministério Público po\_ dera reclamar ao Conselho Superior a sua posição no respectivo quadro, dentro de dez dias contados da publicação.
 
-**§ 29** - Sobre a reclamação, não sendo rejeitada liminarmente por improcedência manifesta, serão ouvidos os demais interessados, em igual prazo, findo o qual se procederá ao ju1ga\_ mento .
+**§ 2º** - Sobre a reclamação, não sendo rejeitada liminarmente por improcedência manifesta, serão ouvidos os demais interessados, em igual prazo, findo o qual se procederá ao ju1ga\_ mento .
 
-**§ 39** - Se procedente a reclamação, o quadro res pectivo será alterado e novamente publicado, vigindo a partir de então os seus efeitos.
+**§ 3º** - Se procedente a reclamação, o quadro res pectivo será alterado e novamente publicado, vigindo a partir de então os seus efeitos.
 
 **Art. 70** - 0 merecimento será apurado na classe ou entrância a qual pertencer o membro do Ministério Público e para sua aferição o Conselho Superior levará em consideração:
 
@@ -1173,9 +1175,9 @@ V.. .J
 
 acarreta a promoção do respectivo Promotor de Justiça, mas fica-lhe assegurado o direito de perceber a diferença de vencimentos.
 
-**§ 19** - Quando promovido, o Promotor de Justiça de comarca cuja entrância tiver sido elevada, poderá requerer ao Procurador-Geral , no prazo de dez dias, que sua promoção se efetj\_ ve onde já se encontre.
+**§ 1º** - Quando promovido, o Promotor de Justiça de comarca cuja entrância tiver sido elevada, poderá requerer ao Procurador-Geral , no prazo de dez dias, que sua promoção se efetj\_ ve onde já se encontre.
 
-**§ 29** - Ouvido o Conselho Superior, a opção será motivadamente indeferida se contrária aos interesses do serviço.
+**§ 2º** - Ouvido o Conselho Superior, a opção será motivadamente indeferida se contrária aos interesses do serviço.
 
 **Art. 72** - Deferida a opção, o Governador do Estado expedirá o competente decreto e tornará sem efeito o anterior, co\_n tando-se a antigüidade na entrância a partir da respectiva publi c\_a ção .
 
@@ -1207,11 +1209,11 @@ II - se no exame médico for considerado 'ncjl paz, será aposentado com as vant
 
 cargo de classe ou entrância igual ã do momento da aposentadoria.
 
-**§ 19** - Não poderá reverter o aposentado que coji tar mais de sessenta anos de idade.
+**§ 1º** - Não poderá reverter o aposentado que coji tar mais de sessenta anos de idade.
 
-**§ 29** - Na reversão "ex-officio" não será obedec\_i\_ do o limite estabelecido no parágrafo anterior, se a aposentadoria houver sido decretada por motivo de incapacidade física ou mental e se verifique, posteriormente, o desaparecimento das causas dete\_r mi nantes da med i da.
+**§ 2º** - Na reversão "ex-officio" não será obedec\_i\_ do o limite estabelecido no parágrafo anterior, se a aposentadoria houver sido decretada por motivo de incapacidade física ou mental e se verifique, posteriormente, o desaparecimento das causas dete\_r mi nantes da med i da.
 
-**§ 39** - Será cassada a aposentadoria se o intere\_s sado não comparecer ã inspeção de saúde, ou não assumir o exerc\_í\_ cio no prazo legal.
+**§ 3º** - Será cassada a aposentadoria se o intere\_s sado não comparecer ã inspeção de saúde, ou não assumir o exerc\_í\_ cio no prazo legal.
 
 **Art. 78** - 0 aproveitamento de membro do Ministério Publico em disponibilidade será sempre obrigatório na primeira va ga e se efetivará em cargo de igual classe ou entrância.
 
@@ -1235,9 +1237,9 @@ II - compu1soriamente , aos setenta anos de ida de ;
 
 III - voluntariamente, após trinta anos de ser v i ço .
 
-**§ 19** - Em todos os casos, a aposentadoria será concedida com vencimentos integrais, acrescidos dos adicionais por tempo de se rv iço.
+**§ 1º** - Em todos os casos, a aposentadoria será concedida com vencimentos integrais, acrescidos dos adicionais por tempo de se rv iço.
 
-**§ 29** - Os proventos de aposentadoria, devidos aos membros do Ministério Público ou aos seus dependentes, serão rea justados nas mesmas proporções em que se verificarem os aumentos de vencimentos concedidos aos membros em atividade.
+**§ 2º** - Os proventos de aposentadoria, devidos aos membros do Ministério Público ou aos seus dependentes, serão rea justados nas mesmas proporções em que se verificarem os aumentos de vencimentos concedidos aos membros em atividade.
 
 **Art. 81** - Se o membro do Ministério Público incapa citar-se ou falecer durante o exercício do cargo, ele ou os seus beneficiários farão jus aos mesmos proventos percebidos pelos mem bros em atividade, com observância das disposições contidas nos parágrafos primeiro e segundo do artigo anterior.
 
@@ -1289,11 +1291,11 @@ II - ocorrendo ausência ao serviço por qual quer motivo;
 
 III - em razão de férias, licença ou qualquer afast amento.
 
-**§19** - Em primeira instância, o membro do Minis tério Público deve providenciar a sua substituição sob pena de res ponsabi 1idade, comunicando o fato ao seu substituto, ao Procura dor-Geral e aos Juízes junto aos quais oficiar.
+**§1º** - Em primeira instância, o membro do Minis tério Público deve providenciar a sua substituição sob pena de res ponsabi 1idade, comunicando o fato ao seu substituto, ao Procura dor-Geral e aos Juízes junto aos quais oficiar.
 
-**§ 29** - Se, nos termos do parágrafo anterior, não houver a substituição, deverão os Juízes comunicar o fato ao Procu rador-Geral de Justiça. V\*. .J
+**§ 2º** - Se, nos termos do parágrafo anterior, não houver a substituição, deverão os Juízes comunicar o fato ao Procu rador-Geral de Justiça. V\*. .J
 
-**§ 39** - Cessam as funções do substituinte com a
+**§ 3º** - Cessam as funções do substituinte com a
 
 apresentação do substituído ou do designado, conforme o caso.
 
@@ -1431,11 +1433,11 @@ devidamente autorizado, se utilizar de transporte próprio para seus deslocament
 
 Art . 10 4 - 0 membro do Ministério Público que, devj\_ damente autorizado, se afastar de sua sede â serviço, ou no inte\_ resse da Instituição, terá direito a diárias.
 
-**§ 19** - Independerá de autorização o afastamento do Procurador-Gera 1 ou do Corregedor no exercício de suas funções, podendo eles próprios requisitar as diárias que lhes forem devidas.
+**§ 1º** - Independerá de autorização o afastamento do Procurador-Gera 1 ou do Corregedor no exercício de suas funções, podendo eles próprios requisitar as diárias que lhes forem devidas.
 
-**§ 29** - A diária não poderá ser inferior a um trinta avós dos vencimentos e o seu valor poderá ser majorado até o dobro quando se tratar de deslocamentos para fora do Estado.
+**§ 2º** - A diária não poderá ser inferior a um trinta avós dos vencimentos e o seu valor poderá ser majorado até o dobro quando se tratar de deslocamentos para fora do Estado.
 
-**§ 39** - 0 membro do Ministério Público convocado para funções não eventuais de substituição ou auxílio em entrância superior, fará jus ã diferença de vencimentos, vedada a percepção de diárias.
+**§ 3º** - 0 membro do Ministério Público convocado para funções não eventuais de substituição ou auxílio em entrância superior, fará jus ã diferença de vencimentos, vedada a percepção de diárias.
 
 **Art. 105** - Sem prejuízo das demais vantagens devidas aos membros do Ministério Público e observado o disposto no artigo 99, estes, quando no exercício de funções ou cargos temporários, fa rão jus ãs gratificações de representação, calculadas na mesma ba se estabelecida para as funções assemelhadas do Poder Executivo.
 
@@ -1471,9 +1473,9 @@ VI - outras facultadas por lei.
 
 ^. \_J
 
-**§ 19** - As férias e os recessos deverão ser goz£ dos nas mesmas épocas fixadas para os magistrados, ou conforme a escala organizada pelo Corregedor e aprovada pelo Procurador-Geral, ouvidos previamente os interessados.
+**§ 1º** - As férias e os recessos deverão ser goz£ dos nas mesmas épocas fixadas para os magistrados, ou conforme a escala organizada pelo Corregedor e aprovada pelo Procurador-Geral, ouvidos previamente os interessados.
 
-**§ 29** - Os membros do Ministério Público com fu\_n ções de substituição, assessoramento ou prestando serviços esP£ ciais ã Instituição, gozarão suas férias em épocas distintas, se gundo a escala referida no parágrafo anterior.
+**§ 2º** - Os membros do Ministério Público com fu\_n ções de substituição, assessoramento ou prestando serviços esP£ ciais ã Instituição, gozarão suas férias em épocas distintas, se gundo a escala referida no parágrafo anterior.
 
 **Art. 111** - No interesse do serviço, o Procurador-Ge ral poderá adiar os recessos, férias e 1icenças-prêmio de membro do Ministério Público.
 
@@ -1485,9 +1487,9 @@ Ar t. 112 - Após cada quinqllênio de efetivo exercício, o membro do Ministér
 
 Art. \\k - 0 membro do Ministério Público não poderá entrar em gozo de férias, recessos ou 1icenças-prêmio , enquanto não oficiar nos feitos que haja recebido.
 
-**§ 19** - A entrada em férias, recessos ou licen ças-prêmio, bem como o retorno, deverão ser imediatamente comunica dos ao Corregedor-Gera 1.
+**§ 1º** - A entrada em férias, recessos ou licen ças-prêmio, bem como o retorno, deverão ser imediatamente comunica dos ao Corregedor-Gera 1.
 
-**§ 29** - Da comunicação do início, deverá constar a declaração de que os serviços estão em dia, e onde o membro do Ministério Público poderá ser localizado no período, para contatos de eme rgênc ia.
+**§ 2º** - Da comunicação do início, deverá constar a declaração de que os serviços estão em dia, e onde o membro do Ministério Público poderá ser localizado no período, para contatos de eme rgênc ia.
 
 V\*. .J
 
@@ -1505,9 +1507,9 @@ II - por motivo de doença em pessoa da família;
 
 III - para repouso ã gestante.
 
-**§ 19** - As licenças referidas nos incisos I e II ou suas prorrogações, não superiores a trinta dias, serão concedj\_ das mediante apresentação de laudo médico, com expressa declaração do tempo necessário ao tratamento e aquelas que forem ultrapassar esse prazo, dependerão de inspeção por junta médica.
+**§ 1º** - As licenças referidas nos incisos I e II ou suas prorrogações, não superiores a trinta dias, serão concedj\_ das mediante apresentação de laudo médico, com expressa declaração do tempo necessário ao tratamento e aquelas que forem ultrapassar esse prazo, dependerão de inspeção por junta médica.
 
-**§ 29** - Na hipótese do inciso III, a licença se rá concedida pelo prazo máximo de quatro meses, com a apresentação de laudo médico circunstanciado.
+**§ 2º** - Na hipótese do inciso III, a licença se rá concedida pelo prazo máximo de quatro meses, com a apresentação de laudo médico circunstanciado.
 
 **Art. 116** - 0 membro do Ministério Público terá ainda direito a obter licença nas seguintes hipóteses:
 
@@ -1519,9 +1521,9 @@ II - até oito dias por semestre, em razão de outros motivos justos, a critéri
 
 III - em caso de força maior ou calamidade p\_ú blica, enquanto perdurar a situação ano\_r mal que impeça o exercício da função.
 
-**§ 19** - Na hipótese do inciso II, a autorização deverá ser requerida com antecedência, aguardando-a o interessado no exercício do cargo.
+**§ 1º** - Na hipótese do inciso II, a autorização deverá ser requerida com antecedência, aguardando-a o interessado no exercício do cargo.
 
-**§ 29** - Se o membro do Ministério Público se ajj sentar do cargo sem autorização, proceder-se-ã ao integral desco\_n to nos vencimentos, correspondente ãs faltas ao serviço, sem pre\_ juízo das medidas disciplinares cabíveis.
+**§ 2º** - Se o membro do Ministério Público se ajj sentar do cargo sem autorização, proceder-se-ã ao integral desco\_n to nos vencimentos, correspondente ãs faltas ao serviço, sem pre\_ juízo das medidas disciplinares cabíveis.
 
 **Art. 117** - 0 membro do Ministério Publico poderá ain^ da afastar-se do exercício de suas funções para:
 
@@ -1531,11 +1533,11 @@ II - exercer outro cargo, emprego ou função de nível equivalente ou maior, na
 
 III - freqüentar cursos ou seminários de aPer\_ feiçoamento e estudos no País ou no exte r io r .
 
-**§ 19** - Nos casos previstos neste artigo o afasta mento somente se dará mediante prévia autorização do Procurador-Ge ral de Justiça, depois de ouvido o Colégio de Procuradores na hipó tese do inciso III , ou oConselho Superior do Ministério Público nas hipóteses dos incisos I e II.
+**§ 1º** - Nos casos previstos neste artigo o afasta mento somente se dará mediante prévia autorização do Procurador-Ge ral de Justiça, depois de ouvido o Colégio de Procuradores na hipó tese do inciso III , ou oConselho Superior do Ministério Público nas hipóteses dos incisos I e II.
 
-**§ 29** - Não será permitido o afastamento durante o período de estagio probatório.
+**§ 2º** - Não será permitido o afastamento durante o período de estagio probatório.
 
-**§ 39** - Nos casos do inciso III deste artigo:
+**§ 3º** - Nos casos do inciso III deste artigo:
 
 ^. J
 
@@ -1657,9 +1659,9 @@ IV - correição extraordinária.
 
 Art . 132 - 0 Corregedor-Gera 1 do Ministério Público poderá contar nas inspeções e correi ções com o auxílio de um ou mais Promotores de Justiça de entrância final, designados, a seu pedido, pelo Procurador-Geral de Justiça.
 
-**§ 19** - As inspeções e correi ções extraordinárias também poderão ser realizadas por Procurador de Justiça, designado por solicitação do Corregedor-Gera 1.
+**§ 1º** - As inspeções e correi ções extraordinárias também poderão ser realizadas por Procurador de Justiça, designado por solicitação do Corregedor-Gera 1.
 
-**§ 29** - Os membros do Conselho Superior do Minis tério Publico, independente de solicitação ou designação, poderão acompanhar inspeções e correições.
+**§ 2º** - Os membros do Conselho Superior do Minis tério Publico, independente de solicitação ou designação, poderão acompanhar inspeções e correições.
 
 **Art. 133** - As visitas de inspeção, realizadas em ca rãter informal pelo Corregedor, ou por quem o representar, serão aplicadas, no que couber, as disposições do parágrafo único do ar t igo 131.
 
@@ -1701,9 +1703,9 @@ V.. .J
 
 Art. 1k1 - A pena de suspensão será aplicada no caso de violação das proibições previstas no artigo 9^, incisos I e II e na reincidência em falta jã punida com censura.
 
-**§ 19** - Enquanto perdurar, a suspensão acarretará a perda dos direitos inerentes ao exercício do cargo, não podendo ter início durante as férias, recessos, afastamentos ou licenças.
+**§ 1º** - Enquanto perdurar, a suspensão acarretará a perda dos direitos inerentes ao exercício do cargo, não podendo ter início durante as férias, recessos, afastamentos ou licenças.
 
-**§ 29** - A pena de suspensão poderá ser convertida em multa, que não poderá exceder â terça parte dos vencimentos re lativos ao período da suspensão, sendo o membro do Ministério Pú\_ b1ico, nesta hipótese, obrigado a permanecer em exercício.
+**§ 2º** - A pena de suspensão poderá ser convertida em multa, que não poderá exceder â terça parte dos vencimentos re lativos ao período da suspensão, sendo o membro do Ministério Pú\_ b1ico, nesta hipótese, obrigado a permanecer em exercício.
 
 Art. 1kl - A pena de demissão será aplicada:
 
@@ -1731,9 +1733,9 @@ r "\
 
 em que foram cometidas, a punibilidade das faltas apenadas com as sanções discip1 inares estabelecidas no artigo 138.
 
-**§ 19** - A falta também tipificada em lei como cri me ou contravenção, terá sua punibilidade extinta juntamente com a da infração penal .
+**§ 1º** - A falta também tipificada em lei como cri me ou contravenção, terá sua punibilidade extinta juntamente com a da infração penal .
 
-**§ 29** - Interrompe-se o prazo de prescrição pela expedição da portaria instauradora do processo administrativo e pe Ia decisão neste proferida.
+**§ 2º** - Interrompe-se o prazo de prescrição pela expedição da portaria instauradora do processo administrativo e pe Ia decisão neste proferida.
 
 Art. 1^7 - As decisões referentes ã imposição de pe na disciplinar constarão do prontuário do infrator, com menção su cinta dos fatos que lhe deram causa.
 
@@ -1779,9 +1781,9 @@ n
 
 do artigo 153, terá como sindicante o Corregedor-Gera 1 ou membro do Ministério Público funcionalmente superior ao indiciado, desi£ nado pelo Procurador-Geral, a pedido do Corregedor.
 
-**§ 19** - Por solicitação do sindicante, o Procura\_ dor-Geral poderá designar membro do Ministério Público de hiera\_r\_ quia funcional não inferior ã do sindicado, para auxiliar nos tra ba1hos .
+**§ 1º** - Por solicitação do sindicante, o Procura\_ dor-Geral poderá designar membro do Ministério Público de hiera\_r\_ quia funcional não inferior ã do sindicado, para auxiliar nos tra ba1hos .
 
-**§ 29** - A sindicância terá caráter reservado e de\_ verá estar concluída dentro de trinta dias, a contar da instalação dos trabalhos.
+**§ 2º** - A sindicância terá caráter reservado e de\_ verá estar concluída dentro de trinta dias, a contar da instalação dos trabalhos.
 
 **Art. 157** - Colhidos os elementos necessários â com
 
@@ -1817,11 +1819,11 @@ da acusação e da designação de audiência, sendo também intimado pa\_ ra ap
 
 Ar t. 165 - A notificação será feita pessoalmente, por ordem de quem presidir o feito, ou por carta registrada, com avj\_ so de recebimento.
 
-**§ 19** - Se o indiciado estiver em lugar incerto, ignorado ou inacessível, ou furtar-se â notificação, esta far-se- á por edital publicado uma vez no Diário Oficial, com prazo de cin co dias.
+**§ 1º** - Se o indiciado estiver em lugar incerto, ignorado ou inacessível, ou furtar-se â notificação, esta far-se- á por edital publicado uma vez no Diário Oficial, com prazo de cin co dias.
 
-**§ 29** - 0 indiciado poderá defender-se em causa própria, bem como ser representado por Advogado, ou membro do Mi nistério Público de igual ou superior categoria.
+**§ 2º** - 0 indiciado poderá defender-se em causa própria, bem como ser representado por Advogado, ou membro do Mi nistério Público de igual ou superior categoria.
 
-**§ 39** - Se o indiciado não atender ao chamamento por edital ou não comparecer ã audiência, nem se fizer representar na forma devida, será declarado revel, sendo-lhe designado um de fensor.
+**§ 3º** - Se o indiciado não atender ao chamamento por edital ou não comparecer ã audiência, nem se fizer representar na forma devida, será declarado revel, sendo-lhe designado um de fensor.
 
 V.. .J
 
@@ -1855,17 +1857,17 @@ r ">
 
 **Art. 17** 3 - Os integrantes da comissão processante, um dos quais será seu secretário, poderão ser dispensados de suas funções normais no curso dos trabalhos.
 
-**§ 19** - A comissão serão propiciados todos os
+**§ 1º** - A comissão serão propiciados todos os
 
 meios necessários ao desempenho de suas funções.
 
-**§ 29** - A comissão disso1ver-se-ã automaticamente depois do julgamento final, mas ficará a disposição do Procurador- Geral para as diligências e esclarecimentos necessários.
+**§ 2º** - A comissão disso1ver-se-ã automaticamente depois do julgamento final, mas ficará a disposição do Procurador- Geral para as diligências e esclarecimentos necessários.
 
 Art. 17^ - Autuadas a portaria, a sindicância e as peças informativas que a acompanharem, o presidente convocará os membros da comissão para instalação dos trabalhos, ocasião em que se deliberará sobre a realização das provas e diligências necessá rias a comprovação dos fatos e da sua autoria.
 
-**§ 19** - 0 presidente mandará notificar o indicia do do teor da portaria inaugural e das deliberações da comissão, íntimando-o para comparecer â audiência preliminar.
+**§ 1º** - 0 presidente mandará notificar o indicia do do teor da portaria inaugural e das deliberações da comissão, íntimando-o para comparecer â audiência preliminar.
 
-**§ 29** - Na audiência serão tomadas as declarações do denunciante e inquirir-se-á o indiciado.
+**§ 2º** - Na audiência serão tomadas as declarações do denunciante e inquirir-se-á o indiciado.
 
 **Art. 175** - Após interrogatório, o indiciado terá três dias para apresentar defesa prévia, rol de testemunhas e re querer a produção de outras provas, que poderão ser indeferidas
 
@@ -1897,9 +1899,9 @@ r~ -"s
 
 quando as deste forem omissas e vice-versa.
 
-**§ 19** - 0 indiciado e seu defensor serão inti ma dos pessoalmente de todos os atos e termos do processo, com antece dência de quarenta e oito horas, quando não o forem em audiência.
+**§ 1º** - 0 indiciado e seu defensor serão inti ma dos pessoalmente de todos os atos e termos do processo, com antece dência de quarenta e oito horas, quando não o forem em audiência.
 
-**§ 29** - 0 indiciado, depois de recebida notifica ção inicial, não poderá, sob pena de prosseguir o processo a sua revelia, deixar de comparecer, sem motivo justo, aos atos proce£ suais para os quais tenha sido regularmente intimado.
+**§ 2º** - 0 indiciado, depois de recebida notifica ção inicial, não poderá, sob pena de prosseguir o processo a sua revelia, deixar de comparecer, sem motivo justo, aos atos proce£ suais para os quais tenha sido regularmente intimado.
 
 **Art. 181** - As testemunhas poderão ser reinquiridas por quem presidir o processo, após as reperguntas do indiciado ou se u de fenso r.
 
@@ -1907,13 +1909,13 @@ quando as deste forem omissas e vice-versa.
 
 Ar t. 183 - Nos casos em que se concluir pela imposição de pena da competência do Procurador-Geral, os autos lhe serão re metidos para que decida no prazo de dez dias, depois de ouvido o Conse1ho S upe r io r .
 
-**§ 19** - Se o Procurador-Geral não se considerar ha bilitado a decidir poderá converter o julgamento em diligência, de\_ volvendo os autos para os fins que indicar, com prazo não superior a dez dias.
+**§ 1º** - Se o Procurador-Geral não se considerar ha bilitado a decidir poderá converter o julgamento em diligência, de\_ volvendo os autos para os fins que indicar, com prazo não superior a dez dias.
 
-**§ 29** - Retornando os autos, o Procurador-Geral decidirá em cinco dias.
+**§ 2º** - Retornando os autos, o Procurador-Geral decidirá em cinco dias.
 
 Art. 18^ - Cone 1uindo-se pela imposição de pena de competência do Governador do Estado, o Procurador-Geral concordan do, emitirá parecer e lhe encaminhará o processo, no prazo de dez dias.
 
-**§ 19** - Se o Procurador-Geral entender cabível
+**§ 1º** - Se o Procurador-Geral entender cabível
 
 v\*. .j
 
@@ -1921,7 +1923,7 @@ r ">
 
 pena cuja aplicação seja de sua competência, aplica-la-ã.
 
-**§ 29** - Se decidir remeter os autos ao Governador
+**§ 2º** - Se decidir remeter os autos ao Governador
 
 do Estado, este decidirá em vinte dias.
 
@@ -1935,9 +1937,9 @@ Se ção VI Do Recurso e do Pedido de Reconsideração
 
 Ar t. 188 - Recebida a petição, o Procurador-Geral de\_ terminará sua juntada ao processo, e designará relator dentre os integrantes do Colégio de Procuradores, além de convocar uma reu nião deste para os vinte dias seguintes.
 
-**§ 19** - Nas quarenta e oito horas subsequentes â designação o processo será entregue ao relator, que terá prazo de dez dias para elaborar o seu relatório.
+**§ 1º** - Nas quarenta e oito horas subsequentes â designação o processo será entregue ao relator, que terá prazo de dez dias para elaborar o seu relatório.
 
-**§ 29** - Não poderá servir como relator o Procura dor de Justiça que houver funcionado na sindicância ou no processo adm i n i s t rat i vo .
+**§ 2º** - Não poderá servir como relator o Procura dor de Justiça que houver funcionado na sindicância ou no processo adm i n i s t rat i vo .
 
 **Art. 189** - 0 julgamento realizar-se-á de acord o com
 
@@ -1951,9 +1953,9 @@ as normas regimentais, intimando-se o recorrente da decisão na fo\_r\_ ma do ar
 
 **Art. 191** - Admitir-se-ã, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de pena, sempre que forem alegados fatos ou circunstâncias ainda não apre\_ ciadas, ou vícios insanãveis do procedimento, que possa justificar nova decisão.
 
-**§ 19** - A simples alegação da injustiça da dec\_i\_ são não será considerada como fundamento para a revisão.
+**§ 1º** - A simples alegação da injustiça da dec\_i\_ são não será considerada como fundamento para a revisão.
 
-**§ 29** - Não será admitida a reiteração de pedido revisional pelo mesmo motivo.
+**§ 2º** - Não será admitida a reiteração de pedido revisional pelo mesmo motivo.
 
 **Art. 192** - Poderá requerer a instauração do processo revisional o próprio interessado ou, se falecido ou interdito, seu cônjuge, ascendente, descendente ou irmão.
 
@@ -1999,9 +2001,9 @@ Art . 20 3 - Perante a Auditoria da Justiça Militar funcionarão um ou mais Pro
 
 **Art. 20** 4 - Os membros do Ministério Público junto ao Tribunal de Contas serão designados pelo Procurador-Geral de Justj\_ ça, devendo desempenhar naquele órgão as atribuições compatíveis que lhes são cometidas nesta lei complementar e as previstas na l£ g is1 ação prõp r ia .
 
-**§ 19** - 0 Procurador-Chefe será designado dentre os Procuradores de Justiça, depois de aprovada a escolha pela As\_ sembléia Legislativa.
+**§ 1º** - 0 Procurador-Chefe será designado dentre os Procuradores de Justiça, depois de aprovada a escolha pela As\_ sembléia Legislativa.
 
-**§ 29** - Os adjuntos ou subprocuradores serão de signados dentre os Promotores de Justiça em exercício na capital, titulares ou substitutos, ouvido o Procurador-Chefe.
+**§ 2º** - Os adjuntos ou subprocuradores serão de signados dentre os Promotores de Justiça em exercício na capital, titulares ou substitutos, ouvido o Procurador-Chefe.
 
 **Art. 205** - Os cargos do Ministério Público, observa do o disposto no artigo 58, terão as seguintes denominações.
 
@@ -2023,11 +2025,11 @@ IV - Promotor de Justiça Substituto, para de signar o membro do Ministério Pú
 
 Ar t♦ 20 6 - Caberá ao Procurador-Geral de Justiça, de acordo com a necessidade do serviço, implantar Promotorias de Justj\_ ça ou determinar as varas e ofícios a elas vinculados, ouvido o Conselho Superior do Ministério Público.
 
-**§ 19** - Nas comarcas onde houver mais de uma Pro
+**§ 1º** - Nas comarcas onde houver mais de uma Pro
 
 motoria de Justiça, serão elas designadas ordinalmente por ato do Procurador-Geral .
 
-**§ 29** - Havendo mais de um Promotor de Justiça com funções idênticas ou concorrentes, a denominação do cargo será precedida do número indicativo da ordem de sua criação.
+**§ 2º** - Havendo mais de um Promotor de Justiça com funções idênticas ou concorrentes, a denominação do cargo será precedida do número indicativo da ordem de sua criação.
 
 **Art. 207** - 0 número de membros do Ministério Público em qualquer instância ou entrância não poderá ser inferior ao dos respectivos membros do Poder Judiciário Estadual.
 

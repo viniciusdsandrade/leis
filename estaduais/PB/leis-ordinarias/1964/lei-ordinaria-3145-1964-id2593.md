@@ -29,13 +29,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 4º** - Ficam criados treze (13) cargos de Professor , classificados no nível F-14, e correspondentes às cadeiras das diversas sé - ries.
 
-**§ 19** - Para o ato de nomeação dos professores serão exigi dos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Secundá rio.
+**§ 1º** - Para o ato de nomeação dos professores serão exigi dos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Secundá rio.
 
 MUBLICADO NO D. OFICIA ESTA DATA 16 Y
 
 - 2-
 
-**§ 29** - Os Professores ficam obrigados a ministrar nove (9) aulas semanais, sendo-lhes paga cada aula excedente de acôrdo com as ta - belas adotadas para os Colégios Estaduais de João Pessoa e de Campina Gran - de.
+**§ 2º** - Os Professores ficam obrigados a ministrar nove (9) aulas semanais, sendo-lhes paga cada aula excedente de acôrdo com as ta - belas adotadas para os Colégios Estaduais de João Pessoa e de Campina Gran - de.
 
 **Art. 5º** - O corpo administrativo compôr-se-á de um Dire - tor, provido em comissão, classificado no nível F-15; de um Secretário, nível F-12; de um Bibliotecário-Arquivista, nível F-11, ambos providos em caráter efetivo; os demais funcionários serão aproveitados dos quadros do funcionalis - mo publico estadual.
 

@@ -31,13 +31,13 @@ PUELICADO NO D. CHICIAL DESTA DATA Em 5: 1 / 1264 Les. era 24.1. 64
 
 - 2 - tigo 19, fica o Poder Executivo igualmente autorizado a emitir apólices de poder liberatório de impostos, taxas e quaisquer dívidas fiscais, estaduais, num montante correspondente, em cruzeiros, a US$ 4, 553, 589.50 (quatro milhões quinhen tos e cinquenta e três mil quinhentos e oitenta e nove dólares norte-americanos e cinquenta centésimos do dólar), conversíveis à taxa cambial em vigor na data da utilização do crédito pelo Saneamento de Campina Grande S/A (SANESA).
 
-**§ 19** - Para o exercício do poder liberatório das apólices, será obrigatório seu recebimento pelo Estado, mediante simples apresentação do respectivo título às repartições arrecadadoras, independentemente de qual - quer formalidade especial, procedimento administrativo ou judicial.
+**§ 1º** - Para o exercício do poder liberatório das apólices, será obrigatório seu recebimento pelo Estado, mediante simples apresentação do respectivo título às repartições arrecadadoras, independentemente de qual - quer formalidade especial, procedimento administrativo ou judicial.
 
 **§ 2º** - As apólices, terão o valor nominal de CR$........ 100. 000, 00 (cem mil cruzeiros) cada uma, e serão assinadas pelo Governador do Estado e pelo Secretário de Estado dos Negócios das Finanças.
 
 **§ 3º** - As apólices, quando lançadas em circulação, n a forma do disposto no artigo 49, vencerão juros de 6% (seis por cento) ao ano , resgatáveis semestralmente.
 
-**§ 49** - O resgate das apólices far-se-á de acôrdo com o que preceitua o parágrafo 19 dêste artigo. As apólices não lançadas em circulação serão devolvidas ao Poder Executivo quando da líquidação total da opera - ção a que garantem.
+**§ 4º** - O resgate das apólices far-se-á de acôrdo com o que preceitua o parágrafo 19 dêste artigo. As apólices não lançadas em circulação serão devolvidas ao Poder Executivo quando da líquidação total da opera - ção a que garantem.
 
 **Art. 4º** - As apólices de que trata o artigo anterior serão caucionadas no Banco do Nordeste do Brasil S/A., ficando êste expressamente autorizado a lançá-las em circulação, no caso de inadimplemento de obrigações decorrentes do contrato referido no artigo 19.
 

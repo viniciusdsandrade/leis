@@ -29,13 +29,13 @@ CAPÍTULO Das Disposições Preliminares
 
 **§ 1º** - O tratamento previsto neste arti go, fica condicionado, aos contribuintes interessados, no cumpri mento de todas as condições especificadas na presente Lei.
 
-**§ 29** - Para os efeitos desta Lei, todo e qualquer fornecimento de alimentação, será equiparado a uma saída de mercadoria.
+**§ 2º** - Para os efeitos desta Lei, todo e qualquer fornecimento de alimentação, será equiparado a uma saída de mercadoria.
 
 #### CAPÍTULO II Das Disposições Especiais
 
 ##### Seção I Do Enquadramento
 
-**Art. 29** - As especificações das entidades empresariais e de seus titulares, deverão obedecer às normas con cernentes às espécies, que se enquadram nos regulamentos próprios, a serem baixados após à publicação da presente Lei.
+**Art. 2º** - As especificações das entidades empresariais e de seus titulares, deverão obedecer às normas con cernentes às espécies, que se enquadram nos regulamentos próprios, a serem baixados após à publicação da presente Lei.
 
 Offeia» 1 3107 de dia 20 109/94 Dárie PETERO ET
 
@@ -43,21 +43,21 @@ Offeia» 1 3107 de dia 20 109/94 Dárie PETERO ET
 
 ##### Seção II Do Tratamento Tributário
 
-**Art. 30** - As isenções tributárias, assim como a exclusão de responsabilidade por pagamento de tributos, tanto das empresas como dos titulares, serão disciplinadas no re gulamento a ser baixado pelo Poder Executivo.
+**Art. 3º** - As isenções tributárias, assim como a exclusão de responsabilidade por pagamento de tributos, tanto das empresas como dos titulares, serão disciplinadas no re gulamento a ser baixado pelo Poder Executivo.
 
 ##### Seção III Da Apuração, Forma e Especificação das Saídas de Mercadorias
 
-**Art. 49** - O prazo para apuração do valor das mercadorias, as formas de conversão em Unidade Padrão Fiscal do Estado de Rondônia-UPF/RO, e as especificações das operações de saída e respectiva verificação dos limites operacionais, obede cerão ao regulamento a ser baixado.
+**Art. 4º** - O prazo para apuração do valor das mercadorias, as formas de conversão em Unidade Padrão Fiscal do Estado de Rondônia-UPF/RO, e as especificações das operações de saída e respectiva verificação dos limites operacionais, obede cerão ao regulamento a ser baixado.
 
 ##### Seção IV Do Desenquadramento
 
-**Art. 50** - As entidades empresariais e res pectivos agentes, nos termos da regulamentação da presente Lei, perderão o enquadramento disposto no art. 29, desta Lei sempre que excederem os limites fixados, os prazos e demais requisitos exigi dos para o enquadramento.
+**Art. 5º** - As entidades empresariais e res pectivos agentes, nos termos da regulamentação da presente Lei, perderão o enquadramento disposto no art. 29, desta Lei sempre que excederem os limites fixados, os prazos e demais requisitos exigi dos para o enquadramento.
 
 **Parágrafo único** - O ato de desenquadramen to implicará, obrigatoriamente, na elaboração de completo inventá rio das mercadorias para fins de adjudicação creditícia fiscal res pectiva.
 
 ##### Seção v Das Obrigações Acessórias
 
-**Art. 69** - As entidades empresariais e res pectivos agentes, regidos pela presente Lei, terão de cumprir to das as obrigações acessórias a serem especificadas no regulamento, mormente às atinentes:
+**Art. 6º** - As entidades empresariais e res pectivos agentes, regidos pela presente Lei, terão de cumprir to das as obrigações acessórias a serem especificadas no regulamento, mormente às atinentes:
 
 03.
 
@@ -73,15 +73,15 @@ IV - à guarda e arquivamento dos documen tos comprobatórios dos atos negociais
 
 ##### Seção VI Do Pagamento do ICMS
 
-**Art. 79** - O pagamento, formas e prazos do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Inter municipal e de Comunicações - ICMS, obedecerá ao regulamento pró prio no qual serão especificados os valores mínimos mensais, em Unidade Padrão Fiscal do Estado de Rondônia-UPF/RO, e respectivos prazos de recolhimento.
+**Art. 7º** - O pagamento, formas e prazos do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Inter municipal e de Comunicações - ICMS, obedecerá ao regulamento pró prio no qual serão especificados os valores mínimos mensais, em Unidade Padrão Fiscal do Estado de Rondônia-UPF/RO, e respectivos prazos de recolhimento.
 
 ##### Seção VII Das Infrações e Penalidades
 
-**Art. 89** - As entidades empresariais e res pectivos agentes, abrangidos pela presente Lei, que infringirem suas normas e as decorrentes do regulamento, ficarão sujeitos às consequentes penalidades pecuniárias, cumulativamente com as san ções criminais cabíveis à espécie.
+**Art. 8º** - As entidades empresariais e res pectivos agentes, abrangidos pela presente Lei, que infringirem suas normas e as decorrentes do regulamento, ficarão sujeitos às consequentes penalidades pecuniárias, cumulativamente com as san ções criminais cabíveis à espécie.
 
 #### CAPÍTULO III Das Disposições Finais
 
-**Art. 99** - Aplicam-se às Microempresas, aos Microprodutores rurais e às Empresas de pequeno porte, as normas da legislação tributária estadual, exceto as que conflitarem com as disposições desta Lei
+**Art. 9º** - Aplicam-se às Microempresas, aos Microprodutores rurais e às Empresas de pequeno porte, as normas da legislação tributária estadual, exceto as que conflitarem com as disposições desta Lei
 
 04.
 

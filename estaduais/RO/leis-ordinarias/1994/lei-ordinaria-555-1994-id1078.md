@@ -55,7 +55,7 @@ V
 
 **§ 2°** Fica vedada a utilização do incentivo fiscal em relação a projetos de que sejam beneficiários a própria empresa incentivada, seus sócios ou titulares e suas coligadas ou controladas.
 
-**§ 39** - A vedação prevista no parágrafo ante rior se estende a ascendente, descendente em primeiro grau, cônjuges e companheiras dos titulares e sócios.
+**§ 3º** - A vedação prevista no parágrafo ante rior se estende a ascendente, descendente em primeiro grau, cônjuges e companheiras dos titulares e sócios.
 
 § 4Q - Para poder utilizar os benefícios desta Lei, a empresa patrocinadora deverá contribuir com parcela equivalente a no mínimo 50% (cinqüenta por cento) do des conto que pretende realizar, na forma que for definida pelo Poder Executivo.
 

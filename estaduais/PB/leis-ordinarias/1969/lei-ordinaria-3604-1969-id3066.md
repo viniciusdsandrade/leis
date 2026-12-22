@@ -31,9 +31,9 @@ TA DATA 1÷70 Z.D
 
 - 2-
 
-**§ 10** - Para os fins previstos néste artigo, a FUNGER poderá celebrar acôrdos, convénios e contratos con entidades públicas • privadas, federais, estaduais e municipais.
+**§ 1º** - Para os fins previstos néste artigo, a FUNGER poderá celebrar acôrdos, convénios e contratos con entidades públicas • privadas, federais, estaduais e municipais.
 
-**§ 29** - A FUNGER podorá estendor seus serviços a todo o território do Estado da Paraíba, instalando e operando dependéncias hospitala - res complementares, nediante proposta do seu Conselho Deliborativo, aprovada pelo Governador do Estado.
+**§ 2º** - A FUNGER podorá estendor seus serviços a todo o território do Estado da Paraíba, instalando e operando dependéncias hospitala - res complementares, nediante proposta do seu Conselho Deliborativo, aprovada pelo Governador do Estado.
 
 **Art. 4º** - O patrimônio da FUNGER será constituído des
 
@@ -89,7 +89,7 @@ VI- Comandanto da Polícia Militar.
 
 - 4 - cretário de Saúde do Estado, que sorá substituído, nos sous impodimentos, pe lo nombro que o regimento interno indicar.
 
-**§ 28** - O Diretor Ecocutivo participara, son diroito a voto, das reuniões do Consolho Deliberativo.
+**§ 2º** - O Diretor Ecocutivo participara, son diroito a voto, das reuniões do Consolho Deliberativo.
 
 § 3ª - Os membros do Consolho Deliberativo poderão fazer-se representar nas suas reuniõos por substitutos que designaren, através de por taria publicada no Mário Oficial do Estado.
 
@@ -111,9 +111,9 @@ VII- aprovar quaisquer convênios, contratos ou acórdos a Borem colebrados pola
 
 VIII- propor ao Govornador do Estado a expansão dos sorvi - ços da FUNGER.
 
-**§ 19** - O pessoal da PUNCER será adaitido de acórdo com a 19 gislação trabalhista.
+**§ 1º** - O pessoal da PUNCER será adaitido de acórdo com a 19 gislação trabalhista.
 
-**§ 28** - O Estado e suas autarquias poderão codor à FUNGER, son onus, sorvidoros que a nosma requisitar.
+**§ 2º** - O Estado e suas autarquias poderão codor à FUNGER, son onus, sorvidoros que a nosma requisitar.
 
 - 5-
 
@@ -133,7 +133,7 @@ VI - prestar ao Conselho Deliberativo e ao Consolho Fiscal todas as informaçõe
 
 **§ 1°** - A responsabilidade civil e criminal pela administra - ção do património o rocursos da FUNGER cabe ao seu Diretor Executivo.
 
-**§ 20** - Para todos os efeitos logais, o Diretor Executivo da PUNGAR é responsável pola supervisão o disciplina do possoal contratado pela entidade, podendo delogar atribuiçõos a seus subordinados, som prejulzo d a mencionada responsabilidado.
+**§ 2º** - Para todos os efeitos logais, o Diretor Executivo da PUNGAR é responsável pola supervisão o disciplina do possoal contratado pela entidade, podendo delogar atribuiçõos a seus subordinados, som prejulzo d a mencionada responsabilidado.
 
 **Art. 13** - O Consolho Piscal da FINGER será constituído d o três membros, a sabers
 

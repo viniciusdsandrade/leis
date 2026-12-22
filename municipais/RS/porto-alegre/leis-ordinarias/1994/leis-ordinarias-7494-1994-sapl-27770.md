@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 13618/1994 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27770"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207494.pdf"
 sha256_fonte: "575f3d61af8ccfe3ae04f62e768b66fa843d5ffb1b748511bb86d12f7747773a"
-sha256_texto: "273036b3bc6f8bb84d366380a70e456e9a39969d6cfe427ab7cd8f67bc3f177e"
+sha256_texto: "50358ef3bf2303312edf8de548f8870a067adfb423b7a462b347beee0c7eb233"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1 º** É obrigatória, nas agências e postos de serviços bancários, a instalação de porta eletrônica de segurança individualizada em todos os acessos destinados ao público.
 
-**§ 12** - A porta a que se refere este artigo deverá entre outras, obedecer às seguintes caracteristicas técnicas:
+**§ 1º** - A porta a que se refere este artigo deverá entre outras, obedecer às seguintes caracteristicas técnicas:
 
 a) equipada com detector de metais;
 
@@ -38,7 +38,7 @@ c) abertura ou janela para entrega, ao vigilante, do metal detectado;
 
 d) vidros laminados e resistentes ao impacto de projéteis oriundos de armas de fogo até calibre 45.
 
-**§ 22** - A exigência contida neste artigo poderá ser dispensada para uma ou mais agências ou postos de serviço, pela autoridade competente, com base em parecer técnico.
+**§ 2º** - A exigência contida neste artigo poderá ser dispensada para uma ou mais agências ou postos de serviço, pela autoridade competente, com base em parecer técnico.
 
 **§ 3º** - As fachadas das agências e postos de serviços bancários deverão ser condizentes com o equipamento de segurança de que trata este artigo.
 

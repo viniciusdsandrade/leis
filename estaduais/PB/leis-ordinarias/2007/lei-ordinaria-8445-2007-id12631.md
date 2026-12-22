@@ -51,7 +51,7 @@ IV - doações e o produto de outras receitas eventuais, quando vinculadas ou de
 
 **Art. 3°** Os recursos do FADAT serão exclusivamente aplicados na realização de despesas destinadas ao cumprimento de suas finalidades.
 
-**§ 10** É expressamente vedada a utilização de recursos do FADAT para custeio de despesas com pessoal.
+**§ 1º** É expressamente vedada a utilização de recursos do FADAT para custeio de despesas com pessoal.
 
 § 2" Dos recursos destinados ao FADAT, será destinado, no mínimo, para a Escola de Administração Tributária - ESAT, 30% (trinta por cento).
 

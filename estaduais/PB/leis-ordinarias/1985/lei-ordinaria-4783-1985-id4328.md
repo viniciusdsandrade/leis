@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Nos processos de licitação pública promo vidos por órgãos da Administração Direta e Indireta do Estado da Paraí ba para a execução de obras de engenharia, cujo valor seja igual ou su perior a 60.000 (sessenta mil) UPCs (Unidade Padrão de Capital), quando tecnicamente divisível, ficará o órgão promotor obrigado a publicação de 2 (dois) Editais, sendo um correspondente a 70% (setenta por cento ) do total da obra ou serviço e outro correspondente a 30% (trinta por cento) restantes.
 
-**§ 19** - Ao Edital correspondente a 30% (trinta por cento) da obra ou serviço, somente poderão habilitar-se empresas com ma triz no Estado e filiadas aos sindicatos da Indústria da Construção vil da Paraiba.
+**§ 1º** - Ao Edital correspondente a 30% (trinta por cento) da obra ou serviço, somente poderão habilitar-se empresas com ma triz no Estado e filiadas aos sindicatos da Indústria da Construção vil da Paraiba.
 
-**§ 29** - Ao Edital correspondente a 70% (setenta por cento) da obra ou serviço, poderá ser permitida a habilitação de consór cio entre empresas de outros Estados e empresas que tenham sua matriz no Estado da Paraíba há mais de 01 (hum) ano, considerando-se a data de publicação do Edital.
+**§ 2º** - Ao Edital correspondente a 70% (setenta por cento) da obra ou serviço, poderá ser permitida a habilitação de consór cio entre empresas de outros Estados e empresas que tenham sua matriz no Estado da Paraíba há mais de 01 (hum) ano, considerando-se a data de publicação do Edital.
 
 **Art. 2º** - As Cartas-Convites para a execução de obras ou serviços da Administração Direta e Indireta do Estado deverão ser entregues unicamente para empresas com matriz no Estado da Paraíba.
 

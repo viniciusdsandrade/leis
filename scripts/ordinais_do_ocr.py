@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Acerta o número do artigo em que o OCR leu o "º" como algarismo: "Art. 18 ... Art. 28 ... Art. 38" são os arts. 1º, 2º e 3º.
+"""Acerta o número do artigo e do parágrafo em que o OCR leu o "º" como algarismo: "Art. 18 ... Art. 28 ... Art. 38" são os arts. 1º, 2º e 3º.
+Nos parágrafos a conta recomeça em cada artigo: "§ 19 ... § 29" são os §§ 1º e 2º.
 
 Só muda o rótulo no começo da linha da norma que avisa que veio de OCR. O texto de PDF sem o aviso em que dois rótulos ou mais têm o mesmo defeito
 também é OCR (o do escâner): muda e ganha o aviso. O número lido, `e` seguido de 0, 2, 5, 6, 8 ou 9, vira `eº` quando a
@@ -26,6 +27,7 @@ AVISO = re.compile(r"(?m)^> [^\n]*\bOCR\b")
 ROTULO = re.compile(r"(?m)^([ \t*_]{0,4}(?:Art|ART|Artigo|ARTIGO)\b\.?[ \t]?)(\d{1,3})((?:[ \t]?[º°ª]|[Qq?\"'](?=[ \t.–-]))?)(?![\d,/-]|\.\d)")
 VIRADO = "025689"  # o que o OCR lê no lugar do "º"
 O_Q = re.compile(r"(?m)^([ \t*_]{0,4}(?:Art|ART|Artigo|ARTIGO)\b\.?[ \t]?[1-9])Q(?=[ \t.–*-])")  # "Art. 3Q - Fica"
+PARAGRAFO = re.compile(r"(?m)^([ \t*_]{0,4}§[ \t]?)(\d{1,2})((?:[ \t]?[º°ª]|[Qq?\"'](?=[ \t.–-]))?)(?![\d,/-]|\.\d)")
 FECHO = re.compile(r"[\W\dºª]*(?:Est[ae]s?|Êst[ae]|[AO] presente|Revog|Ficam? revog|Os efeitos|Entrar?á?)\b", re.I)
 DE_PDF = re.compile(r'(?m)^arquivo: "?[^"\n]*\.pdf"?$', re.I)
 
@@ -44,7 +46,10 @@ def certos(numeros, fecha=True):
         e = n // 10
         antes = saida.get(i - 1, numeros[i - 1]) if i else None
         depois = numeros[i + 1] if i + 1 < len(numeros) else None
-        if e in numeros or n in (antes and antes + 1, depois and depois - 1):
+        # "29, 30" são dois artigos seguidos, a não ser que o de antes e o terceiro digam que são o 2º e o 3º ("1º, 29, 30, 49")
+        seguidos = n == depois - 1 if depois else False
+        terceiro = numeros[i + 2] if i + 2 < len(numeros) else 0
+        if e in numeros or antes and n == antes + 1 or seguidos and not (antes == e - 1 and e + 2 in leituras(terceiro)):
             continue
         # há arquivo com a lei repetida: o rótulo igual ao primeiro recomeça a conta
         if depois is not None and 1 in leituras(depois) and depois == numeros[0]:
@@ -56,15 +61,24 @@ def certos(numeros, fecha=True):
     return saida
 
 
-def corrigir(corpo):
-    """(corpo, quantos rótulos mudaram)."""
-    achados = list(ROTULO.finditer(corpo))
-    trocas = certos([int(m[2]) for m in achados], bool(achados) and bool(FECHO.match(corpo, achados[-1].end())))
+def trocar(texto, achados, fecha):
+    """(texto, quantos rótulos mudaram)."""
+    trocas = certos([int(m[2]) for m in achados], fecha)
     for i in sorted(trocas, reverse=True):
         m = achados[i]
-        corpo = f"{corpo[:m.start(2)]}{trocas[i]}º{corpo[m.end(3):]}"
-    novo = O_Q.sub(r"\1º", corpo)
-    return novo, len(trocas) + len(O_Q.findall(corpo))
+        texto = f"{texto[:m.start(2)]}{trocas[i]}º{texto[m.end(3):]}"
+    return texto, len(trocas)
+
+
+def corrigir(corpo):
+    """(corpo, quantos rótulos mudaram, nos artigos e nos parágrafos de cada um)."""
+    achados = list(ROTULO.finditer(corpo))
+    corpo, artigos = trocar(corpo, achados, bool(achados) and bool(FECHO.match(corpo, achados[-1].end())))
+    artigos += len(O_Q.findall(corpo))
+    corpo = O_Q.sub(r"\1º", corpo)
+    cortes = [0, *(m.start() for m in ROTULO.finditer(corpo)), len(corpo)]
+    trechos = [trocar(corpo[a:b], list(PARAGRAFO.finditer(corpo[a:b])), True) for a, b in zip(cortes, cortes[1:])]
+    return "".join(t for t, _ in trechos), artigos + sum(n for _, n in trechos)
 
 
 def refazer(texto):

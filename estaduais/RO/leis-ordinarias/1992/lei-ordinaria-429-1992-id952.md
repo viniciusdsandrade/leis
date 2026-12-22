@@ -75,7 +75,7 @@ VIII - multa de até três mil e duzentas vezes
 
 o valor da Unidade Fiscal de Referência - UFIR, ou outro índice que venha a substituí-la, aplicável em dobro em caso de reincjL dência ou na cassação.
 
-**§ 16** - Toda pessoa que por ação ou omissão, direta ou indiretamente, contribua para a prática de ação ilíci\_ ta ou del\a usufrua proveito, responderá pela respectiva infra ção.
+**§ 1º** - Toda pessoa que por ação ou omissão, direta ou indiretamente, contribua para a prática de ação ilíci\_ ta ou del\a usufrua proveito, responderá pela respectiva infra ção.
 
 § 2Q - O ônus pertinente ao procedimento pa ra a destruição do produto condenado será de inteira responsa
 

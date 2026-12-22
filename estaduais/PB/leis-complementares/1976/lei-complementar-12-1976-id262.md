@@ -37,7 +37,7 @@ Pablleado Unero Ofictad DESTO OSA 1.31 12/76 Gabizoto Civil de Gorormados
 
 **Art. 49** - Para fins de disciplinamento da ocupação e utilização dos terrenos do Cabo Franco e Praia do Seixas, fica estabelecida setorização das áreas delimitadas pelo artigo anterior.
 
-**§ 19** - A área do Cabo Branco subdivide-se nos se- quintes setores:
+**§ 1º** - A área do Cabo Branco subdivide-se nos se- quintes setores:
 
 a) Setor A, identificado pela sigla ACB;
 
@@ -45,7 +45,7 @@ h) Setor B, identificado pela sigla BCB;
 
 c) Setor C, identificado pela sigla CCB.
 
-**§ 29** - A área da Praia do Seixas subdivide-se nos seguintes setores:
+**§ 2º** - A área da Praia do Seixas subdivide-se nos seguintes setores:
 
 a) Setor D, identificado pela sigla DPS;
 

@@ -199,9 +199,9 @@ IV - Procuradores do Estado - la. Classe
 
 **Art. 14** - As promoções na série de classes de Procuradores - atenderão aos critérios alternados de merecimento e antiguidade.
 
-**§ 19** - A promoção por merecimento recairá no que for escolhi do pelo Governador do Estado dentre os integrantes de lista tríplice elabo rada pelo Procurador Geral do Estado, tendo em vista a legislação aplića - vel ao pessoal do Poder Executivo.
+**§ 1º** - A promoção por merecimento recairá no que for escolhi do pelo Governador do Estado dentre os integrantes de lista tríplice elabo rada pelo Procurador Geral do Estado, tendo em vista a legislação aplića - vel ao pessoal do Poder Executivo.
 
-**§ 29** - Na promoção por antiguidade o acesso se definirá ao mais antigo na classe, e, havendo empate, ao mais velho em idade.
+**§ 2º** - Na promoção por antiguidade o acesso se definirá ao mais antigo na classe, e, havendo empate, ao mais velho em idade.
 
 **Art. 15** - Os Procuradores do Estado não poderão transigir, con fessar, desistir, acordar ou deixar de usar os recursos cabíveis em proces so judiciais, salvo quando expressamente autorizados pelo Governador do Es tado.
 
@@ -221,9 +221,9 @@ III - exercer atividades políticorpartidárias, enquanto no exer cício do carg
 
 **Parágrafo único** - Eventualmente, e quando a natureza das tare fas o exigirem, poderão ser contratados técnicos e/ou especialistas, nos - termos da Constituição Federal, mediante proposta do Procurador Geral do Estado ao Governador do Estado.
 
-**§ 19** - A promoção por merecimento recairá no que for escolhi do pelo Governador do Estado dentre os integrantes de lista tríplice elabo rada pelo Procurador Geral do Estado, tendo em vista a legislação aplica - vel ao pessoal do Poder Executivo?
+**§ 1º** - A promoção por merecimento recairá no que for escolhi do pelo Governador do Estado dentre os integrantes de lista tríplice elabo rada pelo Procurador Geral do Estado, tendo em vista a legislação aplica - vel ao pessoal do Poder Executivo?
 
-**§ 29** - Na promoção por antiguidade o acesso se definira ao mais antigo na classe, e, havendo empate, ao mais velho em idade.
+**§ 2º** - Na promoção por antiguidade o acesso se definira ao mais antigo na classe, e, havendo empate, ao mais velho em idade.
 
 **Art. 15** - Os Procuradores do Estado não poderão transigir, con fessar, desistir, acordar ou deixar de usar os recursos cabíveis em proces so judiciais, salvo quando expressamente autorizados pelo Governador do Es tado.
 

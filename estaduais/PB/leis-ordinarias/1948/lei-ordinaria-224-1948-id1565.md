@@ -29,13 +29,13 @@ O Governador do Estado da Paraíba,: Faço sabor que o Poder Legislativo decreta
 
 **Art. 39** - quando pai e mae tiverem ambos condição de servidor ou inativo e viverem em comum, o salário-família será concedido ao pai.
 
-**§ 12** - Se não viverem em comum, o salário-fa-
+**§ 1º** - Se não viverem em comum, o salário-fa-
 
 Publicado no dia 25 de novembro corrente no DI- , ÁRIO OFICIAL do Estado.
 
 - 2 - mília será concedido ao que tiver os filhos sob sua guarda;
 
-**§ 22** - Se ambos o tiverem, ser-lhes-á concedi do de acôrdo com a distribuição dos filhos. Art. Le - O salário - família será pago independentemente da frequência do seu detentor, não sendo, porém, percebido nos casos em que o mesmo deixe de perceber o respectivo vencimento, remuneração, salário ou provento.
+**§ 2º** - Se ambos o tiverem, ser-lhes-á concedi do de acôrdo com a distribuição dos filhos. Art. Le - O salário - família será pago independentemente da frequência do seu detentor, não sendo, porém, percebido nos casos em que o mesmo deixe de perceber o respectivo vencimento, remuneração, salário ou provento.
 
 **Parágrafo único** - A exceção contida nêste artigo não abrange os casos disciplinares e penais, nem OS de licença por motivo de doença em pessoa da família.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.claraval.mg.leg.br/norma/644"
 fonte_texto: "https://sapl.claraval.mg.leg.br/media/sapl/public/normajuridica/1990/644/lei-organica-1-1990-claraval-mg.pdf"
 sha256_fonte: "6c69cfc3fc981712fd809eb4878afcd0bf7490ee9a76297f4bd230fbe270a635"
-sha256_texto: "2154d3a7ea3b565fc5e4b8e7b6f25c4067b9c32892fcbf0e6c47ee9c04940baa"
+sha256_texto: "93a3158125762a5e0ed5c1d6b2d4310aa05497c61aaf87f553de50a88b08b356"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE CLARAVAL
 
 **Art. 2°** - Todo o poder do Município emana do povo, que o exerce diretamente, ou por meio de seus representantes eleitos.
 
-**§ 19** - O exercício direto do poder pelo povo no Município se dá, na forma desta Lei Orgânica, mediante: - plebiscito;
+**§ 1º** - O exercício direto do poder pelo povo no Município se dá, na forma desta Lei Orgânica, mediante: - plebiscito;
 
 II - referendo;
 
@@ -439,7 +439,7 @@ III - a execução de quaisquer outras obras destinadas a assegurar a funcionali
 
 **§ 2º** - A execução direta de obra pública não dispensa licitação para aquisição do material a ser m 9 A realzação de domeniras o será pr deu
 
-**§ 39** - A realização de obra pública municipal deverá estar adequada ao Plano Diretor, ao plano plurianual, às diretrizes orçamentárias e será precedida de projeto elaborado segundo as normas técnicas adequadas;
+**§ 3º** - A realização de obra pública municipal deverá estar adequada ao Plano Diretor, ao plano plurianual, às diretrizes orçamentárias e será precedida de projeto elaborado segundo as normas técnicas adequadas;
 
 **§ 4º** - A construção de edifícios e obras públicas obedecerá aos princípios de economicidade,
 
@@ -831,7 +831,7 @@ VI - apreciar programas de obra e plano municipais de desenvolvimento e sobre el
 
 VII - acompanhar a elaboração da proposta orçamentária e a posterior execução do orçamento.
 
-**§ 39** - Cumpre às Comissões Permanentes e Temporárias emitir parecer sobre as matérias que lhes forem encaminhadas pela mesa, para o que terão o prazo de quinze dias, prorrogáveis por igual periodo, a requerimento de seu presidente, sob pena de advertência pública e no caso de reincidência, de sua destituição.
+**§ 3º** - Cumpre às Comissões Permanentes e Temporárias emitir parecer sobre as matérias que lhes forem encaminhadas pela mesa, para o que terão o prazo de quinze dias, prorrogáveis por igual periodo, a requerimento de seu presidente, sob pena de advertência pública e no caso de reincidência, de sua destituição.
 
 **§ 4º** - As comissões Parlamentares de Inquérito que terão poderes de investigação, além de outros previstos no Regimento Interno da Câmara, serão criadas pela Câmara, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público para que promova a responsabilidade civil ou criminal dos infratores.
 
@@ -1763,7 +1763,7 @@ III - integração de pré-escolas e creches.
 
 **Art. 146.** - As escolas municipais deverão contar entre outras, com cantinas, sanitários e espaço não cimentado para a recreação, refeitório e sala de leitura.
 
-**§ 19** - O Município garantirá o funcionamento de uma biblioteca na sede do município, destinada a toda comunidade e com acervo apropriado aos diversos níveis de escolaridade existentes no Município;
+**§ 1º** - O Município garantirá o funcionamento de uma biblioteca na sede do município, destinada a toda comunidade e com acervo apropriado aos diversos níveis de escolaridade existentes no Município;
 
 **§ 2º** - O Município proverá as salas de leituras das escolas municipais com o necessário acervo literário infantil e juvenil, escolhido por especialistas pedagógico;
 
@@ -1873,7 +1873,7 @@ b) proteção às manifestações esportivas e preservação das áreas a elas d
 
 c) tratamento diferenciado entre o desporto profissional e não profissional;
 
-**§ 19** - Para os fins do artigo, cabe ao Município:
+**§ 1º** - Para os fins do artigo, cabe ao Município:
 
 I - exigir, nos projetos urbanísticos e nas unidades escolares públicas, bem como na aprovação dos novos conjuntos habitacionais e loteamento, reserva de área destinada a praça ou campo de esporte e lazer comunitário;
 
@@ -2065,7 +2065,7 @@ f) implantação e operação de equipamentos urbanos de grande porte, tais como
 
 **Art. 170.** - A transferência do direito de construir pode ser autorizada para o proprietário de imóvel considerado de interesse de preservação, ou destinado à implantação de programa habitacional.
 
-**§ 19** - A transferência pode ser autorizado ao proprietário que doar ao Poder Público imóvel para fins de implantação de equipamentos urbanos ou comunitários, bem como de programa habitacional.
+**§ 1º** - A transferência pode ser autorizado ao proprietário que doar ao Poder Público imóvel para fins de implantação de equipamentos urbanos ou comunitários, bem como de programa habitacional.
 
 **§ 2°** - Uma vez exercida a transferência do direito de construir, o índice de aproveitamento não poderá ser objeto de nova transferência.
 

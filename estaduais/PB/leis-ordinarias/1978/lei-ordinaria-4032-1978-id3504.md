@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - Ficam, igualmente, criados quatro cargos de Promotor de Justiça, símbolo MP-2, de 2a. Entrância, sendo dois na Comarca de Patos, denominados 39 e 40 Promotores, um, na Comarca de Cajazeiras; e um, na Comarca de Santa Rita.
 
-**§ 19** - Os Promotores das Comarcas de Santa Rita e Cajazeiras terão sua competência estabelecida pelo artigo 59, n? 2, da Lei Complementar n? 1, de 17 de fevereiro de 1971.
+**§ 1º** - Os Promotores das Comarcas de Santa Rita e Cajazeiras terão sua competência estabelecida pelo artigo 59, n? 2, da Lei Complementar n? 1, de 17 de fevereiro de 1971.
 
-**§ 29** - Incumbe aos 39 e 40 Promotores de Justiça da Comarca de Patos funcionar, respectivamente, nos atos e feitos da competência dos Juízes da 3a. e 4a. Varas.
+**§ 2º** - Incumbe aos 39 e 40 Promotores de Justiça da Comarca de Patos funcionar, respectivamente, nos atos e feitos da competência dos Juízes da 3a. e 4a. Varas.
 
 **Art. 30** - Aos Servidores integrantes do Quadro do Ministério Público, vinculados ao Símbolo MP-2, que, na data da pre sente Lei, apresentarem a condição de exercício descrita no Art. 63, da Lei Complementar n? 01, de 17 de fevereiro de 1971, com a reda -
 

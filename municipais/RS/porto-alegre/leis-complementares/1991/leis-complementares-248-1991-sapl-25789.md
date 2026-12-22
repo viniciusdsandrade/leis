@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 253/1991 Norma
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25789"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20248.pdf"
 sha256_fonte: "fa29c81c564f4aa8c9d215cf1a2b2a554dfae6f897361eb0fbb884983e6dbf09"
-sha256_texto: "d2fa67e771965771110c96cd3211c17e015f11d9b75ab1b021c086f6ddb1f7f1"
+sha256_texto: "c41f5c0c87273ba6168ba5dfb133448b5b39642363d6dcfa9d4602217de5e42c"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,7 +66,7 @@ I .....
 
 **§ 2º** - Ao ser constituldo o Conselho Municipal de Educação, 1/3 (um terço) de seus membros terá mandato de 02(dois) anos e 1/3 (um terço) terá mandato de 04 (quatro) anos, situação a ser regulamentada pelo referido Conselho.
 
-**§ 32** - Ocorrendo vaga no Conselho Municipal de Edu cação, será nomeado novo membro que completará o mandato do ante= rior.
+**§ 3º** - Ocorrendo vaga no Conselho Municipal de Edu cação, será nomeado novo membro que completará o mandato do ante= rior.
 
 **§ 4º** - Necessitando um Conselheiro afastar-se por prazo superior a 06 (seis) meses, será designado um substituto en quanto durar seu impedimento. -
 

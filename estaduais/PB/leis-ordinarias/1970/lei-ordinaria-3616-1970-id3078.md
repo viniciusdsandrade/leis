@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta 
 
 **Art. 1º** - No período compreendido entre a data da publicação desta lei e o dia trinta (30) de junho do corrente ano, são isentos do pagamento de custas e emolumentos o registro de nascimento de pessoas maiores d e dezoito (18) anos e o fornecimento da respetiva certidão.
 
-**§ 10** - Durante o período referido neste artigo é devida, pelo Estado, ao Escrivão do Registro Civil das Pessoas Naturais, a título de com pensação da gratuidade do registro, gratificação de Cr$ 2,00 (dois cruzeiros) , por certidão fornecida, em duas (2) vias, uma das quais destinada, exclusivamente, para fins eleitorais.
+**§ 1º** - Durante o período referido neste artigo é devida, pelo Estado, ao Escrivão do Registro Civil das Pessoas Naturais, a título de com pensação da gratuidade do registro, gratificação de Cr$ 2,00 (dois cruzeiros) , por certidão fornecida, em duas (2) vias, uma das quais destinada, exclusivamente, para fins eleitorais.
 
-**§ 20** - O pagamento da gratificação de que trata o pará - grafo anterior, será efetuado pela repartição local da Secretaria das Finanças , mediante requerimento do interessado ao titular da Pasta, instrufdo com relação nominal das pessoas beneficiadas, visada pelo Juiz da Zona Eleitoral, em que conste a data da expedição da Certidão e o número e data da inscrição do eleitor.
+**§ 2º** - O pagamento da gratificação de que trata o pará - grafo anterior, será efetuado pela repartição local da Secretaria das Finanças , mediante requerimento do interessado ao titular da Pasta, instrufdo com relação nominal das pessoas beneficiadas, visada pelo Juiz da Zona Eleitoral, em que conste a data da expedição da Certidão e o número e data da inscrição do eleitor.
 
 **Art. 2º** - Até trinta (30) de junho de 1970, a fim de atender as despesas de transporte necessárias à qualificação e inscrição de novos eleitores, é atribuída ao Juíz e Escrivão Eleitorais, para cada grupo de quinhen
 
@@ -33,11 +33,11 @@ TELICADO NO B. ORCIAL DESTA DATA n 261 CS 1970 Rep: 28 cs : 70
 
 - 2 - tos (500) eleitores inscritos, ou fração superior a duzentos e cinquenta (250) depois de cada grupo de quinhentos (500), ajuda de custo no valor de Cr$ ..... 100,00 (cem cruzeiros) e Cr$ 50,00 (cinquenta cruzeiros), respectivamente.
 
-**§ 19** - Cinquenta por cento (50%) da ajuda de custo devida ao Escrivão Eleitoral serão rateados entre os servidores do Cartório que, diretamente, participarem dos trabalhos de qualificação e inscrição.
+**§ 1º** - Cinquenta por cento (50%) da ajuda de custo devida ao Escrivão Eleitoral serão rateados entre os servidores do Cartório que, diretamente, participarem dos trabalhos de qualificação e inscrição.
 
-**§ 28** - Ao Juiz preparador, onde houver, será atribuída gratificação de Cr$ 1,00 (um cruzeiro) para cada grupo de vínte (20) eleitores que venham a ser inscritos, em decorrência do seu trabalho de preparação.
+**§ 2º** - Ao Juiz preparador, onde houver, será atribuída gratificação de Cr$ 1,00 (um cruzeiro) para cada grupo de vínte (20) eleitores que venham a ser inscritos, em decorrência do seu trabalho de preparação.
 
-**§ 39** - A ajuda de custo devida ao Juiz e Escrivão Elei torais e Juíz Preparador será paga por solicitação do Presidente do Tribunal Regional Eleitoral do Estado ao Secretário das Finanças, devidamente informada com o número de eleitores inscritos em cada zona, indicando, quando for o caso, a participação do Juíz Preparador. AFt. 39 - Não se/Encluem, para o feito do disposto no
+**§ 3º** - A ajuda de custo devida ao Juiz e Escrivão Elei torais e Juíz Preparador será paga por solicitação do Presidente do Tribunal Regional Eleitoral do Estado ao Secretário das Finanças, devidamente informada com o número de eleitores inscritos em cada zona, indicando, quando for o caso, a participação do Juíz Preparador. AFt. 39 - Não se/Encluem, para o feito do disposto no
 
 art. 29 desta lei, as inscrições decorrentes de pedidos de transferências.
 

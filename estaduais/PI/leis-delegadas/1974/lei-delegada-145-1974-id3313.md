@@ -43,11 +43,11 @@ III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Té
 
 **Art. 9º** - Ficam estruturados em carreira os cardos técnicos do SERSE, de nível médio e de nível superior, na forma do Anexo III.
 
-**§ 19** - Mediante ato do Presidente do SERSE, os atuais ocupantes ' dos cargos técnicos constantes do Anexos III serão automaticamente enqua drados na classe A das respectivas carreiras os que tenham até cinco - anos de exercício no cargo ou função; na classe B, os que tenham mais de cinco e menos de dez anos de exercício no cargo ou função; e na classe' C os que tenham mais de dez anos de exercício no cargo.
+**§ 1º** - Mediante ato do Presidente do SERSE, os atuais ocupantes ' dos cargos técnicos constantes do Anexos III serão automaticamente enqua drados na classe A das respectivas carreiras os que tenham até cinco - anos de exercício no cargo ou função; na classe B, os que tenham mais de cinco e menos de dez anos de exercício no cargo ou função; e na classe' C os que tenham mais de dez anos de exercício no cargo.
 
-**§ 29** - Os demais ocupantes de cargos técnicos constantes do Ane xo III ficam automaticamente enquadrados na classe inicial dasrespecti - vas carreiras.
+**§ 2º** - Os demais ocupantes de cargos técnicos constantes do Ane xo III ficam automaticamente enquadrados na classe inicial dasrespecti - vas carreiras.
 
-**§ 39** - A efetividade ou a estabilidade em nenhum caso decorrerá - do ato de enquadramento, resultando a primeira declaração expressa ato de provimento, quando existente, e a segunda da apuração de tempo de serviço, nos termos do art. 177, § 2º da Constituição do Brasil de 1967' e Emenda Constitucional n° 1, d independentemente de ato declaratório.
+**§ 3º** - A efetividade ou a estabilidade em nenhum caso decorrerá - do ato de enquadramento, resultando a primeira declaração expressa ato de provimento, quando existente, e a segunda da apuração de tempo de serviço, nos termos do art. 177, § 2º da Constituição do Brasil de 1967' e Emenda Constitucional n° 1, d independentemente de ato declaratório.
 
 **Art. 10** - As linhas de promoção e acesso dos cargos do quadro de pessoal do SERSE e bem assim as especificações de classe, serão objeto ' de decreto do Governador do Estado.
 

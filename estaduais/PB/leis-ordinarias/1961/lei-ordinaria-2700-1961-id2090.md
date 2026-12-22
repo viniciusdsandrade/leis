@@ -43,13 +43,13 @@ g) um representante da Secretaria das Finanças ;
 
 h) o Diretor da própria autarquia, ou quem suas vezes fizer, na qualidade de membro nato.
 
-**§ 12** - O presidente será Engenheiro Civil, de re conhecida competência e idoneidade, de livre escolha do Chefe do Executivo.
+**§ 1º** - O presidente será Engenheiro Civil, de re conhecida competência e idoneidade, de livre escolha do Chefe do Executivo.
 
 **§ 2º** - Os demais membros serão designados pelo Chefe do Govêrno, mediante indicação dos órgãos representados , sendo que quando se tratar de entidade de classe, através de lis ta tríplice.
 
 **§ 3º** - O Presidente e os demais componentes do Conselho, terão un mandato de dois (2) anos, podendo, a Juizo do Governador, ser reconduzido por igual período.
 
-**§ 48** - Con permissão, ou a convite do Presidente, poderão participar das reuniões, sem direito a voto, pessoas julgadas capazes de contribuir para a elucidação de questões da competência do Conselho.
+**§ 4º** - Con permissão, ou a convite do Presidente, poderão participar das reuniões, sem direito a voto, pessoas julgadas capazes de contribuir para a elucidação de questões da competência do Conselho.
 
 **Art. 2º** - Com exceção do Conselho Rodoviário do D.E.R., que conservará a mesma denominação, os demais passarão a denominar-se "Conselho-Diretor".
 

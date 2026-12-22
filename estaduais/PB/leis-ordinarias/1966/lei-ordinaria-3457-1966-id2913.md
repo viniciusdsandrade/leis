@@ -35,9 +35,9 @@ a) receitas de qualquer tipo que derivem da operação ou apli : cação dos rec
 
 - 2 - GOVERNO DA PARAÍBA
 
-**§ 19** - Os recursos do FEOPE serão depositados no Banco do Estado da Paraíba S.A., à ordem da SUPLAN, pela qual serão movimentadas.
+**§ 1º** - Os recursos do FEOPE serão depositados no Banco do Estado da Paraíba S.A., à ordem da SUPLAN, pela qual serão movimentadas.
 
-**§ 29** - Os depósitos referidos no parágrafo anterior serão feitos de acôrdo com a programação financeira do Estado, aprovada pelo Conselho do Secretariado.
+**§ 2º** - Os depósitos referidos no parágrafo anterior serão feitos de acôrdo com a programação financeira do Estado, aprovada pelo Conselho do Secretariado.
 
 **§ 3º** - Os depósitos de que se trata serão feitos, ordinaria - mente, em conta global do FEOPE, salvo disposição legal ou contratual em con trário.
 
@@ -67,19 +67,19 @@ h) assessorar o Govêrno do Estado na fiscalização de obras e serviços públi
 
 **Art. 4º** - A SUPLAN sòmente elaborará e executará progra - mas e projetos que lhe tenham sido cometidos formalmente pelo Conselho do Se cretariado, ao qual compete aprovar o orçamento programa da autarquia,
 
-**§ 19** - Os trabalhos de manutenção e conservação dos próprios públicos do Estado independem de qualquer autorização especial e serão condu - zidos pela SUPLAN de acórdo com os recursos consignados para essa finalida - de no Orçamento-Programa referido nêste artigo.
+**§ 1º** - Os trabalhos de manutenção e conservação dos próprios públicos do Estado independem de qualquer autorização especial e serão condu - zidos pela SUPLAN de acórdo com os recursos consignados para essa finalida - de no Orçamento-Programa referido nêste artigo.
 
-**§ 29** - Sem prejuízo do disposto neste artigo, o Superintenden te da SUPLAN poderá propor ao Conselho do Secretariado, através da Secreta - ria competente, programas e projetos de relevante interésse para o desenvolvimento econômico e social do Estado.
+**§ 2º** - Sem prejuízo do disposto neste artigo, o Superintenden te da SUPLAN poderá propor ao Conselho do Secretariado, através da Secreta - ria competente, programas e projetos de relevante interésse para o desenvolvimento econômico e social do Estado.
 
 - 4 -
 
 **Art. 5º** - A SUPLAN será dirigida por um Superintendente de reconhecida idoneidade moral e profissional, livremente escolhido e nomeado pelo Governador do Estado, demissível "ad mutum", que exercerá as respectivas funções em regime de tempo integral e mediante a remuneração que lhe fôr fixada pelo Governador.
 
-**§ 19** - O superintendente da SUPLAN terá a assesoria de um Conselho Técnico constituído pelos Chefes dos Departamentos que integrarem a estrutura da autarquia,
+**§ 1º** - O superintendente da SUPLAN terá a assesoria de um Conselho Técnico constituído pelos Chefes dos Departamentos que integrarem a estrutura da autarquia,
 
-**§ 29** - Os Chefes de Departamento da SUPLAN serão nomea - dos pelo Governador do Estado mediante indicação do Superintendente d a SUPLAN, referendada pelo Secretário de Vaição e Obras Públicas.
+**§ 2º** - Os Chefes de Departamento da SUPLAN serão nomea - dos pelo Governador do Estado mediante indicação do Superintendente d a SUPLAN, referendada pelo Secretário de Vaição e Obras Públicas.
 
-**§ 39** - O regime de nomeação, trabalho e remuneração dos Diretores de Departamento da SUPLAN será o mesmo estabelecido para o seu Deperintendente.
+**§ 3º** - O regime de nomeação, trabalho e remuneração dos Diretores de Departamento da SUPLAN será o mesmo estabelecido para o seu Deperintendente.
 
 **Art. 6º** - A SUPLAN é vinculada à Secretaria de Viação e O - bras Públicas e será estruturada e regulamentada em Decreto do Poder Executivo.
 
@@ -89,21 +89,21 @@ h) assessorar o Govêrno do Estado na fiscalização de obras e serviços públi
 
 - 5 -
 
-**§ 19** - A prestação de contas referida néste artigo, antes en - caminhada ao órgão competente, receberá parecer da Comissão de Fiscaliza - ção Financeira, composta de três membros, que o Governador do Estado nome ará para acompanhar e verificar a regularidade das contas da SUPLAN.
+**§ 1º** - A prestação de contas referida néste artigo, antes en - caminhada ao órgão competente, receberá parecer da Comissão de Fiscaliza - ção Financeira, composta de três membros, que o Governador do Estado nome ará para acompanhar e verificar a regularidade das contas da SUPLAN.
 
 § 2? - A falta de cumprimento do disposto nêste artigo implicará, automaticamente, na instauração de processo de tomada de contas pelo Secretário de Viação e Obras Públicas, que encaminhará o respectivo relatório ao Governador do Estado, para as providências que couberem.
 
 **Art. 8º** - A SUPLAN utilizará, ordinariamente, para os seus serviços, servidores pertencentes a outros órgãos e entidades da administra - ção estadual, postos à sua disposição.
 
-**§ 19** - Aos servidores estaduais postos à disposição d a SUPLAN, nos têrmos deste artigo,. poderá ser atribuida complementação de vencimentos equivalente, no máximo, à diferença entre os mesmos vencimen - tos e os padrões de remuneração dos servidores próprios da SUPLAN, aprovados pelo Governador do Estado.
+**§ 1º** - Aos servidores estaduais postos à disposição d a SUPLAN, nos têrmos deste artigo,. poderá ser atribuida complementação de vencimentos equivalente, no máximo, à diferença entre os mesmos vencimen - tos e os padrões de remuneração dos servidores próprios da SUPLAN, aprovados pelo Governador do Estado.
 
-**§ 29** - Os servidores que, nos têrmos do Quadro aprovado pe lo Governador do Estado, tiverem de ser admitidos pela SUPLAN, trabalharão sob o regime da Consolidação das Leis do Trabalho e, em tempo algum, adquirirão a categoria de servidores públicos.
+**§ 2º** - Os servidores que, nos têrmos do Quadro aprovado pe lo Governador do Estado, tiverem de ser admitidos pela SUPLAN, trabalharão sob o regime da Consolidação das Leis do Trabalho e, em tempo algum, adquirirão a categoria de servidores públicos.
 
 **Art. 9º** - A aquisição e locação de bens e serviços pela SUPLAN serão feitas, através de concorrência pública, coleta de preços o u concorrência administrativa.
 
 **§ 1º** - A execução das obras e serviços será feita, via de re - gra, mediante contrato de empreitada com emprêsas especializadas, seleciona das de acôrdo com o "caput" dêste artigo.
 
-**§ 29** - Mediante exposição fundamentada ao Secretário de Via-
+**§ 2º** - Mediante exposição fundamentada ao Secretário de Via-
 
 - 6 - ção e Obras Públicas, publicada no Diário Oficial do Estado, o Chefe do Poder Executivo, por Decreto, poderá:
 
@@ -113,13 +113,13 @@ b) dispensar, em casos excepcionais, a realização de concor - rência administ
 
 **Art. 10** - Ficam extintos o Departamento de Obras Públicas (DOP) e o Departamento de Aguas Rurais (DAR) da Secretaria de Viação e O - bras Públicas e incorporados à SUPLAN o respectivo acêrvo material.
 
-**§ 19** - As dotações orçamentárias correspondentes aos Depar tamentos extintos serão incorporadas ao FEOPE.
+**§ 1º** - As dotações orçamentárias correspondentes aos Depar tamentos extintos serão incorporadas ao FEOPE.
 
 **§ 2º** - O pessoal dos Departamentos extintos poderá ser apro veitado nos Quadros da SUPLAN, sempre que satisfaça às exigências estabele - cidas para admissão de pessoal na autarquia.
 
 § 3? - Dentro de noventa dias a contar da instalação da SUPLAN, o Superintendente da autarquia, através do Secretário de Viação e Obras Públicas, encaminhará ao Chefe do Poder Executivo o Quadro de Pessoal da autar - quia e a relação dos servidores dos Departamentos extintos, indicando os que têm condições para prestar serviços à SUPLAN.
 
-**§ 49** - O pessoal dos departamentos extintos que for admitido a prestar serviços à SUPLAN poderá optar, em qualquer época, entre ser posto à disposição da autarquia, sem perda de vínculo funcional de servidor públi - co, ou integrar os quadros da SUPLAN sob o regime da legislação trabalhista.
+**§ 4º** - O pessoal dos departamentos extintos que for admitido a prestar serviços à SUPLAN poderá optar, em qualquer época, entre ser posto à disposição da autarquia, sem perda de vínculo funcional de servidor públi - co, ou integrar os quadros da SUPLAN sob o regime da legislação trabalhista.
 
 **§ 5º** - O regime disciplinar do pessoal que optar pela perma nência do vínculo funcional referido no parágrafo anterior será o da legislação
 

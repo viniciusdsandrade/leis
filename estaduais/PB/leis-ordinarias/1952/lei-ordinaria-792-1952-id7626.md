@@ -29,13 +29,13 @@ Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
 **Art. 4º** - A administraçao da Escola será exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregaçao.
 
-**§ 18** - O Diretor, órgão executivo da direçao técnica
+**§ 1º** - O Diretor, órgão executivo da direçao técnica
 
 - 2- - 114 - e administrativa da Escola, será designado pelo Governador do Estado, sendo a escolha feita em face da lista tríplice organizada pela Con - gregaçao, dentre professores catedráticos do estabelecimento.
 
-**§ 28** - O Conselho Técnico-Administrativo, órgao deliberativo da Escola, será constituido por cinco professores catedráticos em exercício, escolhidos pela Congregação eleitos por dois anos.
+**§ 2º** - O Conselho Técnico-Administrativo, órgao deliberativo da Escola, será constituido por cinco professores catedráticos em exercício, escolhidos pela Congregação eleitos por dois anos.
 
-**§ 38** - A Congregação da Escola, órgao superior da sua direção didática, será constituida pelos professores catedráticos, pe los professores contratados no exercício de cadeiras, pelos docentes livres substituindo catedráticos, e por um representante dos docentes livres eleitos pelos seus pares, anualmente, em eleição presidida pelo Diretor.
+**§ 3º** - A Congregação da Escola, órgao superior da sua direção didática, será constituida pelos professores catedráticos, pe los professores contratados no exercício de cadeiras, pelos docentes livres substituindo catedráticos, e por um representante dos docentes livres eleitos pelos seus pares, anualmente, em eleição presidida pelo Diretor.
 
 **Art. 5º** - Até que venha a funcionar regularmente a Congregação, quando deverá ser observado o disposto no § 1l do art... 42, desta lei, o Diretor será nomeado pelo Governador do Estado, para o que fica criado, em caráter provisório, o respectivo cargo, classificado no padrão O.
 

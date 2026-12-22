@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/23514"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/23514/23514_texto_integral.pdf"
 sha256_fonte: "9ebd5de8ca66eae293226e935e68f63675ad6cc3e4592853b9ca8343567122c5"
-sha256_texto: "6cf5f5ef47be5d0e6e21e838f7b1611cc8962ee9861566ae1b4d810d9adfd3ee"
+sha256_texto: "c3455bd077deb7a3695e2531b4f8039fabdbb2dc86d8d6233c0d6d3a11904318"
 baixado_em: "2026-11-01"
 ---
 
@@ -53,9 +53,9 @@ VIII - Cozinheira
 
 IX - Supervisão Nível III
 
-**§ 19** - As funções de Supervisão Nível III, serão exer cidas junto ao SAMIM, de forma ininterrupta, por 24 (vinte e quatro) ho ras diárias. serão distribul
+**§ 1º** - As funções de Supervisão Nível III, serão exer cidas junto ao SAMIM, de forma ininterrupta, por 24 (vinte e quatro) ho ras diárias. serão distribul
 
-**§ 29** - Os cargos de Assistente Social dos nas seguintes quantidades para os órgãos: SAMIM - 08 cargos; Cen- Recepção e Triagem de Crianças e Adolescentes - 04 cargos: Contro de selho de Defesa da Criança e Adolescente - 01 cargo.
+**§ 2º** - Os cargos de Assistente Social dos nas seguintes quantidades para os órgãos: SAMIM - 08 cargos; Cen- Recepção e Triagem de Crianças e Adolescentes - 04 cargos: Contro de selho de Defesa da Criança e Adolescente - 01 cargo.
 
 **§ 39** - Os cargos de Monitor de Menor serão alocados no erviço de Ação Comunitária. 7110 $ 49 - Os cargos de Zelador serão distribuídos nas se guintes quantidades para os órgãos: SAMIM - 11 caryos; CRTCA - 02 cargos; SAC - 08 cargos e Núcleos Comunitários de Crlanças - 09 cargos. serão
 

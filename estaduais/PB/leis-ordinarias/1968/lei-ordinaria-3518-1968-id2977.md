@@ -47,9 +47,9 @@ UBLICADONO D. OFICIAL DESTA DATA Em Y\_/ / 1268Ř Дер. 10. 2.09
 
 **§ 29** - Das decisões do Conselho contrárias aos interêsses da Fazenda, haverá recurso ex-officio para o Secretário das Finanças.
 
-**Art. 49** - O Poder Executivo disciplinará por decreto o processo fiscal relativo à cobrança dos tributos estaduais, estabelecendo a competência das autoridades julgadoras de primeira instância.
+**Art. 4º** - O Poder Executivo disciplinará por decreto o processo fiscal relativo à cobrança dos tributos estaduais, estabelecendo a competência das autoridades julgadoras de primeira instância.
 
-**Art. 50** - As reduções de multas fiscais previstas no art. 58 e seu parágrafo único, da Lei no 3.454, de 31 de dezembro de 1966, passam a ser feitas nas seguintes bases:
+**Art. 5º** - As reduções de multas fiscais previstas no art. 58 e seu parágrafo único, da Lei no 3.454, de 31 de dezembro de 1966, passam a ser feitas nas seguintes bases:
 
 I - 2/3 (dois terços), no caso de pagamento d e una só vez, dentro do prazo legal da notificação preliminar;
 
@@ -59,19 +59,19 @@ III - 25% (vinte e cinco por cento), no caso de pe dido de pagamento parcelado f
 
 **Parágrafo único** - Compete ao Secretário das Fi - nanças, mediante proposta do Conselho de Contribuintes, a dispensa, por equidade, das multas fiscais, na forma e nos casos previstos na legislação do processo tri butário.
 
-**Art. 69** - As Procuradorias Fiscal e do Dominio do Estado permanecerão com suas atuais atribuições até que seja estruturada, por
+**Art. 6º** - As Procuradorias Fiscal e do Dominio do Estado permanecerão com suas atuais atribuições até que seja estruturada, por
 
 lei especial, a Procuradoria Geral da Fazenda.
 
-**Art. 79** - O Tribunal da Fazenda continuara funcionando como órgão incumbido de liquidação e julgamento das contas de responsáveis para
+**Art. 7º** - O Tribunal da Fazenda continuara funcionando como órgão incumbido de liquidação e julgamento das contas de responsáveis para
 
 - 3 - com a Fazenda até que seja instalado o Tribunal de Contas.
 
-**Art. 89** - São criados os seguintes cargos de provimento em comissão: 1 de Subsecretário CD-4; 4 de Diretor de Departamento CD-3; 15 de Diretor de Divisão CD-1; 1 de Tesoureiro Geral CD-2 e 1 de Inspetor Fiscal F-25.
+**Art. 8º** - São criados os seguintes cargos de provimento em comissão: 1 de Subsecretário CD-4; 4 de Diretor de Departamento CD-3; 15 de Diretor de Divisão CD-1; 1 de Tesoureiro Geral CD-2 e 1 de Inspetor Fiscal F-25.
 
 **Parágrafo único** - Fica o Poder Executivo autorizado a criar as funções gratificadas correspondentes às chefias de serviços e secções a que se refere o art. 20, fixando-lhes os respectivos valores, e extinguir os cargos e funções que forem substituíãos ou vagarem em virtude desta Lei.
 
-**Art. 99** - O cargo de Secretário de Estado e de Chefe da Casa Civil tera o vencimento de NCR$400,00 (quatrocentos cruzeiros novos) e gratificação de representação de igual valor.
+**Art. 9º** - O cargo de Secretário de Estado e de Chefe da Casa Civil tera o vencimento de NCR$400,00 (quatrocentos cruzeiros novos) e gratificação de representação de igual valor.
 
 **Art. 10** - Para atender às despesas decorrentes desta Lei, no exercício de 1968, é o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, crédito especial até o valor de NCR$30.000,00 (trinta mil cruzeiros novos).
 

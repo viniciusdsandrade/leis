@@ -23,17 +23,17 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Para os efeitos do art. 13, da Lei n° 3.347, de 21 de junho de 1965, cargos técnico-profissionais são aqueles que man - tem correlação com a categoria dos técnico-científicos e para cujo provimento e exercício seja fundamental e predominante a aplicação de conhecimento s técnicos e especializados de nível médio de ensino além dos indispensáveis re quisitos de formação profissional.
 
-**§ 19** - Tal correlação não haverá de ser apenas presumida, acidental e secundária, mas necessária, essencial e recíproca, entre os respectivos conhecimentos específicos.
+**§ 1º** - Tal correlação não haverá de ser apenas presumida, acidental e secundária, mas necessária, essencial e recíproca, entre os respectivos conhecimentos específicos.
 
-**§ 29** - Considera-se, também, cargo técnico-profissi- onal aquêle para cujo desempenho seja exigida habilitação em curso legalmente classificado como técnico de grau ou nível médio de ensino.
+**§ 2º** - Considera-se, também, cargo técnico-profissi- onal aquêle para cujo desempenho seja exigida habilitação em curso legalmente classificado como técnico de grau ou nível médio de ensino.
 
-**§ 39** - A inclusão arbitrária, mesmo em virtude de lei, do têrmo "Técnico"', na denominação de cargo ou função, não caracteriza co - mo tal o cargo ou função que não satisfizer, integralmente, as condições deste artigo.
+**§ 3º** - A inclusão arbitrária, mesmo em virtude de lei, do têrmo "Técnico"', na denominação de cargo ou função, não caracteriza co - mo tal o cargo ou função que não satisfizer, integralmente, as condições deste artigo.
 
 \_ 66 Los sima • Нерят: 1.3 с
 
 GOVÊRNO DA PARAÍBA
 
-**§ 49** - A denominação pura e simples de Assistente Téc nico, Assessor Técnico ou Auxiliar Técnico, sem vinculação expressa ao ramo de conhecimentos ou à natureza especializada do cargo, não autoriza a sua classificação como técnico-profissional, nos termos da conceituação ora esta - belecida .
+**§ 4º** - A denominação pura e simples de Assistente Téc nico, Assessor Técnico ou Auxiliar Técnico, sem vinculação expressa ao ramo de conhecimentos ou à natureza especializada do cargo, não autoriza a sua classificação como técnico-profissional, nos termos da conceituação ora esta - belecida .
 
 **Art. 2º** - (VETADO)
 

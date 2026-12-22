@@ -35,11 +35,11 @@ Fls. 2
 
 **Art. 3º** As tabelas de consignadas nos Anexos V e VI da Lei Complementar n° 2,de 24.12.84 referentes ao Grupo Ocupacional Magistério passam a ter os valores constantes dos Anexos II e III desta Lei Complementar.
 
-**Art. 49** As gratificações previstas no Anexo VIII para os servidores pertencentes ãs categorias funcio nais integrantes do Grupo Magistério, Código: M-700, passam a ser as constantes do Anexo VI desta Lei Complementar.
+**Art. 4º** As gratificações previstas no Anexo VIII para os servidores pertencentes ãs categorias funcio nais integrantes do Grupo Magistério, Código: M-700, passam a ser as constantes do Anexo VI desta Lei Complementar.
 
 **Parágrafo único.** Aplicam-se aos in tegrantes do Quadro Suplementar do Magistério, as gratificações previstas no Anexo V desta Lei. CAPITULO II DO INGRESSO NO GRUPO OCUPACIONAL MAGISTERIO
 
-**Art. 50** O ingresso nas classes A C das categorias funcionais de Professor de Ensino de 19 e 29 Graus dar-se-a seguindo-se os critérios abaixo especificados:
+**Art. 5º** O ingresso nas classes A C das categorias funcionais de Professor de Ensino de 19 e 29 Graus dar-se-a seguindo-se os critérios abaixo especificados:
 
 I - para o ingresso na classe A é exi gida a comprovação da escolaridade de 20 grau, com formação espe cializada para o Magistério, ou habilitação legal equivalente, atra vés de diploma devidamente registrado no MEC;
 
@@ -57,9 +57,9 @@ gida a comprovação de escolaridade de 3º grau, a nível de Licencia tura Plen
 
 **Art. 7º** A inclusão dos atuais ocupan tes dos empregos de Professor de 1º e 20 graus do Grupo Ocupacio nal Magistério, no Plano de Classificação de Cargos e Empregos, far-se-á na forma do Capítulo I, Título II da Lei Complementar n° 2, de 24.12.84, obedecendo-se os critérios para ingresso, quanto a escolaridade exigida.
 
-**Art. 89** Serão incluídos nas catego rias funcionais de Professor de Ensino de 10 e 20 graus do Grupo Ocupacional Magistério, Código: M-700, somente os atuais ocupantes de emprego de Professor de Ensino de 1º e 20 graus que efetivamen te atuarem em sala de aula.
+**Art. 8º** Serão incluídos nas catego rias funcionais de Professor de Ensino de 10 e 20 graus do Grupo Ocupacional Magistério, Código: M-700, somente os atuais ocupantes de emprego de Professor de Ensino de 1º e 20 graus que efetivamen te atuarem em sala de aula.
 
-**Art. 90** Os atuais ocupantes do empre go de Professor de Ensino de 1º e 20 graus que não se enquadrarem nas condições previstas no artigo anterior serão incluídos em cate gorias funcionais correspondentes às reais funções que exercerem.
+**Art. 9º** Os atuais ocupantes do empre go de Professor de Ensino de 1º e 20 graus que não se enquadrarem nas condições previstas no artigo anterior serão incluídos em cate gorias funcionais correspondentes às reais funções que exercerem.
 
 **Art. 10** Durante o mês de janeiro de cada ano realizar-se-á o instituto do acesso no Grupo Ocupacional Magistério, Código: M-700.
 

@@ -121,13 +121,13 @@ DA BASE DE CALCULO
 
 Art. 5º - A base de cálculo do imposto é o valor venal do veículo no momento da ocorrência do fato gerador, corrigido monetariamente até a data de seu efetivo pagamento.
 
-**§ 19** - Para a fixação do valor venal, pode rá ser levado em consideração o preço médio praticado no mercado de Rondônia, bem/ como os preços médios constantes das publicações especializadas
+**§ 1º** - Para a fixação do valor venal, pode rá ser levado em consideração o preço médio praticado no mercado de Rondônia, bem/ como os preços médios constantes das publicações especializadas
 
 GOVERNADORIA °4
 
 § 2Q - O Poder Executivo, através de Resolu ção do Secretário de Estado da Fazenda, expedirá tabela anual, in dicando os valores de mercado dos veículos automotores usados, pa ra fim de determinação da base de cálculo, podendo ser discrimi nados conforme o tipo de veículo, o ano de fabricação, a procedên cia, a capacidade máxima de tração, o número de eixos, o tipo de combustível, as dimensões e o modelo.
 
-**§ 39** - No ano do internamento do veículo au tomotor, novo ou usado, importado para uso do importador, a base de cálculo do imposto é o valor constante do documento de importa ção, convertido em moeda nacional pela taxa cambial vigente na da ta do desembaraço aduaneiro, acrescido dos impostos incidentes e das demais despesas aduaneiras efetivamente pagas.
+**§ 3º** - No ano do internamento do veículo au tomotor, novo ou usado, importado para uso do importador, a base de cálculo do imposto é o valor constante do documento de importa ção, convertido em moeda nacional pela taxa cambial vigente na da ta do desembaraço aduaneiro, acrescido dos impostos incidentes e das demais despesas aduaneiras efetivamente pagas.
 
 **§ 4°** - No caso de veículo novo, a base de cálculo é proporcional ao número de meses restantes do exercício, contados a partir do mês de aquisição, inclusive, e será determi nado com base no valor constante na nota fiscal, ajustado confor me o "caput" deste artigo.
 
@@ -201,11 +201,11 @@ II - finais 4, 5 e 6 durante o mês de feverejl ro;
 
 III - finais 7, 8, 9 e 0 durante o mês de mar ço.
 
-**§ 19** - É facultado ao contribuinte efetuar o pagamento do imposto antecipadamente.
+**§ 1º** - É facultado ao contribuinte efetuar o pagamento do imposto antecipadamente.
 
-**§ 29** - 0 pagamento do imposto poderá, ainda, ser efetuado em três parcelas mensais, vencendo-se a primeira nas datas previstas neste artigo.
+**§ 2º** - 0 pagamento do imposto poderá, ainda, ser efetuado em três parcelas mensais, vencendo-se a primeira nas datas previstas neste artigo.
 
-**§ 39** - 0 Secretário de Estado da Fazenda, através de Resolução, concederá desconto de, no máximo, 20% ( vin te por cento) sobre o valor do imposto, para o contribuinte que efetuar o pagamento, em cota única, até a data do respectivo ven cimento.
+**§ 3º** - 0 Secretário de Estado da Fazenda, através de Resolução, concederá desconto de, no máximo, 20% ( vin te por cento) sobre o valor do imposto, para o contribuinte que efetuar o pagamento, em cota única, até a data do respectivo ven cimento.
 
 **Art. 11** - É vedado o pagamento parcelado do Imposto sobre a Propriedade de Veículos Automotores - IPVA, nos seguintes casos:
 
@@ -261,9 +261,9 @@ DA DESTINAÇÃO DO IMPOSTO
 
 **Art. 17** - Do produto de arrecadação do im posto, regularmente processado, 50% (cinqüenta por cento) será des tinado ao Município em que estiver registrado o veículo e 50% (cin qüenta por cento) constituirá receita do Estado.
 
-**§ 19** - As parcelas dos Municípios serão cre ditadas em contas especiais, abertas em estabelecimentos oficiais de crédito, na mesma modalidade do Fundo de Participação dos Muni cípios.
+**§ 1º** - As parcelas dos Municípios serão cre ditadas em contas especiais, abertas em estabelecimentos oficiais de crédito, na mesma modalidade do Fundo de Participação dos Muni cípios.
 
-**§ 29** - Ocorrendo restituição total ou par ciai do imposto pago indevidamente, o Estado deduzirá do crédito a efetuar, a parcela correspondente anteriormente creditada.
+**§ 2º** - Ocorrendo restituição total ou par ciai do imposto pago indevidamente, o Estado deduzirá do crédito a efetuar, a parcela correspondente anteriormente creditada.
 
 **Art. 18** - É vedado aos Municípios, sob pena das sanções previstas no artigo 89 e seu parágrafo único da Lei Complementar nQ 24, de 07 de janeiro de 1975, conceder quaisquer benefícios, incentivos ou favores fiscais referentes a sua parce Ia do imposto.
 
@@ -275,9 +275,9 @@ DA FISCALIZAÇÃO
 
 **Art. 19** - Compete à Secretaria de Estado da Fazenda a supervisão, arrecadação e fiscalização do Imposto sobre a Propriedade de Veículos Automotores - IPVA.
 
-**§ 19** - Os Auditores Fiscais poderão lavrar Auto de Infração por falta de pagamento do imposto e/ou expedir intimaçao para pagamento de diferenças verificadas.
+**§ 1º** - Os Auditores Fiscais poderão lavrar Auto de Infração por falta de pagamento do imposto e/ou expedir intimaçao para pagamento de diferenças verificadas.
 
-**§29** - V E T A D O .
+**§2º** - V E T A D O .
 
 **Art. 20** - 0 contribuinte deverá apresentar â fiscalização, quando solicitado, o comprovante do pagamento do imposto.
 
@@ -303,13 +303,13 @@ DO AUTO DE INFRAÇÃO
 
 **Art. 22** - Verificada qualquer infração a es ta Lei, deverá ser lavrado auto de infração ou intimaçao,conforme o caso, que não se invalidará por ausência de testemunhas.
 
-**§ 19** - Será lavrado.auto de infração quando verificado o não pagamento do imposto.
+**§ 1º** - Será lavrado.auto de infração quando verificado o não pagamento do imposto.
 
 GOVERNADORIA 10.
 
-**§ 29** - Será lavrada intimaçao quando verificado o recolhimento a menor ou fundada suspeita de irregularidade.
+**§ 2º** - Será lavrada intimaçao quando verificado o recolhimento a menor ou fundada suspeita de irregularidade.
 
-**§ 39** - o auto de infração será lavrado em 04 (quatro) vias, sendo a segunda via entregue ao autuado.
+**§ 3º** - o auto de infração será lavrado em 04 (quatro) vias, sendo a segunda via entregue ao autuado.
 
 Art. 23-0 auto de infração obedecerá mode Io aprovado em Resolução do Secretário de Estado da Fazenda.
 

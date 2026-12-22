@@ -23,10 +23,10 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado no Município de Boqueirão o Distrito Administrativo e Judiciário de MORORÓ, cujos limites são os seguintes: AO NORTE: Com o Município de Queimadas, linha divisória do Município; AO LESTE: Com o Município de Aroeiras, linha divisória do Município; AO OESTE: Com o Distrito de Bodocongó, pela BR-104, desde o Rio Paraíba até o Município de Queimadas; AO SUL: Com o Distrito de Bodocongó e Alcantil desde Município pelo leito do Rio Paraiba.
 
-**Art. 29** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Policia com os respectivos Suplentes, com Jurisdição no território do Distrito ora instituido, na forma estabelecida em Lei, bem como um Cartório de Registro Civil.
+**Art. 2º** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Policia com os respectivos Suplentes, com Jurisdição no território do Distrito ora instituido, na forma estabelecida em Lei, bem como um Cartório de Registro Civil.
 
 ICADO NO D. OFICIAL DESTA DATA Em 07/ OZ / 19TP GABINETE (IVIL DO GOVERNADOR
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de julho de 1988; 1000da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR waldyr Santos Secretários Lima ra da Justica Solon Henriques de Săre Benevides seeretário Chefe do Gabinete
+**Art. 4º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de julho de 1988; 1000da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR waldyr Santos Secretários Lima ra da Justica Solon Henriques de Săre Benevides seeretário Chefe do Gabinete

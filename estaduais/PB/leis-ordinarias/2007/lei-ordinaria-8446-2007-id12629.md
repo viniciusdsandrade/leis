@@ -169,7 +169,7 @@ V - p ropor os mecanismos de co brança pelo uso de recursos hídricos, sempre c
 
 "Art. 15 ....... ...... ..... .... ............. ................................. ..
 
-**§ 10** A Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA co brará uma taxa ad ministrativa para fazer face às despesas de análise processual e de vistoria técnica, para fins de outorga de direito de uso de recursos hídricos e de licença de obra hídrica, cujos critérios e valores serão estabelecidos por D ecreto do Poder Executivo.
+**§ 1º** A Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA co brará uma taxa ad ministrativa para fazer face às despesas de análise processual e de vistoria técnica, para fins de outorga de direito de uso de recursos hídricos e de licença de obra hídrica, cujos critérios e valores serão estabelecidos por D ecreto do Poder Executivo.
 
 § 2" Dependerá de prévia licença da Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA a execução de qualquer obra ou serviço de oferta h ídrica, nas águas de domínio do Estado da Paraíba suscetíveis de alterar o regime, a quantidade ou a qualidade dos recursos hidricos."(W ~
 
@@ -193,7 +193,7 @@ ilii ESTADO DA PARAÍBA - Hidrográ1lca, com base em estudos técnicos elaborado
 
 **Art. 23.** O Fundo Estadual de Recursos Hídricos - FERH será administrado pela Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA e supervis ionado pelo Conselho Estadual de Recursos Hídricos.
 
-**§ 10** A Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA submeterá, semestralmente, a prestação de contas referente à movimentação financeira do FERH para aprovação do Conselho Estadual de Recursos Hídricos, que terá o prazo de até trinta dias para apreciá-Ia.
+**§ 1º** A Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA submeterá, semestralmente, a prestação de contas referente à movimentação financeira do FERH para aprovação do Conselho Estadual de Recursos Hídricos, que terá o prazo de até trinta dias para apreciá-Ia.
 
 **§ 2°** O regulamento do FERH será aprovado por
 
@@ -203,7 +203,7 @@ Decreto do Poder Executivo .
 
 **Art. 25** ......... ............. .. ........... ..... ................................ .
 
-**§ 10** As prioridades na aplicação dos recursos do FERH serão definidas pel o Conselho Estadual de Recursos Hídricos, em articulação com os Comitês de Bacia Hidrográfica, com base em estudos técnicos elaborados pela Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA.
+**§ 1º** As prioridades na aplicação dos recursos do FERH serão definidas pel o Conselho Estadual de Recursos Hídricos, em articulação com os Comitês de Bacia Hidrográfica, com base em estudos técnicos elaborados pela Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA.
 
 **§ 2°** Os recursos do FERH serão depositados obrigatoriamente em conta específlca a ser aberta e mantida em instituição financeira oficial.
 

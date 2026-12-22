@@ -33,7 +33,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 "Art. 15.
 
-**§ 10** Os cargos de Diretor, de Vice-Diretor e de Secretário de Escola da rede pública estadual, excetuados aqueles nomeados em virtude de processo eletivo prévio, bem como os cargos da estrutura organizacional dos hospitais da rede pública estadual ficam extintos 195 (cento e noventa e cinco) dias após a publicação desta Lei.
+**§ 1º** Os cargos de Diretor, de Vice-Diretor e de Secretário de Escola da rede pública estadual, excetuados aqueles nomeados em virtude de processo eletivo prévio, bem como os cargos da estrutura organizacional dos hospitais da rede pública estadual ficam extintos 195 (cento e noventa e cinco) dias após a publicação desta Lei.
 
 **§ 2°** ....................................................... .................... ".
 

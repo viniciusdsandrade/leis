@@ -55,9 +55,9 @@ III - 50% (cinquenta por cento) o índice da Gratifi 90, cação de Risco de Vid
 
 **Art. 89** - Aos Juizes de Direito e Promotores de Justiça, que contarem tempo de serviço público inferior a 15 (quin ze) anos, é assegurada a percepção, em caráter excepcional, de adicional por tempo de serviço em valor que corresponda ao que fa zem jús os integrantes dessas carreiras quando atingem, em obediência à legislação própria, o equivalente a 03 (três) quinquênios.
 
-**§ 10** - A percepção da vantagem não servirá de ba se-de-cálculo para outras concessões que tenham, como fundamento, o fator tempo de serviço nem implicará qualquer acréscimo ao efetivamente prestado.
+**§ 1º** - A percepção da vantagem não servirá de ba se-de-cálculo para outras concessões que tenham, como fundamento, o fator tempo de serviço nem implicará qualquer acréscimo ao efetivamente prestado.
 
-**§ 20** - A concessão cessa automaticamente a partir do dia em que os integrantes das carreiras contempladas no "caput" venham a atingir 15 (quinze ) anos de serviço público.
+**§ 2º** - A concessão cessa automaticamente a partir do dia em que os integrantes das carreiras contempladas no "caput" venham a atingir 15 (quinze ) anos de serviço público.
 
 **Art. 99** - A Gratificação de Produtividade insti - tuída pela Lei n° 3.600, de 14 de novembro de 1969, e art. 197, in ciso V, da Lei Complementar n° 39, de 26 de dezembro de 1985, será atribuída mediante o sistema de pontos, até o limite de 300 (trezen tos), correspondendo o valor de cada um a:
 
@@ -67,13 +67,13 @@ II - 0,15 (quinze centésimos) da Unidade Fiscal de Referência - UFR-Pb, para o
 
 art. 109, da Lei n° 4.125, de 27 de dezembro de 1979, com a reda - ção dada pela Lei n° 4.591, de 20 de julho de 1984.
 
-**§ 19** - A forma e condições de percepção da Gratificação de Produtividade serão estabelecidas em Decreto do Poder Executivo.
+**§ 1º** - A forma e condições de percepção da Gratificação de Produtividade serão estabelecidas em Decreto do Poder Executivo.
 
-**§ 29** - O valor da Gratificação de Produtividade será calculado, trimestralmente, tomando-se por base a Unidade Fis cal de Referência - UFR-Pb do segundo mês de cada trimestre civil imediatamente anterior aquele em que essa for devida.
+**§ 2º** - O valor da Gratificação de Produtividade será calculado, trimestralmente, tomando-se por base a Unidade Fis cal de Referência - UFR-Pb do segundo mês de cada trimestre civil imediatamente anterior aquele em que essa for devida.
 
-**§ 30** - A variação da Gratificação de Produtividade não poderá ser superior ao indice de incremento nominal da re - ceita do Imposto sobre Operações Relativas à Circulação de Mercado rias verificado entre os últimos meses dos dois trimestres civis imediatamente anteriores.
+**§ 3º** - A variação da Gratificação de Produtividade não poderá ser superior ao indice de incremento nominal da re - ceita do Imposto sobre Operações Relativas à Circulação de Mercado rias verificado entre os últimos meses dos dois trimestres civis imediatamente anteriores.
 
-**§ 49** - São fixados em CZ$ 443,00 (quatrocentos e quarenta e três cruzados) e CZ$ 333,00 (trezentos e trinta e três cruzados), respectivamente, os valores do ponto de produtividade nos meses de agosto e setembro de 1988, para as categorias funcio nais de que tratam os incisos I e II, deste artigo.
+**§ 4º** - São fixados em CZ$ 443,00 (quatrocentos e quarenta e três cruzados) e CZ$ 333,00 (trezentos e trinta e três cruzados), respectivamente, os valores do ponto de produtividade nos meses de agosto e setembro de 1988, para as categorias funcio nais de que tratam os incisos I e II, deste artigo.
 
 **Art. 10** - Fica classificado no simbolo SE-2, cargo em comissão de Procurador Geral do Tribunal de Contas do Es tado.
 

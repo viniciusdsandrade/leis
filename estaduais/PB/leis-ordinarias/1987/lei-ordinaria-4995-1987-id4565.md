@@ -85,9 +85,9 @@ Fls. 04 classes que integram as Categorias Funcionais do Quadro de Pessoal dos �
 
 **Art. 10** - Procedida a atualização determinado pe lo art. 19 (ANEXO X, TABELA 1), fica incorporada a cada nível ini cial de vencimento do Grupo Ocupacional Tributação, Arrecadação e Fiscalização, Código TAF-500, uma parcela correspondente a 50 (cin quenta) pontos de produtividade, sacados do teto máximo da gratifica ção estabelecida pelo art. 19, da Lei nº 4.887, de 11 de novembro de 1986źŘŚŘ
 
-**§ 19** - O valor remanescente da Gratificação de Produtividade, correspondente a 150 (cento e cinquenta) pontos, será atribuido aos Agentes Fiscais da Fazenda Estadual, de conformidade com os critérios a serem estabelecidos em Decreto do Chefe do Poder Executivo.
+**§ 1º** - O valor remanescente da Gratificação de Produtividade, correspondente a 150 (cento e cinquenta) pontos, será atribuido aos Agentes Fiscais da Fazenda Estadual, de conformidade com os critérios a serem estabelecidos em Decreto do Chefe do Poder Executivo.
 
-**§ 29** - Após o reajustamento a que alude o artigo 19, desta Lei, fica incorporado aos proventos dos Agentes Fiscais da Fazenda Estadual uma parcela correspondente a 50 (cinquenta) pon Fis tos da Gratificação de Produtividade, fixada, para os Agentes cais em atividade, pelo art. 10. da Lei nº 4.887, de 11 de novembro de 1986.
+**§ 2º** - Após o reajustamento a que alude o artigo 19, desta Lei, fica incorporado aos proventos dos Agentes Fiscais da Fazenda Estadual uma parcela correspondente a 50 (cinquenta) pon Fis tos da Gratificação de Produtividade, fixada, para os Agentes cais em atividade, pelo art. 10. da Lei nº 4.887, de 11 de novembro de 1986.
 
 **Art. 11** - A Gratificação de Produtividade insti tuida pelo art. 49, da Lei nº 3.600, de 14 de novembro de 1969 e
 

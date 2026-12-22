@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 2º** Fica vedada a eliminação da vida de cães e de gatos pelos órgãos de controle de zoonoses, canis públicos e estabelecimentos oficiais congêneres, exceção feita à eutanásia, doenças graves ou enfermidades infecto-contagiosas incuráveis que coloquem em risco a saúde de pessoas ou de outros animais.
 
-**§ 10** A eutanásia será através de medicação injetável, e será justificada por laudo do responsável técnico pelos órgãos e estabelecimento referidos no caput deste artigo, precedido, quando for o caso, de exame laboratorial, facultado a acesso aos documentos por entidades de proteção dos animai~}
+**§ 1º** A eutanásia será através de medicação injetável, e será justificada por laudo do responsável técnico pelos órgãos e estabelecimento referidos no caput deste artigo, precedido, quando for o caso, de exame laboratorial, facultado a acesso aos documentos por entidades de proteção dos animai~}
 
 **§ 2°** Ressalvada a hipótese de doença infecto-contagiosa incurável, que ofereça risco à saúde pública, o animal que se encontre na situação prevista no "caput" poderá ser disponibilizado para resgate por entidade de proteção dos animais, mediante assinatura de termo de integral responsabilidade.
 

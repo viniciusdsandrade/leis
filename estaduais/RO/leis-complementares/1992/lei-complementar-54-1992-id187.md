@@ -49,9 +49,9 @@ I - de 20 (vinte) horas semanais;
 
 II - de 40 (quarenta) horas semanais:
 
-**§ 19** - 0 docente, em regime de 20 (vinte) horas semanais, terá 01 (um) turno diário completo.
+**§ 1º** - 0 docente, em regime de 20 (vinte) horas semanais, terá 01 (um) turno diário completo.
 
-**§ 22** - O docente, em regime de 40 (quaren ta) horas semanais terá 02 (dois) turnos diários completosại
+**§ 2º** - O docente, em regime de 40 (quaren ta) horas semanais terá 02 (dois) turnos diários completosại
 
 **Art. 6º** - Ficam revogados dispositivos dos S$ 3º e 49 do art. 116, passando os $$ 50, 62 e 79 a vigorar como S$ 3º, 49 e 59, respectivamente.
 

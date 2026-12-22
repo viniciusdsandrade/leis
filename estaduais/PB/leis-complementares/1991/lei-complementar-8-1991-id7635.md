@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - O Art. 60 da Lei Complementar n° 28, de 06. 07.82 (Lei Orgânica do Ministério Público) com nova redação dada pela Lei Complementar nº 03, de 07.05.90, fica acrescido dos seguintes dispositivos: "'Art. 62 - ......
 
-**§ 10** - Elaborada a lista tríplice, esta, no último dia do mandato em curso, será encaminhada ao Governador do Estado.
+**§ 1º** - Elaborada a lista tríplice, esta, no último dia do mandato em curso, será encaminhada ao Governador do Estado.
 
-**§ 20** - O Governador do Estado, no prazo até 10 (dez) dias, contado do recebimento da lista, escolhera o Procurador Geral de Justiça.
+**§ 2º** - O Governador do Estado, no prazo até 10 (dez) dias, contado do recebimento da lista, escolhera o Procurador Geral de Justiça.
 
 **§ 30** - Findo o prazo a que se refere o Parágrafo anterior sem a escolha do Procurador Geral, considerar-se-á escolhido o Procurador de Justiça mais votado na lista. $ 40 - Enquanto não escolhido, nomeado e empossado o novo Procurador Geral, assumirá o cargo o Procurador de Justiça mais antigo na carreira. /nvs
 
@@ -41,7 +41,7 @@ CARI INADOR
 
 **§ 40** - A orientação do serviço do estagiário, bem como a fiscalização de sua frequência, que é obrigatória, competirá ao membro do Ministério Público junto ao qual servir. $ 50 - O estagiário poderá ser removido da Promotoria, a pedido ou por proposta fundamentada do Membro do Ministério Público perante o qual servir, dirigida ao Pro curador Geral de Justiça. afastar-se $ 60 - E permitido ao estagiário do serviço nos dias de seus exames, mediante prévia comunicação ao Membro do Ministério Público junto ao qual servir".
 
-**Art. 49** - A Seção I do Capítulo IV, Título I do Livro I da Lei Complementar nº 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ter duas subseções, assim: "Capítulo IV Dos Órgãos Auxiliares do Ministério Público
+**Art. 4º** - A Seção I do Capítulo IV, Título I do Livro I da Lei Complementar nº 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ter duas subseções, assim: "Capítulo IV Dos Órgãos Auxiliares do Ministério Público
 
 ##### Seção I
 
@@ -51,7 +51,7 @@ CARI INADOR
 
 - 3-
 
-**Art. 50** - O Artigo 22 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a vigorar com a seguinte redação: " Art. 22 - As Coordenadorias do Ministério Público são órgãos encarregados da articulação e do controle das atividades das Promotorias e das Curadorias do Ministério Público, competindo-lhes:
+**Art. 5º** - O Artigo 22 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a vigorar com a seguinte redação: " Art. 22 - As Coordenadorias do Ministério Público são órgãos encarregados da articulação e do controle das atividades das Promotorias e das Curadorias do Ministério Público, competindo-lhes:
 
 I - ministrar subsídios técnicos;
 
@@ -61,7 +61,7 @@ III - exercer outras atribuições que lhes couberem, em conformidade com a legi
 
 **§ 10** - Denominadas em ordem numérica crescente as Coordenadorias terão seus limites de atuação fixados em Lei. $ 20 - Somente pode exercer as funções de Coordenador Promotor de Justiça da mais alta entrância. S 39 - O Promotor de Justiça designado Coordenador exercerá suas funções sem prejuízo das atribuições normais junto à Promotoria onde é titular, podendo o Procurador Geral de Justiça, em face da intensidade de serviço, dispensá-lo daquelas atribuições. $ 49 - Funcionara em cada Coordenadoria um corpo de pessoal técnico especializado, distribuído de acordo com os objetivos de cada Curadoria".
 
-**Art. 60** - O artigo 43 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a vigorar com a seguinte redação: " Art. 43 - São atribuições do Promotor de Justiça:
+**Art. 6º** - O artigo 43 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a vigorar com a seguinte redação: " Art. 43 - São atribuições do Promotor de Justiça:
 
 -4-
 
@@ -121,9 +121,9 @@ VII - aos 10, 20 e 3º Promotores de Justiça da Comarca de Bayeux, funcionar, n
 
 **Art. 90** - Ao artigo 98 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) acrescentam-se os seguintes dispositivos: "Art. 98 - ............
 
-**§ 10** - No caso de a substituição ser cumulativa e por mais de trinta dias, além da diferença de vencimento, se for caso, o membro do Ministério Público fará jús a uma gratificação mensal ser fixada por lei, calculada sobre o vencimento básico do cargo substituído mais a representação, vedada a percepção de diárias.
+**§ 1º** - No caso de a substituição ser cumulativa e por mais de trinta dias, além da diferença de vencimento, se for caso, o membro do Ministério Público fará jús a uma gratificação mensal ser fixada por lei, calculada sobre o vencimento básico do cargo substituído mais a representação, vedada a percepção de diárias.
 
-**§ 20** - Sendo a substituição cumulativa inferior a trinta dias, a gratificação alu dida no parágrafo anterior será devida na exata proporção dos dias de sua duração, obedecido o mesmo critério de cálculos, vedada, também, a percepção de diárias".
+**§ 2º** - Sendo a substituição cumulativa inferior a trinta dias, a gratificação alu dida no parágrafo anterior será devida na exata proporção dos dias de sua duração, obedecido o mesmo critério de cálculos, vedada, também, a percepção de diárias".
 
 **Art. 10** - Ao artigo 105 da Lei Complementar nº 28, de 06.07.82 (Lei Orgânica do Ministério Público) acrescenta-se o inciso IX e se lhe modifica o inciso VI, consoante as redações abaixo: "Art. 105 - ..
 

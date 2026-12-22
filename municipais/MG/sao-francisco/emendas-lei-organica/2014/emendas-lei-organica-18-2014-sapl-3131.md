@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saofrancisco.mg.leg.br/norma/3131"
 fonte_texto: "https://sapl.saofrancisco.mg.leg.br/media/sapl/public/normajuridica/2014/3131/emenda_no_18-2014.pdf"
 sha256_fonte: "ffe3e2fada685d0ff12a39d5bb2be445019c65c8a43016f4ac46f64462982366"
-sha256_texto: "a93e3ed9033b27c73f02f4cdd16e0b2a8db49e962855b8cb642fd1b8a9b54e18"
+sha256_texto: "71c41a1e47b18453b1186f495d36e4f2feba013e6430cea16c9d889a9797807d"
 baixado_em: "2026-10-15"
 ---
 
@@ -101,7 +101,7 @@ Parágrafo Único - A criação, supressão, divisão de unidades será objeto d
 
 **§ 1º** -
 
-**§ 29** - O nomeando Procurador do Município apresentará no ato de sua posse a mesma documentação, exigida dos servidores e ainda as declarações de bens e de inexistência contra si de condenação por crime contra a administração pública com trânsito em julgado.
+**§ 2º** - O nomeando Procurador do Município apresentará no ato de sua posse a mesma documentação, exigida dos servidores e ainda as declarações de bens e de inexistência contra si de condenação por crime contra a administração pública com trânsito em julgado.
 
 **Art. 160** - A movimentação e as aplicações financeiras do município serão realizadas, junto a instituições de crédito oficiais, sem prejuízo da manutenção de contas em outros estabelecimentos bancários para fins de arrecadação de tributos.
 

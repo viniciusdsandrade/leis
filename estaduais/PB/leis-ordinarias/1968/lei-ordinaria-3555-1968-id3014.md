@@ -41,22 +41,22 @@ IV - admitidos pelo regime da Consolidação das Leis Trabalhistas.
 
 **§ 30** - Se o montante dos atrasados da gratifica ção do magistério a que têm direito os professôres e auxiliares de ensino não for suficiente no exercício de 1969, para atender o disposto no parágrafo anterior, a diferença será paga a título de abono.
 
-**Art. 29** - É igualmente concedido abono aos servidores militares calculado sôbre seus níveis de vencimento, na forma seguinte: Soldados, cabos, sargentos e subtenentes .......... 45% Aspirante, tenentes, capitão, majox, tenente coro - nel e coronel ... ... 30%
+**Art. 2º** - É igualmente concedido abono aos servidores militares calculado sôbre seus níveis de vencimento, na forma seguinte: Soldados, cabos, sargentos e subtenentes .......... 45% Aspirante, tenentes, capitão, majox, tenente coro - nel e coronel ... ... 30%
 
-**Art. 30** - A partir de 19 de janeiro de 1969 o a bono concedido pela lei n° 3.448, de 13 de dezembro de 1966 será calculado de acôrdo com a seguinte tabela: Vencimento ou salário até Nor$ 30,00.... 100% Pelo que exceder de Nor$ 30,00 até Ncr$ 50,00 .. 80% Pelo que exceder de Ncr$ 50,00 até Ncr$100,00 .. 50% Pelo que exceder de Ncr$ 100,00 até Ner$ 200,00 30% Pelo que exceder de Ncr$ 200,00 20%
+**Art. 3º** - A partir de 19 de janeiro de 1969 o a bono concedido pela lei n° 3.448, de 13 de dezembro de 1966 será calculado de acôrdo com a seguinte tabela: Vencimento ou salário até Nor$ 30,00.... 100% Pelo que exceder de Nor$ 30,00 até Ncr$ 50,00 .. 80% Pelo que exceder de Ncr$ 50,00 até Ncr$100,00 .. 50% Pelo que exceder de Ncr$ 100,00 até Ner$ 200,00 30% Pelo que exceder de Ncr$ 200,00 20%
 
-**Art. 49** - Os símbolos das funções gratifidadas passam a ter os seguintes valôres: Ner$ 20,00 FG-1 30,00 FG-2 FG-3 40,00 FG-4 60,00 .. ....
+**Art. 4º** - Os símbolos das funções gratifidadas passam a ter os seguintes valôres: Ner$ 20,00 FG-1 30,00 FG-2 FG-3 40,00 FG-4 60,00 .. ....
 
-**Art. 50** - O Salário Família dos servidores ci -
+**Art. 5º** - O Salário Família dos servidores ci -
 
 - 3 - vis e militares fica elevado em 100% a partir de janeiro de 1969.
 
-**Art. 69** - O Poder Executivo é autorizado a reestruturar os quadros dos servidores das Autarquias Estaduais e conceder aumento de vencimento ou abono, mediante decreto.
+**Art. 6º** - O Poder Executivo é autorizado a reestruturar os quadros dos servidores das Autarquias Estaduais e conceder aumento de vencimento ou abono, mediante decreto.
 
-**Art. 70** - É obrigatória a contribuição ao Montepio do Estado da Paraíba para os servidores civis e militares admitidos a qual quer titulo, a partir de janeiro de 1969.
+**Art. 7º** - É obrigatória a contribuição ao Montepio do Estado da Paraíba para os servidores civis e militares admitidos a qual quer titulo, a partir de janeiro de 1969.
 
-**Art. 89** - O abono de que trata esta lei sera pago a partir de 19 de janeiro de 1969 e não se incorporará ao vencimento, salã- rio, remuneração ou proventos, salvo para efeito de contribuição ao Montepio do Estado (MEP).
+**Art. 8º** - O abono de que trata esta lei sera pago a partir de 19 de janeiro de 1969 e não se incorporará ao vencimento, salã- rio, remuneração ou proventos, salvo para efeito de contribuição ao Montepio do Estado (MEP).
 
-**Art. 99** - As despesas decorrentes desta Lei correrão pelas verbas próprias do Orçamento do Estado.
+**Art. 9º** - As despesas decorrentes desta Lei correrão pelas verbas próprias do Orçamento do Estado.
 
 **Art. 10** - Esta Lei entrará em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1968; 800 da Proclamação da República. ana king Santa Vacing мала

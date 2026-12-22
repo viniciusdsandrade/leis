@@ -31,7 +31,7 @@ DA INCIDeNCIA
 
 **Art. 2º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos, cobradas pelo Estado, no ãmbito de suas atribuições, têm como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição na forma das TABELAS "A", "B", ''C'' e ''D'', anexas a esta Lei.
 
-**§ 19** - Considera-se poder de polícia a atividade da Admi - nistração Pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, a ordem, aos costumes, à disciplina de produção e do mercado, ao exercício de atividades econõmi cas dependentes de concessão ou autorização do Poder Público, à tranquill dade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+**§ 1º** - Considera-se poder de polícia a atividade da Admi - nistração Pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, a ordem, aos costumes, à disciplina de produção e do mercado, ao exercício de atividades econõmi cas dependentes de concessão ou autorização do Poder Público, à tranquill dade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
 
 PCJJl f.lC\'' 0 NO D. OFICIAL ;\_,, "T,\ D,\TA
 
@@ -39,7 +39,7 @@ fim \_\_ , Jl B' ' p f \_ / 19.5:'.1- G,\3lN ;: 1 ~: , , ,, '~- DO GOVER NADO R
 
 li GOV•RNO 00 '8TAOO OA PARAISA
 
-**§ 29** - Consideram-se serviços públicos:
+**§ 2º** - Consideram-se serviços públicos:
 
 I - utilizados pelo contribuinte:
 
@@ -105,9 +105,9 @@ valor da UFR-PB, vigente no roes da ocorrência do fato gerador.
 
 **Art. 7º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão recolhidas atravês de documento próprio, em agência do PARAIBAN ou, na ausência desta, em estabelecimento banéario credenciado ou repartição arrecadadora, a critêrio da Secre taria das Finanças.
 
-**§ 19** - Quando, na conformidade das tabelas anexas a esta Lei, o pagamento da taxa deva ser efetuado mensalmente, o contribuinte poderá optar pelo regime de recolhimento anual, com redução de 30% (trinta por cento), desde que faça o pagamento de uma so vez atê o último dia útil do mês anterior ao que se refira o tributo.
+**§ 1º** - Quando, na conformidade das tabelas anexas a esta Lei, o pagamento da taxa deva ser efetuado mensalmente, o contribuinte poderá optar pelo regime de recolhimento anual, com redução de 30% (trinta por cento), desde que faça o pagamento de uma so vez atê o último dia útil do mês anterior ao que se refira o tributo.
 
-**§ 29** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 20% a 35% (vinte a trinta e cinco por cento), respectivamente, se optar pelo regime de recolhimento, mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do mês anterior ao que se referir o tributo.
+**§ 2º** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 20% a 35% (vinte a trinta e cinco por cento), respectivamente, se optar pelo regime de recolhimento, mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do mês anterior ao que se referir o tributo.
 
 DO PRAZO DE PAGAMENTO
 
@@ -151,9 +151,9 @@ C6d. 11000.00t
 
 Ili GOVERNO DO EOTADO DA PARAIBA
 
-**§ 19** - Na hipótese em que o pagamento decorrer de processo fiscal, a multa será de 200% (duzentos por cento).
+**§ 1º** - Na hipótese em que o pagamento decorrer de processo fiscal, a multa será de 200% (duzentos por cento).
 
-**§ 29** - O pagamento efetuado apos o prazo estabelecido no artigo 89 desta Lei, será acrescido de juros de mora de 1% (hum por cento) ao mês, a contar do prazo fixado para pagamento.
+**§ 2º** - O pagamento efetuado apos o prazo estabelecido no artigo 89 desta Lei, será acrescido de juros de mora de 1% (hum por cento) ao mês, a contar do prazo fixado para pagamento.
 
 Art. 12- O servidor público, inclusive o serveg tuário de oficio, que realizar atividade ou formalizar o ato tributável, sem o pagamento da taxa devida, responderá solidariamente com o sujeito passivo da obrigação tributária, inclusive pela multa, independentemente e sem prejuízo de processo administrativo cabível.
 

@@ -75,7 +75,7 @@ Art. 12, e o Art. 55, da Lei Complementar Nº 03, de 13 de dezem bro de 1990.
 
 **Art. 70** - O limite máximo de remuneração dos servidores públicos civis e militares ativos e inativos, da Adminis- remuneração tração Pública do Estado do Piauí, é o valor da percebida, em espécie, a qualquer título, pelo Secretário de Es tado, nessa qualidade.
 
-**§ 19** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
+**§ 1º** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
 
 I - gratificação adicional por tempo de serviço;
 
@@ -91,7 +91,7 @@ VI - adicional pelo exercício de atividades insalubres, perigosas ou penosas;
 
 VII - progressão horizontal e/ou biênio por tempo de serviço.
 
-**§ 29** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
+**§ 2º** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
 
 "Art. 12 - O Advogado Geral do Estado é o chefe da Advocacia Geral do Estado e da Procuradoria Geral do Estado, com prerrogativas e remuneração de Secretário de Es tado, nomeado em comissão pelo Governador, dentre maiores de trinta anos, de notório saber jurídico e reputação iliba đai. "Art. 17 - O vencimento de Procurador do Estado é fixado em valor, com diferença de dez por cento de uma para outra clas se" .
 
@@ -101,7 +101,7 @@ Art. 12, e o Art. 55, da Lei Complementar Nº 03, de 13 de dezem bro de 1990.
 
 **Art. 79** - O limite máximo de remuneração dos servidores públicos civis e militares ativos e inativos, da Administração Pública do Estado do Piauí, é o valor da remuneração percebida, em espécie, a qualquer título, pelo Secretário de Es tado, nessa qualidade.
 
-**§ 19** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
+**§ 1º** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
 
 I - gratificação adicional por tempo de serviço;
 
@@ -117,7 +117,7 @@ VI - adicional pelo exercício de atividades insalubres, perigosas ou penosas;
 
 VII - progressão horizontal e/ou biênio por tempo de serviço.
 
-**§ 29** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
+**§ 2º** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
 
 "Art. 12 - O Advogado Geral do Estado é o chefe da Advocacia Geral do Estado e da Procuradoria Geral do Estado, com prerrogativas e remuneração de Secretário de Es tado, nomeado em comissão pelo Governador, dentre maiores de trinta anos, de notório saber jurídico e reputação iliba daồi. ........ "Art. 17 - O vencimento de Procurador do Estado é fixado em valor, com diferença de dez por cento de uma para outra clas se" .
 
@@ -127,7 +127,7 @@ Art. 12, e o Art. 55, da Lei Complementar Nº 03, de 13 de dezem bro de 1990.
 
 **Art. 79** - O limite máximo de remuneração dos servidores públicos civis e militares ativos e inativos, da Administração Pública do Estado do Piauí, é o valor da remuneração percebida, em espécie, a qualquer título, pelo Secretário de Es tado, nessa qualidade.
 
-**§ 19** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
+**§ 1º** - Não se incluem, no cômputo do limite máximo de remuneração, as seguintes vantagens, previstas em Lei:
 
 I - gratificação adicional por tempo de serviço;
 
@@ -143,7 +143,7 @@ VI - adicional pelo exercício de atividades insalubres, perigosas ou penosas;
 
 VII - progressão horizontal e/ou biênio por tempo de serviço.
 
-**§ 29** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
+**§ 2º** - No caso da remuneração dos servidores ati vos, os proventos dos inativos e as pensões ultrapassarem o limite máximo, será o excedente automaticamente eliminado. • 03 .
 
 **Art. 89** - Fica fixada em até quarenta vezes a relação de valores entre a maior e a menor remuneração dos servidores públicos civis e militares ativos e inativos, da Administração Pública
 

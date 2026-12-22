@@ -29,9 +29,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituído o Programa de Atendimento Multidisciplinar mediante Ações Coordenadas das Áreas de Segurança Pública, Saúde e de Assistência Social do Estado a Crianças e Adolescentes Vítimas de Crimes Sexuais.
 
-**§ 10** O programa de que trata esta Lei tem por objetivo a prestação de atenção especializada e multidisciplinar mediante' ações coordenadas das áreas de Segurança Pública, Saúde e de Assistência Social do Estado ás crianças e aos adolescentes vitimados por quaisquer delitos relacionados à violência sexual, de modo a simplificar as diversas etapas de atendimento e resguardar as crianças ou adolescentes de maiores constrangimento.
+**§ 1º** O programa de que trata esta Lei tem por objetivo a prestação de atenção especializada e multidisciplinar mediante' ações coordenadas das áreas de Segurança Pública, Saúde e de Assistência Social do Estado ás crianças e aos adolescentes vitimados por quaisquer delitos relacionados à violência sexual, de modo a simplificar as diversas etapas de atendimento e resguardar as crianças ou adolescentes de maiores constrangimento.
 
-**§ 20** As ações coordenadas previstas no programa deverão ser direcionadas ao atendimento das vítimas referidas no c,aput e de seus familiares ou responsáveis. 1\
+**§ 2º** As ações coordenadas previstas no programa deverão ser direcionadas ao atendimento das vítimas referidas no c,aput e de seus familiares ou responsáveis. 1\
 
 l
 

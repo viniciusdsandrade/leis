@@ -51,9 +51,9 @@ VII - as disposições finais.
 
 **Art. 3°** - A Lei Orçamentária para exercício de 1995, compreendendo o Orçamento Fiscal, o Orçamento de Seguridade Social e o Orçamento de Investimentos das empresas controladas pelo Estado, será elaborada conforme as diretrizes ge rais constantes do Plano Plurianual do Estado.
 
-**Art. 49** - A proposta orçamentária do Estado para o exercício de 1995, será integrada por todos os gaos dos Poderes Executivo, Legislativo e Judiciário; do Ministé rio Público e do Tribunal de Contas do Estado, que comporão os or çamentos, nos termos do artigo 3º desta Lei.
+**Art. 4º** - A proposta orçamentária do Estado para o exercício de 1995, será integrada por todos os gaos dos Poderes Executivo, Legislativo e Judiciário; do Ministé rio Público e do Tribunal de Contas do Estado, que comporão os or çamentos, nos termos do artigo 3º desta Lei.
 
-**Art. 50** - A proposta orçamentária do Estado para o exercicio de 1995, conterá:
+**Art. 5º** - A proposta orçamentária do Estado para o exercicio de 1995, conterá:
 
 I - as prioridades da administração pú blica estadual, na forma de projetos e atividades constantes do
 
@@ -61,7 +61,7 @@ Anexo I desta Lei; continua 11 - os programas de duração da, inclusive de inve
 
 III - as ações de manutenção dos órgãos da administração pública estadual, resultante da análise do compor tamento da execução orçamentária dos exercícios anteriores à sua for mulação. as propostas orçamentárias
 
-**Art. 69** para o exercício de 1995 do Poder Legislativo, do Poder Judicia
+**Art. 6º** para o exercício de 1995 do Poder Legislativo, do Poder Judicia
 
 03. rio, do Ministério Público e do Tribunal de Contas do Estado serão encaminha dos ao Poder Executivo, até 15 de junho de 1994, para, em conjunto com as propostas setoriais dos demais órgãos, entidades e institui ções da administração pública estadual, comporem o programa de tra balho do Estado que, devidamente compatibilizado com a receita or çada, subsidiará a elaboração do Projeto de Lei Orçamentária para 1995.
 

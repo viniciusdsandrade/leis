@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Lei n° 3.627, de 31 de agosto de 1970 (que organiza o Tribunal de Contas do Estado da Paraíba e dá outras providências), respectiva mente.
 
-**Art. 29** - É igualmente revogada a Lei n° 4.906, de 22 de dezembro de 1986, que revogou e alterou dispositivos das Leis n°s 4.877 e 4.878, de 28 de outubro de 1986.
+**Art. 2º** - É igualmente revogada a Lei n° 4.906, de 22 de dezembro de 1986, que revogou e alterou dispositivos das Leis n°s 4.877 e 4.878, de 28 de outubro de 1986.
 
-**Art. 30** - Os artigos das Leis n°s 3.654, de 10 de fevereiro de 1971, e n° 3.627, de 31 de agosto de 1970, cuja reda ção foi alterada pelas Leis n°s 4.877 e 4.878, de 26 de outubro de 1986, e 4.906, de 22 de dezembro de 1986, voltam a vigorar com sua redação original.
+**Art. 3º** - Os artigos das Leis n°s 3.654, de 10 de fevereiro de 1971, e n° 3.627, de 31 de agosto de 1970, cuja reda ção foi alterada pelas Leis n°s 4.877 e 4.878, de 26 de outubro de 1986, e 4.906, de 22 de dezembro de 1986, voltam a vigorar com sua redação original.
 
 O NO D. OFICIAL PUDLE - TA DATA 1n 124 06 / 1957 StENFIARIA DO GOVERNO Bep: 252-2913188- 77
 

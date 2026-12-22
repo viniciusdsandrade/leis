@@ -23,18 +23,18 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado o Setor de Teleducação, órgão integrante do Departamento do Ensino Supletivo, da estrutura da Secretaria da Educação e Cultura.
 
-**Art. 29** - O Setor de Teleducação do Departa - mento do Ensino Supletivo tem por finalidade o ensino, mediante a utilização de rádio, televisão, correspondencia, amplificadores de som e outros meios de comunicação, aos que, na oportunidade, não concluiram a escolarização regular.
+**Art. 2º** - O Setor de Teleducação do Departa - mento do Ensino Supletivo tem por finalidade o ensino, mediante a utilização de rádio, televisão, correspondencia, amplificadores de som e outros meios de comunicação, aos que, na oportunidade, não concluiram a escolarização regular.
 
-**Art. 30** - 0 Setor de Teleducação do Departa - mento de Ensino Supletivo, dirigido por um Coordenador, terã es - trutura e objetivos definidos em Regimento Interno a ser aprovado pelo Secretario da Educação e Cultura.
+**Art. 3º** - 0 Setor de Teleducação do Departa - mento de Ensino Supletivo, dirigido por um Coordenador, terã es - trutura e objetivos definidos em Regimento Interno a ser aprovado pelo Secretario da Educação e Cultura.
 
-**Art. 49** - Fica criado o cargo de provimento em Comissão, de Coordenador do Setor de Teleducação, Símbolo C-4.
+**Art. 4º** - Fica criado o cargo de provimento em Comissão, de Coordenador do Setor de Teleducação, Símbolo C-4.
 
-**Art. 50** - 0 Secretario da Educação e Cultura poderá colocar a disposição do Setor de Teleducação, o pessoal ne cessário ao seu regular funcionamento.
+**Art. 5º** - 0 Secretario da Educação e Cultura poderá colocar a disposição do Setor de Teleducação, o pessoal ne cessário ao seu regular funcionamento.
 
 9šŚ ạỊẠỊ22
 
 - 2 -
 
-**Art. 60** - As despesas decorrentes da presen te Lei, correrão à conta das dotações orçamentãrias próprias, da Secretaria da Educação e Cultura.
+**Art. 6º** - As despesas decorrentes da presen te Lei, correrão à conta das dotações orçamentãrias próprias, da Secretaria da Educação e Cultura.
 
-**Art. 70** - Revogadas as disposições em con - trário, esta Lei entra em vigor a partir de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 21 de novembro de 1975; 879 da Proclamação da Repu blica. 231- S
+**Art. 7º** - Revogadas as disposições em con - trário, esta Lei entra em vigor a partir de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 21 de novembro de 1975; 879 da Proclamação da Repu blica. 231- S

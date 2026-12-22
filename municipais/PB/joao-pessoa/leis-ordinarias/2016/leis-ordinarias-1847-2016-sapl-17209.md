@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTOR: VEREADOR UBIRATA
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/17209"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2016/17209/17209_texto_integral.pdf"
 sha256_fonte: "95c29499b85a536ea658d4348e72984fa7baa6b8736b4a4f06fc07ae10d1d2f7"
-sha256_texto: "7c872282fc282b773cdbba5cd9de13a002aeab44f468f6b9407ccd3c7c19d3c4"
+sha256_texto: "45dec59e1478d326c19f312cef2bce4ca27ed24886b69563287b4c9bd26ac225"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,7 +36,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE JOÃO PESSOA, ESTADO DA PARAÍBA, NO USO
 
 **Art. 3º** Os estabelecimentos de que trata o art. 1º da presente lei, deverão manter, logo na entrada, painel de fácil visualização, sinalizando o Café Solidário, o valor da refeição e quantas refeições encontram-se pagas.
 
-**§19** Pela expressão "painel" deverá se compreender qualquer meio para divulgação e controle social da presente lei, podendo ser utilizado em painel eletrônico ou quadro branco, quadro negro, etc.
+**§1º** Pela expressão "painel" deverá se compreender qualquer meio para divulgação e controle social da presente lei, podendo ser utilizado em painel eletrônico ou quadro branco, quadro negro, etc.
 
 **§2°** O Café Solidário deverá ser escolhida pelo próprio estabelecimento, resguardando-se o dever de escolha com base no valor nutritivo, como um misto quente e um suco da fruta.
 

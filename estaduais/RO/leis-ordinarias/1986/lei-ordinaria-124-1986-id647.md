@@ -69,7 +69,7 @@ I - ao contribuinte obrigatório, após o mínimo de oito (08) anos de contribui
 
 II - ao dependente, a base de cinquenta por cento (50%) do valor devido ao segurado de quem dependia na ocasião do óbito deste, até a maioridade civil e ao cônjuge ou com panheiro de acordo com a legislação vigente.
 
-**§ 19** - Na hipótese de falecimento do con tribuinte, antes de cumprido o lapso carencial, é facultado ao de pendente efetivar as contribuições devidas até a sua implementação, quando, então, terá direito à pensão estabelecida, ou a obter a de volução das contribuições pagas, em 12 (doze) parcelas iguais e mensais.
+**§ 1º** - Na hipótese de falecimento do con tribuinte, antes de cumprido o lapso carencial, é facultado ao de pendente efetivar as contribuições devidas até a sua implementação, quando, então, terá direito à pensão estabelecida, ou a obter a de volução das contribuições pagas, em 12 (doze) parcelas iguais e mensais.
 
 **§ 2º** - Ocorrendo a cessação do mandato, sem que se tenha cumprido o lapso carencial, as contribuições pode rão ser recolhidas até o respectivo termo, quando, então, terá o segurado o direto à pensão estabelecida.
 

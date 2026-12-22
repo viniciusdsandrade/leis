@@ -35,7 +35,7 @@ Art. r Os dispositivos da Lei n° 6.379, de 2 de dezembro de 1996, abaixo enumer
 
 "Art. 55. Os prazos fixados na legislação serão contínuos, excluindo-se, na sua contagem, o dia de início e incluindo-se o de vencimento.
 
-**§ 10** Os prazos s6 se iniciam ou se vencem em dia de expediente nomlaJ na repartição fiscal, observado o disposto no § 2° deste artigo.
+**§ 1º** Os prazos s6 se iniciam ou se vencem em dia de expediente nomlaJ na repartição fiscal, observado o disposto no § 2° deste artigo.
 
 **§ 2** 0 Quanto ao término do prazo de recolhimento do imposto será observado o seguinte:
 
@@ -79,7 +79,7 @@ Al't. 61. Somente o depósito em dinheiro da importância exigida, a partir de q
 
 **Art.64** . ...... .. ..... ........................... .. ..... ........ ... ............ .. .
 
-**§ 10** No caso de parcelamento de débito proveniente de Auto de Infração ou de Representação Fiscal, inscrito ou não na Dív ida Ativa, aplicar-se-ão as mesmas regras estabelecidas no art. 59 desta Lei .
+**§ 1º** No caso de parcelamento de débito proveniente de Auto de Infração ou de Representação Fiscal, inscrito ou não na Dív ida Ativa, aplicar-se-ão as mesmas regras estabelecidas no art. 59 desta Lei .
 
 **§ 2°** No caso de parcelamento oriundo de REFIS, o valor consolidado até 3 J de dezembro de 2012 será submetido ao disposto no art. 59 desta Lei , bem como, aos acréscimos estabelecidos em legislação es pecífica.
 
@@ -113,7 +113,7 @@ Al't. 61. Somente o depósito em dinheiro da importância exigida, a partir de q
 
 **§ 2** 0 A espontaneidade de que cuida o "caput" deste artigo não se aplica aos casos em que o contribuinte esteja obrigado a apresentar documentos de controle e informações econômico-fiscais, nos prazos estabelecidos em regulamento.
 
-**§ 30** Os débitos, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2012, deverão ser atualizados por oulJ:os Índices anterionl1ente utilizados e, a partir da vigência desta Lei , submeter-se-ão às regras estabelecidas neste artigo."
+**§ 3º** Os débitos, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2012, deverão ser atualizados por oulJ:os Índices anterionl1ente utilizados e, a partir da vigência desta Lei , submeter-se-ão às regras estabelecidas neste artigo."
 
 **Art. 2°** A tem1inologia da Seção II do Capítulo VII do Livro Primeiro da Lei na 6.379, de 2 de dezembro de 1996, passa a vigorar com a seguinte redação:
 

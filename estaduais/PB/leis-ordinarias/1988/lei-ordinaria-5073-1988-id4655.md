@@ -53,19 +53,19 @@ X - Serviços Auxiliares - (GSA)
 
 XI - Outros Serviços Técnicos-Científicos
 
-**Art. 39** - O disposto no art. 15, parte final, da Lei nº 4.988, de 11.12.1987, estender-se-a aos Grupos Ocupacionais mencionados nos ítens IV, V, VI, VII, VIII e XI, do Parágrafo Unico, do artigo anterior.
+**Art. 3º** - O disposto no art. 15, parte final, da Lei nº 4.988, de 11.12.1987, estender-se-a aos Grupos Ocupacionais mencionados nos ítens IV, V, VI, VII, VIII e XI, do Parágrafo Unico, do artigo anterior.
 
-**Art. 40** - A Gratificação de Funções de Asses soramento e Assistência (FAA), cuja incorporação foi autorizada pelo art. 14, da referida Lei nº 4.988, será absorvida e extinta nos valores atuais, pelo reajustamento definido
+**Art. 4º** - A Gratificação de Funções de Asses soramento e Assistência (FAA), cuja incorporação foi autorizada pelo art. 14, da referida Lei nº 4.988, será absorvida e extinta nos valores atuais, pelo reajustamento definido
 
 art. 10 desta Lei.
 
-**Art. 50** - O abono que integra as tabelas ane xas a esta Lei não se adicionam ao vencimento, salário, provento ou pensão para nenhum efeito, nem servirá de base-de-cál culo para a concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
+**Art. 5º** - O abono que integra as tabelas ane xas a esta Lei não se adicionam ao vencimento, salário, provento ou pensão para nenhum efeito, nem servirá de base-de-cál culo para a concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
 
-**Art. 69** - O cargo de Procurador-Chefe, símbo lo PL-DAE-1, será transformado em Procurador Geral, símbolo SPL-1, criado, ainda, o cargo de Procurador-Adjunto, símbolo SPL-2.
+**Art. 6º** - O cargo de Procurador-Chefe, símbo lo PL-DAE-1, será transformado em Procurador Geral, símbolo SPL-1, criado, ainda, o cargo de Procurador-Adjunto, símbolo SPL-2.
 
-**Art. 70** - Respeitados os critérios de identi dade de categoria e/ou equivalência de funções estabelecidas no art. 73, $ 10, da Constituição do Estado, os proventos da inatividade dos servidores civis serão reajustados nos mesmos percentuais concedidos aos servidores em atividade.
+**Art. 7º** - Respeitados os critérios de identi dade de categoria e/ou equivalência de funções estabelecidas no art. 73, $ 10, da Constituição do Estado, os proventos da inatividade dos servidores civis serão reajustados nos mesmos percentuais concedidos aos servidores em atividade.
 
-**Art. 89** - Fica reajustado em cem por cento (100%) o valor de cada cota de Auxílio - Família.
+**Art. 8º** - Fica reajustado em cem por cento (100%) o valor de cada cota de Auxílio - Família.
 
 **Art. 99** - Ficam criados vinte e nove (29) car gos de Chefe de Gabinente PL-DAE-1, cabendo um a cada Deputado.
 

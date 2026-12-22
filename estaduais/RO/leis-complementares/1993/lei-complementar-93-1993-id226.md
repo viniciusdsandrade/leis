@@ -49,7 +49,7 @@ IV - exercer o controle externo da ati vidade policial.
 
 #### CAPÍTULO I DA ORGANIZAÇÃO
 
-**Art. 49** - São órgãos de Administração Superior do Ministério Público:
+**Art. 4º** - São órgãos de Administração Superior do Ministério Público:
 
 I - a Procuradoria-Geral de Justiça;
 
@@ -59,13 +59,13 @@ III - o Conselho Superior do Ministério Público;
 
 IV - a Corregedoria-Geral do Ministério Público.
 
-**Art. 50** - São também órgãos de Adminis tração do Ministério Público:
+**Art. 5º** - São também órgãos de Adminis tração do Ministério Público:
 
 I - as Procuradorias de Justiça;
 
 II - as Promotorias de Justiça.
 
-**Art. 69** - São órgãos de Execução do Mi nisterio Publico:
+**Art. 6º** - São órgãos de Execução do Mi nisterio Publico:
 
 I - o Procurador-Geral de Justiça;
 
@@ -81,7 +81,7 @@ IV - os Procuradores de Justiça;
 
 V - os Promotores de Justiça.
 
-**Art. 79** - São órgãos auxiliares do Mi nistério Publico:
+**Art. 7º** - São órgãos auxiliares do Mi nistério Publico:
 
 I - a Secretaria-Geral;
 
@@ -99,7 +99,7 @@ VII - outros órgãos de Apoio.
 
 #### CAPÍTULO II DA ADMINISTRAÇÃO
 
-**Art. 89** - Ao Ministério Público é as segurada autonomia funcional, administrativa e financeira, cabendo- -lhe, especialmente:
+**Art. 8º** - Ao Ministério Público é as segurada autonomia funcional, administrativa e financeira, cabendo- -lhe, especialmente:
 
 I - praticar atos próprios de gestão;
 
@@ -127,7 +127,7 @@ XI - exercer outras atribuições decor rentes de sua autonomia.
 
 **Parágrafo único** - As decisões do Minis tério Público fundadas em sua autonomia funcional, administrativa e financeira, obedecidaas as formalidades legais, tem eficácia plena e executoriedade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
 
-**Art. 99** - O Ministério Público elabora rá sua proposta orçamentária dentro dos limites estabelecidos
+**Art. 9º** - O Ministério Público elabora rá sua proposta orçamentária dentro dos limites estabelecidos
 
 Lei de Diretrizes Orçamentárias, encaminhando-a, diretamente, Governador do Estado, que a submeterá ao Poder Legislativo. às $ lº - Os recursos correspondentes suas dotações orçamentárias próprias e globais, compreendidos e oS créditos suplementares e especiais, ser-lhe-ão entregues até o dia vinte (20) de cada mês, sem vinculação a qualger tipo de despesa.
 
@@ -153,9 +153,9 @@ b) os Procuradores de Justiça que te nham exercido, no período de 60 (sessenta
 
 Gabinete do Governador 4 - Secretario-Geral do Ministério Pú blico.
 
-**§ 19** - É vedada a renúncia à elegibili dade salvo se apresentada ao Colégio de Procuradores, até trinta (30) dias antes do pleito, por motivos relevantes, desde que acei tos pela maioria absoluta dos membros do Colegiado.
+**§ 1º** - É vedada a renúncia à elegibili dade salvo se apresentada ao Colégio de Procuradores, até trinta (30) dias antes do pleito, por motivos relevantes, desde que acei tos pela maioria absoluta dos membros do Colegiado.
 
-**§ 29** - Os ocupantes dos cargos mencio nados no artigo 10, inciso II, que tenham se afastado, retornarão ao exercício dos cargos de origem no período que anteceder à elei ção.
+**§ 2º** - Os ocupantes dos cargos mencio nados no artigo 10, inciso II, que tenham se afastado, retornarão ao exercício dos cargos de origem no período que anteceder à elei ção.
 
 **Art. 11** - A eleição de que trata o ar tigo anterior, será regulamentada através de resolução do Colegio de Procuradores, observado o seguinte calendário:
 
@@ -177,9 +177,9 @@ II - a posse do nomeado deverá ocorrer no dia 15 de maio em sessão solene do C
 
 **Art. 15** - O Procurador-Geral de Justi ça será automaticamente substituído em suas ausências e impedimentos temporários pelo Sub-Procurador-Geral de Justiça.
 
-**§ 19** - O cargo de Sub-Brocurador-Geral de Justiça será de livre escolha do Procurador-Geral de Justiça que escolherá dentre os Procuradores de Justiça com mais de 02 (dois) anos de exercício no cargo.
+**§ 1º** - O cargo de Sub-Brocurador-Geral de Justiça será de livre escolha do Procurador-Geral de Justiça que escolherá dentre os Procuradores de Justiça com mais de 02 (dois) anos de exercício no cargo.
 
-**§ 29** - São atribuições do Sub-Procura dor-Geral de Justiça:
+**§ 2º** - São atribuições do Sub-Procura dor-Geral de Justiça:
 
 I - auxiliar o Procurador-Geral de Jus tiça em suas atribuições;
 
@@ -189,7 +189,7 @@ III - atuar junto ao Tribunal Pleno, por delegação do Procurador-Geral;
 
 IV - exercer mediante delegação de com petência as atribuições que lhe forem conferidas pelo Procurador-Ge ral.
 
-**§ 39** - Quando não estiver no exercício da substituição, o Sub-Procurador-Geral de Justiça exercerá as fun ções de Coordenador das Procuradorias Cíveis e Criminais.
+**§ 3º** - Quando não estiver no exercício da substituição, o Sub-Procurador-Geral de Justiça exercerá as fun ções de Coordenador das Procuradorias Cíveis e Criminais.
 
 ##### SEÇÃO II DO COLEGIO DE PROCURADORES
 
@@ -203,11 +203,11 @@ Gabinete do Govemador gão deliberativo e supervisor da administração superior
 
 **Art. 17** - O Colégio de Procuradores reunir-se-á, ordinariamente, uma vez por bimestre em dia e hora pre viamente estabelecidos no Regimento Interno e, extraordinariamente, quando convocado pelo seu Presidente ou por um terço de seus mem bros.
 
-**§ 19** - É obrigatório o comparecimento dos Procuradores de Justiça às reuniões do Colégio, das quais se la vrará ata na forma regimental.
+**§ 1º** - É obrigatório o comparecimento dos Procuradores de Justiça às reuniões do Colégio, das quais se la vrará ata na forma regimental.
 
-**§ 29** - A falta não justificada à reu nião para a qual tenha sido convocado, sujeitará o faltoso ao descon to de 1/30 (um trinta avos) do seu vencimento básico, mediante sim ples comunicação do Secretário do órgão ao Secretário-Geral.
+**§ 2º** - A falta não justificada à reu nião para a qual tenha sido convocado, sujeitará o faltoso ao descon to de 1/30 (um trinta avos) do seu vencimento básico, mediante sim ples comunicação do Secretário do órgão ao Secretário-Geral.
 
-**§ 39** - Ressalvadas as exceções previs tas nesta Lei Complementar, as deliberações do Colégio de Procurado res serão tomadas por maioria simples, presente a maioria absoluta de seus membros, cabendo ao presidente o voto de desempate.
+**§ 3º** - Ressalvadas as exceções previs tas nesta Lei Complementar, as deliberações do Colégio de Procurado res serão tomadas por maioria simples, presente a maioria absoluta de seus membros, cabendo ao presidente o voto de desempate.
 
 ##### SEÇÃO III DO CONSELHO SUPERIOR DO MINISTÉRIO PÚBLICO
 
@@ -357,11 +357,11 @@ VIII - exercer outras funções compatíveis com sua finalidade.
 
 **Art. 37** - Os Estagiários do Ministério Público, auxiliares dos Promotores de Justiça, serão designados pe lo Procurador-Geral de Justiça, segundo as necessidades do serviço e a pedido dos membros do Ministério Público junto aos quais devam servir, dentre alunos dos três últimos anos do curso de bacharelado de Direito de escolas oficiais ou reconhecidas.
 
-**§ 19** - 0 estágio visa propiciar comple mentação de ensino e aprendizagem aos estudantes, constituindo-se em instrumento de integração, em termos de aperfeiçoamento técnico- -cultural, científico e de relacionamento humano.
+**§ 1º** - 0 estágio visa propiciar comple mentação de ensino e aprendizagem aos estudantes, constituindo-se em instrumento de integração, em termos de aperfeiçoamento técnico- -cultural, científico e de relacionamento humano.
 
-**§ 29** - Os estagiários serão seleciona dos mediante testes de capacidade para um período não inferior a um ano e não superior a 03 (três) anos, podendo receber ajuda de custo, será fixado pelo Procurador-Geral de Justiça, ouvido cujo valor ¡olégio de Procuradores.
+**§ 2º** - Os estagiários serão seleciona dos mediante testes de capacidade para um período não inferior a um ano e não superior a 03 (três) anos, podendo receber ajuda de custo, será fixado pelo Procurador-Geral de Justiça, ouvido cujo valor ¡olégio de Procuradores.
 
-**§ 39** - O Estagiário firmará Termo: de Compromisso, através do qual se obrigará a cumprir as normas disci
+**§ 3º** - O Estagiário firmará Termo: de Compromisso, através do qual se obrigará a cumprir as normas disci
 
 16. Gabinete do Governador plinares estabelecidas no regulamento.
 
@@ -719,7 +719,7 @@ XIX - instaurar, de oficio ou por prova cação dos demais órgãos da Administr
 
 36. Gabinete do Governdor
 
-**§ 10** - A norma deste artigo só não in cidirá nas hipóteses em que os Procuradores de Justiça definam, con sensualmente, conforme critérios próprios, a divisão interna dos serviços.
+**§ 1º** - A norma deste artigo só não in cidirá nas hipóteses em que os Procuradores de Justiça definam, con sensualmente, conforme critérios próprios, a divisão interna dos serviços.
 
 **§ 2º** - À exceção das férias indivi duais ou coletivas e recessos, a distribuição é obrigatória.
 
@@ -761,7 +761,7 @@ XI - tomar as providências cabíveis sem pre que tiver conhecimento de fato il�
 
 **Art. 54** - As Promotorias de Justiça são órgãos de administração do Ministério Público com, pelo menos, um cargo de Promotor de Justiça e serviçosauxiliares necessários ao das funções que lhes forem cometidas nesta Lei Complemen desempenho tar.
 
-**§ 19** - As Promotorias de Justiça pode rão ser judiciais ou extrajudiciais, especializadas, gerais ou cu mulativas.
+**§ 1º** - As Promotorias de Justiça pode rão ser judiciais ou extrajudiciais, especializadas, gerais ou cu mulativas.
 
 38 -
 
@@ -925,7 +925,7 @@ II - da data da publicação do ato de promoção ou remoção, independentement
 
 Gabinete do Goverador 52. demais.
 
-**§ 19** - O prazo de trânsito disciplina do neste artigo, poderá ser prorrogado a critério do Procurador-Geral que também poderá, se assim o exigir o interesse do serviço, determi nar que o exercício se inicie desde logo.
+**§ 1º** - O prazo de trânsito disciplina do neste artigo, poderá ser prorrogado a critério do Procurador-Geral que também poderá, se assim o exigir o interesse do serviço, determi nar que o exercício se inicie desde logo.
 
 **§ 29** - Não fará jus ao período de trânsi to, devendo assumir incontinenti as novas funções, o Promotor de Jus tiça removido ou promovido na mesma comarca. S 39 - Quando removido ou promovido du rante o gozo de recesso, férias ou licença, o prazo para o membro do Ministério Público entrar em exercício contar-se-á do término do res pectivo benefício.
 
@@ -1113,25 +1113,25 @@ III - abandono do cargo por prazo superior a 30 (trinta) dias corridos. $ 19 - A
 
 **Art. 91** - A reintegração, que decorrerá de sentença transitada em julgado, é o retorno do membro do Ministé rio Público ao cargo, com ressarcimento dos vencimentos e vantagens deixados de perceber em razão do afastamento, inclusive a contagem do tempo de serviço.
 
-**§ 10** - Achando-se provido o cargo no qual será reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade, até posterior aproveitamento, e se estiver ex tinto o cargo, o reintegrado passará à disponibilidade.
+**§ 1º** - Achando-se provido o cargo no qual será reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade, até posterior aproveitamento, e se estiver ex tinto o cargo, o reintegrado passará à disponibilidade.
 
 61. Gabinete do Govemador
 
-**§ 29** - O membro do Ministério Público reintegrado será submetido a inspeção médica e, se considerado inca paz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivada a reintegração.
+**§ 2º** - O membro do Ministério Público reintegrado será submetido a inspeção médica e, se considerado inca paz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivada a reintegração.
 
 **Art. 92** - A reversão ao serviço ativo far-se-á em cargo de classe ou entrância igual à do momento da aposen tadoria, em vaga a ser provida pelo critério de merecimento, observa dosos requisitos legais.
 
-**§ 19** - Não poderá reverter o aposenta do que contar mais de 60 (sessenta) anos de idade.
+**§ 1º** - Não poderá reverter o aposenta do que contar mais de 60 (sessenta) anos de idade.
 
 **§ 2º** - Na reversão "ex-ofício" não se rá obedecido o limite estabelecido no parágrafo anterior, se a aposen tadoria houver sido decretada por motivo de incapacidade fisica ou men tal e se verifique, posteriormente, o desaparecimento das causas de terminantes da medida.
 
-**§ 39** - Será cassada a aposentadoria se o interessado não comparecer à inspeção de saúde, ou não assumir o exercício no prazo legal.
+**§ 3º** - Será cassada a aposentadoria se o interessado não comparecer à inspeção de saúde, ou não assumir o exercício no prazo legal.
 
 **Art. 93** - O aproveitamento é o retorno do membro do Ministério Público em disponibilidade ao exercício fun cional.
 
-**§ 19** - O membro do Ministério Público será aproveitado no órgão de execução que ocupava quando posto em dis ponibilidade, salvo se aceitar outro de igual entrancia ou categoria, ou se for promovido.
+**§ 1º** - O membro do Ministério Público será aproveitado no órgão de execução que ocupava quando posto em dis ponibilidade, salvo se aceitar outro de igual entrancia ou categoria, ou se for promovido.
 
-**§ 29** - Ao retornar à atividade, será o membro do Ministério Público submetido à inspeção médica e, se jul gado incapaz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivado o seu retorno.
+**§ 2º** - Ao retornar à atividade, será o membro do Ministério Público submetido à inspeção médica e, se jul gado incapaz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivado o seu retorno.
 
 **Art. 94** - VE T A D O.
 
@@ -1155,7 +1155,7 @@ Gabinete do Governador 62.
 
 **Art. 98** - Ao cônjuge sobrevivente e , em sua falta, aos herdeiros ou dependentes de membro do Ministério Pú blico, ainda que aposentado ou em disponibilidade, sera pago o auxi lio-funeral, em importância igual a um mês de vencimentos ou proven tos percebidos pelo falecido.
 
-**§ 10** - Para os fins deste artigo, equi para-se à esposa, a companheira, nos termos da lei.
+**§ 1º** - Para os fins deste artigo, equi para-se à esposa, a companheira, nos termos da lei.
 
 **§ 2°** - Se o funeral for comprovadamen te custeado por terceiro, este será indenizado.
 
@@ -1211,13 +1211,13 @@ III - em razão de férias, licença ou qual quer afastamento.
 
 66. Gabinete do Governador
 
-**§ 10** - Em primeira instância, o membro do Ministério Público deve providenciar a sua substituição sob pena de responsabilidade, comunicando o fato ao seu substituto, ao Procura dor-Geral e aos Juízes junto aos quais oficiar.
+**§ 1º** - Em primeira instância, o membro do Ministério Público deve providenciar a sua substituição sob pena de responsabilidade, comunicando o fato ao seu substituto, ao Procura dor-Geral e aos Juízes junto aos quais oficiar.
 
-**§ 29** - Se, nos termos do parágrafo an terior, não houver substituição, deverão os Juízes comunicar o fato ao Procurador-Geral.
+**§ 2º** - Se, nos termos do parágrafo an terior, não houver substituição, deverão os Juízes comunicar o fato ao Procurador-Geral.
 
-**§ 39** - Cessam as funções do substituin te com a apresentação do substituído ou do designado, conforme o ca SO .
+**§ 3º** - Cessam as funções do substituin te com a apresentação do substituído ou do designado, conforme o ca SO .
 
-**§ 49** - O Promotor de Justiça quando passar a exercer a substituição, deverá cientificá-la ao Procurador- -Geral.
+**§ 4º** - O Promotor de Justiça quando passar a exercer a substituição, deverá cientificá-la ao Procurador- -Geral.
 
 **Art. 106** - A convocação do Promotor de Justiça da entrância inferior, para funções de substituição ou auxí lio em entrância imediatamente superior, dependerá de sua anuência.
 
@@ -1437,7 +1437,7 @@ IV - à adotante;
 
 V - paternidade.
 
-**§ 19** - As licenças referidas nos inci sos I e II deste artigo, ou suas prorrogações, não superiores a 30 (trinta) dias, serão concedidas mediante apresentação de atestado mé dico, com expressa declaração do tempo necessário ao tratamento e aque las que forem ultrapassar esse prazo, dependerão de inspeção por jun ta médica.
+**§ 1º** - As licenças referidas nos inci sos I e II deste artigo, ou suas prorrogações, não superiores a 30 (trinta) dias, serão concedidas mediante apresentação de atestado mé dico, com expressa declaração do tempo necessário ao tratamento e aque las que forem ultrapassar esse prazo, dependerão de inspeção por jun ta médica.
 
 **§ 29** - Na hipótese do inciso III deste artigo, a licença poderá ter início no primeiro dia do nono mês de gestação, salvo prescrição médica e terá a duração de 120 ( cento e vinte) dias. $ 39 - A Procuradora ou Promotora de Justiça que adotar ou obtiver guarda judicial de criança de até un ano de idade, serão concedidos 90 (noventa) dias de licença remunera da. No caso de adoção ou guarda de criança com mais de um ano de ida de, a licença terá a duração de 30 (trinta) dias.
 
@@ -1475,7 +1475,7 @@ III - exercício de cargos ou de funções de direção de associação represen
 
 IV - exercício das atividades previstas no parágrafo único do artigo 109 desta Lei Complementar.
 
-**§ 10** - Não será permitido o afastamen to durante o estágio probatório.
+**§ 1º** - Não será permitido o afastamen to durante o estágio probatório.
 
 **§ 29** - 0 membro do Ministério Público afastado do cargo somente poderá ser promovido por antiguidade. $ 3º - Nos períodos de afastamento que se refere o item I, por prazo superior a 06 (seis) meses, não re tornando o membro às suas funções nas férias escolares, seu nome figu rará, obrigatoriamente, em todas as escalas de férias que ocorram no periodo.
 
@@ -1507,9 +1507,9 @@ II - inamovibilidade, salvo por motivo de interesse público;
 
 III - irredutibilidade de vencimentos , observado, quanto à remuneração, o disposto na Constituição Federal.
 
-**§ 19** - O membro vitalício do Ministé rio Público somente perderá o cargo por sentença judicial transitada em julgado, nos termos do art. 89 e seus incisos, desta Lei Complemen tar.
+**§ 1º** - O membro vitalício do Ministé rio Público somente perderá o cargo por sentença judicial transitada em julgado, nos termos do art. 89 e seus incisos, desta Lei Complemen tar.
 
-**§ 29** - A ação civil para a decretação da perda do cargo será proposta pelo Procurador-Geral de Justiça pe rante o Tribunal de Justiça, após autorização do Colégio de Procura dores.
+**§ 2º** - A ação civil para a decretação da perda do cargo será proposta pelo Procurador-Geral de Justiça pe rante o Tribunal de Justiça, após autorização do Colégio de Procura dores.
 
 **Art. 136** - Em caso de extinção do órgão de execução, da Comarca ou mudança da sede da Promotoria de Justiça, será facultado ao Promotor de Justiça remover-se para outra Promoto ria de igual entrância ou categoria, ou obter a disponibilidade com vencimentos integrais e a contagem do tempo de serviço, como se em exercício estivesse. $ 19 - O membro do Ministério Público em disponibilidade remunerada continuará sujeito às vedações consti tucionais e será classificado em quadro especial, provendo-se a vaga me ocorrer.
 
@@ -1723,9 +1723,9 @@ IV - em se tratando de Promotor de Jus tiça, na hipótese do art. 163, inciso I
 
 88. Gabinete do Governdor
 
-**§ 19** - Mediante representação fundamen tada do presidente da Comissão, o prazo para a conclusão do processo poderá ser prorrogado pelo Procurador-Geral de Justiça, ouvido o Con selho Superior do Ministério Público, por mais de 60 (sessenta) dias.
+**§ 1º** - Mediante representação fundamen tada do presidente da Comissão, o prazo para a conclusão do processo poderá ser prorrogado pelo Procurador-Geral de Justiça, ouvido o Con selho Superior do Ministério Público, por mais de 60 (sessenta) dias.
 
-**§ 29** - Somente em casos especiais, po ser autorizada uma segunda prorrogação. derá $ 39 - Se algum dos componentes da missão não puder, por motivo de força maior, continuar no desempenho do encargo, o Procurador-Geral de Justiça designará outro para subs tituí-lo.
+**§ 2º** - Somente em casos especiais, po ser autorizada uma segunda prorrogação. derá $ 39 - Se algum dos componentes da missão não puder, por motivo de força maior, continuar no desempenho do encargo, o Procurador-Geral de Justiça designará outro para subs tituí-lo.
 
 **Art. 174** - A instrução, que será reali zada sob sigilo, guardará forma processual, resumidos, quando possí vel, os termos lavrados pelo Secretário.
 
@@ -1761,11 +1761,11 @@ IV - em se tratando de Promotor de Jus tiça, na hipótese do art. 163, inciso I
 
 90. Gabinete do Governador ras, designara audiência para inquirição do denunciante, da vitima se houver, e das testemunhas arroladas.
 
-**§ 19** - Se as testemunhas de defesa não forem encontradas e o indiciado, no prazo de 03 (três) dias, não indi car outras em substituição, prosseguir-se-á nos demais termos do pro cesso.
+**§ 1º** - Se as testemunhas de defesa não forem encontradas e o indiciado, no prazo de 03 (três) dias, não indi car outras em substituição, prosseguir-se-á nos demais termos do pro cesso.
 
-**§ 29** - A testemunha não poderá eximir- -se da obrigação de depor, ressalvadas as exceções previstas no Códi go de Processo Penal.
+**§ 2º** - A testemunha não poderá eximir- -se da obrigação de depor, ressalvadas as exceções previstas no Códi go de Processo Penal.
 
-**§ 39** - Se arrolado como testemunha o Chefe do Poder Executivo, Secretário de Estado, Magistrado, membro do Ministério Público, serão estes ouvidos no local, dia e hora previamen te ajustados entre eles e a autoridade processante.
+**§ 3º** - Se arrolado como testemunha o Chefe do Poder Executivo, Secretário de Estado, Magistrado, membro do Ministério Público, serão estes ouvidos no local, dia e hora previamen te ajustados entre eles e a autoridade processante.
 
 **Art. 184** - Durante o processo, poderá
 
@@ -1781,7 +1781,7 @@ o Presidente, ouvidos os demais membros da Comissão, ordenar qualquer diligênc
 
 **§ 1º** - Havendo mais de um M os prazos de defesa serão distintos e sucessivos.
 
-**§ 29** - Apresentadas as alegações finais dias, ou findo o respectivo prazo, a Comissão, dentro de 20 (vinte)
+**§ 2º** - Apresentadas as alegações finais dias, ou findo o respectivo prazo, a Comissão, dentro de 20 (vinte)
 
 91. Gabinete do Govemdor elaborará relatório, no qual apreciará os fatos objeto do processo, as provas colhidas e as razões de defesa, e proporá a absolvição ou a condenação, indicando, neste caso, a pena a ser aplicada. $ 39 - Deverá, também, a Comissão suge rir quaisquer outras providências que lhe parecerem necessárias.
 
@@ -1805,15 +1805,15 @@ o Presidente, ouvidos os demais membros da Comissão, ordenar qualquer diligênc
 
 **Art. 189** - O Procurador-Geral de Justi ça e o Conselho Superior do Ministério Público, de ofício ou a pedido do Presidente de Comissão de Procedimento Disciplinar, poderão, por decisão fundamentada, decretar a suspensão preventiva do indiciado se sua permanência em exercício for reputada inconveniente para a regular tramitação do feito.
 
-**§ 19** - O Conselho Superior dependerá , para a decretação de que trata o "caput" deste artigo, do voto da maioria absoluta de seus integrantes.
+**§ 1º** - O Conselho Superior dependerá , para a decretação de que trata o "caput" deste artigo, do voto da maioria absoluta de seus integrantes.
 
 **§ 2º** - Em sindicância instaurada para apuração de falta punível com advertência, a suspensão preventiva po derá ser decretada, motivadamente, pelo Corregedor-Geral do Ministé rio Público, ouvido o Conselho Superior. $ 3º - A suspensão preventiva poderá ser decretada, pelo prazo de até 30 (trinta) dias, prorrogável até por mais 30 (trinta) observadas, em qualquer caso, as esferas de atri buições previstas no art. 170, inciso IV desta Lei Complementar.
 
 **Art. 190** - A suspensão preventiva não acarreta necessariamente, qualquer alteração dos vencimentos e vanta gens do membro do Ministério Público.
 
-**§ 19** - Se do Procedimento Disciplinar durante o qual ocorreu a suspensão preventiva não resultar imposição de pena, ou se for aplicada a pena de advertência ou a de censura, o período de suspensão preventiva será computado como de efetivo exercí cio para todos os efeitos legais.
+**§ 1º** - Se do Procedimento Disciplinar durante o qual ocorreu a suspensão preventiva não resultar imposição de pena, ou se for aplicada a pena de advertência ou a de censura, o período de suspensão preventiva será computado como de efetivo exercí cio para todos os efeitos legais.
 
-**§ 29** - Sera igualmente computado como de efetivo exercicio, o período de suspensão preventiva que exceder o prazo global da pena de suspensão imposta, observado, na aferição des te prazo, a detração contemplada no $ 3º deste artigo. $ 39 - Será computado na pena de suspen são aplicada a membro do Ministério Público, o tempo de suspensão pre ventiva que tenha cumprido em decorrência do Procedimento Disciplinar
+**§ 2º** - Sera igualmente computado como de efetivo exercicio, o período de suspensão preventiva que exceder o prazo global da pena de suspensão imposta, observado, na aferição des te prazo, a detração contemplada no $ 3º deste artigo. $ 39 - Será computado na pena de suspen são aplicada a membro do Ministério Público, o tempo de suspensão pre ventiva que tenha cumprido em decorrência do Procedimento Disciplinar
 
 93. Gabinete do Goverador correlato, procedendo-se aos ajustes necessários quanto a tempo de ser viço e remuneração.
 

@@ -27,13 +27,13 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Os pedidos, regularmente formulados, serão atendidos, na ordem de recebimento, e, imediatamente publ1- cados no Órgão Oficial do Estado.
 
-**§ 18** - Nos periodos de estiagem, o Govêrno do Estado deverá atender preferencialmente, aos municipios em que se constatarem efeitos mais danosos da sêca.
+**§ 1º** - Nos periodos de estiagem, o Govêrno do Estado deverá atender preferencialmente, aos municipios em que se constatarem efeitos mais danosos da sêca.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 7-dezembro-1955 - SECRETARIO DO GOVERNO,
 
 - 2 -
 
-**§ 20** - Completado o quadro mínimo e caso o Govêr no não pretenda ampliá-lo, os pedidos excedentes ficam transferidos para o ano seguinte, observando-se, sempre, quanto à preferência, o critério fixado neste artigo.
+**§ 2º** - Completado o quadro mínimo e caso o Govêr no não pretenda ampliá-lo, os pedidos excedentes ficam transferidos para o ano seguinte, observando-se, sempre, quanto à preferência, o critério fixado neste artigo.
 
 **Art. 4º** - O proprietário beneficiado com a construção de um açude efetuará o pagamento de seu custo total em vinte (20) ou menos prestações anuais, acrescidas do juro de 4% (quatro por cento) ao ano.
 

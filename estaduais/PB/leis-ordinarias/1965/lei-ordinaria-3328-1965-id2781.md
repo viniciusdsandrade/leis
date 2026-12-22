@@ -39,9 +39,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 5º** - O capital inicial da Companhia será de ....... Cr$ 300.000.000 (trezentos milhões de cruzeiros), dividido em ações no va - lor unitário de Cr$ 10. 000 (dez mil cruzeiros).
 
-**§ 19** - O Estado da Paraíba subscreverá, necessàriamente, 51% (cinquenta e um por cento), pelo menos, do capital social previsto neste artigo, e dos aumentos que vierem a ocorrer.
+**§ 1º** - O Estado da Paraíba subscreverá, necessàriamente, 51% (cinquenta e um por cento), pelo menos, do capital social previsto neste artigo, e dos aumentos que vierem a ocorrer.
 
-**§ 29** - Serão nominativos, com direito a voto, as ações subs - critas pelo Estado.
+**§ 2º** - Serão nominativos, com direito a voto, as ações subs - critas pelo Estado.
 
 **Art. 6º** - O capital social da CEHAP poderá ser aumenta do, por deliberação tomada em assembléia geral, na forma dos Estatutos, até o limite das disponibilidades financeiras oriundas dos recursos orçamentários previstos nesta Lei.
 
@@ -57,9 +57,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - A CEHAP será administrada por uma Direto - ria constituida de três (3) membros, que não sejam parentes, consanguíneos ou afins, até o terceiro grau.
 
-**§ 19** - O mandato dos Diretores não excederá de quatro (4) anos, permitida a recondução.
+**§ 1º** - O mandato dos Diretores não excederá de quatro (4) anos, permitida a recondução.
 
-**§ 29** - O Conselho Fiscal será composto de três (3) titulares e respectivos suplentes.
+**§ 2º** - O Conselho Fiscal será composto de três (3) titulares e respectivos suplentes.
 
 **Art. 11** - Fica o Poder Executivo autorizado a das a ga - rantia do Tesouro do Estado às operações financeiras da Companhia.
 

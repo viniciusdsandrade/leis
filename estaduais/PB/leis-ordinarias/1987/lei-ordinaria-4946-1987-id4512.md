@@ -39,9 +39,9 @@ II - Arquiteto, Código STC-1902;
 
 III - Engenheiro, Código STC-1903.
 
-**§ 19** - O número de cargos e o valor do nivel inicial de vencimento das categorias funcionais ora criadas são constantes da Tabela Única do ANEXO IV a esta Lei.
+**§ 1º** - O número de cargos e o valor do nivel inicial de vencimento das categorias funcionais ora criadas são constantes da Tabela Única do ANEXO IV a esta Lei.
 
-**§ 29** - Ao Grupo Ocupacional Outros Serviços Técni co-Científicos, Código STC-1900, é atribuída Gratificação de Ativi dade correspondente a 20% (vinte por cento) do valor do nível de vencimento a que pertencer o funcionário.
+**§ 2º** - Ao Grupo Ocupacional Outros Serviços Técni co-Científicos, Código STC-1900, é atribuída Gratificação de Ativi dade correspondente a 20% (vinte por cento) do valor do nível de vencimento a que pertencer o funcionário.
 
 **Art. 5º** - Passarão a integrar as categorias fun - cionais referidas no artigo anterior, mediante enquadramento, por transposição, transformação ou acesso, os atuais ocupantes de cargos ou funções de Agrônomo, Arquiteto, Engenheiro ...(VETADO) .... pertencentes ao Grupo Outras Atividades de Nivel Superior, Código ANS-900, e ao Quadro Especial, de que tratam a Lei n° 4.021/78, e a Lei Complementar n° 25/81 e, ainda, os servidores contratados pe lo regime da Consolidação das Leis do Trabalho, para as funções re feridas neste artigo.
 

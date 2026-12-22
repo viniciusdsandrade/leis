@@ -97,17 +97,17 @@ X -......
 
 XIII - baixar instrução complementares para a fiel execução deste Capítulo.
 
-**§ 19** - Somente ao Plenário do Tribunal de Contas compete resolver sobre consultas e bai xar normas acessórias à legislação norma tiva aplicável ao controlf externo da ad
+**§ 1º** - Somente ao Plenário do Tribunal de Contas compete resolver sobre consultas e bai xar normas acessórias à legislação norma tiva aplicável ao controlf externo da ad
 
 Fls. 05 ministração financeira do Estado.
 
-**§ 29** - A realização de auditorias financeiras e orçamentárias, inspeções e perícias - di retas ou indiretas - em órgãos da administração estadual, quando revestirem a característica especial de controle prévio ou concomitante do Tribunal de Contas, dependerá de autorização ou requisi ção da Assembléia Legislativa.
+**§ 2º** - A realização de auditorias financeiras e orçamentárias, inspeções e perícias - di retas ou indiretas - em órgãos da administração estadual, quando revestirem a característica especial de controle prévio ou concomitante do Tribunal de Contas, dependerá de autorização ou requisi ção da Assembléia Legislativa.
 
 **Art.191** - O Tribunal de Constas dará parecer prévio, em sessenta dias, contados da data da entrega, sobre as contas que o Governo do Estado prestar anualmente.
 
-**§ 19** - As contas do Governo do Estado serão apresentadas, concomitantemente, ao Tribu nal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura do período de Sessão Legislativa subsequente ao exercicio financeiro.
+**§ 1º** - As contas do Governo do Estado serão apresentadas, concomitantemente, ao Tribu nal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura do período de Sessão Legislativa subsequente ao exercicio financeiro.
 
-**§ 29** - Não sendo as mesmas enviadas dentro do prazo previsto no § 19. deste artigo, fato será comunicado à Assembleia Legislativa.
+**§ 2º** - Não sendo as mesmas enviadas dentro do prazo previsto no § 19. deste artigo, fato será comunicado à Assembleia Legislativa.
 
 **Art.193** I
 
@@ -119,15 +119,15 @@ IV - procederá, após a prestação das respecti
 
 Fls. 06 vas contas, as inspeções ordinárias, necessárias ao esclarecimento de dúvidas ou omissões nelas contidas.
 
-**§ 19** - As inspeções extraordinárias e es peciais poderão ser prévias ou con comitantes, e ocorrerão por autori zação ou determinação expressa da Assembléia Legislativa;
+**§ 1º** - As inspeções extraordinárias e es peciais poderão ser prévias ou con comitantes, e ocorrerão por autori zação ou determinação expressa da Assembléia Legislativa;
 
-**§ 29** - Nenhum processo, documento ou infor mação relativos a execução de atos de administração financeira e orça mentárias poderá ser sonegado ao Tribunal de Contas em suas inspeções, sob qualquer pretexto.
+**§ 2º** - Nenhum processo, documento ou infor mação relativos a execução de atos de administração financeira e orça mentárias poderá ser sonegado ao Tribunal de Contas em suas inspeções, sob qualquer pretexto.
 
-**§ 39** - Em caso de sonegação, o Tribunal de Contas concederá prazo razoável pa ra apresentação da documentação ou informação desejada, e, não sendo atendido, comunicará o fato a auto ridade superior da entidade ou poder subordinante, para conhecer.
+**§ 3º** - Em caso de sonegação, o Tribunal de Contas concederá prazo razoável pa ra apresentação da documentação ou informação desejada, e, não sendo atendido, comunicará o fato a auto ridade superior da entidade ou poder subordinante, para conhecer.
 
-**§ 49** - O Tribunal de Contas comunicará autoridade do Poder respectivo resultado das inspeções e auditori as que realizar, apresentando, quan do necessário, à Assembléia Legislativa, relatórios e informações so bre irregularidades que verificar.
+**§ 4º** - O Tribunal de Contas comunicará autoridade do Poder respectivo resultado das inspeções e auditori as que realizar, apresentando, quan do necessário, à Assembléia Legislativa, relatórios e informações so bre irregularidades que verificar.
 
-**§ 58** - As auditorias, inspeções e perícias ocorrerão, sempre, em caráter si giloso, incorrendo em falta grave, qualquer (VETADO) que se manifestar publicamente sobre as mesmas até o julgamento definitivo das a contas com que se relacionem.
+**§ 5º** - As auditorias, inspeções e perícias ocorrerão, sempre, em caráter si giloso, incorrendo em falta grave, qualquer (VETADO) que se manifestar publicamente sobre as mesmas até o julgamento definitivo das a contas com que se relacionem.
 
 **Art. 194** - O controle da execução orçamentá - ria pelo Poder Legislativo, com au xílio do Tribunal de Contas, terá por objetivo verificar a regulari dade das contas a partir de sua exa
 
@@ -159,9 +159,9 @@ I -
 
 **Art. 231** - Integram a Administração Indireta as em presas públicas e as sociedades de econo mia mista.
 
-**§ 19** - As autarquias integram a Administração Di reta Descentralizada.
+**§ 1º** - As autarquias integram a Administração Di reta Descentralizada.
 
-**§ 29** - Apenas para efeito de supervisão de que trata o Título X, da Lei n° 3.936, de 22 de novembro de 1977, as funções instituí das ou mantidas pelo poder público esta dual ficarão vinculadas, conforme área de atuação ou objetivos, às Secretarias de Estado ou à Governadoria.
+**§ 2º** - Apenas para efeito de supervisão de que trata o Título X, da Lei n° 3.936, de 22 de novembro de 1977, as funções instituí das ou mantidas pelo poder público esta dual ficarão vinculadas, conforme área de atuação ou objetivos, às Secretarias de Estado ou à Governadoria.
 
 **Art. 242** - Nas autarquias, o controle interno será exercido por órgão composto de três mem Esta bros designados pelo Governador do do, os quais servirão por um (01) ano, ad mitida a recondução."
 

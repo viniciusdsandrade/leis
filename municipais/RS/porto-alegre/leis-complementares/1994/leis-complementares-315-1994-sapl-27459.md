@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3902639026/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27459"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20315.pdf"
 sha256_fonte: "a50d433b639bd14c2e93c08389c99a5dbec87fac3702fd993387b039b22e5db9"
-sha256_texto: "81b5ccf8d5a0ec213114fcee6404ca06e66bb2c5e03bb81594fc057ccf78ae64"
+sha256_texto: "9748e0485fc4b6170b19fb762669b03bf5b787ff32d9bb15318818ed0d87a05b"
 baixado_em: "2026-12-07"
 ---
 
@@ -41,7 +41,7 @@ II - a capacidade construtiva dos terrenos expressa nos atuais indices do PDDU.
 
 **§ 2º** - Não haverá ônus de Solo Criado para as edificações que vierem a ser construidas dentro dos limites impostos pelo índice 1.0 ou da capacidade construtiva permitida pelos atuais índices do PDDU.
 
-**§ 39** - Qualquer aumento do potencial construtivo área urbana da cidade, seja por incorporação de novas áreas à de Ocupaçao Intensiva ou por aumento da capacidade de edificação nas atuais UTPs, ou em outras areas adensaveis do PDDU, dar-se- -a na forma de Solo Criado, observado o disposto no "caput" deste artigo e em seu § 1º, nos termos desta Lei Complementar. 4º - As areas funcionais da area Central, 'erimetral, da Independencia e da Cristovao Colombo, instituídas pelo PDDU, poderão ser objeto de Solo Criado desde que não descaracterize os objetivos que levaram a instituí-las, observando o disposto nesta Lei Complementar.
+**§ 3º** - Qualquer aumento do potencial construtivo área urbana da cidade, seja por incorporação de novas áreas à de Ocupaçao Intensiva ou por aumento da capacidade de edificação nas atuais UTPs, ou em outras areas adensaveis do PDDU, dar-se- -a na forma de Solo Criado, observado o disposto no "caput" deste artigo e em seu § 1º, nos termos desta Lei Complementar. 4º - As areas funcionais da area Central, 'erimetral, da Independencia e da Cristovao Colombo, instituídas pelo PDDU, poderão ser objeto de Solo Criado desde que não descaracterize os objetivos que levaram a instituí-las, observando o disposto nesta Lei Complementar.
 
 **Art. 3º** - Os recursos auferidos com a venda de Solo Criado farão parte do Fundo Municipal de Desenvolvimento, instituído por esta Lei Complementar.
 
@@ -51,7 +51,7 @@ II - a capacidade construtiva dos terrenos expressa nos atuais indices do PDDU.
 
 na forma de Estoques Construtivos os quais poderão ser alienados Permissão para Construir, vendidos atraves de Certificados de diretamente aos interessados.
 
-**§ 19** - Os Estoques Construtivos deverão ser dife- em Estoques Construtivos para Habitação e Estoques renciados Construtivos para Comercio e Serviços.
+**§ 1º** - Os Estoques Construtivos deverão ser dife- em Estoques Construtivos para Habitação e Estoques renciados Construtivos para Comercio e Serviços.
 
 **§ 2°** - A capacidade construtiva, hoje em poder do Municipio, sob forma de Reserva de Índices Construtivos deve- aos Estoques Construtivos previstos nesta ser incorporada ra
 
@@ -95,7 +95,7 @@ III - os Certificados terão validade por cinco anos, renováveis por mais três
 
 IV - a aquisição por um único empreendedor de mais de 5% (cinco por cento) dos Estoques de uma determinada UTP deverá ser precedida por estudos de impacto ambiental e urbanísticO.
 
-**§ 19** - Em regiões da cidade onde os investimentos públicos em redes de infra-estruturas, equipamentos urbanos e comunitários e transporte público possam ficar subutilizador poderá ser estabelecido, a partir dos estudos técnicos elabo.. dos pelo SMPCDU, o criterio de aplicação de Solo Criado em proporções superiores ao dobro da capacidade construtiva do indice.
+**§ 1º** - Em regiões da cidade onde os investimentos públicos em redes de infra-estruturas, equipamentos urbanos e comunitários e transporte público possam ficar subutilizador poderá ser estabelecido, a partir dos estudos técnicos elabo.. dos pelo SMPCDU, o criterio de aplicação de Solo Criado em proporções superiores ao dobro da capacidade construtiva do indice.
 
 **§ 2°** - Poderão ser autorizados a empreendimento imobiliário a alienação e o aproveitamento de capacidade cons- cont ya as a melhores sugeridade da estabelecido neste da apro trutiva em veitamento dos imóveis, a partir de critérios técnicos.
 

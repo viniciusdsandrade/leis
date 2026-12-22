@@ -57,9 +57,9 @@ GOVÊRNO DA PARAIBA Parageafo 19 - Os integrantes dos níveis F-5, F-6, F-7, F-8
 
 GOVERNO DA PARAIBA provas realizadas pela Secretaria das Finanças, reforentes a Cursos Intensivos de Iniciação aos Problemas Fazenderios, sorão considerados como de "Concurso Pú blicoạịe válidos para fins legais, devendo ser contémplados como concursados os que houverem conseguido habilitação final dentro dos critérios já fixados pe lo podor executivo.
 
-**§ 18** - Uma vez publicada a respectiva homologação, as nomenções serão feitas na proporção das necessidades e exigências dos serviços, obedecida, rigorosamente, a ordem de classificação dos habilitados.
+**§ 1º** - Uma vez publicada a respectiva homologação, as nomenções serão feitas na proporção das necessidades e exigências dos serviços, obedecida, rigorosamente, a ordem de classificação dos habilitados.
 
-**§ 28** - ...... vetado.
+**§ 2º** - ...... vetado.
 
 **Art. 7º** - ..... vetado.
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado o Serviço Especial de Abastecimento (S.E.A.) como medida de emergência contra a carestia dos gêneros alimentícios de primeira necessidade e de outros produtos de alimentação, dos combustíveis de uso domes tico e dos tecidos, calçados e medicamentos.
 
-**Art. 29** - O S.E.A. intervirá nas fontes de produção e nos mercados da seguinte forma:
+**Art. 2º** - O S.E.A. intervirá nas fontes de produção e nos mercados da seguinte forma:
 
 a) adquirindo no Estado ou fóra do Estado as utili lades necessárias à formação de estoques que supram a carência dos mercados, em relação as necessidades gerais ou as de determinadas localidades;
 
@@ -33,7 +33,7 @@ c) cooperando com os órgãos federais, estaduais e municipais destinados à red
 
 d) articulando-se com as comissões de preços e com a Delegacia de Ordem Política e Social para que seja evitada a especulação, em favor das classes menos favorecidas.
 
-**Art. 30** - A revenda será feita às famílias pobres e em quantidades que não excedam o consumo de uma sema
+**Art. 3º** - A revenda será feita às famílias pobres e em quantidades que não excedam o consumo de uma sema
 
 Publicada no DIáRio OFICIAL desta data. SECRETARIa DO GOVERNO, 2-Outubro-1951 SECRETARIO
 

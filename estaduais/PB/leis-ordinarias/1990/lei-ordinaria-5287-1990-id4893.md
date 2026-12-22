@@ -53,9 +53,9 @@ Art. 59- V E TA D O
 
 **Art. 79** - V E T A D O
 
-**§ 19** - V E T A D O
+**§ 1º** - V E T A D O
 
-**§ 29** - V E T A D O
+**§ 2º** - V E T A D O
 
 O disposto nesta lei estende-se, no que
 

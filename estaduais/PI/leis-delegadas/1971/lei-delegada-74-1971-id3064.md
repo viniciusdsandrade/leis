@@ -213,9 +213,9 @@ I) ficar exclusivanente à disposição da Justiça Civil para se ver processar;
 
 provessai j 1) fôr designado para desempenhar cargo ou comissão policial-militar, estabelecido en lei ou decreto, no país ou no estrangeiro, porém não prev visto nos Quadros de Ifetivos da PMPI, exceção feita dos nembros de comis sões de estudo ou aquisição de material e dos estagiários ou observadores para aperfeiçoamento de conhecimentos policiais-militares de interésse da PMP1.
 
-**§ 12** - Lo Subtenente ou Sargento, com estabilidade assegurada, apli con-se as disposições deste artigo. As referidas praças, quando sem estad lidade assegurada, aplicar-se-ao somente as letras a, b, f, &, i, 1 e 1•
+**§ 1º** - Lo Subtenente ou Sargento, com estabilidade assegurada, apli con-se as disposições deste artigo. As referidas praças, quando sem estad lidade assegurada, aplicar-se-ao somente as letras a, b, f, &, i, 1 e 1•
 
-**§ 28** - Será agregado na forna da letra e deste artigo o policial-ni litar que se candidatar a cargo eletivo (Emenda Constitucional nº 9, de 22 de julho de 1964), desde que conte 5 (cinco) ou mais anos de serviço.
+**§ 2º** - Será agregado na forna da letra e deste artigo o policial-ni litar que se candidatar a cargo eletivo (Emenda Constitucional nº 9, de 22 de julho de 1964), desde que conte 5 (cinco) ou mais anos de serviço.
 
 **Art. 99** - A agregação a que se refere o artigo anterior scra:
 
@@ -501,9 +501,9 @@ b) acidente em sorviço;
 
 c) doença adquirida em tempo de paz, con relação de causa e efeito as condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne indivíduo total e permanentemente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o serviço.
 
-**§ 18** - Os casos de que tratan as letras a, h e e, deste artigo, serão' provados por atestado de origen, inquerito sanitário de origem ou ficha del evacuação. Os termos de acidente, baixas ao hospital, papeletas de trataner to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
+**§ 1º** - Os casos de que tratan as letras a, h e e, deste artigo, serão' provados por atestado de origen, inquerito sanitário de origem ou ficha del evacuação. Os termos de acidente, baixas ao hospital, papeletas de trataner to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
 
-**§ 20** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e, sen pre que necessário, nosoconial, salvo quando se tratar de formas "grandemen~ te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) neses, contados a partir da época de cura.
+**§ 2º** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e, sen pre que necessário, nosoconial, salvo quando se tratar de formas "grandemen~ te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) neses, contados a partir da época de cura.
 
 - 5ª
 
@@ -523,9 +523,9 @@ b) acidente en sorviço;
 
 c) doença adquirida en tempo de paz, con relazão de causa e efeito ès condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne indivíduo total e permanentemente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o servi-
 
-**§ 18** - Os casos de que tratan as letras a, h e q, deste artigo, serão' provados por atestado de origem, inquerito sanitario de origen ou ficha de' evacuação. Os termos de acidente, baixas ao hospital, papeletas de tratader to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
+**§ 1º** - Os casos de que tratan as letras a, h e q, deste artigo, serão' provados por atestado de origem, inquerito sanitario de origen ou ficha de' evacuação. Os termos de acidente, baixas ao hospital, papeletas de tratader to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
 
-**§ 28** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratanento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosoconial, salvo quando se tratar de formas "granemen- te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
+**§ 2º** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratanento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosoconial, salvo quando se tratar de formas "granemen- te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
 
 **Art. 21** - à idade-linite de permanência na heserva, é:
 
@@ -567,7 +567,7 @@ c) doença adquirida en tempo de paz, con relação de causa e efeito às condi�
 
 **§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervosas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou permanentemente inválido para qualquer trabalho.
 
-**§ 59** - São também equiparados às paralisias os casos de afegções ósteo músculo-articulares graves e crônicas (reumatismos graves, cronicos ou pro gressivos e doenças similares), nos quais, esgotados os meios habituais de tratamento, permaneçan disturbios extnsos e definitivos, quer ósteo-núscú-
+**§ 5º** - São também equiparados às paralisias os casos de afegções ósteo músculo-articulares graves e crônicas (reumatismos graves, cronicos ou pro gressivos e doenças similares), nos quais, esgotados os meios habituais de tratamento, permaneçan disturbios extnsos e definitivos, quer ósteo-núscú-
 
 - 6 - lo -articulares residuais, quer secundários das funções nervosas, motilida de, troficidade ou mais funções que tornem o indivíduo total ou permanente mente inválido para qualquer trabalho.
 
@@ -581,7 +581,7 @@ b) as praças, con mais de 10 (dez) anos de serviço, salvo se julga- des incapa
 
 **§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
-**§ 20** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
+**§ 2º** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
 a) o de 2º Tenente para subtenente e 18, 28 e 3º Sargentos;
 
@@ -609,13 +609,13 @@ b) as praças, con mais de 10 (dez) anos de serviço, salvo se julga- des incapa
 
 **§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
-**§ 20** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
+**§ 2º** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
 a) o de 2º Tenente para subtenente e 18, 28 e 3º Sargentos;
 
 b) a de 3º Sargento, para as domais praças:
 
-**§ 30** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigidas•
+**§ 3º** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigidas•
 
 **Art. 27** - Para fins do previsto no presente capítulo são considerados:
 
@@ -637,13 +637,13 @@ b) as praças, con nais de 10 (dez) anos de serviço, salvo se julga- des incapa
 
 **§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e E, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
-**§ 29** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
+**§ 2º** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
 a) o de 20 Tenente para subtenente e 19, 28 e 32 Sargentos;
 
 b) a de 3e Sargento, para as demais praças.
 
-**§ 39** - Aos beneficios neste artigo e seus paragrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o militar, ao ser reformado, já satisfaça às condições por elas exisi- das.
+**§ 3º** - Aos beneficios neste artigo e seus paragrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o militar, ao ser reformado, já satisfaça às condições por elas exisi- das.
 
 **Art. 27** - Para fins do previsto no presente capítulo são considerados:
 
@@ -783,9 +783,9 @@ a) sem indenização aos cofros públicos, se o policial-nilitar contar mais de 
 
 b) mediante indenização des despesas correspondentes aos cur sos custeados pela P.Pi, calculadas pelas respectivas Escolas, nos dema is casos.
 
-**§ 12** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dêste artigo e diferenças de vencimentos, se for o caso.
+**§ 1º** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dêste artigo e diferenças de vencimentos, se for o caso.
 
-**§ 20** - O oficial demissionário a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive promoções será regulada para o Corpo de Oficiais da Reserva.
+**§ 2º** - O oficial demissionário a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive promoções será regulada para o Corpo de Oficiais da Reserva.
 
 **Art. 36** - A demissão "ex-officio" só se vorificará por unadas seguintes cuasas:
 

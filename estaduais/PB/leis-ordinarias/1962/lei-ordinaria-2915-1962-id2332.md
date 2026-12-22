@@ -29,13 +29,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - Ficam criados treze (13) cargos de Pro fessor Catedrático, ... (VETADO), Padrão "N", e correspondentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações à medida que funcionem as mesmas.
 
-**§ 18** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensin o Secundário.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensin o Secundário.
 
 „ 62 Чер 28. 8.67 е, 12-9
 
 - 2ø
 
-**§ 22** - Os professôres estão obrigados a ministrar nove (9) aulas semanais, sendo-lhe paga a aula excedente de a côrdo como se paga aos ditos dos Colégios Estaduais de Joã o Pessoa e Campina Grande.
+**§ 2º** - Os professôres estão obrigados a ministrar nove (9) aulas semanais, sendo-lhe paga a aula excedente de a côrdo como se paga aos ditos dos Colégios Estaduais de Joã o Pessoa e Campina Grande.
 
 **Art. 5º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Padrão "O", de um Secretário, Pa drão "I" e de um Bibliotecário-Arquivista, Padrão "[', cargos de provimento efetivo. Os demais funcionários, serão aproveitados dos quadros do funcionalismo público estadual.
 
@@ -43,9 +43,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 6º** - O Ginásio Estadual de Bayeux, instalar- -se-á no prédio a ser construido de conformidade com o que dis põe a presente Lei ou onde achar conveniente as autoridades com petentes no assunto.
 
-**§ 12** - Poderá o Govêrno do Estado fazer acôrdo com o I.N.E.P., a Prefeitura Municipal de Bayeux, para em conjunto, manterem o Ginásio Estadual.
+**§ 1º** - Poderá o Govêrno do Estado fazer acôrdo com o I.N.E.P., a Prefeitura Municipal de Bayeux, para em conjunto, manterem o Ginásio Estadual.
 
-**§ 28** - O Ginásio Estadual de Bayeux, será inteira mente gratuito, a modêlo de como ocorre com os Colégios Estaduais de João Pessoa e Campina Grande e o Ginásio Estadual de Sapé.
+**§ 2º** - O Ginásio Estadual de Bayeux, será inteira mente gratuito, a modêlo de como ocorre com os Colégios Estaduais de João Pessoa e Campina Grande e o Ginásio Estadual de Sapé.
 
 **§ 3º** - Não será permitida a cobrança de taxas, se ja quaes forem a sua natureza.
 

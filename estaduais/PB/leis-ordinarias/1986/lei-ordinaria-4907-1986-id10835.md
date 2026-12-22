@@ -243,9 +243,9 @@ Art . 15 - Assistente Socia l Escolar é o esp~
 
 ICla lista em educação que tem por função apoiar o processo educacional lescolar em sua atividade de integração social, de participação grupal te de ação comunitária .
 
-**§ 19** - A função do Assistente Social Escolar se estende ao conjunto integrado do processo educacional, em apoio às atividade~ t1P orientação educacional e pedagógica;
+**§ 1º** - A função do Assistente Social Escolar se estende ao conjunto integrado do processo educacional, em apoio às atividade~ t1P orientação educacional e pedagógica;
 
-**§ 29** - A ação do Assistente Social Escolar de senvolver - se-á em estreita cooperação com professores I demais especi~
+**§ 2º** - A ação do Assistente Social Escolar de senvolver - se-á em estreita cooperação com professores I demais especi~
 
 Estas , em família e comunidade .
 
@@ -351,11 +351,11 @@ Fls. 12
 
 **Art. 26** - Não havendo candidato habilitado em conctlrso, as vagas ocorrentes no sistema poderão s e r preenchidas tem porariamente , através de c o ntra t o administrativo, nos termos da Lei Complementar n9 25/81 e do artigo 29, incisos V e VI desta Lei, com validade até o realização e homologação do concurso, por ato do Chefe do Poder Executivo , ou autoridade delegada.
 
-**§ 19** - O pessoal admitido na forma deste arti go, subordina-se ao regime jurídico deste Estatuto.
+**§ 1º** - O pessoal admitido na forma deste arti go, subordina-se ao regime jurídico deste Estatuto.
 
-**§ 29** - Serão denominados de PROFESSOR-AUXILIAR os admitidos temporariamente que sejam habilitados regularmente , nos termos do art . 30, da Lei Federal n9 5692/71.
+**§ 2º** - Serão denominados de PROFESSOR-AUXILIAR os admitidos temporariamente que sejam habilitados regularmente , nos termos do art . 30, da Lei Federal n9 5692/71.
 
-**§ 39** - Serão denominados de REGENTE DE CLASSE os admitidos tempor ariamente, sem a devida habilitação, respeitada a disposição do Art. 77 da Lei Federal 5692/71 .
+**§ 3º** - Serão denominados de REGENTE DE CLASSE os admitidos tempor ariamente, sem a devida habilitação, respeitada a disposição do Art. 77 da Lei Federal 5692/71 .
 
 Art . 27 - A nomeação para os cargos em comis são será de livre escolha do Governador do Estado , admitida a deleg~
 
@@ -371,11 +371,11 @@ Art . 29 - A substituição em cargos ou funções do Nagistério , obedecerá �
 
 ~ os demais cargos e funç6es p6blicos .
 
-**§ 19** - Nos casos de licença , afastamento por ~tivos de ordem legal ou retardamento de posse de servidor nomeado , permitir - se-á contrato de emergência , por prazo determinado, a fim de ~itar prejuízo nas atividades escolares.
+**§ 1º** - Nos casos de licença , afastamento por ~tivos de ordem legal ou retardamento de posse de servidor nomeado , permitir - se-á contrato de emergência , por prazo determinado, a fim de ~itar prejuízo nas atividades escolares.
 
-**§ 29** - Em qualquer das hipóteses será respeit~ aa a exigéncia da habilitação do candidato.
+**§ 2º** - Em qualquer das hipóteses será respeit~ aa a exigéncia da habilitação do candidato.
 
-**§ 39** - A assinatura de contrato de emergência ~ de competência do Secretário da Educação .
+**§ 3º** - A assinatura de contrato de emergência ~ de competência do Secretário da Educação .
 
 Fls . 13
 
@@ -387,11 +387,11 @@ Do Recrutamento e da Seleção
 
 Art . 31 - Cabe à Secretaria da Educação , em consonância com a Secretaria da Administração , ou a quem Íor deleg~ àa a competência, a realização de concurso público para provimento dos cargos do Quadro Permanente do Mag istér i o.
 
-**§ 19** - O concurso de que trata este artigo se rá realizado em atendimento as vagas surgidas no sistema estadual de ensino, respeitadas as normas legais para ingresso no serviço públ! co estadual.
+**§ 1º** - O concurso de que trata este artigo se rá realizado em atendimento as vagas surgidas no sistema estadual de ensino, respeitadas as normas legais para ingresso no serviço públ! co estadual.
 
-**§ 29** - O concurso terá validade de dois anos , a partir da data da homologação dos resultados, admitida a sua proE rogaçao por ato do Chefe do Poder Executivo .
+**§ 2º** - O concurso terá validade de dois anos , a partir da data da homologação dos resultados, admitida a sua proE rogaçao por ato do Chefe do Poder Executivo .
 
-**§ 39** - O prazo de validade do concurso públ~ co não excederá a 04 (qu a tro) anos.
+**§ 3º** - O prazo de validade do concurso públ~ co não excederá a 04 (qu a tro) anos.
 
 ##### Seção III
 
@@ -423,17 +423,17 @@ IV - Escola Padrão "B" - 2 - que funcione com o 29 grau profissionalizante.
 
 tal.
 
-**§ 19** - O Diretor Escolar é o representante l~
+**§ 1º** - O Diretor Escolar é o representante l~
 
 sal da Secretaria da Educação, a nivel de unidade escolar , competin ~o-lhe a administração e a coordenação pedagógica do educandário.
 
-**§ 29** - O Vice-Diretor, além de colaborar pe~
+**§ 2º** - O Vice-Diretor, além de colaborar pe~
 
 ~entemente com o Diretor Escolar, tem a funcão de gerenciar a Esco ~, na forma regimental.
 
-**§ 39** - O Vice-Diretor substituirá o Diretor & Escola nas suas faltas e impedimentos.
+**§ 3º** - O Vice-Diretor substituirá o Diretor & Escola nas suas faltas e impedimentos.
 
-**§ 49** - Nas unidades escolares que tem mais &um (01) Vice-Diretor a substituição do Diretor será feita pela or m~ do tempo de serviço de magistério dos Vice-Diretores .
+**§ 4º** - Nas unidades escolares que tem mais &um (01) Vice-Diretor a substituição do Diretor será feita pela or m~ do tempo de serviço de magistério dos Vice-Diretores .
 
 **Art. 36** - A classificação e número de cargos E comissão da coordenação e da direção das instituições de ensino ~ Rede Estadual serão estabelecidas em Decreto do Poder Executivo.
 
@@ -509,11 +509,11 @@ Art . 4 5 - Para efeito de vencimento do profe~
 
 sor , serão observados os critérios de hora-aula estabelecidos no ar tigo 43.
 
-**§ 19** - O cálculo dos vencimentos será obtido, nultiplicando-se o número de horas-aula de atividades didáticas e extra-c l asse por 5 ,0 (cinco) .
+**§ 1º** - O cálculo dos vencimentos será obtido, nultiplicando-se o número de horas-aula de atividades didáticas e extra-c l asse por 5 ,0 (cinco) .
 
-**§ 29** - Em n enhu~a hipótese as horas de aula fixadas no artigo 43 poderão ser substituídas ou complementadas com horas de recuperação ou de atividades extra - c Lasse, exceto " nos casos quando o professor gozar do direito de irredutividade de carga horá ria.
+**§ 2º** - Em n enhu~a hipótese as horas de aula fixadas no artigo 43 poderão ser substituídas ou complementadas com horas de recuperação ou de atividades extra - c Lasse, exceto " nos casos quando o professor gozar do direito de irredutividade de carga horá ria.
 
-**§ 39** - O especialista em educação e o profe~
+**§ 3º** - O especialista em educação e o profe~
 
 sor aÍastados de sala de aula , para ter exercício em outra área de sistema , terão seus vencimentos nos seguintes limites:
 
@@ -611,7 +611,7 @@ XV - Receber vencimento igual a o fixado para o~
 
 tros cargos da Secretaria da Educaç ã o cujo provimento exija de seus ocupantes o mesmo grau de formação .
 
-**§ 19** - Caberá à Inspetoria Técnica de Ensino verif icar se o estabelecimento de ensino está situado em localidade inóspita , informando , através de relatório, sobre os itens :
+**§ 1º** - Caberá à Inspetoria Técnica de Ensino verif icar se o estabelecimento de ensino está situado em localidade inóspita , informando , através de relatório, sobre os itens :
 
 - obstáculos existentes entre estabelecimento dp. ensino e a residência do servidorj
 
@@ -619,13 +619,13 @@ Fls . 21
 
 - distância entre a re sidência do servidor e a escola; - meio de transpo rte utilizado para locomoção ào servidor até a escola .
 
-**§ 29** - A Secretaria da Educação farã publicar até o dia 31 de janeiro de cada ano l a relação das escolas situadas em localidades i nóspita s .
+**§ 2º** - A Secretaria da Educação farã publicar até o dia 31 de janeiro de cada ano l a relação das escolas situadas em localidades i nóspita s .
 
-**§ 39** - Os Especialistas em Educação somente p~
+**§ 3º** - Os Especialistas em Educação somente p~
 
 np.rão ser beneficiados com a vantagem estabelecida no inciso V deste artigo se estiverem trabalhando na área de educação espe cial e forem portadores de curso a nível de pós - graduação .
 
-**§ 49** - As grat ific ações previstas nos inci s os V, VI, VIr e VIrIl são incompatíveis entre si .
+**§ 4º** - As grat ific ações previstas nos inci s os V, VI, VIr e VIrIl são incompatíveis entre si .
 
 **Art. 52** - e assegurado , ainda , ao servidor do Hagistério I o afastamento , com ônus para o Estado I a fim d e realizar cursos de aperfeiçoamento I trein amento, especialização e atualização profissional , respeitadas as normas reguladoras estabelecidas por De ereto do Poder Executivo.
 
@@ -667,11 +667,11 @@ nais e pela reputação da c las se ;-
 
 VIII - preservar a dignidade funcional no rela - ~ionamento com o educando I seja na escola ou fora de l a I em obediência @os princípios éticos e morais compatíveis com a função de educador .
 
-**§ 19** - O servidor do Nagistério deverá comu - picar ao chefe imediato a data pretendida para o gozo efetivo da li - ~ença- prêmiol a fim de ser providenciado o seu substituto em carã - I
+**§ 1º** - O servidor do Nagistério deverá comu - picar ao chefe imediato a data pretendida para o gozo efetivo da li - ~ença- prêmiol a fim de ser providenciado o seu substituto em carã - I
 
 ~er de emergência I no mínimo em 30 dias após a comunicação I de modo ~ não prejudicar o processo de ensino-aprendizagem .
 
-**§ 29** - A falta de cumprime n to dos deveres p~
+**§ 2º** - A falta de cumprime n to dos deveres p~
 
 rrlprá implicar em puni ção disciplinar em qualquer das penas f ixadas [ha leqislação
 
@@ -685,9 +685,9 @@ DO REGH1E DISCIPLINAR
 
 **Art. 60** - O Secretário da Educaçáo é competente para constituiir comissões especiais de sindicância para apre - ciar, em processo administrativo, faltas cometidas por servidor do t·lagistr.;rio.
 
-**§ 19** - As comissões especiais de inquérito ~ dministrativo deverão ser constituídas de três (3) servidores está - veis, cabendo a presidência, preferencialmente , a Bacharel em Direi to vinculado ao quadro da Secretaria da · Educação .
+**§ 1º** - As comissões especiais de inquérito ~ dministrativo deverão ser constituídas de três (3) servidores está - veis, cabendo a presidência, preferencialmente , a Bacharel em Direi to vinculado ao quadro da Secretaria da · Educação .
 
-**§ 29** - Aplicam-se , no que couber I as normas gerais do Serviço Público Estadual , quanto ao procedimento, rito e penalidades decorrentes das infrações disciplinares e criminais .
+**§ 2º** - Aplicam-se , no que couber I as normas gerais do Serviço Público Estadual , quanto ao procedimento, rito e penalidades decorrentes das infrações disciplinares e criminais .
 
 Art . 61 - Para efeito de computação de fal - tas na ficha individual do professor de discipl ina i solada, conside ra-se FALTA de um (01) dia de trabalho para cada grupo de faltas , na seguinte proporçao :
 
@@ -715,13 +715,13 @@ Art . 64 - O não comparecimento do servidor estável ao serviço, sem justa cau
 
 **Art. 65** - t: vedado ao Se rvidor do t'lagisté- r io exer c er atividades estranhas as suas funções, quando em horá- r io r egular de trabalho . Art . 66 - O docente em regência de classe é obr igado ao c umprimento do número de horas - aula , segundo a grade curricular na unidade escolar I exceto , os afastillrentos ~revistos em lei. .
 
-**§ 19** - A unidade escolar procederá ao leva~
+**§ 1º** - A unidade escolar procederá ao leva~
 
 tamento mensal das faltas cometidas pelos docentes e organizará o calendário .das au l as complementares devidas, a título de reposição .
 
-**§ 29** - Enquanto O número de horas - aula do docente nao estiver completo , não se dará a conclusão do ano letivo na atividade , área de estudo ou disciplina em que se verifica a ocorrência .
+**§ 2º** - Enquanto O número de horas - aula do docente nao estiver completo , não se dará a conclusão do ano letivo na atividade , área de estudo ou disciplina em que se verifica a ocorrência .
 
-**§ 39** - Só ser á computada a falta para efei - to de desconto f i nanceiro! no c aso do professor reincidir com a
+**§ 3º** - Só ser á computada a falta para efei - to de desconto f i nanceiro! no c aso do professor reincidir com a
 
 fa l ta no c a lendário das aulas complementares .
 
@@ -845,9 +845,9 @@ dores de certificado de Exame de Suficiência e diploma de curso superior .
 
 Fls . 29
 
-**§ 19** - A medida que o integrante do Qu adro Suplementar do Magistério for adquirindo a qualificação legalmente exigida, poderá obter acesso ao Quadro P~rmanente do "t-1agistério.
+**§ 1º** - A medida que o integrante do Qu adro Suplementar do Magistério for adquirindo a qualificação legalmente exigida, poderá obter acesso ao Quadro P~rmanente do "t-1agistério.
 
-**§ 29** - O enquadramento no Quadro Supleme!! tar e o acesso ao Quadro Permanente do Hagistério far - se - á de acor do com as normas complementares expedidas pela Secretaria da Admi nistração.
+**§ 2º** - O enquadramento no Quadro Supleme!! tar e o acesso ao Quadro Permanente do Hagistério far - se - á de acor do com as normas complementares expedidas pela Secretaria da Admi nistração.
 
 Art . 77 - Ficam extintos os cargos do Grupo Ocupaciona l do Magistério codificados HAG- 407 e MAG - 409 , devendo os seus ocupan t es serem aproveitados nos cargos de Técnico em Edu cação MAG- 408, mediante t r ansformação.
 
@@ -865,11 +865,11 @@ na l do l-1agistério um piso retribut i vo respeitados os seguintes ín dices :
 
 Fls . 30
 
-**§ 19** - A partir de março de 1987 os índices de que trata este artigo , passarão a ser de 3 salários mínimos p~ ra a classe MAG - 401 . 1 e de 6 salários mínimos , para a classe MAG- 401 . 5 .
+**§ 1º** - A partir de março de 1987 os índices de que trata este artigo , passarão a ser de 3 salários mínimos p~ ra a classe MAG - 401 . 1 e de 6 salários mínimos , para a classe MAG- 401 . 5 .
 
-**§ 29** - Deverá ser obedec ida uma variaçáo de 0,5 (meio ) salário mínimo de classe para classe, considerado o ní veI inicial.
+**§ 2º** - Deverá ser obedec ida uma variaçáo de 0,5 (meio ) salário mínimo de classe para classe, considerado o ní veI inicial.
 
-**§ 39** - Este ndem- se aos Especialistas em Edu ~ação os di r eitos assegurados neste artigo .
+**§ 3º** - Este ndem- se aos Especialistas em Edu ~ação os di r eitos assegurados neste artigo .
 
 Art . 83 - O integrante do Grupo Magistér i o ao atingir metade do tempo de serviço necessário para a aposent~
 

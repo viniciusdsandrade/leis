@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 20, de 02 de julho de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f -
 
 Lei Complementar n2 20 » de 02 de julho de 1987.
@@ -311,11 +313,11 @@ VI - elaborar pesquisas bibliográficas por solicita ção dos órgãos da Procu
 
 VII - elaborar súmulas para uniformização da juris prudência administrativa do Estado.
 
-**§ 12** - As súmulas a que se refere o inciso VII serão submetidas ao exame do Procurador Geral do Estado e passarão a vigorar após homologação do Governador do Estado e publicação no Diário Oficial,com numeração seguida.
+**§ 1º** - As súmulas a que se refere o inciso VII serão submetidas ao exame do Procurador Geral do Estado e passarão a vigorar após homologação do Governador do Estado e publicação no Diário Oficial,com numeração seguida.
 
-**§ 22** - Nenhum órgão da Administração Pública, centra lizada ou descentralizada, poderá decidir em divergência com as súmulas.
+**§ 2º** - Nenhum órgão da Administração Pública, centra lizada ou descentralizada, poderá decidir em divergência com as súmulas.
 
-**§ 32** - 0 reexame das súmulas, ouvido o Centro de Estu dos, será feito pelo Procurador Geral do Estado, por determinação do Gover nador do Estado.
+**§ 3º** - 0 reexame das súmulas, ouvido o Centro de Estu dos, será feito pelo Procurador Geral do Estado, por determinação do Gover nador do Estado.
 
 #### CAPÍTULO VII
 
@@ -393,9 +395,9 @@ DO CONCURSO DE INGRESSO
 
 Art. 26-0 ingresso na carreira de Procurador dar-se-á obriga toriamente no cargo inicial de Procurador-Classe I, mediante concurso públi co de provas e títulos realizado pela Procuradoria Geral do Estado, com a participação, de um representante da Ordem dos Advogados do Brasil, indica do pelo respectivo Conselho Seccional.
 
-**§ 12** - 0 edital do concurso estabelecerá o processo para a fi xaçao do peso conferido aos títulos dos candidatos, bem como as demais condi çoes e exigências relacionadas com os exames de seleção nos termos do regula mento aprovado pelo Corregedor da Procuradoria Geral do Estado.
+**§ 1º** - 0 edital do concurso estabelecerá o processo para a fi xaçao do peso conferido aos títulos dos candidatos, bem como as demais condi çoes e exigências relacionadas com os exames de seleção nos termos do regula mento aprovado pelo Corregedor da Procuradoria Geral do Estado.
 
-**§ 22** - Para a inscrição no concurso os interessados deverão , desde logo, comprovar as seguintes condições:
+**§ 2º** - Para a inscrição no concurso os interessados deverão , desde logo, comprovar as seguintes condições:
 
 I - ser brasileiro nato ou naturalizado;
 

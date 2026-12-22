@@ -31,13 +31,13 @@ c) - manutenção do estabelecimento.
 
 **Art. 3º** - O auxilio para instalação importará na quntia de 0 30.000,00 (trinta mil cruzeiros) e será pago a- pá a comprovação de que a Divisão do Ensino Comercial do MI nsterio da Educação e Cultura, autorizou o funcionamento do •tabelecimento, mesmo em regime experimental.
 
-**Art. 49** - O auxílio para construção é variável e po ¡rá ser concedido pelos seguintes meios!
+**Art. 4º** - O auxílio para construção é variável e po ¡rá ser concedido pelos seguintes meios!
 
 I - Consignação de verba no orçamento anual do Esta 1, por pramonte da Secretaria de Educação e faúde ou de qua]. ser deputado;
 
 II - Por lei estadual fixando o quantum" anual e o inero de anos durante os quais será pago!
 
-**Art. 50** - O auxílio para manutenção é anual, decti-
+**Art. 5º** - O auxílio para manutenção é anual, decti-
 
 ESTADO DA FARAÍBA
 
@@ -53,7 +53,7 @@ d) @ 24.000,00 (vinte e quatro mil cruzeiros) para as Escolas Comerciaia do Inte
 
 **Parágrafo único** - Não terão direito a êsse auxílio os estabelecimentos da Capital, que ministrarem outros cursos, além do comercial.
 
-**Art. 69** - Para fazer jús aos benefícios de que trata esta lei, o estabelecimento de ensino deverá preencher os se - guintes requisitos: 1) funcionar sob o regime de fiscalização do Govêrno Pederal; 2) ter personalidade jurídica; 3) ser reconhecida de utilidade pública, por lo1 nu- nicipal, estadual ou federal; 4) conceder a alunos pobres, abatimentos sobre as a- nuidades cobradas; 5) conceder bolsas de estudo gratuito a alunos reco - nhecidamente pobres, que as requererem, até 30% sôbre o total da matrícuta anual; 6) ser regiatrado no Departamento de Educação do Este, do• Parágrafo unico - O registro de que trata o presente artigo, sorá requerido poño extero desatabalecimento de ensi no, acompanhado de atestado fornecido pelo Serviço Nacional d' Aprendizagem Comeroial (SENAC), ao Secretário de Estado da Ee cação e Saúde e será deferido mediante a comprovação de que tisfaz os requisitos desta lei.
+**Art. 6º** - Para fazer jús aos benefícios de que trata esta lei, o estabelecimento de ensino deverá preencher os se - guintes requisitos: 1) funcionar sob o regime de fiscalização do Govêrno Pederal; 2) ter personalidade jurídica; 3) ser reconhecida de utilidade pública, por lo1 nu- nicipal, estadual ou federal; 4) conceder a alunos pobres, abatimentos sobre as a- nuidades cobradas; 5) conceder bolsas de estudo gratuito a alunos reco - nhecidamente pobres, que as requererem, até 30% sôbre o total da matrícuta anual; 6) ser regiatrado no Departamento de Educação do Este, do• Parágrafo unico - O registro de que trata o presente artigo, sorá requerido poño extero desatabalecimento de ensi no, acompanhado de atestado fornecido pelo Serviço Nacional d' Aprendizagem Comeroial (SENAC), ao Secretário de Estado da Ee cação e Saúde e será deferido mediante a comprovação de que tisfaz os requisitos desta lei.
 
 **Art. 7°** - Os benefícios desta lei serão concedidos a requerimento do diretor do estabelecimento de ensino ou da Associação nantenedora da Escola, dirigido ao Secretario de Estado da Educação e Saúde e deverá, obrigatóriamente, ser acompanhado de laudo técnico opinativo do SENAC.
 

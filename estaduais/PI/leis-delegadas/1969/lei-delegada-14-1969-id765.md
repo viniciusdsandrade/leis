@@ -23,13 +23,13 @@ FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté
 
 **Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
-**§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
+**§ 1º** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
 III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado dos auxilios e subvenções sociais anteriormente recebidos;
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 2º** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
 **Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
@@ -43,13 +43,13 @@ FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté
 
 **Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
-**§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
+**§ 1º** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
 III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado dos auxilios e subvenções sociais anteriormente recebidos;
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 2º** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
 **Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
@@ -63,13 +63,13 @@ FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté
 
 **Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
-**§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
+**§ 1º** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
 III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado dos auxilios e subvenções sociais anteriormente recebidos;
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 2º** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
 **Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
@@ -105,13 +105,13 @@ FAÇO saber que o Roder Logiolativo decreta e eu sanciono e promulgo a seguinte 
 
 **Art. 12** - Os auxílios e subvenções sociais concedidos pelo Estado, anual. mente, serão discriminados e agrupados por finalidade e elenonto de despesa, i tegrando anexo ao organento.
 
-**§ 10** - sòmente poderão receber os auxílios e subvenções sociais as entid
+**§ 1º** - sòmente poderão receber os auxílios e subvenções sociais as entid
 
 III - prova de aceitação da comprovação feita ao Tribunal de Contas d Estado dos auxílios e subvenções sociais anteriormente recebidos;
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser receb
 
-**§ 20** - O pagamento dos suxílios e subvenções sociais far-se-á após o jul gamento favorável, pelos órgãos de fiscalização e contrôle, das condições fav
+**§ 2º** - O pagamento dos suxílios e subvenções sociais far-se-á após o jul gamento favorável, pelos órgãos de fiscalização e contrôle, das condições fav
 
 **Art. 20** - A comprovação dos auxílios e subvenções sociais anteriormente recebidos, deverão ser encaminhados ao Tribunal de Contas do Estado por inter médio da Secretaria de Estado ou órgão diretamente subordinado ao Governador pela qual receberan o auxílio ou a subvenção social na forma estabelecida n
 
@@ -125,13 +125,13 @@ FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté
 
 **Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
-**§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
+**§ 1º** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
 III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado dos auxilios e subvenções sociais anteriormente recebidos;
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 2º** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
 **Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 

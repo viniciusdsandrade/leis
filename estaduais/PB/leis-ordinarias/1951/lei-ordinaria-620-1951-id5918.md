@@ -43,9 +43,9 @@ pa de comun, par 1942 - air a de Del vene 1. 60 - maliciais on qu? , para foco f
 
 **Art. 78** de polícta competem, en geral, a vieilâncio, manutenção da ór- den e tranquilidade pública e, sem prejuizo da competência das Delegacias a que estão subordinabos, a repressão o procoscamen to dar infrações penais.
 
-**§ 18** - Cada Município constitui un Comissariado de Políeda o cada distrito um Sub-Comiscariado, bovendo na co- pital do Istaro, criados pelo Chofe do Precutivo, tantos Cómis sariados quantos forom exigidos polo serviço policial.
+**§ 1º** - Cada Município constitui un Comissariado de Políeda o cada distrito um Sub-Comiscariado, bovendo na co- pital do Istaro, criados pelo Chofe do Precutivo, tantos Cómis sariados quantos forom exigidos polo serviço policial.
 
-**§ 20** - Os Contesariados de Polícia da capital ficam subordinados de Delegacias Especiais e, quanto ao processamento das infragões penais, à Pologacia Famcial de Investigações e Costumes.
+**§ 2º** - Os Contesariados de Polícia da capital ficam subordinados de Delegacias Especiais e, quanto ao processamento das infragões penais, à Pologacia Famcial de Investigações e Costumes.
 
 Art. 8e - O Instituto de Polícia Técnica tom por finalidado a prática de perícias módico-judiciárias, o forneci
 
@@ -73,9 +73,9 @@ Art. 8e - O Instituto de Polícia Técnica tom por finalidado a prática de per�
 
 art. 150 - Os Conissariados o Sub-Comiscariados de Polfela sorão providos, respetivamento, de Comissártos e scarios.
 
-**§ 12** - Cada Contesário o Suh-Comissário torá Cub-Co Mentos, qo se subatitudeão pola óndon numérica.
+**§ 1º** - Cada Contesário o Suh-Comissário torá Cub-Co Mentos, qo se subatitudeão pola óndon numérica.
 
-**§ 22** - Os Comiscários serão nomeados polo Secre tário do Interior e Serrança Píblics e de Sub-Comissários o pelo Choro do Polícia.
+**§ 2º** - Os Comiscários serão nomeados polo Secre tário do Interior e Serrança Píblics e de Sub-Comissários o pelo Choro do Polícia.
 
 **Art. 169** - O Instituto de Polícia Teenica corá retor normato en comiscão polo Governador do provido Intio. paño único - O Gabineto de Identificação, o Para Gabinete rodico Topal, o Gabineto de Bones Poriciais enSecção ‚ivo Criminal fierão, eva un, a cargode atica e a e, denienado na forma la Lei para a respectiva função de ISC um ch pentifica 'a. rt. 179 - A Ineretoria de Polícia Ipitina e dérca polo Inspetor de Polícia Marítima e fóres, nomo sera no nolo Governador do Batelo. 2co 0n coniss
 

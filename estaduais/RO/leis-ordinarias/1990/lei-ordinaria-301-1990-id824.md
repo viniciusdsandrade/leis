@@ -113,11 +113,11 @@ G OV E R N A D O R IA °4"
 
 **§ 2°** - Na ação popular, o custo, se devido, se rá pago a final ( art. 10 da Lei Federal nQ 4.717,de 29 de ju nho de 1965).
 
-**§ 30** - Nos inventários, arrolamentos e nas cau sas em que haja partilha de bens ou direitos, a parcela refe rida no inciso I será recolhida ou complementada antes da adjudicação ou da homologação da partilha.
+**§ 3º** - Nos inventários, arrolamentos e nas cau sas em que haja partilha de bens ou direitos, a parcela refe rida no inciso I será recolhida ou complementada antes da adjudicação ou da homologação da partilha.
 
-**§ 40** - A complementação ocorrerá se o monte mor apurado for diverso do valor inicialmente declarado.
+**§ 4º** - A complementação ocorrerá se o monte mor apurado for diverso do valor inicialmente declarado.
 
-**§ 50** - 0 recolhimento da despesa forense será diferida para final:
+**§ 5º** - 0 recolhimento da despesa forense será diferida para final:
 
 a) nas ações de alimentos e nas revi sionais de alimentos;
 

@@ -37,7 +37,7 @@ PUBLICA Em20 / 02 / 17/1 cup.
 
 - 2 -
 
-**§ 22** - Reformado é o militar desobrigado definitiva mente do serviço.
+**§ 2º** - Reformado é o militar desobrigado definitiva mente do serviço.
 
 **Art. 4º** - A carreira na Polícia Militar é privativa de brasileirosnatos, para oficiais, e natos ou naturalizados para praças, observadas as condições de cidadania, idade, capacidade física, moral e intelectual, previstas em leis e regulamentos.
 
@@ -107,9 +107,9 @@ VIII - guarnição é a unidade ou conjunto de unidades, repartições e estabel
 
 **Art. 10** - Hierarquia militar é a ordem e a subordina ção dos diversos postos e graduações que constituem a carreira militar.
 
-**§ 12** - Pôsto é o grau hierárquico dos oficiais, conferido por ato do Governador do Estado.
+**§ 1º** - Pôsto é o grau hierárquico dos oficiais, conferido por ato do Governador do Estado.
 
-**§ 22** - Graduação é o grau hierárquico das praças, con ferido pelo Comandante Geral da Polícia Militar.
+**§ 2º** - Graduação é o grau hierárquico das praças, con ferido pelo Comandante Geral da Polícia Militar.
 
 Art. 11- São os seguintes os postos e graduações da escala hierárquica:
 
@@ -179,9 +179,9 @@ II - quando declarado indígno do oficialato ou com §le incompatível, em face 
 
 III - quando demitido, nos têrmos da legislação vigente.
 
-**§ 18** - A deoleração de indignidade ou incompatibilidade referida no ítem II dêste artigo proceder-se-á através de processo especial, iniciando-se pelo Conselho de Justificação, nos têrmos da legislação própria.
+**§ 1º** - A deoleração de indignidade ou incompatibilidade referida no ítem II dêste artigo proceder-se-á através de processo especial, iniciando-se pelo Conselho de Justificação, nos têrmos da legislação própria.
 
-**§ 22** - O órgão competente, no caso do ítem II, poder á
+**§ 2º** - O órgão competente, no caso do ítem II, poder á
 
 \_ 8 - determinar a reforma do oficial no pôsto por éle ocupado, com os vencimentos proporcionais ao seu tempo de serviço, nos têrmos da legislação própria.
 
@@ -207,9 +207,9 @@ III - quando demitido, nos têrmos da legislação vigente.
 
 **Art. 27** - Os títulos, postos, graduações e uniforme s da Polícia Militar são de uso privativo de seus componentes da a tiva e do reformado.
 
-**§ 12** - Os militares reformados só podem usar unifor - mes por ocasião de cerimônias sociais, militares e cívicas.
+**§ 1º** - Os militares reformados só podem usar unifor - mes por ocasião de cerimônias sociais, militares e cívicas.
 
-**§ 22** - Os militares reformados podem ser proibidos , pelo Comandante Geral, de usar uniformes, temporária ou definiti vamente, em virtude da prática de atos indígnos.
+**§ 2º** - Os militares reformados podem ser proibidos , pelo Comandante Geral, de usar uniformes, temporária ou definiti vamente, em virtude da prática de atos indígnos.
 
 **Art. 28** - São ainda direitos dos militares:
 
@@ -235,9 +235,9 @@ VIII - porte de arma, nos têrmos da legislação específica
 
 **Art. 30** - Só em caso de flagrante delito o militar poderá ser prêso por autoridade policial civil.
 
-**§ 18** - Quando se der o caso previsto nêste artigo, a militar autoridade policial fará entrega do prêso à autoridade mais próxima, só podendo retê-lo na delegacia ou pôsto policial durante o tempo necessário à lavratura do flagrante.
+**§ 1º** - Quando se der o caso previsto nêste artigo, a militar autoridade policial fará entrega do prêso à autoridade mais próxima, só podendo retê-lo na delegacia ou pôsto policial durante o tempo necessário à lavratura do flagrante.
 
-**§ 22** - A autoridade policial que maltratar ou con - sentir seja maltratado prêso militar, ou não lhe dispensar o tratamento devido ao seu pôsto ou graduação, será responsabilizada, por iniciativa da autoridade competente.
+**§ 2º** - A autoridade policial que maltratar ou con - sentir seja maltratado prêso militar, ou não lhe dispensar o tratamento devido ao seu pôsto ou graduação, será responsabilizada, por iniciativa da autoridade competente.
 
 **Art. 31** - O militar, fardado ou em trajes civis, tem as prerrogativas e as obrigações correspondentes ao seu pôsto ou graduação. Art.. 32 - É proibido o uso de uniforme em manifesta ções de caráter político-partidário, exceto em serviço.
 
@@ -307,9 +307,9 @@ IV - em estado de deserção ou de extravio.
 
 **Art. 42** - Durante seis meses após o extravio do mi litar, nos casos de calamidade pública, realização de serviço ou participação em manobra, o seu sôldo sero pago às pessoas que teriam direito à sua pensão militar.
 
-**§ 12** - Se o militar não reaparecer até o decurso dos 6 (seis) meses de que trata êste artigo, seus dependentes habilitar-se-ão, a título precário, à pensão a que o mesmo tiver di reito.
+**§ 1º** - Se o militar não reaparecer até o decurso dos 6 (seis) meses de que trata êste artigo, seus dependentes habilitar-se-ão, a título precário, à pensão a que o mesmo tiver di reito.
 
-**§ 22** - no caso de habilitação à pensão, na forma do parágrafo anterior, e de reaparecimento do militar extraviado , aceitas as razões do seu afastamento, ser-lhe-á assegurado o di - reito ao sôldo integral do período em que esteve afastado, menos
+**§ 2º** - no caso de habilitação à pensão, na forma do parágrafo anterior, e de reaparecimento do militar extraviado , aceitas as razões do seu afastamento, ser-lhe-á assegurado o di - reito ao sôldo integral do período em que esteve afastado, menos
 
 - 13 = o valor recebido, a título de pensão, pelos seus dependentes.
 
@@ -317,11 +317,11 @@ IV - em estado de deserção ou de extravio.
 
 **Art. 43** - O militar no exercício do cargo, comissão ou função cujo desempenho seja privativo de pôsto ou Graduação superior ao seu, percebe o sôldo dêsse pôsto ou graduação.
 
-**§ 19** - Quando, na substituição prevista neste artigo, o cargo, comissão ou função fôr atribuído a mais de um pósto ou graduação, ao substituto cabe o sóldo correspondente ao menor dêles.
+**§ 1º** - Quando, na substituição prevista neste artigo, o cargo, comissão ou função fôr atribuído a mais de um pósto ou graduação, ao substituto cabe o sóldo correspondente ao menor dêles.
 
 § 2ª - Para os efeitos do disposto neste artigo, pre valecem os postos e graduações, correspondentes aos cargos, comissões ou funções estabelecidos em lei, regulamento, regimento interno, quadro de organização e distribuição de efetivo ou lotação, nesta ordem•
 
-**§ 32** - Quando o cargo, comissão ou função fôr atri buido, indistintamente, a 2 (dois) eu mais postos ou graduações e o militar possuir qualquer dêstes, nada perceberá, a título de substituição.
+**§ 3º** - Quando o cargo, comissão ou função fôr atri buido, indistintamente, a 2 (dois) eu mais postos ou graduações e o militar possuir qualquer dêstes, nada perceberá, a título de substituição.
 
 **Art. 44** - A substituição sômente será remunerada quando ultrapassar 30 (trinta) dias.
 
@@ -409,7 +409,7 @@ VI - quando o militar estiver respondendo a inqué rito ou processo, prêso ou d
 
 **§ 1º** - Os soldados e cabos recebem o fardamento em espécie, sendo-lhes vedada a percepçao da gratificação em dinhei IO•
 
-**§ 22** - Os oficiais e as praças não indicadas no parágrafo anterior recebem em dinheiro a gratificação.
+**§ 2º** - Os oficiais e as praças não indicadas no parágrafo anterior recebem em dinheiro a gratificação.
 
 **§ 3º** - Para preservar a uniformidade de fardamento e a imagem da Corporação, o Comandante Geral pode determinar a entrega do fardamento em espécie, aos oficiais e praças de que trata o parágrafo anterior, e, nesta hipótese, não lhes serd paga a gratificação prevista nêste artigo.
 
@@ -457,7 +457,7 @@ III - filhos invalidos.
 
 **§ 2º** - Quando a espôsa fôr funcionária e viver em comum com o militar, o salário-família será concedido sômente ao pai; quando não viverem em comum, será concedido ao que tiver os dependentes sob sua guarda; se ambos os tiverem, será concedido a um e outro dos pais, de acôrdo com a distribuição dos dependentes.
 
-**§ 30** - Ao pai e à mae equiparam-se e padrasto, a ma drasta e, na falta dêstes, os representantes legais dos incapazes, para os fins dêste artigo.
+**§ 3º** - Ao pai e à mae equiparam-se e padrasto, a ma drasta e, na falta dêstes, os representantes legais dos incapazes, para os fins dêste artigo.
 
 ##### Seção IX Gratificação de Formação e Treinamento
 
@@ -485,9 +485,9 @@ b) Curso de Aperfeiçoamento de Sargentos (CAS);
 
 - 19 - ou instrutor, os Cursos de Formação de Cabos (CFC), de Formação de Sargentos (CFS), de Aperfeiçoamento de Sargentos (CAS), de Forma - ção de Oficiaie (CFO), de Aperfeiçoamento de Oficiais (CAO) e Supe rior de Polícia (CSP), promovidos pela Corporação.
 
-**§ 12** - A gratificação de que trata êste artigo corresponde a 1% (um por cento) do sồldo, para cada duas horas de aulas efetivamente ministradas, até o máximo de 50 (cinquenta) horas de aula por mês.
+**§ 1º** - A gratificação de que trata êste artigo corresponde a 1% (um por cento) do sồldo, para cada duas horas de aulas efetivamente ministradas, até o máximo de 50 (cinquenta) horas de aula por mês.
 
-**§ 28** - Considera-se instrutor, para fins dêste arti go, o Diretor de Ensino da Polícia Militar (PM-3), cabendo-lhe a grafificação máxima aqui prevista.
+**§ 2º** - Considera-se instrutor, para fins dêste arti go, o Diretor de Ensino da Polícia Militar (PM-3), cabendo-lhe a grafificação máxima aqui prevista.
 
 ##### Seção XI Licença Prémio
 
@@ -515,15 +515,15 @@ V - houver sido condenado, pela Justiça Comum, qualquer pena restritiva da libe
 
 **Art. 62** - O militar da ativa faz jús a Diárias , para indenização de despesas de alimentação e pousada, quando se deslocar, tempordriamente, de sua séde, em serviço, por prazo não superior a 30 (trinta) dias, ou por tempo maior, quando não fôr devida ajuda de custo.
 
-**§ 18** - 0 valor de cada diária corresponde a 1/20 (um vinte avos) do s&ldo, somando-se a êste último, para o fim exclusivo dêste artigo, a etapa de alimentação.
+**§ 1º** - 0 valor de cada diária corresponde a 1/20 (um vinte avos) do s&ldo, somando-se a êste último, para o fim exclusivo dêste artigo, a etapa de alimentação.
 
-**§ 20** - A diária será devida:
+**§ 2º** - A diária será devida:
 
 I - integralmente, quando o deslocamento durar mais de 12 (doze) horas ou houver pernoite;
 
 II - pela metade, quando o deslocamento fór super rior a 6 (seis) e inferior a 12 (doze) horas.
 
-**§ 38** - Não será concedida diária:
+**§ 3º** - Não será concedida diária:
 
 I - durante o período de trânsito, ao militar treng ferido ou removido;
 
@@ -537,7 +537,7 @@ II - quando as despesas com alimentação e aloja - mento forem asseguradas pela
 
 § 1e - A ajuda de custo será paga adiantadamente, salvo interêsse do militar em recebê-la no destino.
 
-**§ 22** - A ajuda de custo é devida sômente quando o militar fôr designado para comissão cuja desempenho importe na obrigação de mudança de domícilio, concomitantemente com o seu afadamento da séde da organização opde exercia suas atribuições, missões, tarefas ou atividades militares, obedecido o disposto néste artigo.
+**§ 2º** - A ajuda de custo é devida sômente quando o militar fôr designado para comissão cuja desempenho importe na obrigação de mudança de domícilio, concomitantemente com o seu afadamento da séde da organização opde exercia suas atribuições, missões, tarefas ou atividades militares, obedecido o disposto néste artigo.
 
 **§ 3º** - A ajuda de custo sera calculada com base no sôldo, atribuindo-se 20% (vinte por cento) ao militar, 10% ( dez por cento) à espôsa e 5% (cinco por cento) a cada um dos demais dependentes.
 
@@ -545,7 +545,7 @@ II - quando as despesas com alimentação e aloja - mento forem asseguradas pela
 
 - 22 - da ativa será arbitrada pelo Chefe do Poder Executivo, mediante pro posta do Comandante Geral.
 
-**§ 52** - Não terá direito a ajuda de custo o militar:
+**§ 5º** - Não terá direito a ajuda de custo o militar:
 
 I - movimentado: por interêsse próprio, operações de guerra ou de manutenção da ordem pública;
 
@@ -561,9 +561,9 @@ II - pela metade do valor recebido e de uma so vez, quando, até seis meses apó
 
 III - pela metade do valor, mediante desconto da décima parte do sôldo, quando não seguir para a nova comissão por motivo independente de sua vontade.
 
-**§ 78** - O militar que estiver sujeito a desconto pa - ra restituição de ajuda de custo liquidará integralmente o valor de vido quando adquirir direito a nova ajuda de custo.
+**§ 7º** - O militar que estiver sujeito a desconto pa - ra restituição de ajuda de custo liquidará integralmente o valor de vido quando adquirir direito a nova ajuda de custo.
 
-**§ 88** - A ajuda de custo não será restituída pelo militar ou seus herdeiros, quando:
+**§ 8º** - A ajuda de custo não será restituída pelo militar ou seus herdeiros, quando:
 
 I - após ter seguido destino, for mandado regressar;
 
@@ -663,9 +663,9 @@ I - oficial e aspirante a oficial, 10 (dez) dias;
 
 II - praças, 5 (cinco) dias.
 
-**§ 18** - Conta-se o período, para efeito dêste artigo, desde a data do desligamento do militar do Corpo ou Repartição, até sua apresentação no destino.
+**§ 1º** - Conta-se o período, para efeito dêste artigo, desde a data do desligamento do militar do Corpo ou Repartição, até sua apresentação no destino.
 
-**§ 28** - Nos casos especiais, a critério do Comandante Geral, Esses períodos poderão per reduzidos à metade ou ampliados a- té o asbro.
+**§ 2º** - Nos casos especiais, a critério do Comandante Geral, Esses períodos poderão per reduzidos à metade ou ampliados a- té o asbro.
 
 **§ 3º** - O militar movimentado por conveniência da dig ciplina entrará em trânsito após ter cumprido a punição imposta.
 
@@ -719,7 +719,7 @@ II - no caso do item II do mesmo artigo, quando a e necessidades do serviço pú
 
 - 30 - tar terá direito à licença prevista no item III, do art. 80.
 
-**§ 12** - Cabe à autoridade que conceder a licença veri ficar sua necessidade, através de sindicância, e exercer fiscaliza - ção a respeito.
+**§ 1º** - Cabe à autoridade que conceder a licença veri ficar sua necessidade, através de sindicância, e exercer fiscaliza - ção a respeito.
 
 § 2ª - Provar-se-á a necessidade da licença mediante atestado do médico da Unidade, ou de profissionais idôneos, se o doente encontrar-se fora da localidade onde estiver sediado o militar•
 
@@ -885,7 +885,7 @@ II - a baixa do serviço fôr requerida com o fim d e deimar a praça de cumprir
 
 **Art. 113** - Terminado o período de incorporação, a ' praça devera solicitar engajamento, por 2 (dois) anos, nas fileiras da Polícia Militar, ou baixa de serviços
 
-**§ 18** - Será excluída "ex-ofício" a praça que não a - presentar pedido de engajamento, após decorridos 30 (trinta) dias do término do período de incorporação ou de engajamento.
+**§ 1º** - Será excluída "ex-ofício" a praça que não a - presentar pedido de engajamento, após decorridos 30 (trinta) dias do término do período de incorporação ou de engajamento.
 
 § 2ª - A praça engajada será submetida a exames mé - dicos, na Seção de Saúde da Unidade, de 2 (dois) em 2 ( d o 1 sl
 
@@ -893,9 +893,9 @@ II - a baixa do serviço fôr requerida com o fim d e deimar a praça de cumprir
 
 **Art. 114** - Os alunos do Curso de Formação de Ofici - ais e do Curso de Formação de Sargentos estão sujeitos aos casos de exclusão previstos nos Itens I e IV do artigo 108, dêste Estatuto e aos que forem previstos no Regulamento próprio.
 
-**§ 18** - Ao aluno do Curso de Formação de Oficiais que ingressou na Polícia Militar nessa condição, não se aplica o disposto nos artigos 109, 110, 111 e 112 dêste Estatuto.
+**§ 1º** - Ao aluno do Curso de Formação de Oficiais que ingressou na Polícia Militar nessa condição, não se aplica o disposto nos artigos 109, 110, 111 e 112 dêste Estatuto.
 
-**§ 22** - O aluno do CPO poderá ser aproveitado na cate goria de praça de Polícia, desde que o cancelamento da matrícula não se dê em face do disposto no Item III do artigo 108 dêste Estatuto , ou por incapacidade moral ou inaptidão profissional, nos têrmos do Regulamento próprio.
+**§ 2º** - O aluno do CPO poderá ser aproveitado na cate goria de praça de Polícia, desde que o cancelamento da matrícula não se dê em face do disposto no Item III do artigo 108 dêste Estatuto , ou por incapacidade moral ou inaptidão profissional, nos têrmos do Regulamento próprio.
 
 **Art. 115** - Não poderá ser excluída, ainda que tenha concluído o tempo de serviço, a praça que:
 
@@ -917,7 +917,7 @@ III - estiver em diligência, campanha, ou outros ser viços que a impossibilite
 
 **Art. 119** - Não será readmitida a praça excluída disciplinarmente da Polícia Militar.
 
-**§ 18** - Quando a exclusão do serviço ativo se der nas hipóteses previstas no Item V do artigo 108 dêste Estatuto, o Co - mandante Geral poderá deferir a readmissão, satisfeitas as se - guintes exigências:
+**§ 1º** - Quando a exclusão do serviço ativo se der nas hipóteses previstas no Item V do artigo 108 dêste Estatuto, o Co - mandante Geral poderá deferir a readmissão, satisfeitas as se - guintes exigências:
 
 I - existência de interêsse da Corporação;
 
@@ -925,7 +925,7 @@ II - as contidas no artigo 58, Item IV, alineas "½" , "d", "er, "en e "¿", dê
 
 III - não tenha ultrapassado de 5 (cinco) anos o tempo de permanência fora da Polícia Militar e a idade do requerente, na data do protocolo do pedido de readmissão, menos o tempo anterior na Corporação, não exceda de 30 (trinta) anos.
 
-**§ 20** - Nos casos de atos nulos ou anuláveis, o Coman dante Geral poderá fazer a reintegração do excluído, na forma da lei.
+**§ 2º** - Nos casos de atos nulos ou anuláveis, o Coman dante Geral poderá fazer a reintegração do excluído, na forma da lei.
 
 § 3ª - A praça graduada, portadora de Curso da Corpo ração, ao ser reincluída na Polícia Militar, terd direito a tôdas as vantagens de curso, inclusive concorrer a promoção.
 
@@ -939,21 +939,21 @@ Art. 12l - Em qualquer hipótese de readmissão, o oficial ou praça deverá ser
 
 **Art. 122** - A partir da data da inclusão na Polícia Militar, o militar começa a contar tempo de serviço.
 
-**§ 12** - Na apuração do tempo de serviço são as se - guintes expressões:
+**§ 1º** - Na apuração do tempo de serviço são as se - guintes expressões:
 
 I - tempo de efetivo serviço;
 
 II - anos de serviço.
 
-**§ 20** - Essas expressões são definidas do seguinte modo :
+**§ 2º** - Essas expressões são definidas do seguinte modo :
 
 I - tempo de efetivo serviço: - espaço de tempo contado dia a dia, entre a data inicial da praça ou inclusão e a data da exclusão, transferência para a reserva ou reforma, deduzindo-se, na apuração, os períodos não computáveis e desprezados os acréscimos previstos na legislação vigente, exceto o tempo dobrado de ser viço em campanha, que é considerado efetivo serviço:
 
 II - anos de serviço (computáveis para fins de inatividade e cálculo de tempo para efeito de incorporação de gratifica ções): soma de tempo de efetivo serviço e dos acréscimos legais.
 
-**§ 38** - O número de dias será convertido em anos, con gomo de trezentos e sessenta e cinco (365) siderados sempre ésses
+**§ 3º** - O número de dias será convertido em anos, con gomo de trezentos e sessenta e cinco (365) siderados sempre ésses
 
-**§ 48** - Feita a conversão de que trata o parágrafo an terior, os dias restantes até cento e oitenta e dois (182) não serão computados, arredondando-se para um (1) ano, quando excederem êsse número.
+**§ 4º** - Feita a conversão de que trata o parágrafo an terior, os dias restantes até cento e oitenta e dois (182) não serão computados, arredondando-se para um (1) ano, quando excederem êsse número.
 
 **Art. 123** - Serão considerados de efetivo serviço os dias em que o militar estiver afastado por motivo de:
 
@@ -1031,7 +1031,7 @@ II - conveniência da disciplina;
 
 III - interêsse próprio.
 
-**§ 18** - A movimentação "por necessidade do serviço" será feita quando se tratar dos casos previstos nos ítens I e II do artigo anterior.
+**§ 1º** - A movimentação "por necessidade do serviço" será feita quando se tratar dos casos previstos nos ítens I e II do artigo anterior.
 
 § 2e - A movimentação "por conveniência da disci - plina" será feita por solicitação documentada, do Comendante ou em príncipio, quando o Chefe do Serviço ao Comandante Geral, e oficial fôr punido com prisão.
 
@@ -1185,11 +1185,11 @@ III - possuir capacidade de comando ou de administração.
 
 **Art. 158** - Os quadros de acesso são relações de oficiais e aspirantes a oficial que preencham as condições de promoção pelos critérios de antiguidade e merecimento.
 
-**§ 18** - Serão organizados, anualmente, por postos se parados, os quadros de acesso relativos às promoções até Coronel, inclusive.
+**§ 1º** - Serão organizados, anualmente, por postos se parados, os quadros de acesso relativos às promoções até Coronel, inclusive.
 
-**§ 28** - No quadro de acesso por antiguidade, os oficiais serão grupados segundo seus postos e, nos quadros a que per tençam, por ordem de antiguidade.
+**§ 2º** - No quadro de acesso por antiguidade, os oficiais serão grupados segundo seus postos e, nos quadros a que per tençam, por ordem de antiguidade.
 
-**§ 38** - No quadro de acesso por merecimento, os oficiais serão grupados segundo os respectivos postos e quadros, e relacionados na ordem decrescente de pontos apurados através das fichas de promoção, as quais deverão constar expressamente de publicação em Boletim da Polícia Militar.
+**§ 3º** - No quadro de acesso por merecimento, os oficiais serão grupados segundo os respectivos postos e quadros, e relacionados na ordem decrescente de pontos apurados através das fichas de promoção, as quais deverão constar expressamente de publicação em Boletim da Polícia Militar.
 
 **Art. 159** - A Comissão de Promoção incluirá:
 
@@ -1205,7 +1205,7 @@ III - no quadro de acesso para Coronel o número de candidatos correspondente à
 
 **Art. 160** - As promoções por antiguidade e merecimen to só poderão ser concedidas a oficiais incluídos nos quadros de acesso •
 
-**§ 18** - A promoção ao pôsto de Coronel será da livre escolha do Governador do Estado, pelo critério exclusivo de merecimento, dentre os candidatos incluidos na proposta da Comissão de Promoções, pela forma do ítem III do artigo anterior.
+**§ 1º** - A promoção ao pôsto de Coronel será da livre escolha do Governador do Estado, pelo critério exclusivo de merecimento, dentre os candidatos incluidos na proposta da Comissão de Promoções, pela forma do ítem III do artigo anterior.
 
 **§ 2º** - Os Tenentes-Coronéis, incluidos pela Comis - são de Promoções de Oficiais na forma do ítem III do artigo 159, serão relacionados em ordem alfabética.
 
@@ -1217,7 +1217,7 @@ Art. 16] - 0 oficial incluido no quadro de acesso não poderá dêle ser retirad
 
 **§ 1º** - A presidência da Comissão de Promoções de Oficiais será exercida pelo Comandante Geral, que terá voto de quali dade.
 
-**§ 22** - Quando se tratar de julgamento de candidato do Serviço de Saúde, fará parte da Comissão o Chefe do Serviço de Saúde.
+**§ 2º** - Quando se tratar de julgamento de candidato do Serviço de Saúde, fará parte da Comissão o Chefe do Serviço de Saúde.
 
 **§ 3º** - A exceção do presidente, não poderá funcio - nar na Comissão de Promoções o membro que fôr candidato ou que tenha como candidato, ao Quadro de Acesso parentes até o 4° (quar to) grau, inclusive, consanguíneos e afins.
 
@@ -1229,7 +1229,7 @@ Art. 16] - 0 oficial incluido no quadro de acesso não poderá dêle ser retirad
 
 **§ 1º** - Das decisões finais da Comissão de Promo- çoes de Oficiais cabe recurso ao Governador do Estado.
 
-**§ 28** - Para defesa de direito, serão fornecidos, por certidão, pareceres, fichas, conceitos, dados lançados em quaisquer documentos emitidos pela CPO ou qualquer outra autoridade referida neste Capítulo ou no Regulamento próprio.
+**§ 2º** - Para defesa de direito, serão fornecidos, por certidão, pareceres, fichas, conceitos, dados lançados em quaisquer documentos emitidos pela CPO ou qualquer outra autoridade referida neste Capítulo ou no Regulamento próprio.
 
 **Art. 166** - Não concorrerá à promoção por merecimen to ou antiguidade, embora incluído no Quadro de Acesso, o oficial que estiver:
 
@@ -1249,7 +1249,7 @@ c) militares, em tempo de/guerra;
 
 d) militares, em tempo de paz, previstos nos Títulos I e 11 da Primeira Parte do Livro II e Capi tulos II e III do Título III da Primeira Parte do Livro II do Código Penal Militar.
 
-**§ 12** - Quando acusado de crime contra o patrimônio particular ou público, o oficial não concorrerá à promoção, se eg tiver indiciado em inquérito.
+**§ 1º** - Quando acusado de crime contra o patrimônio particular ou público, o oficial não concorrerá à promoção, se eg tiver indiciado em inquérito.
 
 § 2» - v oficial atlugiuo pelas restriçoes déste ar tigo, que fôr absolvido em última instancia ou deciarado sem cul pa, sera promurido, independentemente de vaga ou de data própria,
 
@@ -1345,9 +1345,9 @@ parágrafo único - Em caso de falecimento a praça sera promovida "post-mortem"
 
 - 54 - ou pagamento de despesas de qualquer espécie, guarda de bens e valôres, aquisição, guarda e distribuição de material, administração e fiscalização de obras deverá, obrigatòriamente, fazer declaração de bens e valôres que possua, assim como de seu côn- Juge, se casado fôr.
 
-**§ 18** - A declaração será registrada no Cartó - rio de Títulos e Documentos da comarca da Capital e será renova da, de dois em dois anos, fazendo-se as correspondentes averbações à margem do registro.
+**§ 1º** - A declaração será registrada no Cartó - rio de Títulos e Documentos da comarca da Capital e será renova da, de dois em dois anos, fazendo-se as correspondentes averbações à margem do registro.
 
-**§ 22** - Nos casos de reforma ou dispensa do car Eo será exigida, prèviamente, nova declaração de bens.
+**§ 2º** - Nos casos de reforma ou dispensa do car Eo será exigida, prèviamente, nova declaração de bens.
 
 **Art.182** - Para entrar em exercício no cargo ou dêle ser dispensado, o militar deverá provar que fêz a declaração de bens, através de certidão, que será publicada no boletim do órgão em que servir.
 

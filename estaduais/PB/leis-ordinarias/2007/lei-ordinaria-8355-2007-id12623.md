@@ -43,7 +43,7 @@ II - de auxílio aos serviços de saúde, de assistência social e de defesa civ
 
 § 1" Aos soldados e bombeiros militares temporários, ficam vedados o porte ou o uso de armas de fogo e o exercício do poder de polícia, nas vias públicas.
 
-**§ 20** A proibição constante no parágrafo anterior não impede que os soldados e bombeiros temporários usem, nas vias públicas, armas não letais, quando estiverem apoiando as atividades de vigilância ostensiva e preventiva, executadas por militares profissionais.
+**§ 2º** A proibição constante no parágrafo anterior não impede que os soldados e bombeiros temporários usem, nas vias públicas, armas não letais, quando estiverem apoiando as atividades de vigilância ostensiva e preventiva, executadas por militares profissionais.
 
 **Art. 3** 0 O recrutamento para o Serviço Auxiliar Voluntário será precedido de autorização expressa do Chefe do Poder Executivo, mediante proposta fundamentada do Secretário de Estado da Segurança e da Defesa Social, observado o limite de 1 (um) soldado ou bombeiro militar temporário para cada 5 (cinco) integrantes do efetivo fixado em lei para a Polícia Militar e o Corpo de Bombeiros Militar.
 

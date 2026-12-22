@@ -125,9 +125,9 @@ Parágrafo Único - O Conselho Estadual de Cultura compõe-se de doze (12) membr
 
 **Art. 9º** - O Conselho Regional de Desportos, órgão normativo estadual para a organização dos desportos em geral, será integrado por sete (07) membros, com mandato de quatro (04) anos, tem estrutura, competência, atribuições e funcionamento definidos em Re gulamento próprio, aprovado pelo Chefe do Poder Executivo.
 
-**§ 18** - O Conselho Regional de Desportos - CRD, fun cionará em consonância com as diretrizes emanadas do Conselho Naci onal de Desportos - CND, maxime em relação ao cumprimento e fiscali zação da legislação desportiva nacional.
+**§ 1º** - O Conselho Regional de Desportos - CRD, fun cionará em consonância com as diretrizes emanadas do Conselho Naci onal de Desportos - CND, maxime em relação ao cumprimento e fiscali zação da legislação desportiva nacional.
 
-**§ 29** - O Conseino Regional de Desportos - CRD, exer cerá, ainda, a função de órgão consultivo do Governo do Estado em tudo que disser respeito à organização e ao desenvolvimento das ati vidades desportistas no Estado.
+**§ 2º** - O Conseino Regional de Desportos - CRD, exer cerá, ainda, a função de órgão consultivo do Governo do Estado em tudo que disser respeito à organização e ao desenvolvimento das ati vidades desportistas no Estado.
 
 ##### SEÇÃO III DO CONSELHO ESTADUAL DE TURISMO - CONTUR
 

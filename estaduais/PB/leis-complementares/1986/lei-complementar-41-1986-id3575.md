@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Os artigos 154 e seus parágrafos primeiro, segundo, terceiro e sexto, e 230 com seus incisos I e II, da Lei Complementar n° 39 de 26 de dezembro de 1985, passam a vigorar com a seguinte redação: "Art. 154 - O funcionário que contar oito (08) anos de exercício de cargo em comissão, como definido no artigo l1, de função gratificada, como previsto no artigo 14, ou da assessoria especial pre - vista, no inciso IV do artigo 197, e no artigo 201, faz jus acrescer ao vencimento do seu cargo efetivo o valor da gratificação pelo exercício do cargo comissionado, da função gratificada ou da assessoria especial.
 
-**§ 18** - O acréscimo a que se refere este artigo pede rá efetivar-se gradualmente, a partir do quinto ano, à razão de um quar- dos to (1/4) do valor da gratificação por este quinto ano e a cada um anos subsequentes, ate o valor integral do benefício.
+**§ 1º** - O acréscimo a que se refere este artigo pede rá efetivar-se gradualmente, a partir do quinto ano, à razão de um quar- dos to (1/4) do valor da gratificação por este quinto ano e a cada um anos subsequentes, ate o valor integral do benefício.
 
 **§ 29** - Quando dois ou mais cargos houverem sido desempenhados, no mesmo exercício, prevalecerá aquele exercido, por maior espaço de tempo.
 

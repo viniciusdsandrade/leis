@@ -43,9 +43,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - Os empregados contra tados nos termos desta Lei serão inscritos, obrigatoriamente, nos concursos públicos que o Executivo vier a realizar.
 
-**Art. 89** - As despesas com a execução des ta Lei, correrão à conta das dotações orçamentárias próprias.
+**Art. 8º** - As despesas com a execução des ta Lei, correrão à conta das dotações orçamentárias próprias.
 
-**Art. 90** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 9º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, de 1993, 105º da República. em 28 de dezembro OSWALDO PIANA FILHO
 

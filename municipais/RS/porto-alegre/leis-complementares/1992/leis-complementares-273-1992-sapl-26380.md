@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 101/1992 Norma
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26380"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20273.pdf"
 sha256_fonte: "ef8df45ead95d916f868e2c37ecbc06a580422a1d099745beb59891e221795be"
-sha256_texto: "486abc09b569bebad14462e08437c4ec4f1b71a2410c5194ef330f348d577d77"
+sha256_texto: "8a41043c637e9b61668ce484927a149196b4877833e4f7353233de69dbbe523e"
 baixado_em: "2026-12-07"
 ---
 
@@ -45,7 +45,7 @@ PLCL Nº 18/91 -2-
 
 **§ 2°.** namental dar-se-á pela participação efetiva da população no planejamento e execução dos serviços comuns ou de curto prazo, priorizados a partir da realidade local e desenvolvidos mediante utilização de tecnologia e recursos de baixo custo.
 
-**§ 39.** Cada Região Administrativa, delimitada e dimensionada segundo critérios definidos pelo Executivo em conjunto com a comunidade, deve- perfeitamente adequada à capacidade operacional dos órgãos da Ad- ra estar ministração Municipal integrados ao Programa.
+**§ 3º.** Cada Região Administrativa, delimitada e dimensionada segundo critérios definidos pelo Executivo em conjunto com a comunidade, deve- perfeitamente adequada à capacidade operacional dos órgãos da Ad- ra estar ministração Municipal integrados ao Programa.
 
 **Art. 3º.** Compete ao Executivo Municipal identificar as atividades consideradas serviços de curto prazo, promovendo a devida regulamentação do äreas de atuação, em prazo não superior a cento e programa, especificadas as vinte dias.
 

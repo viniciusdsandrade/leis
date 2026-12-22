@@ -25,11 +25,11 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativa decreta e
 
 **Art. 2º** - A comissão de fixação da pauta será con posta de um represontente da Associação Comercial de João Pessoa, do Diretor da Recebedoria e do Diretor Geral do Departamento da Fazenda, sob a presidência do Secretário das Finanças.
 
-**§ 18** - Na última semana de cada quinzena, as Recebedorias remeterão à Comissão de pauta os prêços vigorantes nos mercados, para cálculo da média a ser aplicada, de modo a aproxi mar o mais possível o valor oficial ao valor comercial das merca dorias.
+**§ 1º** - Na última semana de cada quinzena, as Recebedorias remeterão à Comissão de pauta os prêços vigorantes nos mercados, para cálculo da média a ser aplicada, de modo a aproxi mar o mais possível o valor oficial ao valor comercial das merca dorias.
 
-**§ 20** - A pauta vigorará até a última hora da quip
+**§ 2º** - A pauta vigorará até a última hora da quip
 
-**§ 32** - A pauta corprconderá anenes os gêneros de exportação do Estado, e será publicada no Diário Oficial e comunicada às repartições fiscais.
+**§ 3º** - A pauta corprconderá anenes os gêneros de exportação do Estado, e será publicada no Diário Oficial e comunicada às repartições fiscais.
 
 Art. 3e - quando fôr submetida a despacho qual -
 

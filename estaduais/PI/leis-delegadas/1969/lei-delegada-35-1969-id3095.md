@@ -401,9 +401,9 @@ III - aprovar a proposta setorial de orçamento-programa do órgão;
 
 IV - apreciar, preliminarmente o relatório das atividades órgão a ser enviado anualmente pela Presidência ao Governador do Estado.
 
-**§ 10** - O Presidente do SERSE exercerá a função de Presidente do Conselho ' Consultivo.
+**§ 1º** - O Presidente do SERSE exercerá a função de Presidente do Conselho ' Consultivo.
 
-**§ 20** - O Diretor Técnico assistirá ao Presidente do Conselho, substituindo -o em suas faltas e impedimentos. SUB-SEÇÃO II DA PRESIDÊNCIA
+**§ 2º** - O Diretor Técnico assistirá ao Presidente do Conselho, substituindo -o em suas faltas e impedimentos. SUB-SEÇÃO II DA PRESIDÊNCIA
 
 **Art. 11** - Ao Presidente do Serviço Social do Estado (SENSE), compete:
 
@@ -421,9 +421,9 @@ III - aprovar a proposta setorial de orçamento-programa do órgão;
 
 IV - apreciar, preliminarmente o relatório das atividades órgão a ser enviado anualmente pela Presidência ao Governador do Estado.
 
-**§ 10** - O Presidente do SERSE exercerá a função de Presidente do Conselho ' Consultivo.
+**§ 1º** - O Presidente do SERSE exercerá a função de Presidente do Conselho ' Consultivo.
 
-**§ 20** - O Diretor Técnico assistirá ao Presidente do Conselho, substituindo -o em suas faltas e impedimentos. SUB-SEÇÃO II DA PRESIDÊNCIA
+**§ 2º** - O Diretor Técnico assistirá ao Presidente do Conselho, substituindo -o em suas faltas e impedimentos. SUB-SEÇÃO II DA PRESIDÊNCIA
 
 **Art. 11** - Ao Presidente do Serviço Social do Estado (SENSE), compete:
 

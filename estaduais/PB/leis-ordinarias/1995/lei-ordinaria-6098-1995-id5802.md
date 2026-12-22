@@ -33,7 +33,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLAIVA DO ESTADO DA PARATBA, faz saber que a Asse
 
 **§ 1°** - A semana de que trata o artigo deve ser realizada anualmente durante o mês de outubro.
 
-**§ 20** - Compete a Secretaria de Saude do Estado a designação de técnicos, professores e odontólogos de seus quadros para a realização de palestras, campanhas e seminários sobre o assunto.
+**§ 2º** - Compete a Secretaria de Saude do Estado a designação de técnicos, professores e odontólogos de seus quadros para a realização de palestras, campanhas e seminários sobre o assunto.
 
 **Art. 2º** - Fica a Secretaria de Educação do Estado obri gada a incluir a SEMANA DE PREVENÇÃO À CARIE E SAUDE BUCAL nos programas de eventos das escolas públicas a partir da publicação da presente Lei.
 

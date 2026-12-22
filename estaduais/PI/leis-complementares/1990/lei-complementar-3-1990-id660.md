@@ -65,9 +65,9 @@ VII - assegurar aos seus assistidos, em processo judi - cial ou administrativo, 
 
 **Art. 4º** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
 
-**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
+**§ 1º** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
 
-**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
+**§ 2º** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
 
 **Art. 5º** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
@@ -105,9 +105,9 @@ VII - assegurar aos seus assistidos, em processo judi - cial ou administrativo, 
 
 **Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
 
-**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
+**§ 1º** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
 
-**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
+**§ 2º** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
 
 **Art. 59** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
@@ -495,9 +495,9 @@ II - Procurador da Defensoria Pública.
 
 **Art. 23** - O concurso público para o ingresso no cargo inicial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
 
-**§ 19** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
+**§ 1º** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
 
-**§ 29** - O Regulamento do concurso exigirá dos interessados, essencialmente, os seguintes requisitos:
+**§ 2º** - O Regulamento do concurso exigirá dos interessados, essencialmente, os seguintes requisitos:
 
 I - ser brasileiro nato ou naturalizado;
 
@@ -525,9 +525,9 @@ II - Procurador da Defensoria Pública.
 
 **Art. 23** - O concurso público para o ingresso no cargo inicial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
 
-**§ 19** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
+**§ 1º** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
 
-**§ 29** - O Regulamento do concurso exigirá dos interessados, essencialmente, os seguintes requisitos:
+**§ 2º** - O Regulamento do concurso exigirá dos interessados, essencialmente, os seguintes requisitos:
 
 I - ser brasileiro nato ou naturalizado;
 
@@ -541,9 +541,9 @@ IV - gozar de perfeita saúde física e mental.
 
 **Art. 25** - O Procurador Geral da Defensoria Pública dará posse ao Defensor Público, no prazo de 30 (trinta) dias, contados da data da publicação do ato de nomeação.
 
-**§ 19** - O prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
+**§ 1º** - O prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
 
-**§ 29** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
+**§ 2º** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
 **Art. 26** - São requisitos para a posse:
 
@@ -573,9 +573,9 @@ III - eficiência.
 
 **Art. 25** - O Procurador Geral da Defensoria Pública dará posse ao Defensor Público, no prazo de 30 (trinta) dias, contados da data da publicação do ato de nomeação.
 
-**§ 10** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
+**§ 1º** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
 
-**§ 29** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
+**§ 2º** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
 **Art. 26** - São requisitos para a posse:
 
@@ -607,11 +607,11 @@ III - eficiência.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço publico estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrancia o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 1º** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço publico estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrancia o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 2º** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
+**§ 3º** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
@@ -633,11 +633,11 @@ VI - atuação em comarca que apresente particular difi -
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguidade resolver-se-a pelo maior tempo de serviço na Defensoria pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 1º** - O eventual empate na classificação por antiguidade resolver-se-a pelo maior tempo de serviço na Defensoria pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 2º** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
+**§ 3º** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
@@ -659,11 +659,11 @@ VI - atuação em comarca que apresente particular difi -
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 1º** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 2º** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
+**§ 3º** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
@@ -685,11 +685,11 @@ VI - atuação em comarca que apresente particular difi -
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 1º** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 2º** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
+**§ 3º** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recaira no mais anti go da entrância.
 
@@ -713,33 +713,9 @@ Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Co
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
-**§ 19** - Serão incluídos na lista triplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
+**§ 1º** - Serão incluídos na lista triplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
 
-**§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
-
-**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
-
-**Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-a a ordem de escrutinios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante -
-
-**Art. 40** - Cabe ao Chefe do Poder Executivo efetivar a pro moção de um dos indicados na lista, no prazo de 30 (trinta) dias, a contar da data do recebimento do respectivo expediente. Parágrafo Unico - É obrigatória a promoção do Defensor Pú blico que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento.
-
-**Art. 41** - É lícita a recusa à promoção, que deverá ser manifestada na forma regulada pelo Conselho Superior.
-
-Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
-
-**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância. Pública
-
-**Art. 43** - O reingresso no Quadro da Defensoria dar-se-á em virtude de reintegração ou aproveitamento.
-
-culdade para o exercício das funções.
-
-Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
-
-**Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
-
-**§ 19** - Serão incluídos na lista triplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
-
-**§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
+**§ 2º** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
 
 **Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
 
@@ -761,9 +737,33 @@ Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Co
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
-**§ 10** - Serão incluídos na lista tríplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
+**§ 1º** - Serão incluídos na lista triplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
 
-**§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
+**§ 2º** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
+
+**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
+
+**Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-a a ordem de escrutinios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante -
+
+**Art. 40** - Cabe ao Chefe do Poder Executivo efetivar a pro moção de um dos indicados na lista, no prazo de 30 (trinta) dias, a contar da data do recebimento do respectivo expediente. Parágrafo Unico - É obrigatória a promoção do Defensor Pú blico que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento.
+
+**Art. 41** - É lícita a recusa à promoção, que deverá ser manifestada na forma regulada pelo Conselho Superior.
+
+Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
+
+**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância. Pública
+
+**Art. 43** - O reingresso no Quadro da Defensoria dar-se-á em virtude de reintegração ou aproveitamento.
+
+culdade para o exercício das funções.
+
+Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
+
+**Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
+
+**§ 1º** - Serão incluídos na lista tríplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
+
+**§ 2º** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
 
 **Art. 38** - O Defensor Público somente poderá ser promovido após confirmado no cargo.
 
@@ -995,11 +995,11 @@ XI - outras causas legalmente previstas.
 
 **Art. 68** - Os membros da Defensoria Pública gozarão férias individuais por sessenta (60) dias, em cada ano.
 
-**§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
+**§ 1º** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
-**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
+**§ 2º** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
 
-**§ 39** - As férias poderão ser gozadas por períodos de
+**§ 3º** - As férias poderão ser gozadas por períodos de
 
 (trinta) dias, ou não, de acordo com o interesse do serviço.
 
@@ -1039,11 +1039,11 @@ III - aos filhos.
 
 Parágrafo Único - A licença de que trata este artigo será concedida nos termos da legislação aplicável aos Funcionários Públicos Civis do Poder Executivo.
 
-**§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
+**§ 1º** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
-**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
+**§ 2º** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
 
-**§ 39** - As férias poderão ser gozadas por períodos de (trinta) dias, ou não, de acordo com o interesse do serviço.
+**§ 3º** - As férias poderão ser gozadas por períodos de (trinta) dias, ou não, de acordo com o interesse do serviço.
 
 **Art. 69** - O membro da Defensoria Pública comunicará ao Pro curador Geral, antes de entrar de férias, o endereço onde poderá ser encontrado, caso se afaste do seu domicilio.
 
@@ -1083,11 +1083,11 @@ III - aos filhos. Parágrafo Unico - A licença de que trata este artigo será c
 
 **Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
-**§ 19** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
+**§ 1º** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
-**§ 29** - A licença-prémio podera ser gozada parcialmente, em periodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
+**§ 2º** - A licença-prémio podera ser gozada parcialmente, em periodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
-**§ 39** - 0 direito à licença-prêmio não terá prazo fixado para ser exercitado.
+**§ 3º** - 0 direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
 **Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimentos para tratar de interesses particulares.
 
@@ -1121,11 +1121,11 @@ III - o tempo de serviço comprovado por órgão de Previ
 
 **Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
-**§ 10** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
+**§ 1º** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
-**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
+**§ 2º** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
-**§ 39** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
+**§ 3º** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
 **Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimentos para tratar de interesses particulares.
 
@@ -1159,7 +1159,7 @@ III - o tempo de serviço comprovado por órgão de Previ
 
 **Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
-**§ 19** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
+**§ 1º** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
 **§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
@@ -1563,11 +1563,11 @@ XIX - não ser constrangido, por qualquer modo ou forma, a agir em desconformida
 
 XX - ser originariamente processado e julgado pelo Tribunal de Justiça do Estado nos crimes comuns e nos de respon sabilidade.
 
-**§ 19** - O membro da Defensoria Pública será intimado pessoalmente, em relação a todos os atos e termos dos processos em
+**§ 1º** - O membro da Defensoria Pública será intimado pessoalmente, em relação a todos os atos e termos dos processos em
 
 que funcionar, administrativos ou judiciais;
 
-**§ 29** - Aplicam-se, no que couber, aos membros da Defenso ria Pública, os direitos e deveres reconhecidos aos Advogados.
+**§ 2º** - Aplicam-se, no que couber, aos membros da Defenso ria Pública, os direitos e deveres reconhecidos aos Advogados.
 
 ### TÍTULO IV DA RESPONSABILIDADE FUNCIONAL
 
@@ -1615,11 +1615,11 @@ Parágrafo Único - Os órgãos federais, estaduais e municipais deverão atende
 
 **Art. 105** - A Comissão deverá iniciar os trabalhos den - tro do prazo de 5 (cinco) dias, contados da data da ciência do ato de sua constituição.
 
-**§ 19** - O processo deverá estar concluído no prazo de 60 (sessenta) dias, a contar da data de instalação dos trabalhos, prorrogável por mais 30 (trinta) dias, a critério do Corregedor Geral.
+**§ 1º** - O processo deverá estar concluído no prazo de 60 (sessenta) dias, a contar da data de instalação dos trabalhos, prorrogável por mais 30 (trinta) dias, a critério do Corregedor Geral.
 
 que funcionar, administrativos ou judiciais;
 
-**§ 29** - Aplicam-se, no que couber, aos membros da Defenso ria Pública, os direitos e deveres reconhecidos aos Advogados. TITULO IV DA RESPONSABILIDADE FUNCIONAL
+**§ 2º** - Aplicam-se, no que couber, aos membros da Defenso ria Pública, os direitos e deveres reconhecidos aos Advogados. TITULO IV DA RESPONSABILIDADE FUNCIONAL
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
@@ -1641,21 +1641,21 @@ Parágrafo Único - Os órgãos federais, estaduais e municipais deverão atende
 
 **Art. 105** - A Comissão deverá iniciar os trabalhos den - tro do prazo de 5 (cinco) dias, contados da data da ciência do ato de sua constituição.
 
-**§ 19** - O processo deverá estar concluído no prazo de 60 (sessenta) dias, a contar da data de instalação dos trabalhos, prorrogável por mais 30 (trinta) dias, a critério do Corregedor Geral.
+**§ 1º** - O processo deverá estar concluído no prazo de 60 (sessenta) dias, a contar da data de instalação dos trabalhos, prorrogável por mais 30 (trinta) dias, a critério do Corregedor Geral.
 
-**§ 29** - A inobservância dos prazos estabelecidos no paragrafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
+**§ 2º** - A inobservância dos prazos estabelecidos no paragrafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
 
 **Art. 106** - Instalados os trabalhos, a Comissão iniciará' a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
-**§ 19** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
+**§ 1º** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (3₴) publicação, a fim de ser ou vido.
+**§ 2º** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (3₴) publicação, a fim de ser ou vido.
 
-**§ 39** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
+**§ 3º** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
 
-**§ 49** - Da data marcada para o interrogatório do indicia- do, correra o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
+**§ 4º** - Da data marcada para o interrogatório do indicia- do, correra o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
-**§ 59** - Em qualquer fase do processo será assegurada a in tervenção do defensor constituído pelo indiciado.
+**§ 5º** - Em qualquer fase do processo será assegurada a in tervenção do defensor constituído pelo indiciado.
 
 **Art. 107** - A Comissão processante procederá a todos os atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, realizando inspeções locais e examinando documentos e autos, sempre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar assistente técnico.
 
@@ -1669,11 +1669,11 @@ Parágrafo Único - A Comissão poderá indeferir as diligencias requeridas pelo
 
 **Art. 106** - Instalados os trabalhos, a Comissão iniciará' a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
-**§ 19** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
+**§ 1º** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (39) publicação, a fim de ser ou vido.
+**§ 2º** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (39) publicação, a fim de ser ou vido.
 
-**§ 39** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
+**§ 3º** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
 
 **§ 49** - Da data marcada para o interrogatório do indicia- do, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
@@ -1837,9 +1837,9 @@ I - em 6 (seis) meses, quando a pena for de advertência;
 
 II - em 1 (um) ano, nos demais casos.
 
-**§ 19** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrera no prazo fixado na lei penal.
+**§ 1º** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrera no prazo fixado na lei penal.
 
-**§ 29** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser a
+**§ 2º** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser a
 
 lei penal.
 
@@ -1883,9 +1883,9 @@ I - em 6 (seis) meses, quando a pena for de advertência;
 
 II - em 1 (um) ano, nos demais casos.
 
-**§ 19** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrerá no prazo fixado na lei penal.
+**§ 1º** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrerá no prazo fixado na lei penal.
 
-**§ 29** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser a
+**§ 2º** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser a
 
 lei penal.
 
@@ -1929,9 +1929,9 @@ I - em 6 (seis) meses, quando a pena for de advertência;
 
 II - em 1 (um) ano, nos demais casos.
 
-**§ 19** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrerá no prazo fixado na lei penal.
+**§ 1º** - A prescrição, em caso de falta prevista como infra ção criminal, ocorrerá no prazo fixado na lei penal.
 
-**§ 29** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser
+**§ 2º** - O curso da prescrição começa a fluir da data do fa to, exceto na hipótese do parágrafo anterior, em que dispuser
 
 lei penal.
 
@@ -1945,17 +1945,17 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
-**§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
+**§ 1º** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
+**§ 2º** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) . dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
 **Art. 125** - Julgada procedente a revisão, será cancelada ' ou modificada a sanção imposta ou anulado o processo.
 
-**§ 19** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
+**§ 1º** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+**§ 2º** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
@@ -1973,17 +1973,17 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
-**§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
+**§ 1º** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
+**§ 2º** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) . dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
 **Art. 125** - Julgada procedente a revisão, será cancelada ' ou modificada a sanção imposta ou anulado o processo.
 
-**§ 19** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
+**§ 1º** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+**§ 2º** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
@@ -2001,17 +2001,17 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinará o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
-**§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
+**§ 1º** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
+**§ 2º** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
 **Art. 125** - Julgada procedente a revisão, será cancelada ' ou modificada a sanção imposta ou anulado o processo.
 
-**§ 19** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
+**§ 1º** - Se a sanção cancelada for demissão o requerente se rá reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+**§ 2º** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
@@ -2119,11 +2119,11 @@ Parágrafo Único - Enquanto não houver o recrutamento de que trata este artigo
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 1º** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 2º** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
+**§ 3º** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recaira no mais anti go da entrância.
 
@@ -2147,9 +2147,9 @@ Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Co
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
-**§ 10** - Serão incluídos na lista tríplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
+**§ 1º** - Serão incluídos na lista tríplice os nomes dos que obtiverem a maioria de votos dos Conselheiros;
 
-**§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
+**§ 2º** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
 
 **Art. 38** - O Defensor Público somente poderá ser promovido após confirmado no cargo.
 

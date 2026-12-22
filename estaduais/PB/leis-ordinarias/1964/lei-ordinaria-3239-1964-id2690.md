@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Ficam criados (13) cargos de Professor Catedrático, de provimento efetivo, respectivos às cátedras de que são fundadores, Nível F-14, e correspondentes às cadeiras das diversas séries, devendo o poder público fazer as nomeações à medida que funcionem as mesmas.
 
-**§ 19** - Para o ato de nomeação, serão exigidos dos candida tos os requisitos previstos na Lei Orgânica do Ensino Secundário.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candida tos os requisitos previstos na Lei Orgânica do Ensino Secundário.
 
-**§29** - Os catedráticos estão obrigados a ministrar nove (9) aulas semanais (... VETADO).
+**§2º** - Os catedráticos estão obrigados a ministrar nove (9) aulas semanais (... VETADO).
 
 - 2 -
 

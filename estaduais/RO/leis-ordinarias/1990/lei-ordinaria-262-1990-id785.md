@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 262, de 11 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 A •
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -83,11 +85,11 @@ IX - referendar convênios, contratos ou acordos com órgãos públicos federais
 
 **Parágrafo único** - 0 órgão executor da Po lítica Ambiental no Estado , instruída por esta Lei, é a Secretaria de Estado do Meio Ambiente - SEMARO; a quem compete aplicar as dire trizes emanadas do Conselho Estadual do Meio Ambiente - CONSEMA e aqui Io que, em consonância com esta Lei, for-lhe atribuído por Decreto. Art. 62-0 Conselho Estadual do Meio Am biente - CONSEMA, será presidido pelo Governador do Estado e funcio nará de acordo com o disposto no seu Regulamento.
 
-**§ 12** - Verificada a ausência, ou no impe. dimento do Governador presidirá a reunião do Conselho Estadual do Meio Ambiente - CONSEMA, o conselheiro escolhido por vontade expressa da maioria dos demais presentes à reunião, em horário designado na convocação.
+**§ 1º** - Verificada a ausência, ou no impe. dimento do Governador presidirá a reunião do Conselho Estadual do Meio Ambiente - CONSEMA, o conselheiro escolhido por vontade expressa da maioria dos demais presentes à reunião, em horário designado na convocação.
 
-**§ 22** - As deliberações do Conselho Esta dual do Meio Ambiente - CONSEMA serão tomadas por maioria simples de votos, presentes, no mínimo 2/3 (dois terços) dos membros, competindo ao presidente, se necessário, dar voto de qualidade para o desempate.
+**§ 2º** - As deliberações do Conselho Esta dual do Meio Ambiente - CONSEMA serão tomadas por maioria simples de votos, presentes, no mínimo 2/3 (dois terços) dos membros, competindo ao presidente, se necessário, dar voto de qualidade para o desempate.
 
-**§ 32** - Os membros do Conselho Estadual do Meio Ambiente - CONSEMA e todo aquele que emprestar-lhe colaboração direta ou indireta não perceberão remuneração de qualquer espécie , sendo a participação considerada serviço relevante ao Estado. Art. 72 - A Secretaria de Estado do Meio
+**§ 3º** - Os membros do Conselho Estadual do Meio Ambiente - CONSEMA e todo aquele que emprestar-lhe colaboração direta ou indireta não perceberão remuneração de qualquer espécie , sendo a participação considerada serviço relevante ao Estado. Art. 72 - A Secretaria de Estado do Meio
 
 Ambiente - SEMARO adotará as providências necessárias à implantação e ao funcionamento do Conselho Estadual do Meio Ambiente - CONSEMA po dendo este assessorar-se, em sendo necessário, de especialistas con vocados por aquela junto às instituições participantes.
 

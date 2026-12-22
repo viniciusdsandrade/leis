@@ -41,7 +41,7 @@ a) - o de parantia, na proporção de 30%;
 
 b) - o de previdência, na proporção de 70%;
 
-**§ 20** - A Caixa Comum de Garantia e Previdência rerer-se-a pelas normas estabelecidas em Regimento Interno.
+**§ 2º** - A Caixa Comum de Garantia e Previdência rerer-se-a pelas normas estabelecidas em Regimento Interno.
 
 **Art. 10** - A Câmara Sindical, quando julear o - portuno, fica autorizada a criar a Bolsa de Mercadorias da Paraíha, à qual competirão os direitos, vantarens e deve - res, que lhes forem pertinentes, obedecida a competente le gislação federal. § lº - Os corretores oficiais de valôres terão preferência para o exercício cumulativo das funções de cor retor de mercadoria.
 

@@ -41,9 +41,9 @@ Fls. 02 Indus
 
 **Art. 10** - Ao Superintendente da SINEP, na qualidade de Presidente do Conselho Deliberativo, compete a representação do FAIN, em juízo ou fora dele, podendo, eventualmente, em suas ausên cias e impedimentos, delegar responsabilidades específicas e restri tas ao seu substituto legal.
 
-**§ 10** - Compete ao Superintendente da SINEP a celebra ção dos contratos de financiamento com recursos do FAIN.
+**§ 1º** - Compete ao Superintendente da SINEP a celebra ção dos contratos de financiamento com recursos do FAIN.
 
-**§ 29** - Todo o expedinete, liberações e processos em ge ral, terão, obrigatoriamente, a assinatura do Superintendente e de um dos diretores da SINEP, na competência que lhe for pertinente".
+**§ 2º** - Todo o expedinete, liberações e processos em ge ral, terão, obrigatoriamente, a assinatura do Superintendente e de um dos diretores da SINEP, na competência que lhe for pertinente".
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publi cação.
 

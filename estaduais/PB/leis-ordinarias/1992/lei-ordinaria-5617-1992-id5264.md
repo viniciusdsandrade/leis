@@ -213,15 +213,15 @@ de cabra para fins de consumo.
 
 **Art. 27** - Entende-se por envasamento, a operação pela qual o leite de cabra é envasado higienicamente, de modo a evi tar a contaminação, facilitar a sua distribuição e excluir a possibilidade de fraudes.
 
-**§ 19** - O leite de cabra poderá ser envasado manualmente em propriedade de baixa produção leiteira diária.
+**§ 1º** - O leite de cabra poderá ser envasado manualmente em propriedade de baixa produção leiteira diária.
 
-**§ 29** - 0 leite de cabra que for embalado em sacos plásticos, deverá a embalagem ser fechada por instrumentos próprios.
+**§ 2º** - 0 leite de cabra que for embalado em sacos plásticos, deverá a embalagem ser fechada por instrumentos próprios.
 
-**§ 38** - 0 leite de cabra que for embalado em gar-
+**§ 3º** - 0 leite de cabra que for embalado em gar-
 
 rafas plásticas ou de vidro, terão uma terminação para fechamento adaptada de maneira inviolável.
 
-**§ 49** - As embalagens de plásticos não podem ser
+**§ 4º** - As embalagens de plásticos não podem ser
 
 reaproveitadas.
 

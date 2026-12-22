@@ -49,7 +49,7 @@ Parágrafo Único - O aproveitamento não poderá determinar, em qualquer hipót
 
 § 1º.V V E TA D O.
 
-**§ 29.** Procedidas as providências de que trata este artigo, os servidores não nominalmente lotados serão considerados excedentes, e, dentro do mesmo prazo de que trata o caput deste artigo, transferidos à disponibilidade remunerada.
+**§ 2º.** Procedidas as providências de que trata este artigo, os servidores não nominalmente lotados serão considerados excedentes, e, dentro do mesmo prazo de que trata o caput deste artigo, transferidos à disponibilidade remunerada.
 
 **Art. 8º.** São convalidados todos os atos de transfe rência à disponibilidade remunerada de servidores da ADMINISTRA ÇÃO CENTRALIZADA, AUTÁRQUICA E FUNDACIONAL PÚBLICA, que, em viI tude de excedência às lotações genéricas das unidades onde serviam, tenham sido expedidos a partir de lº de outubro de 1 995.
 

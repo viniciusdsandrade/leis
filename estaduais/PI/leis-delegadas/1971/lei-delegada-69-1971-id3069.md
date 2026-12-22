@@ -45,7 +45,7 @@ II - Órgãos Setoriais: Assessoria de Progranação e Orçanento (APO'S). §ate
 
 § 2ª - A orientação técnica, nediante normas e instruções das atividades exercidasapelos Órgãos Setoriais do Sistena, é de competencia da Secretaria d Planejamento;
 
-**§ 38** - Onde, por adequação de estrutura e nétodo de trabalho, houver As€ sessoria de Programação e Orçamento, os respectivos assessores integran o sis tema disciplinado nesta Lei Delegada.
+**§ 3º** - Onde, por adequação de estrutura e nétodo de trabalho, houver As€ sessoria de Programação e Orçamento, os respectivos assessores integran o sis tema disciplinado nesta Lei Delegada.
 
 **Art. 30** = O Sistema de Planejanento ten por finalidade assessorar o Govêr no na formulação das diretrizes do desenvolvimento econônico e social, promoven do a execução dessas diretrizes de modo coordenado e integrado na forma do cue preceituan os arts. 12 e 13, da Lei n° 2883, de 22 de julho de 1968.
 
@@ -415,7 +415,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
+**§ 1º** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
 
 § 2ª - A contratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo con os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 
@@ -447,7 +447,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
+**§ 1º** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
 
 § 2ª - A contratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo con os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 
@@ -477,7 +477,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejamento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regime jurídico;
+**§ 1º** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejamento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regime jurídico;
 
 § 2ª - A cohtratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo com os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 

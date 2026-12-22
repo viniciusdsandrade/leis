@@ -41,7 +41,7 @@ C - Bem Estar Social 400.000,00 9 - Serviços Urbanos
 
 Decreto.
 
-**§ 20** - O orgerento anulítico da Secretaria da Educação Inrica.. ré, erressamento, es despeses vinculadas à receita derivada de coto estadual do Salério Aducação e do Pundo Nacional de Desenvolviment o da Educação.
+**§ 2º** - O orgerento anulítico da Secretaria da Educação Inrica.. ré, erressamento, es despeses vinculadas à receita derivada de coto estadual do Salério Aducação e do Pundo Nacional de Desenvolviment o da Educação.
 
 **§ 38** - As unidades preamentárias integrentes do Poder Executivo, poderão distribuir pelos respectivos órgãos competentes, modiente porterie, er dotações pae lhes foran atribuídas pero DESTE- encia da execução orçamentária. SAS CORunaDo, segundo a conve 5 19 - 05 organ dos eneliticos sòmente poderão ser ION• alterados eté 30 de novenbro de 1
 
@@ -51,7 +51,7 @@ Art. 5e - 1 execução da DESPISA será feita levendo-se em conta e evolução d
 
 **§ 1º** - 0 Poder Executivo é autorizado a estabelecer ' fundo de reserva de até 30' (trinta por cento) da RECETIA PRIBUTARIA previsto, cuja liboreção sònente se faré no pegundo semestre.
 
-**§ 22** - 0 Chefe do Poder Executivo aprovará o Crçanen- to-Procrema para disciplinar a anlicação des dotações orçamentáries
+**§ 2º** - 0 Chefe do Poder Executivo aprovará o Crçanen- to-Procrema para disciplinar a anlicação des dotações orçamentáries
 
 - 4 ~ fixedas neste Dei.
 
@@ -59,7 +59,7 @@ Art. 5e - 1 execução da DESPISA será feita levendo-se em conta e evolução d
 
 § 1e - As dotações destinadas à cquisição de inó veio e as consignadas na rubrica "Serviços en Recine de Progranaçã o Especial", poderão ser, a critério do Chefe do Poder Exccutivo, cre - ditadas diretemente no PROPE, para aplicação pela SUPIAR, nos têrmos da Lei n° 3.457, de 31.12.1966.
 
-**§ 29** - As DESPASAS /CORRETERS da SUPLAN não poderão exceder de 10% (dez por cento) dos/recursos creditados ao FLOrE. 9 3º - O Govoador do istado poderá estabelecer unidades descentralizadas de exco vorgamenteria, para os fins dos articos 65 e 66 da hoi Poderal ne 1 3g), de 17 de nerço de 1904, ben cono pendar empenher clobelmente, em fator das unidades orgamentérias subortinadas no Poder Brecutivo, as cotas que estabelecer pera o nor- nal desenvolvimento dos trebalhos de cada unidade, respeitado o limite néximo das respectivas dotações organentérias.
+**§ 2º** - As DESPASAS /CORRETERS da SUPLAN não poderão exceder de 10% (dez por cento) dos/recursos creditados ao FLOrE. 9 3º - O Govoador do istado poderá estabelecer unidades descentralizadas de exco vorgamenteria, para os fins dos articos 65 e 66 da hoi Poderal ne 1 3g), de 17 de nerço de 1904, ben cono pendar empenher clobelmente, em fator das unidades orgamentérias subortinadas no Poder Brecutivo, as cotas que estabelecer pera o nor- nal desenvolvimento dos trebalhos de cada unidade, respeitado o limite néximo das respectivas dotações organentérias.
 
 **Art. 79** - 0 excedente da RECEITA eventualnente ' verificado na execução do Organento eprovado pela prosente lei cons - tituirá Pundo Especial destinedo, prioritàriamente, a atender aos en- cercos financeiros que se relacionem com o desenvolvimento econôni co e social do Estado, devendo a distribuição e a enlicação do renciona- do PUDO serem aprovadas nelo Chefe do Poder Executivo. Art. de - Pare a exccução do Orçanento de que se trata, fica o Poder Executivo autorizado a:
 

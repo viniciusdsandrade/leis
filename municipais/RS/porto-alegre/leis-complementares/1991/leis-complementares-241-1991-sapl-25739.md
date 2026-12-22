@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1270/1990 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25739"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20241.pdf"
 sha256_fonte: "b87189966aba462d6273d0c7364252570c842a12c72fcd310d38f3f78521b4ae"
-sha256_texto: "1edce3774aaf3ac449680677d2684c289e1dea1342cfcb5679db9b3e56e1d2a7"
+sha256_texto: "2aa830bb157a51663767fa0b11272184a010e55fadba95c93ee4d935d94b5ef2"
 baixado_em: "2026-12-07"
 ---
 
@@ -45,7 +45,7 @@ XV - um representante do Conselho Regional dos Enfermeiros;
 
 XVI - um representante do Sindicato dos Sociólogos.
 
-**§19** - Para a designação dos membros representantes de entidades de classe, o Prefeito solicitará às respectivas entidades que indiquem representantes, titulares e suplentes.
+**§1º** - Para a designação dos membros representantes de entidades de classe, o Prefeito solicitará às respectivas entidades que indiquem representantes, titulares e suplentes.
 
 **§ 2°** - A eleição da nova diretoria na entidade de classe permitirá a substituição dos representantes, titular e suplente, que completarão o mandato do conselheiro substituído.
 

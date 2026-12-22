@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 96, de 11 de abril de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N2 96 DE 11 DE ABRIL DE 1986.
 
 Autoriza o Poder Executivo a insti tuir a Fundação Escola de Serviço Público de Rondônia e dá outras providencias.
@@ -21,11 +23,11 @@ Autoriza o Poder Executivo a insti tuir a Fundação Escola de Serviço Público
 
 Faço saber que a Assembléia Legislativa do Estado de creta e eu promulgo, nos termos do § 42 do Artigo 48, da Constituição Esta dual, a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a instituir a Fundação Escola de Serviço Público de Rondônia, com a finalidade de rea lizar estudos e pesquisas na área da ciência da Administração Pública.
+**Art. 1º** - Fica o Poder Executivo autorizado a instituir a Fundação Escola de Serviço Público de Rondônia, com a finalidade de rea lizar estudos e pesquisas na área da ciência da Administração Pública.
 
-**§ 12** - A Fundação, com sede e foro na Capital do Esta do, vinculada a Secretaria de Estado da Administração, a partir de sua ins crição no Registro Civil de Pessoas Jurídicas, de seu ato constitutivo, in clusive estatuto e o decreto que o aprovar.
+**§ 1º** - A Fundação, com sede e foro na Capital do Esta do, vinculada a Secretaria de Estado da Administração, a partir de sua ins crição no Registro Civil de Pessoas Jurídicas, de seu ato constitutivo, in clusive estatuto e o decreto que o aprovar.
 
-**§ 22** - 0 Estado será representado, no ato de constitui ção, pela Secretaria de Estado do Interior e Justiça.
+**§ 2º** - 0 Estado será representado, no ato de constitui ção, pela Secretaria de Estado do Interior e Justiça.
 
 **Art. 22** - São objetivos da Fundação:
 

@@ -25,11 +25,11 @@ O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 
 
 **Art. 29** - A Fundação "Epitácio Pessoa"' dotada de autono mia administrativa e financeira, terá sede e foro na cidade de João Pessoa, com jurisdição em todo o território do Estado da Paraíba.
 
-**§ 19** - A Fundação Epitácio Pessoa terã personalidade jurídica de direito privado, a partir da inscrição, no Cartório do Registro Civil das Pessoas Juridicas da Capital do Estado, de seu ato constitutivo, com o qual serão apresentados os Estatutos e o decreto que o aprovar.
+**§ 1º** - A Fundação Epitácio Pessoa terã personalidade jurídica de direito privado, a partir da inscrição, no Cartório do Registro Civil das Pessoas Juridicas da Capital do Estado, de seu ato constitutivo, com o qual serão apresentados os Estatutos e o decreto que o aprovar.
 
-**§ 29** - 0 Estado representar-se- no ato da Constituição pelo Secretário do Interior e Justiça.
+**§ 2º** - 0 Estado representar-se- no ato da Constituição pelo Secretário do Interior e Justiça.
 
-**§ 39** - O patrimônio da Fundação 'Epitácio Pessoa" será constituído:
+**§ 3º** - O patrimônio da Fundação 'Epitácio Pessoa" será constituído:
 
 a) pelos bens imóveis pertencentes ao Estado, com - preendendo casas residenciais do Juiz e do Promo tor, porventura existentes em todo oterritório da
 

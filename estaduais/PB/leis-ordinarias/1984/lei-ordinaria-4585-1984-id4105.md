@@ -23,7 +23,7 @@ O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica autorizado o Governador a promover, no prazo de 180 dias, a reorganização administrativa do Estado, com a extinção, transformação, incorporação, fusão, cisão ou criação de órgãos da administração centralizada, ou entidades da Administração Direta Descentralizada, da Indireta, inclusive das fundações instituídas ou mantidas pelo Poder Publico Estadual, observadas as normas pertinentes da Legislação-Federal.
 
-**Art. 29** - O Poder Executivo podera alterar a natureza juridica das entidades mencionadas no artigo anterior, mediante adoção de forma autărqui ca ou de órgão de regime especial. Parágrafo Unico - As autarquias ou órgão de regime especial que porventura venham a suceder as empresas publicas, as sociedades de economia mista e as fundações, nos termos do disposto neste artigo, serão instituidas por decreto do Poder Executivo, desde que:
+**Art. 2º** - O Poder Executivo podera alterar a natureza juridica das entidades mencionadas no artigo anterior, mediante adoção de forma autărqui ca ou de órgão de regime especial. Parágrafo Unico - As autarquias ou órgão de regime especial que porventura venham a suceder as empresas publicas, as sociedades de economia mista e as fundações, nos termos do disposto neste artigo, serão instituidas por decreto do Poder Executivo, desde que:
 
 I - sejam mantidos os mesmos objetivos do órgão sucedido;
 
@@ -33,25 +33,25 @@ III - não haja acréscimo de despesas, considerado o orçamento do órgão suce
 
 IV - não haja aumento do quadro de pessoal.
 
-**Art. 30** - Caracterizada a absoluta auto-suficiência econômi co-financeira da entidade estatal podera a mesma permanecer no atual regime juridico. econômico Parágrafo Onico - A auto-suficiência independer o órgão de trans- -financeira e caracterizada pelo fato de
+**Art. 3º** - Caracterizada a absoluta auto-suficiência econômi co-financeira da entidade estatal podera a mesma permanecer no atual regime juridico. econômico Parágrafo Onico - A auto-suficiência independer o órgão de trans- -financeira e caracterizada pelo fato de
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 121 maço / 1984
 
 -02- ferências do erário estadual para ocorrer às despesas de pessoal, encar gos sociais e custeios em geral.
 
-**Art. 49** - Os empregados das fundações, empre sas públicas ou sociedades de economia mista que forem transformadas em autarquias ou órgãos de regime especial, ou tiverem suas atividades absorvidas por órgãos da administração centralizada ou autárquica já exis tentes, serão integrados sob o regime estatutário, como estatáveis, se, no prazo de trinta (30) dias, contados da publicação desta lei, mani - festarem, empressamente, opção por este regime jurídico de trabalho.
+**Art. 4º** - Os empregados das fundações, empre sas públicas ou sociedades de economia mista que forem transformadas em autarquias ou órgãos de regime especial, ou tiverem suas atividades absorvidas por órgãos da administração centralizada ou autárquica já exis tentes, serão integrados sob o regime estatutário, como estatáveis, se, no prazo de trinta (30) dias, contados da publicação desta lei, mani - festarem, empressamente, opção por este regime jurídico de trabalho.
 
-**§ 19** - Decorrido o prazo de que trata este artigo, o silêncio do servidor implicará aceitação tácita pelo pelo car go, emprego, função e regime de trabalho anteriores.
+**§ 1º** - Decorrido o prazo de que trata este artigo, o silêncio do servidor implicará aceitação tácita pelo pelo car go, emprego, função e regime de trabalho anteriores.
 
 **§ 29** - Os servidores que não optarem pelo re gime de trabalho no órgão sucessor poderão ter os seus contratos rescin didos, ou suspensos, observadas as prescrições da legislação trabalhista, a conveniência do serviço e a existencia de recursos. deră, excepcionalmente, a créterio do dider Execento, se de star o pe gime celetista, vinculando em todo e qualquer caso a contribuição previdenciária para o Instituto de Previdencia do Estado da Paraíba.
 
 **§ 40** - O disposto neste artigo aplica-se tam bem aos empregados que estejam com o seu contrato de trabalho suspenso.
 
-**Art. 59** - O Poder Executivo promoverá o enquadramento dos servidores optantes pelo regime estatutário, em cargos compatíveis com as funções ou empregos anteriormente exercidos. Parágrafo Unico - A diferença que se verificar a menor entre os vencimentos dos novos cargos e a remuneração ante- clormente percebida, sera paga ao servidor como vantagem irreajustavel e pessoal, nominalmente identificável, e não servirá de base de dálculo para a concessão de qualquer vantagem ou incentivado funcional
+**Art. 5º** - O Poder Executivo promoverá o enquadramento dos servidores optantes pelo regime estatutário, em cargos compatíveis com as funções ou empregos anteriormente exercidos. Parágrafo Unico - A diferença que se verificar a menor entre os vencimentos dos novos cargos e a remuneração ante- clormente percebida, sera paga ao servidor como vantagem irreajustavel e pessoal, nominalmente identificável, e não servirá de base de dálculo para a concessão de qualquer vantagem ou incentivado funcional
 
 - 03-
 
-**Art. 68** - A entidade autârquica ou órgão de regime especial que vier a ser criado para desempenhar as atividades das entidades trasformadas adotará o regime estatutário para os seus servi dores e estabelecerá o quadro de pessoal respectivo, no prazo de dias.
+**Art. 6º** - A entidade autârquica ou órgão de regime especial que vier a ser criado para desempenhar as atividades das entidades trasformadas adotará o regime estatutário para os seus servi dores e estabelecerá o quadro de pessoal respectivo, no prazo de dias.
 
 **Art. 7°** - Operada a mudança de seu regime ju ridico os servidores passarão a condição de segurados obrigatórios IPEP, com a imediata garantia dos respectivos beneficios e serviços ofe recidos por essa Autarquia, independente de prazos de carência.
 

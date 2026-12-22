@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 Art. 1º - Ficam reajustadas, no percen tual de 25% (vinte e cinco por cento), a partir de 1Q de agosto de 1993, as Tabelas Salariais constantes do Anexo IV à Lei Complementar nQ 67, de 09 de dezembro de 1992, conforme o Anexo Único a esta Lei Complementar.
 
-**§ 19** - Ficam reajustados, na forma des\_ te artigo, os proventos de aposentadoria e pensões dos servidores do Poder Executivo.
+**§ 1º** - Ficam reajustados, na forma des\_ te artigo, os proventos de aposentadoria e pensões dos servidores do Poder Executivo.
 
 §2õ - V E T A D O :
 

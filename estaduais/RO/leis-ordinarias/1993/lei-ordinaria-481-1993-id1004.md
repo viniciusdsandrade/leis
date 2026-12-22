@@ -77,7 +77,7 @@ XXIV - n° 18.588 CAERD, 2.056.180,902591 VRF's;
 
 XXV - Renegociação de Termo de Confissão de Dí vidas (englobando os seguintes Contratos: 12.454/38 , 12.537/13 , 12.706/06, 15.470/09, 12.455/66, 12.538/38, 14.822/76, 16.660/52 , 12.456/81, 12.548/42, 14.824/15, 12.457/05, 12.631/06, 14.826/68 , 18.126/58, 12.458/20, 12.678/91, 14.887/47, 18.514/84, 18.588/44 , 16.667/08), 105.855,777123 VRF's.
 
-**§ 29** - Serão observadas todas as condições vigentes nos contratos referidos no parágrafo anterior.
+**§ 2º** - Serão observadas todas as condições vigentes nos contratos referidos no parágrafo anterior.
 
 **Art. 20** - A operação de financiamento autori zada por esta Lei, sera garantida pela cessão de créditos relativos às quotas próprias do Estado, a que se refere o artigo 159, inciso I, alínea "a", e II da Constituição Federal.
 

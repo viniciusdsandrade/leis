@@ -47,17 +47,17 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 **Art. 42** - Os materiais adequados as necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Material, organizado e mantido pelo DAG, com as especificações que se fizerem necessarias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos
 
 **Art. 30** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Administração Geral para intensificação e habiiita - ção de fornecedores perante a Administração Estadual, registro das ocorrências re lativas aos processos de aquisição de material e averiguação da idoneidade dos que
 
 **Art. 4º** - Os materiais adequados as necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, com as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que for solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que for solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos
 
 **Parágrafo único** - No conceito de material, incluem-se além dos elementos pre vistoe neste artigo os bens classificáveis no elemento "Material de Consumo", mui to embora não considerado patrimônio móvel.
 
@@ -65,7 +65,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, com as especificações que se fizerem necessarias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
 
 § 2ª - Considera-se material de uso comum o utilizado indistintamente pelos
 
@@ -75,7 +75,7 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, com as especificações que se fizerem necessarias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
 
 § 2ª - Considera-se material de uso comum o utilizado indistintamente pelos
 
@@ -85,13 +85,13 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, con as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins especiais do órgão e não utilizado regularmente peles demais unidades ad ministrativas.
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins especiais do órgão e não utilizado regularmente peles demais unidades ad ministrativas.
 
-**§ 40** - O Catálogo de Material definirá quais os materiais de uso comum e de uso específico.
+**§ 4º** - O Catálogo de Material definirá quais os materiais de uso comum e de uso específico.
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
@@ -119,7 +119,7 @@ c) por servidor designado pelo Diretor do DAG.
 
 **Art. 11** - A entrega de material para o Serviço Público Estadual será feita no local e à Repartição indicada pelo órgão de compra, a qual atestará sua aceitação.
 
-**§ 10** - São passíveis de exame sumário na ocasião da entrega:
+**§ 1º** - São passíveis de exame sumário na ocasião da entrega:
 
 I - os documentos comerciais de fornecedor;
 
@@ -135,9 +135,9 @@ IV - data e local da entrega.
 
 **Art. 13** - O recebimento do material será atestado pelo órgão de compra que julgará da necessidade de ensaios técnicos.
 
-**§ 10** - No caso de aceitação condicional o recebimento se dará após os ensaios técnicos.
+**§ 1º** - No caso de aceitação condicional o recebimento se dará após os ensaios técnicos.
 
-**§ 20** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técnicos que julgar necessários.
+**§ 2º** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técnicos que julgar necessários.
 
 **Art. 14** - Todo o material aceito e recebido será obrigatòriamente escritu rado no contrôle de estoque e passível de tratamento adequado à sua conservação•
 
@@ -201,30 +201,30 @@ c) de cada unidade administrativa, em relaçao aos bens sob sua responsabilidade
 
 **Art. 40** - Os materiais adequados às necessidades do Serviço Público Est al, deverão constar, do Catálogo de Material, organizado e mantido pelo DAG, as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, o gãos setoriais prestarão ao Departamento de Administração Geral a colaboraçã fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, o gãos setoriais prestarão ao Departamento de Administração Geral a colaboraçã fôr solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente p
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente p
 
 **Art. 30** - O Cadastro de fornecedores de Material é elaborado, mantido e trolado pelo Departamento de Administração Geral para intensificação e habiii ção de fornecedores perante a Administração Estadual, registro das ocorrência lativas aos processos de aquisição de material e averiguação da idoneidade dos
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Est al, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, o gãos setoriais prestarão ao Departamento de Administração Geral a colaboraçã fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, o gãos setoriais prestarão ao Departamento de Administração Geral a colaboraçã fôr solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente p
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente p
 
 **Art. 30** - O Cadastro de Fornecedores de Material é elaborado, mantido e co trolado pelo Departamento de Aâministração Geral para intensificação e habilita ção de fornecedores perante a Administração Estadual, registro das ocorrências. lativas aos processos de aquisição de material e averiguação da idoneidade dos q
 
 **Art. 42** - Os materiais adequados as necessidades do Serviço Público Estad al, deverão constar, do Catálogo de Material, organizado e mantido pelo DAG, o as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catalogo de Material, os gãos setoriais prestarão ao Departamento de Administração Geral a colaboração fôr solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catalogo de Material, os gãos setoriais prestarão ao Departamento de Administração Geral a colaboração fôr solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pel
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pel
 
 **Art. 30** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Administração Geral para intensificação e habiiita - ção de fornecedores perante a Administração Estadual, registro das ocorrências re lativas aos processos de aquisição de material e averiguação da idoneidade dos que
 
 **Art. 4º** - Os materiais adequados as necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Matérial, organizado e mantido pelo DAG, com as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que for solicitada, no tocante aos materiais de uso específico.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Ór gãos setoriais prestarão ao Departamento de Administração Geral a colaboração que for solicitada, no tocante aos materiais de uso específico.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos

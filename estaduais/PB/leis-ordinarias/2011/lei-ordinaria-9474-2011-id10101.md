@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica detenninado que o Departamento Estadual de Trânsito - DETRAN -, baixará instruções a serem seguidas em todo o território do Estado da Paraíba, estabelecendo prioridade no atendimento para a obtenção de Carteira Nacional de Habilitação, bem como sua renovação, aos motoristas profissionais, com preferência aos que dependem daquele documento para regular o exercício da profissão de motorista.
 
-**§ 10** As instruções de que trata o presente artigo, serão baixadas no praw de 90 (noventa) dias, a contar da data da publicação desta Lei.
+**§ 1º** As instruções de que trata o presente artigo, serão baixadas no praw de 90 (noventa) dias, a contar da data da publicação desta Lei.
 
 **§ 2°** Para que o motorista profissional que dependa da Carteira Nacional de Habilitação, para o regular exercício da profissão de motorista, tenha preferência em relação aos demais postulantes da mesma categoria, na obtenção da renovação daquele documento, deverá comprovar no ato do requerimento, por documento hábil, estar exercendo a profissão de motorista.
 

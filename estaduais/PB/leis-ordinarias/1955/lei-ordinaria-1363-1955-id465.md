@@ -25,9 +25,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Para integrarem a administração, da Campanha do Ensino Secundário, ficam criados os seguintes car - gos: Superintendente, Diretor de Cursos e Secretário:
 
-**§ 19** - O cargo de Superintendente será exere] do, cumulativamente, com o de Secretário de Educação e Saúde.
+**§ 1º** - O cargo de Superintendente será exere] do, cumulativamente, com o de Secretário de Educação e Saúde.
 
-**§ 29** - As nomeações para os cargos a que se re fere éste artigo serão feitas sem ônus para o Estado.
+**§ 2º** - As nomeações para os cargos a que se re fere éste artigo serão feitas sem ônus para o Estado.
 
 **Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Jo ão Pessoa, 18 de dezembro de 1955, 678 da Proclamação da Repúbl1 ca • mar.
 

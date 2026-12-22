@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica instituído no Estado da Paraíba o Dia do Repentista Popular, a ser celebrado, anualmente, no dia 25 de novembro.
 
-**§ 10** - Considera-se Repentista o profissional que utiliza o improviso rimado, como meio de expressão artística cantada, falada ou escrita, transmitido de imediato ou por tradição popular, assim definidos:
+**§ 1º** - Considera-se Repentista o profissional que utiliza o improviso rimado, como meio de expressão artística cantada, falada ou escrita, transmitido de imediato ou por tradição popular, assim definidos:
 
 a) cantadores e violeiros improvisadores;
 

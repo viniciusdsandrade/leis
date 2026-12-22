@@ -37,9 +37,9 @@ GOVERNO DA PARAIBA -2-
 
 **§ 1º** - As importâncias descontadas serão resti tuídas nos casos de baixa, promoção a 30 Sargento ou elevação a Artífice de 3a classe, deduzindo-se, porém, a importância da divida para com a Fazenda Estadual. Igual restituição se fará às praças qua atingirem dez (10) anos de serviço ininterrupto.
 
-**§ 20** - Não se procederá ao ressarcimento às pra ças que desertarem ou forem expulsas, revertendo, nesse caso, o depósito as reservas administrativas da Corporação.
+**§ 2º** - Não se procederá ao ressarcimento às pra ças que desertarem ou forem expulsas, revertendo, nesse caso, o depósito as reservas administrativas da Corporação.
 
-**§ 30** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adg quado processo.
+**§ 3º** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adg quado processo.
 
 **Art. 4º** - Ao Oficial de Dia è Polícia Mil1tar será abonada a etapa de ($ 20,00 (vinte cruzeiros), bem como duas à razão de ($ 18,00 (dezoito cruzeiros) cada uma aos Sargentos de de serviço no quartel, por conta da sub-consignação "Etapa paraa limentação", do Orçamento vigente.
 

@@ -45,7 +45,7 @@ VI - "Enfermagem elementar"
 
 Art. 42- Além do comparecimento regular às aulas teo ricas dessas disciplinas, os alunos serao obrigados a estágios em Hospitais, compreendendo rodízio em enfermarias de clínica médica geral, de clínica cirúrgica geral, sala de operações, centro cirúrgico, berçário e cozinha geral.
 
-**§ 12** - Durante o Curso, o estágio noturno é obrigató rio, não superior a quinze noites.
+**§ 1º** - Durante o Curso, o estágio noturno é obrigató rio, não superior a quinze noites.
 
 **§ 2º** - Os professores do Curso acompanharao os alu - nos nos estágios, obrigatoriamente.
 

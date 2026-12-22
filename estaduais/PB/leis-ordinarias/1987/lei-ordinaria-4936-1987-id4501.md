@@ -39,9 +39,9 @@ Fls. 03 classes e respectivos níveis de vencimento da Categoria Funcional Técn
 
 **Art. 4º** - O Grupo Ocupacional Auditoria e Con trole Interno - ACI-1800, destina-se a atender as necessidades de recursos humanos para a realização das atividades de Controle Inter no da Administração Direta do Poder Executivo, Direta Descentraliza da, e da Indireta.
 
-**§ 19** - Os titulares de Cargos da Categoria Fun cional Técnico de Controle Interno têm lotação fixada exclusivamente na Secretaria Especial de Controle Interno.
+**§ 1º** - Os titulares de Cargos da Categoria Fun cional Técnico de Controle Interno têm lotação fixada exclusivamente na Secretaria Especial de Controle Interno.
 
-**§ 29** - As atividades de profissões regulamenta das somente poderão ser exercidas por técnico de Controle Interno que possua a habilitação correspondente e o competente registro na respectiva entidade de fiscalização do exercício profissional.
+**§ 2º** - As atividades de profissões regulamenta das somente poderão ser exercidas por técnico de Controle Interno que possua a habilitação correspondente e o competente registro na respectiva entidade de fiscalização do exercício profissional.
 
 #### CAPÍTULO II COMPOSIÇÃO INICIAL DO GRUPO AUDITORIA E CONTROLE INTERNO
 
@@ -71,15 +71,15 @@ I - 2/3 (dois terços) das vagas existentes na classe inicial serão prenchidas 
 
 II - 1/3 (um terço) por servidores estaduais habi litados em provas de acesso.
 
-**§ 19** - Somente poderão concorrer ao acesso pre visto neste artigo os servidores que preencham os requisitos legais e regulamentares estabelecidos para o ingresso na classe inicial. da Categoria Funcional Técnico de Controle Interno - ACI-1801.
+**§ 1º** - Somente poderão concorrer ao acesso pre visto neste artigo os servidores que preencham os requisitos legais e regulamentares estabelecidos para o ingresso na classe inicial. da Categoria Funcional Técnico de Controle Interno - ACI-1801.
 
 Fls. 05
 
-**§ 29** - A época da realização e as normas disci plinadoras do acesso e do processo seletivo previsto neste artigo se rão objeto de regulamentação própria, editada por Decreto do Chete do Poder Executivo.
+**§ 2º** - A época da realização e as normas disci plinadoras do acesso e do processo seletivo previsto neste artigo se rão objeto de regulamentação própria, editada por Decreto do Chete do Poder Executivo.
 
-**§ 39** - O processo seletivo para o acesso à classe inicial da Categoria Funcional Técnico de Controle Interno - ACI-1801, deverá abranger as mesmas disciplinas, programas e provas exigidos para o ingresso nessa Categoria Funcional, e ocorrerá simultaneamen te com a realização do concurso público para o preenchimento de va gas existentes.
+**§ 3º** - O processo seletivo para o acesso à classe inicial da Categoria Funcional Técnico de Controle Interno - ACI-1801, deverá abranger as mesmas disciplinas, programas e provas exigidos para o ingresso nessa Categoria Funcional, e ocorrerá simultaneamen te com a realização do concurso público para o preenchimento de va gas existentes.
 
-**§ 49** - No caso de insuficiência de candidatos ha bilitados ao acesso, as vagas a este destinadas poderão ser preenchi das por candidatos habilitados em concurso público. CAPITULO IV PROGRESSÃO
+**§ 4º** - No caso de insuficiência de candidatos ha bilitados ao acesso, as vagas a este destinadas poderão ser preenchi das por candidatos habilitados em concurso público. CAPITULO IV PROGRESSÃO
 
 **Art. 11** - A Progressão dos ocupantes de cargos da Categoria Funcional Técnico de Controle Interno - ACI-1801 far-se-á automaticamente para o nível de vencimento imediatamente su perior àquele a que pertença o funcionário, a medida em que este for completando, respectivamente, 05, 10, 15, 20, 25 e 30 anos de servi ço público.
 
@@ -91,9 +91,9 @@ Parágrafo Único - Os candidatos estranhos ao ser viço público estadual que f
 
 Fls. 06
 
-**§ 19** - Serão considerados para a Ascensão os atributos que se refiram ao interstício na classe, formação acadêmica, habilitação, desempenho funcional e exercicio de cargos de provimen to em comissão, entre outros.
+**§ 1º** - Serão considerados para a Ascensão os atributos que se refiram ao interstício na classe, formação acadêmica, habilitação, desempenho funcional e exercicio de cargos de provimen to em comissão, entre outros.
 
-**§ 28** - A Ascensão implica no posicionamento do fun cionário no nível de vencimento correspondente ao seu tempo de serviço público, dentro da nova classe.
+**§ 2º** - A Ascensão implica no posicionamento do fun cionário no nível de vencimento correspondente ao seu tempo de serviço público, dentro da nova classe.
 
 #### CAPÍTULO VI DISPOSIÇÕES GERAIS
 

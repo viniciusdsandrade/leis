@@ -65,7 +65,7 @@ Gabinete do Governador
 
 **§ 1º** - A defasagem eventualmente apurada no período de que trata este artigo, fica, "a priori", o Poder Exe cutivo autorizado a atualizá-lo, a partir da vigência desta Lei.
 
-**§ 29** - Durante o exercício de 1994, tendo como referência o Índice Geral de Preços (IGP), o Poder Executivo praticará a correção constatada aos ingressos de recursos e dispên dios, pela variação mensal do índice considerado, trimestralmente.
+**§ 2º** - Durante o exercício de 1994, tendo como referência o Índice Geral de Preços (IGP), o Poder Executivo praticará a correção constatada aos ingressos de recursos e dispên dios, pela variação mensal do índice considerado, trimestralmente.
 
 **Art. 8º** - Fica o Poder Executivo autoriza do :
 
@@ -95,11 +95,11 @@ e) a suplementação de créditos oriunda de convênios e contratos.
 
 **Art. 9º** - A autorização contida nos inci sos 1, II; IV, do parágrafo único e suas alíneas "a", "¿" e "e" do Art. 89 des ta Lei, aplica-se também, às entidades Autárquicas, Fundações e Fun dos instituídos pelo Poder Público.
 
-**§ 10** - A abertura de crédito para atender insuficiência de dotações e ajustes Orçamentários das Entidades Au tárquicas, Fundações e Fundos será amparada por ato autorizativo e tospectivos colegiados na forma regimental. consignatório dos
+**§ 1º** - A abertura de crédito para atender insuficiência de dotações e ajustes Orçamentários das Entidades Au tárquicas, Fundações e Fundos será amparada por ato autorizativo e tospectivos colegiados na forma regimental. consignatório dos
 
 07. Gabinete do Governador
 
-**§ 29** - A criação de projeto e/ou ativida de, elemento de despesa, e abertura de receitas previstas nos inci sos II e IV do artigo 8º desta Lei, deverá ser submetida a prévia apreciação da Secretaria de Estado do Planejamento e Coordenação Geral para controle e acompanhamento programático.
+**§ 2º** - A criação de projeto e/ou ativida de, elemento de despesa, e abertura de receitas previstas nos inci sos II e IV do artigo 8º desta Lei, deverá ser submetida a prévia apreciação da Secretaria de Estado do Planejamento e Coordenação Geral para controle e acompanhamento programático.
 
 **Art. 10** - O Detalhamento da Lei Orçamentá ria Anual, respeitado o total de cada categoria de programação os respectivos valores fixados em cada nível de classificação indi cado na referida Lei, será autorizado ao Poder Judiciário e Legisla tivo remanejar no seu âmbito mediante resolução ou ato dos Poderes, sendo encaminhado para o órgão central do Sistema de Planejamento, exclusivamente para processamento, até dez dias após a publicação da Lei. Art. ll - Esta Lei entra em vigor a partir de 1º de janeiro de 1994.
 

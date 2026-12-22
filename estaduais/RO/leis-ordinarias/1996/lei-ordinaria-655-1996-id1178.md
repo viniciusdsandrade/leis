@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 655, de 20 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ?
 
 585 ftfU&»
@@ -27,11 +29,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 r- ^r i
 
-**Art. 12** - Fica instituído o programa es pecial de incentivo às exonerações e rescisões voluntárias, obser i I vadas as normas contidas na presente Lei.
+**Art. 1º** - Fica instituído o programa es pecial de incentivo às exonerações e rescisões voluntárias, obser i I vadas as normas contidas na presente Lei.
 
 **Art. 22** - Qualquer servidor público ei vil, ocupante de cargo efetivo ou emprego, poderá, no prazo de 120 (cento e vinte) dias, após a publicação desta Lei, prorroga veis por igual período, a critério dos Chefes dos Poderes Executi vo, Legislativo e Judiciário, do Tribunal de Contas do Estado e do Ministério Publico do Estado, formalizar o pedido de exonera ção ou rescisão contratual, através de requerimento dirigido ao Secretário de Estado da Administração, ou dirigentes da autarquia, ou fundação e ao órgão de recursos humanos dos Poderes Legislati vo e Judiciário e, do Tribunal de Contas e do Ministério Publico, com direito à percepção das vantagens especificadas nos parágra fos deste artigo.
 
-**§ 12** - No que se refere aos servidores regidos pela Consolidação das Leis do Trabalho-CLT, adotar-se-á o pagamento de indenização em dinheiro, de acordo com o tempo de serviço prestado ao Estado, na seguinte forma:
+**§ 1º** - No que se refere aos servidores regidos pela Consolidação das Leis do Trabalho-CLT, adotar-se-á o pagamento de indenização em dinheiro, de acordo com o tempo de serviço prestado ao Estado, na seguinte forma:
 
 I - pagamento correspondente a 03 (três) vencimentos, aos que contarem menos de 01(um) ano de tempo de ser
 
@@ -47,7 +49,7 @@ III - pagamento correspondente a 05 (cin co) vencimentos, aos que contarem de 03
 
 IV - pagamento correspondente a 06 (seis) vencimentos, aos que contarem de 06 (seis) ou mais anos de tempo de serviço.
 
-**§ 22** - Os servidores enquadrados no in ciso I do § 12 deste artigo, perceberão o seguinte:
+**§ 2º** - Os servidores enquadrados no in ciso I do § 12 deste artigo, perceberão o seguinte:
 
 I - saldo de salário;
 
@@ -57,7 +59,7 @@ III - 1/3 das férias proporcionais;
 
 IV - 132 salário proporcional.
 
-**§ 32** - Os servidores enquadrados nos in cisos II, III e IV do § 12 deste artigo perceberão o seguinte:
+**§ 3º** - Os servidores enquadrados nos in cisos II, III e IV do § 12 deste artigo perceberão o seguinte:
 
 I - saldo de salário;
 
@@ -73,7 +75,7 @@ VI - 132 salário proporcional;
 
 VII - expedição de carta de recomendação.
 
-**§ 42** - No que se refere aos servidores estatutários, adotar-se-á o pagamento de indenização em dinheiro, de acordo com o tempo de efetivo exercício prestado ao Estado, na seguinte forma:
+**§ 4º** - No que se refere aos servidores estatutários, adotar-se-á o pagamento de indenização em dinheiro, de acordo com o tempo de efetivo exercício prestado ao Estado, na seguinte forma:
 
 \_•- -•
 
@@ -91,9 +93,9 @@ V - pagamento de bonificação natalina proporcionalmente aos meses de efetivo e
 
 VI - expedição de carta de recomendação.
 
-**§ 52** - a interesse do serviço público , caberá a autoridade competente aceitar ou não os pedidos de exo neração ou rescisão espontâneas, preconizadas nesta Lei.
+**§ 5º** - a interesse do serviço público , caberá a autoridade competente aceitar ou não os pedidos de exo neração ou rescisão espontâneas, preconizadas nesta Lei.
 
-**§ 62** - Ficam mantidos os benefícios do Instituto de Previdência dos Servidores Públicos do Estado de Ron dônia-IPERON pelo prazo de 2 (dois) anos aos funcionários estatu tários e celetistas que aderirem ao Programa Especial de Incenti vo as exonerações e rescisões voluntárias.
+**§ 6º** - Ficam mantidos os benefícios do Instituto de Previdência dos Servidores Públicos do Estado de Ron dônia-IPERON pelo prazo de 2 (dois) anos aos funcionários estatu tários e celetistas que aderirem ao Programa Especial de Incenti vo as exonerações e rescisões voluntárias.
 
 Art. 32-0 pagamento da indenização de verá ser efetuado em até 02 (duas) parcelas iguais, mensais e su cessivas, vencendo a primeira no prazo de 30 (trina) dias, a par tir da publicação do ato de exoneração ou rescisão.
 

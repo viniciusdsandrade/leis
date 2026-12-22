@@ -35,7 +35,7 @@ do da Educação, através da Comissão de Moral e Civismo, proceder concurso em
 
 rifeleifti «o 0-Sr'o Oficial
 
-**§ 39** - a escolha do "Governador Mirim" já na fase inter-municipal deverá obedecer o disposto no parágrafo anterior.
+**§ 3º** - a escolha do "Governador Mirim" já na fase inter-municipal deverá obedecer o disposto no parágrafo anterior.
 
 **Art. 3º** - A escolha dos representantes ao pretendente título simbólico de "Governador Mirim", deverá ser efetivada pela Secretaria de Estado da Educação, no decorrer dos meses de agosto e setembro.
 

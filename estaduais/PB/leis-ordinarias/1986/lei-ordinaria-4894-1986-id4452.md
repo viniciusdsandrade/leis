@@ -45,7 +45,7 @@ Parágrafo Único - Durante a execução orçamentária, • Poder Executivo é 
 
 **Art. 6º** - O Poder Executivo é autorizado a abrir créditos suplementares até o limite de 40% (quarenta por cento) do total da despesa fixada nesta Lei, utilizando como recursos os de finidos nos Artigos 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
-**§ 19** - Não se incluem nos limites deste Artigo créditos abertos com recursos colocados à disposição do Estado pe la União ou outras Entidades, Nacionais ou Estrangeiras, com desti nação específica e que não tenham sido previstos no Orçamento, in
+**§ 1º** - Não se incluem nos limites deste Artigo créditos abertos com recursos colocados à disposição do Estado pe la União ou outras Entidades, Nacionais ou Estrangeiras, com desti nação específica e que não tenham sido previstos no Orçamento, in
 
 - 5 - clusive os recursos resultantes de reestimativa de transferências federais, observados os limites dos referidos recursos.
 

@@ -179,9 +179,9 @@ g) um representante da Fundação do Serviço Especial de Saúde Pú blica;
 
 h) dois representantes da previdencia social, um dos quais inte grantes da previdência social rural.
 
-**§ 10** - O titular da pasta da Saúde exercerá a função de Presidente do Conselho.
+**§ 1º** - O titular da pasta da Saúde exercerá a função de Presidente do Conselho.
 
-**§ 20** - À Assessoria de Programação e Orçamento competira a execução das atividades da Secretaria Executiva do Conselho.
+**§ 2º** - À Assessoria de Programação e Orçamento competira a execução das atividades da Secretaria Executiva do Conselho.
 
 #### CAPÍTULO VI DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 

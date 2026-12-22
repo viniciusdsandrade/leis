@@ -69,7 +69,7 @@ POLÍCIA CIVIL DE RONDONIA 32.241.021 80.444.838 48.203.817 POLICIA MILITAR DE R
 
 28.00łął POLÍCIA CIVIL DE RONDÔNIA 160.000 160.000 HOSPITAL DE BASE DE RONDÔNIA 36.013.899 36.013.899 ENCARGOS GERAIS 8.000.000 DO ESTADO 8.000.000 TOTAL 2.091.337.599 1.936.623.392 154.714.207 $ 19 - Integram o Orçamento Fiscal as do tações à conta do Tesouro, destinadas a transferências às empresas, a título de subscrição de ações, subvenções econômicas e contribui ções correntes. $ 29 - Integram o Orçamento Fiscal ou o Or gamento da Seguridade Social, conforme o vinculo institucional de cada uma das entidades, as dotações à conta do Tesouro, destinadas a transferência para as fundações, fundos e autarquias.
 
-**Art. 69** - No Orçamento de Investimento das
+**Art. 6º** - No Orçamento de Investimento das
 
 05.
 
@@ -79,9 +79,9 @@ I - DESPESA POR ÓRGÃO 1. ORÇAMENTO DE INVESTIMENTO 1.1. PODER EXECUTIVO
 
 150.000 SECRETARIA DE ESTADO DO PLANEJAMENTO E COORDENAÇÃO GERAL 1.000.000 SECRETARIA DE ESTADO DA FAZENDA 4.264.500 SECRETARIA DE ESTADO DO DESENVOL VIMENTO AMBIENTAL 197.538.900 SECRETARIA DE ESTADO DA AGRICUL TURA, INDUSTRIA E COMÉRCIO 1.422.075 TOTAL 204.375.475
 
-**Art. 70** - As fontes de receitas, para co bertura da Despesa fixada no artigo anterior, decorrentes de geração de recursos próprios, de recursos do Tesouro do Estado, de Operações de Crédito e de Convênios, Ajustes e Acordos com órgãos federais, es tão estimadas de conformidade com o seguinte desdobramento: 1.000,00 Em Cr$ FONTES DE FINANCIAMENTO DOS INVESTIMENTOS RECURSOS PRÓPRIOS 42.233.442 RECURSOS DO TESOURO DO ESTADO 70.579.075 OPERAÇÕES DE CRÉDITOS 90.967.000 CONVENIOS, AJUSTES E ACORDOS COM ÓRGÃOS FEDERAIS 595.958 TOTAL 204.375.475
+**Art. 7º** - As fontes de receitas, para co bertura da Despesa fixada no artigo anterior, decorrentes de geração de recursos próprios, de recursos do Tesouro do Estado, de Operações de Crédito e de Convênios, Ajustes e Acordos com órgãos federais, es tão estimadas de conformidade com o seguinte desdobramento: 1.000,00 Em Cr$ FONTES DE FINANCIAMENTO DOS INVESTIMENTOS RECURSOS PRÓPRIOS 42.233.442 RECURSOS DO TESOURO DO ESTADO 70.579.075 OPERAÇÕES DE CRÉDITOS 90.967.000 CONVENIOS, AJUSTES E ACORDOS COM ÓRGÃOS FEDERAIS 595.958 TOTAL 204.375.475
 
-**Art. 89** - Fica o Poder Executivo autoriza do a :
+**Art. 8º** - Fica o Poder Executivo autoriza do a :
 
 I - abrir durante o exercício de 1993, cré ditos suplementares até o limite de 30% (trinta por cento) do total da Despesa fixada no artigo 2º desta Lei, observado o dis posto na Lei Federal n° 4320, artigo 7º, inciso I e 43, de • 17 de março de 1964;
 
@@ -109,7 +109,7 @@ Lei Federal nº 4320, de 17 de março de 1964, para resguardar o cumprimento do 
 
 **§ 3º** - A abertura de Créditos Suplementa res para atender despesa com pessoal e encargos sociais não in cidirá sobre o limite previsto no inciso I, do artigo 8º desta Lei.
 
-**Art. 99** - Os valores atribuídos nesta Lei e nos quadros de detalhamento que compõem o Orçamento serão cor rigidos, antes do início da execução orçamentária, segundo a va riação do Índice Nacional de Preços ao Consumidor - INPC, limi tados à variação efetiva das receitas, no período compreendido entre os meses de agosto a dezembro de 1992, de conformidade
+**Art. 9º** - Os valores atribuídos nesta Lei e nos quadros de detalhamento que compõem o Orçamento serão cor rigidos, antes do início da execução orçamentária, segundo a va riação do Índice Nacional de Preços ao Consumidor - INPC, limi tados à variação efetiva das receitas, no período compreendido entre os meses de agosto a dezembro de 1992, de conformidade
 
 07. com o parágrafo único do artigo 7º da Lei nº 431, de 22 de ju 1ho de 1992.
 

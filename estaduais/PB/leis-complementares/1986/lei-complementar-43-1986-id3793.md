@@ -23,31 +23,31 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - O art. 44 da Lei Complementar n° 28, de 06 de julho de 1982, passa a vigorar com a seguinte redação: "Art. 44 - .....
 
-**§ 19** - Nas Comarcas da Capital e de Campina Grande servirão como substitutos três (03) Promotores de Justiça, para cada uma, designados por ordem numérica.
+**§ 1º** - Nas Comarcas da Capital e de Campina Grande servirão como substitutos três (03) Promotores de Justiça, para cada uma, designados por ordem numérica.
 
-**§ 28** - O Conselho Superior do Ministério Público fa rá a indicação, para provimento dos cargos a que se refere o parágra fo anterior, dentre os Promotores de Justiça que na segunda entrân cia, contem mais de dois (02) anos de interstício, e serão removidos na forma da lei.
+**§ 2º** - O Conselho Superior do Ministério Público fa rá a indicação, para provimento dos cargos a que se refere o parágra fo anterior, dentre os Promotores de Justiça que na segunda entrân cia, contem mais de dois (02) anos de interstício, e serão removidos na forma da lei.
 
-**§ 38** - Aos membros do Ministério Público que comple tarem o tempo para efeito de aposentadoria, serão assegurados os di reitos e vantagens conferidos aos titulares da terceira (39) entrân cia, desde que se encontrem no exercício do cargo a que alude o pará grafo primeiro deste artigo.
+**§ 3º** - Aos membros do Ministério Público que comple tarem o tempo para efeito de aposentadoria, serão assegurados os di reitos e vantagens conferidos aos titulares da terceira (39) entrân cia, desde que se encontrem no exercício do cargo a que alude o pará grafo primeiro deste artigo.
 
-**§ 49** - As atribuições administrativas previstas nes ta Lei também se estendem aos Promotores de Justiça da Capital e de Campina Grande.
+**§ 4º** - As atribuições administrativas previstas nes ta Lei também se estendem aos Promotores de Justiça da Capital e de Campina Grande.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2 31 12 / 1986 SECRETARIA DO GOVERNO Codua
 
 2.
 
-**§ 59** - Nas Comarcas onde houver mais de um Juiz, haverá tantos Promotores de Justiça quantas forem as Varas existentes, previstas no Código de Organização Judi ciária do Estado, operando-se automaticamente o provimento, à medida em que outras forem criadas ou desdobradas.
+**§ 5º** - Nas Comarcas onde houver mais de um Juiz, haverá tantos Promotores de Justiça quantas forem as Varas existentes, previstas no Código de Organização Judi ciária do Estado, operando-se automaticamente o provimento, à medida em que outras forem criadas ou desdobradas.
 
 **Art. 2º** - O art. 46 passa a vigorar com seguinte redação: "Art. 46 - ...
 
-**§ 19** - Integram a carreira do Ministério Pú blico, na primeira instância, os Promotores de Justiça bstitutos, os de la, 2a e 3a entrâncias e, na segunda, os Procuradores de Justiça.
+**§ 1º** - Integram a carreira do Ministério Pú blico, na primeira instância, os Promotores de Justiça bstitutos, os de la, 2a e 3a entrâncias e, na segunda, os Procuradores de Justiça.
 
-**§ 28** - O ingresso na carreira do Ministério público, dar-se-á por concurso público de provas e títulos, para o cargo de Promotor de Justiça Substituto, Simbolo MP-S.
+**§ 2º** - O ingresso na carreira do Ministério público, dar-se-á por concurso público de provas e títulos, para o cargo de Promotor de Justiça Substituto, Simbolo MP-S.
 
 **Art. 3º** - O art. 47 passa a vigorar com seguinte redação: "Art. 47 - ...
 
-**§ 19** - .......
+**§ 1º** - .......
 
-**§ 29** - Realizado o concurso a que se refere o parágrafo anterior, e publicado o seu resultado no Diário da Justiça do Estado, assegurar-se-ão as nomeações dos apro vados obedecido o critério de classificação.
+**§ 2º** - Realizado o concurso a que se refere o parágrafo anterior, e publicado o seu resultado no Diário da Justiça do Estado, assegurar-se-ão as nomeações dos apro vados obedecido o critério de classificação.
 
 **Art. 4º** - O art. 99 passa a vigorar com a seguinte redação: "Art. 99 - ...
 

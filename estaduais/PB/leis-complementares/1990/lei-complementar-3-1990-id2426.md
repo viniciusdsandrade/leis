@@ -55,9 +55,9 @@ GOVERNO DO ESTADO DA PARAIBA -3-
 
 **Art. 48** - Ocorrendo vaga no cargo inicial de carreira, o Procurador Geral de Justiça comunicará o fato ao Conselho Superior do Ministério Público, que determinará a abertura de concurso, publicando o edital e o programa do concurso no Diário da Justiça, por 03 (três) vezes consecutivas.
 
-**§ 19** - O prazo de inscrição é de 15 (quinze) dias, contados da primeira publicação.
+**§ 1º** - O prazo de inscrição é de 15 (quinze) dias, contados da primeira publicação.
 
-**§ 29** -
+**§ 2º** -
 
 II - Ser Bacharel em Direito.
 
@@ -73,7 +73,7 @@ II - Ser Bacharel em Direito.
 
 **Art. 63** - A promoção dos membros do Ministério Público, de entrância a entrância, bem assim a remoção e o acesso ao 29 grau, é feita pelo Procurador Geral de Justiça, alternadamente, por merecimento e antiguidade, obedecidas as formalidades estatuídas na Constituição e nesta Lei.
 
-**§ 19** - A escolha para promoção, remoção e acesso por merecimento é feita em sessão e escrutínio secretos, com a presença de dois terços (2/3) dos membros do Conselho Superior do Ministério Público, em lista tríplice, obedecendo nesta a clas sificação dos candidatos pela ordem decrescente de votos.
+**§ 1º** - A escolha para promoção, remoção e acesso por merecimento é feita em sessão e escrutínio secretos, com a presença de dois terços (2/3) dos membros do Conselho Superior do Ministério Público, em lista tríplice, obedecendo nesta a clas sificação dos candidatos pela ordem decrescente de votos.
 
 GOVERNO DO ESTADO DA PARAIBA —4~
 

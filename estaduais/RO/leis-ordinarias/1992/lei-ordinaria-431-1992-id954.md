@@ -113,7 +113,7 @@ II - o grupo de despesa a que se refere, obedecida, no mínimo, a seguinte class
 
 **§ 1°** - Na classificação da despesa quan to â sua natureza serão utilizados os códigos constantes do ane xo à Portaria SOF/SEPLAN n9 35, de 19 de agosto de 1989.
 
-**§ 29** - As categorias de programação de que trata o "caput" deste artigo serão identificados por proje tos e atividades, os quais serão integrados por título e sua indicação suscinta de metas que caracterizam o produto espera do da ação publica,
+**§ 2º** - As categorias de programação de que trata o "caput" deste artigo serão identificados por proje tos e atividades, os quais serão integrados por título e sua indicação suscinta de metas que caracterizam o produto espera do da ação publica,
 
 y \ Art. 13 - A lei orçamentária anual será integrada por:
 
@@ -169,9 +169,9 @@ IV - aquisição e instalação de equipamen tos e material permanente.
 
 ro destinados às empresas em que o Estado detenha a maioria do capital social com direito a voto, serão alocados sob a forma de subscrição de ações e subvenção econômica.
 
-**§ 19** - A subscrição de ações destinar- -se-á ao financiamento de investimentos.
+**§ 1º** - A subscrição de ações destinar- -se-á ao financiamento de investimentos.
 
-**§ 29** - Para atender ao disposto neste artigo, o Poder Executivo fica autorizado a utilizar recursos do orçamento fiscal.
+**§ 2º** - Para atender ao disposto neste artigo, o Poder Executivo fica autorizado a utilizar recursos do orçamento fiscal.
 
 CAPITULO III
 

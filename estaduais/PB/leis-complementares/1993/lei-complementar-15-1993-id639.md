@@ -83,9 +83,9 @@ C A P 1 T U L O II Dos Limites Máximos
 
 **Art. 5º** - As remunerações de Deputado Estadual, e os vencimentos de Desembargador, Conselheiro do Tribunal de Co~ tas e Procurador de Justiça, guardarão identidade de valores, não podendo ser inferiores entre si, para o fim de assegurar o disposto no inciso XV, do art. 30, e Parágrafo único, do art. 32, da Constituição do Estado.
 
-**§ 10** - Excluem-se dos vencimentos de Magistrados, membros do Ministério Público e Conselheiros do Tribunal de Con tas, para os fins de que trata este artigo, apenas as parcelas referentes aos incisos I, II, III, IV, V, VI, VII, VIII e XII do artigo anterior
+**§ 1º** - Excluem-se dos vencimentos de Magistrados, membros do Ministério Público e Conselheiros do Tribunal de Con tas, para os fins de que trata este artigo, apenas as parcelas referentes aos incisos I, II, III, IV, V, VI, VII, VIII e XII do artigo anterior
 
-**§ 20** - Quando os vencimentos de Desembargador, Co~ selheiro do Tribunal de Contas ou Procurador de Justiça, apurados na forma do Parágrafo anterior, forem superiores a remuneração do Deputado Estadual, serão reduzidos ao limite desta, ou serão complementados, na forma de adicional de isonomia, quando a ela inferiores.
+**§ 2º** - Quando os vencimentos de Desembargador, Co~ selheiro do Tribunal de Contas ou Procurador de Justiça, apurados na forma do Parágrafo anterior, forem superiores a remuneração do Deputado Estadual, serão reduzidos ao limite desta, ou serão complementados, na forma de adicional de isonomia, quando a ela inferiores.
 
 **Art. 6º** - A remuneração do Deputado Estadual será fixada pela Assembléia Legislativa, de uma legislatura para outra, atendido o disposto na Emenda Constitucional no 01/92, sen do atualizada, por Resolução, nas mesmas condições e datas em que ocorrerem reajustes para os Deputados Federais.
 
@@ -147,13 +147,13 @@ C A P 1 T U L O IV Disposições Transitórias
 
 **Art. 17** - Fica criado o Grupo Interpoderes, sob a Presidência do Secretário da Administração, e composto ainda p~ lo Secretário de Controle da Despesa Pública, um Desembargador, um Deputado, um Procurador de Justiça e um Conselheiro do Tribunal de Contas.
 
-**§ 10** - O Grupo Interpoderes encarregar-se-á de:
+**§ 1º** - O Grupo Interpoderes encarregar-se-á de:
 
 I - no prazo de trinta (30) dias da publicação des ta Lei, elaborar o anteprojeto de Lei fixando os cargos que devem guardar isonomia entre si;
 
 II - estabelecer os níveis de aumento para os cargos isonômicos que estejam recebendo vencimentos de maiores valores, respeitado o disposto no § 20 do art. 20.
 
-**§ 20** - O anteprojeto de Lei de que trata o inciso I, sera submetido a apreciação do Governador do ue encaminhará o Projeto à Assembléia Legislativa.
+**§ 2º** - O anteprojeto de Lei de que trata o inciso I, sera submetido a apreciação do Governador do ue encaminhará o Projeto à Assembléia Legislativa.
 
 -7-
 

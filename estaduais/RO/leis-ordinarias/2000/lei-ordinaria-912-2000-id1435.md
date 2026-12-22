@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 912, de 12 de julho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -, •..... '
 
 •..... \_I •••. ~.
@@ -191,7 +193,7 @@ CAPÍTULO 111 DAS DISPOSIÇÕES GERAIS
 
 **Art. 20** - A todos os membros e funcionários do Tribunal compete observar rigorosa igualdade no tratamento das partes.
 
-**§ 10** - Os julgadores e o Procurador do Estado estarão impedidos de participar do julgamento dos recursos em que tenham:
+**§ 1º** - Os julgadores e o Procurador do Estado estarão impedidos de participar do julgamento dos recursos em que tenham:
 
 I - sido autuantes nos processos;
 
@@ -201,7 +203,7 @@ I - sido autuantes nos processos;
 
 IV - parentes, consangüíneos ou afins, até o terceiro grau, interessado no litígio.
 
-**§ 20** - O impedimento deverá ser declarado pelo julgador ou pelo Procurador, podendo também ser argüido. por qualquer interessado, cabendo à Câmara, neste caso, decidir sobre a procedência da argüição.
+**§ 2º** - O impedimento deverá ser declarado pelo julgador ou pelo Procurador, podendo também ser argüido. por qualquer interessado, cabendo à Câmara, neste caso, decidir sobre a procedência da argüição.
 
 **Art. 21** - No prazo de 30 (trinta) dias, a cq regulamentação desta Lei, a Secretaria de Estado de Finanças deverá fom~~utura para que o
 

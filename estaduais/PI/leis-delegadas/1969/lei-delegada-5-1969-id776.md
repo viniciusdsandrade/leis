@@ -47,11 +47,11 @@ II - Órgãos Setoriais: Serviços de Administração Geral (SAG);
 
 III - Órgãos Regionais: Serviços Regionais de Administração Geral (SERAG).
 
-**§ 10** - Os Serviços de Administração Geral estão hierarquicamente subordinados aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençam, respectivamente.
+**§ 1º** - Os Serviços de Administração Geral estão hierarquicamente subordinados aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençam, respectivamente.
 
-**§ 20** - A orientação técnica, mediante normas e instruções, das atividades exercidas pelos órgãos setoriais e regionais do sistema é de competência do Departamento de Administração Geral.
+**§ 2º** - A orientação técnica, mediante normas e instruções, das atividades exercidas pelos órgãos setoriais e regionais do sistema é de competência do Departamento de Administração Geral.
 
-**§ 30** - Onde, por adequação de estrutura e métodos de trabalho, houver Seções de Administração Geral, quer na administração direta, quer na regionalizada, as referidas seções integram o sistema disciplinado nesta Lei.
+**§ 3º** - Onde, por adequação de estrutura e métodos de trabalho, houver Seções de Administração Geral, quer na administração direta, quer na regionalizada, as referidas seções integram o sistema disciplinado nesta Lei.
 
 **Art. 30** - A criação e implantação de órgãos regionais de administração ge ral se regem pelas normas da legislação específica sôbre administração regionalizada, sem prejuízo da ação normativa, coordenadora e de contrôle que compete ao órgão central do sistema.
 
@@ -65,11 +65,11 @@ II - Órgãos Setoriais: Serviços de Administração Geral (SAG);
 
 III - Órgãos Regionais: Serviços Regionais de Administração Geral (SERAG) •
 
-**§ 10** - Os Serviços de Administração Geral estão hierărquicamente subordinados aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençam, respectivamente.
+**§ 1º** - Os Serviços de Administração Geral estão hierărquicamente subordinados aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençam, respectivamente.
 
-**§ 20** - A orientação técnica, mediante normas e instruções, das atividades exercidas pelos órgãos setoriais e regionais do sistema é de competência do Departamento de Administração Geral.
+**§ 2º** - A orientação técnica, mediante normas e instruções, das atividades exercidas pelos órgãos setoriais e regionais do sistema é de competência do Departamento de Administração Geral.
 
-**§ 32** - Onde, por adequação de estrutura e métodos de trabalho, houver Seções de Administração Geral, quer na administração direta, quer na regionalizada, as referidas seções integram o sistema disciplinado nesta Lei.
+**§ 3º** - Onde, por adequação de estrutura e métodos de trabalho, houver Seções de Administração Geral, quer na administração direta, quer na regionalizada, as referidas seções integram o sistema disciplinado nesta Lei.
 
 **Art. 30** - A criação e implantação de órgãos regionais de administração ge ral se regem pelas normas da legislação específica sôbre administração regionalizada, sem prejuízo da ação normativa, coordenadora e de contrôle que compete ao órgão central do sistena.
 
@@ -133,11 +133,11 @@ I - Órgãos de Administração Direta: 1 - Gabinete do Diretor; 2 - Serviço M�
 
 II - Entidade de Administração Indireta: 1 - Instituto de Assistência e Previdência do Estado (IAPEP).
 
-**§ 10** - O assessoramento jurídico ao Departamento de Administração Ge ral será prestado pelo Departamento Jurídico do Estado, nos têrmos da legis lação específica.
+**§ 1º** - O assessoramento jurídico ao Departamento de Administração Ge ral será prestado pelo Departamento Jurídico do Estado, nos têrmos da legis lação específica.
 
-**§ 20** - As atividades internas de administração de pessoal, material, patrimônio móvel e serviços auxiliares, no âmbito do DAG, são exercidas por uma Seção de Administração Geral, diretamente subordinada ao Diretor do Departamento.
+**§ 2º** - As atividades internas de administração de pessoal, material, patrimônio móvel e serviços auxiliares, no âmbito do DAG, são exercidas por uma Seção de Administração Geral, diretamente subordinada ao Diretor do Departamento.
 
-**§ 30** - As atividades de programação, orçamento e organização admi - nistrativa são exercidas sob orientação tecnica de um assessor de programação e orçamento diretamente subordinado ao Diretor do DAG.
+**§ 3º** - As atividades de programação, orçamento e organização admi - nistrativa são exercidas sob orientação tecnica de um assessor de programação e orçamento diretamente subordinado ao Diretor do DAG.
 
 #### CAPÍTULO IV ESTRUTURA E COMPETÊNCIA DOS ÓRGÃOS '
 
@@ -157,11 +157,11 @@ I - Órgãos de Administração Direta: 1 - Gabinete do Diretor; 2 - Serviço M�
 
 II - Entidade de Administração Indireta: 1 - Instituto de Assistência e Previdência do Estado (IAPEP).
 
-**§ 10** - O assessoramento jurídico ao Departamento de Administração Ge ral será prestado pelo Departamento Jurídico do Estado, nos têrmos da legis lação específica.
+**§ 1º** - O assessoramento jurídico ao Departamento de Administração Ge ral será prestado pelo Departamento Jurídico do Estado, nos têrmos da legis lação específica.
 
-**§ 20** - As atividades internas de administração de pessoal, material,. patrimônio móvel e serviços auxiliares, no âmbito do DAG, são exercidas por uma Seção de Administração Geral, diretamente subordinada ao Diretor do Departamento.
+**§ 2º** - As atividades internas de administração de pessoal, material,. patrimônio móvel e serviços auxiliares, no âmbito do DAG, são exercidas por uma Seção de Administração Geral, diretamente subordinada ao Diretor do Departamento.
 
-**§ 30** - As atividades de programação, orçamento e organização admi - nistrativa são exercidas sob orientação técnica de um assessor de programação e orçamento diretamente subordinado ao Diretor do DAG.
+**§ 3º** - As atividades de programação, orçamento e organização admi - nistrativa são exercidas sob orientação técnica de um assessor de programação e orçamento diretamente subordinado ao Diretor do DAG.
 
 #### CAPÍTULO IV ESTRUTURA E COMPETÊNCIA DOS ÓRGÃOS
 

@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - O provimento das vagas correspondentes às cadei ras de cada série dar-se-á em caráter interino, classificadas no Nível F-14 , dando-se preferência àqueles que comprovem idoneidade e capacidade para o exercício do magistério secundário.
 
-**§ 19** - Serão satisfeitas, no ato da nomeação, as exigências da Lei Orgânica do Ensino Secundário.
+**§ 1º** - Serão satisfeitas, no ato da nomeação, as exigências da Lei Orgânica do Ensino Secundário.
 
-**§ 29** - Cada professor se obrigará a ministrar nove (9) au - las semanais, ficando creditado em Cr$ 60 (sessenta cruzeiros) por cada aula
+**§ 2º** - Cada professor se obrigará a ministrar nove (9) au - las semanais, ficando creditado em Cr$ 60 (sessenta cruzeiros) por cada aula
 
 PUBLICAD OFCIAL A DA 2 / 1265 Em 23/
 

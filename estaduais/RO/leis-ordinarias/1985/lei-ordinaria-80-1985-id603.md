@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 80, de 18 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \
 
 r GOVERNADORIA "^
@@ -45,9 +47,9 @@ r GOVERNADORIA "^
 
 **Art. 29** - São obrigados a proceder ã prevenção contra Febre Aftosa, Brucelose, -Tuberculose e Raiva os pro prietãrios ou pessoas que, a qualquer título, tenham em seu poder ani mais suscetíveis.
 
-**§ 19** - Todo proprietário que tiver em seu poder animais suscetíveis e que se negar a realizar o combate as en fermidades referidas neste artigo, terá seu estabelecimento interdi^ tado e assumirá as despesas com os serviços que em decorrência, fo rem realizados pela autoridade responsável pela Defesa Sanitária Ani mal.
+**§ 1º** - Todo proprietário que tiver em seu poder animais suscetíveis e que se negar a realizar o combate as en fermidades referidas neste artigo, terá seu estabelecimento interdi^ tado e assumirá as despesas com os serviços que em decorrência, fo rem realizados pela autoridade responsável pela Defesa Sanitária Ani mal.
 
-**§ 29** - 0 proprietário depositário, tran\_s portador, ou qualquer outra pessoa que tenha em seu poder animais in fectados, fica obrigado a notificar ãs autoridades sanitárias, sendo que, pelo não cumprimento desta medida, responderá na forma capitula da na legislação penal.
+**§ 2º** - 0 proprietário depositário, tran\_s portador, ou qualquer outra pessoa que tenha em seu poder animais in fectados, fica obrigado a notificar ãs autoridades sanitárias, sendo que, pelo não cumprimento desta medida, responderá na forma capitula da na legislação penal.
 
 **Art. 39** - Para os casos de Raiva dos
 
@@ -63,13 +65,13 @@ r GOVERNADORIA à
 
 perfeita conservação das mesmas e regularmente registrados no orgao responsável pela Defesa Sanitária Animal.
 
-**§ 19** - Todo aquele que comercializar va cinas contra a Febre Aftosa, Raiva, Brucelose e outras enfermidades, deverá informar, até o dia 3 (três) de cada mês, as autoridades sani tãrias, o número de doses comercializadas, bem como identificar o comprador das mesmas.
+**§ 1º** - Todo aquele que comercializar va cinas contra a Febre Aftosa, Raiva, Brucelose e outras enfermidades, deverá informar, até o dia 3 (três) de cada mês, as autoridades sani tãrias, o número de doses comercializadas, bem como identificar o comprador das mesmas.
 
-**§ 29** - A autoridade responsável pela De fesa Sanitária Animal, deverá ser comunicada com antecedência de 24 horas, sobre a chegada de vacinas para os estabelecimentos que as co mercializam, a fim de que verifiquem o estado das mesmas, no momento do desembarque.
+**§ 2º** - A autoridade responsável pela De fesa Sanitária Animal, deverá ser comunicada com antecedência de 24 horas, sobre a chegada de vacinas para os estabelecimentos que as co mercializam, a fim de que verifiquem o estado das mesmas, no momento do desembarque.
 
-**§ 39** - A comercialização de vacina con tra Brucelose so poderá ser efetuada com prescrição de médico veteri nãrio.
+**§ 3º** - A comercialização de vacina con tra Brucelose so poderá ser efetuada com prescrição de médico veteri nãrio.
 
-**§ 49** - A aplicação de vacina contra Bru celose será realizada sob supervisão de médico veterinário.
+**§ 4º** - A aplicação de vacina contra Bru celose será realizada sob supervisão de médico veterinário.
 
 **Art. 69** - Fica proibida a comercializa çao de vacinas contra enfermidades que não tenham diagnostico labora rial positivo no Estado de Rondônia.
 
@@ -77,15 +79,15 @@ perfeita conservação das mesmas e regularmente registrados no orgao responsáv
 
 **Art. 79** - Os animais quando transporta dos dentro do Estado, independente da via ou do meio utilizado, obri gatoriamente deverão estar acompanhados de certificados de vacinação contra Febre Aftosa e Brucelose, dentro do prazo de validade.
 
-**§ 19** - Em caso de transporte para fora do Estado, o documento exigido Ô o Certificado de Inspeção Sanitária Animal, expedido pelo Ministério da Agricultura, de acordo com a es pêcie transportada. k
+**§ 1º** - Em caso de transporte para fora do Estado, o documento exigido Ô o Certificado de Inspeção Sanitária Animal, expedido pelo Ministério da Agricultura, de acordo com a es pêcie transportada. k
 
 r GOVERNADORIA "^
 
-**§ 29** - 0 Certificado de Vacinação contra Brucelose poderá ser substituído, no caso de animais adultos (fêmeas), por atestado negativo do exame laboratorial desta enfermidade.
+**§ 2º** - 0 Certificado de Vacinação contra Brucelose poderá ser substituído, no caso de animais adultos (fêmeas), por atestado negativo do exame laboratorial desta enfermidade.
 
-**§ 39** - 0 produtor apresentará o Certificado de Vacinação contra Raiva, emitido pelo órgão e/ou autoridade sanitária, responsável pela área onde está localizada a sua proprie dade .
+**§ 3º** - 0 produtor apresentará o Certificado de Vacinação contra Raiva, emitido pelo órgão e/ou autoridade sanitária, responsável pela área onde está localizada a sua proprie dade .
 
-**§ 49** - Os animais destinados â exploração leiteira deverão apresentar resultados negativos ã prova intradérmi ca para diagnostico de Tuberculose.
+**§ 4º** - Os animais destinados â exploração leiteira deverão apresentar resultados negativos ã prova intradérmi ca para diagnostico de Tuberculose.
 
 **Art. 89** - Os estabelecimentos que aba tem animais ficam obrigados a exigir dos proprietários destes o Cer tificado de Vacinação contra a Febre Aftosa.
 

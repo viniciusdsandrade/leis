@@ -21,13 +21,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o a
 
 **Art. 10** - Fica o Poder Executivo autorizado a promover todos e quaisquer estudos e providências necessárias a transformar, por estritu- ra pública, em sociedade de economia mista, com maioria absoluta do Estado no respectivo capital votante, a autarquia FUNDO DE DESENVOLVIMENTO AGRÍCOLA E INDUSTRIAL (FAGRIN) .
 
-**§ 10** - A Sociedade terá sede e fôro na cidade de João Pessoa, jurisdição em todo o Estado e ficará vinculada à Secretaria Extraordinaria do Planejamento e Coordenação Econômica.
+**§ 1º** - A Sociedade terá sede e fôro na cidade de João Pessoa, jurisdição em todo o Estado e ficará vinculada à Secretaria Extraordinaria do Planejamento e Coordenação Econômica.
 
-**§ 20** - A Sociedade poderá ser constituida com capital subs crito inferior ao autorizado pelo estatuto social, sendo endossáveis as ações respectivas.
+**§ 2º** - A Sociedade poderá ser constituida com capital subs crito inferior ao autorizado pelo estatuto social, sendo endossáveis as ações respectivas.
 
-**§ 39** - O Chefe do Poder Executivo designara, por Decreto, Comissão Técnica para dirigir os trabalhos de constituição, incorporação e estruturação da sociedade.
+**§ 3º** - O Chefe do Poder Executivo designara, por Decreto, Comissão Técnica para dirigir os trabalhos de constituição, incorporação e estruturação da sociedade.
 
-**§ 49** - O Estado será representado nos atos constitutivos e nas assembléias gerais da Sociedade pelo Secretário Extraordinário do Planejamento e Coordenação Econômica.
+**§ 4º** - O Estado será representado nos atos constitutivos e nas assembléias gerais da Sociedade pelo Secretário Extraordinário do Planejamento e Coordenação Econômica.
 
 - 2 -
 
@@ -67,7 +67,7 @@ e) dotações orçamentárias específicas ou dotações orçamentárias globais
 
 **Art. 49** - Assegurada a maioria do Estado no capital votante, os recursos específicos no artigo anterior poderão ser incorporados total ou parcialmente ao capital da Sociedade ou a fundo especial que a mesma vier a constituir.
 
-**§ 10** - A incorporação do patrimônio atual do FAGRIN podera ser feita de uma só vez ou progressivamente, na medida dos interêsses da Socie dade.
+**§ 1º** - A incorporação do patrimônio atual do FAGRIN podera ser feita de uma só vez ou progressivamente, na medida dos interêsses da Socie dade.
 
 **§ 20** - Se assim o recomendarem os interêsses da Sociedade, o Covernador do Estado, mediante exposição fundamentada do Secretário Extraordinário do Planejamento e Coordenação Econômica, publicada no Diário Oficial, podera autorizar, antes da incorporação, a venda ou transferência de bens inte grantes do acêrvo do FAGRIN, fazendo incorporar ao capital da Sociedade o respectivo produto. $ 30 - A Sociedade, antes ou depois da incorporação dos bens do acêrvo do FABRIN, poderá transferir parte dêles às subsidiárias que vi qua er a constituir e nas quias detenha a maioria do capital com direito a voto.
 
@@ -111,7 +111,7 @@ e) 0,8% (oito décimos por cento) destinados ao Departamento de Assistência Té
 
 Art. 1l - Enquanto não fôr estabelecida a forma definitiva para transferência de lores de terreno nos distritos industriais de Campina Grande e João Pessoa a emprêsas interessadas na implantação, relocalização ou ampliação de indústrias, dita transferência poderá ser feita mediante a incorporação, ao capital, das mencionadas emprêsas, do valor dos lotes pretendidos ou mediante simples operação de compra e venda.
 
-**§ 10** - Será dada preferência à incorporação do valor dos lotes sob a forma de capital votante.
+**§ 1º** - Será dada preferência à incorporação do valor dos lotes sob a forma de capital votante.
 
 **§ 20** - A transferência de que trata êste artigo independe de concorrência pública e o valor de cada lote não poderá ser inferior ao do custo estimado de aquisição, acrescido de fração dos investimentos para implan tação dos distritos industriais, um e outros corrigidos, à data da aprovação da transferência, pelos índices de correção monetária aprovados pelos órgãos competentes. $ 30 - As emprêsas que optarem pela forma preferencial de
 

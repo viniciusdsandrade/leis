@@ -45,13 +45,13 @@ III - certidão negativa de proprieda de de imóvel.
 
 **Art. 3º** - Os imóveis que não forem adquiridos pelos respectivos ocupantes serão vendidos em concorrên cia pública, em acordância com o preceituado na legislação pertinen te ao Estatuto das Licitações.
 
-**Art. 49** - A venda se fará pelo preço atual do imóvel, de acordo com o parâmentro estatuído no Decreto no 4705, de 15 de junho de 1990 substituindo-se o índice ali indicado em Bônus do Tesouro Nacional-BTN, para Taxa Referencial-TR, ou ou tro que venha a sucedê-lo.
+**Art. 4º** - A venda se fará pelo preço atual do imóvel, de acordo com o parâmentro estatuído no Decreto no 4705, de 15 de junho de 1990 substituindo-se o índice ali indicado em Bônus do Tesouro Nacional-BTN, para Taxa Referencial-TR, ou ou tro que venha a sucedê-lo.
 
 **Parágrafo único** - Não serão computa dos na avaliação o valor das benfeitorias necessárias, voluptuárias ou úteis, feitas pelo funcionário ocupante do imóvel.
 
-**Art. 50** - A escritura pública de com pra e venda será devidamente lavrada em cartório, após o pagamento integral do valor arbitrado.
+**Art. 5º** - A escritura pública de com pra e venda será devidamente lavrada em cartório, após o pagamento integral do valor arbitrado.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron donia, em 30 de junho
 

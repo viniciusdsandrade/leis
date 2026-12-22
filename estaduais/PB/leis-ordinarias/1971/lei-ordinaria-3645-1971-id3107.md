@@ -39,7 +39,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 - 2 -
 
-**§ 20** - O Anexo II discrimina os cargos em comissão, os símbolos e a retribuição mensal que lhes corresponde.
+**§ 2º** - O Anexo II discrimina os cargos em comissão, os símbolos e a retribuição mensal que lhes corresponde.
 
 **§ 3º** - Os cargos em comissão serão exercidos em re gime de tempo integral, independentemente a qualquer vantagem adi - cional, permitindo-se, porém, aos seus ocupantes o exercício do ma- Fistério, nas condições previstas em lei.
 
@@ -67,7 +67,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **Art. 10** - Aos atyais servidores da Secretaria d o Tribunal de Justiça, ativos e ipativos, é concedida uma majoração de 20 (vinte por cento), com efeito a partir de 18 de stembro de 1970, calculada s8bre os seus sepários ou padrões de vencimento.
 
-**§ 12** - Os abonos anteriormente concedidos e a gratificação de representação atualmente percebida são incorporados ' aos salários ou vencimentos, para efeito do cálculo da majoração , de que trata êste artigo e para todos os fins legais, considerados extintos a partir de le de setembro de 1970.
+**§ 1º** - Os abonos anteriormente concedidos e a gratificação de representação atualmente percebida são incorporados ' aos salários ou vencimentos, para efeito do cálculo da majoração , de que trata êste artigo e para todos os fins legais, considerados extintos a partir de le de setembro de 1970.
 
 **§ 2º** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário e Sub-Secretário do Tribunal, Asses - sor de Câmara e Tesoureiro, corresponderão à retribuição mensal mencionada no Anexo II, vigorando os novos valores a partir da data da majoração de que trata o presente artigo.
 

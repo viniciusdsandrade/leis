@@ -21,9 +21,9 @@ LEI N. 3.421ł ‚ de 1º de de 1966 abril Autoriza o Govêrno do Estado a contr
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado da Paraíba autorizado a contrair empréstino interno, e/ou externo, até a quantia de () 10.000.000.000 (dez bilhões de cruzeiros), destinado a execução de obras e serviços constantes d e planos ou projetos.
 
-**§ 12** - O empréstimo de que trata esta Lei poderá ser contraído à União, através do Ministério da Fazenda, em Letras do Tesouro Macional, con resgate no prazo mínimo de 5 anos, e juros de 66 ao ano.
+**§ 1º** - O empréstimo de que trata esta Lei poderá ser contraído à União, através do Ministério da Fazenda, em Letras do Tesouro Macional, con resgate no prazo mínimo de 5 anos, e juros de 66 ao ano.
 
-**§ 22** - O plano de aplicação do empréstimo obedecerá às normas federais estabelecidas en heis, Decretos ou Regulamentos.
+**§ 2º** - O plano de aplicação do empréstimo obedecerá às normas federais estabelecidas en heis, Decretos ou Regulamentos.
 
 **Art. 28** - O empréstino externo deverá obedecer ao disposto n o
 
@@ -39,7 +39,7 @@ art. 5º - à importância oriunda do empréstino referido no ar- tiro anterior 
 
 art. 62 - lara efetivação da garantia do empréstino a que se refere o art. 49, fica o Poder Executivo tambén autorizado a emitir apólices de poder liberatório de impostos, taxas e quaisquer dívidas fiscais estadu - ais, num nontante equivalente ao valor do empréstino, acrescido dos juros e conissões.
 
-**§ 19** - às apólices de poder liberatório a que se refere êste artico serão obrigatorianente recebidas pelo Istado, mediante simples apresen tação do respectivo título às repertições arrecadadoras independentemente de qualquer formalidade especial, procedinento adninistrativo ou judicial,
+**§ 1º** - às apólices de poder liberatório a que se refere êste artico serão obrigatorianente recebidas pelo Istado, mediante simples apresen tação do respectivo título às repertições arrecadadoras independentemente de qualquer formalidade especial, procedinento adninistrativo ou judicial,
 
 § 2% - As apólices terão valor nominal de () 1.000.000 (um mi lhão de cruzeiros) cada una e serão assinadas pelo Governador do Estado e pelo Secretário das Finanças, ou pelas autoridades designadas en decreto do Poder Executivo.
 

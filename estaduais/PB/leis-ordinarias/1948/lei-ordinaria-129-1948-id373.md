@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - 0 Estado poderá, observadas as ex1- gências desta Lei, conceder pensão aos dependentes do servi dor público falecido quando em atividade ou no gôzo de aposentadoria.
 
-**§ 10** - São considerados dependentes do servidor público, para os efeitos da presente Lel :
+**§ 1º** - São considerados dependentes do servidor público, para os efeitos da presente Lel :
 
 a) a viuva e os filhos do falecido;
 
@@ -71,7 +71,7 @@ d) - pela nomeação para cargo ou função pública da União, do Estado, do Mu
 
 - 3-
 
-**§ 22** - No caso de pensão concedida conjuntamente à viuva e filhos do servidor, metade caberá àquela e Esta última será dividida, a outra metade a éstes. quotas iguais, pelo número de filhos, as quais irão se extinguindo à proporção que forem êles perdendo direito à - pensão.
+**§ 2º** - No caso de pensão concedida conjuntamente à viuva e filhos do servidor, metade caberá àquela e Esta última será dividida, a outra metade a éstes. quotas iguais, pelo número de filhos, as quais irão se extinguindo à proporção que forem êles perdendo direito à - pensão.
 
 **Art. 4º** - O valor da pensão não poderá exceder de dois terços (2/3) dos vencimentos, salários ou proventos do servidor ou inativo.
 
@@ -79,7 +79,7 @@ d) - pela nomeação para cargo ou função pública da União, do Estado, do Mu
 
 **§ 1º** - Na inexistência de viuva e filho do servidor, terão direito à pensão integral o pai inválido ou a mãe, observadas as exigências da presente Lei.
 
-**§ 22** - Se o servidor deixar pensão do Monte - pio ou de outra instituição de previdência e for esta infe rior aos vencimentos que percebia o falecido, o Estado con cederá uma pensão de valor igual à diferença entre a impor tância da pensão deixada e os vencimentos integrais do car go ou posto.
+**§ 2º** - Se o servidor deixar pensão do Monte - pio ou de outra instituição de previdência e for esta infe rior aos vencimentos que percebia o falecido, o Estado con cederá uma pensão de valor igual à diferença entre a impor tância da pensão deixada e os vencimentos integrais do car go ou posto.
 
 **§ 3º** - Terão direito à pensão integral pre - vista nêste artigo os beneficiários do servidor falecido em virtude de moléstia comprovadamente contraida em exercicio ão trabalho.
 

@@ -43,11 +43,11 @@ Publícada no DIáRiO OFICIAL de 29 de janeiro corrente. SECRETARIa DO GUTEINO, 
 
 **Art. 6º** - Vetado.
 
-**Art. 79** - Fica o Governador do Estado auto rizado a abrir o crédito necessário à execução da presente lei.
+**Art. 7º** - Fica o Governador do Estado auto rizado a abrir o crédito necessário à execução da presente lei.
 
-**Art. 80** - Esta lei entrará em vigor na data de sua publicação.
+**Art. 8º** - Esta lei entrará em vigor na data de sua publicação.
 
-**Art. 92** - Revogan-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de janeiro de 1950; 622 da Proclamação da - Republica. 7asiofaniadal VÉTO PARCIAL Ao sancionar o projeto de lei n° 169, de 1949, que concede aumento de vencimentos e salarios aos ser
+**Art. 9º** - Revogan-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de janeiro de 1950; 622 da Proclamação da - Republica. 7asiofaniadal VÉTO PARCIAL Ao sancionar o projeto de lei n° 169, de 1949, que concede aumento de vencimentos e salarios aos ser
 
 6. vidores estaduais, faço uso da prerrogativa que me é conferi da pelo art. 33, § 10, da Constituição do Estado, para vetar diversos dispositivos do referido projeto, pelas razões que passo a expôr. O projeto é, em parte, inconstitucional. Em primeiro lugar, porque aumenta vencimentos de funcionários de padrões excluídos da proposta encaminhada à Assembléia Le gislativa, com a mensagem do executivo datada de 20 de dezem bro próximo findo, e, por conseguinte, independentemente da Iniclativa do Governador do Estado, ao contrário do que dispõe o art. 32, parágrafo único, da Constituição Estadual. Em segundo lugar, porque elevará a despesa com o funcionalismo a mais de 76% das rendas do Estado, com violação do preceito contido no art. 44 da Constituição, em virtude do qual essa percentagem não poderá exceder de 60%. O projeto de lei n° 169 é, tambem em parte, contrário ao interêsse publico, porque cria encargo no seu total superior às possibilidades financeiras do Estado. Por tais motivos é que véto parcialmente o projeto de lei ne 169, ou seja :
 

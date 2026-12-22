@@ -131,7 +131,7 @@ XXIX - VETADO;
 
 XXX - VETADO;
 
-**§ 19** - Os membros e suplentes do Con selho Estadual de Saúde-CES serão nomeados pelo Governador do Esta do, mediante indicação dos respectivos titulares das entidades ou órgãos.
+**§ 1º** - Os membros e suplentes do Con selho Estadual de Saúde-CES serão nomeados pelo Governador do Esta do, mediante indicação dos respectivos titulares das entidades ou órgãos.
 
 § 2e - Os órgãos e entidades refer^L dos neste artigà\ poderão, a qualquer tempo, propor por intermédio do Secretário del^Es^tado da Saúde, a substituição dos seus respecti vos representante
 
@@ -149,15 +149,15 @@ res do Conselho Estadual de Saúde-CES, as demais entidades de âmbi to Estadual
 
 Art. 59-0 Conselho reunir-se-ã, or dinariamente, uma vez por mês e extraordinariamente quando convoca do pelo Presidente ou â requerimento da maioria dos seus membros.
 
-**§ 19** - As sessões plenárias do Conse lho Estadual de Saúde-CES instalar-se-ão com presença da maioria dos seus membros que deliberarão, pela maioria dos votos dos pre sentes.
+**§ 1º** - As sessões plenárias do Conse lho Estadual de Saúde-CES instalar-se-ão com presença da maioria dos seus membros que deliberarão, pela maioria dos votos dos pre sentes.
 
-**§ 29** - Cada membro terá direito a um voto.
+**§ 2º** - Cada membro terá direito a um voto.
 
-**§ 39** - 0 Presidente do Conselho Esta dual de Saúde-CES terá, além do voto comum, o de qualidade, bem assim a prerrogativa de deliberar "ad-referendum" do Plenário.
+**§ 3º** - 0 Presidente do Conselho Esta dual de Saúde-CES terá, além do voto comum, o de qualidade, bem assim a prerrogativa de deliberar "ad-referendum" do Plenário.
 
-**§ 49** - As decisões do Conselho Esta dual de Saúde-CES serão consubstanciadas em Resoluções.
+**§ 4º** - As decisões do Conselho Esta dual de Saúde-CES serão consubstanciadas em Resoluções.
 
-**§ 59** - As sessões plenárias ordiná rias e extraordinárias do Conselho Estadual de Saúde-CES, deverão ter divulgação ampla e acesso assegurado ao público.
+**§ 5º** - As sessões plenárias ordiná rias e extraordinárias do Conselho Estadual de Saúde-CES, deverão ter divulgação ampla e acesso assegurado ao público.
 
 **Art. 69** - Atuará como Secretário do Conselho Estadual de Saúde, 01 (um) técnico da Secretaria de Esta do da Saúde, ind^d^ado pelo Secretário.
 

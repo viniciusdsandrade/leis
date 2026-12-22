@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e
 
 **Art. 1º** - Os cargos integrantes do Quadro Permanente do Estado, para cujo ingresso ou desempenho seja exigido diploma de curso superior, passam a ficar vinculados à seguinte escala especial de símbolos pró prios e valores mensais: Símbolos Vencimentos (Cr$) UN-1 280. 000 UN -2 300. 000 UN -3 320.000 UN-4 340.000 UIN -5 360.000
 
-**§ 19** - Incluem-se na escala de que trata êste artigo, os car gos técnico-cientificos (de carreira e isolado), ora existentes, ou que venham a ser criados, pertinentes aos seguintes grupos ocupacionais: Medicina, Direi-
+**§ 1º** - Incluem-se na escala de que trata êste artigo, os car gos técnico-cientificos (de carreira e isolado), ora existentes, ou que venham a ser criados, pertinentes aos seguintes grupos ocupacionais: Medicina, Direi-
 
 PUBLICADO NO D. OFICIAL DESTA DAJA
 
@@ -31,7 +31,7 @@ PUBLICADO NO D. OFICIAL DESTA DAJA
 
 - 2 - to, Engenharia e Arquitetura, Química, Odontologia, Agronomia, Veterinária, Economia e Finanças, Serviço Social e Enfermagem (de alto padrao), Filosofia, Ciúncias e Letras, e Educação Física.
 
-**§ 29** - Excluem-se, todavia, da escala aqui instituida os cargos da Magistratura, Ministério Público, Justiça Militar e os a eles e - quiparados por lei, os quais continuarão vinculados ao símbolo PJ, nos têrmos do art. 1°, da Lei nº 2.934, de 19 de novembro de 1962, alterado pe lo art. 12, da Lei n° 3. 218, de 24 de novembro de 1964.
+**§ 2º** - Excluem-se, todavia, da escala aqui instituida os cargos da Magistratura, Ministério Público, Justiça Militar e os a eles e - quiparados por lei, os quais continuarão vinculados ao símbolo PJ, nos têrmos do art. 1°, da Lei nº 2.934, de 19 de novembro de 1962, alterado pe lo art. 12, da Lei n° 3. 218, de 24 de novembro de 1964.
 
 **§ 3º** - Excluem-se, também, da escala mencionada, os funcionários que, embora portadores de diploma de curso superior, ocupem cargos para cujo provimento não é exigido, taxativamente, curso de nível universitário.
 
@@ -39,7 +39,7 @@ PUBLICADO NO D. OFICIAL DESTA DAJA
 
 **§ 1º** - Considera-se, também, como técnico ou científi - co o cargo para cujo exeracio seja exigida habilitação em curso legalmente classificado como técnico, de grau ou de nível superior de ensino.
 
-**§ 29** - Em face da conceituação aqui estabelecida, a sim ples denominação de 'técnico" ou "científico" não caracteriza como tal o cargo que não satisfizer, rigorosamente, às condiçoes dêste e do artigo anterior.
+**§ 2º** - Em face da conceituação aqui estabelecida, a sim ples denominação de 'técnico" ou "científico" não caracteriza como tal o cargo que não satisfizer, rigorosamente, às condiçoes dêste e do artigo anterior.
 
 **Art. 3º** - É fixado o seguinte critério geral de reajusta -
 
@@ -65,9 +65,9 @@ c) símbolo UN-4, para os de curso universitario de duraçao i - gual ou superio
 
 **Art. 6º** - Os cargos isolados, de provimento efetivo, de nível universitário, de Engenheiro, Químico, Farmacéutico, Veterinário , Assistente Social, Enfermeiro (de alto padrao), Professor (licenciado de E\_ ducação Física) e Professor (licenciado de Filosofia, Ciências e Letras), se rão enquadrados de acôrdo com o critério estabelecido no art. 4º, dêste diploma.
 
-**§ 19** - Para o enquadramento no cargo de Professor é in dispensável o respectivo registro prévio, como tal, no órgão competente do Ministério da Educação e Cultura, de conformidade com os têrmos da Le - gislaçao federal em vigor.
+**§ 1º** - Para o enquadramento no cargo de Professor é in dispensável o respectivo registro prévio, como tal, no órgão competente do Ministério da Educação e Cultura, de conformidade com os têrmos da Le - gislaçao federal em vigor.
 
-**§ 29** - O simples Exame de Suficiência, embora registra do no MEC, nao confere ao Professor dele portador a prerrogativa de titula
+**§ 2º** - O simples Exame de Suficiência, embora registra do no MEC, nao confere ao Professor dele portador a prerrogativa de titula
 
 - 5 - do de nível universitário, nem caracteriza, por si só, como "técnico", "ci - entífico", ou "artístico" o cargo preenchido ou a preencher por seu atual ou futuro ocupante.
 

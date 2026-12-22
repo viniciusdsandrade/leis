@@ -33,7 +33,7 @@ Art. l' Os responsáveis pelas farmácias e drogarias estabelecidas no Estado da
 
 **Art. 2°** O descumprimento do disposto nesta Lei sujeitará os responsáveis ao pagamento de multa, correspondente a 10 (dez) salários mínimos, não os desobrigando da afixação da referida placa.
 
-**§ 10** Em caso de reincidência, o valor da multa será aplicada em dobro.
+**§ 1º** Em caso de reincidência, o valor da multa será aplicada em dobro.
 
 **§ 2°** Independentemente da sanção prevista no caput deste artigo, os responsáveis pelos estabelecimentos de que trata esta Lei, terão o prazo de 30 ( trinta) dias para procederem a afixação da placa, sob pena de receberem novas multas. (Ú
 

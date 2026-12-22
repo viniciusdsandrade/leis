@@ -45,11 +45,11 @@ e as formas de lançamento e cobrança da Contribuição limites a ser exigida d
 
 **Art. 109** - A lavratura de auto de infração ou de representação é de competência dos Agentes Fiscais da Fazenda Estadual, com exercício nas repartições fiscais, confor me as infrações sejam apuradas nos serviços externo ou inter no de fiscalização, na forma do Regulamento.
 
-**§ 19** - As incorreções ou omissões não acarre - tam a nulidade do processo, quando dele constarem elementos suficientes para determinar com segurança a natureza da infra ção e a pessoa do infrator.
+**§ 1º** - As incorreções ou omissões não acarre - tam a nulidade do processo, quando dele constarem elementos suficientes para determinar com segurança a natureza da infra ção e a pessoa do infrator.
 
 E.P. GABINETE DO GOVERNADOR - 3 -
 
-**§ 29** - A competência de que trata o "caput" des te artigo poderá ser extensiva aos funcionários da Secretaria das Finanças, para isto credenciados, de acordo com o que dispuser o regulamento.
+**§ 2º** - A competência de que trata o "caput" des te artigo poderá ser extensiva aos funcionários da Secretaria das Finanças, para isto credenciados, de acordo com o que dispuser o regulamento.
 
 **Art. 28** - Aos artigos 10, 15, 24, 58 e 106, da
 

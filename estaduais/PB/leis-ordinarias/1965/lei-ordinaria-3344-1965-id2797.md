@@ -35,13 +35,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - Os atuais cargos e funções de Departamen to de Publicidade serão reestruturados de acôrdo com as normas e critérios fixados na presente Lei.
 
-**§ 18** - No prazo de 30 (trinta) dias, a contar da publicação desta Lei, o Poder Executivo baixará decreto estabele cendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
+**§ 1º** - No prazo de 30 (trinta) dias, a contar da publicação desta Lei, o Poder Executivo baixará decreto estabele cendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
 § 2ª - O enquadramento será feito por um Grupo de Trabalho designado pelo Chefe do Poder Ixecutivo, constituído de 2 (dois) servidores do Departamento de Publicidade, sob a presidência de 1 (um) técnico da Secretaria de Estado da Administra - ção Geral, todos servidores estáveis, escolhidos dentre aquêles de reconhecida experiência em assuntos de administração no Servi ço Público.
 
 **§ 3º** - No enquadramento serão observados os critérios de natureza, complexidade e gráu de responsabilidade das ta refas específicas desempenhadas, atualmente, em cada caso concre to.
 
-**§ 42** - Baixado o decreto de que trata o § 19, dêste artigo, o órgão competente da Secretaria de Estado da Administra ção Geral fará a apostila declaratória da classificação, nos títulos dos servidores nominalmente relacionados.
+**§ 4º** - Baixado o decreto de que trata o § 19, dêste artigo, o órgão competente da Secretaria de Estado da Administra ção Geral fará a apostila declaratória da classificação, nos títulos dos servidores nominalmente relacionados.
 
 **Art. 5º** - Serão, também, apostilados os títulos dos servidores inativos, para efeito da revisão de proventos assegurada na Lei nº 1.851, de 10 de setembro de 1958. Paragrafo unico - Quando o cargo em que foi aposen tado o servidor não tiver correspondente na classificação estabe
 

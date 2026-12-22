@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Lei n° 952, de 5 de novembro de 1953.
 
-**§ 19** - Os filhos do sexo masculino que atingirem a maiori dade, e bem assim as do sexo feminino que contraírem matrimônio civil, per - derão o direito à pensão de que trata o art. 19, desta Lei.
+**§ 1º** - Os filhos do sexo masculino que atingirem a maiori dade, e bem assim as do sexo feminino que contraírem matrimônio civil, per - derão o direito à pensão de que trata o art. 19, desta Lei.
 
 **§ 2º** - Para os efeitos dêste art. 1º, será levado em con - ta, no calculo da elevação da pensão de que se trata, o critério preceituado no
 

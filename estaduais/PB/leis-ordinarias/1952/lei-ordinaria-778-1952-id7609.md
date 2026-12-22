@@ -63,7 +63,7 @@ III- Receita Extraordinária
 
 **§ 1°** - Entende-se por unidade administrativa, pa ra fins orçamentários, o agrupamento de serviços subordinados imedia tamente à direção geral.
 
-**§ 28** - As dotações serão distribuidas, no que coy ber, atendida a natureza da autarquia, pelos seguintes elementos:
+**§ 2º** - As dotações serão distribuidas, no que coy ber, atendida a natureza da autarquia, pelos seguintes elementos:
 
 - 80 - - 3 -
 
@@ -219,13 +219,13 @@ VI - As contas de compensação.
 
 - g - - 86 - 48 dêste artigo, as aquisições de material ou a execução de obras • serviços deverão ser feitas por contrato, mediante concorrência pú blica ou limitada.
 
-**§ 12** - A concorrência pública efetuar-se-á medi ante publicação pela imprensa, ou en boletin comercial, ou pola afi ração de edital em lugar de livre acesso ao público.
+**§ 1º** - A concorrência pública efetuar-se-á medi ante publicação pela imprensa, ou en boletin comercial, ou pola afi ração de edital em lugar de livre acesso ao público.
 
-**§ 28** - Sera obrigatória a concorrência pública sempre que a despesa, embora parcelada for de importancia superior a 0$ 50.000,00 (cinquenta m11 cruzeiros).
+**§ 2º** - Sera obrigatória a concorrência pública sempre que a despesa, embora parcelada for de importancia superior a 0$ 50.000,00 (cinquenta m11 cruzeiros).
 
 § 3e - A conoorrência limitada realizar-se-á por meio de correspondência, ou pelo registro de preços.
 
-**§ 48** - Poderá ser dispensada a concorrência, fa zendo-se, nesse caso, apenas coleta de preços: 1 - para a aquisição de materiais ou gêneros que constituam objeto de privilégio ou que só possam ser adquiridos do produtor ou de seus representantes; 2 - para as aquisições feitas a entidades públicas; 3 - para as aquisições de caráter urgente, até o valor de G$ 15.000,00 (quinze mil oruzeiros), quando não aduissível a demora exigida dos prazos de concorrência, mediante consultas re - gistradas em livro especial.
+**§ 4º** - Poderá ser dispensada a concorrência, fa zendo-se, nesse caso, apenas coleta de preços: 1 - para a aquisição de materiais ou gêneros que constituam objeto de privilégio ou que só possam ser adquiridos do produtor ou de seus representantes; 2 - para as aquisições feitas a entidades públicas; 3 - para as aquisições de caráter urgente, até o valor de G$ 15.000,00 (quinze mil oruzeiros), quando não aduissível a demora exigida dos prazos de concorrência, mediante consultas re - gistradas em livro especial.
 
 **Art. 469** - As entidades autárquicas se regerao , quanto ao empenho da despesa, bem assim quanto à concessão • processos de adiantamentos e suprimentos e respectivas prestações de con - tas, polas normas vigentes para a Administração direta, no que coube ren.
 
@@ -273,11 +273,11 @@ III - o regime de trabalho, de acôrdo com a natureza da atividade exercida pela
 
 - 12 - - 89 - que trata o artigo anterior serão extintos à medida que vagarem ob - servado o disposto nos parágrafos seguintes:
 
-**§ 12** - Tratando-se de cargos de carreira, a ex - tinçao se fará pelos de menores vencimentos, garantidas as promoções aos atuaie ocupantes, na forma da legislação que vigorar.
+**§ 1º** - Tratando-se de cargos de carreira, a ex - tinçao se fará pelos de menores vencimentos, garantidas as promoções aos atuaie ocupantes, na forma da legislação que vigorar.
 
-**§ 22** - Os cargos isolados serão extintos com a vacância, independentemente de qualquer condição.
+**§ 2º** - Os cargos isolados serão extintos com a vacância, independentemente de qualquer condição.
 
-**§ 38** - Extintos os cargos referidos nos parágrafos anteriores, criar-se-ão, se necessário, funções correspondentes, no regime estabelecido pelos artigos 49 e 52.
+**§ 3º** - Extintos os cargos referidos nos parágrafos anteriores, criar-se-ão, se necessário, funções correspondentes, no regime estabelecido pelos artigos 49 e 52.
 
 **Art. 552** - Além dos extranumerários, destinados à execução de serviços que correspondam às atribuições dos cargos • carreiras dos quadros da Administração direta admitirão as autarquias:
 
@@ -313,9 +313,9 @@ b) o pessoal para obras, destinado à prestaçuo de serviço relacionado com emp
 
 **Art. 622** - Haverá nas autarquias fiscalizaçao por manente da execução orçamentária, bem assim das contas dos responsáveis que houverem recebido, administrado, arrecadado e dispendido di nheiros, depósitos de terceiros ou valores e bens de qualquer espé - cie.
 
-**§ 12** - A fiscalização a que aludo êsse artigo , consistirá no exame aritmético e contábil, na confrontação dos documentos e na verificação de haverem ou não sido observadas as disposi ções de lei relativas à receita e à despesa.
+**§ 1º** - A fiscalização a que aludo êsse artigo , consistirá no exame aritmético e contábil, na confrontação dos documentos e na verificação de haverem ou não sido observadas as disposi ções de lei relativas à receita e à despesa.
 
-**§ 28** - Os contratos em que forem partes as autar quias estarão sujeitos ao exame da legalidade e do mérito, nos ter - mos desta lei. Secção III Dos órgãos de contrôle
+**§ 2º** - Os contratos em que forem partes as autar quias estarão sujeitos ao exame da legalidade e do mérito, nos ter - mos desta lei. Secção III Dos órgãos de contrôle
 
 **Art. 63°** - Funcionará, permanente, en cada au - tarquia, uma Comissão de Contas constituida dos seguintes membros:
 
@@ -325,11 +325,11 @@ a) 2 (dois) funcionários da Secretaria des Finan ças , dos quais um será obri
 
 b) 1 (um) Contador, ou funcionário, lotado Secção de Contabilidade da Secretaria do Estado a qual, pelos seus objetivos específicos, estiver ligada a autarquia.
 
-**§ 19** - O Presidente do Conselho da autarquia designará um funcionário pertencente ao seu órgão de contabilidade para acompanhar os trabalhos da Comissão de Contas, prestando-lhes os esclarecimentos que forem julgados necessários; designará, outrossim, os funcionários de que a mesma Comissão necessitar para os seus serviços de expediente.
+**§ 1º** - O Presidente do Conselho da autarquia designará um funcionário pertencente ao seu órgão de contabilidade para acompanhar os trabalhos da Comissão de Contas, prestando-lhes os esclarecimentos que forem julgados necessários; designará, outrossim, os funcionários de que a mesma Comissão necessitar para os seus serviços de expediente.
 
-**§ 28** - A designação dos funcionários que deverão integrar a Comissao de Contas cabera aos Secretários de Estado aos quais estiverem subordinados.
+**§ 2º** - A designação dos funcionários que deverão integrar a Comissao de Contas cabera aos Secretários de Estado aos quais estiverem subordinados.
 
-**§ 38** - Os Membros da Comissão de Contas poderão ser subetituidos, em conjunto ou separadamente, em qualquer tempo, a Juizo das autoridades que os houverem designado não podendo, porém, qualquer dêles, servir por prazo superior a três anos na nesma autar quia.
+**§ 3º** - Os Membros da Comissão de Contas poderão ser subetituidos, em conjunto ou separadamente, em qualquer tempo, a Juizo das autoridades que os houverem designado não podendo, porém, qualquer dêles, servir por prazo superior a três anos na nesma autar quia.
 
 **§ 4º** - Caberá a cada um dos Membros da Comissão de Contas a gratificação de função que for estabelecida, devendo a despesa onerar as verbas próprias da autarquia.
 
@@ -355,11 +355,11 @@ Art. 65% - Serão designados pelos Secretários de Estado aos quais se subordina
 
 **Art. 668** - Fica criada, na Contadoria Geral do Estado, da Secretaria das Finanças, mais uma Secção, que se denomina rá Secção de Autarquias.
 
-**§ 12** - Além das atribuições que são expressamente conferidas por esta Lei à Contadoria Geral do Estado, como órgão da Secretaria das Finanças, caberá à Secção criada neste artigo, e -
+**§ 1º** - Além das atribuições que são expressamente conferidas por esta Lei à Contadoria Geral do Estado, como órgão da Secretaria das Finanças, caberá à Secção criada neste artigo, e -
 
 - 17 - - 94 - xercer açao normativa em tudo o que disser respeito a contabilidade e orçamento das autarquias, estabelecendo planos de contas, padrões • modelos a serem adotados.
 
-**§ 28** - Compete, ainda, à Secção criada neste ar tigo, elaborar instruções especiais, sujeitas à aprovação do Secretário das Finanças, que permitam a aplicaçao das normas gerais desta Lei, considerado o tipo de cada uma das autarquias, do ponto de vista da arrecadação da receita quando houver, e do processo da des pesa.
+**§ 2º** - Compete, ainda, à Secção criada neste ar tigo, elaborar instruções especiais, sujeitas à aprovação do Secretário das Finanças, que permitam a aplicaçao das normas gerais desta Lei, considerado o tipo de cada uma das autarquias, do ponto de vista da arrecadação da receita quando houver, e do processo da des pesa.
 
 § 3ª - Fica criado, no Quadro da Secretaria das Pinanças, mais uma função gratificada de Chefe de Secção, com a gra tificação igual aos das demais Secçoes da mesma Contadoria. Capitulo II Do contrôle extraordinário
 
@@ -367,17 +367,17 @@ Art. 65% - Serão designados pelos Secretários de Estado aos quais se subordina
 
 **Art. 689** - Quando ocorreren fatos de gravidade tal que compromete a própria finalidade da autarquia, o contrôle ex traordinário terá o caráter subetitutivo, importando em intervenção.
 
-**§ 18** - A intervenção será feita por tempo deter minado e dependerá de decreto fundamentado do Governador do Estado.
+**§ 1º** - A intervenção será feita por tempo deter minado e dependerá de decreto fundamentado do Governador do Estado.
 
-**§ 28** - Enquanto perdurar êsse contrôle, a autorização interventora, que dererá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a quem couber a direçao administrativa da autarquia, podendo praticar os atos que lhe couberem, inclusive os de naturesa disciplinar.
+**§ 2º** - Enquanto perdurar êsse contrôle, a autorização interventora, que dererá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a quem couber a direçao administrativa da autarquia, podendo praticar os atos que lhe couberem, inclusive os de naturesa disciplinar.
 
-**§ 38** - No decurso da intervenção fica suspenso qualquer outro contrôle sobre a autarquia.
+**§ 3º** - No decurso da intervenção fica suspenso qualquer outro contrôle sobre a autarquia.
 
 - 18 - - 95 -
 
-**§ 48** - A autoridade interventora ficará direta - mente subordinada ao Governador do Estado.
+**§ 4º** - A autoridade interventora ficará direta - mente subordinada ao Governador do Estado.
 
-**§ 58** - Além das atribuições administrativas que competem a autoridade substituida, incumbirá a autoridade interven - tora:
+**§ 5º** - Além das atribuições administrativas que competem a autoridade substituida, incumbirá a autoridade interven - tora:
 
 a) apresentar relatórios parciais e o final de sua gestao, sugerindo as medidas que lhe parecerem indicadas a norma lidade e eficiência dos serviços;
 
@@ -407,11 +407,11 @@ a) em cinco (5) anos, quanto aos atos de quere correrem efeitos patrimoniais;
 
 b) em cento e vinte (120) dias nos demais ca - 508.
 
-**§ 12** - As reclamações e os recursos, quando ca bíveis e apresentados dentro dos prazos de que trata êste artigo in terrompem a prescrição, até duas vezes, ao máximo, determinando a contagem de novos prazos a partir da data em que houve a publica - ção oficial do despacho denegatório ou restritivo do pedido.
+**§ 1º** - As reclamações e os recursos, quando ca bíveis e apresentados dentro dos prazos de que trata êste artigo in terrompem a prescrição, até duas vezes, ao máximo, determinando a contagem de novos prazos a partir da data em que houve a publica - ção oficial do despacho denegatório ou restritivo do pedido.
 
-**§ 28** - Enquanto, porém, não presorito ou decai do civilmente o direito pleiteado pela parte, poderá a autoridad • administrativa conhecer do pedido.
+**§ 2º** - Enquanto, porém, não presorito ou decai do civilmente o direito pleiteado pela parte, poderá a autoridad • administrativa conhecer do pedido.
 
-**§ 38** - Na hipótese do parágrafo anterior, será obrigatória a audiência da Procuradoria Geral do Estado, que emiti rá fundamentado parecer jurídico sôbre a espécie.
+**§ 3º** - Na hipótese do parágrafo anterior, será obrigatória a audiência da Procuradoria Geral do Estado, que emiti rá fundamentado parecer jurídico sôbre a espécie.
 
 ### TÍTULO VII DISPOSIÇÕES GERAIS E TRAMITÓRIAS
 

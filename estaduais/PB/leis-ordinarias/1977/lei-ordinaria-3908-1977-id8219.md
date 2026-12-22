@@ -181,7 +181,7 @@ de preferência oficiais superiores designados pelo Comandante-Geral.
 
 **Art. 25** - A promoção por bravura é efetivada nas operações policiais-militares realizadas em tempo de paz ou na vigência de est8do de guerre e será consubstanciada por ato do Governador do Estado.
 
-**§ 19** - o ato de bravura , considerado altamente meritório, é apurado em investigação sumária procedida por um Conselho Especial, para este fim designado pelo Governador do Estado e por proposta do Comandante Ge- '\ · ral.
+**§ 1º** - o ato de bravura , considerado altamente meritório, é apurado em investigação sumária procedida por um Conselho Especial, para este fim designado pelo Governador do Estado e por proposta do Comandante Ge- '\ · ral.
 
 S - Na promoção por bravure não se eplicom as exigên - das para 6 promoção por outro critério , estllbelecidas nesta Lei.
 
@@ -193,7 +193,7 @@ a) em ação de manutenção da ordem pública,
 
 b) em conseqüência de ferimento recebido na menutenção da ordem pública. ou doença, moléstia ou enfermidade contraídas nesta situação, ou que nelas tenham sua causa eficiente: e e l em acidente de serviço definido pelo Governador do Est!! do ou em conseQuância de doença, moléstia ou enfennidade que nele tenham causa eficiente. § 1 9 - O oficial será também promovido se , eo felecer, satisfazia as condições de acesso e integrava a faixa dos que concorrem à pro1n\_2\_ ção pelos critérios de antiguidade ou merecimento.
 
-**§ 29** - A promoção que resultar de qualquer das situações estabelecidas nas letras "a", "b'" e "c" independerá daquela prevista no pari grafo anterior. f 39 - Os casos de morte em conseqüência de doença, moléstia ou enfermidade referidos neste artigo, serão comprovados por atestado de or:Cge'l'I, inquérito sanitário de origem, sendo os termos de acidente. baixa ao hospital. papeletas de tratamento nas enfermarias e hospitais, e os registros de baixa, utilizados como meios subsidiários pare esclarecer a situação.
+**§ 2º** - A promoção que resultar de qualquer das situações estabelecidas nas letras "a", "b'" e "c" independerá daquela prevista no pari grafo anterior. f 39 - Os casos de morte em conseqüência de doença, moléstia ou enfermidade referidos neste artigo, serão comprovados por atestado de or:Cge'l'I, inquérito sanitário de origem, sendo os termos de acidente. baixa ao hospital. papeletas de tratamento nas enfermarias e hospitais, e os registros de baixa, utilizados como meios subsidiários pare esclarecer a situação.
 
 í 49 - No caso de falecimento do oficial, a promoção por bravura exclui a promoção "post-mortem'". que resultaria dae conseq~ências do ato de bravura .
 

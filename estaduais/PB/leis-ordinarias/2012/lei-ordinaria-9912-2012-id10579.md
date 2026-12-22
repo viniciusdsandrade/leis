@@ -55,7 +55,7 @@ norma não é condição para exclusão do beneficiário produtor de quaisquer o
 
 **Art. 4°** O valor máximo do Pró-Produtor será de 50% (c inqüenta por cento) do preço de referência fixado pelo Grupo Gestor do Programa de Aquisição de Alimentos cP AA).
 
-**§ 10** O valor efetivo do Pr6-Produtor não poderá superar a di fercnça entre o preço de mercado do leite de vaca ou de cabra estabelecido pela FAC e o respectivo preço de referência fixado pelo Grupo Gestor do Programa de Aquisição de Alimentos (PAA) . ~\J
+**§ 1º** O valor efetivo do Pr6-Produtor não poderá superar a di fercnça entre o preço de mercado do leite de vaca ou de cabra estabelecido pela FAC e o respectivo preço de referência fixado pelo Grupo Gestor do Programa de Aquisição de Alimentos (PAA) . ~\J
 
 ~~\
 

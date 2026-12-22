@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Governador do Estado autorizado, em nome do Estado da Paraíba, a conceder garantias para contratação de Operação de Crédito com a Caixa Econômica Federal, destinadas à quitação de débitos bancários contraídos pela COMPANHIA DE ÁGUA E ESGOTOS DA PARAÍBA.
 
-**§ 10** A autorização de que trata esta Lei fica condicionada ao atendimento dos seguintes critérios:
+**§ 1º** A autorização de que trata esta Lei fica condicionada ao atendimento dos seguintes critérios:
 
 I - os valores liberados pela Caixa Econômica Federal serão utilizados exclusivamente para pagamento das dívidas junto aos seguintes bancos: BRACCE, PINE, SOFISA, BlCBANCO, GERADOR, MODAL E CAIXA ECONÔMICA FEDERAL (CCB 0036.763.000 I); 11 - o Governador do Estado deverá encaminhar a esta Casa comprovante de liquidação dos empréstimos citados no inciso anterior no prazo máximo de J 5 (quinze) dias a contar da data da liberação do empréstimo pela CAIXA ECONÔMICA FEDERAL; I\l - o Chefe do Poder Executivo incorrerá em crime de responsabilidade na hipótese de não cumprimento dos dispositivos desta Lei.
 

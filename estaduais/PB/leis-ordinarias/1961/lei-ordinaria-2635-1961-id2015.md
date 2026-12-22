@@ -27,9 +27,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Ficam criados treze (13) cargos de Professor Catedrático interinos, respectivos às cátedras de que são funda dores, padrao "N" e correspondentes às cadeiras das diversas sé ries, devendo o Poder Publico fazer as nomeaçoes à medida que funcionem as mesmas.
 
-**§ 12** - Para o ato de nomeaçao serao exigidos dos candidatos os requesitos exigidos na Lei Orgânica do Ensino Secundário.
+**§ 1º** - Para o ato de nomeaçao serao exigidos dos candidatos os requesitos exigidos na Lei Orgânica do Ensino Secundário.
 
-**§ 20** - Os catedráticos estao obrigados a ministrar nove (9) aulas semanais, sendo paga a aula excedente à razão de G$ 60,00 (sessenta cruzeiros).
+**§ 2º** - Os catedráticos estao obrigados a ministrar nove (9) aulas semanais, sendo paga a aula excedente à razão de G$ 60,00 (sessenta cruzeiros).
 
 **Art. 4º** O corpo administrativo compor-se-á de um Dire - tor, cargo em comissão, padrão "o", de um Secretário, cargo em comissao, padrao "I"; os demais funcionários gerao aproveitados
 

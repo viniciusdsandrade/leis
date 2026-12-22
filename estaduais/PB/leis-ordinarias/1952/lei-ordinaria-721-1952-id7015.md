@@ -127,7 +127,7 @@ e) para a carreira de Guarda saritário - o curso de
 
 f) para a carreira de Atendente - o respectivo curgo de especializaçao do Departamento de Saúde.
 
-**§ 29** - Serao respeitados os direitos adquiri - dos dos atuais ocupantes efetivos das carreiras enumeradas no presen te artigo.
+**§ 2º** - Serao respeitados os direitos adquiri - dos dos atuais ocupantes efetivos das carreiras enumeradas no presen te artigo.
 
 **Art. 6º** - O Govêrno do Estado poderá contratar, em regime especial, por proposta fundamentada do Diretor Geral do De partamento de Saúde, para funções especializadas, técnicos de reco - nhecido valor profissioral.
 

@@ -33,9 +33,9 @@ a) - de 1) 2,00 por quilônetro, nos casos previstos pelo Decreto-lei nº 1128, 
 
 Publicado no DIÁRIO OFICIAL de 28 do corente. GABINETE CIVIL DO GOVERNADOR, 2911.195L! SECRETÁRIO DO GOVÊRNO
 
-**§ 19** - As importâncias descontadas serão resti tuidas nos casos de baixa, promoção a 3º sargento ou elevação de artífice de 3ª classe, deduzindo-se, porém, a importância da dívi da para com a Fazenda Estadual. Igual restituição se fará às pra ças que atingirem dez (10) anos de serviço ininterrupto.
+**§ 1º** - As importâncias descontadas serão resti tuidas nos casos de baixa, promoção a 3º sargento ou elevação de artífice de 3ª classe, deduzindo-se, porém, a importância da dívi da para com a Fazenda Estadual. Igual restituição se fará às pra ças que atingirem dez (10) anos de serviço ininterrupto.
 
-**§ 22** - Não se procederá ao ressarcimento às pra ças que desertarem ou forem expulsas, revertendo, nêsse caso, o de pósito às reservas adrinistrativas da Corporação.
+**§ 2º** - Não se procederá ao ressarcimento às pra ças que desertarem ou forem expulsas, revertendo, nêsse caso, o de pósito às reservas adrinistrativas da Corporação.
 
 **§ 3º** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o ade quado processo. Art. La - Ao oficial de dia à Polícia Militar será abonada a etana de ) 18,00, bem como duas à razão de ($ 12,00 cada una aos sarrentos de serviço no quartel, por conta da sub-con sirnação "Etapa para alimentação" do orçamento vigente.
 

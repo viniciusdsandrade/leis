@@ -85,9 +85,9 @@ VII - omissis.
 
 VIII - omissis.
 
-**§ 10** - Para os fins desta Lei, serao equiparados a empreendimentos novos as empresas revitalizadas.
+**§ 1º** - Para os fins desta Lei, serao equiparados a empreendimentos novos as empresas revitalizadas.
 
-**§ 20** - Nos casos de empreendimentos revitalizados que fabriquem ou passem a fabricar produtos sem similar no Estado, o percentual de que trata o inciso I, deste artigo, poderá ser ele vado até cem por cento (100%).
+**§ 2º** - Nos casos de empreendimentos revitalizados que fabriquem ou passem a fabricar produtos sem similar no Estado, o percentual de que trata o inciso I, deste artigo, poderá ser ele vado até cem por cento (100%).
 
 **Art. 10** - Fica o Poder Executivo autorizado:
 

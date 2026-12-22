@@ -25,7 +25,7 @@ blocos parlamentares, de acôrdo com o artigo 3º, da Lei Federal nº . 6.767, d
 
 **§ 1º** - Os blocos parlamentares de que trata este artigo , serão constituidos dos filiadostos ao mesmo partido em organização , vedado ao parlamentar transferir-se para outro bloco.
 
-**§ 29** - Os blocos parlamentares terão as mesmas atribuições de Partidos Políticos, aplicando-se-lhes as disposições regimentais ' que não colidam com esta resolução.
+**§ 2º** - Os blocos parlamentares terão as mesmas atribuições de Partidos Políticos, aplicando-se-lhes as disposições regimentais ' que não colidam com esta resolução.
 
 **Art. 2º** - Os integrantes dos blocos parlamentares encami- ¡ nharão à Mesa Diretora, documento por eles subscrito, em conjunto ou separadamente, indicando o nome do bloco a que pertencem.
 
@@ -37,7 +37,7 @@ blocos parlamentares, de acôrdo com o artigo 3º, da Lei Federal nº . 6.767, d
 
 **§ 2º** - As eleições para Presidentes e Vice Presidentes das Comissões Técnicas serão realizadas após a constituição e registro ' dos blocos parlamentares.
 
-**§ 38** - O disposto no parágrafo anterior não se aplica às Co missões Parlamentares de Inquérito.
+**§ 3º** - O disposto no parágrafo anterior não se aplica às Co missões Parlamentares de Inquérito.
 
 **Art. 5°** - Aplicam-se aos blocos parlamentares as normas regimentais referentes aos Partidos Políticos. Art. §2 - Ocorrendo vaga ou licença, será convocado o suplen te da mesma legenda a que pertencia o titular, o qual exercerá o seu mandato sob a legenda do bloco correspondente ao partido poli tico a que se filiar.
 

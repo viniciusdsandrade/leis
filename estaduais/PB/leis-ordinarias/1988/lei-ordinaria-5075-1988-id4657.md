@@ -31,11 +31,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 TOUCADO NO D. OFICIAL ‡DIA DATA 10 25: 08 / 1988 GABINETE IV.L DO GOVERNADOR
 
-**Art. 59** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento ou provento para nenhum efeito, nem servirá de base-de-cálculo para concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
+**Art. 5º** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento ou provento para nenhum efeito, nem servirá de base-de-cálculo para concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
 
-**Art. 60** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
-**Art. 70** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 12 de agosto de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 100º da Proclamação da República. Tam TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 12 de agosto de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 100º da Proclamação da República. Tam TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 TOTAL 131.712 164.640 GRATIFICAÇÃO 149.640 119.712 GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIAIS SECRETARIA DO TRIBUNAL DE JUSTIÇA
 

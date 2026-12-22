@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.052, de 19 de fevereiro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ;~to:iII~;~j,:;m~ GOVERNO DO ESTADO DE RONDO ....
 
 LEI N° 1052 ., DE 19 DE FEVEREI RO DE 2002.
@@ -23,7 +25,7 @@ o GOVERNADOR DO ESTADO DE RONDÔNIA: . Faço saber que a AssembléiaLegislativa 
 
 ### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** Esta Lei institui a Carreira de Tributação, Arrecadação e Fiscalização do Estado, composta pelos cargos, distintos e autônomos, de Auditor Fiscal de Tributos Estaduais, de Técnico Tributário e do cargo em extinção de Auxiliar de Serviços Fiscais.
+**Art. 1º** Esta Lei institui a Carreira de Tributação, Arrecadação e Fiscalização do Estado, composta pelos cargos, distintos e autônomos, de Auditor Fiscal de Tributos Estaduais, de Técnico Tributário e do cargo em extinção de Auxiliar de Serviços Fiscais.
 
 **Art. 2°** A Administração Fazendária e seus servidores fiscais terão, dentro de suas áreas. de competência e jurisdição, precedência sobre os demais setores da administração, nos termos do inciso XVIII, do artigo 37, da Constituição Federal.
 
@@ -443,11 +445,11 @@ Seçãoll Da Indenização de Transporte
 
 **Art. 37.** A Indenização de Transporte será devida aos ocupantes dos cargos de Auditor Fiscal de Tributos Estaduais, Técnicos, Tributários e Auxiliar de Serviços Fiscais, que realizarem despesas com a utilização de meio próprio de locomoção para execução de serviços externos em decorrência das atribuições definidas nesta Lei, não acumulável com o auxílio de vale transporte.
 
-**§ 10** A indenização de que trata este artigo, equivale a R$ 152,32 (cento e cinqüenta e dois reais e trinta e dois centavos).
+**§ 1º** A indenização de que trata este artigo, equivale a R$ 152,32 (cento e cinqüenta e dois reais e trinta e dois centavos).
 
-**§ 20** A comprovação da despesa dar -se-á através do relatório de apuração da produtividade, constando, necessariamente, as diligências vinculadas às atribuições especificas dos cargos definidos no "caput" deste artigo, na forma do regulamento.
+**§ 2º** A comprovação da despesa dar -se-á através do relatório de apuração da produtividade, constando, necessariamente, as diligências vinculadas às atribuições especificas dos cargos definidos no "caput" deste artigo, na forma do regulamento.
 
-**§ 30** A indenização de transporte não se incorporará à remuneração dos servidores beneficiados, para nenhum efeito, nem será considerado para cálculo dos proventos da aposentadoria, e sobre o mesmo não incidirá o adicional por tempo de serviço. \
+**§ 3º** A indenização de transporte não se incorporará à remuneração dos servidores beneficiados, para nenhum efeito, nem será considerado para cálculo dos proventos da aposentadoria, e sobre o mesmo não incidirá o adicional por tempo de serviço. \
 
 . -:... . "' .
 
@@ -569,13 +571,13 @@ IIl- Vantagem Pessoal de AnUêrti~Complernentar n° 1, de 14 de novembro de 1984
 
 GOVERNADORlA
 
-**§ 10** A Vantagem Pessoal ora criada, corresponde à sorna dos valores definidos até a 'data da publicação desta-Lei, e à extinção das rubricas elencadas nos incisos deste artigo.
+**§ 1º** A Vantagem Pessoal ora criada, corresponde à sorna dos valores definidos até a 'data da publicação desta-Lei, e à extinção das rubricas elencadas nos incisos deste artigo.
 
-**§ 20** A Vantagem Pessoal de 'que trata este artigo será reajustada na mesma data e percentual de reajuste geral de remuneração do servidor público estadual.
+**§ 2º** A Vantagem Pessoal de 'que trata este artigo será reajustada na mesma data e percentual de reajuste geral de remuneração do servidor público estadual.
 
 **Art. 49.** Os servidores que, na data da publicação desta Lei, estiverem investidos no cargo de Auditor Fiscal de Tributos Estaduais, Técnico Tributário e de Auxiliar de Serviços Fiscais, serão enquadrados no quadro de carreira através do cômputo de efetivo serviço do tempo específico de cada cargo ocupado, no limite das vagas existentes,
 
-**§ 10** Para efeito do enquadramento previsto neste artigo, tanto as progressões como as promoções serão computadas à razão de 2 anos em cada referência, inclusive a título de estágio probatório.
+**§ 1º** Para efeito do enquadramento previsto neste artigo, tanto as progressões como as promoções serão computadas à razão de 2 anos em cada referência, inclusive a título de estágio probatório.
 
 **§ 2°** Os atuais aposentados e pensionistas serão enquadrados na forma deste artigo, considerando o tempo de efetivo exercício do servidor à época da aposentação ou data em que fora estabelecida a pensão,
 

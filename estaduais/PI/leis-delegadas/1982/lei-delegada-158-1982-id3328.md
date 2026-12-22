@@ -207,9 +207,9 @@ IV - uma (1) Defensoria Pública da Comarca de Floriano; - uma (1) Defensoria P�
 
 **Art. 21** - Os cargos de Defensor Público serão providos mediante cor curso público de provas e títulos.
 
-**§ 19** - O Procurador Geral de Justiça elaborará o regulamento d‹ concurso e o fará publicar no Diário da Justiça, importando a publicação na aber tura das inscrições, dez (10) dias após, pelo prazo de sessenta (60) dias, pro] rogável por igual prazo, se necessário.
+**§ 1º** - O Procurador Geral de Justiça elaborará o regulamento d‹ concurso e o fará publicar no Diário da Justiça, importando a publicação na aber tura das inscrições, dez (10) dias após, pelo prazo de sessenta (60) dias, pro] rogável por igual prazo, se necessário.
 
-**§ 29** - Publicado o Regulamento do Concurso, o Procurador Geral cons tituirá a banca examinadora.
+**§ 2º** - Publicado o Regulamento do Concurso, o Procurador Geral cons tituirá a banca examinadora.
 
 **Art. 22** - O Regulamento do Concurso exigirá dos interessados os se guintes requisitos: - ser brasileiro e bacharel em direito; - ser inscrito na Ordem dos Advogados do Brasil há, pelo II menos, 2 (dois) anos;
 
@@ -229,7 +229,7 @@ IV - estar no gozo dos direitos politicos e em dia com as obrigações atinentes
 
 **Art. 27** - O Procurador Geral de Justiça dará posse aos Defensores Públicos, no prazo de trinta (30) dias, contados da publicação do ato de nomeação.
 
-**§ 19** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Geral, até 60 (sessenta) dias, a requerimento do interessado, ha- Procurador vendo motivo justo. sem efeito se a posse não se der
+**§ 1º** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Geral, até 60 (sessenta) dias, a requerimento do interessado, ha- Procurador vendo motivo justo. sem efeito se a posse não se der
 
 **§ 29** - A nomeação tornar-se-á dentro dos prazos previstos neste artigo.
 
@@ -259,9 +259,9 @@ V - gozar de perfeita saúde física e mental; - ser considerado idôneo e apres
 
 **Art. 27** - O Procurador Geral de Justiça darã posse aos Defensores Públicos, no prazo de trinta (30) dias, contados da publicação do ato de nomeação.
 
-**§ 19** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento do interessado, havendo motivo justo.
+**§ 1º** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento do interessado, havendo motivo justo.
 
-**§ 29** - A nomeação tornar-se-¿ sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
+**§ 2º** - A nomeação tornar-se-¿ sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
 **Art. 28** - São requisitos para a posse: - habilitação em exame de sanidade física e mental, rea- I lizado pelo Instituto de Aposentadoria e Pensão dos Funcionários Públicos do Estado do Piauí - IAPEP; - declaração sobre a ocupação ou não de outro cargo, fun II ção ou emprego público.
 
@@ -369,9 +369,9 @@ III - remoção; - aposentadoria; IV - falecimento.
 
 **Art. 48** - Em caso de infração penal imputada a Defensor Público, a autoridade policial, dela dará conhecimento ao Procurador Geral de Justiça.
 
-**§ 19** - A prisão ou detenção do Defensor Público só será efetuada ou prisão especial. em quartel
+**§ 1º** - A prisão ou detenção do Defensor Público só será efetuada ou prisão especial. em quartel
 
-**§ 29** - A prisão ou detenção do Defensor Público, em qualquer circunstância, será imediatamente comunicada ao Procurador Geral de Justiça, sob pena de responsabilidade de quem não o fizer.
+**§ 2º** - A prisão ou detenção do Defensor Público, em qualquer circunstância, será imediatamente comunicada ao Procurador Geral de Justiça, sob pena de responsabilidade de quem não o fizer.
 
 **Art. 49** - São prerrogativas dos Defensores Públicos: - usar distintivos e vestes talares de acordo com os modelos oficiais; - possuir carteira de Identidade Funcional, conforme mo- II delo aprovado pelo Procurador Geral de Justiça, sendo-lhes assegurado o direito a porte de arma;
 
@@ -627,7 +627,7 @@ XI - outras causas legalmente previstas.
 
 **Art. 72** - Os Defensores Públicos gozarão férias individuais por sessenta (60) dias em cada ano.
 
-**§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
+**§ 1º** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
 **§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os Defensores Públicos contarão em dobro, para efeito de aposentadoria, o período não gozado.
 
@@ -663,11 +663,11 @@ IX - licença a gestante; - licença-prêmio; - outras causas legalmente previst
 
 **Art. 72** - Os Defensores Públicos gozarão férias individuais por sessenta (60) dias em cada ano.
 
-**§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
+**§ 1º** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
-**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os Defensores Públicos contarão em dobro, para efeito de aposentadoria, o período não gozado.
+**§ 2º** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os Defensores Públicos contarão em dobro, para efeito de aposentadoria, o período não gozado.
 
-**§ 39** - As férias poderão ser gozadas por períodos de 30 (trinta) dias, ou não, de acordo com o interesse do serviço.
+**§ 3º** - As férias poderão ser gozadas por períodos de 30 (trinta) dias, ou não, de acordo com o interesse do serviço.
 
 **Art. 73** - O Defensor Público comunicará ao Procurador Geral, antes de entrar em férias, o endereço onde podera ser encontrado, caso se afaste do seu domicílio.
 
@@ -743,11 +743,11 @@ III - os filhos.
 
 **Art. 81** - Após cada quinquênio ininterrupto de efetivo exercício no serviço público, o Defensor Público tera direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direitos e vantagens de seu cargo.
 
-**§ 19** - O período de licença-prêmio não gozado contar-se-á em dobro para efeito de aposentadoria e disponibilidade.
+**§ 1º** - O período de licença-prêmio não gozado contar-se-á em dobro para efeito de aposentadoria e disponibilidade.
 
-**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
+**§ 2º** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
-**§ 39** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
+**§ 3º** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
 ###### Subseção VI Da Licença Para Tratar de Interesses Particulares
 
@@ -777,11 +777,11 @@ III - por invalidez.
 
 **Art. 81** - Após cada quinquênio ininterrupto de efetivo exercício no serviço público, o Defensor Público terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direitos e vantagens de seu cargo.
 
-**§ 19** - O período de licença-prêmio não gozado contar-se-á em dobro para efeito de aposentadoria e disponibilidade.
+**§ 1º** - O período de licença-prêmio não gozado contar-se-á em dobro para efeito de aposentadoria e disponibilidade.
 
-**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
+**§ 2º** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
-**§ 39** - O direito à licença-prêmio não terã prazo fixado para ser exercitado.
+**§ 3º** - O direito à licença-prêmio não terã prazo fixado para ser exercitado.
 
 ###### Subseção VI Da Licença Para Tratar de Interesses Particulares
 
@@ -843,7 +843,7 @@ III - o tempo de serviço público, nos casos previstos em lei; - o tempo de ser
 
 **Art. 88** - Os Defensores Públicos devem ter irrepreensível conduta na vida pública e particular, pugnando pelo prestígio da Justiça, velando pela dignidade de suas funções e respeitando a dos Magistrados, membros do Ministério Público e Advogados.
 
-**§ 19** - É dever dos Defensores Públicos: - comparecer diariamente, no horário normal de expediente, à sede do órgão onde funcionem, exercendo os atos de seu ofício; - desempenhar com zelo e presteza, dentro dos prazos, os serviços a seu cargo e os que, na forma da lei, lhes forem atribuídos pelo Procurador Geral;
+**§ 1º** - É dever dos Defensores Públicos: - comparecer diariamente, no horário normal de expediente, à sede do órgão onde funcionem, exercendo os atos de seu ofício; - desempenhar com zelo e presteza, dentro dos prazos, os serviços a seu cargo e os que, na forma da lei, lhes forem atribuídos pelo Procurador Geral;
 
 III - respeitar as partes e tratá-las com urbanidade;
 
@@ -853,7 +853,7 @@ VII - apresentar ao Procurador Geral relatório de suas ativi dades, com dados e
 
 VIII - prestar as informações solicitadas pelos órgãos da administração superior da Assistência Judiciária.
 
-**§ 29** - Os Defensores Públicos não estão sujeitos a ponto, mas comparecerão a todos os atos e termos do processo em que funcionarem, desde que de vidamente intimados.
+**§ 2º** - Os Defensores Públicos não estão sujeitos a ponto, mas comparecerão a todos os atos e termos do processo em que funcionarem, desde que de vidamente intimados.
 
 **Art. 89** - Além das proibições decorrentes do cargo público, aos Defensores Públicos é vedado especialmente: - prestar serviços profissionais, como advogado consti- I tuído, nos feitos em que a parte contraria seja patrocinada pela Assistência Judiciária; - empregar em seu expediente expressão ou termo desres- II peitoso à Justiça, ao Ministério Público e ãs autorida des constituidas;
 
@@ -945,9 +945,9 @@ II - prática de ato incompatível com a dignidade ou decoro da função;
 
 III - reincidência em falta punida com pena de censura multa.
 
-**§ 19** - A suspensão não excederá a noventa (90) dias e acarretará a perda dos direitos e vantagens decorrentes do exercício do cargo, não podendo ter início durante o período de férias ou licença.
+**§ 1º** - A suspensão não excederá a noventa (90) dias e acarretará a perda dos direitos e vantagens decorrentes do exercício do cargo, não podendo ter início durante o período de férias ou licença.
 
-**§ 29** - Quando houver conveniência para o serviço, o Procurador Geral poderá converter a suspensão em multa; neste caso o Defensor Público perma necerá em exercício.
+**§ 2º** - Quando houver conveniência para o serviço, o Procurador Geral poderá converter a suspensão em multa; neste caso o Defensor Público perma necerá em exercício.
 
 **Art. 102** - Aplicar-se- a pena de demissão nos casos de: - abandono do cargo pela interrupção injustificada exercício das funções por mais de 60 (sessenta) dias;
 
@@ -963,9 +963,9 @@ Parágrafo Unico - De acordo com a gravidade da falta, a demissão será aplicad
 
 II - em um (1) ano, nos demais casos.
 
-**§ 19** - A prescrição, em casos de falta prevista como infração cri minal, ocorrerá no prazo fixado na lei penal.
+**§ 1º** - A prescrição, em casos de falta prevista como infração cri minal, ocorrerá no prazo fixado na lei penal.
 
-**§ 29** - O curso da prescrição começa a fluir da data do fato, exceto na hipótese do parágrafo anterior.
+**§ 2º** - O curso da prescrição começa a fluir da data do fato, exceto na hipótese do parágrafo anterior.
 
 #### Capítulo III Da Sindicância
 
@@ -993,23 +993,23 @@ I - como preliminar de processo disciplinar; - para apuração de falta funciona
 
 **Art. 114** - A Comissão deverá iniciar os trabalhos dentro de 5 (cin co) dias, a partir de sua constituição.
 
-**§ 19** - O procedimento deverá estar concluído no prazo de 60 (sessenta) dias, a contar da instalação dos trabalhos, prorrogável a critério do Procurador Geral.
+**§ 1º** - O procedimento deverá estar concluído no prazo de 60 (sessenta) dias, a contar da instalação dos trabalhos, prorrogável a critério do Procurador Geral.
 
-**§ 29** - A inobservância dos prazos estabelecidos no parágrafo anterior não acarretará nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
+**§ 2º** - A inobservância dos prazos estabelecidos no parágrafo anterior não acarretará nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
 
 **Art. 115** - Instalados os trabalhos, a Comissão iniciará a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
-**§ 19** - A citação será feita pessoalmente ao indiciado, entregando-se-lhe, na ocasião, cópia do ato referido no artigo 111 desta lei.
+**§ 1º** - A citação será feita pessoalmente ao indiciado, entregando-se-lhe, na ocasião, cópia do ato referido no artigo 111 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3 (três) vezes no "DIARIO DA JUSTIÇA", com o prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira publicação, a fim de ser ouvido.
+**§ 2º** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3 (três) vezes no "DIARIO DA JUSTIÇA", com o prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira publicação, a fim de ser ouvido.
 
 **§ 3º** - Em caso de revelia, o presidente da Comissão designarã defensor do indiciado um Defensor Público, ao qual caberá apresentar defesa, por escrito, e acompanhar o processo até o final.
 
-**§ 49** - Da data marcada para o interrogatório do indiciado, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
+**§ 4º** - Da data marcada para o interrogatório do indiciado, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
 **§ 5º** - Em qualquer fase do processo será assegurada a intervenção de defensor constituído pelo indiciado.
 
-**§ 69** - As intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas na pessoa de seu defensor, no caso de revelia, sempre com a antecedência mínima de 5 (cinco) dias.
+**§ 6º** - As intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas na pessoa de seu defensor, no caso de revelia, sempre com a antecedência mínima de 5 (cinco) dias.
 
 **Art. 116** - A Comissão procederá a todos os atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, realizando inspeções locais e examinando documentos e autos, sempre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar as sistente técnico.
 
@@ -1019,31 +1019,31 @@ I - como preliminar de processo disciplinar; - para apuração de falta funciona
 
 **Art. 114** - A Comissão deverá iniciar os trabalhos dentro de 5 (cin co) dias, a partir de sua constituição.
 
-**§ 19** - O procedimento deverá estar concluído no prazo de 60 (sessenta) dias, a contar da instalação dos trabalhos, prorrogável a critério do Procurador Geral.
+**§ 1º** - O procedimento deverá estar concluído no prazo de 60 (sessenta) dias, a contar da instalação dos trabalhos, prorrogável a critério do Procurador Geral.
 
-**§ 29** - A inobservância dos prazos estabelecidos no parágrafo anterior não acarretará nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
+**§ 2º** - A inobservância dos prazos estabelecidos no parágrafo anterior não acarretará nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
 
 **Art. 115** - Instalados os trabalhos, a Comissão iniciará a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
-**§ 19** - A citação será feita pessoalmente ao indiciado, entregando-se-lhe, na ocasião, cópia do ato referido no artigo 111 desta lei.
+**§ 1º** - A citação será feita pessoalmente ao indiciado, entregando-se-lhe, na ocasião, cópia do ato referido no artigo 111 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3 (três) vezes no "DIÁRIO DA JUSTIÇA", com o prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira publicação, a fim de ser ouvido.
+**§ 2º** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3 (três) vezes no "DIÁRIO DA JUSTIÇA", com o prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira publicação, a fim de ser ouvido.
 
-**§ 39** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um Defensor Público, ao qual caberá apresentar defesa, por escrito, e acompanhar o processo até o final.
+**§ 3º** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um Defensor Público, ao qual caberá apresentar defesa, por escrito, e acompanhar o processo até o final.
 
-**§ 49** - Da data marcada para o interrogatório do indiciado, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
+**§ 4º** - Da data marcada para o interrogatório do indiciado, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
 **§ 5º** - Em qualquer fase do processo será assegurada a intervenção de defensor constituído pelo indiciado.
 
-**§ 69** - As intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas na pessoa de seu defensor, no caso de revelia, sempre com a antecedência mínima de 5 (cinco) dias.
+**§ 6º** - As intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas na pessoa de seu defensor, no caso de revelia, sempre com a antecedência mínima de 5 (cinco) dias.
 
 **Art. 116** - A Comissão procederá a todos os atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, realizando inspeções locais e examinando documentos e autos, sempre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar as sistente técnico.
 
 **Art. 117** - Terminada a instrução, abrir-se-á o prazo de 3 (três) di- para a especificação de diligências necessárias ao esclarecimento dos fatos, mediante requerimento do indiciado ou deliberação da Comissão.
 
-**§ 19** - A Comissão poderá indeferir as diligências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto de apuração.
+**§ 1º** - A Comissão poderá indeferir as diligências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto de apuração.
 
-**§ 29** - Para apuração dos fatos fora do território do Estado, a Comissão poderá delegar atribuições a um de seus membros.
+**§ 2º** - Para apuração dos fatos fora do território do Estado, a Comissão poderá delegar atribuições a um de seus membros.
 
 **Art. 118** - Encerrada a fase de diligências, será o indiciado intimado para, no prazo de 10 (dez) dias, oferecer alegações finais de defesa.
 
@@ -1063,9 +1063,9 @@ III - encaminhará o processo ao Governador do Estado, se a sanção cabível fo
 
 **Art. 117** - Terminada a instrução, abrir-se-á o prazo de 3 (três) di- para a especificação de diligências necessárias ao esclarecimento dos as fatos, mediante requerimento do indiciado ou deliberação da Comissão.
 
-**§ 19** - A Comissão poderá indeferir as diligências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto de apuração.
+**§ 1º** - A Comissão poderá indeferir as diligências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto de apuração.
 
-**§ 29** - Para apuração dos fatos fora do território do Estado, a Comissão poderá delegar atribuições a um de seus membros.
+**§ 2º** - Para apuração dos fatos fora do território do Estado, a Comissão poderá delegar atribuições a um de seus membros.
 
 **Art. 118** - Encerrada a fase de diligências, será o indiciado intimado para, no prazo de 10 (dez) dias, oferecer alegações finais de defesa.
 
@@ -1095,9 +1095,9 @@ Parágrafo Único - A petição será instruída com as provas de que o requeren
 
 **Art. 127** - Julgada procedente a revisão, poderá ser cancelada ou modificada a pena imposta ou anulado o processo.
 
-**§ 19** - Se a pena cancelada for demissão o requerente será reintegrado.
+**§ 1º** - Se a pena cancelada for demissão o requerente será reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta.
+**§ 2º** - Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta.
 
 **Art. 128** - O Defensor Público que houver sido punido com pena de advertência por censura poderá requerer ao Procurador Geral o cancelamento do registro em seus assentamentos, decorridos 2 (dois) anos da decisão final que as aplicou.
 
@@ -1121,9 +1121,9 @@ dos vícios insanáveis no procedimento ou fatos e provas, ainda não apreciáve
 
 **Art. 127** - Julgada procedente a revisão, poderá ser cancelada ou modificada a pena imposta ou anulado o processo.
 
-**§ 19** - Se a pena cancelada for demissão o requerente será reintegrado.
+**§ 1º** - Se a pena cancelada for demissão o requerente será reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta.
+**§ 2º** - Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta.
 
 **Art. 128** - O Defensor Público que houver sido punido com pena de advertência por censura poderá requerer ao Procurador Geral o cancelamento do registro em seus assentamentos, decorridos 2 (dois) anos da decisão final que as aplicou.
 

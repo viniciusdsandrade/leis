@@ -55,9 +55,9 @@ inicial, efetuado nos termos do "caput" deste artigo, poderá ser re visto no de
 
 **Art. 5º** - O enquadramento, desenqua dramento ou revisão do enquadramento poderão ser procedidos de ofí cio ou a pedido do contribuinte.
 
-**Art. 69** - A Secretaria de Estado da Fazenda poderá, a qualquer tempo, apurar, de ofício, o montante anual das operações da Microempresa ou Empresa de Pequeno Porte que deixar de comprová-lo em tempo hábil.
+**Art. 6º** - A Secretaria de Estado da Fazenda poderá, a qualquer tempo, apurar, de ofício, o montante anual das operações da Microempresa ou Empresa de Pequeno Porte que deixar de comprová-lo em tempo hábil.
 
-**Art. 70** - O regime simplificado, plicável à Microempresa e à Empresa de Pequeno Porte, compreende:
+**Art. 7º** - O regime simplificado, plicável à Microempresa e à Empresa de Pequeno Porte, compreende:
 
 I - recolhimento mensal do Imposto sobre Circulação de Mercadorias e Serviços-ICMS através de Documen to de Arrecadação, modelo 1, DAR-1, nos prazos estabelecidos na le gislação estadual, ou através do sistema de carnês, a critério da Secretaria de Estado da Fazenda-SEFAZ, conforme as faixas previstas no artigo 10;
 
@@ -67,7 +67,7 @@ II - guarda, em ordem cronológica , dos documentos de entrada e saída de merca
 
 **§ 3º** - Ficam vedadas à Microempresa e à Empresa de Pequeno Porte a apropriação e a transferência de cré dito de Imposto sobre Circulação de Mercadorias e Serviços-ICMS.
 
-**Art. 89** - As empresas enquadradas no Regime Simplificado de Recolhimento do Imposto sobre Circualção de Mercadorias e Serviços-ICMS serão acompanhadas pela Secretaria de Estado da Fazenda, através de um Sistema Simplificado de Fiscaliza
+**Art. 8º** - As empresas enquadradas no Regime Simplificado de Recolhimento do Imposto sobre Circualção de Mercadorias e Serviços-ICMS serão acompanhadas pela Secretaria de Estado da Fazenda, através de um Sistema Simplificado de Fiscaliza
 
 04. ção, da seguinte forma:
 
@@ -77,7 +77,7 @@ livros e documentos fiscais;
 
 II - por visita de Auditor Fiscal de Tributos Estaduais, mediante ordem específica e com identificação do funcionário.
 
-**Art. 90** - Não se inclui no Regime Sim plificado ora instituído a empresa:
+**Art. 9º** - Não se inclui no Regime Sim plificado ora instituído a empresa:
 
 I - constituída sob forma de socieda de por ações;
 

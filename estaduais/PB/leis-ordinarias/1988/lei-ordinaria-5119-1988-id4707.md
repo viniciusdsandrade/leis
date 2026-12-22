@@ -136,9 +136,9 @@ Parágrafo Único - As Despesas da Administração Direta Descentralizada, e Fun
 
 **Art. 4º** - Durante a execução orçamentária, fica o Poder Executivo autorizado a abrir créditos suplementares até limite de 258 (vinte e cinco por cento) da Despesa fixada nesta Lei para reforçar dotações que se tornarem insuficientes.
 
-**§ 18** - Serão suplementados pelo valor do excesso de arrecadação, conforme definido no § 38, do artigo 43, da Lei Federal n° 4.320, de 17 de março de 1964, as dotações que correspondem à aplicação do produto de receitas vinculadas, derivadas de Transferências, contribuições Federais e outras da mesma natureza, não onerando estas suplementações o limite fixado neste artigo.
+**§ 1º** - Serão suplementados pelo valor do excesso de arrecadação, conforme definido no § 38, do artigo 43, da Lei Federal n° 4.320, de 17 de março de 1964, as dotações que correspondem à aplicação do produto de receitas vinculadas, derivadas de Transferências, contribuições Federais e outras da mesma natureza, não onerando estas suplementações o limite fixado neste artigo.
 
-**§ 29** - Também não oneram o limite fixado neste artigo, créditos adicionais, destinados a suprir insuficiências das dotações referentes a despesa com o pagamento da dívida pública estadual e as referentes a precatórias Judiciais.
+**§ 2º** - Também não oneram o limite fixado neste artigo, créditos adicionais, destinados a suprir insuficiências das dotações referentes a despesa com o pagamento da dívida pública estadual e as referentes a precatórias Judiciais.
 
 GOVERNO DO ESTADO DA PARAIBA
 

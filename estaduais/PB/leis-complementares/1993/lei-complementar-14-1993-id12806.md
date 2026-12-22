@@ -35,7 +35,7 @@ S 10 - S 20 -
 
 46 - •••••••••••••••••••••••••
 
-**§ 10** -
+**§ 1º** -
 
 **§ 20** - O ingresso na carreira do Ministério Público dar-se-á por concurso público de provas e titulos, para o cargo de Promotor de Justiça de l ~ entrância, compreendendo aquelas a preambular e s- crita, a escrita propriamente dita, oral e a de prática de Tribuna".
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saosebastiaodabelavista.mg.leg.br/norma/1529"
 fonte_texto: "https://sapl.saosebastiaodabelavista.mg.leg.br/media/sapl/public/normajuridica/2022/1529/emenda-a-lei-organica-01-2022.pdf"
 sha256_fonte: "5b108c6a771986f6facd5308409d81b90d61af9c502a2d700c0958f2ef52ebc6"
-sha256_texto: "c3c8fb9c69eeb23a442016203dd0e091c5572e2bc46827aa23dec2a9c7a55eb3"
+sha256_texto: "bbfa50b59061055941ce1ee4963b5c4128e5241b020bbcb85a364a821f0e05f1"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,7 +33,7 @@ A Mesa da Câmara Municipal de São Sebastião da Bela Vista, nos termos do art.
 
 **§ 1º** - A posse ocorrerá em sessão solene sob a presidência do último presidente da Câmara, se reeleito vereador. Na sua falta, assumirá a presidência o vereador mais idoso da última legislatura, ou, na ausência de vereadores reeleitos, o vereador mais votado. .. (mantém a redação original)
 
-**§ 29** -
+**§ 2º** -
 
 **§ 3º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência estabelecida conforme o
 

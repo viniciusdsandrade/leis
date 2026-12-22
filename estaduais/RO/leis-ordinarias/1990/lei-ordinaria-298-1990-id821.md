@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 298, de 18 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 298 , DE 18 DE DEZEMBRO DE 1990.
@@ -21,17 +23,17 @@ Altera, dá nova redação e re voga dispositivos do Deere to-Lei nQ 042, de 03 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - O Decreto-Lei nQ 042, de 03 de janeiro de 1983, passa a vigorar com as seguintes alterações:
+Art. 1º - O Decreto-Lei nQ 042, de 03 de janeiro de 1983, passa a vigorar com as seguintes alterações:
 
 "Art. 3° - A contribuição para a pensão policial-militar será igual ao valor correspondente a 2% (dois por cento) dos vencimentos a que faz jus o servidor público militar.
 
 **Art. 11** - A pensão policial-militar cor responde a totalidade dos vencimentos ou proventos do posto ou gra duação do servidor militar falecido.
 
-**§ 19** - Quando o servidor militar fale
+**§ 1º** - Quando o servidor militar fale
 
 cer em conseqüência de ferimentos em ações ou operações de preserva ção da ordem pública, de bombeiros ou defesa civil, em acidentes de serviço, ou de moléstia ou de doença decorrente de qualquer destas situações, será promovido "post-mortem" ao grau hierárquico imedia to, sendo a pensão policial-militar respectiva paga de acordo com a nova situação hierárquica do falecido.
 
-**§ 29** - Quando, no caso previsto no pa rágrafo anterior •-v^-dor mjilitar falecido for, enquanto na ati\_ va do último pos tente ria Polícia-Militar, a pensão policial- -militar de 20% (vinte por cento) no valor a ser pa go.
+**§ 2º** - Quando, no caso previsto no pa rágrafo anterior •-v^-dor mjilitar falecido for, enquanto na ati\_ va do último pos tente ria Polícia-Militar, a pensão policial- -militar de 20% (vinte por cento) no valor a ser pa go.
 
 Art. 12-0 direito ao benefício da
 

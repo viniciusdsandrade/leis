@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - É reajustado em 100% (cem por cento), o valor c cada cota do Auxílio-Família.
 
-**Art. 49** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento ou provento para nenhum efeito, nem servira de base-de-cálculo para a concessão de outras vantagens, qualquer que seja o fundamento o pretexto.
+**Art. 4º** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento ou provento para nenhum efeito, nem servira de base-de-cálculo para a concessão de outras vantagens, qualquer que seja o fundamento o pretexto.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 241 08 / 1988 GABINETE CIVIL DO GOVERNADOR
 
-**Art. 50** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-**Art. 60** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de agosto de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 1000 da Proclamação da República. Jan TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de agosto de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 1000 da Proclamação da República. Jan TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 GRATIFICAÇÃO DE EXERCÍCIO (Cz$ 1,00) 40.026ł 119.712 58.625 35.023 81.50îšÛ 51.76źŚ 45.585ł RETRIBUIÇÃO
 

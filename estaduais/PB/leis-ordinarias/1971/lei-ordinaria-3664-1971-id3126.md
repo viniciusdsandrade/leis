@@ -39,7 +39,7 @@ c) - a armazenagem e a comercialização de produtos a gro-pecuários, inclusive
 
 **§ 1º** - Assegurada a maioria do Estado no capital vo tante, poderão participar do capital social da companhia, através da aquisição de ações ordinárias ou preferenciais, pessoas, físicas entidades públicas e privadas.
 
-**§ 20** - E defeso ao Estado vender ou transferir, sem autorização expressa da Assembléia Legislativa as ações que subscre ver do capital da CIDAGRO.
+**§ 2º** - E defeso ao Estado vender ou transferir, sem autorização expressa da Assembléia Legislativa as ações que subscre ver do capital da CIDAGRO.
 
 **§ 3º** - Nos atos constitutivos e nas assembléias gerais da sociedade, o Estado será representado pelo Secretário da A- gricultura, Indústria e Comércio.
 

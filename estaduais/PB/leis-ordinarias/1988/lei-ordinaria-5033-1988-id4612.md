@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O imóvel a ser doado terá por destino instala ção e funcionamento de Convento de Frades Carmelitas.
 
-**Art. 39** - Reverterá ao patrimônio do Estado da paraíba o imóvel se:
+**Art. 3º** - Reverterá ao patrimônio do Estado da paraíba o imóvel se:
 
 I - não for iniciada a construção do Convento, no prazo de 02 (dois) anos;
 
@@ -33,10 +33,10 @@ II - ao mesmo for dada destinação diversa da prevista no
 
 art. 20 desta Lei.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publica ção.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 24| 05 / 19 98 I: DO GOV BNADOR
 
 Fis. 02
 
-**Art. 50** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de maio de 1988; 100º da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça ar Solon Henriques e Benevides do Gabinete cish1 Secretário Chefe
+**Art. 5º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de maio de 1988; 100º da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça ar Solon Henriques e Benevides do Gabinete cish1 Secretário Chefe

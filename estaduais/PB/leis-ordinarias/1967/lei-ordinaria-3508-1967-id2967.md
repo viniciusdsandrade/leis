@@ -89,13 +89,13 @@ o) MINISTÉRIO PÍBLICO, compreendendo Procuradoria Geral do Estado.
 
 **Art. 7º** - A novinentação das dotações consignadas as unidades orçamentárias subordinadas ao PODEM EXECUTIVO sorá disciplinada pelo Governa dor do Estado, de modo a permitir melhor progranação e maior eficiência das respectivas atividades, obedecidas, no que couber, as normas gerais constantes dos parágrafos soguintes.
 
-**§ 18** - As dotações destinadas a execução de obras públicas, inclusive conservação e reparação de bens móveis, consignadas nos rubricas orça- montárias próprias ou na rubrica "Serviços en Negine de Progranação Sepecial" pQ derão sor, a critério do chafe do Poder Executivo, creditadas diretamente FEOPE, para aplicação pola SUPLAN, nos térmos da Lei n° 3•457, de 31.12.1966.
+**§ 1º** - As dotações destinadas a execução de obras públicas, inclusive conservação e reparação de bens móveis, consignadas nos rubricas orça- montárias próprias ou na rubrica "Serviços en Negine de Progranação Sepecial" pQ derão sor, a critério do chafe do Poder Executivo, creditadas diretamente FEOPE, para aplicação pola SUPLAN, nos térmos da Lei n° 3•457, de 31.12.1966.
 
-**§ 28** - As despesas correntes da SUPLAN não poderão exceder de 10% (doz por conto) dos recursos creditados ao FIOPE, nos termos do parágrafo anterior.
+**§ 2º** - As despesas correntes da SUPLAN não poderão exceder de 10% (doz por conto) dos recursos creditados ao FIOPE, nos termos do parágrafo anterior.
 
 - 6 -
 
-**§ 38** - Não se incluem no disposto no § 1° as obras publicas compreendidas na esfera executiva do DER, da SAMPA, da CAGEPA, da SANECAP e da SANESA, embora estas entidados possam firmar convenios com a SUPLAN para execu - ção das ditas obras.
+**§ 3º** - Não se incluem no disposto no § 1° as obras publicas compreendidas na esfera executiva do DER, da SAMPA, da CAGEPA, da SANECAP e da SANESA, embora estas entidados possam firmar convenios com a SUPLAN para execu - ção das ditas obras.
 
 **§ 48** - Os recursos orgamentários transferidos polo Estado a qualquer das sociedades de econonda mista moncionadas no paragrafo antorior se rão incorporados aos respectivos capitais sociais ou contabilizados em funde especiais das menos sociedades, a critério do Chefe do Poder Executivo. $ 58 - se dotações orçamentarias destinados aỗẠconservação e reparos de bens móveis, à aquisição de naterial de expodiente e de máquinas, aparelhos e equipamentos para escritórioồại relativas a todas as unidades orçamón tárias do Poder Executivo, serão creditadas em conta especial, no Tesouro do Eatado, para novimentação atraves da Secretaria de Administração Geral, que proco- derá à aquisição e distribuição désses bens e serviços, de acórdo com as necessi dades do cada unidade, respeitado o limite máxino das respectivas dotações.
 
