@@ -20,6 +20,7 @@ Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
     dados/<versão>/estado.json       commit, datas, totais e parâmetros da busca
     dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
     dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
+    dados/<versão>/r/<pasta>.json    relações das normas da pasta com as outras (só na pasta federal)
     dados/<versão>/b/<prefixo>.json  índice invertido dos termos com o mesmo prefixo
     dados/<versão>/t/<termo>.json    lista de um termo frequente
 
@@ -51,6 +52,12 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AREAS = ("federal", "estaduais", "municipais", "reguladores", "jurisprudencia", "tratados")
 SOLTOS = ("constituicao.md",)
 PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
+RELACOES = "federal/_relacoes/"  # relacoes_federais.py
+LIMITE_RELACOES = 500  # relações listadas por norma: um decreto de 1991 revoga, sozinho, 49 mil
+LETRA_DA_RELACAO = {"revoga": "r", "altera": "a", "acrescenta": "c", "regulamenta": "g", "retifica": "t", "consolida": "o", "sucede": "s", "menciona": "m",
+                    "converte": "v"}
+ROMANOS = ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
+ARTIGO_NA_BASE = r"Art\. ?(\d+(?:\.\d{3})*)[º°]?(?:-([A-Z]{1,2}))?"
 
 VERSAO_CACHE = "catalogo-site 1"
 VERSAO_JULGADO = "2"        # de assunto_do_julgado(): mudando, só os julgados são lidos de novo, e não o acervo
@@ -394,8 +401,8 @@ def git(repo, *args, **kw):
 
 
 def listar(repo, commit, escopo=()):
-    """[(caminho, blob)] das normas do commit, e [(caminho, blob)] do registro de pendências."""
-    normas, pendencias = [], []
+    """[(caminho, blob)] das normas do commit, do registro de pendências e das relações entre normas."""
+    normas, pendencias, relacoes = [], [], []
     saida = git(repo, "ls-tree", "-r", "-z", "--full-tree", commit)
     for item in saida.split(b"\0"):
         if not item:
@@ -413,6 +420,9 @@ def listar(repo, commit, escopo=()):
         if caminho.startswith(PENDENCIAS) and caminho.endswith(".json"):
             pendencias.append((caminho, blob))
             continue
+        if caminho.startswith(RELACOES) and caminho.endswith(".jsonl"):
+            relacoes.append((caminho, blob))
+            continue
         if not caminho.endswith(".md"):
             continue
         partes = caminho.split("/")
@@ -424,7 +434,7 @@ def listar(repo, commit, escopo=()):
         if escopo and not any(caminho.startswith(e) for e in escopo):
             continue
         normas.append((caminho, blob))
-    return normas, pendencias
+    return normas, pendencias, relacoes
 
 
 def buscar_ausentes(repo, blobs, lote):
@@ -525,6 +535,109 @@ def ler_pendencias(repo, itens):
     return pendentes
 
 
+def romano(n):
+    saida = ""
+    for valor, letra in ROMANOS:
+        while n >= valor:
+            saida, n = saida + letra, n - valor
+    return saida
+
+
+def ordinal(numero, letra=""):
+    n = int(numero.replace(".", ""))
+    return (f"{n}º" if n < 10 else f"{n:,}".replace(",", ".")) + (f"-{letra}" if letra else "")
+
+
+def parte_do_dispositivo(texto):
+    """Uma parte do dispositivo na grafia usual: "Inciso 3" -> "III", "§ 5" -> "§ 5º", "Alínea a" -> "a"."""
+    texto = texto.strip()
+    m = re.fullmatch(r"§ ?(\d+)[º°]?(?:-([A-Z]{1,2}))?", texto)
+    if m:
+        return "§ " + ordinal(m[1], m[2] or "")
+    m = re.fullmatch(r"Inciso (\d+|[IVXLC]+)(?:-([A-Z]{1,2}))?", texto)
+    if m:
+        return (romano(int(m[1])) if m[1].isdigit() else m[1]) + (f"-{m[2]}" if m[2] else "")
+    m = re.fullmatch(r"Al[íi]nea ([a-z]{1,2}(?:-[A-Z])?)", texto)
+    if m:
+        return m[1]
+    m = re.fullmatch(r"(?i)(?:apenas o )?caput", texto)
+    if m:
+        return "caput"
+    if re.fullmatch(r"(?i)par[áa]grafo [úu]nico", texto):
+        return "parágrafo único"
+    m = re.fullmatch(r"Item (\d+)", texto)
+    if m:
+        return "item " + m[1]
+    return {"Pena/Penalidade": "pena", "Inciso Único": "inciso único"}.get(texto, texto)
+
+
+def ler_dispositivo(texto):
+    """(id do artigo no site ou "", dispositivo por extenso). Em "§ 6º do Art. 206 na Alteração 1 no Caput do Art. 1º", o dispositivo é o do
+    começo; o resto diz em que ponto da norma que o criou ele está."""
+    texto = re.sub(r" na Altera[çc][ãa]o \d+ (?:no|na|do|da) .+$", "", " ".join(texto.split()))
+    anexo = re.fullmatch(r"Anexo (\d+)(-[A-Z]{1,2})?(?:[ ,]+(.+))?", texto)
+    if anexo and int(anexo[1]) < 200:  # o artigo citado depois é o do anexo, não o da norma
+        resto = ler_dispositivo(anexo[3])[1] if (anexo[3] or "").startswith("Art") else ", ".join(parte_do_dispositivo(p) for p in re.split(r",\s*", anexo[3])) if anexo[3] else ""
+        return "", f"Anexo {romano(int(anexo[1]))}{anexo[2] or ''}" + (f", {resto}" if resto else "")
+    # "Inciso IX do Caput do Art. 7º" -> "Art. 7º, Caput, Inciso IX"
+    if re.search(r" d[oae] ", texto) and re.search(r"\bArt\. ?\d", texto):
+        partes = re.split(r" d[oae] ", texto)
+        artigo = next(i for i, p in enumerate(partes) if re.match(r"Art\. ?\d", p))  # a seção e o capítulo do artigo não entram na citação
+        texto = ", ".join(reversed(partes[:artigo + 1]))
+    m = re.match(ARTIGO_NA_BASE, texto)
+    if not m:
+        return "", re.sub(r"\b(CAPÍTULO|TÍTULO|LIVRO|PARTE|SEÇÃO|SUBSEÇÃO)\b", lambda n: n[0].capitalize(), texto)
+    partes = [parte_do_dispositivo(p) for p in re.split(r",\s*", texto[m.end():].strip(" ,")) if p.strip()]
+    if len(partes) > 1:  # "caput, III" é o inciso III do artigo; "§ 5º, caput" fica
+        partes = [p for i, p in enumerate(partes) if p != "caput" or i == len(partes) - 1]
+    artigo = str(int(m[1].replace(".", ""))) + (f"-{m[2].lower()}" if m[2] else "")
+    return artigo, ", ".join([f"art. {ordinal(m[1], m[2] or '')}"] + partes)
+
+
+def ler_relacoes(repo, itens, normas):
+    """(o que cada norma sofre, o que cada norma faz): {caminho: {outro caminho: {letra da relação: dispositivos}}}, só entre as `normas` do
+    catálogo, {caminho: (título, data, sem vigor?)}. Os caminhos vão sem "federal/" e ".md". Os dispositivos vão por extenso; "" é a norma
+    inteira, e "?" é a revogação que a base dá sem dispositivo a uma norma em vigor: não se sabe de que parte."""
+    registros = [json.loads(linha) for _blob, bruto in ler_blobs(repo, [b for _c, b in itens], limite=1 << 40)
+                 for linha in bruto.decode("utf-8").splitlines()]
+    sem_vigor = {c for c, n in normas.items() if n[2]} | {reg["norma"] for reg in registros if reg.get("sem_vigor")}
+    sofre, faz = collections.defaultdict(dict), collections.defaultdict(dict)
+    for reg in registros:
+        quem = reg["norma"]
+        if quem not in normas:
+            continue
+        for relacao, letra in LETRA_DA_RELACAO.items():
+            for alvo, dispositivos in reg.get(relacao, {}).items():
+                if alvo not in normas:
+                    continue
+                onde = "; ".join(dict.fromkeys(ler_dispositivo(d)[1] for d in dispositivos if d))
+                if letra == "r" and (not dispositivos or "" in dispositivos):
+                    onde = "" if alvo in sem_vigor else onde or "?"
+                faz[quem].setdefault(alvo, {})[letra] = sofre[alvo].setdefault(quem, {})[letra] = onde
+    return sofre, faz
+
+
+def relacoes_da_pasta(pasta, stems, sofre, faz, normas):
+    """O arquivo r/<pasta>.json: {"n": [[caminho, título, data], ...], "r": {arquivo: [o que sofre, o que faz, quantas são ao todo]}}, em que
+    cada relação é [posição em "n", {letra: dispositivos}], da mais recente para a mais antiga. None sem relação nenhuma."""
+    outras, lugar, r = [], {}, {}
+
+    def listar_lado(lado):
+        ordem = sorted(lado, key=lambda c: (normas[c][1] or "", c), reverse=True)[:LIMITE_RELACOES]
+        for c in ordem:
+            if c not in lugar:
+                lugar[c] = len(outras)
+                outras.append([c, *normas[c][:2]])
+        return [[lugar[c], lado[c]] for c in ordem]
+
+    for stem in stems:
+        eu = f"{pasta}/{stem}"[len("federal/"):]
+        s, f = sofre.get(eu, {}), faz.get(eu, {})
+        if s or f:
+            r[stem] = [listar_lado(s), listar_lado(f), [len(s), len(f)]]
+    return {"n": outras, "r": r} if r else None
+
+
 # --- cache por blob -----------------------------------------------------------------------------------
 
 def chave_do_cache(pasta, blob):
@@ -586,8 +699,8 @@ def chave_pasta(pasta):
     return tuple(pasta.split("/")) if pasta else ()
 
 
-def arquivo_pasta(pasta):
-    return "p/" + (pasta or "_raiz") + ".json"
+def arquivo_pasta(pasta, tipo="p"):
+    return tipo + "/" + (pasta or "_raiz") + ".json"
 
 
 def gravar_json(caminho, dados):
@@ -647,7 +760,7 @@ def gerar(args):
     base = os.path.join(saida, "dados", versao)
 
     escopo = tuple(e for e in (args.escopo or "").split(",") if e)
-    normas, itens_pendencias = listar(repo, commit, escopo)
+    normas, itens_pendencias, itens_relacoes = listar(repo, commit, escopo)
     print(f"{len(normas)} normas no commit {versao}", file=sys.stderr, flush=True)
 
     # pastas em pré-ordem e arquivos por nome: os ids de cada subárvore ficam contíguos
@@ -668,7 +781,7 @@ def gerar(args):
     faltam = [b for k, b in por_chave.items() if k not in cache]
     print(f"cache: {len(cache)} registros; {len(faltam)} blobs a ler", file=sys.stderr, flush=True)
     if args.buscar_ausentes:
-        buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias], args.lote)
+        buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias + itens_relacoes], args.lote)
     pendentes = ler_pendencias(repo, itens_pendencias)
 
     novos, usados = {}, {}
@@ -678,6 +791,7 @@ def gerar(args):
     postings = collections.defaultdict(lambda: array("I"))
     municipios = collections.defaultdict(collections.Counter)
     inicio_pasta = {}
+    federais = {}  # {caminho: (título, data, sem vigor?)}, para as relações
     contagem = collections.Counter()
 
     i = 0
@@ -704,6 +818,8 @@ def gerar(args):
             if len(resumo) > LIMITE_RESUMO:
                 resumo = resumo[:LIMITE_RESUMO - 1].rstrip() + "…"
             docs.append([nome[:-3], titulo, resumo, data, numero, tipos.index(tipo), marcas])
+            if itens_relacoes and pasta.startswith("federal/"):
+                federais[caminho[len("federal/"):-3]] = titulo, data, bool(marcas & SEM_VIGOR)
             for t, identifica in termos_da_norma(caminho, reg).items():
                 postings[t].append(2 * i + identifica)
             if municipio and pasta.startswith("municipais/"):
@@ -721,7 +837,17 @@ def gerar(args):
     for _resto in lidos:  # esgota o gerador e espera o git terminar
         raise RuntimeError("git cat-file devolveu blobs a mais")
 
-    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, s: filhos}
+    com_relacoes = set()
+    if itens_relacoes:
+        sofre, faz = ler_relacoes(repo, itens_relacoes, federais)
+        for pasta in pastas:
+            dados = relacoes_da_pasta(pasta, [n[:-3] for n, _b in por_pasta[pasta]], sofre, faz, federais) if pasta.startswith("federal/") else None
+            if dados:
+                gravar_json(os.path.join(base, arquivo_pasta(pasta, "r")), dados)
+                com_relacoes.add(pasta)
+                contagem["com_relacoes"] += len(dados["r"])
+
+    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, x: 1 se há r/<pasta>.json, s: filhos}
     rotulo_municipio = {k: c.most_common(1)[0][0] for k, c in municipios.items()}
     raiz = {"n": "", "t": 0, "i": 0, "s": []}
     nos = {(): raiz}
@@ -738,6 +864,8 @@ def gerar(args):
                 nos[partes[:k]] = no
         no = nos[partes]
         no["q"] = len(por_pasta[pasta])
+        if pasta in com_relacoes:
+            no["x"] = 1
         for k in range(len(partes) + 1):
             alvo = nos[partes[:k]]
             alvo["t"] += len(por_pasta[pasta])

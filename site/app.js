@@ -183,6 +183,8 @@
 
   function arquivoPasta(pasta) { return base + 'p/' + (pasta ? codificar(pasta) : '_raiz') + '.json'; }
 
+  function arquivoRelacoes(pasta) { return base + 'r/' + codificar(pasta) + '.json'; }
+
   function rotulo(no) { return no.r || no.n || 'Acervo'; }
 
   function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }
@@ -1401,7 +1403,7 @@
     tipo: 'Tipo', tipo_na_fonte: 'Tipo na fonte', numero: 'Número', data: 'Data', situacao: 'Situação',
     revogada: 'Revogada', vigente_fonte: 'Vigente na fonte', publicacao: 'Publicação', data_publicacao: 'Data de publicação',
     edicao: 'Edição', orgao: 'Órgão', tribunal: 'Tribunal', uf: 'UF', municipio: 'Município', codigo_ibge: 'Código IBGE',
-    urn: 'URN', versao_texto: 'Versão do texto', fonte: 'Fonte oficial', fonte_texto: 'Fonte do texto',
+    urn: 'URN', versao_texto: 'Versão do texto', texto_conferido_em: 'Conferido com o Planalto em', fonte: 'Fonte oficial', fonte_texto: 'Fonte do texto',
     atualizacao_fonte: 'Atualização na fonte', baixado_em: 'Baixado em', observacao_fonte: 'Observação da fonte',
     anexos_transcritos: 'Anexos transcritos', anexos_nao_transcritos: 'Anexos não transcritos',
     imagens_nao_transcritas: 'Imagens não transcritas', publicacoes_posteriores: 'Publicações posteriores',
@@ -1521,8 +1523,9 @@
     docAberto = { caminho: caminho, pronto: false, irPara: null };
     if (k >= 0) cabecaPronta(minha);
     var pPasta = no && no.q ? obterJSON(arquivoPasta(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
-    Promise.all([obterTexto(caminho), pPasta]).then(function (r) {
-      if (minha === rota) montarDocumento(ctx, r[0], r[1]);
+    var pRelacoes = no && no.x ? obterJSON(arquivoRelacoes(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
+    Promise.all([obterTexto(caminho), pPasta, pRelacoes]).then(function (r) {
+      if (minha === rota) montarDocumento(ctx, r[0], r[1], lerRelacoes(r[2], stem));
     }).catch(function (e) {
       if (minha !== rota) return;
       var sumiu = e && e.status === 404;
@@ -1584,7 +1587,7 @@
     return String(id).replace(/^adct-/i, '').toUpperCase() + (/^adct-/i.test(id) ? ' do ADCT' : '');
   }
 
-  function montarDocumento(ctx, texto, dados) {
+  function montarDocumento(ctx, texto, dados, relacoes) {
     var lido = lerCabecalho(texto);
     var c = lido.campos;
     var corpoMd = lido.corpo.replace(/^\s*#\s+[^\n]*\n/, '');  // o título já vai no h1
@@ -1611,11 +1614,28 @@
 
     var avisos = [];
     if (marcas & SEM_VIGOR) {
+      var fim = relacoes && quemRevogou(relacoes);
       avisos.push(aviso('perigo', [el('strong', null, 'Sem vigor, segundo a fonte. '),
+        fim ? ['Revogada ' + pelaNorma(fim.titulo) + ' ', linkDaNorma(fim), '. '] : revogadaPor(c),
         c.situacao ? 'Situação informada: ' + semMarcas(c.situacao) + '. ' : '', 'Confira a vigência na fonte oficial antes de usar.']));
     }
     if (c.revogada === false && semVigorNaBaseDoSenado(c) && c.observacao_fonte) {
       avisos.push(aviso('info', [el('strong', null, 'A revogação foi desfeita. '), semMarcas(c.observacao_fonte)]));
+    }
+    var virou = relacoes && comAto(relacoes.sofre, 'v')[0];
+    if (virou) avisos.push(aviso('info', [el('strong', null, 'Convertida em lei. '), 'Esta medida provisória virou a ', linkDaNorma(virou), ', que passou a valer no lugar dela.']));
+    var original = semAsMudancas(c.versao_texto), depois = relacoes ? mudancasDaNorma(relacoes, original ? '' : c.baixado_em) : [];
+    var naoMostra = depois.length > 0 && String(c.texto_conferido_em || '') >= depois[0].data;
+    if (naoMostra) {
+      avisos.push(aviso('info', [el('strong', null, 'Pode ter havido mudança. '), 'A base do Senado diz que esta norma foi mudada ',
+        depois.length === 1 ? [pelaNorma(depois[0].titulo) + ' ', linkDaNorma(depois[0])] : 'por ' + numeroBR(depois.length) + ' normas',
+        ', sem indicar o dispositivo, mas a página do Planalto, conferida em ' + dataBR(c.texto_conferido_em) + ', não mostra mudança no texto.']));
+    } else if (depois.length) {
+      avisos.push(aviso('', [el('strong', null, original ? 'Texto original, sem as mudanças posteriores. ' : 'Há mudança mais nova do que este texto. '),
+        'Esta norma foi mudada ', original ? 'depois ' : null, depois.length === 1 ? [pelaNorma(depois[0].titulo) + ' ', linkDaNorma(depois[0])] :
+          'por ' + numeroBR(depois.length) + ' normas, a última em ' + dataBR(depois[0].data),
+        original ? ', e o texto abaixo é o da publicação. ' : ', e o texto abaixo foi copiado da fonte em ' + dataBR(c.baixado_em) + '. ',
+        el('a', { href: '#relacoes', onclick: function (ev) { ev.preventDefault(); abrirRelacoes(); } }, 'Ver o que mudou')]));
     }
     if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
@@ -1646,7 +1666,9 @@
           el('li', null, externo(urlTexto(ctx.caminho), 'Markdown bruto'))),
         tecnicos.length ? el('details', { class: 'tecnico' }, el('summary', null, 'Campos técnicos do cabeçalho (' + tecnicos.length + ')'), el('dl', { class: 'ficha' }, tecnicos)) : null));
     var leitura = el('div', { class: 'doc-leitura' });
-    anexar(ctx.cabeca, [avisos.length ? el('div', { class: 'doc-avisos' }, avisos) : null, acoes, leitura, detalhes]);
+    var blocoRelacoes = relacoes ? montarRelacoes(relacoes) : null;
+    if (blocoRelacoes) detalhes.classList.add('seguinte');
+    anexar(ctx.cabeca, [avisos.length ? el('div', { class: 'doc-avisos' }, avisos) : null, acoes, leitura, blocoRelacoes, detalhes]);
 
     var textoEl = el('article', { class: 'texto' + (ler('sem-notas', false) ? ' sem-notas' : ''), lang: 'pt-BR' });
     var extenso = null;  // {paragrafos, tamanhos, recuos, largura} do texto extenso com leiaute sob demanda
@@ -1667,6 +1689,12 @@
         '. Impresso de ' + enderecoDaTela(true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
     registrarRecente(ctx.caminho, titulo, ementa);
     cabecaPronta(ctx.minha);
+
+    function abrirRelacoes() {
+      blocoRelacoes.open = true;
+      blocoRelacoes.scrollIntoView({ block: 'start' });
+      blocoRelacoes.querySelector('summary').focus({ preventScroll: true });
+    }
 
     function acharArtigo(id) {
       if (!id) return null;
@@ -1690,10 +1718,17 @@
         if (focar) focarTitulo();
         return;
       }
+      if (!alvo.getClientRects().length) mostrarRiscados(true);  // o artigo pedido só existe na redação antiga
       alvo.scrollIntoView({ block: 'start' });
       var topo = alvo.getBoundingClientRect().top;
       firmar(alvo, function () { return topo; });
       if (focar) { alvo.setAttribute('tabindex', '-1'); alvo.focus({ preventScroll: true }); }
+    }
+
+    function mostrarRiscados(sim) {
+      var caixa = document.getElementById('com-riscos');
+      textoEl.classList.toggle('sem-riscos', !sim);
+      if (caixa) caixa.checked = sim;
     }
 
     // Num texto extenso o navegador só calcula o leiaute dos parágrafos perto da janela, e os
@@ -1721,8 +1756,10 @@
     function ancoraDeLeitura() {
       var blocos = textoEl.children, lo = 0, hi = blocos.length - 1, achado = -1, limite = limiteDoTopo();
       while (lo <= hi) {
-        var meio = (lo + hi) >> 1;
-        if (blocos[meio].getBoundingClientRect().bottom > limite) { achado = meio; hi = meio - 1; } else lo = meio + 1;
+        var meio = (lo + hi) >> 1, visivel = meio;
+        while (visivel <= hi && !blocos[visivel].getClientRects().length) visivel++;  // a redação antiga pode estar escondida
+        if (visivel > hi) hi = meio - 1;
+        else if (blocos[visivel].getBoundingClientRect().bottom > limite) { achado = visivel; hi = meio - 1; } else lo = visivel + 1;
       }
       if (achado < 0) return null;
       var caixa = blocos[achado].getBoundingClientRect();
@@ -1775,6 +1812,16 @@
         });
         leitura.appendChild(el('label', { class: 'opcao', for: 'sem-notas' }, caixa,
           estrutura.notas === 1 ? 'Ocultar a nota de alteração' : 'Ocultar as ' + numeroBR(estrutura.notas) + ' notas de alteração'));
+      }
+      if (estrutura && estrutura.riscados) {
+        var riscos = el('input', { type: 'checkbox', id: 'com-riscos' });
+        riscos.checked = !textoEl.classList.contains('sem-riscos');
+        riscos.addEventListener('change', function () {
+          mostrarRiscados(riscos.checked);
+          gravar('com-riscos', riscos.checked || null);
+        });
+        leitura.appendChild(el('label', { class: 'opcao', for: 'com-riscos' }, riscos,
+          estrutura.riscados === 1 ? 'Mostrar a redação antiga, riscada' : 'Mostrar as ' + numeroBR(estrutura.riscados) + ' redações antigas, riscadas'));
       }
       if (temSumario) {
         var sumario = montarSumario(estrutura.secoes, ctx.caminho);
@@ -1848,8 +1895,12 @@
         try {
           var frag = renderizar(partes[0] === 'jurisprudencia' ? julgadoLegivel(corpoMd) : corpoMd, ctx.caminho);
           estrutura = estruturar(frag, ctx.caminho, titulo, ementa);
+          if (depois.length) estrutura.notas += marcarMudancas(frag, depois);
           var paragrafos = [];
           for (var b = frag.firstElementChild; b; b = b.nextElementSibling) if (b.localName === 'p') paragrafos.push(b);
+          // a norma riscada quase inteira foi revogada: esconder o risco esconderia o texto
+          if (estrutura.riscados > paragrafos.length * 0.85) estrutura.riscados = 0;
+          textoEl.classList.toggle('sem-riscos', !!estrutura.riscados && !ler('com-riscos', false));
           if (paragrafos.length >= MIN_EXTENSO) {
             textoEl.classList.add('extenso');
             if (SOB_DEMANDA) {
@@ -1890,6 +1941,221 @@
     }
   }
 
+  // ---------------------------------------------------------------- relações
+
+  // O que liga a norma às outras, segundo a base do Senado. r/<pasta>.json vem de relacoes_da_pasta(), em scripts/catalogo_site.py:
+  // {n: [[caminho, título, data]], r: {arquivo: [o que a norma sofre, o que ela faz, [quantas são]]}}, e cada relação é
+  // [posição em n, {letra: dispositivos}], da mais recente para a mais antiga.
+  // "" nos dispositivos é a norma inteira; "?" é a revogação que a base dá sem dispositivo a uma norma que ela mesma mantém em vigor
+  var FEZ = { a: 'alterou', c: 'acrescentou', r: 'revogou', t: 'retificou', o: 'consolidou', s: 'sucedeu', g: 'regulamentou' };
+  var FEITO = { a: 'alterad', c: 'acrescentad', r: 'revogad', t: 'retificad', o: 'consolidad', s: 'sucedid', g: 'regulamentad' };
+  var MAX_RELACOES = 8;  // as outras saem por um botão
+
+  function lerRelacoes(dados, stem) {
+    var r = dados && dados.r[stem];
+    if (!r) return null;
+    var ler = function (lado) {
+      return lado.map(function (x) { var n = dados.n[x[0]]; return { caminho: n[0], titulo: n[1], data: n[2], atos: x[1] }; });
+    };
+    return { sofre: ler(r[0]), faz: ler(r[1]), total: r[2] };
+  }
+
+  function comAto(lista, letras) { return lista.filter(function (x) { return Object.keys(x.atos).some(function (l) { return letras.indexOf(l) >= 0; }); }); }
+
+  // as normas que mudaram o texto desta depois do dia `desde` (ou desde sempre). A revogação da norma inteira não muda o texto.
+  function mudancasDaNorma(relacoes, desde) {
+    return relacoes.sofre.filter(function (x) { return (x.atos.a != null || x.atos.c != null || x.atos.r) && (x.data || '') > (desde || ''); });
+  }
+
+  // o texto da fonte é o da publicação; no compilado, a redação nova já está no lugar, com a nota de quem a deu
+  function semAsMudancas(versao) { return /^(?:original|publica|republica)/i.test(String(versao || '')); }
+
+  // "Revogado pelo Decreto nº 11.077, de 2022. O Planalto risca..." -> a primeira frase, para quando a base do Senado não diz quem revogou
+  function revogadaPor(c) {
+    var m = c.revogada === true && /^Revogad[oa] pel[oa] .+?\d{4}(?=\.(?:\s|$))/i.exec(semMarcas(c.observacao_fonte || ''));
+    return m ? m[0] + '. ' : null;
+  }
+
+  // Quem tirou a norma de vigor: a primeira revogação da norma inteira. Medida provisória só responde por isso se nenhuma outra norma a
+  // revogou, e aí conta a última: até 2001, era reeditada todo mês até virar lei.
+  function quemRevogou(relacoes) {
+    var inteiras = relacoes.sofre.filter(function (x) { return x.atos.r === ''; });
+    var definitivas = inteiras.filter(function (x) { return !MEDIDA_PROVISORIA.test(x.titulo); });
+    return definitivas[definitivas.length - 1] || inteiras[0] || null;
+  }
+
+  var MEDIDA_PROVISORIA = /^\s*medida provis/i;
+
+  function linkDaNorma(x) { return el('a', { href: '#/d/federal/' + codificar(x.caminho) + '.md' }, semMarcas(x.titulo)); }
+
+  // "Lei nº 9.876 …" -> "pela"; "Decreto nº …" -> "pelo"
+  function pelaNorma(titulo) { return /^\s*(?:lei|medida|emenda|resolu|constitui|consolida)/i.test(titulo) ? 'pela' : 'pelo'; }
+
+  // "art. 29, § 5º; art. 29, § 6º; art. 55" -> [{artigo: "29", partes: ["§ 5º", "§ 6º"]}, {artigo: "55", partes: []}]; o que não é artigo
+  // (ementa, anexo) vem em `outro`. O artigo citado inteiro dispensa as partes, e a parte citada inteira, o que há dentro dela; no que é
+  // novo, citar o caput é citar o todo.
+  function agruparDispositivos(texto, novos) {
+    var grupos = new Map();
+    String(texto || '').replace(/§ /g, '§\u00a0').split('; ').filter(Boolean).forEach(function (d) {
+      var m = /^art\. ([\d.]+º?(?:-[A-Z]+)?)(?:, (.+))?$/.exec(d);
+      var chave = m ? m[1] : d, g = grupos.get(chave);
+      if (!g) grupos.set(chave, g = m ? { artigo: chave, partes: [] } : { outro: d });
+      if (!m) return;
+      var parte = novos ? (m[2] || '').replace(/(?:^|, )caput$/, '') : m[2];
+      if (!parte) g.inteiro = true; else if (g.partes.indexOf(parte) < 0) g.partes.push(parte);
+    });
+    grupos.forEach(function (g) {
+      if (g.partes) g.partes = g.inteiro ? [] : g.partes.filter(function (p) { return !g.partes.some(function (q) { return p.indexOf(q + ', ') === 0; }); });
+    });
+    return Array.from(grupos.values()).sort(function (a, b) {
+      var x = numeroDoArtigo(a), y = numeroDoArtigo(b);
+      return x === y ? (a.outro ? 0 : a.artigo < b.artigo ? -1 : 1) : x < y ? -1 : 1;
+    });
+  }
+
+  function numeroDoArtigo(g) { return g.outro ? Infinity : parseInt(g.artigo.replace(/\./g, ''), 10); }
+
+  function enumerar(lista) { return lista.length < 2 ? lista.join('') : lista.slice(0, -1).join(', ') + ' e ' + lista[lista.length - 1]; }
+
+  // Os dispositivos por extenso: "os arts. 11 (III), 29 (§ 5º; § 6º) e 55 a 58 e o Anexo V".
+  function dispositivosPorExtenso(texto, novos) {
+    var grupos = agruparDispositivos(texto, novos), arts = grupos.filter(function (g) { return !g.outro; }), nomes = [], max = 12;
+    for (var i = 0; i < arts.length; i++) {
+      var g = arts[i], fim = i;
+      if (g.partes.length) {
+        var muitas = g.partes.length > 7;
+        nomes.push(g.artigo + ' (' + (muitas ? g.partes.slice(0, 6) : g.partes).join('; ') + (muitas ? ' e outros' : '') + ')');
+        continue;
+      }
+      while (arts[fim + 1] && !arts[fim + 1].partes.length && numeroDoArtigo(arts[fim + 1]) - numeroDoArtigo(arts[fim]) <= 1) fim++;
+      if (fim - i < 2) { nomes.push(g.artigo); continue; }
+      nomes.push(g.artigo + ' a ' + arts[fim].artigo);
+      i = fim;
+    }
+    var frases = [], sobra = nomes.length - max;
+    if (sobra > 1) frases.push('os arts.\u00a0' + nomes.slice(0, max).join(', ') + ' e outros');
+    else if (nomes.length) frases.push((arts.length > 1 ? 'os arts.\u00a0' : 'o art.\u00a0') + enumerar(nomes));
+    var outros = grupos.filter(function (g) { return g.outro; }).map(function (g) {
+      return /^ementa$/i.test(g.outro) ? 'a ementa' : (/^(?:anexo|cap[íi]tulo|t[íi]tulo|livro)/i.test(g.outro) ? 'o ' : /^(?:sub)?se[çc][ãa]o|^parte|^tabela/i.test(g.outro) ? 'a ' : '') + g.outro;
+    });
+    if (outros.length > 6) outros = outros.slice(0, 5).concat('mais ' + (outros.length - 5) + ' dispositivos');
+    return enumerar(frases.concat(outros));
+  }
+
+  // O que a outra norma fez com esta ("alterou o art. 5º") ou o que esta fez com a outra ("teve alterado o art. 5º", "foi alterada").
+  function descreverAtos(atos, passiva, titulo) {
+    var letras = Object.keys(FEZ).filter(function (l) { return atos[l] != null; });
+    var partes = letras.filter(function (l) { return atos[l]; });
+    if (partes.length) letras = letras.filter(function (l) { return atos[l] || l === 'r'; });  // a alteração sem dispositivo já está nos outros
+    var ela = pelaNorma(titulo || '') === 'pela' ? 'a' : 'o';
+    var frases = letras.map(function (l) {
+      if (atos[l] === '?') return passiva ? 'consta como revogad' + ela + ', mas segue em vigor' : 'consta como revogador' + (ela === 'a' ? 'a' : '') + ', mas esta norma segue em vigor';
+      if (!atos[l]) return (passiva ? 'foi ' + FEITO[l] + ela : FEZ[l]) + (l === 'r' ? ' por inteiro' : '');
+      var onde = dispositivosPorExtenso(atos[l], l === 'c');
+      if (!passiva) return FEZ[l] + ' ' + onde;
+      var um = /^([ao]) (?!.* e )/.exec(onde.replace(/ \([^)]*\)/g, ''));
+      return 'teve ' + FEITO[l] + (um ? um[1] : 'os') + ' ' + onde;
+    });
+    return frases.join('; ');
+  }
+
+  // As medidas provisórias seguidas com o mesmo efeito (até 2001, uma por mês) ficam numa linha só, com a mais recente à frente.
+  function juntarEdicoes(itens) {
+    var saida = [];
+    itens.forEach(function (x) {
+      var antes = saida[saida.length - 1], efeito = JSON.stringify(x.atos);
+      if (antes && MEDIDA_PROVISORIA.test(x.titulo) && MEDIDA_PROVISORIA.test(antes.norma.titulo) && antes.efeito === efeito) antes.outras.push(x);
+      else saida.push({ norma: x, efeito: efeito, outras: [] });
+    });
+    return saida;
+  }
+
+  function grupoDeRelacoes(titulo, itens, modo, nota) {
+    if (!itens.length) return null;
+    var linhas = juntarEdicoes(itens);
+    var lista = el('ul', { class: 'relacoes' }), resto = linhas.length > MAX_RELACOES + 2 ? linhas.slice(MAX_RELACOES) : [];
+    var linha = function (l) {
+      var o = modo ? descreverAtos(l.norma.atos, modo === 'passiva', l.norma.titulo) : '', n = l.outras.length;
+      return el('li', null, linkDaNorma(l.norma), o ? el('span', null, ' ' + o) : null,
+        n ? el('details', { class: 'edicoes' }, el('summary', null, 'e mais ' + (n === 1 ? 'uma medida provisória' : numeroBR(n) + ' medidas provisórias') + ' com o mesmo efeito'),
+          el('ul', { class: 'relacoes' }, l.outras.map(function (x) { return el('li', null, linkDaNorma(x)); }))) : null);
+    };
+    anexar(lista, linhas.slice(0, linhas.length - resto.length).map(linha));
+    var botao = resto.length ? el('button', { class: 'botao', type: 'button', onclick: function () {
+      var novas = resto.map(linha);
+      anexar(lista, novas);
+      botao.remove();
+      novas[0].querySelector('a').focus({ preventScroll: true });
+    } }, 'Mostrar as outras ' + numeroBR(resto.reduce(function (n, l) { return n + 1 + l.outras.length; }, 0))) : null;
+    return el('section', { class: 'relacoes-grupo' }, el('h2', null, titulo + ' ', el('span', { class: 'conta' }, numeroBR(itens.length))), lista, botao,
+      nota ? el('p', { class: 'nota-local' }, nota) : null);
+  }
+
+  function montarRelacoes(relacoes) {
+    var mudaram = comAto(relacoes.sofre, 'acrtos'), regulamentam = comAto(relacoes.sofre, 'g');
+    var muda = comAto(relacoes.faz, 'acrtos'), regulamenta = comAto(relacoes.faz, 'g');
+    var virou = comAto(relacoes.sofre, 'v'), veio = comAto(relacoes.faz, 'v');
+    var ja = new Set(comAto(relacoes.sofre.concat(relacoes.faz), 'acrtosgv').map(function (x) { return x.caminho; }));
+    var ver = comAto(relacoes.sofre.concat(relacoes.faz), 'm').filter(function (x) { return !ja.has(x.caminho) && ja.add(x.caminho); });
+    var cortadas = relacoes.total[1] > relacoes.faz.length ? 'A lista traz as ' + numeroBR(relacoes.faz.length) + ' normas mais recentes de ' + numeroBR(relacoes.total[1]) + '.' : null;
+    var resumo = [
+      virou.length ? 'convertida em lei' : veio.length ? 'veio de medida provisória' : null,
+      mudaram.length ? 'mudada por ' + numeroBR(mudaram.length) : null,
+      regulamentam.length ? 'regulamentada por ' + numeroBR(regulamentam.length) : null,
+      muda.length ? 'mudou ' + numeroBR(cortadas ? relacoes.total[1] : muda.length) : null,
+      regulamenta.length ? 'regulamenta ' + numeroBR(regulamenta.length) : null].filter(Boolean).join(' · ');
+    return el('details', { class: 'detalhes', id: 'relacoes' },
+      el('summary', null, el('span', null, 'Relações com outras normas ', resumo ? el('small', null, resumo) : null)),
+      el('div', { class: 'detalhes-corpo' },
+        grupoDeRelacoes('Convertida em lei', virou),
+        grupoDeRelacoes('Medida provisória de que esta lei veio', veio),
+        grupoDeRelacoes('Mudaram esta norma', mudaram, 'ativa'),
+        grupoDeRelacoes('Regulamentam esta norma', regulamentam),
+        grupoDeRelacoes('Esta norma mudou', muda, 'passiva', cortadas),
+        grupoDeRelacoes('Esta norma regulamenta', regulamenta),
+        grupoDeRelacoes('Ver também', ver),
+        el('p', { class: 'nota-local' }, 'Segundo a base de normas do Senado (normas.leg.br), que pode não ter todas as relações.')));
+  }
+
+  // {id do artigo: [{norma, letra, partes}]}, da mudança mais recente para a mais antiga
+  function mudancasPorArtigo(mudancas) {
+    var porArtigo = new Map();
+    mudancas.forEach(function (x) {
+      ['a', 'c', 'r'].forEach(function (l) {
+        if (!x.atos[l]) return;
+        agruparDispositivos(x.atos[l], l === 'c').forEach(function (g) {
+          if (g.outro || (l === 'c' && !g.partes.length)) return;  // o artigo novo não está no texto
+          var id = g.artigo.replace(/[.º]/g, '').toLowerCase();
+          if (!porArtigo.has(id)) porArtigo.set(id, []);
+          porArtigo.get(id).push({ norma: x, letra: l, partes: g.partes });
+        });
+      });
+    });
+    return porArtigo;
+  }
+
+  // cada artigo mudado depois do texto ganha a lista de quem o mudou; devolve quantos ganharam
+  function marcarMudancas(raiz, mudancas) {
+    var marcados = 0;
+    mudancasPorArtigo(mudancas).forEach(function (lista, id) {
+      var artigo = raiz.querySelector('#art-' + CSS.escape(id));
+      if (!artigo || (artigo.localName !== 'p' && artigo.localName !== 'li')) return;
+      var porNorma = new Map();
+      lista.forEach(function (m) {
+        if (!porNorma.has(m.norma)) porNorma.set(m.norma, []);
+        var comVirgula = m.partes.some(function (p) { return p.indexOf(',') >= 0; });
+        porNorma.get(m.norma).push(FEZ[m.letra] + (m.partes.length ? ' ' + (comVirgula ? m.partes.join('; ') : enumerar(m.partes)) : ''));
+      });
+      var normas = Array.from(porNorma.keys()), max = normas.length > 4 ? 3 : 4;
+      var linhas = normas.slice(0, max).map(function (n) { return el('span', null, linkDaNorma(n), ' ' + porNorma.get(n).join(' · ')); });
+      if (normas.length > max) linhas.push(el('span', null, 'e mais ' + (normas.length - max)));
+      var nota = el(artigo.localName === 'li' ? 'div' : 'p', { class: 'mudanca' + (normas.length > 1 ? ' varias' : '') }, el('strong', null, 'Mudou depois: '), linhas);
+      if (artigo.localName === 'li') artigo.appendChild(nota); else artigo.parentNode.insertBefore(nota, artigo.nextSibling);
+      marcados++;
+    });
+    return marcados;
+  }
+
   // Texto extenso (a Constituição, os códigos): o navegador só calcula o leiaute dos parágrafos perto
   // da janela (content-visibility: auto, no CSS) e reserva para os outros a altura estimada aqui,
   // pelo número de caracteres. Sem a estimativa a barra de rolagem mudaria de tamanho a cada trecho.
@@ -1898,7 +2164,7 @@
   function tamanhoDoParagrafo(e) {
     var n = e.textContent.length;
     e.querySelectorAll('.nota').forEach(function (nota) { n -= nota.textContent.length * 0.3; });
-    return n;
+    return e.classList.contains('mudanca') ? n * 0.6 : n;
   }
 
   // recuo do inciso, da alínea e do item, em em: os mesmos de estilo.css
@@ -1936,8 +2202,8 @@
   // de incisos, alíneas e itens (a hierarquia da LC 95/1998), notas de alteração discretas e os
   // títulos numerados para o sumário. Nada disso muda as palavras do texto.
 
-  // "Art. 5º", "Art. 5º-A", "Artigo 12" e, nos códigos, o milhar com ponto: "Art. 1.040."
-  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d{1,3}(?:\.\d{3})+(?!\d)|\d+)\s*(?:[ºo°]|\.)?(?:[-–]([a-z])\b)?/i;
+  // "Art. 5º", "Art. 5º-A", "Art. 6ºA.", "Artigo 12" e, nos códigos, o milhar com ponto: "Art. 1.040."
+  var ARTIGO = /^\s*(?:art(?:igo)?\.?)\s*(\d{1,3}(?:\.\d{3})+(?!\d)|\d+)\s*(?:[ºo°]|\.)?(?:(?:[-–](?=[a-z]\b)|(?=[a-z](?:\.|\s[-–])))([a-z]))?/i;
   var ROMANO = /^M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/;
   var PARENTESES = /\(([^()]{2,300}(?:\([^()]{0,80}\)[^()]{0,200})?)\)/g;
   // "(Revogado)", "(VETADO)": dizem a situação do dispositivo e nunca são ocultadas
@@ -1971,12 +2237,74 @@
       t.parentNode.insertBefore(caixa, t);
       caixa.appendChild(t);
     });
-    var artigos = ancorarArtigos(raiz, caminho);
+    var riscados = marcarRiscados(raiz), artigos = ancorarArtigos(raiz, caminho);
     if (!/^jurisprudencia\/(?!regimentos\/)/.test(caminho)) classificar(raiz);  // o "I - " de uma ementa não é inciso
     abertura(raiz, titulo, ementa);
     var notas = marcarNotas(raiz);
     recolherDados(raiz);
-    return { artigos: artigos, notas: notas, secoes: secoes(raiz) };
+    if (riscados) notas -= raiz.querySelectorAll('.trocado .nota:not(.situacao)').length;
+    return { artigos: artigos, notas: notas, riscados: riscados, secoes: secoes(raiz) };
+  }
+
+  // O texto compilado do Planalto traz a redação antiga, riscada, antes da nova. O parágrafo todo riscado ganha a classe "riscado"; o que
+  // comprovadamente deu lugar a outro ganha também "trocado", e pode ser escondido. Devolve quantos são.
+  function marcarRiscados(raiz) {
+    if (!raiz.querySelector('s, del')) return 0;
+    var blocos = Array.prototype.filter.call(raiz.querySelectorAll('p, li, h1, h2, h3, h4, h5, h6, .tabela'), function (e) {
+      return e.textContent.trim() && !(e.parentNode.closest && e.parentNode.closest('.tabela'));
+    });
+    var classes = classesDosRiscos(blocos.map(function (e) {
+      if (!e.querySelector('s, del')) return [e.textContent, null];
+      var fora = e.cloneNode(true);
+      fora.querySelectorAll('s, del').forEach(function (x) { x.remove(); });
+      return [e.textContent, fora.textContent];
+    }));
+    blocos.forEach(function (e, i) { if (classes[i]) e.className = (e.className + ' ' + classes[i]).trim(); });
+    return classes.filter(function (c) { return c === 'riscado trocado'; }).length;
+  }
+
+  var SOBRA_DO_RISCO = /\([^()]*(?:\)|$)|revogad[oa]s? pel[oa] .*$|vig[êe]ncia(?: encerrada)?|produ[çc][ãa]o de efeitos?|regulamento/gi;
+  var NOTA_DE_REVOGACAO = /\((?:revogad|suprimid|exclu[íi]d)[oa]s?\s+pel/i;
+  // do mais alto para o mais baixo; o parágrafo único vale pelo § 1º, em que costuma ser renumerado
+  var ROTULOS = [/^((?:sub)?se[çc][ãa]o|cap[íi]tulo|t[íi]tulo|livro|anexo)\s+([\wÚú]+(?:-[A-Z]+)?)/i, /^art(?:igo)?s?\.?\s*(\d[\d.]*)(?:\s*[ºo°])?((?:(?:-\s?|\s-)[A-Z]{1,2}\b|[A-Z](?=\.|\s[-–]))*)/i,
+    /^(?:§\s*(\d+)(?:\s*[ºo°])?((?:(?:-\s?|\s-)[A-Z]{1,2}\b)*)|par[áa]grafo\s+[úu]nico)/i, /^([IVXLCDM]+(?:-[A-Z]{1,2})?)\s*[-–—.]|^(pena)\b/, /^([a-z]{1,2})\)/, /^(\d+(?:\.\d+)*)\s*[.)–-]/];
+
+  function rotuloDoTrecho(texto) {
+    var t = texto.replace(/^\s+/, ''), citado = /^["“‘']/.test(t), m;
+    t = t.replace(/^["“‘'\s]+/, '');
+    for (var n = 0; n < ROTULOS.length; n++) {
+      m = ROTULOS[n].exec(n === 3 ? t.replace(/^Pena\b/, 'pena') : t);
+      if (m) return { nivel: n, nome: (citado ? '"' : '') + (semAcento(((m[1] || '') + (m[2] || '')).toLowerCase()).replace(/[\s.–—-]/g, '') || '1') };
+    }
+    return null;
+  }
+
+  // Cada bloco é [texto, o que dele ficou fora do risco (null se nada foi riscado)]. O trecho riscado deu lugar ao vigente de mesmo rótulo que
+  // vem depois dele no mesmo dispositivo, e leva junto o que tinha dentro. O que não tem substituto foi revogado, e continua à vista.
+  function classesDosRiscos(blocos) {
+    var rotulos = blocos.map(function (b) { return rotuloDoTrecho(b[0]); });
+    var classes = blocos.map(function (b) {
+      if (b[1] === null) return '';
+      var fora = b[1].trim(), caduca = /encerrada\W*$/i.test(b[0]);
+      var resto = fora.replace(SOBRA_DO_RISCO, ' ').replace(/[^a-zà-ú0-9]/gi, '');
+      if (resto.length > 3 && !(caduca && fora.indexOf(b[0].trim().slice(0, 6)) !== 0)) return '';  // riscado só em parte
+      return caduca ? 'riscado trocado' : 'riscado';  // a mudança feita por medida provisória que caducou não vale mais
+    });
+    return classes.map(function (classe, i) {
+      if (classe !== 'riscado' || NOTA_DE_REVOGACAO.test(blocos[i][0])) return classe;
+      var r = rotulos[i], j;
+      if (r) {
+        for (j = i + 1; j < blocos.length && j < i + 400; j++) {
+          if (classes[j] || !rotulos[j]) continue;
+          if (rotulos[j].nivel === r.nivel && rotulos[j].nome === r.nome) return (classes[i] = 'riscado trocado');
+          if (rotulos[j].nivel < r.nivel || (r.nivel < 2 && rotulos[j].nivel === r.nivel)) break;
+        }
+      }
+      for (j = i - 1; j >= 0 && classes[j]; j--) {  // o que está dentro de um dispositivo trocado sai com ele
+        if (!r || (rotulos[j] && rotulos[j].nivel < r.nivel)) return (classes[i] = NOTA_DE_REVOGACAO.test(blocos[j][0]) ? classe : classes[j]);
+      }
+      return classe;
+    });
   }
 
   // id "art-N" (ou "art-N-a") em cada artigo e, no rótulo "Art. N", o link direto para ele. Os artigos do
@@ -1984,7 +2312,13 @@
   var TITULO_DO_ADCT = /^\s*ato das disposi[çc][õo]es (?:constitucionais )?(?:gerais e )?transit[óo]rias\s*$/i;
 
   function ancorarArtigos(raiz, caminho) {
-    var usados = new Set(), ato = '';
+    var usados = new Set(), ato = '', antigos = [];
+    var ancorar = function (e, id) {
+      if (usados.has(id)) return;
+      usados.add(id);
+      e.id = id;
+      if (e.localName === 'p' || e.localName === 'li') rotularArtigo(e, '#/d/' + codificar(caminho) + '?art=' + id.slice(4));
+    };
     raiz.querySelectorAll('p, li, td, h1, h2, h3, h4, h5, h6').forEach(function (e) {
       var inicio = e.textContent.slice(0, 80), m = ARTIGO.exec(inicio.slice(0, 40));
       if (!m) {
@@ -1992,11 +2326,9 @@
         return;
       }
       var id = 'art-' + ato + Number(m[1].replace(/\./g, '')) + (m[2] ? '-' + m[2].toLowerCase() : '');
-      if (usados.has(id)) return;
-      usados.add(id);
-      e.id = id;
-      if (e.localName === 'p' || e.localName === 'li') rotularArtigo(e, '#/d/' + codificar(caminho) + '?art=' + id.slice(4));
+      if (e.classList.contains('riscado')) antigos.push([e, id]); else ancorar(e, id);
     });
+    antigos.forEach(function (x) { ancorar(x[0], x[1]); });  // a âncora é a da redação em vigor; sem ela, a da antiga
     return usados.size;
   }
 
@@ -2165,6 +2497,7 @@
     niveis.sort();
     var abertos = [];  // níveis, no Markdown, dos títulos que contêm o atual
     titulos.forEach(function (velho) {
+      if (velho.classList.contains('trocado')) return;
       var marcado = Number(velho.localName[1]), nivel = niveis.indexOf(marcado);
       while (abertos.length && abertos[abertos.length - 1] >= marcado) abertos.pop();
       var h = renivelar(velho, abertos.length);
