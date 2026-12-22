@@ -130,6 +130,16 @@
     return '#/busca?q=' + encodeURIComponent(ato + ' ' + m[1] + (m[1].length < 4 ? '/' + m[2] : '')) + '&em=' + encodeURIComponent(p.slice(0, nivel).join('/'));
   }
 
+  // copia e diz, no próprio botão, que copiou
+  function copiarPeloBotao(b, texto, feito) {
+    var rotulo = b.lastChild.textContent;
+    if (b.volta) return;  // ainda diz o que fez da última vez
+    copiar(texto).then(function () { return feito; }, function () { return 'Não deu para copiar'; }).then(function (aviso) {
+      b.lastChild.textContent = aviso;
+      b.volta = setTimeout(function () { b.lastChild.textContent = rotulo; b.volta = 0; }, 2500);
+    });
+  }
+
   var procura = null;
 
   // o que procura no texto só é carregado quando alguém procura
@@ -164,14 +174,7 @@
       return b;
     }
     function deCopiar(desenho, rotulo, feito, oQue, menosUsado) {
-      var volta = 0;
-      botao(desenho, rotulo, function (b) {
-        copiar(oQue()).then(function () { return feito; }, function () { return 'Não deu para copiar'; }).then(function (aviso) {
-          b.lastChild.textContent = aviso;
-          clearTimeout(volta);
-          volta = setTimeout(function () { b.lastChild.textContent = rotulo; }, 2500);
-        });
-      }, menosUsado).setAttribute('aria-live', 'polite');
+      botao(desenho, rotulo, function (b) { copiarPeloBotao(b, oQue(), feito); }, menosUsado).setAttribute('aria-live', 'polite');
     }
     if (bloco.hasAttribute('data-longo')) botao('lupa', 'Procurar no texto', procurar);
     if (navigator.share) {
@@ -221,6 +224,20 @@
     if (bloco) { bloco.open = true; bloco.scrollIntoView(); }
   }
 
+  // Em /direitos, cada pergunta se passa adiante pelo endereço curto dela, que tem prévia própria (Site.encaminhar, em paginas_site.py).
+  function ligarPergunta(pergunta) {
+    var b = document.createElement('button'), texto = pergunta.querySelector('h3').textContent, url = raiz() + pergunta.id;
+    b.type = 'button';
+    b.className = 'botao fantasma';
+    rotular(b, navigator.share ? 'compartilhar' : 'link', navigator.share ? 'Compartilhar' : 'Copiar link');
+    if (navigator.share) b.setAttribute('aria-label', 'Compartilhar: ' + texto); else b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      if (navigator.share) navigator.share({ title: texto, text: texto, url: url }).catch(function () { /* a pessoa desistiu */ });
+      else copiarPeloBotao(b, url, 'Link copiado');
+    });
+    pergunta.querySelector('.direito-fonte').append(b);
+  }
+
   aoChegar('#alternar-tema', ligarTema);
   aoChegar('.doc-cabeca > .acoes', montarAcoes);
 
@@ -252,6 +269,8 @@
       ligarFaixa(faixa, document.querySelector('h1'));
       registrarRecente(caminhoNoAcervo());
     }
+
+    document.querySelectorAll('.direito').forEach(ligarPergunta);
 
     abrirRelacoes();
     window.addEventListener('hashchange', abrirRelacoes);

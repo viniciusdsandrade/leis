@@ -144,8 +144,10 @@ class Destaques(unittest.TestCase):
     def test_o_arquivo_esta_inteiro(self):
         with open(os.path.join(SITE, "destaques.json"), encoding="utf-8") as f:
             d = json.load(f)
-        chamadas = d["curiosidades"] + d["direitos"]
-        curtos = [s for x in d["codigos"] + d["curiosidades"] for s in [x["slug"], *x.get("apelidos", ())]]
+        with open(os.path.join(SITE, "direitos.json"), encoding="utf-8") as f:
+            perguntas = json.load(f)["perguntas"]
+        chamadas = d["curiosidades"]
+        curtos = [s for x in d["codigos"] + d["curiosidades"] + perguntas for s in [x["slug"], *x.get("apelidos", ())]]
         self.assertEqual(len(curtos), len(set(curtos)))
         for s in curtos:
             self.assertRegex(s, r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -160,6 +162,56 @@ class Destaques(unittest.TestCase):
                 self.assertRegex(x.get("art", "1"), r"^\d+(-[a-z]+)?$")
                 self.assertRegex(x["caminho"], r"^(federal|estaduais|municipais)/[^.]+$")
         self.assertLessEqual({x["tema"] for x in d["curiosidades"]}, set(paginas_site.TEMAS))
+
+    def test_as_perguntas_do_dia_a_dia(self):
+        with open(os.path.join(SITE, "direitos.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        self.assertRegex(d["conferidas_em"], r"^\d{4}-\d{2}-\d{2}$")
+        self.assertLessEqual(set(d["capa"]), {p["slug"] for p in d["perguntas"]})
+        self.assertEqual({p["tema"] for p in d["perguntas"]}, set(d["temas"]))
+        chaves = [c for p in d["perguntas"] for c in p["chaves"]]
+        self.assertEqual(len(chaves), len(set(chaves)))
+        for p in d["perguntas"]:
+            with self.subTest(p["slug"]):
+                self.assertTrue(p["pergunta"].endswith("?") and p["resposta"].endswith(".") and p["texto"].endswith("."))
+                self.assertLessEqual((len(p["pergunta"]) <= 70, len(p["resposta"]) <= 45, len(p["texto"]) <= 185), (True, True, True))
+                self.assertRegex(p["art"], r"^\d+(-[a-z]+)?$")
+                self.assertTrue(p["trecho"] and all(len(t) >= 20 and t == " ".join(t.split()) for t in p["trecho"]))
+                self.assertTrue(all(re.fullmatch(r"[a-z0-9]+( [a-z0-9]+)*", c) for c in p["chaves"]))
+                self.assertRegex(p.get("vale_ate", "2027-01-01"), r"^\d{4}-\d{2}-\d{2}$")
+
+    @com_o_site
+    def test_a_busca_acha_a_pergunta(self):
+        with open(os.path.join(SITE, "direitos.json"), encoding="utf-8") as f:
+            perguntas = [{**p, "link": p["caminho"]} for p in json.load(f)["perguntas"]]
+        casos = {"posso devolver compra da internet?": "arrependimento", "Férias": "ferias", "férias do estagiário": "ferias-de-estagiario", "6 x 1": "escala-6x1", "fim da escala 6 por 1": "escala-6x1",
+                 "13º salário": "decimo-terceiro", "lei seca": "lei-seca", "cartões não solicitados": "produto-que-nao-pedi", "multa do aluguel": "multa-do-aluguel", "Quem tem direito a meia-entrada": "meia-entrada",
+                 "meu vizinho faz barulho": "barulho", "prazo para pagar a rescisão": "rescisao", "seca": None, "crédito para a seca no Nordeste": None, "Lei 8.078/1990": None, "multa": None, "direito": None, "": None,
+                 "institui o código de defesa do consumidor do município": None, "regulamenta o acompanhante em hospital universitário federal": None}
+        programa = ("var arvore = {}; perguntas = entrada[0]; perguntas.forEach(prepararPergunta);"
+                    "process.stdout.write(JSON.stringify(entrada[1].map(function (q) { return responder(q, arvore).map(function (p) { return p.slug; }); })));")
+        responder = lambda consultas: no_site(["termos", "busca: perguntas do dia a dia"], programa, [perguntas, consultas])
+        for (consulta, esperada), achadas in zip(casos.items(), responder(list(casos))):
+            with self.subTest(consulta):
+                self.assertEqual(achadas[:1], [esperada] if esperada else [])
+        chaves = [(c, p["slug"]) for p in perguntas for c in p["chaves"]]
+        for (chave, slug), achadas in zip(chaves, responder([c for c, _s in chaves])):
+            with self.subTest(chave):
+                self.assertIn(slug, achadas)
+
+
+class TrechoDaLei(unittest.TestCase):
+    def test_o_texto_do_artigo(self):
+        html = ('<p id="art-1" class="d-art"><a>Art. 1º</a> Vale\xa0por 5&nbsp;dias.</p>\n<p class="d-par riscado"><span>[Riscado]</span> § 1º Era de 3 dias.</p>\n'
+                '<p>§ 2º O <s>[riscado na fonte: dobro]</s> <strong>triplo</strong>.</p>\n<p id="art-1-a">Art. 1º-A. Outro.</p></article>')
+        self.assertEqual(paginas_site.texto_do_artigo(html, "1"), "Art. 1º Vale por 5 dias. § 2º O triplo.")
+        self.assertEqual(paginas_site.texto_do_artigo(html, "1-a"), "Art. 1º-A. Outro.")
+        self.assertEqual(paginas_site.texto_do_artigo(html, "2"), "")
+
+    def test_os_trechos_tem_de_estar_na_ordem(self):
+        self.assertTrue(paginas_site.contem("um dois três", ["um", "três"]))
+        self.assertFalse(paginas_site.contem("um dois três", ["três", "um"]))
+        self.assertFalse(paginas_site.contem("um dois três", ["um", "um"]))
 
 
 CDC, CLT, CARAMELO = "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "federal/decretos-lei/1943/del-5452-1943-05-01", "estaduais/SP/leis-ordinarias/2026/lei-18389-2026-01-22"
@@ -200,13 +252,30 @@ ACERVO = {
         json.dumps({"norma": "leis-ordinarias/2020/lei-14000-2020-05-19", "altera": {"leis-ordinarias/1999/lei-9870-1999-11-23": ["Art. 1"]}}) + "\n",
 }
 DESTAQUES = {
-    "capa": ["caramelo", "arrependimento"],
+    "capa": ["caramelo"],
     "codigos": [{"slug": "constituicao", "apelidos": ["cf"], "sigla": "CF", "nome": "Constituição Federal", "ref": "de 1988", "caminho": "constituicao", "fonte": FONTE},
                 {"slug": "cdc", "apelidos": ["codigo-do-consumidor"], "sigla": "CDC", "nome": "Código de Defesa do Consumidor", "ref": "Lei 8.078/1990", "caminho": CDC},
                 {"slug": "nao-ha", "sigla": "NH", "nome": "Código que não está neste acervo", "ref": "Lei 1/2000", "caminho": "federal/leis-ordinarias/2000/lei-1-2000-01-01"}],
     "curiosidades": [{"slug": "caramelo", "caminho": CARAMELO, "art": "1", "tema": "bichos", "titulo": "O vira-lata caramelo está na lei", "texto": "Desde janeiro de 2026."},
                      {"slug": "sem-artigo", "caminho": CLT, "art": "999", "tema": "historia", "titulo": "Aponta um artigo que não há", "texto": "O link perde a âncora."}],
-    "direitos": [{"slug": "arrependimento", "caminho": CDC, "art": "49", "tema": "compras", "titulo": "Posso devolver?", "texto": "Sim, em 7 dias."}],
+}
+
+
+def pergunta(slug, caminho, art, trecho, **mais):
+    return {"slug": slug, "tema": "compras", "caminho": caminho, "art": art, "pergunta": f"Pergunta {slug}?", "resposta": "Sim.", "texto": f"Texto {slug}.", "trecho": trecho, "chaves": [slug], **mais}
+
+
+ESCOLA = "federal/leis-ordinarias/1999/lei-9870-1999-11-23"  # a Lei 14.000, de 19/05/2020, alterou o art. 1º
+DIREITOS = {
+    "conferidas_em": "2026-12-22", "temas": {"compras": "Compras", "vazio": "Tema sem pergunta"}, "capa": ["arrependimento", "mudou"],
+    "perguntas": [pergunta("arrependimento", CDC, "49", ["O consumidor pode desistir", "de 23 de novembro"], pergunta="Posso devolver?", apelidos=["devolver"]),
+                  pergunta("mudou", CDC, "49", ["O consumidor não pode desistir"]),
+                  pergunta("sumiu", CDC, "50", ["O consumidor"]),
+                  pergunta("alterada", ESCOLA, "1", ["O valor."], conferida_em="2020-01-01"),
+                  pergunta("conferida-depois", ESCOLA, "1", ["O valor."]),
+                  pergunta("outro-artigo", ESCOLA, "2", ["O prazo."], conferida_em="2020-01-01"),
+                  pergunta("venceu", CLT, "473", ["O empregado poderá"], vale_ate="2020-01-01"),
+                  pergunta("sem-norma", "federal/leis-ordinarias/2000/lei-1-2000-01-01", "1", ["Nada"])],
 }
 
 
@@ -241,7 +310,11 @@ class SitePronto(unittest.TestCase):
         shutil.copytree(SITE, cls.estatico)
         with open(os.path.join(cls.estatico, "destaques.json"), "w", encoding="utf-8") as f:
             json.dump(DESTAQUES, f)
-        gerar(cls.repo, cls.saida, "--estatico", cls.estatico)
+        with open(os.path.join(cls.estatico, "direitos.json"), "w", encoding="utf-8") as f:
+            json.dump(DIREITOS, f)
+        cls.avisos = []
+        with patch.object(paginas_site, "avisar", cls.avisos.append):
+            gerar(cls.repo, cls.saida, "--estatico", cls.estatico)
         cls.url = catalogo_site.endereco_do_site(os.path.join(cls.estatico, "index.html"))
         cls.paginas = {}
         for raiz, _dirs, arquivos in os.walk(cls.saida):
@@ -379,6 +452,31 @@ class SitePronto(unittest.TestCase):
         self.assertNotIn("nao-ha.html", self.paginas)
         self.assertNotIn("refresh", self.lidas["constituicao.html"].metas)
 
+    def test_so_fica_a_pergunta_que_a_lei_ainda_responde(self):
+        ficam = ["arrependimento", "conferida-depois", "outro-artigo"]
+        html, lida = self.paginas["direitos.html"], self.lidas["direitos.html"]
+        self.assertEqual(re.findall(r'<article class="direito" id="([^"]+)"', html), ficam)
+        self.assertEqual([p["slug"] for p in ler_json(self.saida, "direitos.json")["perguntas"]], ficam)
+        self.assertIn("“O consumidor pode desistir […] de 23 de novembro”", html)
+        self.assertNotIn("Tema sem pergunta", html)
+        self.assertIn(f"{CDC}#art-49", lida.links)
+        faq = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])["@graph"][1]
+        self.assertEqual((faq["@type"], [q["name"] for q in faq["mainEntity"]]), ("FAQPage", ["Posso devolver?", "Pergunta conferida-depois?", "Pergunta outro-artigo?"]))
+        self.assertEqual(faq["mainEntity"][0]["acceptedAnswer"]["text"], "Sim. Texto arrependimento. (Código de Defesa do Consumidor, art. 49)")
+        for slug in ("arrependimento", "devolver"):
+            metas = self.lidas[slug + ".html"].metas
+            self.assertEqual((metas["refresh"], metas["canonical"], metas["og:title"]), ("0; url=direitos#arrependimento", self.url + "direitos", "Posso devolver?"))
+        self.assertNotIn("mudou.html", self.paginas)
+        for slug, motivo in (("mudou", "(o artigo não traz mais o trecho citado)"), ("sumiu", "(o artigo não traz mais o trecho citado)"),
+                             ("alterada", "(Lei nº 14.000 de 19/05/2020 mexeu no artigo)"), ("venceu", "(a resposta valia até 01/01/2020)"), ("sem-norma", "a norma não tem página")):
+            with self.subTest(slug):
+                self.assertEqual([motivo in a for a in self.avisos if re.search(rf"\b{slug}\b", a)], [True])
+        with patch.object(paginas_site, "avisar") as avisar:  # num pedaço do acervo, a falta da norma não é notícia
+            gerar(self.repo, os.path.join(self.tmp, "pedaco"), "--estatico", self.estatico, "--escopo", "constituicao.md")
+        avisar.assert_not_called()
+        self.assertIn("../../../direitos#arrependimento", self.lidas[CDC + ".html"].links)
+        self.assertNotIn("Perguntas do dia a dia <small>", self.paginas[CLT + ".html"])
+
     def test_a_capa_vem_pronta(self):
         capa = self.paginas["index.html"]
         self.assertNotRegex(capa, r"<!--\w+-->")
@@ -430,7 +528,7 @@ class SitePronto(unittest.TestCase):
             gerar(self.repo, saida, "--estatico", self.estatico)
         for caminho in (c for c in ACERVO if c.endswith(".md")):
             with self.subTest(caminho):
-                self.assertEqual(os.path.exists(os.path.join(saida, caminho[:-3] + ".html")), caminho[:-3] in ("constituicao", CDC, CLT, CARAMELO))
+                self.assertEqual(os.path.exists(os.path.join(saida, caminho[:-3] + ".html")), caminho[:-3] in ("constituicao", CDC, CLT, CARAMELO, ESCOLA))
 
 
 class QuemEntra(unittest.TestCase):

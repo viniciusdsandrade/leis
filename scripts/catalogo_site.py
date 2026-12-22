@@ -1118,7 +1118,7 @@ def gerar(args):
     site = None
     if endereco and os.path.isfile(os.path.join(args.estatico, "destaques.json")):
         import paginas_site  # só quem gera o site inteiro precisa dele
-        site = paginas_site.Site(sys.modules[__name__], saida, args.estatico, endereco, repo_publico, data_commit, pendentes)
+        site = paginas_site.Site(sys.modules[__name__], saida, args.estatico, endereco, repo_publico, data_commit, pendentes, bool(escopo))
 
     novos, usados = {}, {}
     # a ementa do acórdão pode passar do limite: vem depois da decisão, no fim do registro em JSON

@@ -455,6 +455,8 @@
       .replace(DATA_NUMERICA, '$1').replace(DATA_EXTENSO, '$1').replace(PONTO_MILHAR, '$1');
   }
 
+  function semPontuacao(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
+
   // [{termo, prefixo}] de uma consulta; "termo*" (3 letras ou mais) busca o começo das palavras
   function analisarConsulta(consulta) {
     var vistos = new Set(), itens = [];
@@ -642,6 +644,58 @@
     if (!(r.foco && focarLink(r.foco))) focarTitulo();
   }
 
+  // ---------------------------------------------------------------- busca: perguntas do dia a dia
+  //
+  // As mesmas da página /direitos, em direitos.json, que só é pedido quando alguém vai buscar. `chaves` traz os jeitos de perguntar: a de uma
+  // palavra ("férias") vale quando a consulta é só ela, e a de várias, quando estão todas na consulta e respondem por metade dela ou mais.
+
+  var perguntas = [];
+  var LIGACAO = new Set('a o as os e de da do das dos em no na nos nas num numa um uma uns umas por para pra pro pelo pela pelos pelas com sem que se ao aos'.split(' '));
+  var DE_PERGUNTA = new Set(('lei direito quem qual quai quanto quanta quando como onde porque posso pode podem poder tenho tem ter devo deve preciso precisa ser sou esta eu ' +
+    'ele ela voce meu minha seu sua fazer existe').split(' '));
+
+  function palavrasDaPergunta(texto) {
+    return normalizar(texto).replace(/(\d) ?(?:x|por) ?(\d)/g, '$1x$2').split(/[^a-z0-9]+/).filter(function (p) { return p && !LIGACAO.has(p); }).map(function (p) {
+      return p.length < 4 ? p : p.replace(/[oa]es$/, 'ao').replace(/([aeou])is$/, '$1l').replace(/ns$/, 'm').replace(/([rz])es$/, '$1').replace(/s$/, '');
+    });
+  }
+
+  function prepararPergunta(p) {
+    p.jeitos = p.chaves.map(palavrasDaPergunta);
+    p.palavras = [p.pergunta, p.chaves.join(' ')].map(function (t) { return ' ' + semPontuacao(t); });  // para as sugestões
+  }
+
+  function obterPerguntas() {
+    return obterJSON('direitos.json').then(function (d) {
+      if (perguntas.length) return;
+      perguntas = d.perguntas;
+      perguntas.forEach(prepararPergunta);
+    }).catch(function () { /* sem elas, a busca segue igual */ });
+  }
+
+  // as perguntas que respondem à consulta, a mais próxima primeiro
+  function responder(consulta, escopo) {
+    var palavras = new Set(palavrasDaPergunta(consulta)), notas = new Map();
+    var fortes = Array.from(palavras).filter(function (p) { return !DE_PERGUNTA.has(p); });
+    perguntas.forEach(function (p) {
+      if (escopo !== arvore && p.link.indexOf(escopo.caminho + '/') !== 0) return;
+      p.jeitos.forEach(function (jeito) {
+        if (!jeito.every(function (x) { return palavras.has(x); })) return;
+        var nota = fortes.filter(function (x) { return jeito.indexOf(x) >= 0; }).length / fortes.length;
+        if (nota >= (jeito.length > 1 ? .5 : 1) && nota > (notas.get(p) || 0)) notas.set(p, nota);
+      });
+    });
+    return Array.from(notas.keys()).sort(function (a, b) { return notas.get(b) - notas.get(a); }).slice(0, 2);
+  }
+
+  function cartaoDaPergunta(p) {
+    return el('section', { class: 'resposta', 'aria-label': 'O que a lei diz' },
+      el('p', { class: 'melhor-rotulo' }, 'O que a lei diz'),
+      el('h2', null, el('a', { href: 'direitos#' + p.slug }, p.pergunta)),
+      el('p', null, el('strong', null, p.resposta), ' ' + p.texto),
+      el('p', { class: 'direito-fonte' }, el('a', { href: p.link }, p.fonte)));
+  }
+
   // ---------------------------------------------------------------- busca: campo e sugestões
   //
   // O campo segue o padrão "combobox" da WAI-ARIA: as setas percorrem as sugestões, Enter abre a
@@ -650,8 +704,6 @@
 
   var CODIGOS = [];               // de site/destaques.json, por estado.json; quem não tem sigla consagrada entra pelo número
   var apelidos = new Map();       // consulta normalizada -> código ("cdc", "codigo civil", "lei 8078"…)
-
-  function semPontuacao(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
 
   function prepararCodigos() {
     CODIGOS = (estado.codigos || []).map(function (c) { return { sigla: c[0], nome: c[1], ref: c[2], caminho: c[3], apelidos: c[4] }; });
@@ -734,6 +786,14 @@
     codigos.slice(0, 3).forEach(function (c) {
       saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: linkDeLeitura(c.caminho, TEM_PAGINA) });
     });
+    var raizes = palavrasDaPergunta(digitado);
+    if (q.length > 2 && raizes.some(function (r) { return !DE_PERGUNTA.has(r); })) {
+      var naPergunta = function (p) { return raizes.filter(function (r) { return p.palavras[0].indexOf(' ' + r) >= 0; }).length; };
+      perguntas.filter(function (p) { return raizes.every(function (r) { return p.palavras.some(function (t) { return t.indexOf(' ' + r) >= 0; }); }); })
+        .sort(function (x, y) { return naPergunta(y) - naPergunta(x); }).slice(0, 2).forEach(function (p) {
+          saida.push({ icone: 'incompleto', nome: completar(p.pergunta, palavras), extra: p.resposta, href: 'direitos#' + p.slug });
+        });
+    }
     var pastas = pastasParaSugerir().filter(function (p) { return comeca.every(function (re) { return re.test(p.chave); }); });
     var primeira = comeca[0];
     pastas.sort(function (a, b) {
@@ -805,7 +865,13 @@
     }
 
     campo.addEventListener('input', abrir);
-    campo.addEventListener('focus', function () { if (!focoSilencioso) abrir(); });
+    campo.addEventListener('focus', function () {
+      if (!focoSilencioso) abrir();
+      var antes = campo.value;
+      if (!perguntas.length) obterPerguntas().then(function () {  // chegam depois das primeiras letras, se a rede é lenta
+        if (document.activeElement === campo && ativa < 0 && (aberta || campo.value !== antes)) abrir();
+      });
+    });
     campo.addEventListener('blur', function () { setTimeout(function () { if (document.activeElement !== campo) fechar(); }, 150); });
     campo.addEventListener('keydown', function (ev) {
       if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
@@ -816,11 +882,7 @@
         else ativar(ativa < 0 ? itens.length - 1 : ativa - 1);
       } else if (ev.key === 'Enter' && aberta && ativa >= 0) {
         ev.preventDefault();
-        var escolhida = itens[ativa];
-        fechar();
-        if (escolhida.busca) registrarBusca(escolhida.busca);
-        if (op.aoSair) op.aoSair();
-        location.hash = escolhida.href;
+        lista.children[ativa].click();  // o mesmo caminho de quem toca nela
       } else if (ev.key === 'Escape') {
         if (aberta) { ev.preventDefault(); fechar(); }
         else if (op.aoSair) op.aoSair();
@@ -4034,6 +4096,7 @@
     var melhor = consulta ? apelidos.get(semPontuacao(consulta)) : null;
     var cartao = melhor ? el('a', { class: 'melhor', href: linkDeLeitura(melhor.caminho, TEM_PAGINA) },
       el('span', { class: 'melhor-rotulo' }, 'Talvez você procure'), el('strong', null, melhor.nome), el('span', { class: 'melhor-ref' }, melhor.ref), icone('seta-dir')) : null;
+    var respostas = consulta && !pagina && !textoDoFiltro(filtro) ? obterPerguntas().then(function () { return responder(consulta, escopo).map(cartaoDaPergunta); }) : null;
     if (!itens.length) {
       if (!consulta && !nav.inicial && !nav.restaurar) proximoFoco = '.busca-grande input';
       trocar(corpo, cartao,
@@ -4053,8 +4116,8 @@
         ultimaBusca = { consulta: consulta, itens: itens, geral: r[0], datas: r[1], ordens: new Map() };
         return ultimaBusca;
       });
-    pronto.then(function (b) {
-      if (minha === rota) mostrarResultados(corpo, vistaDoFiltro(b, filtro), consulta, escopo, ordem, filtro, pagina, minha, cartao);
+    Promise.all([pronto, respostas]).then(function (r) {
+      if (minha === rota) mostrarResultados(corpo, vistaDoFiltro(r[0], filtro), consulta, escopo, ordem, filtro, pagina, minha, [cartao, r[1]]);
     }).catch(function (e) {
       talvezVersaoNova(e);
       if (minha !== rota) return;

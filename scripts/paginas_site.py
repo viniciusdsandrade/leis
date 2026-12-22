@@ -8,6 +8,7 @@ e quem lê apenas o HTML não vê nada. Este módulo, chamado por catalogo_site.
     <apelido>.html              endereço curto (/cdc, /caramelo) que leva à página da norma, com prévia própria
     index.html                  a capa: site/index.html com os números e as listas do acervo no lugar das marcas <!--…-->
     curiosidades.html           as leis curiosas de site/destaques.json, por tema
+    direitos.html, direitos.json  as perguntas do dia a dia de site/direitos.json que a lei ainda responde do mesmo jeito
     404.html                    leva o caminho de uma norma sem página ao leitor do site
     sitemap.xml, sitemap-*.xml  o mapa do site
     llms.txt                    como um agente encontra e lê uma norma daqui
@@ -23,6 +24,7 @@ import json
 import os
 import re
 import sys
+from html import unescape
 from urllib.parse import quote, urlsplit
 
 import marcacao_site as marcacao
@@ -55,6 +57,7 @@ MEDIDA_PROVISORIA = re.compile(r"\s*medida provis", re.I)
 CIDADES_COM_ARTIGO = {"Rio de Janeiro", "Recife", "Cabo de Santo Agostinho", "Crato", "Rio Grande"}  # "do Recife", e não "de Recife"
 ARTIGO_NO_COMECO = re.compile(r"^[\W_]*art(?:igo)?\b[.\s]*\d", re.I | re.M)
 TEXTO_ORIGINAL = re.compile(r"(?:original|publica|republica)", re.I)
+RISCADO = re.compile(r'<(s|del|strike)\b.*?</\1>|<(\w+)[^>]*\bclass="[^"]*\briscado\b.*?</\2>', re.S)
 REVOGADA_POR = re.compile(r"Revogad[oa] pel[oa] .+?\d{4}(?=\.(?:\s|$))", re.I)  # "Revogado pelo Decreto nº 11.077, de 2022. O Planalto risca..."
 
 Norma = collections.namedtuple("Norma", "caminho pasta arquivo blob titulo resumo data numero tipo marcas municipio grupo")
@@ -250,6 +253,27 @@ def mudancas_da_norma(sofre, desde):
     return [x for x in sofre if (x.atos.get("a") is not None or x.atos.get("c") is not None or x.atos.get("r")) and (x.data or "") > (desde or "")]
 
 
+def texto_do_artigo(html, artigo):
+    """O texto do artigo na página da norma, até o artigo seguinte, sem o que a fonte traz riscado."""
+    inicio = html.find(f' id="art-{artigo}"')
+    if inicio < 0:
+        return ""
+    fim = html.find(' id="art-', inicio + 1)
+    trecho = RISCADO.sub(" ", html[html.index(">", inicio) + 1:fim if fim > 0 else len(html)])
+    return " ".join(unescape(re.sub(r"<[^<>]*>?", "", re.sub(r"</(?:p|li|t[dhr]|h\d|div)>|<br>", " ", trecho))).split())
+
+
+def contem(texto, trechos):
+    """Os trechos estão no texto, nesta ordem?"""
+    fim = 0
+    for t in trechos:
+        inicio = texto.find(t, fim)
+        if inicio < 0:
+            return False
+        fim = inicio + len(t)
+    return True
+
+
 def quem_revogou(sofre):
     """A primeira revogação da norma inteira; medida provisória só responde por isso se nenhuma outra norma a revogou."""
     inteiras = [x for x in sofre if x.atos.get("r") == ""]
@@ -261,6 +285,11 @@ def quem_revogou(sofre):
 
 def icone(raiz, nome, classe=""):
     return f'<svg class="icone{classe and " " + classe}" aria-hidden="true" focusable="false"><use href="{raiz}icones.svg#{nome}"/></svg>'
+
+
+def avisar(texto):
+    """Um aviso no registro da geração. No GitHub Actions, ele também aparece na página da execução."""
+    print(("::warning::" if os.environ.get("GITHUB_ACTIONS") else "aviso: ") + texto, file=sys.stderr)
 
 
 def externo(href, rotulo, raiz, classe=""):
@@ -276,21 +305,28 @@ def aviso(raiz, tipo, conteudo):
 class Site:
     """Escolhe as normas, escreve as páginas e o que leva a elas. `c` é o módulo catalogo_site, de onde vêm os rótulos e a leitura do cabeçalho."""
 
-    def __init__(self, c, saida, estatico, url, repo, data_commit, pendencias=None):
+    def __init__(self, c, saida, estatico, url, repo, data_commit, pendencias=None, parcial=False):
         self.c, self.saida, self.url, self.repo, self.data_commit, self.pendencias = c, saida, url, repo, data_commit, pendencias or {}
+        self.parcial = parcial  # só um pedaço do acervo, como no teste de um pull request
         self.candidatas = {}   # caminho -> Norma
         self.normas = {}       # as escolhidas, na ordem de escrever
         self.versoes = {}      # arquivo do site -> ?v=hash
         self.mapa = collections.defaultdict(list)  # parte do mapa do site -> [(caminho, data)]
         self.ancoras = {}      # norma de destaques.json -> ids dos artigos da página dela
+        self.de_pe = set()     # perguntas de direitos.json que passaram em conferir_perguntas()
         self.bytes = 0
         with open(os.path.join(estatico, "destaques.json"), encoding="utf-8") as f:
             self.destaques = json.load(f)
+        with open(os.path.join(estatico, "direitos.json"), encoding="utf-8") as f:
+            self.direitos = json.load(f)
         self.codigos = {d["caminho"]: d for d in self.destaques["codigos"]}
         self.curiosidades = collections.defaultdict(list)
         for d in self.destaques["curiosidades"]:
             self.curiosidades[d["caminho"]].append(d)
-        self.fixas = set(self.codigos) | set(self.curiosidades) | {d["caminho"] for d in self.destaques["direitos"]}
+        self.perguntas = collections.defaultdict(list)  # norma -> as perguntas que ela responde
+        for p in self.direitos["perguntas"]:
+            self.perguntas[p["caminho"]].append(p)
+        self.fixas = set(self.codigos) | set(self.curiosidades) | set(self.perguntas)
         for nome in ("estilo.css", "pagina.js"):
             self.versoes[nome] = c.versao_do_arquivo(os.path.join(estatico, nome))
 
@@ -483,7 +519,7 @@ class Site:
 
     def rodape(self, raiz):
         return f"""</main>
-<footer class="rodape"><div class="env"><p><strong>Os textos têm caráter informativo e não substituem a publicação oficial.</strong> São conversões automáticas: confira a fonte indicada em cada norma antes de citar.</p><p><a href="{raiz or './'}">Início</a> · <a href="{raiz}federal/">Federal</a> · <a href="{raiz}estaduais/">Estados</a> · <a href="{raiz}municipais/">Municípios</a> · <a href="https://github.com/{a_(self.repo)}">Dados abertos no GitHub</a></p></div></footer>
+<footer class="rodape"><div class="env"><p><strong>Os textos têm caráter informativo e não substituem a publicação oficial.</strong> São conversões automáticas: confira a fonte indicada em cada norma antes de citar.</p><p><a href="{raiz or './'}">Início</a> · <a href="{raiz}federal/">Federal</a> · <a href="{raiz}estaduais/">Estados</a> · <a href="{raiz}municipais/">Municípios</a> · <a href="{raiz}direitos">Perguntas do dia a dia</a> · <a href="{raiz}curiosidades">Leis curiosas</a> · <a href="https://github.com/{a_(self.repo)}">Dados abertos no GitHub</a></p></div></footer>
 </body>
 </html>
 """
@@ -691,6 +727,7 @@ class Site:
         titulo = sem_marcas(campos.get("titulo")) or sem_marcas(n.titulo)
         ementa = sem_marcas(campos.get("ementa"))
         texto = marcacao.texto_da_norma(corpo, titulo, ementa, self.resolver(n, raiz), self.notas_de_mudanca(raiz, self.mudancas_sem_texto(campos, sofre)))
+        perguntas = self.conferir_perguntas(n, texto.html, sofre) if n.caminho in self.perguntas else []
         nome = self.nome(n)
         # sem ementa, o resumo é o começo do texto: na constituição e na lei orgânica é o preâmbulo ou a capa, que não dizem do que ela trata
         assunto = ementa or ("" if {"constituicao", "lei-organica"} & set(partes) or marcacao.chave_de_texto(n.resumo)[:20] == marcacao.chave_de_texto(titulo)[:20] else sem_marcas(n.resumo))
@@ -747,7 +784,9 @@ class Site:
             # os outros botões dependem de JavaScript e saem de pagina.js: procurar no texto (se ele é longo), compartilhar, copiar, imprimir
             f'<div class="acoes"{" data-longo" if len(corpo) >= TEXTO_LONGO else ""}>', externo(fonte, "Fonte oficial", raiz, "botao primario") if fonte else "", "</div>\n",
             self.relacoes(raiz, sofre, faz),
-            f'<details class="detalhes{" seguinte" if sofre or faz else ""}"><summary>Detalhes da norma</summary><div class="detalhes-corpo"><dl class="ficha">{ficha}</dl>'
+            f'<details class="detalhes{" seguinte" if sofre or faz else ""}"><summary>Perguntas do dia a dia <small>{len(perguntas)} resposta{"s" if len(perguntas) > 1 else ""}</small></summary><div class="detalhes-corpo"><ul class="relacoes">'
+            + "".join(f'<li><a href="{raiz}direitos#{p["slug"]}">{e_(p["pergunta"])}</a></li>' for p in perguntas) + "</ul></div></details>\n" if perguntas else "",
+            f'<details class="detalhes{" seguinte" if sofre or faz or perguntas else ""}"><summary>Detalhes da norma</summary><div class="detalhes-corpo"><dl class="ficha">{ficha}</dl>'
             f'<ul class="links-fonte"><li><a href="{leitor}">Abrir no leitor do site</a></li><li>{externo(markdown, "Texto em Markdown", raiz)}</li><li>{externo(f"https://github.com/{self.repo}/blob/main/{codificar(n.caminho)}.md", "Arquivo e histórico no GitHub", raiz)}</li></ul></div></details>\n',
             f'</header>\n<div class="doc-corpo"><div class="doc-grade{"" if sumario else " sem-lateral"}">\n', sumario,
             f'<article class="texto{extenso}">\n', texto.html, "</article>\n</div></div>\n",
@@ -817,13 +856,17 @@ class Site:
             return ""
         if f"art-{d['art']}" in self.ancoras.get(d["caminho"], ()):
             return f"#art-{d['art']}"
-        print(f"aviso: destaques.json: {d['slug']!r} aponta o art. {d['art']}, que não está em {d['caminho']}", file=sys.stderr)
+        avisar(f"destaques.json: {d['slug']!r} aponta o art. {d['art']}, que não está em {d['caminho']}")
         return ""
+
+    def artigo(self, d):
+        """"art. 5º", "art. 19-J"."""
+        return "art. " + self.c.ordinal(*d["art"].upper().split("-"))
 
     def cartao(self, raiz, d, com_norma=False):
         """Um destaque: a chamada, o que a lei diz e o link para o artigo."""
         n = self.normas[d["caminho"]]
-        artigo = f", art.\u00a0{d['art']}{'º' if int(d['art']) < 10 else ''}" if com_norma and d.get("art") else ""
+        artigo = f", {self.artigo(d)}".replace("art. ", "art.\u00a0") if com_norma and d.get("art") else ""
         return (f'<li><a class="recente" href="{a_(self.link(raiz, d["caminho"]) + self.ancora(d))}"><strong>{e_(d["titulo"])}</strong>'
                 f'<span>{e_(d["texto"])}</span>{f"""<span class="de-onde">{e_(self.nome(n))}{artigo}</span>""" if com_norma else ""}</a></li>\n')
 
@@ -845,6 +888,64 @@ class Site:
             f'<header class="cabeca"><h1>{e_(titulo)}</h1><p class="descricao">Todas estão no acervo, com o texto e o link da fonte oficial. Toque em uma para ler o artigo.</p></header>\n',
             blocos, self.rodape(""))))
         self.mapa["inicio"].append(("curiosidades", None))
+
+    def conferir_perguntas(self, n, html, sofre):
+        """As perguntas de direitos.json que esta norma ainda responde do mesmo jeito. Cada uma traz trechos literais do artigo: se um deles já não
+        está no texto, ou se uma norma posterior à conferência mudou o artigo, ela sai do site, com um aviso, até alguém a rever."""
+        boas = []
+        for p in self.perguntas[n.caminho]:
+            dia, artigo = p.get("conferida_em") or self.direitos["conferidas_em"], re.compile(re.escape(self.artigo(p)) + r"(?![\w-]|\.\d)")
+            mexeram = [x for x in sofre if (x.data or "") > dia and (x.atos.get("r") == "" or any(artigo.search(x.atos.get(l) or "") for l in "rac"))]
+            motivo = ("o artigo não traz mais o trecho citado" if not contem(texto_do_artigo(html, p["art"]), p["trecho"]) else
+                      f"{mexeram[0].titulo} mexeu no artigo" if mexeram else "a resposta valia até " + data_br(p["vale_ate"]) if self.data_commit[:10] > p.get("vale_ate", "9") else "")
+            if motivo:
+                avisar(f"direitos.json: {p['slug']!r} ficou fora do site ({motivo}). Reveja a resposta e a data da conferência.")
+            else:
+                boas.append(p)
+                self.de_pe.add(p["slug"])
+        return boas
+
+    def onde_esta(self, p):
+        """De onde sai a resposta: "Código de Defesa do Consumidor, art. 49", "Lei nº 10.962/2004, art. 5º"."""
+        codigo = self.codigos.get(p["caminho"])
+        return f"{codigo['nome'] if codigo else self.nome(self.normas[p['caminho']])}, {self.artigo(p)}"
+
+    def pagina_de_direitos(self):
+        """Perguntas do dia a dia: a resposta curta, o trecho da lei e o link para o artigo. O leitor lê as mesmas em direitos.json."""
+        faltam = [p["slug"] for p in self.direitos["perguntas"] if p["caminho"] not in self.normas]
+        if faltam and not self.parcial:
+            avisar(f"direitos.json: ficaram fora do site, porque a norma não tem página: {', '.join(faltam)}")
+        self.respondidas = [p for p in self.direitos["perguntas"] if p["slug"] in self.de_pe]
+        link = lambda p: f"{codificar(p['caminho'])}#art-{p['art']}"
+        self.gravar("direitos.json", json.dumps({"conferidas_em": self.direitos["conferidas_em"], "perguntas": [
+            {**{k: p[k] for k in ("slug", "pergunta", "resposta", "texto", "trecho", "chaves")}, "fonte": self.onde_esta(p), "link": link(p)} for p in self.respondidas]},
+            ensure_ascii=False, separators=(",", ":")))
+        if not self.respondidas:
+            return
+        temas = [(t, nome, [p for p in self.respondidas if p["tema"] == t]) for t, nome in self.direitos["temas"].items()]
+        temas = [x for x in temas if x[2]]
+        trilha, migalhas = self.trilha("", [("Perguntas do dia a dia", None)])
+        titulo, quantas = "O que a lei diz sobre o seu dia a dia", len(self.respondidas)
+        descricao = f"Posso devolver compra da internet? Quais faltas não descontam do salário? {quantas} respostas curtas, cada uma com o trecho e o link do artigo da lei."
+        dados = {"@context": "https://schema.org", "@graph": [migalhas, {
+            "@type": "FAQPage", "url": self.endereco("direitos"), "name": titulo, "inLanguage": "pt-BR", "dateModified": self.direitos["conferidas_em"],
+            "isPartOf": {"@type": "WebSite", "name": SITE, "url": self.url}, "mainEntity": [
+                {"@type": "Question", "name": p["pergunta"], "url": f"{self.endereco('direitos')}#{p['slug']}", "acceptedAnswer": {
+                    "@type": "Answer", "text": f"{p['resposta']} {p['texto']} ({self.onde_esta(p)})", "citation": self.url + link(p)}} for p in self.respondidas]}]}
+        citar = lambda trechos: "“" + " […] ".join(trechos) + (" […]" if trechos[-1][-1] in ",:;" else "") + "”"
+        blocos = "".join(
+            f'<section class="bloco" aria-labelledby="t-{t}"><div class="bloco-cabeca"><h2 id="t-{t}">{e_(nome)}</h2></div>\n<div class="direitos">\n' + "".join(
+                f'<article class="direito" id="{p["slug"]}"><h3>{e_(p["pergunta"])}</h3><p><strong>{e_(p["resposta"])}</strong> {e_(p["texto"])}</p>'
+                f'<blockquote>{e_(citar(p["trecho"]))}</blockquote><p class="direito-fonte"><a href="{a_(link(p))}">{e_(self.onde_esta(p))}</a></p></article>\n' for p in lista)
+            + "</div></section>\n" for t, nome, lista in temas)
+        self.gravar("direitos.html", "".join((
+            self.cabeca("", "direitos", f"Seus direitos no dia a dia: {quantas} perguntas e o que a lei diz", descricao, dados), self.topo(""), trilha,
+            f'<header class="cabeca"><h1>{titulo}</h1><p class="descricao">{quantas} perguntas comuns, com a resposta curta e o trecho da lei. São resumos, conferidos em {data_br(self.direitos["conferidas_em"])}: vale o texto do artigo.</p>'
+            f'<p class="fichas corridas">{"".join(f"""<a class="ficha-link" href="#t-{t}">{e_(nome)}</a>""" for t, nome, _l in temas)}</p></header>\n',
+            blocos, '<section class="bloco">', aviso("", "info", "<strong>Cada caso tem os seus detalhes.</strong> Esta página não substitui a orientação de quem trabalha com isso. "
+                                                      "Para ajuda gratuita, procure a Defensoria Pública do seu estado; em compras, o Procon; no trabalho, o sindicato da sua categoria."), "</section>\n",
+            self.rodape(""))))
+        self.mapa["inicio"].append(("direitos", self.direitos["conferidas_em"]))
 
     def painel(self, arvore, total):
         """O acervo em números, com o gráfico parado. app.js põe no lugar o que responde ao toque: ver painelAcervo() e graficoDecadas()."""
@@ -880,7 +981,7 @@ class Site:
     def capa(self, arvore, contagem, recentes, total):
         """Troca cada marca de site/index.html pelo que ela anuncia. O leitor (telaInicio, em app.js) usa a capa como a encontra."""
         painel = self.painel(arvore, total)
-        por_slug = {d["slug"]: d for d in self.destaques["curiosidades"] + self.destaques["direitos"]}
+        por_slug = {d["slug"]: d for d in self.destaques["curiosidades"] + self.respondidas}
         descricao = (f"{numero_br(total)} normas do Brasil em Markdown, copiadas de fontes oficiais: Constituição, leis federais, estaduais e municipais, atos de órgãos reguladores e jurisprudência. "
                      "Cada arquivo traz título, tipo, número, data, ementa e o link da fonte.")
         github = f"https://github.com/{self.repo}"
@@ -898,6 +999,9 @@ class Site:
             "atualizado": data_br(self.data_commit),
             "total": numero_br(total),
             "painel": painel,
+            "direitos": "".join(
+                f'<details class="duvida"><summary>{e_(p["pergunta"])}</summary><p><strong>{e_(p["resposta"])}</strong> {e_(p["texto"])}</p>'
+                f'<p class="direito-fonte"><a href="{a_(codificar(p["caminho"]))}#art-{p["art"]}">{e_(self.onde_esta(p))}</a></p></details>\n' for p in map(por_slug.get, self.direitos["capa"]) if p),
             "curiosas": "".join(self.cartao("", por_slug[s]) for s in self.destaques["capa"] if por_slug[s]["caminho"] in self.normas),
             "codigos": "".join(f'<li><a class="codigo" href="{a_(codificar(d["caminho"]))}"><span class="codigo-sigla">{e_(d["sigla"])}</span><span class="codigo-nome">{e_(d["nome"])}</span>'
                                f'<span class="codigo-ref">{e_(d["ref"])}</span></a></li>\n' for d in self.destaques["codigos"] if d["caminho"] in self.normas),
@@ -917,27 +1021,34 @@ class Site:
     # ---- o resto
 
     def curtos(self):
-        """Os endereços de divulgação: /cdc, /caramelo. A prévia do link é a do próprio endereço curto, com a chamada dele."""
+        """Os endereços de divulgação: /cdc, /caramelo, /arrependimento."""
         feitos = 0
         for d in self.destaques["codigos"] + self.destaques["curiosidades"]:
             n = self.normas.get(d["caminho"])
             for slug in [d["slug"]] + d.get("apelidos", []):
-                if not n or slug == n.caminho:
-                    continue
-                if os.path.exists(os.path.join(self.saida, slug + ".html")) or os.path.isdir(os.path.join(self.saida, slug)):
-                    raise SystemExit(f"destaques.json: o endereço curto {slug!r} já existe")
-                destino = codificar(n.caminho) + self.ancora(d)
-                titulo = d.get("titulo") or self.titulo_do_codigo(d, n)
-                descricao = d.get("texto") or self.descricao_do_codigo(d, "Com a fonte oficial.")
-                imagem = f"cartoes/{d['slug']}.png" if os.path.exists(os.path.join(self.saida, "cartoes", d["slug"] + ".png")) else "og.png"
-                self.gravar(slug + ".html", f"""<!doctype html>
+                if n and slug != n.caminho:
+                    self.encaminhar(slug, d["slug"], d.get("titulo") or self.titulo_do_codigo(d, n), d.get("texto") or self.descricao_do_codigo(d, "Com a fonte oficial."),
+                                    codificar(n.caminho) + self.ancora(d), n.caminho)
+                    feitos += 1
+        for p in self.respondidas:
+            for slug in [p["slug"]] + p.get("apelidos", []):
+                self.encaminhar(slug, p["slug"], p["pergunta"], f"{p['resposta']} {p['texto']}", f"direitos#{p['slug']}", "direitos")
+                feitos += 1
+        return feitos
+
+    def encaminhar(self, slug, cartao, titulo, descricao, destino, canonico):
+        """A página que só leva a outra. A prévia do link é a do próprio endereço curto, com a chamada dele."""
+        if os.path.exists(os.path.join(self.saida, slug + ".html")) or os.path.isdir(os.path.join(self.saida, slug)):
+            raise SystemExit(f"o endereço curto {slug!r} já existe")
+        imagem = f"cartoes/{cartao}.png" if os.path.exists(os.path.join(self.saida, "cartoes", cartao + ".png")) else "og.png"
+        self.gravar(slug + ".html", f"""<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e_(titulo)}</title>
 <meta name="description" content="{a_(descricao)}">
-<link rel="canonical" href="{a_(self.endereco(n.caminho))}">
+<link rel="canonical" href="{a_(self.endereco(canonico))}">
 <meta http-equiv="refresh" content="0; url={a_(destino)}">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="pt_BR">
@@ -951,8 +1062,6 @@ class Site:
 <body><p><a href="{a_(destino)}">{e_(titulo)}</a></p></body>
 </html>
 """)
-                feitos += 1
-        return feitos
 
     def erro_404(self):
         """O GitHub Pages serve esta página para todo endereço que não existe, em qualquer pasta: os links dela partem da raiz do
@@ -1013,6 +1122,10 @@ class Site:
 
 {codigos}
 
+## Perguntas do dia a dia
+
+- [{len(self.respondidas)} perguntas]({u}direitos): resposta curta, trecho literal do artigo e link para ele, conferidos em {data_br(self.direitos["conferidas_em"])}. As mesmas em JSON: {u}direitos.json
+
 ## Busca
 
 - [Busca para pessoas]({u}?q=consumidor): `{u}?q=<palavras>`, por número, ano ou palavras do título e da ementa (precisa de JavaScript)
@@ -1046,6 +1159,7 @@ class Site:
             self.mapa[{"federal": "federal", "estaduais": "estados", "municipais": "municipios"}.get(n.caminho.split("/")[0], "inicio")].append((n.caminho, data))
         listas = self.listas(arvore)
         self.pagina_de_curiosidades()
+        self.pagina_de_direitos()
         self.capa(arvore, contagem, recentes, total)
         curtos = self.curtos()
         self.erro_404()
