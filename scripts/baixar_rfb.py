@@ -21,7 +21,7 @@ METAS = {}
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from comum import AVISO_OCR, AVISO_OCR_IMAGEM, OCR_BIN, Rede, yaml_str, texto_pdf_para_md
+from comum import AVISO_OCR, AVISO_OCR_IMAGEM, OCR_BIN, Rede, ocr_vision, yaml_str, texto_pdf_para_md
 from html2md import convert
 
 RAIZ = Path(__file__).resolve().parent.parent / "reguladores" / "rfb"
@@ -86,8 +86,9 @@ def anexo_pdf(rede, doc, anexo):
             if ocr_cache.exists():
                 texto = gzip.decompress(ocr_cache.read_bytes()).decode("utf-8")
             else:
-                proc = subprocess.run([OCR_BIN, str(path)], capture_output=True, timeout=300, check=True)
-                texto = proc.stdout.decode("utf-8")
+                texto, erro = ocr_vision(str(path), prazo=300)
+                if erro:
+                    raise ValueError("o OCR do anexo falhou: " + erro)
                 salvar(ocr_cache, gzip.compress(texto.encode()))
             doc["_ocr_pdf"] = True
             extraidas = [p for p in texto.split("\f") if p.strip()]

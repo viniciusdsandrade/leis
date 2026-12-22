@@ -223,6 +223,7 @@ class OcrPorLinha(unittest.TestCase):
     def ler(self, linhas, returncode=0, stdout="LEI N.° 8.747, DE 30 DE DEZEMBRO DE 1998.\n".encode(), stderr=b""):
         resposta = subprocess.CompletedProcess([], returncode, stdout, stderr)
         with tempfile.NamedTemporaryFile() as binario, patch.object(comum, "OCR_BIN", binario.name), \
+                patch.object(comum._servidor_ocr, "ler", return_value=None), \
                 patch.object(comum.subprocess, "run", return_value=resposta) as run:
             return comum._ocr_de_png("p1.png", linhas=linhas), run.call_args.args[0][1:]
 
@@ -235,6 +236,68 @@ class OcrPorLinha(unittest.TestCase):
             self.ler(True, returncode=2, stdout=b"", stderr="documento não reconhecido\n".encode())
         # sem a opção, o erro do OCR segue como antes: página vazia
         self.assertEqual(self.ler(False, returncode=2, stdout=b"")[0], "")
+
+
+FALSO_OCR = """#!%s
+import os, sys
+{antes}
+for caminho in sys.stdin:
+    caminho = caminho.rstrip("\\n")
+    estado, corpo = ("erro", "documento não reconhecido") if caminho == "ruim" else ("ok", f"{{os.getpid()}} {{sys.argv[1:]}} {{caminho}} ção\\n")
+    if caminho == "cai":
+        os._exit(7)
+    if caminho == "trava":
+        import time
+        time.sleep(30)
+    corpo = corpo.encode()
+    sys.stdout.buffer.write(f"{{estado}} {{len(corpo)}}\\n".encode() + corpo)
+    sys.stdout.buffer.flush()
+""" % sys.executable
+
+
+@unittest.skipIf(os.name == "nt", "o script de mentira usa a linha #!")
+class ServidorDeOCR(unittest.TestCase):
+    """Um processo lê muitos arquivos; o binário sem --servidor volta ao processo por arquivo."""
+
+    def servidor(self, antes=""):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        falso = os.path.join(tmp.name, "ocr")
+        with open(falso, "w", encoding="utf-8") as f:
+            f.write(FALSO_OCR.format(antes=antes))
+        os.chmod(falso, 0o755)
+        troca = patch.object(comum, "OCR_BIN", falso)
+        troca.start()
+        self.addCleanup(troca.stop)
+        s = comum.ServidorOCR()
+        self.addCleanup(s.fechar)
+        return s
+
+    def test_o_mesmo_processo_le_varios_arquivos(self):
+        s = self.servidor()
+        lidos = [s.ler(f"{i}.png", linhas=True) for i in range(3)]
+        self.assertEqual({t.split()[0] for t, _ in lidos}, {lidos[0][0].split()[0]})
+        self.assertTrue(lidos[2][0].endswith("['--linhas', '--servidor'] 2.png ção\n"))
+        self.assertNotEqual(s.ler("x.png")[0].split()[0], lidos[0][0].split()[0])  # sem --linhas, outro processo
+        self.assertEqual(s.ler("ruim", linhas=True), ("", "documento não reconhecido"))
+
+    def test_troca_o_processo_depois_de_muitos_arquivos(self):
+        s = self.servidor()
+        s.USOS = 2
+        self.assertEqual(len({s.ler("a.png")[0].split()[0] for _ in range(6)}), 3)
+
+    def test_o_processo_que_cai_ou_trava_nao_derruba_os_seguintes(self):
+        s = self.servidor()
+        self.assertEqual(s.ler("cai"), ("", "saída 7: o OCR parou no meio do arquivo"))
+        self.assertIn("a.png", s.ler("a.png")[0])
+        with self.assertRaises(subprocess.TimeoutExpired):
+            s.ler("trava", prazo=0.3)
+        self.assertIn("b.png", s.ler("b.png")[0])
+
+    def test_binario_sem_o_modo_servidor(self):
+        s = self.servidor(antes="sys.stderr.write('documento não reconhecido'); sys.exit(2)")
+        self.assertIsNone(s.ler("a.png"))
+        self.assertFalse(s.sabe)
 
 
 class OcrPdfRecortado(unittest.TestCase):

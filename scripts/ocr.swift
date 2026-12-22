@@ -1,5 +1,11 @@
 // OCR de PDF e imagens com o framework Vision do macOS (sem dependências externas).
 // Uso: ocr [--linhas] arquivo.pdf ou imagem -> texto em UTF-8 no stdout, páginas separadas por \f
+//      ocr [--linhas] --servidor           -> lê um caminho por linha da entrada padrão e responde a cada um com
+//                                             "ok <bytes>\n" ou "erro <bytes>\n" e, em seguida, o texto ou o motivo
+//
+// --servidor: cada processo que usa o Vision se liga ao WindowServer e deixa uma porta Mach presa nele até o logout; com
+// um processo por página, uma coleta de escaneados gasta dezenas de milhares, e no limite (305.834) a sessão cai. O
+// servidor lê muitas imagens no mesmo processo.
 //
 // Ordem de leitura: o Vision devolve as linhas soltas, com a caixa de cada uma. Ordenar tudo de
 // cima para baixo funciona em página de uma coluna e destrói uma de duas: as linhas das duas
@@ -25,20 +31,13 @@ import ImageIO
 // emendados numa linha só: a linha de tabela emendada se repetiria igual na borda das páginas, e o
 // texto_pdf_para_md a tiraria como cabeçalho. É opção porque só foi conferida nos PDFs de João
 // Pessoa; sem ela, a ordem é a de sempre.
-let opcoes: Set<String> = ["--diagnostico", "--linhas"]
+let opcoes: Set<String> = ["--diagnostico", "--linhas", "--servidor"]
 let argumentos = CommandLine.arguments.filter { !opcoes.contains($0) }
 let diagnostico = CommandLine.arguments.contains("--diagnostico")
 let porLinha = CommandLine.arguments.contains("--linhas")
-guard argumentos.count > 1 else {
-    FileHandle.standardError.write("uso: ocr [--diagnostico] [--linhas] arquivo.pdf ou imagem\n".data(using: .utf8)!)
-    exit(2)
-}
-let entrada = URL(fileURLWithPath: argumentos[1])
-let ehPDF = (try? Data(contentsOf: entrada, options: .mappedIfSafe).starts(with: Data("%PDF".utf8))) ?? false
-let doc = ehPDF ? PDFDocument(url: entrada) : nil
-let fonteImagem = ehPDF ? nil : CGImageSourceCreateWithURL(entrada as CFURL, nil)
-guard doc != nil || fonteImagem != nil else {
-    FileHandle.standardError.write("documento não reconhecido\n".data(using: .utf8)!)
+let servidor = CommandLine.arguments.contains("--servidor")
+guard argumentos.count > 1 || servidor else {
+    FileHandle.standardError.write("uso: ocr [--diagnostico] [--linhas] arquivo.pdf ou imagem\n     ocr [--linhas] --servidor\n".data(using: .utf8)!)
     exit(2)
 }
 
@@ -99,80 +98,104 @@ func colidem(_ a: CGRect, _ b: CGRect) -> Bool {
 }
 
 let escala: CGFloat = 2.5  // ~180 dpi: bom equilíbrio entre precisão e tempo
-var saida = ""
 
-let paginas = doc?.pageCount ?? fonteImagem.map { CGImageSourceGetCount($0) } ?? 0
-for i in 0..<paginas {
-    let imagem: CGImage
-    if let fonte = fonteImagem {
-        guard let original = CGImageSourceCreateImageAtIndex(fonte, i, nil) else { continue }
-        imagem = original
-    } else {
-    guard let pagina = doc?.page(at: i) else { continue }
-    let caixa = pagina.bounds(for: .mediaBox)
-    let largura = Int(caixa.width * escala), altura = Int(caixa.height * escala)
-    guard let ctx = CGContext(data: nil, width: largura, height: altura, bitsPerComponent: 8, bytesPerRow: 0,
-                              space: CGColorSpaceCreateDeviceRGB(),
-                              bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else { continue }
-    ctx.setFillColor(CGColor(red: 1, green: 1, blue: 1, alpha: 1))
-    ctx.fill(CGRect(x: 0, y: 0, width: largura, height: altura))
-    ctx.scaleBy(x: escala, y: escala)
-    pagina.draw(with: .mediaBox, to: ctx)
-    guard let renderizada = ctx.makeImage() else { continue }
-    imagem = renderizada
-    }
+/// O texto do documento, com as páginas separadas por \f, ou nil quando não é PDF nem imagem.
+func ler(_ caminho: String) -> String? {
+    let entrada = URL(fileURLWithPath: caminho)
+    let ehPDF = (try? Data(contentsOf: entrada, options: .mappedIfSafe).starts(with: Data("%PDF".utf8))) ?? false
+    let doc = ehPDF ? PDFDocument(url: entrada) : nil
+    let fonteImagem = ehPDF ? nil : CGImageSourceCreateWithURL(entrada as CFURL, nil)
+    guard doc != nil || fonteImagem != nil else { return nil }
+    var saida = ""
 
-    let pedido = VNRecognizeTextRequest()
-    pedido.recognitionLevel = .accurate
-    pedido.recognitionLanguages = ["pt-BR"]
-    pedido.usesLanguageCorrection = true
-    do {
-        try VNImageRequestHandler(cgImage: imagem, options: [:]).perform([pedido])
-    } catch {
-        FileHandle.standardError.write("OCR página \(i + 1): \(error)\n".data(using: .utf8)!)
-        continue
-    }
+    let paginas = doc?.pageCount ?? fonteImagem.map { CGImageSourceGetCount($0) } ?? 0
+    for i in 0..<paginas {
+        let imagem: CGImage
+        if let fonte = fonteImagem {
+            guard let original = CGImageSourceCreateImageAtIndex(fonte, i, nil) else { continue }
+            imagem = original
+        } else {
+        guard let pagina = doc?.page(at: i) else { continue }
+        let caixa = pagina.bounds(for: .mediaBox)
+        let largura = Int(caixa.width * escala), altura = Int(caixa.height * escala)
+        guard let ctx = CGContext(data: nil, width: largura, height: altura, bitsPerComponent: 8, bytesPerRow: 0,
+                                  space: CGColorSpaceCreateDeviceRGB(),
+                                  bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else { continue }
+        ctx.setFillColor(CGColor(red: 1, green: 1, blue: 1, alpha: 1))
+        ctx.fill(CGRect(x: 0, y: 0, width: largura, height: altura))
+        ctx.scaleBy(x: escala, y: escala)
+        pagina.draw(with: .mediaBox, to: ctx)
+        guard let renderizada = ctx.makeImage() else { continue }
+        imagem = renderizada
+        }
 
-    let observacoes = pedido.results ?? []
-    // o Vision usa origem no canto inferior esquerdo: maior maxY é mais alto na página
-    func deCimaParaBaixo(_ obs: [VNRecognizedTextObservation]) -> [String] {
-        let ordenadas = obs.sorted { $0.boundingBox.maxY > $1.boundingBox.maxY }
-        guard porLinha else { return ordenadas.compactMap { $0.topCandidates(1).first?.string } }
-        // --linhas: a observação entra na mais recente das três últimas linhas com que se alinha
-        // sem colidir com nenhuma caixa dela; senão, abre uma linha nova
-        var linhas: [[VNRecognizedTextObservation]] = []
-        for o in ordenadas {
-            let b = o.boundingBox
-            let destino = linhas.indices.suffix(3).reversed().first { k in
-                linhas[k].allSatisfy { !colidem($0.boundingBox, b) } &&
-                    linhas[k].contains { alinhadas($0.boundingBox, b) }
+        let pedido = VNRecognizeTextRequest()
+        pedido.recognitionLevel = .accurate
+        pedido.recognitionLanguages = ["pt-BR"]
+        pedido.usesLanguageCorrection = true
+        do {
+            try VNImageRequestHandler(cgImage: imagem, options: [:]).perform([pedido])
+        } catch {
+            FileHandle.standardError.write("OCR página \(i + 1): \(error)\n".data(using: .utf8)!)
+            continue
+        }
+
+        let observacoes = pedido.results ?? []
+        // o Vision usa origem no canto inferior esquerdo: maior maxY é mais alto na página
+        func deCimaParaBaixo(_ obs: [VNRecognizedTextObservation]) -> [String] {
+            let ordenadas = obs.sorted { $0.boundingBox.maxY > $1.boundingBox.maxY }
+            guard porLinha else { return ordenadas.compactMap { $0.topCandidates(1).first?.string } }
+            // --linhas: a observação entra na mais recente das três últimas linhas com que se alinha
+            // sem colidir com nenhuma caixa dela; senão, abre uma linha nova
+            var linhas: [[VNRecognizedTextObservation]] = []
+            for o in ordenadas {
+                let b = o.boundingBox
+                let destino = linhas.indices.suffix(3).reversed().first { k in
+                    linhas[k].allSatisfy { !colidem($0.boundingBox, b) } &&
+                        linhas[k].contains { alinhadas($0.boundingBox, b) }
+                }
+                if let k = destino { linhas[k].append(o) } else { linhas.append([o]) }
             }
-            if let k = destino { linhas[k].append(o) } else { linhas.append([o]) }
+            return linhas.flatMap { linha in
+                linha.sorted { $0.boundingBox.minX < $1.boundingBox.minX }
+                     .compactMap { $0.topCandidates(1).first?.string }
+            }
         }
-        return linhas.flatMap { linha in
-            linha.sorted { $0.boundingBox.minX < $1.boundingBox.minX }
-                 .compactMap { $0.topCandidates(1).first?.string }
+
+        if diagnostico {
+            let x = calha(observacoes.map { $0.boundingBox })
+            saida += "pagina \(i + 1): linhas=\(observacoes.count) calha=" +
+                     (x.map { String(format: "%.2f", $0) } ?? "nenhuma") + "\n"
+            continue
         }
-    }
 
-    if diagnostico {
-        let x = calha(observacoes.map { $0.boundingBox })
-        saida += "pagina \(i + 1): linhas=\(observacoes.count) calha=" +
-                 (x.map { String(format: "%.2f", $0) } ?? "nenhuma") + "\n"
-        continue
+        var linhas: [String]
+        if let x = calha(observacoes.map { $0.boundingBox }) {
+            // o que atravessa a calha é cabeçalho, rodapé ou título de página inteira: vai na frente
+            let cruzam = observacoes.filter { $0.boundingBox.minX < x - 0.01 && $0.boundingBox.maxX > x + 0.01 }
+            let esquerda = observacoes.filter { $0.boundingBox.maxX <= x }
+            let direita = observacoes.filter { $0.boundingBox.minX >= x }
+            linhas = deCimaParaBaixo(cruzam) + deCimaParaBaixo(esquerda) + deCimaParaBaixo(direita)
+        } else {
+            linhas = deCimaParaBaixo(observacoes)
+        }
+        saida += linhas.joined(separator: "\n") + "\n\u{0C}"
     }
-
-    var linhas: [String]
-    if let x = calha(observacoes.map { $0.boundingBox }) {
-        // o que atravessa a calha é cabeçalho, rodapé ou título de página inteira: vai na frente
-        let cruzam = observacoes.filter { $0.boundingBox.minX < x - 0.01 && $0.boundingBox.maxX > x + 0.01 }
-        let esquerda = observacoes.filter { $0.boundingBox.maxX <= x }
-        let direita = observacoes.filter { $0.boundingBox.minX >= x }
-        linhas = deCimaParaBaixo(cruzam) + deCimaParaBaixo(esquerda) + deCimaParaBaixo(direita)
-    } else {
-        linhas = deCimaParaBaixo(observacoes)
-    }
-    saida += linhas.joined(separator: "\n") + "\n\u{0C}"
+    return saida
 }
 
-FileHandle.standardOutput.write(saida.data(using: .utf8)!)
+if servidor {
+    while let caminho = readLine(strippingNewline: true) {
+        autoreleasepool {
+            let texto = ler(caminho)
+            let corpo = (texto ?? "documento não reconhecido").data(using: .utf8)!
+            FileHandle.standardOutput.write("\(texto == nil ? "erro" : "ok") \(corpo.count)\n".data(using: .utf8)! + corpo)
+        }
+    }
+    exit(0)
+}
+guard let texto = ler(argumentos[1]) else {
+    FileHandle.standardError.write("documento não reconhecido\n".data(using: .utf8)!)
+    exit(2)
+}
+FileHandle.standardOutput.write(texto.data(using: .utf8)!)

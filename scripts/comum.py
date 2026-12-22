@@ -1,4 +1,5 @@
 """Utilitários compartilhados pelos baixadores estaduais: rede com limite de taxa, gravação de Markdown e execução."""
+import atexit
 import bisect
 import collections
 import datetime as dt
@@ -2068,6 +2069,91 @@ OCR_BIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bin", "ocr")
 _ocr_vagas = threading.Semaphore(2)  # OCR é pesado: no máximo 2 simultâneos por processo
 
 
+class ServidorOCR:
+    """Processos do scripts/bin/ocr --servidor, que leem um arquivo atrás do outro.
+
+    Cada processo que usa o Vision deixa uma porta Mach presa no WindowServer até o logout, e em 305.834 a sessão cai: com
+    um processo por página, uma coleta de escaneados gasta dezenas de milhares. Aqui há um processo por leitura simultânea,
+    trocado a cada USOS arquivos. O binário anterior à opção sai sem responder, e a leitura volta a ser um processo por
+    arquivo."""
+    USOS = 400
+
+    def __init__(self):
+        self.livres, self.trava, self.sabe = {}, threading.Lock(), True
+
+    def ler(self, caminho, linhas=False, prazo=1800):
+        """(texto, motivo do erro ou None), ou None quando o binário não tem o modo servidor. Passado o prazo, TimeoutExpired."""
+        if "\n" in caminho or not self.sabe:
+            return None
+        with self.trava:
+            parados = self.livres.setdefault((OCR_BIN, linhas), [])
+            p, usos = parados.pop() if parados else (None, 0)
+        if p is None or p.poll() is not None:
+            p, usos = subprocess.Popen([OCR_BIN, *(["--linhas"] if linhas else []), "--servidor"], stdin=subprocess.PIPE,
+                                       stdout=subprocess.PIPE, stderr=subprocess.DEVNULL), 0
+        venceu = threading.Event()
+        alarme = threading.Timer(prazo, lambda: (venceu.set(), p.kill()))
+        alarme.start()
+        try:
+            p.stdin.write(caminho.encode() + b"\n")
+            p.stdin.flush()
+            estado, _, tamanho = p.stdout.readline().decode("ascii", "replace").partition(" ")
+            corpo = p.stdout.read(int(tamanho)).decode("utf-8", "replace") if tamanho.strip().isdigit() else None
+        except BrokenPipeError:
+            corpo = None
+        finally:
+            alarme.cancel()
+        if corpo is None:
+            saida = self.fechar_um(p)
+            if venceu.is_set():
+                raise subprocess.TimeoutExpired([OCR_BIN, caminho], prazo)
+            if saida == 2 and not usos:  # o binário anterior toma "--servidor" pelo nome do arquivo
+                self.sabe = False
+                return None
+            return "", f"saída {saida}: o OCR parou no meio do arquivo"
+        if usos + 1 >= self.USOS:
+            self.fechar_um(p)
+        else:
+            with self.trava:
+                parados.append((p, usos + 1))
+        return ("", corpo) if estado == "erro" else (corpo, None)
+
+    @staticmethod
+    def fechar_um(p):
+        """Sem mais entrada, o processo acaba sozinho; o que não acaba em 5 s é morto. Devolve o código de saída."""
+        for ponta in (p.stdin, p.stdout):
+            try:
+                ponta.close()
+            except OSError:
+                pass
+        try:
+            return p.wait(5)
+        except subprocess.TimeoutExpired:
+            p.kill()
+            return p.wait()
+
+    def fechar(self):
+        with self.trava:
+            parados = [p for lista in self.livres.values() for p, _ in lista]
+            self.livres.clear()
+        for p in parados:
+            self.fechar_um(p)
+
+
+_servidor_ocr = ServidorOCR()
+atexit.register(_servidor_ocr.fechar)
+
+
+def ocr_vision(caminho, linhas=False, prazo=600):
+    """(texto, motivo do erro ou None) do Vision para um PDF ou uma imagem no disco."""
+    lido = _servidor_ocr.ler(caminho, linhas, prazo)
+    if lido is not None:
+        return lido
+    r = subprocess.run([OCR_BIN, *(["--linhas"] if linhas else []), caminho], capture_output=True, timeout=prazo)
+    erro = f"saída {r.returncode}: {r.stderr.decode('utf-8', 'replace').strip()[:200]}" if r.returncode else None
+    return r.stdout.decode("utf-8", "replace"), erro
+
+
 def ocr_disponivel():
     """Há motor de OCR de PDF nesta máquina: o Vision (scripts/bin/ocr, binário local fora do Git) ou o Tesseract com o
     pdftoppm. Sem nenhum, o ocr_pdf devolve texto vazio, e o PDF escaneado sai como ilegível."""
@@ -2269,8 +2355,7 @@ def ocr_vision_por_pagina(pdf, tmp, colunas=False):
                 if r.returncode != 0 or not png:
                     textos = None
                     break
-                r = subprocess.run([OCR_BIN, png], capture_output=True, timeout=600)
-                textos.append(sem_numero_de_pagina_nas_bordas(r.stdout.decode("utf-8", "replace")))
+                textos.append(sem_numero_de_pagina_nas_bordas(ocr_vision(png)[0]))
             if textos is not None:
                 paginas.append("\n".join(t for t in textos if t))
                 modo = "colunas"
@@ -2281,8 +2366,7 @@ def ocr_vision_por_pagina(pdf, tmp, colunas=False):
         if r.returncode != 0 or not png:
             paginas.append("")
             continue
-        r = subprocess.run([OCR_BIN, png], capture_output=True, timeout=600)
-        paginas.append(r.stdout.decode("utf-8", "replace"))
+        paginas.append(ocr_vision(png)[0])
     return "\f".join(paginas), modo
 
 
@@ -2299,8 +2383,7 @@ def ocr_pdf_detalhado(bruto, colunas=False):
             if (any(layouts) or any(rotacao_das_paginas(pdf))) and shutil.which("pdftoppm"):
                 texto, modo = ocr_vision_por_pagina(pdf, tmp, layouts or False)
             else:
-                r = subprocess.run([OCR_BIN, pdf], capture_output=True, timeout=1800)
-                texto, modo = r.stdout.decode("utf-8", "replace"), "pagina"
+                texto, modo = ocr_vision(pdf, prazo=1800)[0], "pagina"
             if len(re.sub(r"\W", "", texto)) >= 80:
                 return texto, modo
     # sem Tesseract, o pouco que o Vision leu continua valendo, como antes do fallback
@@ -2610,12 +2693,11 @@ def _ocr_de_png(png, linhas=False):
     altura saem da esquerda para a direita, e não pela altura de cada um. O binário anterior à opção não a conhece e
     recusa a imagem: em vez de devolver a página vazia, o erro pede para recompilá-lo."""
     if os.path.exists(OCR_BIN):
-        r = subprocess.run([OCR_BIN, *(["--linhas"] if linhas else []), png], capture_output=True, timeout=600)
-        if linhas and r.returncode != 0:
-            raise RuntimeError(f"o OCR por linha falhou (saída {r.returncode}: "
-                               f"{r.stderr.decode('utf-8', 'replace').strip()[:200]}); se o binário for anterior ao "
-                               f"--linhas, recompile-o: swiftc -O scripts/ocr.swift -o scripts/bin/ocr")
-        return r.stdout.decode("utf-8", "replace")
+        texto, erro = ocr_vision(png, linhas)
+        if linhas and erro:
+            raise RuntimeError(f"o OCR por linha falhou ({erro}); se o binário for anterior ao --linhas, recompile-o: "
+                               f"swiftc -O scripts/ocr.swift -o scripts/bin/ocr")
+        return texto
     tesseract = shutil.which("tesseract")
     if not tesseract:
         return ""
