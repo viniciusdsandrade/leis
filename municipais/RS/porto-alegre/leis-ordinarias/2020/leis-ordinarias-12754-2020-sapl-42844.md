@@ -1,0 +1,38 @@
+---
+titulo: "Lei municipal nº 12.754, de 09 de novembro de 2020"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "12754"
+data: "2020-11-09"
+ementa: "Concede o título de Cidadão de Porto Alegre ao senhor Breno de Ávila Almeida."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 20.0.000093332-6/ http://dopaonlineupload.procempa.com.br/dopaonlineupload/3678_ce_304694_1.pdf"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42844"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42844/3678_ce_304694_1.pdf"
+sha256_fonte: "e2020929bde119614c4ed5c81bc467dd0728ce3e4c31e2d3985bb78e87f8bf19"
+sha256_texto: "9d676589709bb731a4c164ebddac3f729d33172064813beeb3c04acb1d861894"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 12.754, de 09 de novembro de 2020
+
+LEI Nº 12.754, DE 9 DE NOVEMBRO DE 2020.
+
+Concede o título de Cidadão de Porto Alegre ao senhor Breno de Ávila Almeida.
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o título de Cidadão de Porto Alegre ao senhor Breno de Ávila Almeida, com base na Lei nº 9.659, de 22 de dezembro de 2004.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 9 de novembro de 2020.
+
+Nelson Marchezan Júnior, Prefeito de Porto Alegre.
+
+Registre-se e publique-se.
+
+Carlos Eduardo da Silveira, Procurador-Geral do Município.
+

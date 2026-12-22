@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "229"
 data: "1990-07-18"
+ementa: "AUTORIZA O EXECUTIVO MUNICIPAL A EDIFICAR EQUIPAMENTO PUBLICO DE CARATER CULTURAL, DENOMINANDO-O MEMORIAL LUIS CARLOS PRESTES, E CRIA FUNDO ESPECIAL DE NATUREZA CONTABIL PROPRIA"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 16317/1990 Ide
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25426"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20229.pdf"
 sha256_fonte: "20bd3d641f8254182276e1b6cf157205e689091ca4ef9cc81afe062d70b072de"
-sha256_texto: "b0dc73890d7919bbcb5283922c104ce5f0c11fa638a8018fa341bd7086398e88"
-baixado_em: "2026-12-07"
+sha256_texto: "c7e6d6a9ff0d12a74dfbece34172d869bbad9b2d148aec9ac60b92ab5810a4ac"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 229, de 18 de julho de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ? ;eoê. ///'-J/t-o ?LCL. I~/fo /' {...
 
@@ -29,13 +32,13 @@ Autoriza o Executivo Municipal a edificar equipamento p~blico de car~ter cultura
 
 o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** - Fica o Executivo Municipal autorizado a edificar, em parte do lote PPG1.2, descrito no item 4.2.1.1 do Anexo I da Lei Complementar nº 182/88, equipamento' p~bli90 de car~ter cultural, que tem por finalidade homenagear a memoria de Luis Carlos Prestes. Par~grafo ~nico - A ~rea de que trata este artigo faz parte de um todo maior descrito no Anexo I da Lei Complementar nº 182/88, medindo 70 metros entre as pistas da Av. Edvaldo Pereira Paiva e 150 metros ~a conflu~ncia da Avenida Ipiranga com a referida avenida, cujos limites estão grafica- dos em planta anexa.
+**Art. 1º** - Fica o Executivo Municipal autorizado a edificar, em parte do lote PPG1.2, descrito no item 4.2.1.1 do Anexo I da Lei Complementar nº 182/88, equipamento' p~bli90 de car~ter cultural, que tem por finalidade homenagear a memoria de Luis Carlos Prestes. Par~grafo ~nico - A ~rea de que trata este artigo faz parte de um todo maior descrito no Anexo I da Lei Complementar nº 182/88, medindo 70 metros entre as pistas da Av. Edvaldo Pereira Paiva e 150 metros ~a conflu~ncia da Avenida Ipiranga com a referida avenida, cujos limites estão graficados em planta anexa.
 
 Art. 2Q - Denomina-se Memorial Luis Carlos Prestes o refericio equipamento cultural.
 
 Art. 3Q - As placas denominativas do equipamento conterão, abaixo do nome, os seguintes dizeres: Revolucion~- rio, Líder Comunista e Senador ela Rep~blica.
 
-Art. 4Q - Fica instituido Fundo Especial de natu reza cont~bil própria pró-implantação do Memorial Luis Carlos Prestes, com finalidade de captar recursos junto a pessoas ri- sicas, juridlcas, entidades e poderes p~blicos, visando ~ viabilização do empreendimento.
+Art. 4Q - Fica instituido Fundo Especial de natu reza cont~bil própria pró-implantação do Memorial Luis Carlos Prestes, com finalidade de captar recursos junto a pessoas risicas, juridlcas, entidades e poderes p~blicos, visando ~ viabilização do empreendimento.
 
 **§ 1º** - Fica o Poder Executivo autorizado a receber doações para o Fundo de que trata o "caput" deste artigo.
 

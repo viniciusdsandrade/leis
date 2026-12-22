@@ -11,37 +11,39 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001025925148/2
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39563"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_741_20140805_1.html"
 sha256_fonte: "52fd1d27ecfa2c87203f7e9e63df94d9051f95afe1178aada045b505573c9b12"
-sha256_texto: "05fc9564e2401fbe1c4e4a9f008d8ae4584d1b0b25643a393be9864d63aa6b2c"
+sha256_texto: "c78d58ed1a7063fcc1b1de97843bccf6602dbd487f92dd8a46e55b566dbe6845"
 baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 741, de 05 de agosto de 2014
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
 **LEI COMPLEMENTARNº 741, DE 5 DE AGOSTO DE 2014.**
 
-<table><tr><td><p></p></td><td><p><strong>Altera o inc. XIII do </strong><strong><em>caput </em></strong><strong>e inclui§ 4º no art. 118 da Lei Complementar nº 434, de 1</strong><strong>o</strong><strong>de dezembro de 1999 – Plano Diretor deDesenvolvimento Urbano Ambiental de Porto Alegre –, e alteraçõesposteriores, dispondo sobre recuo de ajardinamento.</strong></p></td></tr></table>
+<table><tr><td><p></p></td><td><p><strong>Altera o inc. XIII do </strong><strong><em>caput </em></strong><strong>e inclui§ 4º no art. 118 da Lei Complementar nº 434, de 1</strong><strong>o</strong><strong>de dezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental de Porto Alegre –, e alterações posteriores, dispondo sobre recuo de ajardinamento.</strong></p></td></tr></table>
 
-O PREFEITOMUNICIPAL DE PORTO ALEGRE
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Faço saber que aCâmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso IIdo artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso IIdo artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Noart. 118 da Lei Complementar nº 434, de 1º de dezembro de 1999, e alteraçõesposteriores, fica alterado o inc. XIII do *caput*, e fica incluído
+**Art. 1º** Noart. 118 da Lei Complementar nº 434, de 1º de dezembro de 1999, e alterações posteriores, fica alterado o inc. XIII do *caput*, e fica incluído
 
-§ 4º, conformesegue:
+§ 4º, conforme segue:
 
 “Art. 118......................................................................................................................................................................................
 
-XIII – muros noalinhamento ou nas divisas laterais com altura de até 2m (dois metros) emrelação ao PNT, nos terrenos baldios e nas edificações destinadas aestabelecimentos de ensino formal, templos, atividades industriais, transportesde cargas ou valores, hospitais, conventos, seminários, quartéis, presídios eórgãos de segurança.
+XIII – muros no alinhamento ou nas divisas laterais com altura de até 2m (dois metros) em relação ao PNT, nos terrenos baldios e nas edificações destinadas a estabelecimentos de ensino formal, templos, atividades industriais, transportes de cargas ou valores, hospitais, conventos, seminários, quartéis, presídios e órgãos de segurança.
 
 ...................................................................................................
 
-**§ 4º** No casoreferido no inc. XIII do *caput* deste artigo, havendo solicitação paraconstrução de muro com altura superior à prevista nesse inciso, o pedido seráanalisado pelo SMGP.” (NR)
+**§ 4º** No caso referido no inc. XIII do *caput* deste artigo, havendo solicitação para construção de muro com altura superior à prevista nesse inciso, o pedido será analisado pelo SMGP.” (NR)
 
-**Art. 2o**Esta Lei Complementar entra em vigor nadata de sua publicação.
+**Art. 2o**Esta Lei Complementar entra em vigor na data de sua publicação.
 
-PREFEITURAMUNICIPAL DE PORTO ALEGRE, 5 de agosto de 2014.
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 5 de agosto de 2014.
 
 José Fortunati,
 

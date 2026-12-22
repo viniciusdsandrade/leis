@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "350"
 data: "1995-07-10"
+ementa: "REGULA O ART 150 DA LEI ORGANICA DO MUNICIPIO DE POA (DISCRIMINACAO RA CIAL, SEXUAL, ETNICA OU RELIGIOSA)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 24856/1995 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28117"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20350.pdf"
 sha256_fonte: "420d89b340f52277021e433c87c33882e6568a189c5d94012b587b1edc4bcb18"
-sha256_texto: "34b89a47d37484b6b320407ce8b96e999d1543eeabcfc2e483688c9719508151"
-baixado_em: "2026-12-07"
+sha256_texto: "7214b0bec154dd413024eec01f56ef6e401cce14c90d8ca0acf46f9a69620f6c"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 350, de 10 de julho de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PROC. NO2335/94 <:AMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 - FONE !28-6055 PLCL NO0033/94 RIO GRANDE DO SUL
 
@@ -71,7 +74,7 @@ Lei Complementar, os atos intimidatórios, vexatórios ou violentos praticados c
 
 **Art. 4º** Cópias desta Lei Complementar serão obrigatoriamente distribuidas pela municipal idade e afixadas pelos estabelecimentos em local de fácil leitura pelo público.
 
-**Art. 5** º - O Poder Executivo regulamentará esta
+**Art. 5 º** - O Poder Executivo regulamentará esta
 
 Lei Complementar no prazo de 30 (trinta) dias a contar da data de sua publicação.
 
@@ -81,7 +84,7 @@ Lei Complementar no prazo de 30 (trinta) dias a contar da data de sua publicaç�
 
 Tarso Genro, Prefeito.
 
-Jose Luiz Viann "t Moraes, Sec:etário MUn ,ipal da Produção, ndustria e Co ercio. lique se.
+Jose Luiz Viann "tMoraes, Sec:etário MUn ,ipal da Produção, ndustria e Co ercio. lique se.
 
 I I I Raul P<:>n t, I Secretario
 

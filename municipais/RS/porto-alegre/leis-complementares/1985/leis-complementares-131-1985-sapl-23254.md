@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "131"
 data: "1985-12-10"
+ementa: "DA NOVA REDACAO AO INCISO 2. DO ART.24-L.C.12-PROIBINDO FUMAR EM TAXI"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4227542275/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23254"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20131.pdf"
 sha256_fonte: "ff91511be1cbf717939527bfcd8cd6beaf851b1063c60cfe2aa3824d642e487d"
-sha256_texto: "563fd496c57c73f198f38076dfab8c788119d10b44d0c1114e6e04eee0099de3"
-baixado_em: "2026-12-07"
+sha256_texto: "5b1addc5cc30656b46e227bd357973627b07fe15d6d0f88cd044ccb956cb1a5a"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 131, de 10 de dezembro de 1985
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Proc.n9 1891/65
 

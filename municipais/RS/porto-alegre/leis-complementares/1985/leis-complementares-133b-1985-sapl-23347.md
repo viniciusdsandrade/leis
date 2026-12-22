@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_133b_19851231_1.h
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23347"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20133%20original.pdf"
 sha256_fonte: "e79925e69507f9aa58dc88aa3f7af4534d5e2d459c025a923904e6354c40e5aa"
-sha256_texto: "568dfe6dbff7b3bb93f4c1f2b018f4b45a55b8031b32789747d259b9c16557e9"
-baixado_em: "2026-12-07"
+sha256_texto: "96cb5092c5cc91f5f49827a0d0c8fdb7b12a5061f2ce162a2d4297849a2545d7"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 133b, de 31 de dezembro de 1985
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 (') 009:· \-"v-OC. c2G1-Lf/8S I
 
@@ -91,7 +93,7 @@ V - o mais idoso.
 
 I - mediante concurso público, nos casos de recrutamento gea.-al, para provimento por nomeação;
 
-II - mediante concurso interno, nos casos de recrutamento preferencial, para provimento por promoção, observadã8 as li- nhai de acesso, fixadas em lei.
+II - mediante concurso interno, nos casos de recrutamento preferencial, para provimento por promoção, observadã8 as linhai de acesso, fixadas em lei.
 
 Do concurso público
 
@@ -121,7 +123,7 @@ II - títulos, conforme a natureza do cargo.
 
 **Parágrafo único** - Do ato de nomeação em caráter efetivo, constará a expressão "para cumprir estágio probatório", exceto quando se tratar de funcionário estável do Município.
 
-**Art. 21** - A nomeação em caráter efetivo obedecerá à ordem de classi- ficaçãodos candidatos.
+**Art. 21** - A nomeação em caráter efetivo obedecerá à ordem de classificaçãodos candidatos.
 
 Da posse
 
@@ -195,7 +197,7 @@ V - convocação para integrar representação desportiva de caráter regional. 
 
 **Parágrafo único** - O funcionário não poderá se ausentar novamente, senão após decorrido prazo igual ao do afastamento, contado da data do regresso.
 
-**Art. 34** - O funcionário, preso para pe!quirição de sua responsa.b~lida- de em crime comum ou funcional, será consIderado afastado do exercI CIO do cargo - Vetado.
+**Art. 34** - O funcionário, preso para pe!quirição de sua responsa.b~lidade em crime comum ou funcional, será consIderado afastado do exercI CIO do cargo - Vetado.
 
 § 1.0 - Absolvido, terá considerado este tempo como de efetivo exercício sendo-lhe ressarcidas as diferenças pecuniárias a que fizer jus.
 
@@ -235,7 +237,7 @@ c) suplementar ou complementar, se integrante do magistério municipal em ativid
 
 Do estágio probat6rio
 
-**Art. 42** - Estágio probatório é o período de dois anos de exerClClOdo funcionário nomeado em caráter efetivo, durante o qual é apurada a conveniência de sua confirmação no serviço público municipal, mediante verifica- çâo dos seguintes requisitos:
+**Art. 42** - Estágio probatório é o período de dois anos de exerClClOdo funcionário nomeado em caráter efetivo, durante o qual é apurada a conveniência de sua confirmação no serviço público municipal, mediante verificaçâo dos seguintes requisitos:
 
 I - idoneidade moral;
 
@@ -309,7 +311,7 @@ I - da conveniência do serviço;
 
 II - da inexistência de candidatos habilitados à nomeação e à ascensão funcional. Parâgrafo único - No caso de candidatos em maior número que o de vagas, a seleção serâ feita através de prova objetiva de serviço.
 
-**Art. 57** - Readaptação é a forma de provimento do funcionârio estâ- vel em cargo de igualou inferior classificação e mesma carga horâria, mais compatível com suas condições de saúde física ou mental, podendo ser pro- cesada a pedido ou "ex-officio".
+**Art. 57** - Readaptação é a forma de provimento do funcionârio estâvel em cargo de igualou inferior classificação e mesma carga horâria, mais compatível com suas condições de saúde física ou mental, podendo ser procesada a pedido ou "ex-officio".
 
 § 1.0 - A readaptação, tanto para cargo de igualou inferior classificação, asegura ao funcionârio a posição idêntica da classe em que se encontrava.
 
@@ -321,7 +323,7 @@ II - da inexistência de candidatos habilitados à nomeação e à ascensão fun
 
 **Art. 59** - Inexistindo vaga, serão cometidas ao funcionârio as atribuições do cargo indicado, assegurados os direitos e vantagens decorrentes do novo cargo, até o regular provimento.
 
-**Art. 60** - A vista dos pareceres técnicos referidos no § 3.0 do art. 57, o órgão competente poderâ indicar a delimitação de atribuições do cargo, apontando aquelas que não podem ser exercidas pelo funcionârio e, se neces- sârio, a mudança de local de trabalho - Vetado.
+**Art. 60** - A vista dos pareceres técnicos referidos no § 3.0 do art. 57, o órgão competente poderâ indicar a delimitação de atribuições do cargo, apontando aquelas que não podem ser exercidas pelo funcionârio e, se necessârio, a mudança de local de trabalho - Vetado.
 
 Da reintegração
 
@@ -343,7 +345,7 @@ Parágrafo únic() - Reintegrado o funcionário por decisão judicial, e não ex
 
 **Parágrafo único** - O funcionário que reverter terá assegurada a retribuição correspondente à situação que detinha anteriormente à aposentadoria.
 
-**Art. 65** - O funcionário que reverter poderá ser aposentado c()m maior provento, antes de decorridos três anos de efetivo exercício, somente se 110- brevier outra moléstia que o incapacite definitivamente para o serviço público ou for invalidado em conseqüência de acidente ou de agressão não-pro- vocada no exercício de suas atribuições.
+**Art. 65** - O funcionário que reverter poderá ser aposentado c()m maior provento, antes de decorridos três anos de efetivo exercício, somente se 110- brevier outra moléstia que o incapacite definitivamente para o serviço público ou for invalidado em conseqüência de acidente ou de agressão não-provocada no exercício de suas atribuições.
 
 **Parágrafo único** - Não será computado para efeito deste artigo o tempo em que o funcionário, após a reversão, tenha se licenciado em razão da mesma m()léstia.
 
@@ -359,7 +361,7 @@ Parágrafo únic() - Reintegrado o funcionário por decisão judicial, e não ex
 
 **§ 4.°** - Provada em perícia médica a incapacidade definitiva para o serviço público em geral, o funcionãrio serã aposentado.
 
-**Art. 67** - O funcionãrio poderã ser aproveitado a pedido em cargo de natureza diversa daquele de que era titular, desde que provada a aptidão peloÕrgão competente através de prova objetiva de serviço ou habilitação profissional. Parãgrafo único - Se o cargo em que vier a ser aproveitado o fun- cionãrio, na forma deste artigo, tiver retribuição inferior ao de que era titular, ser-lhe-ã assegurado o pagamento da diferença.
+**Art. 67** - O funcionãrio poderã ser aproveitado a pedido em cargo de natureza diversa daquele de que era titular, desde que provada a aptidão peloÕrgão competente através de prova objetiva de serviço ou habilitação profissional. Parãgrafo único - Se o cargo em que vier a ser aproveitado o funcionãrio, na forma deste artigo, tiver retribuição inferior ao de que era titular, ser-lhe-ã assegurado o pagamento da diferença.
 
 Da função gratificada
 
@@ -369,7 +371,7 @@ Da substituição
 
 **Art. 69** - Dar-se~ãa substituição de titular de cargo em comissão ou de função gratificada durante o seu impedimento legal.
 
-§1.0 ...:...Quando houver impossibilidade de assumir o substituto automã- tico, em função gratifica da ou cargo em comissão, poderã ser designado outro funcionãrio efetivo.
+§1.0 ...:...Quando houver impossibilidade de assumir o substituto automãtico, em função gratifica da ou cargo em comissão, poderã ser designado outro funcionãrio efetivo.
 
 **§ 2.°** - O substituto perceberá o vencimento ou a gratificação durante o período de afastamento do titular.
 
@@ -511,7 +513,7 @@ S 2.° - Somente depois do primeiro ano de exercício adquirirá o funcionário 
 
 **Art. 85** - É proibida a acumulação de férias, salvo por absoluta necessidade de serviço ou motivo justo, até o máximo de dois períodos consecutivos.
 
-**Art. 86** - O funcionário que, em um exercício, gozar licença nos casos do art. 141, incisos I e 11, por período superior a cento e oitenta dias, consecutivos ou não, terá protelado, por igual período, o direito ao gú- zo de férias no ano seguinte.
+**Art. 86** - O funcionário que, em um exercício, gozar licença nos casos do art. 141, incisos I e 11, por período superior a cento e oitenta dias, consecutivos ou não, terá protelado, por igual período, o direito ao gúzo de férias no ano seguinte.
 
 **Parágrafo único** - O disposto neste artigo não se aplica nos casos de licença decorrente, de acidente no serviço, agressão não provocada no exercício de suas atribuições ou moléstia profissional.
 
@@ -545,7 +547,7 @@ III - as datas em que se realizarão as diversas provas e seu comparecimento.
 
 **Art. 91** - O funcionário que usufruir das vantagens previstas no artigo anteriar fica obrigado a trazer em dia suas obrigações.
 
-**Art. 92** - Ao funcionário estudante que for indicado pelo estabelecimento de ensino em que estiver cursando, ou pela respectiva organização estudantil, para participar de viagem oficial de estudo e intercâmbio cultu- 1 aI 0:1 competições esportivas, poderá ser concedida autorização sem pre- j uízo da retribuição.
+**Art. 92** - Ao funcionário estudante que for indicado pelo estabelecimento de ensino em que estiver cursando, ou pela respectiva organização estudantil, para participar de viagem oficial de estudo e intercâmbio cultu- 1 aI 0:1 competições esportivas, poderá ser concedida autorização sem prej uízo da retribuição.
 
 **Art. 93** - É dever do Município promover a previdência e a assistência médica, cirúrgica, hospitalar, odontológica e social aos funcionári(}S e inativos, e seus dependentes.
 
@@ -647,7 +649,7 @@ IV - pensão alimentícia, em cumprimento de decisão judicial.
 
 Disposições gerais
 
-Art.:l.09 - Vencimento é o valor pecuniário básico devido ao funcionário pelo efetivo exercício do cargo, acrescido de aumentos trienais. Àl't,' 110 - Além d~ vencimento, poderão ser deferidas ao funcionário as se.guintés vantlilgens: , 'I - Adicional por tempo de serviço;
+Art.:l.09 - Vencimento é o valor pecuniário básico devido ao funcionário pelo efetivo exercício do cargo, acrescido de aumentos trienais. Àl't,'110- Além d~ vencimento, poderão ser deferidas ao funcionário as se.guintés vantlilgens: , 'I - Adicional por tempo de serviço;
 
 II - Gratificação de função; m - Gratificação por regime especial de trabalho;
 
@@ -693,7 +695,7 @@ Art. 111- Serão concedidas também gratificações ao funcionário pela elabora
 
 **Art. 113** - Remuneração é o vencimento acrescido das vantagens nele incorporadas por lei.
 
-**Art. 114** - Retribuição pecuniâria é o montante percebido mensalmen- llalmente pelo funcionârio, excluídos abonos, verba de representação, diârias, jetons, gratificação natalina e outras vantagens por atividades especiais.
+**Art. 114** - Retribuição pecuniâria é o montante percebido mensalmenllalmente pelo funcionârio, excluídos abonos, verba de representação, diârias, jetons, gratificação natalina e outras vantagens por atividades especiais.
 
 **Art. 115** - Perderâ o vencimento ou remuneração do cargo efetivo, salvo, o direito de opção e o de acumulação, o funcionârio:
 
@@ -769,7 +771,7 @@ Do adicional por tempo de serviço
 
 **§ 2.°** - Computar-se-á integralmente o tempo de serviço prestado nas forças armadas e auxiliares d() país e, em dobro, quando em operações de guerra.
 
-**§ 3.°** - Computar-se-á o total de tempo de serviço prestado à União, aos Estados e a()S Municípios, desde que concedam idêntica vantagem ou a con- cediam quando do ingresso do funcionário neste Município.
+**§ 3.°** - Computar-se-á o total de tempo de serviço prestado à União, aos Estados e a()S Municípios, desde que concedam idêntica vantagem ou a concediam quando do ingresso do funcionário neste Município.
 
 **Art. 127** - Na acumulação remunerada, será considerado, para efeito de adicional, o tempo de serviço prestado em cada cargo isoladamente.
 
@@ -785,7 +787,7 @@ Da gratificação de função
 
 **§ 4.°** - Para efeitos deste artigo somam-se os períodos de exercício de função gratificada e cargo em comissão.
 
-**Art. 130** - O valor da gratificação incorporada ao vencimento do fun- cÍl)nârio não poderâ ser absorvido em virtude de aumentos ou alterações no plano de pagamento.
+**Art. 130** - O valor da gratificação incorporada ao vencimento do funcÍl)nârio não poderâ ser absorvido em virtude de aumentos ou alterações no plano de pagamento.
 
 Da gratificação por regime especial de trabalho
 
@@ -813,7 +815,7 @@ VI - ascendente, sem rendimento próprio que viva às suas expensas.
 
 **§ 3.°** - São condições para percepção do abono:
 
-I - que os dependentes relacionados neste artigo vivam efetivamente às expensas do funcionário ou inativo; TI - que a invalidez de que trata o inciso TI e V deste artigo seja comprovada mediante inspeção médica, pelo órgão competente do Município.
+I - que os dependentes relacionados neste artigo vivam efetivamente às expensas do funcionário ou inativo; TI- que a invalidez de que trata o inciso TIe V deste artigo seja comprovada mediante inspeção médica, pelo órgão competente do Município.
 
 **§ 49** - No caso de ambos os cônjuges serem funcionários públicos, o direito de um não exclui o do outro.
 
@@ -931,7 +933,7 @@ Da licença para repouso à gestantes e à puérpera
 
 **§ 29** - A funcionária gestante, quando em serviço de natureza braçal, terá direito a desempenhar atribuições compatíveis com seu estado, a contar do quinto mês de gestação.
 
-**Art. 153** - Ao término da licença a que se refere o artigo anterior, é assegurado à funcionária lactante o direito de se afastar do expediente, até uma hora por turno, durante dois meses, desde que comprovada aquela co.n- dição pelo orgão de biometria.
+**Art. 153** - Ao término da licença a que se refere o artigo anterior, é assegurado à funcionária lactante o direito de se afastar do expediente, até uma hora por turno, durante dois meses, desde que comprovada aquela co.ndição pelo orgão de biometria.
 
 Da licença para fins de adoção
 
@@ -1031,7 +1033,7 @@ II - por limite de idade; m- por tempo de serviço.
 
 **§ 2.** - O laudo da junta médica deverá declarar a natureza e a sede da doença ou lesão, fazendo menção expressa quando passível de enquadramento nas alíneas a) ou b) do inciso I do art. 176.
 
-**§ 3.°** - Exceto quando a junta médica julgar o funcionário definitivamente incapaz para o serviço público, o laudo indicará o prazo de reins- pcção do aposentado para possível reversão.
+**§ 3.°** - Exceto quando a junta médica julgar o funcionário definitivamente incapaz para o serviço público, o laudo indicará o prazo de reinspcção do aposentado para possível reversão.
 
 **§ 4.°** - A aposentadoria concedida nos termos deste artigo não exclui a realização de inspeção médica, a pedido ou "ex-officio", para fins de reversão, sempre que ocorra a presunção de que não mais subsiste o estado de saúde que a determinou.
 
@@ -1147,7 +1149,7 @@ Parágrafo único- As petições, salvo determinação expressa em lei ou regula
 
 **§ 2.°** - O pedido de reconsideração e o recurso interrompem a prescrição administrativa.
 
-**Art. 189** - A representação será dirigida ao chefe imediato do funcioná- do que, se a solução não for de sua alçada, a encaminhará a quem de direito.
+**Art. 189** - A representação será dirigida ao chefe imediato do funcionádo que, se a solução não for de sua alçada, a encaminhará a quem de direito.
 
 § 1.0 - Se não for dado andamento à representação, dentro do prazo de cinco dias, poderá o funcionário dirigi-Ia direta e sucessivamente às chefias superiores.
 
@@ -1269,7 +1271,7 @@ XVII - praticar usura;
 
 XVllI - aceitar representação de Estado estrangeiro;
 
-XIX - coagir ou aliciar subordinados com objetivos político-partidá- rios;
+XIX - coagir ou aliciar subordinados com objetivos político-partidários;
 
 XX - constituir-se procurador de partes ou servir de intermediârio perante qualquer órgão municipal, exceto quando se tratar de parente até o segundo grau ou cônjuge;
 
@@ -1291,7 +1293,7 @@ Da responsabilidade
 
 **§ 2.°** - Tratando-se de dano causado a terceiros, responderá o funcionário perante a Fazenda Municipal, através de composição amigável ou, se esta não for possível, através de ação regressiva pelo competente órgão jurídico do Município.
 
-§ 3.0 - A não-observância, por ação ou omissão, do disposto no pará- grafG anterior, apurada em processo regular, constitui falta de exação no cumprimento do dever.
+§ 3.0 - A não-observância, por ação ou omissão, do disposto no parágrafG anterior, apurada em processo regular, constitui falta de exação no cumprimento do dever.
 
 **Art. 200** - A responsabilidade penal abrange os crimes e contravenções imputadas ao funcionário nessa qualidade.
 
@@ -1319,7 +1321,7 @@ VI - cassação de aposentadoria.
 
 **Art. 204** - A repreensão será aplicada por escrito na falta de cumprimento do dever funcional ou quando ocorrer procedimento público inconve. niente.
 
-**Art. 205** - A suspensão, que não poderá exceder de noventa dias con- secutivC)S,implicará a perda de todas as vantagens e direitos decorrentes do exercício do cargo e aplicar-se-á ao funcionário:
+**Art. 205** - A suspensão, que não poderá exceder de noventa dias consecutivC)S,implicará a perda de todas as vantagens e direitos decorrentes do exercício do cargo e aplicar-se-á ao funcionário:
 
 I - quando a infração for intencional ou se revestir de gravidade;
 
@@ -1349,7 +1351,7 @@ VIII - que deixar de atender notificação para prestar depoimento em processo d
 
 § 2.0 - Quando houver conveniência para o serviço, a suspensão poderá ser convertida em multa, na base de cinqüenta por cento por dia de retribuição pecuniária.
 
-**§ 3.°** - Os efeitos da conversão da suspensão em multa não serão alterados mesmo que ao funcionário seja assegurado afastamento legal remune- do durante o período.
+**§ 3.°** - Os efeitos da conversão da suspensão em multa não serão alterados mesmo que ao funcionário seja assegurado afastamento legal remunedo durante o período.
 
 § 4.0 - A multa não acarretará prejuízo na contagem de tempo de serviço, a não ser para efeito de concessão de avanço e licença-prêmio.
 
@@ -1601,7 +1603,7 @@ IV - Juntar-se-á também ao processo, após despacho do presidente, o mandato q
 
 §4.o - Cumprido o disposto no parágrafo anterior, dar-se-á ciência da solução do processo ao autor da representação e à comissão de inquérito, arquivando-se após o processo.
 
-**Art. 243** - Quando ao funcionário se imputar crime praticado na esfera administrativa, a autoridade que houver instaurado o processo, providen- ciarã para que, simultaneamente, se instaure o inquérito policial.
+**Art. 243** - Quando ao funcionário se imputar crime praticado na esfera administrativa, a autoridade que houver instaurado o processo, providenciarã para que, simultaneamente, se instaure o inquérito policial.
 
 **Art. 244** - A decisão que reconhecer a prática de infração capitulada na lei penal implicará, sem prejuízo das sanções administrativas, a remessa do translado ou autos suplementares do inquérito à autoridade competente.
 
@@ -1621,7 +1623,7 @@ Do processo por abandono de cargo ou por ausências excessivas ao serviço
 
 **Art. 249** - O órgão de recursos humanos de posse dos elementos de que trata o artigo anterior promoverá sindicância e, à vista do resultado nela colhido, proporá: ..~
 
-I - a solução, se ficar provada a existência de força maior, coação ilegal ou circunstâncial ligada ao estado físico ou psíquico do funcionário, que contribua para não se caracterizar o abandono de cargo ou que possa determinar a justificabili- dade das faltas; n - a instauração de inquérito administrativo se inexistirem pro. vas das situações mencionadas no inciso anterior, ou, existin· do, forem julgadas insatisfatórias.
+I - a solução, se ficar provada a existência de força maior, coação ilegal ou circunstâncial ligada ao estado físico ou psíquico do funcionário, que contribua para não se caracterizar o abandono de cargo ou que possa determinar a justificabilidade das faltas; n - a instauração de inquérito administrativo se inexistirem pro. vas das situações mencionadas no inciso anterior, ou, existin· do, forem julgadas insatisfatórias.
 
 **Parágrafo único** - Salvo no caso em que ficar caracterizada, desde logo, a intenção do faltoso em abandonar o cargo, ser-lhe-á permitido continuar em exercício, a título precário, sem prejuízo da conclusão do processo.
 
@@ -1679,7 +1681,7 @@ I - Excluir-se-á o dia do inicio e incluir-se-á o do vencimento; 11 - Quando o
 
 **Parágrafo único** - A requerimento do interessado, serão riscadas as ofensas irrogadas.
 
-**Art. 266** - O servidor que esteja sujeito à fiscalização de órgão profissional e for suspenso do exercício da profissão, enquanto durar a medida, não poderá desempenhar atividade que envolva responsabilidade técnico-profis- sional.
+**Art. 266** - O servidor que esteja sujeito à fiscalização de órgão profissional e for suspenso do exercício da profissão, enquanto durar a medida, não poderá desempenhar atividade que envolva responsabilidade técnico-profissional.
 
 **Art. 267** - O Executivo regulará as condições necessárias à perfeita execução deste Estatuto, observados os princípios gerais nele consignados.
 

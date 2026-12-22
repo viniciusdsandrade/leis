@@ -1,0 +1,46 @@
+---
+titulo: "Lei municipal nº 9.242, de 16 de outubro de 2003"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "9242"
+data: "2003-10-16"
+ementa: "Concede o título honorífico de Cidadão de Porto Alegre ao Senhor João Mano"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Norma_9242_20031016_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9242_20031016_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/32749"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9242_20031016_1.html"
+sha256_fonte: "7d9c6b750c07c2eac357e5369316ebe68e1a4aac8e93630920d29d0c4ebf9c8d"
+sha256_texto: "73fc568efc8c49b18a36af3e63749e69b45033a1ce858ff6180215260544e619"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 9.242, de 16 de outubro de 2003
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
+<table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
+
+**LEI Nº 9.242, de 16 de outubro de 2003.**
+
+<table><tr><td></td><td><em>Concede o título honorífico de Cidadão de Porto Alegre ao Senhor João Mano José.</em></td></tr></table>
+
+**O PREFEITO MUNICIPAL DE PORTO ALEGRE.**
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o título honorífico de Cidadão de Porto Alegre ao Senhor João Mano José, nos termos das Leis nos 1.534, de 22 de dezembro de 1955, e 1.969, de 23 de julho de 1959.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 16 de outubro de 2003.
+
+*João Verle,*  
+*Prefeito.*
+
+Registre-se e publique-se.
+
+*Gerson Almeida,*  
+*Secretário do Governo Municipal.*
+

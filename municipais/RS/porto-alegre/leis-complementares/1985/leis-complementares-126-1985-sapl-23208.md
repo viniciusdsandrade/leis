@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "126"
 data: "1985-11-05"
+ementa: "INCLUI INCISO 5.AO ART.159 DA LC 43,ALTERADA PELA LC 55,ESTABELECENDO COMO LIMITE MAXIMO,NAS EDIFICACOES DE HABITACAO COLETIVA DE INICIATIVA DO DEMHAB,4 PAVIMENTOS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7378773787/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23208"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20126.pdf"
 sha256_fonte: "adcf1812db192e72c8bc316ffb7be422322b8214334c39f12b118ea608f856ca"
-sha256_texto: "f3164dc5b0f9a9cc375aeceb6b2f138363faa7edb12b7f3b89fe1499971efb16"
-baixado_em: "2026-12-07"
+sha256_texto: "cce9e7a0d0cbf7179417ff7f6a05cf8c60c3991f0666bffbf786dbe8fdf9c234"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 126, de 05 de novembro de 1985
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Pl'oc.-2"'1/.4 PLCE - 12/.4 0073 r- I I
 

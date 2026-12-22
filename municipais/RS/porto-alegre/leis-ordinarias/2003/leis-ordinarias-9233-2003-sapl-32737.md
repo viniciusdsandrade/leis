@@ -1,0 +1,51 @@
+---
+titulo: "Lei municipal nº 9.233, de 14 de outubro de 2003"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "9233"
+data: "2003-10-14"
+ementa: "Denomina Rua Professor Laudelino Medeiros um logradouro público cadastrado , localizado no Bairro Rubem Berta."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Norma_9233_20031014_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9233_20031014_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/32737"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9233_20031014_1.html"
+sha256_fonte: "804699e9a3373af0a4d0710773a57648ed5dd71ba03c1223631cf2d36e7752b6"
+sha256_texto: "b1ace00eebd67caa8aba93c6c5f1738ddeef74282d0141e7dee9305d6756dd18"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 9.233, de 14 de outubro de 2003
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
+<table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
+
+**LEI Nº 9.233, de 14 de outubro de 2003.**
+
+<table><tr><td></td><td><em>Denomina Rua Professor Laudelinologradouro público cadastrado, localizado no Bairro Rubem Berta.</em></td></tr></table>
+
+**O PREFEITO MUNICIPAL DE PORTO ALEGRE.**
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominado Rua Professor Laudelino Medeiros o logradouro público cadastrado, localizado no Bairro Rubem Berta, conhecido como Rua 2028.
+
+**Parágrafo único.** As placas denominativas conterão, abaixo do nome, o seguinte dizer:Sociólogo.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de outubro de 2003.
+
+*João Verle,*  
+*Prefeito.*
+
+*Carlos Eduardo Vieira,*  
+*Secretário do Planejamento Municipal.*
+
+Registre-se e publique-se.
+
+*Gerson Almeida,*  
+*Secretário do Governo Municipal.*
+

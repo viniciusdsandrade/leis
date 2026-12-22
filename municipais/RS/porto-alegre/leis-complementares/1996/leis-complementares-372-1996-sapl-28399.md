@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "372"
 data: "1996-01-22"
+ementa: "INSTITUI A AREA ESPECIAL DE INTERESSE SOCIAL EM PARTE DE AREA FUNCIONA L DE INTERESSE URBANISTICO INSTITUIDA PELA LC 128-A/85 E DA OUTRAS PRO VIDENCIAS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 72326/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28399"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20372.pdf"
 sha256_fonte: "730b6a0356c9e0e39b1ef03f9fc5e8aa9f07c2029886847e803a68b1545071be"
-sha256_texto: "33441ad1ccdd8ee7dae612fd9e69fbb1ad60b778e70e0cb2c7b51e196d8146f0"
-baixado_em: "2026-12-07"
+sha256_texto: "d8272baa83709147acba8ee72b9ada0bfc4c646354380a9d784e02437a38dab1"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 372, de 22 de janeiro de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Institui a Área Especial de Interesse Social em parte de Área Funcional de Interesse urbanístico instituída pela Lei Complementar nº 128-A, de 28 de novembro de 1985, e dá outras providências.
 
@@ -29,7 +32,7 @@ I - atividades: habitação unifamiliar e edifícios com apartamentos de, no má
 
 pelas Normas Aeronauticas referentes ao cone de aproximaçao do Aeroporto Internacional Salgado Filho; 111 - recuo obrigatório: na Av. Voluntários da P'13.tria e Padre Leopoldo Brentano (frente - 5,OOm e fundos- 1 ,50m), demais ruas e acessos (frente e fundos - 1,50m).
 
-V .... .J
+L V .... .J
 
 **§ 1º** Para o limite: da Vila Tecnológica exclui-se a aplicação do regime urbanístico ora instituído, devido ao fato da área ser objeto de pesquisa de sistemas e materiais alternativos de construção.
 

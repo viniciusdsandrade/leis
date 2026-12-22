@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5380953809/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23829"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20158.pdf"
 sha256_fonte: "91942540e99c74f09e22abc08f63627843f478c156fe618ff93a83999dcb7c20"
-sha256_texto: "ad6035b5df5c6326c2889b96b0218a72b633c8c99d0b1f161f85f42128fe9a24"
+sha256_texto: "8eed233fb64a5c8042ca6b71e948140d9ce3ac0d6c86b28e1e90333b0ed5556b"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 158, de 22 de julho de 1987
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ~fvOC. :u; ~C i& b QLCE d.8 (86
 

@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4007840078/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25137"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_207_19891228_1.html"
 sha256_fonte: "f25f53ea2459d356b2cc30d74bcd0e749d7c89d502b4c63eea92af1e8b6c8424"
-sha256_texto: "153397940108f64e5a028e117f953a2e7b93cd9ddbfd90f80869fa4b1c175979"
+sha256_texto: "5fdaa702285c35902fb5ccacf10cf6fe3af5811da5d1a305a533ec6829389d61"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 207, de 28 de dezembro de 1989
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -29,7 +31,7 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 1º** - As microempresas são isentas do Imposto Sobre Serviços de Qualquer Natureza- ISSQN, nos termos desta Lei Complementar.
 
-**Art. 2º** - Considera-se microempresas, para efeitos desta Lei, as pessoas jurídicas ou firmas individuais, constituidas por um sóalor de 21.000 BTNs (vinte eummil Bônus do Tesouro Nacional) e observarem, ainda, os seguintes requisitos:
+**Art. 2º** - Considera-se microempresas, para efeitos desta Lei, as pessoas jurídicas ou firmas individuais, constitui das por um sóalor de 21.000 BTNs (vinte eummil Bônus do Tesouro Nacional) e observarem, ainda, os seguintes requisitos:
 
 I - estarem devidamente registradas como microempresas no órgão de registro comercial ou civil e no cadastro fiscal do Município;
 
@@ -47,7 +49,7 @@ III - tiverem obtido, no exercício anterior receita bruta igual ou inferior, ao
 
 **§ 5º** - No ano da constituição da empresa, o limite da receita bruta é calculado, proporcionalmente, ao número de meses decorridos entre o mês de constituição e 31 de dezembro.
 
-**§ 6º** - Na hipótese de encerramento das atividades, o limite da receitabruta é calculado, proporcionalmente, ao número de meses entre 0l de janeiro e o mês de encerramento, inclusive.
+**§ 6º** - Na hipótese de encerramento das atividades, o limite da receita bruta é calculado, proporcionalmente, ao número de meses entre 0l de janeiro e o mês de encerramento, inclusive.
 
 **Art. 3º** - Não se incluem no regime desta Lei as empresas:
 
@@ -111,7 +113,7 @@ II - no caso do inciso I e, cumulativamente, quando houver débito do ISSQN, mul
 
 III - no caso de entrega das declarações fora dos prazos estabelecidos por esta Lei Complementar, multa de 3 (três) Unidades de Referência Municipal (URM).
 
-**Art. 11** - A partir do início da ação fiscal não é admitido o ingresso de declaração não apresentada nas condições e prazos estabelecidos por esta Lei Complementar, inclusive de retificação de informações constantes de declaração anteriormenteapresentada.
+**Art. 11** - A partir do início da ação fiscal não é admitido o ingresso de declaração não apresentada nas condições e prazos estabelecidos por esta Lei Complementar, inclusive de retificação de informações constantes de declaração anteriormente apresentada.
 
 **Parágrafo único** - A ação fiscal se inicia mediante a notificação através de Intimação Preliminar ou Auto de Infração.
 

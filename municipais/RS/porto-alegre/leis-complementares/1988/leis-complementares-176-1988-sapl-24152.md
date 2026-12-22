@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "176"
 data: "1988-01-29"
+ementa: "INSTITUI AREA FUNCIONAL DE INTERESSE PUBLICO CONFORME LC 43/79(1. PLANO DIRETOR), OBJETIVANDO A IMPLANTACAO DE EQUIPAMENTOS URBANOS."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4781447814/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24152"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20176.pdf"
 sha256_fonte: "ba8f77c63446135fedccfb9edcc6d3d349ecfcdc2733df88324da394455eef23"
-sha256_texto: "1057bda8a5e4ade3c8eadff18414b4ba8c129108f43b5c50f5896cc0232855ed"
-baixado_em: "2026-12-07"
+sha256_texto: "a7520deb199dc138c990db1cf815cf2c86d89420fe0305d7f6015fda9670e2a7"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 176, de 29 de janeiro de 1988
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 /
 

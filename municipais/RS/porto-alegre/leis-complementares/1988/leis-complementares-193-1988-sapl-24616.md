@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "193"
 data: "1988-12-28"
+ementa: "INSTITUI AREAS FUNCIONAIS DE INTERESSE URBANISTICO E DE INTERESSE PUBLICO,EXTINGUE AREA FUNCIONAL DE PRESERVACAO PERMANENTE."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7254872548/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24616"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20193.pdf"
 sha256_fonte: "f14d210c38a50d7442e60119cb564831cbad0135dbbc423f3defa34f1f847aa2"
-sha256_texto: "e80d2696a6a9d20775d06a7923628c2359d97b9c8e20f41dd038d6a5916bc10d"
-baixado_em: "2026-12-07"
+sha256_texto: "cb3a0d87fa72ed8934cdf58e23383fe7b9f360ffca72417dc6d8d06df0196ff3"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 193, de 28 de dezembro de 1988
@@ -45,7 +46,7 @@ I - taxa de ocupação: 35% (trinta e cinco por cento);
 
 II - indice de aproveitamento comercial e de serviços: 1 (um);
 
-III - altura: 3 (três) pavimentos, com recuos late- de 4,00m (quatro metros); rais
+III - altura: 3 (três) pavimentos, com recuos latede 4,00m (quatro metros); rais
 
 IV - recuo para ajardinamento: 4,00m (quatro metros).
 
@@ -69,7 +70,7 @@ entra em vigor na data de sua publicação.
 
 **Art. 98** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de dezembro de 1988. Newton Paulo Baggio, Secretário do Planejamento Municipal. Regis stre-se e pub lique-se. to the fra Geralldo, antama, secretário do Governo Municipal. L /NCR
 
-Folha 1/16
+Mapa 1 LC 193 Folha 1/16
 
 TE
 
@@ -79,7 +80,7 @@ OlI OOI
 
 CLEVE olo
 
-Folha 2/16 OI
+Mapa 1 LC 193 Folha 2/16 OI
 
 OOF
 
@@ -91,11 +92,11 @@ OI
 
 ERVA R •ECOL O01
 
+Mapa 1 LC 193
+
 Folha 5/16
 
-ỜIT DIS
-
-Folha 6/16
+ỜIT DIS Mapa 1 LC 193 Folha 6/16
 
 SERV CIA. CARRIS
 
@@ -121,15 +122,13 @@ ol9 HÁCARAD C
 
 ROM MEDIANEIR
 
-Folha 7/16
+Mapa 1 LC 193 Folha 7/16
 
 0.0
 
-Ol
+Ol Mapa 1 LC 193 Folha 8/16
 
-Folha 8/16
-
-Folha 9/16
+Mapa 1 LC 193 Folha 9/16
 
 0BZ
 
@@ -137,7 +136,7 @@ LOT
 
 127j
 
-Folha 10/16
+Mapa 1 LC 193 Folha 10/16
 
 HAB! COOP SO S DO VIÁRI RODO Q RGS D
 
@@ -145,33 +144,25 @@ ERCA S/A
 
 0ST 0:35
 
-Folha 11/16 0L5
+Mapa 1 LC 193 Folha 11/16 0L5
 
 CON ES R J. ECHAL R 02) ESQUI TA бIT
 
 INTERESSE PUBLICO DE INTERESSE URBATISTICOM TENOM AR CATEGORIA DA RECUPERAÇÃO URBANA
 
-Folha 12/16
+Mapa 1 LC 193 Folha 12/16
 
-CONSELHO MUNICIPAL DO PLANO DIRETOR
-
-Folha 13/16 RESIDEN
+CONSELHO MUNICIPAL DO PLANO DIRETOR Mapa 1 LC 193 Folha 13/16 RESIDEN
 
 02/5
 
 RES
 
-ANITA 10o2 CÂMARA MUI
-
-Folha 14/16 PRESIDENTE
+ANITA 10o2 CÂMARA MUI Mapa 1 LC 193 Folha 14/16 PRESIDENTE
 
 RUA OSL SEBA
 
-APOSTOKOS TIÃO WOLF NICIPAL
+APOSTOKOS TIÃO WOLF NICIPAL Mapa 1 LC 193 Folha 15/16
 
-Folha 15/16
-
-ANEXO 1 PRANCHA ÚNICA PREFEITO MUNICIPAL
-
-Folha 16/16 AFs SECRETARIA DO PLANEJAMENTO MUNICIPAL LC 193 / SECRETA RIO ARO EWTON ESCALA: I: 5000 И SUPERVISOR SPU BRANDÃO RA DATA JULHO/87 HERBERTO LUIS 102/00
+ANEXO 1 PRANCHA ÚNICA PREFEITO MUNICIPAL Mapa 1 LC 193 Folha 16/16 AFs SECRETARIA DO PLANEJAMENTO MUNICIPAL LC 193 / SECRETA RIO ARO EWTON ESCALA: I: 5000 И SUPERVISOR SPU BRANDÃO RA DATA JULHO/87 HERBERTO LUIS 102/00
 

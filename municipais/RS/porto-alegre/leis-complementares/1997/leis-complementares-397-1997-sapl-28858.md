@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "397"
 data: "1997-01-13"
+ementa: "DISPOE SOBRE A REGULARIZACAO DE CONSTRUCOES NO MUNICIPIO DE PORTO ALE GRE E DA OUTRAS PROVIDENCIAS."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,13 +12,15 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0/1900 Norma_3
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28858"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20397.pdf"
 sha256_fonte: "28c2112b365f2ace03bf781e5c151d2801a957d494b962ae25cf1b69b79dfa1b"
-sha256_texto: "c0ed5c1f1e6f9f92875014e8945052da3ff7f9654b52cd3e4938346e6a9b5e10"
-baixado_em: "2026-12-07"
+sha256_texto: "625c705d221472da8fc8d2709183d5e9e09bf678df32021802731b3a57e46b20"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 397, de 13 de janeiro de 1997
 
-" .. ..~ "1-) ~ ,~) CAMARA MUNICIPAL DE PORTO ALEGRE PROC. N2 2518/95 AV. LOUREIRO DA SILVA, 256 - FONE \*28-0015& PLCL N2 030/95
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+" .. ..~ "1-) ~ ,~) CAMARA MUNICIPAL DE PORTO ALEGRE PROC. N2 2518/95 AV. LOUREIRO DA SILVA, 256 - FONE \*28-0015& PLCL N2 030/95 RIO GRANDE DO SUL
 
 (' . ot . ·d ,t·]'-
 
@@ -25,9 +28,9 @@ Dispõe sobre a regularização de construções no Municlpio de Porto Alegre e 
 
 Faço saber, no uso das atribuições que me obrigam os parágrafos 32 e 72, do art. 77, da Lei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei Complementar:
 
-Art. 12• A regularização de construções executadas, clandestina ou ir regu1àrmente, até a data desta Lei Complementar, proceder-se-á na forma esta- tUlda nas presentes disposições legais.
+Art. 12• A regularização de construções executadas, clandestina ou ir regu1àrmente, até a data desta Lei Complementar, proceder-se-á na forma estatUlda nas presentes disposições legais.
 
-Art. 22• são regularizáveis, ainda que em desacordo com o Côdigo de Edificações ou com dispositivos de controle das edificações do Primeiro Plano Diretor de Desenvolvimento Urbano - PPDDU, Lei Complementar n2 43/79, desde que situados em logradouros públicos oficializados pelo Municlpio ou em condo- mlnios por unidades autônomas, constituldas na forma do artigo 82 da Lei Federal n2 4.591, de 16 de dezembro de 1964:
+Art. 22• são regularizáveis, ainda que em desacordo com o Côdigo de Edificações ou com dispositivos de controle das edificações do Primeiro Plano Diretor de Desenvolvimento Urbano - PPDDU, Lei Complementar n2 43/79, desde que situados em logradouros públicos oficializados pelo Municlpio ou em condomlnios por unidades autônomas, constituldas na forma do artigo 82 da Lei Federal n2 4.591, de 16 de dezembro de 1964:
 
 I - os prêdios destinados a residências unifamiliares, bem como os aumentos e reformas neles executados;
 
@@ -37,7 +40,7 @@ II - os prêdios de habitação coletiva, bem como os aumentos e reformas neles 
 
 a) que não atendam, no minimo 4 (quatro) metros de recuo para ajard;-
 
-AV. LOUREIRO DA SILVA, 206 - FONE eH-OOl5I5 PLCL Nº 030/95
+CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 2518/95 AV. LOUREIRO DA SILVA, 206 - FONE eH-OOl5I5 PLCL Nº 030/95 RIO GRANDE DO SUL
 
 namento, quando a observância desse dispositivo de controle das edificações for obrigatória; -
 
@@ -57,9 +60,7 @@ c) em desacordo com a altura vigorante na respectiva Unidade Territorial de Plan
 
 \lJ qUenta metros quadrados), de multa correspondente a 1/2 UFIR - Unidade Fiscal de Referência. 11 - para prédios de habitação coletiva, em cada unidade autônoma considerada isoladamente ou em áreas condominiais, e os destinados a atividades nao residenciais, bem como os aumentos e reformas nos mesmos executados:
 
-AV. LOUREIRO DA SILVA, 255 - FONE .28-0015&
-
-PLCL Nº 030/95
+CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 2518/95 AV. LOUREIRO DA SILVA, 255 - FONE .28-0015& RIO GRANDE DO SUL PLCL Nº 030/95
 
 belecidos no Primeiro Plano Diretor de Desenvolvimento Urbano, mediante o recolhimento das taxas a que se refere o inciso I, letra "a" deste artigo;
 
@@ -73,7 +74,7 @@ d) em desacordo com o lndice de aproveitamento incidente na respectiva Unidade T
 
 **§ 2º.** Fica ressalvada a possibilidade de aplicação da reserva de indice construtivo, permutada ou adquirida do Municlpio, para fins de regularização de obra, nos termos desta Lei Complementar, em toda a Unidade Territorial Seccional, quando for inviável seu emprego na respectiva Unidade Terri-
 
-AV. LOUREIRO DA SILVA, 286 - FONE .28-~ PLCL Nº 030/95
+CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 2518/95 AV. LOUREIRO DA SILVA, 286 - FONE .28-~ PLCL Nº 030/95 RIO GRANDE DO SUL
 
 cipa1 de Obras e Viação - SMOV, originalmente já com desacordo à taxa de ocupação, altura ou indice de aproveitamento vigorante n. respectiva Unidade Te! ritoria1 de Planejamento, incidirá sobre a incorporadora responsável o pagamento das taxas e multas previstas nas letras IIbll,IICIle IIdllsupra.
 
@@ -87,7 +88,7 @@ cipa1 de Obras e Viação - SMOV, originalmente já com desacordo à taxa de ocu
 
 • ',I ••• 'l·~ .iíl: .c!
 
-AV. LOUREIRO DA SILVA, 268 - FONE .28-GOl5& PLCL Nº 030/95
+CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 2518/95 AV. LOUREIRO DA SILVA, 268 - FONE .28-GOl5& PLCL Nº 030/95 RIO GRANDE DO SUL
 
 **Parágrafo único.** Na hipótese deste artigo, a regularização da obra somente se efetivará após a integra1ização do pagamento da multa.
 
@@ -109,11 +110,9 @@ b) que o prédio objeto da obra clandestina ou irregular apresenta con dições 
 
 • ';1 '7,) ..•... ;,(
 
-AV. LOUREIRO DA SILVA, 286 - FONE .28-eOlSG
+CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 2518/95 AV. LOUREIRO DA SILVA, 286 - FONE .28-eOlSG
 
-• ••. ,iiiflH.
-
-PLCL Nº 030/95
+• ••. ,iiiflH. RIO GRANDE DO SUL PLCL Nº 030/95
 
 caso, mediante aprovação do Sistema Municipal de Planejamento - SMPDDU, considerando-se os acréscimos construtivos como Solo Criado. ~
 

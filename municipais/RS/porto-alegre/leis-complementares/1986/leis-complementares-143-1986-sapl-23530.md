@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4507345073/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23530"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20143.pdf"
 sha256_fonte: "fd974d68249bd3581377207cdf59e03c4e38bf98d3284e92b4d5bc49ff4cc1e6"
-sha256_texto: "9d78086c1264aeb4cb63f91bdd800fc36104e719b99d6ec8495d73f22d605617"
+sha256_texto: "8993ec5bc229971aaa3cafa86787b3b8d7aa5f789d4ae7aa626b1f43de44019c"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 143, de 31 de outubro de 1986
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PROC.N9 PLCL N9
 

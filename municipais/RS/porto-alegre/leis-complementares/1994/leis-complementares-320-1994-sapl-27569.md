@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "320"
 data: "1994-05-02"
+ementa: "DISPOE SOBRE A DENOMINACAO DE LOGRADOUROS PUBLICOS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1146111461/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27569"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20320.pdf"
 sha256_fonte: "3725899f77438e572f06e358c2dfb4e6934d7141353adae7bf8b6b6385ebfd23"
-sha256_texto: "5979154241ee8a7e312b56aa56d060ecfbec65c84457cb8cabc24fc89e93f8c5"
-baixado_em: "2026-12-07"
+sha256_texto: "b58cf80d293ce3f1132d006fec60907a14d1f66d2d8afa5ae7145c147891d743"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 320, de 02 de maio de 1994
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 pflO~. )J ~1Llg3 PiC-l ;VvJ)f}iI93
 
@@ -45,15 +48,13 @@ Lei Complementar.
 
 **Art. 52** - A Câmara Municipal, através de oficio, informará ao órgão competente do Executivo Municipal sempre que for protocolado projeto de lei denominando logradouro ou equipamento público.
 
-**Art. 6º** - É permitida a denominação de logradouros irregulares ou c ladestinos de uso público, não implicando
-
-oficialização do logradouro de que se tratar, e destinando-se, exclusivamente, para fins de possibili tar a identificação da residência dos municipes e orientar os serviços públicos implantados na área.
+**Art. 6º** - É permitida a denominação de logradouros irregulares ou c ladestinos de uso público, não implicando oficialização do logradouro de que se tratar, e destinando-se, exclusivamente, para fins de possibili tar a identificação da residência dos municipes e orientar os serviços públicos implantados na área.
 
 **§12** - As certidões expedidas pela municipalidade, que possuam qualquer referência aos logradouros denominados na forma deste artigo, conterão referência expressa ao seu caráter irregular ou clandestino, bem como aos objetivos especificos de sua denominação.
 
 **§2º** - Ficam vedadas, em qualquer hipótese, até a oficialização dos logradouros denominados na forma deste artigo, a expedição de certidões para fins de averbação da abertura de rua no oficio Imobiliário competente, na forma da legislação relativa aos registros públicos.
 
-**Art. 7** º - A denominação de logradouros públ icos de que trata o artigo anterior depende de manifestação favorável da comunidade, expressa através de votação, abaixo-assinado ou qualquer outro meio capaz de expressar a vontade da maioria dos moradores do logradouro a ser denominado.
+**Art. 7 º** - A denominação de logradouros públ icos de que trata o artigo anterior depende de manifestação favorável da comunidade, expressa através de votação, abaixo-assinado ou qualquer outro meio capaz de expressar a vontade da maioria dos moradores do logradouro a ser denominado.
 
 **§1º** - Nas demais denominações de logradouros poderá haver a oitiva da comunidade circunvizinha.
 
@@ -77,7 +78,7 @@ D51 r
 
 **Art. 13** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 14** - Revogam-se as disposições em contrário, especialmente a Lei nº 172, de 29 de dezembro de 1948; a Lei Complementar nº 03, de 05 de janeiro de 1973; a Lei Complementar nº 40, de 30 de novembro de 1978; a Lei Complementar nº 72, de 06 de janeiro de 1982; a Lei Complementar nº 107, de 27 de julho de 1984; a Lei Complementar nº 137, de 22 de julho de 1986, e a Lei Complementar nº 225, de 05 de junho de 1990. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de maio
+**Art. 14** - Revogam-se as disposições em contrário, especialmente a Lei nº 172, de 29 de dezembro de 1948; a Lei Complementar nº 03, de 05 de janeirode 1973; a Lei Complementar nº 40, de 30 de novembro de 1978; a Lei Complementar nº 72, de 06 de janeiro de 1982; a Lei Complementar nº 107, de 27 de julho de 1984; a Lei Complementar nº 137, de 22 de julho de 1986, e a Lei Complementar nº 225, de 05 de junho de 1990. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 02 de maio
 
 Tarso Genro, Prefeito.
 

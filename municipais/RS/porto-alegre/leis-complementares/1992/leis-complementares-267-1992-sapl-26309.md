@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 46018/1991 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26309"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_267_19920116_1.html"
 sha256_fonte: "96a245c93d1363bf2531d4d6e7a004fad36382e7c153ec28b51e91d9804e7c55"
-sha256_texto: "b34e5f03cc0b0b115d57e938431ccb837341c844e79d94be7b3feaa6a3bcb606"
+sha256_texto: "8da15a100c4ef02985bd53b454f8403dc077611dbee6c986af9237016e614eb3"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 267, de 16 de janeiro de 1992
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -27,25 +29,25 @@ baixado_em: "2026-12-07"
 
 Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** - Os Conselhos Municipais são órgãos de participação direta da comunidade na administração pública, tendo por finalidade propor, fiscalizare deliberar matérias referentes a cada setor da administração.
+**Art. 1º** - Os Conselhos Municipais são órgãos de participação direta da comunidade na administração pública, tendo por finalidade propor, fiscalizar e deliberar matérias referentes a cada setor da administração.
 
 **Art. 2º** - Compete aos Conselhos Municipais:
 
-I – Atuar nas formulações e controle da execução da política setorial daAdministração Municipal que lhe afeta.
+I – Atuar nas formulações e controle da execução da política setorial da Administração Municipal que lhe afeta.
 
 II – Estabelecer as diretrizes a serem observadas na elaboração dos planos e programas de ação setoriais no âmbito municipal.
 
 III – Deliberar sobre políticas, planos e programas referentes à política setorial.
 
-**Art. 3º** - Os Conselhos Municipais serão instituídos através deleis complementares próprias que definirão sua composição, período de mandato dos Conselheiros e atribuições específicas, respeitadas as normas gerais estabelecidas nesta Lei Complementar.
+**Art. 3º** - Os Conselhos Municipais serão instituídos através de leis complementares próprias que definirão sua composição, período de mandato dos Conselheiros e atribuições específicas, respeitadas as normas gerais estabelecidas nesta Lei Complementar.
 
-**Parágrafo único** – O Poder Legislativo deverá dar ampla divulgaçãoao projeto de lei que tiver por objeto a instituição de Conselho Municipal.
+**Parágrafo único** – O Poder Legislativo deverá dar ampla divulgação ao projeto de lei que tiver por objeto a instituição de Conselho Municipal.
 
-**Art. 4º** - Os Conselhos Municipais são compostos por número ímparde membros, observada a representatividade das entidades comunitárias de moradores e entidades de classe com atuação no município afetas ao setor, bem como dosafins da administração municipal.
+**Art. 4º** - Os Conselhos Municipais são compostos por número ímpar de membros, observada a representatividade das entidades comunitárias de moradores e entidades de classe com atuação no município afetas ao setor, bem como dos afins da administração municipal.
 
-**Parágrafo único** – O número de membros da cada Conselho Municipal seráestipulado conforme sua especificidade, sendo garantida maioria de representantes às entidades comunitárias de moradores e entidades representativas de trabalhadores e entidades civis vinculadas à área de atuação do Conselho.
+**Parágrafo único** – O número de membros da cada Conselho Municipal será estipulado conforme sua especificidade, sendo garantida maioria de representantes às entidades comunitárias de moradores e entidades representativas de trabalhadores e entidades civis vinculadas à área de atuação do Conselho.
 
-**Art. 5** º - Todos os representantes das entidades de classe ecomunitárias serão eleitos em Assembléia Geral especialmente convocada para este fim.
+**Art. 5** º - Todos os representantes das entidades de classe e comunitárias serão eleitos em Assembléia Geral especialmente convocada para este fim.
 
 **§ 1º** - Os representantes das entidades comunitárias serão eleitos em Assembléia Geral convocada pela UAMPA – União das Associações de Moradores de Porto Alegre.
 
@@ -53,7 +55,7 @@ III – Deliberar sobre políticas, planos e programas referentes à política s
 
 **§ 3º** - O Conselheiro poderá, a qualquer tempo, perder seu mandato, caso voto de confiança em Assembléia Geral convocada especialmente para este fim, onde lhe será assegurado o direito de ampla defesa.
 
-**Art. 6º** - Os representantes do Executivo Municipal serão designadospelo Prefeito.
+**Art. 6º** - Os representantes do Executivo Municipal serão designados pelo Prefeito.
 
 **Art. 7º** - Não poderá ser Conselheiro Comunitário, nemrepresentante de entidades, aquele que já tiver assento em outro Conselho,cargo em comissão no Município ou for detentor de mandato eletivo.
 
@@ -81,7 +83,7 @@ III – Deliberar sobre políticas, planos e programas referentes à política s
 
 **Art. 15** – O Município deverá providenciar na divulgação das resoluções dos Conselhos.
 
-**Art. 16** – O Município providenciará na infra-estruturanecessária ao funcionamento dos Conselhos que, de preferência, se reunirãorespectivos órgãos de atuação.
+**Art. 16** – O Município providenciará na infra-estrutura necessária ao funcionamento dos Conselhos que, de preferência, se reunirão respectivos órgãos de atuação.
 
 **Art. 17** – Os atuais Conselhos com atuação no Município que estejam em desacordo com os preceitos desta Lei Complementar continuarão funcionando em caráter precário até que esteja em vigor Lei específica que institua Conselho Municipal em sua respectiva área de atuação de acordo com os critérios estabelecidos nesta Lei Complementar.
 

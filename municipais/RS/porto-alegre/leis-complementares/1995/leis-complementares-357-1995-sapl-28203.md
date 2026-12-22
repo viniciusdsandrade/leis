@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 248118248118/1
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28203"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20357.pdf"
 sha256_fonte: "c633b722206b4eddb30e0ad4aaff2e11e314a6fd3ebbdef5f9f683f9c8557a2e"
-sha256_texto: "af94790088e188eafd72edcbfca3e7e5f85ffd8c014496edffdd4aef30e32662"
-baixado_em: "2026-12-07"
+sha256_texto: "585e57d716b2dafcf7b27699af1adf79721194714ff5cc286df3f7e76c47b0c6"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 357, de 02 de outubro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Acrescenta parágrafo único ao art. 1 º da Lei Complementar nº 335, de 29 de dezembro de 1994.
 

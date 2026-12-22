@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "347"
 data: "1995-05-30"
+ementa: "OFICIALIZA O CONSELHO MUNICIPAL DOS DIREITOS DA MULHER - COMDIM DECLARADA INCONSTITUCIONAL - PROCESSO NO 595123258"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1916319163/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28080"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20347.pdf"
 sha256_fonte: "ed743d746ffe1007ad4a8ca8c785560922c3d919b971f7b58954e550fff44a2d"
-sha256_texto: "db30fa499b00902501c4cf569a876207025d2884addec43212e801f64cf0451e"
-baixado_em: "2026-12-07"
+sha256_texto: "43ff9c734c5e549d45a9392876d20a9b0cece99a2a775798b9bae46e5f9a5363"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 347, de 30 de maio de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 CAMARA MUNICIPAL DE PORTO ALEGRE PROC. NQ 2327/93 AV. LOUREIRO DA SILVA, 255 - FONE !28-6055 PLCL NQ 031/93 RIO GRANDE DO SUL O(fO
 
@@ -79,9 +82,9 @@ g) FESC.
 
 11 - formular diretrizes e promover políticas, em todos os níveis da Administração Pública Municipal direta e indireta, visando à eliminação das discriminações que atingem a mulher;
 
-111 - criar instrumentos concretos que assegurem a participação da mulher em todos os níveis e setores da atividade municipal, ampliando as alternativas de emprego para a mulher;
+111 - criar instrumentos concretos que assegurem a participação da mulher em todos os níveis e setores daatividade municipal, ampliando as alternativas de emprego para a mulher;
 
-IV estimular, apoiar e desenvolver estudos, projetos e debates relativos à condição da mulher, bem como propor medidas ao governo objetivando eliminar toda e qualquer forma de discriminação ; I I I I
+IV estimular, apoiar e desenvolver estudos, projetos e debates relativos à condição da mulher, bem como propor medidas ao governo objetivando eliminar toda e qualquer formade discriminação ; I I I I
 
 L
 

@@ -1,0 +1,62 @@
+---
+titulo: "Lei municipal nº 13.450, de 25 de abril de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "13450"
+data: "2023-04-25"
+ementa: "Estabelece a obrigatoriedade de realização de processo seletivo público para estágios não‑obrigatórios da Administração Pública Municipal."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; PROC. Nº 0088/21 PLL Nº 022/21 Processo nº 210.00037/2021-22"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/45997"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/45997/lei_13450.pdf"
+sha256_fonte: "4dbc38f7e304acba65b2148f2475927d46e64bfd42eec409b5539137c4737cfd"
+sha256_texto: "7d4a9fc6f5737c551210383df7fb0a4b6909016842793539b89d782275d1e940"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 13.450, de 25 de abril de 2023
+
+PROC. Nº 0088/21 PLL Nº 022/21
+
+LEI Nº 13.450, DE 25 DE ABRIL DE 2023.
+
+Estabelece a obrigatoriedade de realização de processo seletivo público para estágios não‑obrigatórios da Administração Pública Municipal.
+
+O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 13.450, de 25 de abril de 2023, como segue:
+
+**Art. 1º** Fica estabelecida a obrigatoriedade de realização de processo seletivo público para estágios não-obrigatórios da Administração Pública Municipal.
+
+**§ 1º** O processo seletivo público obedecerá aos seguintes princípios:
+
+I – legalidade;
+
+II – impessoalidade;
+
+III – moralidade;
+
+IV – publicidade; e
+
+V – eficiência.
+
+**§ 2º** Os estudantes do Programa de Trabalho e Emprego da Rede Municipal de Ensino ficam excluídos do processo seletivo público obrigatório.
+
+**Art. 2º** O recrutamento para as vagas de estágio não-obrigatório será feito por meio de processo seletivo simplificado, mediante prévia convocação por edital amplamente divulgado nos órgãos oficiais de publicidade do Município de Porto alegre.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=585611&inf… 1/2
+
+CÂMARA MUNICIPAL DE PORTO ALEGRE, 25 DE ABRIL DE 2023.
+
+Documento assinado eletronicamente por Hamilton Sossmeier, Presidente, em 25/04/2023, às 16:56, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+
+Documento assinado eletronicamente por Alvoni Medina Nunes, 1° Secretário(a), em 26/04/2023, às 11:29, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+
+A autenticidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0543543 e o código CRC 59C7B9B5.
+
+Referência: Processo nº 210.00037/2021-22 SEI nº 0543543
+
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=585611&inf… 2/2
+

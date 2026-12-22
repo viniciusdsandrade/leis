@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "364"
 data: "1995-12-28"
+ementa: "ALTERA A REDACAO DO CAPUT DO ART 1 E 2 DA LC 124 DE 22-12-85 COM A REDACAO DADA PELA LC 238 DE 26-12-90 E ART 6 DA LEI 5090 DE 8-1-92 (DISPOE SOBRE A COLOCACAO DE ANUNCIOS DE PROPAGANDA EM VEICULOS DE TRANSPORTE COLETIVO) - ONIBUS - LOTACAO E TAXI"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 00/1900 Norma_
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28340"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20364.pdf"
 sha256_fonte: "b43b06f48c4ed407bfe4c12aaddd741cabae777a105e6c79e75e797056cf54d5"
-sha256_texto: "78d0f3636aa652bd51dbd917469afafc406b0e6a3fb179802b8815172f4bc32c"
-baixado_em: "2026-12-07"
+sha256_texto: "343e79c8b86c9c6cc915d284ae05123d34863e7eae5d067f8d235ea782631aff"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 364, de 28 de dezembro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PlC)ê (3 PfZCX2 . j g '::f <g 195
 
@@ -31,7 +34,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. '~.- Faço saber que a Câmara Municipal a
 
 **Art. 2º** - O "caput" do art. 2º da Lei Complementar nº 124, de 22 de outubro de 1985, alterada pela Lei Complementar nº 298, de 26 de dezembro de 1990, passa a vigorar com a seguinte redação:
 
-"Art. 2º - Os recursos auferidos pelos permisslo- narios de ônibus e lotações deverão ser exclusivamente aplicados para subsidiar programa de assistência médico-hospi talar para os empregados das empresas de ônibus e de lotações e seus dependerites, vedado a sua utilização para qualquer outra finalidade, devendo o programa de que trata este artigo ser assistido pelo Sindicato dos Trabalhadores em Transportes Rodoviários do Estado do Rio Grande do Sul, e pela empresa encarregada da comercialização da propaganda em ônibus e lotações."
+"Art. 2º - Os recursos auferidos pelos permisslonarios de ônibus e lotações deverão ser exclusivamente aplicados para subsidiar programa de assistência médico-hospi talar para os empregados das empresas de ônibus e de lotações e seus dependerites, vedado a sua utilização para qualquer outra finalidade, devendo o programa de que trata este artigo ser assistido pelo Sindicato dos Trabalhadores em Transportes Rodoviários do Estado do Rio Grande do Sul, e pela empresa encarregada da comercialização da propaganda em ônibus e lotações."
 
 r Art. 3 º - o art. 6º da Lei Municipal nº 5090, de 08 de janeiro de 1992, passa a ter a seguinte redação:
 

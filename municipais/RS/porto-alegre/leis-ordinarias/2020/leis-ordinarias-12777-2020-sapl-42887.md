@@ -1,0 +1,58 @@
+---
+titulo: "Lei municipal nº 12.777, de 12 de novembro de 2020"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "12777"
+data: "2020-11-12"
+ementa: "Altera o § 1º do art. 38 da Lei nº 8.279, de 20 de janeiro de 1999 – que disciplina o uso do mobiliário urbano e veículos publicitários no Município e dá outras providências –, e alterações posteriores, modificando o regramento para a instalação de painel mural, luminoso ou iluminado, sobre as fachadas laterais de edificações, inclusive empenas cegas, e de tela em fachada, luminosa e iluminada, sobre as laterais de edificações."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1283/18/ http://dopaonlineupload.procempa.com.br/dopaonlineupload/3692_cl_305401_1.pdf"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42887"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42887/3692_cl_305401_1.pdf"
+sha256_fonte: "6e3adb976537ebb3ece36ea0baa6929d02b71b8fe51178843b2cde9daece5d89"
+sha256_texto: "8f9db1ac3d26c62365cec4acbed3a10e00c04dfdefc8c6433a26a1794951bb6b"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 12.777, de 12 de novembro de 2020
+
+PROC. Nº 1283/18 PLL Nº 127/18
+
+LEI Nº 12.777, DE 12 DE NOVEMBRO DE 2020.
+
+Altera o § 1º do art. 38 da Lei nº 8.279, de 20 de janeiro de 1999 – que disciplina o uso do mobiliário urbano e veículos publicitários no Município e dá outras providências –, e alterações posteriores, modificando o regramento para a instalação de painel mural, luminoso ou iluminado, sobre as fachadas laterais de edificações, inclusive empenas cegas, e de tela em fachada, luminosa e iluminada, sobre as laterais de edificações.
+
+PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.777, de 12 de novembro de 2020, como segue:
+
+**Art. 1º** Fica alterado o § 1º do art. 38 da Lei nº 8.279, de 20 de janeiro de 1999, e alterações posteriores, conforme segue:
+
+“Art. 38. .........................................................................................................................................
+
+.........................................................................................................................................................
+
+**§ 1º** Com exceção do disposto nos incs. X e XI do art. 10 desta Lei, as tabuletas, placas e painéis terão, no máximo, 30m2 (trinta metros quadrados), não podendo ter o comprimento superior a 10m (dez metros), salvo os instalados junto às rodovias estaduais ou federais, os quais poderão ter o comprimento de até 16m (dezesseis metros), podendo a ngir até 80m2 (oitenta metros quadrados) de super cie, sendo que as tabuletas, placas e painéis instalados nas faixas de domínio serão regidos por legislação específica.
+
+..............................................................................................................................................” (NR)
+
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=195658&infra\_si… 1/2
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+CÂMARA MUNICIPAL DE PORTO ALEGRE, 12 DE NOVEMBRO DE 2020.
+
+Ver. Reginaldo Pujol, Presidente.
+
+Registre-se e publique-se:
+
+Ver. João Carlos Nedel, 1º Secretário. Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 16/11/2020, às 18:31, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200- 2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+
+Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+
+A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179885 e o código CRC E367DCF4.
+
+Referência: Processo nº 087.00033/2019-00 SEI nº 0179885
+
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=195658&infra\_si… 2/2
+

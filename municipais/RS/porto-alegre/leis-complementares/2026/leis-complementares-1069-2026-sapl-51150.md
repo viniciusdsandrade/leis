@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "1069"
 data: "2026-03-20"
+ementa: "Institui o Marco Regulatório do Sistema Municipal de Fiscalização, institui a carreira de Agente de Fiscalização Municipal, cria a Secretaria Executiva de Fiscalização (SEFIS), revoga o art. 2º da Lei nº 9.056, de 27 de dezembro de 2002; a Lei nº 10.479, de 2 de julho de 2008; e o inc. V do art. 4º da Lei Complementar nº 897, de 15 de janeiro de 2021, e dá outras providências."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE Nº 024/25;"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51150"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51150/lc1069.pdf"
 sha256_fonte: "ea1fc55973075986c429c97902cad7eb38cf2ae43728ddbff6c883b36f2a1af5"
-sha256_texto: "d43803d92128616adfd8d3b80c770d1085cebd19bf533e7c9ff9f89e22bddf01"
-baixado_em: "2026-12-07"
+sha256_texto: "6d80ca0a72b26cc46c7d5608fc5cce2536ab5d154a6ef3f351f35c329b0efd21"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 1.069, de 20 de março de 2026
@@ -159,9 +160,7 @@ XV – atividade consumerista, restrita à Setorial de atendimento ao PROCON.
 
 **§ 3º** Os planos de fiscalização seguirão as diretrizes estabelecidas na política de fiscalização urbana, regulamentada por meio de decreto, e deverão detalhar os parâmetros necessários à execução da fiscalização, tais como abrangência territorial, cronograma, frequência, periodicidade, foco e nível de conformidade a serem exigidos pelos fiscais.
 
-**§ 4º** Sempre que necessário, ou em situações oportunas, a ação fiscalizatória realizada pela SEFIS contará com a supervisão e o acompanhamento técnico do órgão
-
-competente para o planejamento, a gestão, a execução ou a promoção de políticas e serviços públicos por ela fiscalizados.
+**§ 4º** Sempre que necessário, ou em situações oportunas, a ação fiscalizatória realizada pela SEFIS contará com a supervisão e o acompanhamento técnico do órgão competente para o planejamento, a gestão, a execução ou a promoção de políticas e serviços públicos por ela fiscalizados.
 
 **§ 5º** Para todos os efeitos, os Agentes de Fiscalização Municipal no exercício de ações fiscalizatórias representarão também o órgão competente pelo planejamento, gestão, execução ou promoção das políticas ou dos serviços públicos fiscalizados.
 
@@ -881,9 +880,7 @@ ATRIBUIÇÕES:
 
 a) Descrição Sintética: monitorar ações, orientar, inspecionar e exercer a fiscalização relativa a observância das normas, leis e posturas municipais; e
 
-b) Descrição Analítica: planejar ações conjuntas, articular operações integradas, elaborar relatórios, executar a fiscalização especializada relativa à observância das normas, leis, posturas municipais, efetuando registros, comunicações, apreensões, interdições, notificações e embargos, coletando amostras e dados, emitindo autos de infração ou advertindo, instaurando e instruindo processos, realizando diligências, recebendo sugestões e reclamações e prestando
-
-informações à comunidade, referentes: ao Meio Ambiente Natural, tais como: desmatamento, agentes poluidores, cortes de árvores, queimadas, caça e pesca, explorações minerais, movimentações de terra; à Vigilância Sanitária, tais como: indústria e comércio de alimentos, cozinhas industriais, criações, abates e comércio de animais, reservatórios de água potável, instalações prediais de esgotos sanitários, piscinas de uso coletivo, serviços de desinsetizações e desratizações; a Obras e Viação, tais como: estado de conservação de construções, construções irregulares e clandestinas, propaganda, rede de iluminação pública, áreas de risco, áreas de preservação permanente, sinaleiras e demarcações de trânsito; à Indústria e Comércio, tais como: localização e existência de alvarás ao comércio ambulante, feiras, indústria, comércio, mercados e abrigos; a outras áreas suscetíveis de fiscalização pelo Município; estabelecer notas de fiscalização; operar microcomputadores e terminais; operar equipamentos de comunicação, responsabilizar-se pelo destino final de produtos apreendidos; auxiliar no planejamento e execução de trabalhos técnicos; efetuar levantamentos de preços; conduzir veículos quando em serviços de fiscalização, executar tarefas afins.
+b) Descrição Analítica: planejar ações conjuntas, articular operações integradas, elaborar relatórios, executar a fiscalização especializada relativa à observância das normas, leis, posturas municipais, efetuando registros, comunicações, apreensões, interdições, notificações e embargos, coletando amostras e dados, emitindo autos de infração ou advertindo, instaurando e instruindo processos, realizando diligências, recebendo sugestões e reclamações e prestando informações à comunidade, referentes: ao Meio Ambiente Natural, tais como: desmatamento, agentes poluidores, cortes de árvores, queimadas, caça e pesca, explorações minerais, movimentações de terra; à Vigilância Sanitária, tais como: indústria e comércio de alimentos, cozinhas industriais, criações, abates e comércio de animais, reservatórios de água potável, instalações prediais de esgotos sanitários, piscinas de uso coletivo, serviços de desinsetizações e desratizações; a Obras e Viação, tais como: estado de conservação de construções, construções irregulares e clandestinas, propaganda, rede de iluminação pública, áreas de risco, áreas de preservação permanente, sinaleiras e demarcações de trânsito; à Indústria e Comércio, tais como: localização e existência de alvarás ao comércio ambulante, feiras, indústria, comércio, mercados e abrigos; a outras áreas suscetíveis de fiscalização pelo Município; estabelecer notas de fiscalização; operar microcomputadores e terminais; operar equipamentos de comunicação, responsabilizar-se pelo destino final de produtos apreendidos; auxiliar no planejamento e execução de trabalhos técnicos; efetuar levantamentos de preços; conduzir veículos quando em serviços de fiscalização, executar tarefas afins.
 
 CONDIÇÕES DE TRABALHO:
 

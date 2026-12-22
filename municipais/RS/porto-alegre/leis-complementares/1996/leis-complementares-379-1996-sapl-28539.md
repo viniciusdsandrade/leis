@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "379"
 data: "1996-06-24"
+ementa: "CRIA O CONSELHO MUNICIPAL DE ALIMENTACAO ESCOLAR E DA OUTRAS PROVIDENC IAS."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3962/1996 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28539"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20379.pdf"
 sha256_fonte: "4338494910eb0a601dd721548694455e612c177db20da93f697168daa01804cf"
-sha256_texto: "268e9cc0e054fcfccae62d095cb2fdc691ebbe1b4b097ca8b293657d76e60237"
-baixado_em: "2026-12-07"
+sha256_texto: "76c6c7e105136d9e1b1337b0f73ba733938aac4d61df0697778347a4acb62a74"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 379, de 24 de junho de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 3q; ,{ CJ~ O" 9ft..1 J
 

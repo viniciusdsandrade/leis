@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "346"
 data: "1995-04-17"
+ementa: "REGULAMENTA O ARTIGO 17 INCISO III DA LEI ORGANICA DISPONDO SOBRE A RE SERVA DE CARGOS E EMPREGOS PUBLICOS DESTINADOS A PESSOAS PORTADORAS DE DEFICIENCIA E CRITERIOS PARA SUA ADMISSAO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 10860/1995 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28047"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20346.pdf"
 sha256_fonte: "0d84a101a5cdf83ffe2f9301082e6648ff5d4c27afb0140d625a85b484e66e50"
-sha256_texto: "3d4dfc98e1962d3419ee94bd689de2ee314119798f447c7ca9fe58f8d86ed8d6"
-baixado_em: "2026-12-07"
+sha256_texto: "a57afb596f31b0a923cbca0cbd06a92d02b1e26afb816bd50282c06cbbd2f912"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 346, de 17 de abril de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 / CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 22193 AV. LOUREIRO DA SILVA, 2&&- FONE e28-GOlS5 RIO GRANDE DO SUL PLCL Nº 02193
 
@@ -39,7 +42,7 @@ Art. 42• Os deficientes mentais, bem como os demais portadores de deficiência
 
 **Parágrafo único.** O teste prático será supervisionado pela Comissão de Seleção e Acompanhamento.
 
-**Art. 52.** Ressalvados os casos previstos na Legislação Federal, a pessoa portadora de deficiência poderá ser dispensada da apresentação de título de qualificação ou de formação, o qual poderá ser substituído por comprovante de habilitação de escola ou entidade devidamente credenciada e/ou carteira de trabalho assinada que comprove a experiência na função postula- da, obedecidos os parâmetros dos artigos 12, 22e 32 desta Lei Complementar.
+**Art. 52.** Ressalvados os casos previstos na Legislação Federal, a pessoa portadora de deficiência poderá ser dispensada da apresentação de título de qualificação ou de formação, o qual poderá ser substituído por comprovante de habilitação de escola ou entidade devidamente credenciada e/ou carteira de trabalho assinada que comprove a experiência na função postulada, obedecidos os parâmetros dos artigos 12, 22e 32 desta Lei Complementar.
 
 Art. 62• Será constituída uma Comissão Especial de Seleção e Acompanhamento que adotará as providências para assegurar aos portadores de deficiência os meios e os recursos adequados para a prestaçao das provas requeridas no concurso e para o exercício da função, de acordo com as peculiaridades de cada deficiência, atendendo aos objetivos estabelecidos nesta Lei.
 

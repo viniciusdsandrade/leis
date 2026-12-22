@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "225"
 data: "1990-06-05"
+ementa: "ALTERA O ARTIGO 11 DA LEI COMPLEMENTAR 72/82, QUE REGULA A DENOMINACAO DE LOGRADOUROS E EQUIPAMENTOS PUBLICOS, DISCIPLINA A NUMERACAO DE IMOVEIS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1081110811/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25339"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20225.pdf"
 sha256_fonte: "2974f979e54d48f2726e23ea83b98578e48642fb7bb4866f7cb766d298a94cf7"
-sha256_texto: "dad867c5d018f3d8ed3e7584e8bb87c10c4a24feada9ecf3b955aee612aaef7e"
-baixado_em: "2026-12-07"
+sha256_texto: "193723c920cd50b58eb23cc28b54b7afe1e5019f2189e41b0957571cf393c50e"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 225, de 05 de junho de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ?1<0 (. p"-CL
 

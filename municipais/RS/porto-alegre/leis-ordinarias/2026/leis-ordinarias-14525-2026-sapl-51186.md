@@ -1,0 +1,50 @@
+---
+titulo: "Lei municipal nº 14.525, de 01 de abril de 2026"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "14525"
+data: "2026-04-01"
+ementa: "Denomina Idê dos Santos Ximenes o logradouro conhecido como Travessa Quatro – Rua General Sady Cahen Fischer, localizado no Bairro Costa e Silva."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; PLL Nº 472/25"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51186"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51186/l14525.pdf"
+sha256_fonte: "82930400e9692fec3891d2831874e71185b2a0fd5c78727b8399f0152cc3c49f"
+sha256_texto: "3a7a6f3c5fea39c6d0f6359af4cefb2a3e562e48f86901c53d1f96e0bcb7816e"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 14.525, de 01 de abril de 2026
+
+PLL Nº 472/25
+
+LEI Nº 14.525, DE 1º DE ABRIL DE 2026.
+
+Denomina Idê dos Santos Ximenes o logradouro conhecido como Travessa Quatro – Rua General Sady Cahen Fischer, localizado no Bairro Costa e Silva.
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominado Idê dos Santos Ximenes o logradouro conhecido como Travessa Quatro – Rua General Sady Cahen Fischer, localizado no Bairro Costa e Silva, com base na Lei Complementar nº 320, de 2 de maio de 1994, conforme Anexo desta Lei.
+
+**Parágrafo único.** As placas denominativas conterão, abaixo do nome do logradouro, os seguintes dizeres: Moradora antiga da região.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 1º de abril de 2026.
+
+Sebastião Melo, Prefeito de Porto Alegre.
+
+Registre-se e publique-se.
+
+Jhonny Prado, Procurador-Geral do Município.
+
+## ANEXO
+
+Sebastião Melo
+
+14.525
+
+26.0.000046324-7 1º.04.2026
+

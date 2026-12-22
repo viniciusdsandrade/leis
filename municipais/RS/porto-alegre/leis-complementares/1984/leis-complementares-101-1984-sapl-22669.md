@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "101"
 data: "1984-01-11"
+ementa: "AUTORIZA O EXECUTIVO MUNICIPAL A CRIAR,POR DECRETO, A FUNCAO DE OFFICE BOY (MANDALETE) REGIDA PELA CLT"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 49681/1983 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/22669"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20101.pdf"
 sha256_fonte: "9be8523569fc3a5e491cb32fb837add6cd3dcaf45fe870e839fd27da6d45e6d6"
-sha256_texto: "ae0ac0c2c49d12a45f23b9820bd449e5e5f3b3330fe5b6c7230f4a5e157c9fe1"
-baixado_em: "2026-12-07"
+sha256_texto: "f27863933db2934990ef72d1980345c170203c1235d7d92bf651660b683f1f83"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 101, de 11 de janeiro de 1984
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 0001 PROC. N9 1236/88 PLCE. N9 05/83
 

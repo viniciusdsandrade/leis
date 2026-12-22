@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3704137041/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26118"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20254.pdf"
 sha256_fonte: "208573406442659c466b3da1fd01622b1d45b266157df0f26b0ca5666f6f54ad"
-sha256_texto: "7c2c86dd55d5938053dd7d0047f88bffcdb97bbc09b148e00839e07ad2ca5e29"
+sha256_texto: "f6d776cb3d56c9bd9f3efd965d9f4e1b255faec89ef65b9539e45ac1e55a8627"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 254, de 22 de outubro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 P R o C O5g .ss/..tfi.;' ?) cL o;IIJ -""' Inclui par~grafos no artigo 30 da Lei Complementar nº 12, de 07 de janeiro de 1975, e dá outras providências.
 

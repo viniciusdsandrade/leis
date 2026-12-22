@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "214"
 data: "1990-01-04"
+ementa: "ALTERA O ARTIGO 258 DA L.C 43/79, COM AS MODIFICACOES INTRODUZIDAS PELA L.C 158/87 QUE PREVE O INCENTIVO AO PATRIMONIO HISTORICO E CULTURAL DO MUNICIPIO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7105171051/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25159"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20214.pdf"
 sha256_fonte: "2605c7c8295eac7626a9b2a6b2445d9e7dcf2d67fecd20f12c126657c27abd86"
-sha256_texto: "5feaeba566806fd6bf493a22b2a9cc6842cf43cf6dcc4b279b9cad3c81b6ba3a"
-baixado_em: "2026-12-07"
+sha256_texto: "eab6b1582af60b966620fdd670c1d1ed21d07e80c43ec75d6b9fea362ef71a02"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 214, de 04 de janeiro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Altera o artigo 258 da Lei Complementar nQ 43, de 21 de julho de 1979, com as m~ dificações introduzidas pela Lei Compl~ mentar nQ 158, de 22 de julho de 1987, que prevê o incentivo ao patrimônio his tórico e cultural do Município e dá outras providências.
 

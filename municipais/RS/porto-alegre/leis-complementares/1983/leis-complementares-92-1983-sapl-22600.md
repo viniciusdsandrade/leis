@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5351653516/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/22600"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%2092.pdf"
 sha256_fonte: "f36ecc770a4ffb6ad55180ff0af63c55f1a1a1ecdc8990d477b31795e777489a"
-sha256_texto: "3d3671cad65cc8b5d3144516f5fc2df8eac1745a6a4af8b9b5081725b3102314"
+sha256_texto: "ba2a6e70051d5429e83c3c3ff627938df330a346493b74282d48748379efb45b"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 92, de 21 de dezembro de 1983
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PROC.N' 551/83 PLCL Nt 01/53 '"'. 130
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "376"
 data: "1996-05-27"
+ementa: "ALTERA A L.C. 234, DE 10-10-90, OBRIGANDO OS ESTABELECIMENTOS COMERCIA IS A COLOCAREM A DISPOSICAO DE SEUS CLIENTES RECIPIENTES PARA COLETA SELETIVA"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1759317593/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28506"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20376.pdf"
 sha256_fonte: "5eeb1f405881f605646cfe4ce875dea42a75a18e8664159fe6a854a206eca6e1"
-sha256_texto: "809123a83b6c25b55497317ae15cadb25ba3780d6808b01955d51629e531fe64"
-baixado_em: "2026-12-07"
+sha256_texto: "3b44a399f28dbffafdfdacab9d53d51ada970e257ec94ab10b21a737a411267b"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 376, de 27 de maio de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 (i ~/?Oc.,.;J.?rp/YJ ;;~ c~ 11- '\<'~' Dqttc,' ~~P~
 

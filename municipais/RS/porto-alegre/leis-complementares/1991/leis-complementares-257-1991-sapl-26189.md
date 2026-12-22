@@ -11,21 +11,23 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 40959/1991 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26189"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_257_19911127_1.html"
 sha256_fonte: "f84cee822cabc47dd402ee0fabd4ad7853b42b8be04857e6d5947d10b0773c11"
-sha256_texto: "8b27080119e6d83bf03644efd310699c20de82ffb7ac33f1644221ad751866ab"
+sha256_texto: "4d0ed45050fff5c801a290b797dfa02d3b288fa9aa8ee8bf27428386b967714f"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 257, de 27 de novembro de 1991
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
 LEI COMPLEMENTAR 257
 
-<table><tr><td></td><td><p>Dispõe sobre a obrigatoriedade de limpeza e desinfecção de reservatório depotável.</p></td></tr></table>
+<table><tr><td></td><td><p>Dispõe sobre a obrigatoriedade de limpeza e desinfecção de reservatório de potável.</p></td></tr></table>
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE.
 
-Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinteLei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
 Art. 1°água potável, de acordo com as técnicas estabelecidas pela Secretaria da Saúde edo Meio Ambiente do Estado do Rio Grande do Sul, são obrigatórias, no mínimo,anualmente, nos seguintes casos:
 
@@ -39,7 +41,7 @@ IV – prédios de estabelecimentos comerciais;
 
 V – prédios de estabelecimentos prestadores de serviços;
 
-VI – independente de sua destinação, prédios em que a capacidade dearmazenagem de água potável seja igual ou superior a 5.000 (cinco mil) litros.
+VI – independente de sua destinação, prédios em que a capacidade de armazenagem de água potável seja igual ou superior a 5.000 (cinco mil) litros.
 
 Art. 2°sujeita o infrator às seguintes penalidades:
 
@@ -47,7 +49,7 @@ I – advertência;
 
 II – multa de 3 (três) Unidades de Referência Municipal;
 
-III – multa de 6 (seis) Unidades de Referência Municipal, em caso dereincidência;
+III – multa de 6 (seis) Unidades de Referência Municipal, em caso de reincidência;
 
 IV – suspensão do alvará, quando couber.
 

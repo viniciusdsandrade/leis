@@ -11,29 +11,31 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_26_20081204_1.htm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/35889"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_26_20081204_1.html"
 sha256_fonte: "526a504504e7b599cc310a7067b8f10627005d77da38d7131d57b59d6cf49bd4"
-sha256_texto: "5039df27ecfcdb60eeb69e20ac7257bd1022025da02ba6b9fa4c54bb55e58d51"
+sha256_texto: "044dacf1b3b8d8ab3f198678951d2804a95618b79c26da4618797b533eba8794"
 baixado_em: "2026-10-28"
 ---
 
 # Emenda à Lei Orgânica nº 26, de 04 de dezembro de 2008
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p></td><td></td></tr></table>
 
 **EMENDA À LEI ORGÂNICA Nº 26, DE 4 DE DEZEMBRO DE**
 
-<table><tr><td></td><td><strong><em>Inclui parágrafo único no art. 72 da LeiOrgânica do Município de Porto Alegre, determinando que lei complementar disponha sobrea elaboração, a redação, a alteração e a consolidação dos atos normativosde quetrata esse artigo.</em></strong></td></tr></table>
+<table><tr><td></td><td><strong><em>Inclui parágrafo único no art. 72 da Lei Orgânica do Município de Porto Alegre, determinando que lei complementar disponha sobre a elaboração, a redação, a alteração e a consolidação dos atos normativos de que trata esse artigo.</em></strong></td></tr></table>
 
-**A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso dasque lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município de PortoAlegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinteEmenda à Lei Orgânica:**
+**A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso dasque lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte Emenda à Lei Orgânica:**
 
-**Art. 1º Fica incluído parágrafo único no art. 72 da Lei Orgânicado Município de Porto Alegre, conforme segue:**
+**Art. 1º Fica incluído parágrafo único no art. 72 da Lei Orgânica do Município de Porto Alegre, conforme segue:**
 
 **“Art. 72. ...**
 
 ...
 
-**Parágrafo único. Lei complementar disporá sobre a elaboração, a redação, aalteração e a consolidação dos atos normativos de que trata este artigo.”(NR)**
+**Parágrafo único. Lei complementar disporá sobre a elaboração, a redação, a alteração e a consolidação dos atos normativos de que trata este artigo.”(NR)**
 
-**Art. 2º Esta Emenda à Lei Orgânica entra em vigor na data de suapublicação**
+**Art. 2º Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação**
 
 **GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 4 DE DEZEMBRO DE 2008.**
 

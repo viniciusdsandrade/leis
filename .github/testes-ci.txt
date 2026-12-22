@@ -165,6 +165,7 @@ test_indice_promulgacoes.py
 test_caracteres_invisiveis.py
 test_hifen_de_linha.py
 test_letras_espacadas.py
+test_separar_coladas.py
 test_riscos_pdf.py
 test_situacao_da_nota.py
 test_data_da_epigrafe.py

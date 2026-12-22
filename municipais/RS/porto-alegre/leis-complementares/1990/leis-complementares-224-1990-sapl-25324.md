@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "224"
 data: "1990-05-25"
+ementa: "ALTERA DISPOSITIVOS DO ARTIGO 24 DA LEI COMPLEMENTAR 12/75 (QUE TRATA DA TABELA HORARIA NO ONIBUS)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1081010810/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25324"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20224.pdf"
 sha256_fonte: "f7b5629bc2f6ac4533964ea71fd6fbf8d1db65e8673691ece1f844d63affaa34"
-sha256_texto: "69bf784c481a4b664f074077ee0718dace44f0b97e74d17915c292c1124b7cab"
-baixado_em: "2026-12-07"
+sha256_texto: "a6c77da74c4d096e522787f8cbcb6bb3d30b97955750392a75971485e928ac41"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 224, de 25 de maio de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 of 6f,/rrr.,.,.'"> o 'J/ 'J" l,
 

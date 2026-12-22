@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "375"
 data: "1996-05-24"
+ementa: "REGULAMENTA O S 1 DO ART 76 DA LEI ORGANICA DO MUNICIPIO DE PORTO ALEG RE E DA OUTRAS PROVIDENCIAS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 17594/1996 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28496"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20375.pdf"
 sha256_fonte: "2877c137bfd354e19f5c2231ea9e5a5f0680c11de99d3b18c22251fdd9640e63"
-sha256_texto: "26dc2aee214296840678f49206b454ca466621ea48b59c6aacfdc8d3aa0e3cef"
-baixado_em: "2026-12-07"
+sha256_texto: "c001480b5986b2b563452aa53d012079bc29d1f1d8f431a5c97d4eb072e091a5"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 375, de 24 de maio de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 02t;I'S/?f ~)/)/. '1,·J.5
 
@@ -35,7 +38,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 I I I I
 
-PROCESSO '"t ... t RUBRICA PAG.
+L PROCESSO '"t ... t RUBRICA PAG.
 
 02 I
 
@@ -44,4 +47,6 @@ Tarso Genro, Prefeito.
 Luiz Alberto Rodrigues, Secretário Municipal de Administração. RegiSlre~ e publique-se.
 
 Cez r~rez Sec etf;~oéld overno Municipal.
+
+L
 

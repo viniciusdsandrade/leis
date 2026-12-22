@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "922"
 data: "2021-11-29"
+ementa: "Altera a al. 'b' do inc. II do art. 3º, o § 5º do art. 20 e o inc. XIX do caput do art. 21; inclui incs. XXVIII, XXIX e XXX no caput e § 3º no art. 21 e § 8º no art. 56; e revoga a al. 'e' do inc. II do art. 2º, os arts. 45 a 48-B e as tabelas II e III, todos da Lei Complementar nº 07, de 07 de dezembro de 1973, que institui e res, dispondo sobre as taxas e as alíquotas de imposto para os serviços que especifica e dando outras providências."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -12,7 +13,7 @@ fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43503"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2021/43503/lei_complementar_no_922.pdf"
 sha256_fonte: "4ed9eff432fe3737f816a3a2b92bd2168d36928cd1a671b1ff966b24b73ad7be"
 sha256_texto: "78c8e8feff899d7f2e53ad4376755bd04b7de75ddf99d9bc6148ec48ecc5a11c"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 922, de 29 de novembro de 2021

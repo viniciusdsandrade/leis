@@ -4,15 +4,16 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "420"
 data: "1998-08-25"
+ementa: "INSTITUI O CODIGO DE PROTEÇÃO CONTRA INCÊNDIO DE PORTO ALEGRE"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1172611726/1997 \r\nRepublicação: DOPA  Data: 03/11/1998  Página: 2"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1172611726/1997 Republicação: DOPA Data: 03/11/1998 Página: 2"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29512"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/incendio.pdf"
 sha256_fonte: "945c774864c5ebce83ab5aaf572bae33bfe92760f7f910507567f3054285d7f5"
-sha256_texto: "b5bee9b3f0d6541a5902b78b6b9d87d5f1d121fc1797c3bd8768abb48b11411d"
-baixado_em: "2026-12-07"
+sha256_texto: "811bbc486535e48c4d7cc8055a08a37dc05322b2bf126b658e2162f0af958f72"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 420, de 25 de agosto de 1998
@@ -25,7 +26,7 @@ Institui o Código de Proteção contra Incêndio de Porto Alegre e dá outras p
 
 CORAG – COMPANHIA RIO-GRANDENSE DE ARTES GRÁFICAS
 
-Diretor Presidente: LUIZ HERON DA SILVA Pesquisa e organização: MARIA HELENA BUENO GARGIONI Revisão: SILVIA MARIA BOTTON DA SILVA Capa: ANDRÉ SARDÁ Editoração: CARLOS ROBERTO RODRIGUES Impressão: CORAG
+Diretor Presidente: LUIZ HERON DA SILVA Pesquisa e organização: MARIA HELENA BUENO GARGIONI Revisão: SILVIA MARIA BOTTON DA SILVA Capa:ANDRÉSARDÁ Editoração: CARLOS ROBERTO RODRIGUES Impressão: CORAG
 
 Lei Complementar no 420 /1998– Código de Proteção contra Incêndio de Porto Alegre – CORAG – Assessoria de Publicações Técnicas – 4a edição.
 
@@ -33,7 +34,7 @@ ISBN 85-87420-07-X
 
 1. Legislação – Município de Porto Alegre – Rio Grande do Sul. – 2001
 
-– Prefeitura Municipal de Porto Alegre – Secretaria Municipal de Obras e Viação Colaboração: – Comissão Consultiva de Proteção contra Incêndio Colaboração Especial: – Arq. ERNANI MANGANELLI – Obs.: Esta Lei Complementar foi publicada no Diário Oficial de Porto Alegre de 1o/09/98; sofreu alterações, publicadas em 03/11/98, tendo sido alterada p/ Lei Complementar no 458/2000, já inseridas no texto do presente Código.
+– Prefeitura Municipal de Porto Alegre – Secretaria Municipal de Obras e Viação Colaboração: – Comissão Consultiva de Proteção contra Incêndio Colaboração Especial: – Arq.ERNANIMANGANELLI – Obs.: Esta Lei Complementar foi publicada no Diário Oficial de Porto Alegre de 1o/09/98; sofreu alterações, publicadas em 03/11/98, tendo sido alterada p/ Lei Complementar no 458/2000, já inseridas no texto do presente Código.
 
 SUMÁRIO
 
@@ -303,13 +304,13 @@ Definições
 
 6.18 – Corrimão Barra, cano ou peça similar, com superfície lisa, arredondada e contínua, localizada junto às paredes ou guardas de escadas, rampas ou passagens para as pessoas nela se apoiarem ao subir, descer ou se deslocar; 6.19 – Damper corta-fogo: Vedação, normalmente aberta, instalada num sistema de dutos de ar condicionado ou sistema assemelhado, ou paredes ou piso, e projetada para fechar automaticamente em caso de incêndio, para manter a integridade da separação corta-fogo; 6.20 – Depósito de baixo risco Ocupação comercial sem risco de incêndio expressivo por depositar e/ou comercializar, exclusivamente, materiais incombustíveis; 6.21 – Descarga Parte da saída de emergência de uma edificação que fica entre a escada e o logradouro público ou área externa com acesso a este; 6.22 – Duto de entrada de ar (DE) Espaço no interior da edificação que conduz ar puro, coletado ao nível inferior desta, às antecâmaras ou às caixas de escadas enclausuradas protegidas, mantendo-as, com isso, devidamente ventiladas e livres de fumaça em caso de incêndio; 6.23 – Duto de saída de ar (DS) Espaço vertical no interior da edificação que permite a saída, em qualquer pavimento, de gases e fumaça para o ar livre, acima da cobertura da edificação; 6.24 – Edificação de ocupação mista Edificação cuja ocupação é diversificada, englobando ocupações predominantes de diferentes graus de risco de incêndio; 6.25 – Entrepiso Conjunto de elementos de construção, com ou sem espaços vazios, compreendido entre a parte inferior do forro de um pavimento e a parte superior do piso do pavimento imediatamente superior; 6.26 – Escada enclausurada à prova de fumaça (PF) Escada cuja caixa é envolvida por paredes resistentes ao fogo e dotada de portas corta-fogo, cujo acesso é por antecâmara igualmente enclausurada ou local aberto, de modo a evitar fogo e fumaça em caso de incêndio; 6.27 – Escada enclausurada protegida (EP) Escada devidamente ventilada situada em ambiente envolvido por paredes resistentes ao fogo e dotada de portas resistentes ao fogo; 6.28 – Escada não enclausurada ou escada comum (NE) Escada que, embora possa fazer parte de uma rota de saída, se comunica diretamente com os demais ambientes, como corredores, halls e outros, em cada pavimento, não possuindo portas corta-fogo ou resistentes ao fogo; 6.29 – Escada à prova de fumaça pressurizada (PFP) Escada à prova de fumaça, cuja condição de estanqueidade à fumaça é obtida por método de pressurização;
 
-6.30 – Espaço livre exterior Espaço externo à edificação para o qual abrem seus vãos de ventilação e iluminação. Pode ser constituído por logradouro público, afastamento lateral ou, no mínimo, pátio secundário (de acordo com o Código de Edificações); 6.31 – Guarda ou guarda-corpo Barreira protetora vertical, maciça ou não, delimitando as faces laterais abertas de escadas, rampas, patamares, terraços, sacadas, galerias e assemelhados, servindo como proteção contra eventuais quedas de um nível para outro; 6.32 – Hidrante Ponto de tomada de água provido de dispositivo de manobra (registro) e união de engate rápido (Storz); 6.33 – Incombustível Material que atende aos padrões de método de ensaio para determinação da não-combustibilidade; 6.34 – Industrial (Ocupação) Ocupação ou uso de uma edificação ou parte da mesma para montagem, fabricação, manufatura, processamento, conserto ou beneficiamento de mercadorias em geral; 6.35 – Instalação centralizada de gás Conjunto de instalações constituído por central de gás, tubulações, acessórios e equipamentos para consumo de GLP; 6.36 – Instalação individual de gás Local próprio para a guarda de botijões de GLP, em uso e/ou reserva, totalizando no máximo 39 kg e pertencendo a uma única unidade autônoma; 6.37 – Isolamento de riscos Dispositivo pelo qual duas ou mais edificações, ou partes de uma mesma edificação, tornam-se isoladas do ponto de vista da proteção contra incêndio; 6.38 – Lanço de escada Sucessão ininterrupta de degraus entre dois patamares sucessivos; 6.39 – Largura do degrau (b) Distância entre o bocel do degrau e a projeção do bocel do degrau imediatamente superior, medida horizontalmente sobre a linha de percurso da escada; 6.40 – Linha de percurso de uma escada Linha imaginária sobre a qual sobe ou desce uma pessoa que segura o corrimão da bomba, estando afastada 0,55 m da borda livre da escada ou da parede; Nota: Nas escadas de menos de 1,10 m de largura, a linha de percurso coinci- de com o eixo da escada, ficando, pois, mais perto da borda. 6.41 – Local de reunião de público Ocupação ou uso de uma edificação ou parte dela, onde se reúnem mais de cem pessoas, tais como auditórios, assembléias, cinemas, teatros, tribunais, clubes, bingos, estações de passageiros, igrejas, salões de baile, museus, bibliotecas, estádios desportivos, circos e assemelhados;
+6.30 – Espaço livre exterior Espaço externo à edificação para o qual abrem seus vãos de ventilação e iluminação. Pode ser constituído por logradouro público, afastamento lateral ou, no mínimo, pátio secundário (de acordo com o Código de Edificações); 6.31 – Guarda ou guarda-corpo Barreira protetora vertical, maciça ou não, delimitando as faces laterais abertas de escadas, rampas, patamares, terraços, sacadas, galerias e assemelhados, servindo como proteção contra eventuais quedas de um nível para outro; 6.32 – Hidrante Ponto de tomada de água provido de dispositivo de manobra (registro) e união de engate rápido (Storz); 6.33 – Incombustível Material que atende aos padrões de método de ensaio para determinação da não-combustibilidade; 6.34 – Industrial (Ocupação) Ocupação ou uso de uma edificação ou parte da mesma para montagem, fabricação, manufatura, processamento, conserto ou beneficiamento de mercadorias em geral; 6.35 – Instalação centralizada de gás Conjunto de instalações constituído por central de gás, tubulações, acessórios e equipamentos para consumo de GLP; 6.36 – Instalação individual de gás Local próprio para a guarda de botijões de GLP, em uso e/ou reserva, totalizando no máximo 39 kg e pertencendo a uma única unidade autônoma; 6.37 – Isolamento de riscos Dispositivo pelo qual duas ou mais edificações, ou partes de uma mesma edificação, tornam-se isoladas do ponto de vista da proteção contra incêndio; 6.38 – Lanço de escada Sucessão ininterrupta de degraus entre dois patamares sucessivos; 6.39 – Largura do degrau (b) Distância entre o bocel do degrau e a projeção do bocel do degrau imediatamente superior, medida horizontalmente sobre a linha de percurso da escada; 6.40 – Linha de percurso de uma escada Linha imaginária sobre a qual sobe ou desce uma pessoa que segura o corrimão da bomba, estando afastada 0,55 m da borda livre da escada ou da parede; Nota: Nas escadas de menos de 1,10 m de largura, a linha de percurso coincide com o eixo da escada, ficando, pois, mais perto da borda. 6.41 – Local de reunião de público Ocupação ou uso de uma edificação ou parte dela, onde se reúnem mais de cem pessoas, tais como auditórios, assembléias, cinemas, teatros, tribunais, clubes, bingos, estações de passageiros, igrejas, salões de baile, museus, bibliotecas, estádios desportivos, circos e assemelhados;
 
 6.42 – Local com acesso de público Edificação ou parte de uma edificação na qual há afluxo temporário e intenso de pessoas, tais como comércio varejista, agências bancárias, escolas, locais de reunião de público e outros em condições semelhantes. Não se enquadram neste conceito os locais que abrigam somente as pessoas que neles habitam ou trabalham ou os locais com população inferior a 100 pessoas, calculada de acordo com os parâmetros da Tabela 7; 6.43 – Mangotinho Equipamento para combate a pequenos incêndios consistindo em mangueira ligada a um sistema de suprimento de água, com esguicho que permite um jato ou neblina; 6.44 – Mezanino Piso intermediário entre o piso e o teto de uma dependência ou pavimento de uma edificação, constituindo um balcão interno; 6.45 – Nível de descarga Nível no qual uma porta externa de saída conduz ao exterior; 6.46 – Ocupação Uso real ou uso previsto de uma edificação ou parte dela, para abrigo e desempenho de atividades de pessoas ou proteção de animais e bens; 6.47 – Ocupação predominante A principal ocupação (ou principais, no caso de edificações de ocupação mista) para a qual a edificação ou parte dela é projetada e/ou é utilizada, devendo incluir as ocupações subsidiárias; 6.48 – Ocupação subsidiária Atividade ou dependência vinculada a uma ocupação predominante, sendo considerada parte integrante desta para a determinação dos parâmetros de proteção contra incêndio (grau de risco, altura e área construída); 6.49 – Parede corta-fogo Tipo de separação corta-fogo que, sob a ação do fogo, conserva suas características de resistência mecânica, é estanque à propagação da chama e proporciona um isolamento térmico tal que a temperatura sobre a superfície não exposta não ultrapasse 140°C durante um tempo determinado; 6.50 – Parede resistente ao fogo Parede capaz de resistir estruturalmente aos efeitos de qualquer fogo ao qual possa vir a ficar exposta, durante um tempo determinado; 6.51 – Pavimento Parte de uma edificação situada entre a parte superior de um piso acabado e a parte superior do piso imediatamente superior, ou entre a parte superior de um piso acabado e o forro acima dele, se não houver outro piso acima; 6.52 – Pavimento de descarga Pavimento que possui uma porta externa de saída; 6.53 – Pavimento em Pilotis Local edificado, aberto em pelo menos três lados, devendo os lados abertos ficar afastados, no mínimo, 1,50m das divisas. Considera-se também como tal o local coberto, aberto em pelo menos duas faces opostas, cujo perímetro aberto tenha, no mínimo, setenta por cento do total;
 
 6.54 – População Número de pessoas para as quais uma edificação, ou parte dela, é projetada; 6.55 – Porta corta-fogo (PCF) Conjunto de folha de porta, marco e acessórios, construída de acordo com as normas brasileiras, que retarda a propagação do incêndio de um ambiente para outro, sem sofrer colapso, por tempo determinado; 6.56 – Porta resistente ao fogo (PRF) Conjunto de folha de porta, marco, alizares e acessórios que resistem ao efeito do fogo, sem sofrer colapso, por tempo não inferior a 30 minutos; 6.57 – Rampa Parte inclinada de uma saída, que se destina a unir dois níveis de pavimento; 6.58 – Registro de recalque (registro de passeio) Dispositivo hidráulico destinado a permitir a introdução de água proveniente de fontes externas à instalação hidráulica de proteção contra incêndios da edificação, instalado em posição que assegure a rápida identificação e facilidade de acesso; 6.59 – Residencial (ocupação) Ocupação ou uso da edificação ou parte da mesma, por pessoas que nela habitam de forma constante; 6.60 – Resistência ao fogo Avaliação do tempo que o material combustível, quando exposto ao fogo, pode resistir, sem se inflamar ou expelir gases combustíveis ou tóxicos, sem perder a coesão ou forma, nem deixar passar à face oposta elevação de temperatura superior à pré-fixada; 6.61 – Risco leve Ocupação isolada onde o volume e/ou a combustibilidade do conteúdo (carga incêndio) são baixos; 6.62 – Rota de saída (ver saída de emergência) 6.63 – Sacada ou balcão Parte de pavimento da edificação em balanço em relação à parede externa do prédio, tendo, pelo menos, uma face aberta para o espaço livre exterior; 6.64 – Saguão Compartimento de entrada em uma edificação onde se encontra ou dá acesso à escada; local de acesso aos elevadores, tanto no pavimento térreo como nos demais pavimentos; 6.65 – Saída (ver saída de emergência) 6.66 – Saída alternativa Abertura destinada a uma saída emergencial nos pavimentos e/ou unidades autônomas; 6.67 – Saída de emergência, rota de saída ou saída Caminho contínuo, devidamente protegido, proporcionado por portas, corredores, halls, passagens, sacadas, vestíbulos, escadas, rampas ou outros dispositivos de saída ou combinações destes, a ser percorrido pelo usuário, em caso de um incêndio, de qualquer ponto da edificação até atingir a via pública ou espaço aberto, protegido do incêndio, em comunicação com o logradouro;
 
-6.68 – Serviços automotivos Ocupação de uma edificação destinada à guarda, conservação, manutenção, reparos e abastecimento de veículos em geral; 6.69 – Serviços de educação e cultura física Ocupação ou uso de edificação com a finalidade de ensino, pesquisa e cultura física, tais como escolas, universidades e instituições de ensino em geral; 6.70 – Serviços de hospedagem Ocupação comercial na qual existem dormitórios ou assemelhados, nos quais as pessoas habitam de forma constante ou não; 6.71 – Serviços de saúde e institucionais Ocupação ou uso de edificação ou parte dela por pessoas cuja liberdade é restringida ou requerem cuidados especiais, devido a limitações físicas, mentais ou de idade, ou estão detidas por motivos correcionais ou penais, tais como hospitais em geral, hospitais psiquiátricos, clínicas de internação, abrigos geriátricos, prisões, reformatórios, e assemelhados; 6.72 – Serviços profissionais, pessoais e técnicos Ocupação ou uso de edificação onde há locais para prestação de serviços pessoais ou condução de negócios, tais como escritórios em geral, consultóri- os, repartições públicas, instituições financeiras, centros de processamento de dados, e assemelhados; 6.73 – Subsolo Pavimento de uma edificação sob o pavimento térreo, situado abaixo do nível natural do terreno ou do nível médio do passeio; 6.74 – Tubo de conexão. Tubo utilizado para conectar aparelhos consumidores de gás às canalizações, botijões ou cilindros de GLP, constituídos por mangueira flexível, de acordo com as normas brasileiras; 6.75 – Unidade autônoma Parte da edificação vinculada a uma fração ideal de terreno, constituída de compartimentos e instalações de uso privativo e de parcela de compartimentos e instalações de uso comum da edificação, constituindo economia independente; 6.76 – Unidade de passagem Largura mínima para a passagem de uma fila de pessoas, fixada em 0,55m; 6.77 – Unidade extintora (UE) Extintor que atende a capacidade extintora mínima prevista nesta lei, em função do risco e da natureza do fogo; 6.78 – Varanda Parte da edificação, não em balanço, limitada pela parede perimetral do edifício, tendo pelo menos uma das faces aberta para o espaço livre exterior;
+6.68 – Serviços automotivos Ocupação de uma edificação destinada à guarda, conservação, manutenção, reparos e abastecimento de veículos em geral; 6.69 – Serviços de educação e cultura física Ocupação ou uso de edificação com a finalidade de ensino, pesquisa e cultura física, tais como escolas, universidades e instituições de ensino em geral; 6.70 – Serviços de hospedagem Ocupação comercial na qual existem dormitórios ou assemelhados, nos quais as pessoas habitam de forma constante ou não; 6.71 – Serviços de saúde e institucionais Ocupação ou uso de edificação ou parte dela por pessoas cuja liberdade é restringida ou requerem cuidados especiais, devido a limitações físicas, mentais ou de idade, ou estão detidas por motivos correcionais ou penais, tais como hospitais em geral, hospitais psiquiátricos, clínicas de internação, abrigos geriátricos, prisões, reformatórios, e assemelhados; 6.72 – Serviços profissionais, pessoais e técnicos Ocupação ou uso de edificação onde há locais para prestação de serviços pessoais ou condução de negócios, tais como escritórios em geral, consultórios, repartições públicas, instituições financeiras, centros de processamento de dados, e assemelhados; 6.73 – Subsolo Pavimento de uma edificação sob o pavimento térreo, situado abaixo do nível natural do terreno ou do nível médio do passeio; 6.74 – Tubo de conexão. Tubo utilizado para conectar aparelhos consumidores de gás às canalizações, botijões ou cilindros de GLP, constituídos por mangueira flexível, de acordo com as normas brasileiras; 6.75 – Unidade autônoma Parte da edificação vinculada a uma fração ideal de terreno, constituída de compartimentos e instalações de uso privativo e de parcela de compartimentos e instalações de uso comum da edificação, constituindo economia independente; 6.76 – Unidade de passagem Largura mínima para a passagem de uma fila de pessoas, fixada em 0,55m; 6.77 – Unidade extintora (UE) Extintor que atende a capacidade extintora mínima prevista nesta lei, em função do risco e da natureza do fogo; 6.78 – Varanda Parte da edificação, não em balanço, limitada pela parede perimetral do edifício, tendo pelo menos uma das faces aberta para o espaço livre exterior;
 
 ##### SEÇÃO III
 
@@ -391,7 +392,7 @@ III – ter as aberturas situadas em lados opostos de paredes divisórias entre 
 
 IV – ter as aberturas situadas em paredes paralelas, perpendiculares ou oblíquas, que pertençam a unidades autônomas distintas, afastamento mínimo de 1,50m.
 
-§ 1o – A distância prevista no inciso III pode ser substituída por moldura vertical, perpendicular ao plano das aberturas, com 0,50m de saliência sobre ele e ultrapassan- do 0,30m a verga de abertura mais alta.
+§ 1o – A distância prevista no inciso III pode ser substituída por moldura vertical, perpendicular ao plano das aberturas, com 0,50m de saliência sobre ele e ultrapassando 0,30m a verga de abertura mais alta.
 
 § 2o – Para efeito da aplicação deste artigo são equiparados a unidades autônomas os apartamentos de hotéis, as salas de aula, as enfermarias e quartos de hospitais, e outros, em situações similares.
 
@@ -975,7 +976,7 @@ FIG. 20 – Sacada para ingressar na escada à prova de fumaça
 
 FIG. 21 – Varanda para ingresso na escada à prova de fumaça
 
-**Art. 84** – A distância horizontal entre o paramento externo das guardas das saca- das, varandas e terraços que sirvam para ingresso às escadas enclausuradas à prova de fumaça e qualquer outra abertura desprotegida do próprio prédio ou das divisas do lote deve ser, no mínimo, de 5m.
+**Art. 84** – A distância horizontal entre o paramento externo das guardas das sacadas, varandas e terraços que sirvam para ingresso às escadas enclausuradas à prova de fumaça e qualquer outra abertura desprotegida do próprio prédio ou das divisas do lote deve ser, no mínimo, de 5m.
 
 **Art. 85** – A distância estabelecida no artigo anterior pode ser de 3m, se:
 
@@ -1111,7 +1112,7 @@ d) sejam, de preferência, do tipo basculante, sendo vedados os tipos de abrir c
 
 e) diste, pelo menos uma, a no máximo 15m da porta da escada, ou,
 
-II – ter sua ligação com a caixa da escada por meio de antecâmara ventila- da, executada nos moldes do especificado no art. 76.
+II – ter sua ligação com a caixa da escada por meio de antecâmara ventilada, executada nos moldes do especificado no art. 76.
 
 **Parágrafo único** – No caso de pavimentos abertos destinados a estacionamento e/ ou pilotis pode ser dispensada a ventilação com as características técnicas exigidas neste artigo, desde que fique perfeitamente claro no projeto que haverá garantia de que:
 
@@ -1293,7 +1294,7 @@ Corrimãos
 
 **Art. 117** – Os corrimãos devem ser projetados de forma a poderem ser agarrados fácil e confortavelmente, permitindo um contínuo deslocamento da mão ao longo de toda a sua extensão, sem encontrar quaisquer obstruções, arestas ou soluções de continuidade.
 
-§ 1o – No lado externo dos lanços das escadas os corrimãos devem ser prolonga- dos 30cm além da projeção do primeiro degrau. (ver Figuras 16, 24, 25, 26 e 27)
+§ 1o – No lado externo dos lanços das escadas os corrimãos devem ser prolongados 30cm além da projeção do primeiro degrau. (ver Figuras 16, 24, 25, 26 e 27)
 
 § 2o – A largura do corrimão (ou diâmetro, no caso de seção circular) pode variar entre 38mm e 65mm.
 
@@ -1309,7 +1310,7 @@ Corrimãos
 
 § 3o – Escadas externas de caráter monumental podem ter apenas dois corrimãos laterais, independentemente de sua largura.
 
-máx 65 mm mín. 40 mm
+máx65mm mín. 40mm
 
 Corrimão altura 0,80 a 0,92 m Guarda mín. 1,05 m
 
@@ -1351,7 +1352,7 @@ III – ter portas atendendo ao Capítulo III deste Título, isolando-o de todo 
 
 § 2o – O estabelecido no inciso III não se aplica às portas de elevadores.
 
-**Art. 123** – Admite-se que a descarga seja feita através de saguão não enclausurado de amplas dimensões, quando o final da escada (ou corredor enclausurado que a suce- de), neste saguão, localizar-se a menos de 4m da porta de saída na área em pilotis, fachada ou alinhamento predial (ver Fig. 29).
+**Art. 123** – Admite-se que a descarga seja feita através de saguão não enclausurado de amplas dimensões, quando o final da escada (ou corredor enclausurado que a sucede), neste saguão, localizar-se a menos de 4m da porta de saída na área em pilotis, fachada ou alinhamento predial (ver Fig. 29).
 
 **Parágrafo único** – O disposto neste artigo não é aplicável quando a descarga constituir-se de corredor.
 
@@ -1375,7 +1376,7 @@ FIG. 29 – Descarga através de saguão não enclausurado
 
 **Art. 126** – Quando a descarga conduzir para pátio aberto ou afastamento lateral, com largura inferior a 4m, a rota de saída deve ser protegida, neste local, por marquise ou passadiço coberto com largura mínima de 1,20m, executados até o alinhamento da fachada principal.
 
-**Parágrafo único** – Na aplicação do disposto neste artigo não é permitida a abertura de vãos no trecho de parede sob a marquise ou passadiço, a não ser quando protegi- do por PCF.
+**Parágrafo único** – Na aplicação do disposto neste artigo não é permitida a abertura de vãos no trecho de parede sob a marquise ou passadiço, a não ser quando protegido por PCF.
 
 ###### SUBSEÇÃO II
 
@@ -1799,7 +1800,7 @@ Hidrantes
 
 § 1o – Na impossibilidade de ser atingida a pressão necessária no sistema por gravidade, é permitido o uso de bombeamento no reservatório superior, desde que com funcionamento automático.
 
-§ 2o – Não é admitida a utilização de reserva de incêndio pelo emprego conjuga- do de reservatórios superior e inferior.
+§ 2o – Não é admitida a utilização de reserva de incêndio pelo emprego conjugado de reservatórios superior e inferior.
 
 **Art. 193** – A capacidade de armazenamento de água para hidrantes deve atender ao disposto na Tabela 10.
 
@@ -1875,7 +1876,7 @@ IV – pavimentos destinados exclusivamente a instalações fixas de equipamento
 
 CLASSIFICAÇÃO DO RISCO VAZÃO PRESSÃO MÍNIMA Pequeno 200 l /min 40 kPa (~4 m.c.a.) Médio 2 x 500 l /min 140 kPa (~14 m.c.a.) Grande 2 x 900 l /min 170 kPa (~17 m.c.a.)
 
-**Parágrafo único** – O cálculo hidráulico deve ser efetivado até o registro globo- angular de hidrantes (tomada de incêndio).
+**Parágrafo único** – O cálculo hidráulico deve ser efetivado até o registro globoangular de hidrantes (tomada de incêndio).
 
 **Art. 201** – As tomadas de incêndio devem:
 
@@ -1957,7 +1958,7 @@ IV – ser instalados em carretel com alimentação axial, ou diretamente na tub
 
 Instalações Hidráulicas Automáticas
 
-**Art. 216** – A instalação de chuveiros automáticos (sprinklers) deve ser constituída de:
+**Art. 216** – A instalação de chuveiros automáticos (sprinklers) deve ser consti-tuída de:
 
 I – reservatório de água, com reserva forçada e permanente;
 
@@ -1999,7 +2000,7 @@ III – Norma da BSI (British Standards Institution).
 
 **Art. 219** – A critério da CCPI poderá ser dispensada a instalação de chuveiros automáticos nas grandes áreas industriais de reduzido risco de incêndio, nas quais:
 
-I – a matéria-prima seja fundamentalmente toda incombustível, como metalúrgicas, laminações de siderúrgicas, fábricas de cimento, olari- as, beneficiamento de minérios e assemelhados;
+I – a matéria-prima seja fundamentalmente toda incombustível, como metalúrgicas, laminações de siderúrgicas, fábricas de cimento, olarias, beneficiamento de minérios e assemelhados;
 
 II – os prédios sejam resistentes ao fogo e sem risco de propagação;
 
@@ -2197,7 +2198,7 @@ Soma da potência máxima Área mínima do Volume mínimo do dos aparelhos insta
 
 **Parágrafo único** – Excetuam-se das disposições deste artigo as lavanderias, se através delas não estiverem sendo ventilados dormitórios.
 
-**Art. 245** – Nos ambientes onde forem instalados aparelhos consumidores de gás, além das aberturas regulamentares, deve haver, no mínimo, duas aberturas para ventila- ções permanentes, comunicando diretamente com o espaço livre exterior ou com pavimento em pilotis, uma superior e outra inferior, atendendo às seguintes condições:
+**Art. 245** – Nos ambientes onde forem instalados aparelhos consumidores de gás, além das aberturas regulamentares, deve haver, no mínimo, duas aberturas para ventilações permanentes, comunicando diretamente com o espaço livre exterior ou com pavimento em pilotis, uma superior e outra inferior, atendendo às seguintes condições:
 
 I – a abertura superior deve ter verga situada a altura mínima de 2,20m em relação ao piso do compartimento e área mínima de 400cm²;
 
@@ -2293,7 +2294,7 @@ III – possuir ventilação natural ou mecânica, tendo abertura ao rés-do-ch�
 
 IV – possuir instalação elétrica à prova de explosão.
 
-§ 2o – Os depósitos de líquidos combustíveis ou inflamáveis devem ser dotados das medidas preventivas mencionadas neste artigo, bem como instalação de extinto- res de incêndio e instalação hidráulica de proteção contra incêndio sob comando de acordo com o que dispõe o art. 204.
+§ 2o – Os depósitos de líquidos combustíveis ou inflamáveis devem ser dotados das medidas preventivas mencionadas neste artigo, bem como instalação de extintores de incêndio e instalação hidráulica de proteção contra incêndio sob comando de acordo com o que dispõe o art. 204.
 
 **Art. 258** – Os afastamentos exigidos pelas normas brasileiras podem ser substituídos pelo isolamento de riscos estabelecido no Capítulo I do Título III.
 
@@ -2401,7 +2402,7 @@ II – apresentado em formulário próprio, instituído pelo Município.
 
 § 1o – As obras e serviços decorrentes das medidas de proteção apontadas no Laudo de Proteção contra Incêndio devem obedecer à legislação e aos trâmites legais vigentes.
 
-§ 2o – Quando duas ou mais edificações ou partes de edificações forem interliga- das, o Laudo de Proteção contra Incêndio a ser apresentado deve abranger a totalidade dos imóveis envolvidos.
+§ 2o – Quando duas ou mais edificações ou partes de edificações forem interligadas, o Laudo de Proteção contra Incêndio a ser apresentado deve abranger a totalidade dos imóveis envolvidos.
 
 § 3o – No caso de edificação desocupada, a execução das medidas de proteção previstas no Laudo será verificada quando e como condição de ocupação.
 
@@ -2433,7 +2434,7 @@ Saídas de Emergência
 
 I – as escadas integrantes das saídas de emergência devem ser escadas enclausuradas protegidas (EP), com as características técnicas estabelecidas no Capítulo II do Título III;
 
-II – as edificações enquadradas nos casos em que a Tabela 6 exigir esca- das enclausuradas à prova de fumaça podem, ainda assim, construir escadas enclausuradas protegidas, devendo, entretanto, ter os vãos de acesso às escadas dotados de PCF.
+II – as edificações enquadradas nos casos em que a Tabela 6 exigir escadas enclausuradas à prova de fumaça podem, ainda assim, construir escadas enclausuradas protegidas, devendo, entretanto, ter os vãos de acesso às escadas dotados de PCF.
 
 **Parágrafo único** – Excluem-se do exigido neste artigo as edificações exclusivamente residenciais com altura inferior a 20m.
 
@@ -2577,7 +2578,7 @@ IV – não ter ralos ou caixas de gordura em seu interior;
 
 V – ser de uso exclusivo para armazenagem do(s) botijão(ões).
 
-**Art. 288** – Quando for impossível a construção da central de gás nas edificações abrangidas pelo inciso II do art. 227, pode ser mantida a instalação domiciliar, desde que em conformidade com as exigências dos artigos 225 ou 287, conforme o caso.
+**Art. 288** – Quando for impossível a construção da central de gás nas edifica- ções abrangidas pelo inciso II do art. 227, pode ser mantida a instalação domiciliar, desde que em conformidade com as exigências dos artigos 225 ou 287, conforme o caso.
 
 **Art. 289** – As centrais de gás, existentes em áreas fechadas das edificações, podem ser mantidas nestes locais desde que atendidas as distâncias mínimas estipuladas no inciso III do art. 228.
 
@@ -2629,9 +2630,7 @@ III – no recuo de ajardinamento, devendo, neste caso, ser apresentado estudo d
 
 ##### SEÇÃO I Reformas, Aumentos de Área e Mudança de Uso
 
-**Art. 296** – A mudança de uso em edificações existentes implica no atendimento das exigências de proteção contra incêndio para edificações a construir, sempre que
-
-ocorrer aumento de risco de incêndio e/ou aumento da população, calculada de acordo com o disposto na Tabela 7.
+**Art. 296** – A mudança de uso em edificações existentes implica no atendimento das exigências de proteção contra incêndio para edificações a construir, sempre que ocorrer aumento de risco de incêndio e/ou aumento da população, calculada de acordo com o disposto na Tabela 7.
 
 § 1o – O aumento de risco de incêndio fica caracterizado quando a nova atividade tiver grau de risco maior que a anteriormente instalada.
 
@@ -2747,7 +2746,7 @@ II – ao proprietário, responsável ou usuário a qualquer título, no caso de
 
 § 1o – O processo administrativo de imposição das sanções estipuladas neste artigo poderá ser precedido de notificação por escrito, através da qual se dará conhecimento à parte ou interessado de providência ou medida que lhe caiba realizar.
 
-§ 2o – A não-apresentação do Laudo de Proteção contra Incêndio ou o não-atendi- mento de cada uma de suas prescrições acarretará multas mensais, de valor progressivo, em dobro, até que haja o atendimento do que está estipulado no referido Laudo.
+§ 2o – A não-apresentação do Laudo de Proteção contra Incêndio ou o não-atendimento de cada uma de suas prescrições acarretará multas mensais, de valor progressivo, em dobro, até que haja o atendimento do que está estipulado no referido Laudo.
 
 **Art. 310** – A lavratura de Auto de Infração será feita em formulário próprio, contendo os elementos indispensáveis à identificação do autuado e à produção de defesa.
 
@@ -2809,15 +2808,13 @@ XIV – treinamento de pessoal.
 
 #### CAPÍTULO II Condições Gerais
 
-**Art. 314** – As edificações ou partes de edificações que ofereçam risco de vida a seus usuários, em conseqüência de risco de incêndio elevado decorrente do não-cum- primento de exigências desta Lei Complementar, podem ter sua desocupação e/ou interdição determinadas pelo Município e/ou Corpo de Bombeiros.
+**Art. 314** – As edificações ou partes de edificações que ofereçam risco de vida a seus usuários, em conseqüência de risco de incêndio elevado decorrente do não-cumprimento de exigências desta Lei Complementar, podem ter sua desocupação e/ou interdição determinadas pelo Município e/ou Corpo de Bombeiros.
 
 **Art. 315** – A Prefeitura Municipal não autorizará a construção de prédio nem fornecerá o respectivo “Habite-se” sem que as edificações estejam em conformidade com os dispositivos desta Lei Complementar.
 
-**Art. 316** – Os processos administrativos de licenciamento de construção, em curso nos órgãos técnicos municipais, podem, por solicitação do requerente, ser exa-
+**Art. 316** – Os processos administrativos de licenciamento de construção, em curso nos órgãos técnicos municipais, podem, por solicitação do requerente, ser examinados de acordo com a legislação vigente à época em que houver sido protocolado o requerimento de licenciamento.
 
-minados de acordo com a legislação vigente à época em que houver sido protocolado o requerimento de licenciamento.
-
-**Art. 317** – Por ocasião da solicitação da vistoria predial final de edificações não-residenciais, com altura superior a 30m, ou área construída superior a 5.000m², o interessado deve comprovar a entrega ao Departamento Municipal de Água e Esgotos, de um hidrante de coluna completo, conforme padrões utilizados, para ser instalado a critério desse Departamento.
+**Art. 317** – Por ocasião da solicitação da vistoria predial final de edificações nãoresidenciais, com altura superior a 30m, ou área construída superior a 5.000m², o interessado deve comprovar a entrega ao Departamento Municipal de Água e Esgotos, de um hidrante de coluna completo, conforme padrões utilizados, para ser instalado a critério desse Departamento.
 
 **Art. 318** – A classificação das edificações (Tabelas 1, 2 e 3) desta Lei Complementar, poderá ser alterada mediante decreto do Executivo Municipal, com vistas à sua atualização.
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "135"
 data: "1986-07-22"
+ementa: "DISPOE SOBRE A REGULARIZACAO DE CONSTRUCOES CLANDESTINAS OU IRREGULARES NO MUNICIPIO DE POA, PELO PRAZO DE 60 DIAS A CONTAR DA DATA DE PUBLICACAO DO DECRETO DE REGULAMENTACAO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 30985/1986 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23449"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20135.pdf"
 sha256_fonte: "fac426505f43870788ab928bb1c5d1e87719466c826f4d984ea1e2acd2fb9d63"
-sha256_texto: "ddd9cc9a672b01ad1fb64d72a8059c04b3a52ce358ecfa30d7eb3fca3870294f"
-baixado_em: "2026-12-07"
+sha256_texto: "5e976da2e4d6f53869f428676fc3d4deeda183eb771cf712b99b0f1408d00e94"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 135, de 22 de julho de 1986
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 • /" Proc. n9 1131/86 002 PLCE n9 04/86
 
@@ -51,9 +54,7 @@ a) com observância dos dispositivos de controle das edificações estabelecidos
 
 b) em desacordo com a taxa de ocupação vigora~ te na respectiva Unidade Territorial de Planejamento, mediante pa gamento das taxas a que se refere o inciso I, letra "a" deste artigo, e de mul ta equivalente a 100% do valor da área de terreno ne cessária à regularização;
 
-c) em desacordo com a altura vigorante na res- Ipectiva Unidade Territorial de Planejamento, mediante recolhimen- :to das taxas a que se refere o inciso I, letra "a", deste artigo,
-
-oo~ r.-- . e pagamento de multa correspondente a 1/2 URP (Unidade de Referên cia Padrão) por metro quadrado a regularizar;
+c) em desacordo com a altura vigorante na res- Ipectiva Unidade Territorial de Planejamento, mediante recolhimen- :to das taxas a que se refere o inciso I, letra "a", deste artigo, oo~ r.-- . e pagamento de multa correspondente a 1/2 URP (Unidade de Referên cia Padrão) por metro quadrado a regularizar;
 
 d) em desacordo com o indice de aproveitamento incidente na respectiva Unidade Territorial de Planejamento, medl ante recolhimento das taxas a que se refere o inciso I, letra "a", deste artigo, e atendimento de uma das seguintes condições, por ordem preferencial: 1. operação com a reserva de indice constr~ tivo, nos termos do artigo 170, inciso I da Lei Complementar nº 43, de 21 de julho de 1979, em montante equivalente ao excesso de área construida; 2. aquisição do Municipio da faculdade de construir área equivalente ao excesso de área construida, relativa à reserva de indice construtivo da respectiva Unidade Territorial de Planejamento; 3. pagamento de multa equivalente ao valor do terreno necessário à regularização do excesso de área construi da.
 
@@ -73,7 +74,7 @@ r.-. --,
 
 **Parágrafo único** - Esgotado o prazo estabelecido, as construções, cuja regularização não tenha sido requerida na forma desta Lei Complementar, ou que venha a ser indeferida, sujeitar- -se-ão, além das penalidades pecuniárias previstas na legislação tributária municipal em vigor, a multas anuais correspondentes a 2,00% sobre o valor venal do imóvel edificado, enquanto perdurar a irregularidade, sem prejuizo das medidas judiciais cabiveis.
 
-**Art. 6** º - O pagamento das mul tas a que se refere es ta Lei Complementar poderá ser parcelado em até 6 (seis) presta= ções mensais e consecutivas, a requerimento da parte interessada.
+**Art. 6 º** - O pagamento das mul tas a que se refere es ta Lei Complementar poderá ser parcelado em até 6 (seis) presta= ções mensais e consecutivas, a requerimento da parte interessada.
 
 **Parágrafo único** - Na hipótese deste artigo, a regu larização da obra somente se efetivará após a integralização do p~ gamento da multa.
 

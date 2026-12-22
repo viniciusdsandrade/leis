@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 40079/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25138"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_208_19891228_1.html"
 sha256_fonte: "e2adbe5224b238aec7f6ee22abe19dc7d3c7089ef181e5edd68aa0d850bc6cc9"
-sha256_texto: "d037feb76521900afa893637342f038bef7fa5a3f4d49b8f2f867c71fdd678d3"
+sha256_texto: "2bac4b6ab6be8cf9ef4715b7218eed9e2cfcda29da59d519d15a21be864d00ce"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 208, de 28 de dezembro de 1989
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -45,23 +47,23 @@ II - em se tratando de imóveis edificados, a Taxa será lançada mensalmente e 
 
 **Art. 5º** - A taxa incidente sobre imóveis não edificados será calculada à razão de 2,0 URM ou 1,0 URM, conforme o imóvel esteja localizado, na 1º ou na 2º Divisão Fiscal e seus respectivos núcleos.
 
-**Art. 6º** - O total da receita líquida decorrente do tributo instituído por esta Lei será aplicado em investimentos e aprimoramento dos serviços de iluminação pública, prioritariamente nos bairros e vilasdotação orçamentária própria do órgão.
+**Art. 6º** - O total da receita líquida decorrente do tributo instituído por esta Lei será aplicado em investimentos e aprimoramento dos serviços de iluminação pública, prioritariamente nos bairros e vilas dotação orçamentária própria do órgão.
 
 I - 50% (cinqüenta por cento) para pagamento do fornecimento de energiap>
 
-II - 50% (cinqüenta por cento) para manutenção e ampliação de redes deiluminação pública, prioritariamente nos bairros e vilas de baixa renda, bem como a dotação orçamentária própria do órgão.
+II - 50% (cinqüenta por cento) para manutenção e ampliação de redes de iluminação pública, prioritariamente nos bairros e vilas de baixa renda, bem como a dotação orçamentária própria do órgão.
 
 **Parágrafo único** - Uma vez liquidado o débito para com a CEEE, o saldo reverterá para ampliação de redes de iluminação pública, de acordo com o inciso II deste artigo.
 
 **Art. 7º** - Em se tratando de imóveis edificados, a taxaltiplicando-se as alíquotas abaixo pelo valor da tarifa de iluminação pública relativa a 1 (um)Megawatt-hora (Mwh):
 
-<table><tr><td><p><strong>FAIXAS DE CONSUMO</strong></p><p><strong>      (emKwh)</strong></p></td><td><p><strong>      IMÓVEIS     RESIDENCIAIS</strong></p></td><td><p><strong>    IMÓVEIS</strong></p></td></tr><tr><td><p>       Até50</p></td><td><p>        0,5%</p></td><td><p>        1,0%</p></td></tr><tr><td><p>      51 a100</p></td><td>        1,5%</td><td><p>        3,0%</p></td></tr><tr><td><p>     101 a200</p></td><td>        3,0%</td><td><p>        6,0%</p></td></tr><tr><td><p>     201 a500</p></td><td>        6,0%</td><td><p>       12,0%</p></td></tr><tr><td><p>     501 a1000</p></td><td>       12,0%</td><td><p>       24,0%</p></td></tr><tr><td><p>    1001 a2000</p></td><td>       24,0%</td><td><p>       48,0%</p></td></tr><tr><td><p>    2001 a5000</p></td><td>       50,0%</td><td><p>       100,0%</p></td></tr><tr><td><p>   acimade 5000</p></td><td><p>       100,0%</p></td><td><p>       200,0%</p></td></tr></table>
+<table><tr><td><p><strong>FAIXAS DE CONSUMO</strong></p><p><strong>      (em Kwh)</strong></p></td><td><p><strong>      IMÓVEIS     RESIDENCIAIS</strong></p></td><td><p><strong>    IMÓVEIS</strong></p></td></tr><tr><td><p>       Até50</p></td><td><p>        0,5%</p></td><td><p>        1,0%</p></td></tr><tr><td><p>      51 a100</p></td><td>        1,5%</td><td><p>        3,0%</p></td></tr><tr><td><p>     101 a200</p></td><td>        3,0%</td><td><p>        6,0%</p></td></tr><tr><td><p>     201 a500</p></td><td>        6,0%</td><td><p>       12,0%</p></td></tr><tr><td><p>     501 a1000</p></td><td>       12,0%</td><td><p>       24,0%</p></td></tr><tr><td><p>    1001 a2000</p></td><td>       24,0%</td><td><p>       48,0%</p></td></tr><tr><td><p>    2001 a5000</p></td><td>       50,0%</td><td><p>       100,0%</p></td></tr><tr><td><p>   acima de 5000</p></td><td><p>       100,0%</p></td><td><p>       200,0%</p></td></tr></table>
 
 **Art. 8º** - O Convênio anexo, a ser celebrado entre o Município de Porto Alegre e a Companhia Estadual de Energia Elétrica - CEEE,
 
-**Art. 9º** - Uma vez feito o pedido, por escrito, pelo contribuinte, para a substituição de lâmpadas ou reparos e manutenção das instalações elétricas, de competência do Executivo Municipal, este deverá providenciá-lo no prazo máximode2 (dois) dias.
+**Art. 9º** - Uma vez feito o pedido, por escrito, pelo contribuinte, para a substituição de lâmpadas ou reparos e manutenção das instalações elétricas, de competência do Executivo Municipal, este deverá providenciá-lo no prazo máximo de 2 (dois) dias.
 
-**Art 10** - Esta Lei Complementar entra em vigor na datade sua publicação, produzindo os seus efeitos a partir de 1º de janeiro de
+**Art 10** - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo os seus efeitos a partir de 1º de janeiro de
 
 **Art. 11** - Revogam-se as disposições em contrário.
 

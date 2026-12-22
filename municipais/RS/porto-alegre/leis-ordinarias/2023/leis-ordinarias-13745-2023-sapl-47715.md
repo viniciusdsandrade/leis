@@ -1,0 +1,61 @@
+---
+titulo: "Lei municipal nº 13.745, de 30 de novembro de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "13745"
+data: "2023-11-30"
+ementa: "Altera os incs. X e XI do caput e inclui §§ 5º e 6º, todos no art. 10 da Lei nº 8.279, de 20 de janeiro de 1999 – que disciplina o uso do mobiliário urbano e veículos publicitários no Município –, e alterações posteriores, incluindo a possibilidade de fixação de painel mural e de tela em fachada na fachada frontal de edificações."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; PLL 061-23 23.0.000135963-0"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47715"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47715/13.745_-_r0125-23_-pll_061-23_-_23.0.000135963-0_-disciplina_o_uso_do_mo....docx"
+sha256_fonte: "530d81045470575d543e9d1b109ba5f1c0f2c7d2c0e89e6a4217f1c26b748b98"
+sha256_texto: "72d959033581ec7239dbfc64ae3bd6c8bf2b1996a161c58b9f569f00ce8e4f0a"
+baixado_em: "2026-12-22"
+data_no_cadastro: "2023-12-01"
+observacao_data: "A ficha do SAPL traz 01/12/2023; a epígrafe e o fecho do texto trazem 30/11/2023, que cabe na ordem dos números das leis."
+ano_na_fonte: "2023"
+---
+
+# Lei municipal nº 13.745, de 30 de novembro de 2023
+
+**LEI Nº 13.745, DE 30 DE NOVEMBRO DE 2023.**
+
+**Altera os incs. X e XI do *caput* e inclui §§ 5º e 6º, todos no art. 10 da Lei nº 8.279, de 20 de janeiro de 1999 – que disciplina o uso do mobiliário urbano e veículos publicitários no Município –, e alterações posteriores, incluindo a possibilidade de fixação de painel mural e de tela em fachada na fachada frontal de edificações.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** No art. 10 da Lei nº 8.279, de 20 de janeiro de 1999, e alterações posteriores, ficam alterados os incs. X e XI do *caput* e incluídos § 5º e § 6º, conforme segue:
+
+“Art. 10. ....................................................................................................................
+
+....................................................................................................................................
+
+X – painel mural, luminoso ou iluminado, fixado sobre as fachadas laterais ou frontais de edificações, inclusive empenas cegas, confeccionado em material apropriado, destinado à veiculação de anúncios e mensagens artísticas ou publicitárias, com área de exposição de mídia limitada à área total da fachada em que estiver instalada, não podendo obstruir janelas e portas, independentemente do gabarito da via; e
+
+XI – tela em fachada, luminosa ou iluminada, fixada sobre fachadas laterais ou frontais de edificações, confeccionada em material apropriado para reprodução de imagens impressas ou por transmissão eletrônica, destinada à exibição de material publicitário ou artístico, ou de informação de utilidade pública, com área de exposição de mídia limitada à área total da fachada em que estiver instalada, podendo ser empenas ou empenas cegas, desde que não obstrua portas e janelas, salvo autorização expressa do condomínio para essa finalidade por período específico e com anuência dos condôminos registrada em ata, independentemente do gabarito da via.
+
+....................................................................................................................................
+
+**§ 5º** Nos equipamentos referidos nos incs. X e XI do *caput*, a base inferior do painel ou da tela, instalados em fachada frontal, deve estar posicionada a uma altura não inferior a 7m (sete metros) do leito viário;
+
+**§ 6º** Não devem ser instalados painéis ou telas, referidos nos incs. X e XI do *caput*, em fachadas frontais de prédios que se localizem na lateral ou na proximidade com bocas de túneis e viadutos, a fim de evitar ofuscamento dos condutores que trafegam por estas estruturas.” (NR)
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de novembro de 2023.
+
+Ricardo Gomes,
+
+Prefeito, em exercício.
+
+Registre-se e publique-se.
+
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
+

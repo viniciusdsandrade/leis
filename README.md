@@ -23,7 +23,7 @@ atualização deste repositório.
 
 ## O acervo
 
-Em 22/12/2026 eram **1.618.386 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 22/12/2026 eram **1.624.150 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -31,8 +31,8 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 532.378 | 92,2% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
-| 3 | Direito municipal | 186.598 | 1,7% |
-| | **Total** | **1.618.386** | |
+| 3 | Direito municipal | 192.362 | 1,7% |
+| | **Total** | **1.624.150** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -62,6 +62,7 @@ coletadas e conferidas aqui, além de 34.020 normas de colaboradores, revisadas 
 | **Natal (RN)** | 6.843 leis do SAPL da Câmara Municipal, de dezembro de 1961 a novembro de 2026, entre elas o plano diretor de 1984 e os códigos tributários de 1968, 1969 e 1989; 263 fichas do SAPL com o número, a data, a ementa ou o anexo trocado foram conferidas uma a uma, e o que mudou está dito em cada arquivo; em 445 leis de 1961 a 1989 a data é a do fecho do Prefeito, porque a ficha traz a da publicação; limite: 33 fichas retidas, com o motivo em [`scripts/dados/sapl-fichas-conferidas.json`](scripts/dados/sapl-fichas-conferidas.json), 82 sem texto na fonte, e as leis anteriores, as complementares e as promulgadas, que ainda não entraram | #378 |
 | **Manaus (AM)** | 6.305 leis do SAPL da Câmara Municipal, de fevereiro de 1948 a dezembro de 2026, entre elas 27 leis complementares, as promulgadas pela Câmara, os códigos e o plano diretor; 424 trazem a nota de que foram revogadas e 11 a de que foram declaradas inconstitucionais por inteiro; em 228 o texto riscado pela Câmara sai riscado também aqui; limite: 1.045 fichas sem texto na fonte (quase todas de leis promulgadas), 23 retidas para conferência, 198 leis com anexo em imagem ou ausente da transcrição, em [`AM.json`](scripts/dados/pendencias-integralidade-publicadas/municipais/AM.json), e os decretos, em coleta | #381 |
 | **João Pessoa (PB)** | 6.322 leis do SAPL da Câmara Municipal: 6.149 leis ordinárias (2002 a 2026) e 173 leis complementares (1990 a 2026); quase todas são folhas digitalizadas, lidas por dois leitores de OCR que se conferem; 18 trazem a nota de que foram revogadas ou declaradas inconstitucionais; limite: 40 não têm anexo, 58 anexos não baixaram e cerca de 120 estão retidas, a maior parte por falta de artigo ou de trecho que o OCR não leu | #392 |
+| **Porto Alegre (RS)** | 5.757 leis ordinárias do SAPL da Procuradoria-Geral do Município, de dezembro de 1989 a dezembro de 2026, que se somam às 782 leis complementares, à Lei Orgânica, às emendas, aos códigos e ao plano diretor; em 2.451 normas o arquivo da fonte juntava palavras ("daFazenda"), separadas por programa, com aviso no alto; cerca de 70 fichas com a data ou o número diferente do texto foram conferidas; limite: 1.541 fichas de lei sem texto na fonte, as leis mais antigas ainda em coleta e cerca de 850 retidas (texto só em mapa ou imagem, folha digitalizada ilegível, anexo de outra norma) | #395 |
 | **Bahia, Minas Gerais, Goiás e Mato Grosso** | 4.080 normas: 983 da Bahia (982 portarias de 2014 a 2026 e 1 instrução normativa), 2.851 de Minas Gerais pelos dados abertos da ALMG (1.357 decretos, 787 deliberações, 359 decretos não numerados, 188 resoluções, 150 portarias e 10 leis; 1947 a 2026), 159 de Goiás de 2026 e 87 de Mato Grosso (2017 a 2026) | #97, #98, #100, #103 |
 | **Atos federais recentes** | 32 normas federais e resoluções da Câmara (lote de outubro e novembro de 2026) e 331 atos recentes da Receita Federal (Sijut) | #96, #99 |
 | **CONTRAN** | Resoluções 1.032 e 1.033 de 2026, do Diário Oficial da União | #29 |
@@ -271,7 +272,7 @@ dia, não mostrava mudança nenhuma.
 | Natal (RN) | SAPL da Câmara Municipal (API REST), com o anexo em PDF ou Word. A data é a da ficha, salvo nas leis de 1961 a 1989 assinadas pelo Prefeito em que ela é a da publicação: aí vale a do fecho, e a da ficha fica em `data_no_cadastro`. Quando o número, a data ou a ementa da ficha não é a do texto, vale o texto, com o motivo em `observacao_numero` ou `observacao_data` |
 | Manaus (AM) | SAPL da Câmara Municipal (API REST), com o anexo em PDF. O texto é o da transcrição da Câmara, que abre o PDF; as páginas do Diário Oficial que vêm depois ficam fora, e `versao_texto` diz quantas são. O que a transcrição risca sai entre `~~`, e a lei que ela anota como revogada ou declarada inconstitucional por inteiro traz `situacao`. Quando a data da ficha não é a do texto, `observacao_data` diz qual vale e por quê |
 | João Pessoa (PB) | SAPL da Câmara Municipal (API REST), com o anexo em PDF, quase sempre digitalizado. Cada página é lida duas vezes pelo OCR do macOS: o texto segue a posição das linhas na folha, a página de cabeça para baixo é virada e as folhas em ordem inversa são reordenadas. A lei em que os leitores discordam, falta um artigo ou sobra trecho sem leitura fica retida. Quando o número ou a data da ficha não é a do texto, `observacao_numero` ou `observacao_data` diz qual vale e por quê |
-| Porto Alegre (RS) | SAPL da Procuradoria-Geral do Município e da Câmara |
+| Porto Alegre (RS) | SAPL da Procuradoria-Geral do Município (API REST) e da Câmara, com o anexo em PDF, Word ou no HTML do SIREL, o sistema antigo. O HTML do SIREL traz o documento repetido de três a cinco vezes, e aqui fica uma cópia; ele também junta palavras e às vezes perde a que ficava na quebra da linha: `separar_coladas.py` repõe os espaços, e a nota no alto avisa. Quando a data ou o número da ficha não é o do texto, `observacao_data` ou `observacao_numero` diz qual vale e por quê |
 | Nova Prata (RS) | Portal Legislativo da Câmara |
 | Uberlândia (MG) | Diário Oficial do Município |
 | Banco Central do Brasil e CMN | Portal de normativos do Banco Central (API): resoluções do CMN e do BC, circulares, cartas circulares e instruções normativas, no texto que o BC mantém, com as alterações incorporadas; quando o portal só tem o texto em PDF, o PDF da versão original (`/pre/normativos/`), sem as alterações posteriores. A data é a do portal, salvo quando o texto traz um fecho só ("Brasília, 4 de maio de 1995") de 1 a 30 dias antes: aí a do portal é a da publicação, a do ato é a do fecho e a do portal fica no campo `data_no_portal` (237 normativos, listados em [`reguladores/bcb/_datas_do_fecho_20261123.json`](reguladores/bcb/_datas_do_fecho_20261123.json)) |

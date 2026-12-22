@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3341/03 Norma_
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/33385"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_508_20040908_1.html"
 sha256_fonte: "f896d53153db48467bec437a3db130ed92df90ef98cce8c02a0f486aaa76a3cb"
-sha256_texto: "befa1757d15a26b58e458979b90f711e856e1f8a8f8f5d394efdfbf1d883b461"
+sha256_texto: "7fc365ff2536eb32f880ed513f01b8686aec0bbbb65e2fd1ebf6a074f014728f"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 508, de 08 de setembro de 2004
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -25,15 +27,15 @@ baixado_em: "2026-12-07"
 
 **A PRESIDENTA DA CÂMARA MUNICIPAL DE P**ORTO ALEGRE
 
-Faço saber, no uso das atribuições que me obriga o § 7º do art. 77 da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a Lei Complementar nº 508, de 08de setembro de 2004:
+Faço saber, no uso das atribuições que me obriga o § 7º do art. 77 da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a Lei Complementar nº 508, de 08 de setembro de 2004:
 
 **Art. 1º** Fica criado o Conselho Municipal de Desenvolvimento (COMUDE)do Município de Porto Alegre, onde terá sua sede, pessoa jurídica de direito privado,associação civil sem fins lucrativos, que contará com representação e participação da sociedade civil e das diferentes instâncias dos Poderes Públicos.
 
-**Art. 2º** O COMUDE tem por objetivo a promoção do desenvolvimento local, harmônico e sustentado, por meio da integração das ações do Poder Público comas organizações privadas, as entidades da sociedade civil organizada e oscidadãos,visando à melhoria da qualidade de vida da população, à distribuição harmônica eequilibrada da economia e à preservação do meio ambiente.
+**Art. 2º** O COMUDE tem por objetivo a promoção do desenvolvimento local, harmônico e sustentado, por meio da integração das ações do Poder Público comas organizações privadas, as entidades da sociedade civil organizada e os cidadãos,visando à melhoria da qualidade de vida da população, à distribuição harmônica e equilibrada da economia e à preservação do meio ambiente.
 
 **Art. 3º** Compete ao COMUDE:
 
-I - promover a participação de todos os segmentos da local, organizados ou não, na discussão dos problemas, na identificação daspotencialidades, na definição de políticas públicas de investimentos e em ações que visem ao desenvolvimento econômico e social do Município;
+I - promover a participação de todos os segmentos da local, organizados ou não, na discussão dos problemas, na identificação das potencialidades, na definição de políticas públicas de investimentos e em ações que visem ao desenvolvimento econômico e social do Município;
 
 II - organizar e realizar audiências públicas, nas quais a sociedade local discutirá e elegerá as prioridades municipais;
 
@@ -43,7 +45,7 @@ IV - promover e fortalecer a participação da sociedade civil,buscando a sua in
 
 V - realizar a integração com as atividades do Conselho Regional de Desenvolvimento Metropolitano do Delta do Jacuí, buscando articulação com o Estado;
 
-VI - promover a discussão e a formulação de propostas paraservirem como subsídios à elaboração dos planos plurianuais, das leis de diretrizesorçamentárias e dos orçamentos municipal e estadual, bem como articular políticaspúblicas voltadas ao desenvolvimento;
+VI - promover a discussão e a formulação de propostas para servir em como subsídios à elaboração dos planos plurianuais, das leis de diretrizes orçamentárias e dos orçamentos municipal e estadual, bem como articular políticas públicas voltadas ao desenvolvimento;
 
 VII - acompanhar e fiscalizar a execução das ações ou investimentos escolhidos por seu intermédio e incluídos no orçamento municipal ou estadual.
 
@@ -59,9 +61,9 @@ IV - Conselho Fiscal;
 
 V - Comissões Setoriais.
 
-**Art. 5º** A Assembléia Geral Municipal é o órgão máximodedeliberação do COMUDE.
+**Art. 5º** A Assembléia Geral Municipal é o órgão máximo de deliberação do COMUDE.
 
-**Art. 6º** A Assembléia Geral Municipal é constituída de todos oscidadãos que comprovem domicílio eleitoral no Município.
+**Art. 6º** A Assembléia Geral Municipal é constituída de todos os cidadãos que comprovem domicílio eleitoral no Município.
 
 **Parágrafo único.** A participação do cidadão será precedida de credenciamento junto ao COMUDE.
 
@@ -69,13 +71,13 @@ V - Comissões Setoriais.
 
 I - eleger, dentre os seus membros, os integrantes do Conselho de Representantes para mandato de 02 (dois) anos;
 
-II - identificar, discutir e aprovar, por meio de audiênciaspúblicas, as prioridades municipais, estimulando e orientando as atividades e investimentos socioeconômicos no Município;
+II - identificar, discutir e aprovar, por meio de audiências públicas, as prioridades municipais, estimulando e orientando as atividades e investimentos socioeconômicos no Município;
 
-III - discutir e posicionar-se quanto às diretrizesgerais da política de desenvolvimento do Município;
+III - discutir e posicionar-se quanto às diretrizes gerais da política de desenvolvimento do Município;
 
 IV - aprovar o estatuto do COMUDE, bem como modificá-lo no que couber.
 
-**Art. 8º** O Conselho de Representantes é o órgão de representaçãoda Assembléia Geral.
+**Art. 8º** O Conselho de Representantes é o órgão de representação da Assembléia Geral.
 
 **Art. 9º** São membros natos do Conselho de Representantes:
 
@@ -87,7 +89,7 @@ III - os titulares do Poder Judiciário e do Ministério Público;
 
 IV - os presidentes das Comissões Setoriais;
 
-V - os parlamentares, estaduais e federais, com domicílio eleitoralno Município de Porto Alegre.
+V - os parlamentares, estaduais e federais, com domicílio eleitoral no Município de Porto Alegre.
 
 **Art. 10.** Também são membros, com assento no Conselho de Representantes, mediante indicação de suas entidades:
 
@@ -97,7 +99,7 @@ II – 10 (dez) representantes de classes trabalhadoras, por suas associações 
 
 III – 10 (dez) representantes de entidades da sociedade civil,formalmente organizadas, oriundas dos movimentos sociais e comunitários, com sede no Município;
 
-IV – 10 (dez) membros do Conselho de Cidadãos Honorários dePorto Alegre, assim designados pela Resolução nº 1.262, de 13 de dezembrode 1994, da Câmara Municipal de Porto Alegre, e escolhidos por aquele colegiado.
+IV – 10 (dez) membros do Conselho de Cidadãos Honorários de Porto Alegre, assim designados pela Resolução nº 1.262, de 13 de dezembro de 1994, da Câmara Municipal de Porto Alegre, e escolhidos por aquele colegiado.
 
 **§ 1º** A nominata referida nos incisos I, II, III e IV do art. 9º e nos incisos I, IIe III deste artigo será composta de titulares e suplentes.
 
@@ -111,9 +113,9 @@ II - dar o devido encaminhamento às propostas decididas pela Assembléia Geral;
 
 III - oferecer suporte à Assembléia Geral e à Diretoria Executiva, elaborando planos, projetos e programas;
 
-IV - criar Comissões Setoriais, fomentar as suas ações e promovera integração municipal;
+IV - criar Comissões Setoriais, fomentar as suas ações e promover a integração municipal;
 
-V - decidir, “ad referendum” da Assembléiaurgentes ou omissos;
+V - decidir, “ad referendum” da Assembléia urgentes ou omissos;
 
 VI - analisar e decidir sobre as contas apresentadas Executiva, bem como sobre o orçamento para o exercício seguinte.
 
@@ -125,13 +127,13 @@ VI - analisar e decidir sobre as contas apresentadas Executiva, bem como sobre o
 
 **Art. 15.** À Diretoria Executiva compete:
 
-I - dirigir a Assembléia Geral Municipal, coordenaras audiênciaspúblicas e as consultas aos cidadãos;
+I - dirigir a Assembléia Geral Municipal, coordenaras audiências públicas e as consultas aos cidadãos;
 
-II - encaminhar ao Conselho Regional de Desenvolvimento (COREDE) doqual faz parte o Município a relação das prioridades locais identificadasnaAssembléia Geral Municipal, com vistas à sua inclusão na proposta orçamentária doEstado.
+II - encaminhar ao Conselho Regional de Desenvolvimento (COREDE) do qual faz parte o Município a relação das prioridades locais identificadas na Assembléia Geral Municipal, com vistas à sua inclusão na proposta orçamentária do Estado.
 
 **Parágrafo único.** Deverá ser realizada, no mínimo, 01 (uma) Assembléia Geral Municipal a cada ano, quando do levantamento de propostas para a Lei de Orçamento Anual(LOA).
 
-**Art. 16.** Os membros da Diretoria Executiva serão eleitos dentre os integrantes do Conselho de Representantes para um mandato de 02 (dois) anos, permitida umareeleição.
+**Art. 16.** Os membros da Diretoria Executiva serão eleitos dentre os integrantes do Conselho de Representantes para um mandato de 02 (dois) anos, permitida uma reeleição.
 
 **Parágrafo único.** O processo eletivo da Diretoria Executiva, bem como do Conselho Fiscal, será disciplinado em regulamento próprio.
 
@@ -139,7 +141,7 @@ II - encaminhar ao Conselho Regional de Desenvolvimento (COREDE) doqual faz part
 
 **Parágrafo único.** Os membros do Conselho Fiscal não poderão, cumulativamente,exercer cargo na Diretoria Executiva.
 
-**Art. 18.** Ao Conselho Fiscal compete analisar e emitirparecer sobre osbalancetes, demonstrativos contábeis e prestações de contas da Diretoria Executiva.
+**Art. 18.** Ao Conselho Fiscal compete analisar e emitir parecer sobre os balancetes, demonstrativos contábeis e prestações de contas da Diretoria Executiva.
 
 **Art. 19.** O Conselho de Representantes criará, como órgãos técnicos, Comissões Setoriais, em função de áreas específicas.
 
@@ -155,19 +157,19 @@ III - assessorar o Conselho de Representantes e a Diretoria Executiva.
 
 **Art. 20.** A Assembléia Geral, o Conselho de Representantes e a Diretoria Executiva reunir-se-ão, ordinariamente ou extraordinariamente, mediante convocação, nos termos regimentais ou estatutários.
 
-**Art. 21.** As reuniões realizadas pela Assembléia Geral,Conselhos de Representantes e pela Diretoria Executiva deverão ser registradas em ata, aqual conterá, no mínimo, a nominata dos participantes, a pauta discutida eacolhidas.
+**Art. 21.** As reuniões realizadas pela Assembléia Geral,Conselhos de Representantes e pela Diretoria Executiva deverão ser registradas em ata, a qual conterá, no mínimo, a nominata dos participantes, a pauta discutida eacolhidas.
 
 **Art. 22.** O orçamento do Município poderá consignar, por meio de dotação específica, recursos para a manutenção das atividades do COMUDE.
 
 **Art. 23.** O Poder Executivo regulamentará esta Lei Complementar.
 
-**Parágrafo único.** Provisoriamente, até a regulamentação desta Lei Complementar, os casos omissos serão dirimidos pela Diretoria Executiva, ouvido o ConselhodosRepresentantes.
+**Parágrafo único.** Provisoriamente, até a regulamentação desta Lei Complementar, os casos omissos serão dirimidos pela Diretoria Executiva, ouvido o Conselho dos Representantes.
 
 **Art. 24.** A participação no COMUDE é considerada função relevante, vedada qualquer remuneração.
 
 **Art. 25.** Até 180 (cento e oitenta) dias da data de entrada em vigor desta Lei Complementar, o Conselho Municipal de Desenvolvimento poderá exercer suas atividades, em caráter excepcional, por intermédio de uma Comissão Provisória em que terão assento, no mínimo, 13 (treze) representantes da sociedade civil organizada do Município, além de 01 (um) representante da Câmara Municipal de Porto Alegre e 01 (um)do Executivo Municipal.
 
-**Art. 26.** Esta Lei Complementar entra em vigor na datade suapublicação.
+**Art. 26.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 GABINETE DA PRESIDÊNCIA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, 08 DE SETEMBRO DE 2004.
 

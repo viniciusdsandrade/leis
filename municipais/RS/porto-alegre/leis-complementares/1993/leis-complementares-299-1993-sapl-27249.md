@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2808428084/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27249"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20299.pdf"
 sha256_fonte: "1ad4d5d96e93d5752d4420a4f43147001c585dd664978734e86be46ce4d6ef98"
-sha256_texto: "d6f09a0a5b705430c7b2c0dc7d46d00062a354b3f0e287aeab74ddd32346eccd"
-baixado_em: "2026-12-07"
+sha256_texto: "5481700a0d5d6afcb9996f07ce1fb8ad8b0a36eea05e8dc0c71757813975f639"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 299, de 06 de outubro de 1993
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 í/eçco··.2 s-s r/~L l~,L C L- L( ti/ 1/ ~. O~9 I
 

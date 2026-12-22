@@ -11,25 +11,27 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001050891138/2
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39227"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_730_20140110_1.html"
 sha256_fonte: "98f26b57d2af10c6513610c58ee2247bafb834fafba1c214ab249ea4afc44247"
-sha256_texto: "337c3fecec91558c93d7be50ea70c268828cb001ac2e2e23c1d3024805a9ae42"
+sha256_texto: "70666067918ba0428e1b962b61a57318b2bf49d75340967f7512f576974862ae"
 baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 730, de 10 de janeiro de 2014
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
 **LEI COMPLEMENTAR730, DE 10 DE JANEIRO DE 2014.**
 
-<table><tr><td></td><td><p><strong>Altera a ementa e o parágrafo únicodo art. 1º da Lei Complementar nº 560, de 3 de janeiro de 2007, incluindoageração de energia elétrica fotovoltaica dentre os objetivos do Programa deIncentivos ao Uso de Energia Solar nas Edificações.</strong></p></td></tr></table>
+<table><tr><td></td><td><p><strong>Altera a ementa e o parágrafo único do art. 1º da Lei Complementar nº 560, de 3 de janeiro de 2007, incluindo a geração de energia elétrica fotovoltaica dentre os objetivos do Programa de Incentivos ao Uso de Energia Solar nas Edificações.</strong></p></td></tr></table>
 
-OPREFEITO MUNICIPAL DE PORTO ALEGRE
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições queconfere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono aseguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Fica alterada a ementa da Lei Complementar nº 560, de 3 de janeirode 2007, conforme segue:
+**Art. 1º** Fica alterada a ementa da Lei Complementar nº 560, de 3 de janeiro de 2007, conforme segue:
 
-“Institui, no Município de Porto Alegre, o Programa de Incentivos ao Uso deEnergia Solar nas Edificações.” (NR)
+“Institui, no Município de Porto Alegre, o Programa de Incentivos ao Uso de Energia Solar nas Edificações.” (NR)
 
 **Art. 2º** Fica alterado o parágrafo único do art. 1º da Lei Complementar560, de 2007, conforme segue:
 
@@ -37,7 +39,7 @@ Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições queco
 
 Parágrafo único.Constituem objetivos do Programa instituído no *caput* deste artigo:
 
-I– a promoção de medidas necessárias ao fomento do uso e ao desenvolvimentotecnológico de sistemas de aproveitamento de energia solar para o aquecimento deágua em imóveis e para a geração de energia elétrica fotovoltaica; e
+I– a promoção de medidas necessárias ao fomento do uso e ao desenvolvimento tecnológico de sistemas de aproveitamento de energia solar para o aquecimento de água em imóveis e para a geração de energia elétrica fotovoltaica; e
 
 II– a conscientização da população sobre os benefícios da energia solar.” (NR)
 
@@ -53,9 +55,9 @@ José Aquiles Susin,
 
 Secretário Municipal de Urbanismo, em exercício.
 
-Registre-se epublique-se.
+Registre-se e publique-se.
 
 Urbano Schmitt,
 
-Secretário Municipalde Gestão.
+Secretário Municipal de Gestão.
 

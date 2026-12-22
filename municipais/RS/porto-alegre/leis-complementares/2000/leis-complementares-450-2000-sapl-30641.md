@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 102978200/1905
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/30641"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_450_20000706_1.html"
 sha256_fonte: "aa78111d60474870c3a422f7b56340ac769a41102daa09573ab6622a9d8086b1"
-sha256_texto: "9053323f9222dfbd49174599e424d92879363ab2ea145f2826edf35381f94150"
+sha256_texto: "b8ddf42dbfef89b850c77d608301c1b8e87fd2c3d8998876fd952b091dfbe4c0"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 450, de 06 de julho de 2000
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -33,15 +35,15 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 XXIV – assediar outrem, com a finalidade de obter vantagem sexual,ao ambiente de trabalho, à evolução na carreira profissional ou à eficiência do serviço.
 
-**§3°** - Consultado o órgão de recursos humanos, é facultada ao funcionário vítimade assédio sexual a mudança de local de trabalho, sem prejuízo de sua retribuiçãopecuniária, até a conclusão do respectivo processo disciplinar”.
+**§3°** - Consultado o órgão de recursos humanos, é facultada ao funcionário vítima de assédio sexual a mudança de local de trabalho, sem prejuízo de sua retribuição pecuniária, até a conclusão do respectivo processo disciplinar”.
 
-**Art. 2°** - O inciso V do art. 207 da Lei Complementar n° 133, de1985, passa a ter a seguinte redação:
+**Art. 2°** - O inciso V do art. 207 da Lei Complementar n° 133, de 1985, passa a ter a seguinte redação:
 
 “Art. 207 - ...
 
 V – transgressão de qualquer das disposições constantes dos incisos XVII a XXIVdo art. 197, considerada sua gravidade, efeito ou reincidência;
 
-**Art. 3°** - Esta Lei Complementar deverá ser afixada em local visívelem todos os órgãos ou departamentos da Prefeitura Municipal de Porto Alegre.
+**Art. 3°** - Esta Lei Complementar deverá ser afixada em local visível em todos os órgãos ou departamentos da Prefeitura Municipal de Porto Alegre.
 
 **Art. 4°** - Esta Lei Complementar entra em vigor na data publicação.
 

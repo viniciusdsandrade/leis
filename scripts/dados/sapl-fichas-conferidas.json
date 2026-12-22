@@ -3227,5 +3227,349 @@
    "data": "2026-08-17",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/08/2026."
   }
+ },
+ "legislacao.portoalegre.rs.gov.br": {
+  "25360": {
+   "sha256_fonte": "cb769dfb18853531b530a749fc05850748ccc94e6f7bd74153923c9e01205a10",
+   "data": "1999-06-08",
+   "observacao_data": "A ficha do SAPL traz 08/06/1990; o fecho do texto traz 08/06/1999, que cabe na ordem dos números das leis."
+  },
+  "25379": {
+   "sha256_fonte": "a29c1ae902e1242ccf3f8f3a35b39237c058e4ae3454796a2c6535b51f593415",
+   "observacao_data": "A epígrafe do texto traz 19/07/1990; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 19/06/1990."
+  },
+  "26576": {
+   "sha256_fonte": "2115ad7f580a70613244dd99aec8cebffa49f5a50f418209a8b60a76f161a14e",
+   "observacao_data": "A epígrafe do texto traz 03/01/1992; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 03/07/1992."
+  },
+  "28063": {
+   "sha256_fonte": "13455562211c3cdd919b2926e98ed06e0cf384a66881893ba8a9d46d487c2548",
+   "observacao_data": "O texto anexado é o da promulgação, pela Câmara, das partes vetadas, em 19/06/1995; a data da lei é a da ficha do SAPL."
+  },
+  "28851": {
+   "sha256_fonte": "263a2e2038dd89ffc34bd797a1af5da2e134159f7f51ef15ff3150935ebff163",
+   "observacao_data": "O fecho do texto traz 08/01/1996; a ficha do SAPL e a ordem dos números das leis confirmam 08/01/1997."
+  },
+  "29928": {
+   "sha256_fonte": "4332b90628efa643f9196c2e091a14c5fd6efdeb9de2b84ed8237b52c293bf32",
+   "data": "1999-06-10",
+   "observacao_data": "A ficha do SAPL traz 15/06/1999; o fecho do texto traz 10/06/1999, que cabe na ordem dos números das leis."
+  },
+  "30041": {
+   "sha256_fonte": "cb02a9a356f3cd3530ab99c3813316b21ca08731d2f791f53f1e6f261381bb71",
+   "observacao_numero": "A epígrafe do texto traz o número 8335; a ficha do SAPL traz 8334."
+  },
+  "30092": {
+   "sha256_fonte": "2b445470d932130b174373fda7fdebee6212756f44c90e0001d3fc22ce1f2b86",
+   "observacao_data": "O texto anexado termina com a promulgação, pela Câmara, das partes vetadas, em 07/12/1999; a data da lei é a da ficha do SAPL."
+  },
+  "30117": {
+   "sha256_fonte": "484a9fda9819b443a0c8ce4cdc52fe04d850d741f5dce713f17eaa2e0a95f81b",
+   "data": "1999-10-29",
+   "observacao_data": "A ficha do SAPL traz 19/10/1999; o fecho do texto traz 29/10/1999, que cabe na ordem dos números das leis."
+  },
+  "30254": {
+   "sha256_fonte": "b0a65a1f22f0744fdb89a13309ff8476f8f8f206f8849f5cd717a168ea2e6584",
+   "data": "2000-12-18",
+   "observacao_data": "A ficha do SAPL traz 18/12/1999; a epígrafe do texto traz 18/12/2000, que cabe na ordem dos números das leis."
+  },
+  "30299": {
+   "sha256_fonte": "95cdeaef1a2019e86c5e3bb63d42a900a33d274734777b94d9e0a82fcfb5fdc2",
+   "observacao_data": "A epígrafe do texto traz 25/08/1999; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 29/12/1999."
+  },
+  "30418": {
+   "sha256_fonte": "947bbb6579c262c3990f24e35d033220fede62c1cc6b2b81a04b9685cc6a2d17",
+   "data": "2000-09-28",
+   "observacao_data": "A ficha do SAPL traz 28/02/2000; a epígrafe e o fecho do texto trazem 28/09/2000, que cabe na ordem dos números das leis."
+  },
+  "30496": {
+   "sha256_fonte": "2774232d6f6b2c14f3b0dd0472145b1ba74322b38934d490ee6cd7634abbbfe7",
+   "data": "2000-04-20",
+   "observacao_data": "A ficha do SAPL traz 25/04/2000; o fecho do texto traz 20/04/2000, que cabe na ordem dos números das leis."
+  },
+  "30755": {
+   "sha256_fonte": "148a308c0bc55791a8b1ef3d137356133ea1a44a4d571af1f9f762012606765b",
+   "data": "2000-08-31",
+   "observacao_data": "A ficha do SAPL traz 05/09/2000; o fecho do texto traz 31/08/2000, que cabe na ordem dos números das leis."
+  },
+  "30775": {
+   "sha256_fonte": "26468513de6f22cd46005e19205069d9c56ffe3833dc3f3eedcbe79779d5a649",
+   "data": "2000-09-05",
+   "observacao_data": "A ficha do SAPL traz 12/09/2000; o fecho do texto traz 05/09/2000, que cabe na ordem dos números das leis."
+  },
+  "30822": {
+   "sha256_fonte": "2e7fa2f67e4e580a6f3dba5751b0e85f0115d2179a9e2fd4055c56e58330444f",
+   "data": "2000-09-28",
+   "observacao_data": "A ficha do SAPL traz 05/10/2000; a epígrafe e o fecho do texto trazem 28/09/2000, que cabe na ordem dos números das leis."
+  },
+  "30835": {
+   "sha256_fonte": "01adc113365104f767acf01d8bcba3769376723e4c1f57067f27d0e77d3f965d",
+   "data": "2000-10-02",
+   "observacao_data": "A ficha do SAPL traz 10/10/2000; a epígrafe e o fecho do texto trazem 02/10/2000, que cabe na ordem dos números das leis."
+  },
+  "30906": {
+   "sha256_fonte": "e168ab6ab16754a334493501eef4a008286d32e1660a2711c2183918d7c7fd93",
+   "data": "2000-11-14",
+   "observacao_data": "A ficha do SAPL traz 17/11/2000; a epígrafe e o fecho do texto trazem 14/11/2000, que cabe na ordem dos números das leis."
+  },
+  "30974": {
+   "sha256_fonte": "587ac0207c3e1b0192a482582a0be5b31a9610cf63122a515fa63f6dcec74a23",
+   "data": "2000-12-18",
+   "observacao_data": "A ficha do SAPL traz 14/12/2000; a epígrafe e o fecho do texto trazem 18/12/2000, que cabe na ordem dos números das leis."
+  },
+  "31141": {
+   "sha256_fonte": "0b162fb40660f12172a5b62ae18e481bd98639118483469da7aed2d54f77dee4",
+   "data": "2001-03-06",
+   "observacao_data": "A ficha do SAPL traz 19/03/2001; a epígrafe e o fecho do texto trazem 06/03/2001, que cabe na ordem dos números das leis."
+  },
+  "31250": {
+   "sha256_fonte": "47eb443f77a2e06d5ab1b871ca7355ed9712bfb35b28133812c2bbf38ae7c3b9",
+   "observacao_data": "A epígrafe do texto traz 08/06/2001; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 06/06/2001."
+  },
+  "31592": {
+   "sha256_fonte": "56f62bc796bb806dea8afa59b4753f59bad002da136eae12eb14097a27de1152",
+   "data": "2001-11-29",
+   "observacao_data": "A ficha do SAPL traz 20/11/2001; a epígrafe e o fecho do texto trazem 29/11/2001, que cabe na ordem dos números das leis."
+  },
+  "31929": {
+   "sha256_fonte": "42962332cda6f0ba35af7a124570843af4c771b871a084288731eada21eea5ad",
+   "data": "2002-06-04",
+   "observacao_data": "A ficha do SAPL traz 06/06/2002; a epígrafe do texto traz 04/06/2002, que cabe na ordem dos números das leis."
+  },
+  "32466": {
+   "sha256_fonte": "ae503503fd96c0a2043f914a117207f4c857643520c2f9b8671d3a23d5f46b9c",
+   "data": "2003-04-07",
+   "observacao_data": "A ficha do SAPL traz 10/04/2003; a epígrafe e o fecho do texto trazem 07/04/2003, que cabe na ordem dos números das leis."
+  },
+  "32561": {
+   "sha256_fonte": "dc1dd22ec30cd64a26547bab3354adeac04272cbf1872c31cf0aed7ed74c8a03",
+   "data": "2003-07-18",
+   "observacao_data": "A ficha do SAPL traz 18/06/2003; a epígrafe e o fecho do texto trazem 18/07/2003, que cabe na ordem dos números das leis."
+  },
+  "33368": {
+   "sha256_fonte": "9c76ee8b287be88919d706d24f9c6685192c98285a9831e8e32e2b50844f52ff",
+   "data": "2004-08-23",
+   "observacao_data": "A ficha do SAPL traz 20/08/2004; a epígrafe e o fecho do texto trazem 23/08/2004, que cabe na ordem dos números das leis."
+  },
+  "33665": {
+   "sha256_fonte": "42d93ac9fa8fcdefd8781d93c10191fe659aa91f23ac954f8cb45c27c615dbe4",
+   "data": "2006-01-13",
+   "observacao_data": "A ficha do SAPL traz 13/01/2005; a epígrafe e o fecho do texto trazem 13/01/2006, que cabe na ordem dos números das leis."
+  },
+  "33673": {
+   "sha256_fonte": "55e3cc2cd1a649aec9b4e1f98a39f53deda4983c277565b83887c1f376758347",
+   "data": "2005-01-27",
+   "observacao_data": "A ficha do SAPL traz 20/01/2005; a epígrafe e o fecho do texto trazem 27/01/2005, que cabe na ordem dos números das leis."
+  },
+  "33772": {
+   "sha256_fonte": "e4408414bc9bfe83a0170c704f76ec6a38d7d717a99085aa2a8e43f803744eb8",
+   "observacao_data": "A epígrafe do texto traz 05/06/2005; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 15/06/2005."
+  },
+  "33813": {
+   "sha256_fonte": "4e6e9d43562baefc2229d8a1ff0d0c2d650fcb107508847c41eaeef34f84b445",
+   "data": "2005-07-04",
+   "observacao_data": "A ficha do SAPL traz 07/07/2005; a epígrafe e o fecho do texto trazem 04/07/2005, que cabe na ordem dos números das leis."
+  },
+  "33844": {
+   "sha256_fonte": "61f3db9949b6bf4bd58ff580da72cde986ba946f94a33296ac2b1db1e897643b",
+   "data": "2005-07-21",
+   "observacao_data": "A ficha do SAPL traz 22/07/2005; a epígrafe e o fecho do texto trazem 21/07/2005, que cabe na ordem dos números das leis."
+  },
+  "33850": {
+   "sha256_fonte": "987ebbc09ee70f6a1049b4c3f9ba2894f437a8d5879646a7832959783fd968c1",
+   "data": "2005-07-26",
+   "observacao_data": "A ficha do SAPL traz 25/07/2005; a epígrafe e o fecho do texto trazem 26/07/2005, que cabe na ordem dos números das leis."
+  },
+  "34063": {
+   "sha256_fonte": "6e7ef855004ce69319f06e502b226911203da329597db825f5b84bf7bee4bbc2",
+   "data": "2005-12-29",
+   "observacao_data": "A ficha do SAPL traz 27/12/2005; a epígrafe e o fecho do texto trazem 29/12/2005, que cabe na ordem dos números das leis."
+  },
+  "34388": {
+   "sha256_fonte": "5c01195973ee88b534f67843bd5dacf1981e296a24bc71e7a58c782dc34ebc2b",
+   "data": "2006-07-07",
+   "observacao_data": "A ficha do SAPL traz 04/07/2006; a epígrafe e o fecho do texto trazem 07/07/2006, que cabe na ordem dos números das leis."
+  },
+  "34403": {
+   "sha256_fonte": "e0808f61313c4921dd8fae51a1b96edb5b8595699bbda356050f44af3b317afe",
+   "data": "2006-07-07",
+   "observacao_data": "A ficha do SAPL traz 11/07/2006; a epígrafe e o fecho do texto trazem 07/07/2006, que cabe na ordem dos números das leis."
+  },
+  "34876": {
+   "sha256_fonte": "078832dae590b7fbd2e1ac8ed6c794cdfe261349d2baf432238d709c1d71e39d",
+   "data": "2007-06-11",
+   "observacao_data": "A ficha do SAPL traz 11/04/2007; a epígrafe e o fecho do texto trazem 11/06/2007, que cabe na ordem dos números das leis."
+  },
+  "36214": {
+   "sha256_fonte": "f639328c0b535e5d474721920cdb95552b1abf92e44795d190b30442b1bc75a5",
+   "data": "2009-06-30",
+   "observacao_data": "A ficha do SAPL traz 03/07/2009; a epígrafe e o fecho do texto trazem 30/06/2009, que cabe na ordem dos números das leis."
+  },
+  "36254": {
+   "sha256_fonte": "b4237bfbda93f6b8c96e23410264c6ba50c3577daf613f2c031d9e01fea2f949",
+   "retida": "o PDF imprime três vezes a mesma página do SIREL, com palavras coladas; baixar o HTML que a ficha cita"
+  },
+  "37332": {
+   "sha256_fonte": "f352112c2c0112f4d53280a72ab3fcd0987101c0253af981a70c0e473d00b8c7",
+   "data": "2011-08-25",
+   "observacao_data": "A ficha do SAPL traz 28/05/2011; a epígrafe do texto traz 25/08/2011, que cabe na ordem dos números das leis."
+  },
+  "37376": {
+   "sha256_fonte": "3fdced1baef919699556d1faddd936c0f57d56da6cd70a9a82996413b049cac7",
+   "data": "2011-06-24",
+   "observacao_data": "A ficha do SAPL traz 22/06/2011; a epígrafe do texto traz 24/06/2011, que cabe na ordem dos números das leis."
+  },
+  "37717": {
+   "sha256_fonte": "c7ec445e563261fcecc125ac664386f3d35ea5d3b3a0e5e8ddddb69f880888de",
+   "data": "2011-10-25",
+   "observacao_data": "A ficha do SAPL traz 26/10/2011; a epígrafe e o fecho do texto trazem 25/10/2011, que cabe na ordem dos números das leis."
+  },
+  "37984": {
+   "sha256_fonte": "fdc671719a949e740d7a205922e837bbaaa943cc376080aaee88aac598e87c4e",
+   "data": "2012-01-31",
+   "observacao_data": "A ficha do SAPL traz 13/01/2012; a epígrafe e o fecho do texto trazem 31/01/2012, que cabe na ordem dos números das leis."
+  },
+  "38030": {
+   "sha256_fonte": "8c1454c147851c51f98ccdc3cea6c15b8d0d22a79c62aef59ed9c25780dbcbea",
+   "observacao_data": "A epígrafe do texto traz 13/01/2012; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 13/02/2012."
+  },
+  "39159": {
+   "sha256_fonte": "93a2de410e213a723c6e691fb4fe0bd497bf36fc71d1af719f668645d5487326",
+   "data": "2013-11-12",
+   "observacao_data": "A ficha do SAPL traz 12/12/2013; a epígrafe e o fecho do texto trazem 12/11/2013, que cabe na ordem dos números das leis."
+  },
+  "39205": {
+   "sha256_fonte": "347daef6bb60785f70e8a5175d9d5def1d6c2e5ef7cd7a3b746a1433f06fe254",
+   "observacao_data": "A epígrafe do texto traz 02/01/2013; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 02/01/2014."
+  },
+  "39215": {
+   "sha256_fonte": "37a5a16b0fe26d89cfec8044aa8a0d1e9172d382681951522f973a5c1c1ba827",
+   "observacao_data": "A epígrafe do texto traz 06/01/2013; a ficha do SAPL, o fecho e a ordem dos números das leis confirmam 06/01/2014."
+  },
+  "39701": {
+   "sha256_fonte": "953a494487c210f6fd7bfbdac116fb4c260b80017c092f93417eb13721b1fbed",
+   "data": "2014-11-03",
+   "observacao_data": "A ficha do SAPL traz 30/10/2014; a epígrafe e o fecho do texto trazem 03/11/2014, que cabe na ordem dos números das leis."
+  },
+  "39784": {
+   "sha256_fonte": "77125dd57837dc7af7dbe458d4afb32eb150cabe87ec7a2adf8fc41509058460",
+   "data": "2014-12-19",
+   "observacao_data": "A ficha do SAPL traz 18/12/2014; a epígrafe e o fecho do texto trazem 19/12/2014, que cabe na ordem dos números das leis."
+  },
+  "39858": {
+   "sha256_fonte": "cd3fa8ceaaa2d3fcdb877269496a7454bc5a5ad01f4825e012b497c23eb3b531",
+   "data": "2015-01-07",
+   "observacao_data": "A ficha do SAPL traz 13/01/2015; a epígrafe e o fecho do texto trazem 07/01/2015, que cabe na ordem dos números das leis."
+  },
+  "39879": {
+   "sha256_fonte": "3936f465ee8ddbd50e89830437ff9111bf4c2bb6dfa913520ac1e806f420b896",
+   "data": "2015-12-23",
+   "observacao_data": "A ficha do SAPL traz 23/01/2015; a epígrafe e o fecho do texto trazem 23/12/2015, que cabe na ordem dos números das leis."
+  },
+  "40008": {
+   "sha256_fonte": "eb2f0c6450112ab14131505a63295763ff5bff6a8e4ee78cc4cd15f627170ded",
+   "data": "2016-04-26",
+   "observacao_data": "A ficha do SAPL traz 26/04/2015; a epígrafe e o fecho do texto trazem 26/04/2016, que cabe na ordem dos números das leis."
+  },
+  "40216": {
+   "sha256_fonte": "2a756f521980c8ff9093c8f7629b76d91ab3b86d824ac103327e9e669eb7df20",
+   "data": "2015-09-14",
+   "observacao_data": "A ficha do SAPL traz 15/09/2015; a epígrafe e o fecho do texto trazem 14/09/2015, que cabe na ordem dos números das leis."
+  },
+  "40399": {
+   "sha256_fonte": "7c679983949bd6d08496a2fa0ce1800821d5f56ff464460d5bcca22daf89e1f2",
+   "data": "2015-12-17",
+   "observacao_data": "A ficha do SAPL traz 12/12/2015; a epígrafe e o fecho do texto trazem 17/12/2015, que cabe na ordem dos números das leis."
+  },
+  "40476": {
+   "sha256_fonte": "0ab2ff345bd302420f47b3ce5cd97a688e2e222f0cc18c5d4f25cc85339d9a19",
+   "data": "2015-01-02",
+   "observacao_data": "A ficha do SAPL traz 02/01/2016; a epígrafe e o fecho do texto trazem 02/01/2015, que cabe na ordem dos números das leis."
+  },
+  "41397": {
+   "sha256_fonte": "429ce2b8aca3ec6ab2f30b407c2d18f833f7d005b4975b5116dc920ad563d618",
+   "data": "2017-10-25",
+   "observacao_data": "A ficha do SAPL traz 24/10/2017; a epígrafe e o fecho do texto trazem 25/10/2017, que cabe na ordem dos números das leis."
+  },
+  "41812": {
+   "sha256_fonte": "3e3096e98673be11c269a15db1bcfa34780f6e9c22552cd68682435ceaf595b2",
+   "data": "2018-11-07",
+   "observacao_data": "A ficha do SAPL traz 09/11/2018; a epígrafe e o fecho do texto trazem 07/11/2018, que cabe na ordem dos números das leis."
+  },
+  "42532": {
+   "sha256_fonte": "a276eb3f544e2a4384177730f9ec3e484bc3c94c9a81e32da4ce8f066734a7db",
+   "data": "2020-04-01",
+   "observacao_data": "A ficha do SAPL traz 07/04/2020; a epígrafe do texto traz 01/04/2020, que cabe na ordem dos números das leis."
+  },
+  "42946": {
+   "sha256_fonte": "e2a3418147efce619f2865c6548d2b7828a70215c3d632bf75d413185f5c112c",
+   "data": "2020-11-19",
+   "observacao_data": "A ficha do SAPL traz 19/12/2020; a epígrafe do texto traz 19/11/2020, que cabe na ordem dos números das leis."
+  },
+  "42947": {
+   "sha256_fonte": "81d2335ced26cc5649f419548f2d5ae9ce0e110688898c7d5e33c7e4e346ee03",
+   "data": "2020-11-19",
+   "observacao_data": "A ficha do SAPL traz 19/12/2020; a epígrafe do texto traz 19/11/2020, que cabe na ordem dos números das leis."
+  },
+  "43105": {
+   "sha256_fonte": "ad730e51c296901ad1debf8a2a3ec36f9e77f5e1585f9ae44c9a174f494d55a8",
+   "data": "2021-03-17",
+   "observacao_data": "A ficha do SAPL traz 29/03/2021; a epígrafe do texto traz 17/03/2021, que cabe na ordem dos números das leis."
+  },
+  "43710": {
+   "sha256_fonte": "4202cb76dee4886ccdd5615b19ec0d56485337b9b13b14f4bbe0cfbcf169fe14",
+   "data": "2022-01-07",
+   "observacao_data": "A ficha do SAPL traz 07/02/2022; a epígrafe e o fecho do texto trazem 07/01/2022, que cabe na ordem dos números das leis."
+  },
+  "43865": {
+   "sha256_fonte": "ca1363981b61b60e00b8e532158341383ee85970a3f7807a8564c4c1480e3f70",
+   "data": "2022-03-29",
+   "observacao_data": "A ficha do SAPL traz 29/04/2022; a epígrafe e o fecho do texto trazem 29/03/2022, que cabe na ordem dos números das leis."
+  },
+  "45810": {
+   "sha256_fonte": "4aee4fc856892db159923290ccbdadd6eeebce029295461e11f5295b884232e8",
+   "data": "2023-04-12",
+   "observacao_data": "A ficha do SAPL traz 11/04/2023; a epígrafe e o fecho do texto trazem 12/04/2023, que cabe na ordem dos números das leis."
+  },
+  "46843": {
+   "sha256_fonte": "cd26ce095a38ffdc6c65a5abb3c87ff7a09ae7b3831ffa9393b9110618028562",
+   "data": "2023-07-21",
+   "observacao_data": "A ficha do SAPL traz 24/07/2023; a epígrafe e o fecho do texto trazem 21/07/2023, que cabe na ordem dos números das leis."
+  },
+  "47052": {
+   "sha256_fonte": "64b81c51512fe7bc9c78ffb0fb2c4769632dc6c820ba0ce6c8bcc8696dec79f4",
+   "data": "2023-08-28",
+   "observacao_data": "A ficha do SAPL traz 29/08/2023; a epígrafe e o fecho do texto trazem 28/08/2023, que cabe na ordem dos números das leis."
+  },
+  "47282": {
+   "sha256_fonte": "8465be5297261d6245a22917350d0723e82bf3ced1be50df795982db0d018f60",
+   "data": "2023-10-03",
+   "observacao_data": "A ficha do SAPL traz 04/10/2023; a epígrafe do texto traz 03/10/2023, que cabe na ordem dos números das leis."
+  },
+  "47477": {
+   "sha256_fonte": "df7d34ae6fe3a1bd88ce79d42422426c13d8c7e6f83220089431552d250a9e8a",
+   "data": "2023-10-09",
+   "observacao_data": "A ficha do SAPL traz 02/10/2023; a epígrafe do texto traz 09/10/2023, que cabe na ordem dos números das leis."
+  },
+  "47715": {
+   "sha256_fonte": "530d81045470575d543e9d1b109ba5f1c0f2c7d2c0e89e6a4217f1c26b748b98",
+   "data": "2023-11-30",
+   "observacao_data": "A ficha do SAPL traz 01/12/2023; a epígrafe e o fecho do texto trazem 30/11/2023, que cabe na ordem dos números das leis."
+  },
+  "50056": {
+   "sha256_fonte": "9d6a489e476de9afea7a953bb0f676b34610ee08b0d7c8ecc58b32025c7c69c2",
+   "data": "2025-05-02",
+   "observacao_data": "A ficha do SAPL traz 30/04/2025; a epígrafe e o fecho do texto trazem 02/05/2025, que cabe na ordem dos números das leis."
+  },
+  "51579": {
+   "sha256_fonte": "7c7c69cb74d79e4a2fd5f28083a6509a4ee79b7fe84fee472cad015c45526661",
+   "data": "2026-08-03",
+   "observacao_data": "A ficha do SAPL traz 31/07/2026; a epígrafe e o fecho do texto trazem 03/08/2026, que cabe na ordem dos números das leis."
+  },
+  "51819": {
+   "sha256_fonte": "eaa3bfe946c9b5c3a6f3505ec90dc7a733641fa730590cf6eb76e746a78412c9",
+   "data": "2026-09-30",
+   "observacao_data": "A ficha do SAPL traz 30/10/2026; a epígrafe e o fecho do texto trazem 30/09/2026, que cabe na ordem dos números das leis."
+  }
  }
 }

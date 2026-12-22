@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "134"
 data: "1986-01-13"
+ementa: "Dispõe sobre a renovação dos membros do Conselho Municipal do Plano Diretor de Desenvolvimento Urbano e dá outras providências."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4335443354/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23364"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20134.pdf"
 sha256_fonte: "3c11bc9646dc74a3a2e3405f8c36d0d40aaa99456c1f9f5ebdaae3544b9ee141"
-sha256_texto: "b27572501b1e74b4e75b87963521b18e6ba10eec6487b81f4df18750918aae96"
-baixado_em: "2026-12-07"
+sha256_texto: "f2c21f68549276d04ad2ca8d19ff8c6439f4ad3e6c2bab860a92160e6f9eb0e3"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 134, de 13 de janeiro de 1986
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PRoc.N9 2747/86 'LCE N9 12/85
 

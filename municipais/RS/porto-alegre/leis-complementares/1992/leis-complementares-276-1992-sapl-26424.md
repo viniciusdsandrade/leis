@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 99279927/1992 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26424"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20276.pdf"
 sha256_fonte: "9574fc12911dd53b134b913dbf186dcd37b3791ddcea17f268cedd4bfade578e"
-sha256_texto: "351bfc78d08e2fd230936539b9b6f4d977f9f76a182d922a9d65fbffd16ec748"
+sha256_texto: "7c372c05aaa662eec4bf6e522dd4a9e638aecc7574d2e238854aae56a2964ad2"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 276, de 23 de abril de 1992
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE
 

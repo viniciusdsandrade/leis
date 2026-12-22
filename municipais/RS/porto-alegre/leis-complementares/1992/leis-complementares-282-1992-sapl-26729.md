@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "282"
 data: "1992-10-16"
+ementa: "INSTITUI CONSULTA PLEBISCITARIA SOBRE ASSUNTOS DE INTERESSE DO MUNICIPIO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 32191/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26729"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20282.pdf"
 sha256_fonte: "423701fdb64476cce963ac6d53596ff29e053ea1ee3d5e49af5c3c1d4b3b8c99"
-sha256_texto: "90ac15c64c05cca2c39f552724ba0e6c21cadd11f179598da6c1da05ac8ddf05"
-baixado_em: "2026-12-07"
+sha256_texto: "7e0ed5728fead961c7af70cc0a3ad5c6a66e100c441b2d42c8138b5b40ada6da"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 282, de 16 de outubro de 1992
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 CAMARA MUNICIPAL DE PORTO ALEGRE t,;" . ~r·o \ '.••. ,
 
@@ -57,7 +60,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Parágrafo único** - o plebiscito tem caráter expresso de consulta, sendo facultativa a participação da população da Capital.
 
-**Art. 2º** - Poderão ser consultados plebiscitariamen- te toàos os eleitores inscritos em qualquer zona eleitoral da Capital.
+**Art. 2º** - Poderão ser consultados plebiscitariamente toàos os eleitores inscritos em qualquer zona eleitoral da Capital.
 
 **Parágrafo único** - Para assuntos de interesse locali ~ado, poderão ser consultados apenas os eleitores com domicílio nas areas das zonas eleitorais correspondente.
 
@@ -65,7 +68,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 4º** - A realização de plebiscito e a pauta dos assuntos a serem consultados serão definidas em Lei Ordinária votada pela Câmara Municipal até o prazo máximo de 90 (noventa) dias antes do pleito municipal.
 
-**§ 12** - A Câmara Municipal poderá convidar membros da sociedade civil organizada para a discussão e o debate dos assuntos a respeito dos quais será a população consultada.
+**§ 12** - A Câmara Municipal poderá convidar membrosda sociedade civil organizada para a discussão e o debate dos assuntos a respeito dos quais será a população consultada.
 
 **§ 2º** - O Executivo Municipal poderá encaminhar, através de Projeto de Lei, proposta de realização de plebiscito, com a definição dos assuntos que pretende consultar a população. I
 
@@ -93,7 +96,7 @@ I..... 1 , plebiscitária dar-se-á com o mini
 
 **Parágrafo único** - O referido Projeto de Lei deverá ser apresentado no prazo máximo de 120 (cento e vinte) dias,a co~ tar da data de declaração final dos resultados do plebiscito.
 
-**Art. 8** º - Esta Lei Complementar entra em vigor na d.§; ta de sua publicação.
+**Art. 8 º** - Esta Lei Complementar entra em vigor na d.§; ta de sua publicação.
 
 **Art. 9º** - Revogam-se as disposições em contrário.
 

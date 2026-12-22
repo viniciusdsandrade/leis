@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "243"
 data: "1991-01-11"
+ementa: "ALTERA O INCISO VII DE ART 76 DA LC 133/85 (SOBRE O AFASTAMENTO EM VIR TUDE DE EXERCICIO DE FUNCAO OU CARGO DE GOVERNO OU ADMINISTRACAO POR NOMEACAO OU DESIGNACAO DO PRESIDENTE, DO GOVERNADOR DO PREFEITO OU DO PRESIDENTE DOS PODERES LEGISLATIVO E JUDICIARIO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3354033540/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25757"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20243.pdf"
 sha256_fonte: "2a1d5d874e8e59fc00c06116e3d8f2eb5b582fa55c0e5357d99d3c8f1c36020b"
-sha256_texto: "88eed4f5c637c3d26a5c7d0cfdce1a9f2bfafa0f0c7a4b4e154638f5e60aac27"
-baixado_em: "2026-12-07"
+sha256_texto: "73eb696e8fbdcdc96bb87f48c600af6c837915e663f02c1f4fb0a417be2fc003"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 243, de 11 de janeiro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 JJROL. .(?,o,Pf:f?'?,: ?LCL .f!r(/'"o
 

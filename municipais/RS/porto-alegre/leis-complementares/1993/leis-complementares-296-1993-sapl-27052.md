@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 005502926/1992
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27052"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_296_19930624_1.html"
 sha256_fonte: "7e7ea64afbddaf7aa7b82652657a77ec193d5149d78ba240fcb279e913edfe8a"
-sha256_texto: "a68549b9d941b0ddadc8a72d5c18485b016c0eb7c24d56f5e24da0d1d5802960"
+sha256_texto: "c0c842a246866eca1e6ec43df8348c1a289e9f501ece098aa4514f29eed42a64"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 296, de 24 de junho de 1993
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -29,13 +31,13 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 1º** - Fica instituído o Fundo Municipal de Saúde,a que se refere o art. 164 da Lei Orgânica Municipal.
 
-**Parágrafo único** – O Fundo Municipal de Saúde será administrado pela Secretaria Municipal de Saúde e Serviço Social – SMSSS, tendo o Secretário comoordenador dadespesa.
+**Parágrafo único** – O Fundo Municipal de Saúde será administrado pela Secretaria Municipal de Saúde e Serviço Social – SMSSS, tendo o Secretário como ordenador da despesa.
 
-**Art. 2º** - Os recursos do Fundo Municipal de Saúde serão geridosatravés da Junta de Administração, integrada por 3 (três) membros sob a supervisãodireta do Secretário Municipal de Saúde e Serviço Social.
+**Art. 2º** - Os recursos do Fundo Municipal de Saúde serão geridos através da Junta de Administração, integrada por 3 (três) membros sob a supervisão direta do Secretário Municipal de Saúde e Serviço Social.
 
 **§ 1º** - Os integrantes da Junta de Administração serão nomeados, juntamente com seus suplentes, pelo Prefeito Municipal, mediante indicação do Secretário Municipal de Saúde e Serviço Social, dentre os servidores da Secretaria.
 
-**§ 2º** - Os membros da Junta Administrativa, bem como os seus suplentes,terão mandatode 2 (dois) anos, permitida somente uma recondução consecutiva para qualquer cargo, como titular ou suplente, por igual período.
+**§ 2º** - Os membros da Junta Administrativa, bem como os seus suplentes,terão mandato de 2 (dois) anos, permitida somente uma recondução consecutiva para qualquer cargo, como titular ou suplente, por igual período.
 
 **Art. 3º** - São atribuições da Junta de Administração:
 
@@ -45,11 +47,11 @@ II – elaborar o Plano de Aplicação, a proposta orçamentária dos recursos d
 
 III – elaborar a prestação de contas da aplicação dos recursos do Fundo.
 
-**Art. 4º** - Os recursos destinados ao Fundo Municipal decontabilizados como Receita Orçamentária do Município.
+**Art. 4º** - Os recursos destinados ao Fundo Municipal de contabilizados como Receita Orçamentária do Município.
 
-**§ 1º** - Os recursos financeiros correspondentes ao Fundo serão movimentados através de conta bancária própria, em estabelecimento da rede oficial, denominadaFundoMunicipal de Saúde.
+**§ 1º** - Os recursos financeiros correspondentes ao Fundo serão movimentados através de conta bancária própria, em estabelecimento da rede oficial, denominada Fundo Municipal de Saúde.
 
-**§ 2º** - As importâncias necessárias às aplicações de recursos do Fundo serãorepassadas, observada a programação financeira de desembolso da Secretaria Fazenda – SMF, até 5 (cinco) dias após a solicitação do Secretário Municipal de Saúde e Serviço Social.
+**§ 2º** - As importâncias necessárias às aplicações de recursos do Fundo serão repassadas, observada a programação financeira de desembolso da Secretaria Fazenda – SMF, até 5 (cinco) dias após a solicitação do Secretário Municipal de Saúde e Serviço Social.
 
 **Art. 5º** - O Plano de Aplicação dos recursos do Fundo Municipal de Saúde será elaborado de acordo com a Lei de Diretrizes Orçamentárias e integrará o Orçamento anual.
 
@@ -57,7 +59,7 @@ III – elaborar a prestação de contas da aplicação dos recursos do Fundo.
 
 **Art. 7º** - O Executivo regulamentará a presente Lei Complementar no prazo de 30 (trinta) dias.
 
-**Art. 8º** - Fica autorizada a abertura de créditos adicionaisnecessários ao cumprimento desta Lei Complementar.
+**Art. 8º** - Fica autorizada a abertura de créditos adicionais necessários ao cumprimento desta Lei Complementar.
 
 **Art. 9º** - Esta Lei Complementar entra em vigor na data publicação.
 

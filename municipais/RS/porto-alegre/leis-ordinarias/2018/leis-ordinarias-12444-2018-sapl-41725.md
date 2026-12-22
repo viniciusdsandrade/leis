@@ -1,0 +1,88 @@
+---
+titulo: "Lei municipal nº 12.444, de 27 de julho de 2018"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "12444"
+data: "2018-07-27"
+ementa: "Cria o Programa Permanente de Prevenção de Acidentes e Violências Escolares no âmbito das escolas públicas da rede municipal de ensino."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1323/17/ Norma_12444_20180727_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_12444_20180727_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41725"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LEI%2012444%20CMPA.pdf"
+sha256_fonte: "8458d1ede4142dca91cc99165ba21ed20b7839a07de6f1a1f224059b4bf75cd2"
+sha256_texto: "4381946f34c379b92469644cc1e6b98ece0bd7f3fec41cd0222e313cb8514880"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 12.444, de 27 de julho de 2018
+
+LEI Nº 12.444, DE 27 DE JULHO DE 2018.
+
+Cria o Programa Permanente de Prevenção de Acidentes e Violências Escolares no âmbito das escolas públicas da rede municipal de ensino.
+
+O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.444, de 27 de julho de 2018, como segue:
+
+**Art. 1º** Fica criado o Programa Permanente de Prevenção de Acidentes e Violências Escolares no âmbito das escolas públicas da rede municipal de ensino.
+
+**Parágrafo único.** O Programa Permanente de Prevenção de Acidentes e Violências Escolares será operacionalizado por meio da instalação de Comissões Internas de Prevenção de Acidentes e Violências Escolares – CIPAVEs.
+
+**Art. 2º** São objetivos das CIPAVEs:
+
+I – observar as condições e as situações de risco de acidentes e violências na escola e em seus arredores;
+
+II – solicitar medidas para reduzir e eliminar as situações de risco de acidentes e violências;
+
+III – discutir sobre acidentes e violências ocorridos;
+
+IV – solicitar medidas que previnam a repetição de eventos semelhantes aos ocorridos; e
+
+V – estimular a mentalidade prevencionista na comunidade escolar.
+
+**Art. 3º** Para a consecução de seus objetivos, caberá às CIPAVEs:
+
+I – desenvolver trabalho de prevenção de acidentes e violências na escola, no lar, no trânsito e nas comunidades;
+
+II – identificar os locais de risco na escola e em seus arredores, fazendo seu mapeamento;
+
+III – definir a frequência e a gravidade de acidentes e violências na comunidade escolar;
+
+IV – averiguar circunstâncias e causas de acidentes e violências na escola;
+
+V – planejar e recomendar medidas de prevenção e acompanhar a sua execução;
+
+VI – estimular o interesse em segurança na comunidade escolar;
+
+VII – colaborar com a fiscalização e a observância dos regulamentos e das instruções relativas à limpeza e à conservação do prédio, das instalações e dos equipamentos da escola;
+
+VIII – promover programas de prevenção de acidentes e violências;
+
+IX – promover treinamento e atualização para os seus componentes; e
+
+X – realizar, semestralmente, estudo estatístico de acidentes e violências, divulgando-o na comunidade e comunicando-o às autoridades competentes.
+
+**Art. 4º** As CIPAVEs serão compostas por representantes de alunos, pais, professores, direção da escola e funcionários, respeitada a paridade e estando previsto 1 (um) suplente para cada titular.
+
+**Parágrafo único.** Independentemente de quórum mínimo, as CIPAVEs deliberarão acerca das demandas que forem de sua competência, devendo seus representantes zelar pela participação de todos os seus membros.
+
+**Art. 5º** Dentre os membros das CIPAVEs, serão eleitos 1 (um) presidente, 1 (um) vice-presidente, 1 (um) primeiro-secretário e 1 (um) segundo-secretário, e os demais serão considerados efetivos.
+
+**Parágrafo único.** Para cada dirigente das CIPAVEs, deverá haver 1 (um) suplente, que substituirá o titular em suas faltas eventuais ou em caso de desligamento.
+
+**Art. 6º** Caberá ao Executivo Municipal, por meio da Secretaria Municipal de Educação, regulamentar as CIPAVEs no prazo de 60 (sessenta) dias, contados da data de publicação desta Lei.
+
+**Parágrafo único.** A regulamentação disporá, inclusive, sobre o número de representantes referidos no art. 4º desta Lei e sobre o funcionamento das CIPAVEs.
+
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+CÂMARA MUNICIPAL DE PORTO ALEGRE, 1º DE AGOSTO DE 2018.
+
+Ver. Valter Nagelstein, Presidente.
+
+Registre-se e publique-se:
+
+Ver. Clàudio Janta, 1º Secretário.
+
+CCC/JPCP
+

@@ -11,34 +11,36 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001000352136/2
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38753"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_709_20130121_1.html"
 sha256_fonte: "956de4a042aa1280f1a72e8d4f491bd946c05a559bf6d19b877a59015292bed5"
-sha256_texto: "58679cd9b52d662ac009939bc12d8a7c7fc2ff90c79779562ca5e867f0bf627d"
+sha256_texto: "5fb45af811d4b4639ca17525a2edb0cef20bb88437959b2a257212ebe9654686"
 baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 709, de 21 de janeiro de 2013
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
 LEI COMPLEMENTAR Nº 709, DE 21 DE JANEIRO DE 2013.
 
-<table><tr><td></td><td>Altera o inc. XX do caput e inclui inc. III no § 2º do art. 21 da LeiComplementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina ostributos de competência do Município –, e alterações posteriores, dispondoacerca das bolsas de estudo concedidas pelos serviços de educação de ensinosuperior que especifica, para fins de cálculo do Imposto sobre Serviços deQualquer Natureza (ISSQN).</td></tr></table>
+<table><tr><td></td><td>Altera o inc. XX do caput e inclui inc. III no § 2º do art. 21 da Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, e alterações posteriores, dispondo acerca das bolsas de estudo concedidas pelos serviços de educação de ensino superior que especifica, para fins de cálculo do Imposto sobre Serviços de Qualquer Natureza (ISSQN).</td></tr></table>
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Faço saber que a Câmara Municipal aprovou eeu, no uso das atribuições que me confere o inciso II do artigo 94 da LeiOrgânica do Município, sanciono a seguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou eeu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc. XX docaput, e fica incluído inc. III no § 2°, conforme segue:
+**Art. 1º** No art. 21 da Lei Complementar nº 7,de 7 de dezembro de 1973, e alterações posteriores, fica alterado o inc. XX do caput, e fica incluído inc. III no § 2°, conforme segue:
 
 “Art. 21........................................................................................................................................................................................
 
-XX – serviços de educação de ensino superiortipificados no subitem 8.01 da lista de serviços anexa, prestados por entidadesautorizadas, reconhecidas ou credenciadas pelo Ministério da Educação, queofereçam curso na área de tecnologia, quando disponibilizarem ao MunicípioPorto Alegre bolsas de estudo equivalentes a no mínimo 4% (quatro por cento) donúmero total de suas matrículas, mediante convênio celebrado nos termos doDecreto Municipal nº 16.736, de 15 de julho de 2010, que regulamenta ascondições para a concessão das referidas bolsas para estudantes carentes,alterado pelo Decreto Municipal nº 16.961, de 9 de fevereiro de 2011: 2% (doispor cento);  
+XX – serviços de educação de ensino superior tipificados no subitem 8.01 da lista de serviços anexa, prestados por entidades autorizadas, reconhecidas ou credenciadas pelo Ministério da Educação, que ofereçam curso na área de tecnologia, quando disponibilizarem ao Município Porto Alegre bolsas de estudo equivalentes a no mínimo 4% (quatro por cento) do número total de suas matrículas, mediante convênio celebrado nos termos do Decreto Municipal nº 16.736, de 15 de julho de 2010, que regulamenta as condições para a concessão das referidas bolsas para estudantes carentes,alterado pelo Decreto Municipal nº 16.961, de 9 de fevereiro de 2011: 2% (dois por cento);  
 ...................................................................................................
 
 § 2°..............................................................................................................................................................................................
 
 III – VETADO.” (NR)
 
-**Art. 2º** Esta Lei Complementar entra em vigorna data de sua publicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 dejaneiro de 2013.
 

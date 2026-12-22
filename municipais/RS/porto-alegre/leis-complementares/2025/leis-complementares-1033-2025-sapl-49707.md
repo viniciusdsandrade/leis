@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "1033"
 data: "2025-01-21"
+ementa: "Disciplina e estrutura os novos quadros de cargos em comissão da Administração Direta, do Departamento Municipal de Habitação (DEMHAB), do Departamento Municipal de Limpeza Urbana (DMLU) e do Departamento Municipal de Previdência dos Servidores Públicos do Município de Porto Alegre (Previmpa), cria e extingue cargos em comissão, e dá outras providências."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; 24.0.000153274-6"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49707"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2025/49707/lc1033.pdf"
 sha256_fonte: "2f176109d33cfc45b20663956ae4c4dbbdba2310f8ad42dbd9f5d796d32c18b0"
-sha256_texto: "2fa4709132e51b74eecccd4e10db04b18832f25cbc80769d5f91ed61362de66e"
-baixado_em: "2026-12-07"
+sha256_texto: "689c967548a547da872973eaac58a050107a3a746f47019ebec80cc04327c83a"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 1.033, de 21 de janeiro de 2025
@@ -541,9 +542,7 @@ III – realizar pesquisas, elaborar relatórios técnicos e responsabilidade; g
 
 III – definir diretrizes, prioridades e metas da unidade; no âmbito das competências da unidade de trabalho.
 
-IV – acompanhar, executar, organizar, planejar, orientar e dirigir atividades e serviços de nível estratégico, de alta
-
-complexidade;
+IV – acompanhar, executar, organizar, planejar, orientar e dirigir atividades e serviços de nível estratégico, de alta complexidade;
 
 V – acompanhar, executar, planejar e dirigir projetos de alta complexidade;
 

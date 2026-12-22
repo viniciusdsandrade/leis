@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "463"
 data: "2001-01-23"
+ementa: "Altera a redação dos arts. 51, 68, 69, 70, 111, 159 e o Anexo 6 da Lei Com plementar nº 434, de 1º de dezembro de 1999 (PDDUA)."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 100058001/1905
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/31066"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20463.pdf"
 sha256_fonte: "5e26443efbdaab7f4c6ffc386ced7c2997ebfeed200830cc93746163e272f768"
-sha256_texto: "6567f178fad98571e6099b07e3896b0effdfb314e8190e877274d477e3dc5ced"
-baixado_em: "2026-12-07"
+sha256_texto: "48fcd24fa3be47b306a0cf545e787e7b5b393767b7ad83b0f23aef32e7b42419"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 463, de 23 de janeiro de 2001
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PROC. NU 3089/00 Câmara Municipal p.L.e.L. N° 020/00
 
@@ -27,7 +30,7 @@ n° 434, de 1 de dezembro de 1999 (PDDUA).
 
 O PRESIDENTE DA CÂMA:R ..4 MUNICIPAL DE PORTO AJ.EGRF.
 
-Faço saber, no uso das atribuições que me obriga o parágrafo T', do alt. 77, da Lei Or- gànica, que a Câmara Municipal manteve e eu promulgo dispositivo da Lei Complementar n° 463, àe 23 dejaneiro de 2001: .'
+Faço saber, no uso das atribuições que me obriga o parágrafo T', do alt. 77, da Lei Orgànica, que a Câmara Municipal manteve e eu promulgo dispositivo da Lei Complementar n° 463, àe 23 dejaneiro de 2001: .'
 
 " Art. 1.0 Acrescenta novo parágrafo ao art. 51 da Lei Complementar nO434, de TO de dezembro de 1999, renumerando o parágrafo único, como segue:
 

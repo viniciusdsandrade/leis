@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "305"
 data: "1993-12-21"
+ementa: "Dá nova redação ao art. 47 da Lei Complementar nº 07, de 07 de dezembro de ."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3604136041/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27406"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20305.pdf"
 sha256_fonte: "2d5749955240cba4fe9a3a730cc0b6cfc8f16b12dfcd093c4611e9318f60ce12"
-sha256_texto: "4664aa79d52d01c600717214d1279fa4ba70a82c062c4e0dd3c534aa398786aa"
-baixado_em: "2026-12-07"
+sha256_texto: "44cb05ca33f06d48370ed049d26f61f9dadc3543ed1ad07c0c596d7e0765a560"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 305, de 21 de dezembro de 1993
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 <:AMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 266 - FONE -28-00&5 PROC. Nº 2801/91 RIO GRANDE DO SUL PLCL Nº 53/91
 
@@ -39,13 +42,13 @@ D~ nova redaç~o ao art. 47 da Lei Complementar nº 07, de 07 de dezembro de 197
 
 **Art. 1º** - D~ nova redaç~o ao art. 47 da Lei Complementar nº 07, de 07 de dezembro de 1973, com a redaç~o da Lei Complementar nº 209, de 28 de dezembro de 1989, como segue: "Art. 47 - A taxa ser~ lançada por ocasi~o da localizaç~o e instalaç~o do estabelecimento, e, depois, trienalmente, no prazo estabelecido em calend~rio de arrecadação dos tributos municipais.
 
-**§ 1º** - A taxa ser~ devida integral e trienalmente, independentemente da data da abertura do estabelecimento, transferência do local ou qualquer alteraç~o contratual ou esta- tut~ria.
+**§ 1º** - A taxa ser~ devida integral e trienalmente, independentemente da data da abertura do estabelecimento, transferência do local ou qualquer alteraç~o contratual ou estatut~ria.
 
 **§ 2º** - VETADO.
 
 **§ 3º** - A taxa ser~ devida tantas vezes quantos estabelecimentos da pessoa fisica ou jurj dica.
 
-**§ 4** º - O lançarnento ~ feito simultaneamente com
+**§ 4 º** - O lançarnento ~ feito simultaneamente com
 
 ,
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "316"
 data: "1994-01-20"
+ementa: "ALTERA A LEI COMPLEMENTAR 43 (CAPITULO SOBRE PARCELAMENTO DO SOLO)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,15 +12,17 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3681436814/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27475"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20316.pdf"
 sha256_fonte: "7efaa1da1d8731a228681bfb185377c95b8fa429a8da3ef1455d9e153c8c4e69"
-sha256_texto: "3328be7df0cbe3ea02f798ca11d79d20cd780d181cfd93314d968549fb0c8d5a"
-baixado_em: "2026-12-07"
+sha256_texto: "107c6f705d96fa529f0d27987cef9b688c0ae7a88d5c506fa9329d4a33665d26"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 316, de 20 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ , ~R~. 3035!Q3 i·' -PLCt j~/g3 1!
 
-) / OC8 L/
+) / OC8 L/ I
 
 Acrescenta a letra "i" ao inciso 11 do artigo 139, dá nova redação ao Capitulo 111 da Lei Complementar nº 43, de 21 julho de 1979, e dá outras providências.
 
@@ -33,9 +36,7 @@ i) equipamentos municipais de abastecimento de agua e serviços de esgoto cloaca
 
 **Art. 2º** - O Capitulo 111 do Titulo 111 da 11 Parte da Lei Complementar nº 43, de 21 de julho de 1979, passa a vigorar com a seguinte redação: "CAPÍTULO 111 DO PARCELAMENTO DO SOLO
 
-##### SEÇÃO I DAS DISPOSIÇÕES GERAIS
-
-I Art. 173 - O parcelamento do solo para fins urba- ~os, em imóvel urbano ou imóvel rural, será procedido na forma ~esta Lei Complementar. L .. ... ..J
+##### SEÇÃO I DAS DISPOSIÇÕES GERAIS I I Art. 173 - O parcelamento do solo para fins urba- ~os, em imóvel urbano ou imóvel rural, será procedido na forma ~esta Lei Complementar. L .. ... ..J
 
 OC9
 
@@ -49,11 +50,11 @@ OC9
 
 § 1Q - O parcelamento do solo para fins urbanos será realizado na forma de loteamento, desmembramento, fracionamento e reparcelamento.
 
-**§ 2** Q - Consti tui forma de parcelamento do solo, para os efeitos desta Lei, a instituição de condomínios por unidades autônomas, nos termos do artigo 8Q da Lei Federal nQ 4591, de 16 de dezembro de 1964.
+§ 2Q - Constitui forma de parcelamento do solo, para os efeitos desta Lei, a instituição de condomínios por unidades autônomas, nos termos do artigo 8Q da Lei Federal nQ 4591, de 16 de dezembro de 1964.
 
 **Art. 177** - O pa:r;celamentode solo obedecerá às zonas de uso, aos padr~es urbanisticos dos Anexos 12 e 17 e ao traçado constante do Primeiro Plano Diretor de Desenvolvimento Urbano. Art. 178 - Fica vedado o parcelamento do solo, para fins urbanos:
 
-I - em terrenos alagadiços e sujeitos a inunda- ç~es antes de tomadas as providências para assegurar o escoamento das águas ou a proteção para as cheias e inundaç~es; 11 - em terrenos que tenham sido aterrados com fnaterial nocivo à saúde pública sem que sejam previamente sanea- ,:ios;
+I - em terrenos alagadiços e sujeitos a inundaç~es antes de tomadas as providências para assegurar o escoamento das águas ou a proteção para as cheias e inundaç~es; 11 - em terrenos que tenham sido aterrados com fnaterial nocivo à saúde pública sem que sejam previamente sanea- ,:ios; I
 
 L
 
@@ -81,7 +82,7 @@ V
 
 **§ 2º** - As vedações contidas neste artigo não se aplicam ao parcelamento do solo sob a forma de fracionamento, exceto a contida em seus incisos VIII e IX, as quais lhes sao - também aplicáveis.
 
-**§ 3º** - As vedações contidas neste artigo não se aplicam ao parcelamento do solo sob a forma de condominios por unidades autônomas que acederem em imóveis com superficie igual ou inferior ao módulo de fracionamento vigorante na Unidade Ter- ritoria1 de Planejamento de situação do imóvel, exceto as contidas nos seus incisos VI e IX, as quais lhes são também aplicáveis.
+**§ 3º** - As vedações contidas neste artigo não se aplicam ao parcelamento do solo sob a forma de condominios por unidades autônomas que acederem em imóveis com superficie igual ou inferior ao módulo de fracionamento vigorante na Unidade Territoria1 de Planejamento de situação do imóvel, exceto as contidas nos seus incisos VI e IX, as quais lhes são também aplicáveis.
 
 **§ 4º** - As vedações contidas no inciso IX não se aplicam nos casos de desmembramentos e fracionamentos de imóveis com frente para vias projetadas que sejam de dominio público, nas quais forem efetuadas garantias na forma do artigo 195, com vistas a edificação.
 
@@ -95,7 +96,7 @@ r:-.... tema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano
 
 **Art. 181** - Os projetos de parcelamento do solo a serem aprovados pelo Municipio deverão abranger o imóvel titulado em sua totalidade.
 
-**Parágrafo único** - Excetua-se do disposto neste artigo a parcela do imóvel abrangido por Área Funcional de Pre- servaçao Permanente nos termos do inciso VI do artigo 178.
+**Parágrafo único** - Excetua-se do disposto neste artigo a parcela do imóvel abrangido por Área Funcional de Preservaçao Permanente nos termos do inciso VI do artigo 178.
 
 SEÇÃO 11 DO LüTEAMENTO
 
@@ -109,7 +110,7 @@ SEÇÃO 11 DO LüTEAMENTO
 
 **Parágrafo único** - Os loteamentos deverão ser precedidos de avaliação de impacto urbanistico e ambiental, levando em conta particularmente a disponibilidade e repercussão sobre transporte público, acesso a escola e saneamento.
 
-**Art. 184** - Os loteamentos de interesse social exe cutados pelo Poder Público ou com sua interveniência, em Áreas Especiais de Interesse Social, terão como padrões urbanisticos aqueles especialmente estabelecidos pelo SMPCDU, com vistas a I -, I estimular construçoes de carater social. I § 1º - Nas AEIS 4, aplicam-se os padrões estabe- I lecidos na forma do caput deste artigo no interior dos "quartei- lJ:ões estruturadores". ..J
+**Art. 184** - Os loteamentos de interesse social exe cutados pelo Poder Público ou com sua interveniência, em Áreas Especiais de Interesse Social, terão como padrões urbanisticos aqueles especialmente estabelecidos pelo SMPCDU, com vistas a I -, I estimular construçoes de carater social. I § 1º - Nas AEIS 4, aplicam-se os padrões estabe- I lecidos na forma do caput deste artigo no interior dos "quarteilJ:ões estruturadores". ..J
 
 r:-....
 
@@ -135,7 +136,7 @@ a) a área destinada a rede viária que exceder aos gabaritos das vias RV. 111.1
 
 b) as áreas de equipamentos comunitários que exc~ derem ao limite estabelecido no Anexo 12.1;
 
-c) as áreas destinadas a implantação de equipamentos urbanos de abastecimento de água e serviço de esgoto cloa- I cal.
+c) as áreas destinadas a implantação de equipamentos urbanos de abastecimento de água e serviço de esgoto cloa- I cal. I I I
 
 L ..J
 
@@ -151,7 +152,7 @@ L ..J
 
 **§ 12** - No loteamento de parcela resul tante de desmembramento, aprovado a partir de 30 de julho de 1979, a reserva de área de destinação pública far-se-á na forma prevista, no "caput" deste artigo, mediante cômputo da destinação de área já ocorrida quando do desmembramento.
 
-**§ 22** - Na hipótese do somatório das áreas de destinação pública, as quais tenham sido dimensionadas com base nos padrões urbanisticos, não atingir o percentual de 35% (trinta e cinco por cento) a complementação de área, até este limite mínimo, far-se-á na forma de terrenos urbanizados, os quais serão descritos e caracterizados no projeto e memorial discritivo do loteamento, como lotes destinados à implantação da rede viária do Municipio ou equipamentos comunitários, na forma do artigo 188 e seu § 12, a critério do SMPCDU. I § 32 - Nos loteamentos executados com a interve- I niência do Poder Público e das entidades referidas no artigo
+**§ 22** - Na hipótese do somatório das áreas de destinação pública, as quais tenham sido dimensionadas com base nos padrões urbanisticos, não atingir o percentual de 35% (trinta e cinco por cento) a complementação de área, até este limite mínimo, far-se-á na forma de terrenos urbanizados, os quais serão descritos e caracterizados no projeto e memorial discritivo do loteamento, como lotes destinados à implantação da rede viária do Municipio ou equipamentos comunitários, na forma do artigo 188 e seu § 12, a critério do SMPCDU. I § 32 - Nos loteamentos executados com a interve- I niência do Poder Público e das entidades referidas no artigo I I
 
 L .... :J ~
 
@@ -161,25 +162,23 @@ U··1..5 -, J!
 
 8º, inciso IV da Lei Federal nº 4.380, de 21 de agosto de 1964 ou nas AEIS, os padrões previstos no Anexo 12.1 para os equipamentos comunitários poderão ser ajustados, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano, objetivando a sua adequação às caracteristicas e finalidades do empreendimento.
 
-**§ 4º** - No caso da AEIS 4, a redução a que se refere o § 3º somente será admitida quando constatada a disponibi- dade dos equipamentos comunitários nas áreas vizinhas.
+**§ 4º** - No caso da AEIS 4, a redução a que se refere o § 3º somente será admitida quando constatada a disponibidade dos equipamentos comunitários nas áreas vizinhas.
 
 **Art. 187** - O Executivo Municipal poderá, complementarmente, exigir, em cada loteamento, a reserva de faixa "non aedificandi" destinada a equipamentos urbanos vinculados aos serviços de sua competência.
 
-**§ 1** º - A faixa "non aedificandi" destinada a esgoto, quando canalizado, será proporcional ao dimensionamento da rede e deverá possibilitar conexões e acesso para manutenção pública.
+**§ 1 º** - A faixa "non aedificandi" destinada a esgoto, quando canalizado, será proporcional ao dimensionamento da rede e deverá possibilitar conexões e acesso para manutenção pública.
 
-**§ 2** º - É obrigatória a reserva de uma faixa "non aedificandi" de 15, OOm (quinze metros) de cada lado ao longo das águas correntes e dormentes e das faixas de dominio público das rodovias, ferrovias e dutos , salvo maiores exigênc ias de legislação especifica.
+**§ 2 º** - É obrigatória a reserva de uma faixa "non aedificandi" de 15, OOm (quinze metros) de cada lado ao longo das águas correntes e dormentes e das faixas de dominio público das rodovias, ferrovias e dutos , salvo maiores exigênc ias de legislação especifica.
 
-**§ 3** º - Os lotes originados de loteamentos, nos quais inc idam áreas "non aedificandi", deverão resul tar em dimen sões tais que permi tam a edificação.
+**§ 3 º** - Os lotes originados de loteamentos, nos quais inc idam áreas "non aedificandi", deverão resul tar em dimen sões tais que permi tam a edificação.
 
 **Art. 188** As áreas destinadas a equipamentos públicos comuni tários na forma prevista no artigo 185, sempre que forem insuficientes ou inadequadas às finalidades públicas previstas, sendo convenientes a sua relocalização, serão descritas e caracterizadas no projeto e memorial descritivo do loteamento, como lotes de terreno e por proposta do Sistema Municipal de Planejamento e Coordenação de Desenvolvimento Urbano, após desafetação, serem objeto de:
 
-I - permuta por outro imóvel situado na mesma Unidade Territorial de Planejamento - no caso de praça e escolas - e na Unidade Territorial Seccional, abrangida por seu raio I de influência - no caso de parques - cuja área seja considerada I suficiente ou adequada às finalidades públicas previstas;
-
-I ..... L -.J
+I - permuta por outro imóvel situado na mesma Unidade Territorial de Planejamento - no caso de praça e escolas - e na Unidade Territorial Seccional, abrangida por seu raio I de influência - no caso de parques - cuja área seja considerada I suficiente ou adequada às finalidades públicas previstas; I I ..... L -.J
 
 11 - venda a terceiros, destinado o valor assim obtido exclusivamente ao pagamento do proprietário de outro imóvel, situado na mesma Unidade Territorial de Planejamento - no caso de praças e escolas - e na Unidade Territorial Seccional abrangida por seu raio de influência - no caso de parques - cuja área seja considerada suficiente ou adequada às finalidades públicas previstas.
 
-**§ 1º** - As áreas adquiridas na forma deste artigo terão a mesma destinação e utilização pública daquelas originariamente constantes do projeto e memorial descritivo do lotea- to.
+**§ 1º** - As áreas adquiridas na forma deste artigo terão a mesma destinação e utilização pública daquelas originariamente constantes do projeto e memorial descritivo do loteato.
 
 **§ 2º** - O disposto neste artigo e seu § 1º apli ca-se aos loteamentos efetuados após a vigência da Lei Municipal nº 1233, de 6 de janeiro de 1954, cujas áreas destinadas a praças e escolas tenham se revelado inadequadas a essas finalidades públicas. § 3º - A relocalização dos lotes destinados a equipamentos comunitários e à rede viária não ficará vinculada aos limites estabelecidos nos incisos I e 11 deste artigo, quando constatado, a crit~rio do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano, o atendimento, naqueles perlmetros, das carências relativas a esses equipamentos, pelas populações previstas com base nos padrões do Primeiro Pla~ no Diretor de Desenvolvimento Urbano.
 
@@ -187,9 +186,11 @@ I ..... L -.J
 
 parágrafo único À relocalização proposta na forma deste artigo aplicar-se-á o disposto nos incisos I e 11 do artigo 188, no que tange à delimitação da localização das áreas em questão, bem como o disposto em seus §§ 1º e 3º.
 
-**Art. 190** É de responsabilidade exclusiva do loteador a execução de redes de equipamentos para o abastecimen- Ito de água potável, energia el~trica e iluminação das vias pú-
+**Art. 190** É de responsabilidade exclusiva do loteador a execução de redes de equipamentos para o abastecimen- Ito de água potável, energia el~trica e iluminação das vias pú- I I I
 
 L
+
+I
 
 blicas, redes de drenagem pluvial, esgotos sanitários, pavimentação da rede viária, paisagismo das praças de acordo com as normas técnicas dos órgãos competentes e obras de demarcação de lotes e quadras, constantes dos projetos aprovados.
 
@@ -201,7 +202,7 @@ blicas, redes de drenagem pluvial, esgotos sanitários, pavimentação da rede v
 
 IV - condições físicas do sItio de implantação do loteamento.
 
-V - transitoriedade de utilização, tendo em vista futuro adensamento. I Art. 193 - O Municlpio poderá receber, mediante autorização legislativa, como execução de parte das obras, a
+V - transitoriedade de utilização, tendo em vista futuro adensamento. I Art. 193 - O Municlpio poderá receber, mediante autorização legislativa, como execução de parte das obras, a I I
 
 L ..... .J
 
@@ -215,9 +216,11 @@ I - o valor dessas mesmas áreas ou terrenos seja equivalente ao custo orçament
 
 **§ 1º** - Para a execução da rede viária e equipamen tos urbanos do loteamento, demarcação dos lotes, quadras e 10- gradouros, o prazo previsto não poderá exceder de 2 (dois) anos.
 
-**§ 2** º - Os prazos referidos neste artigo poderão ser prorrogados, quando requerido, ainda na sua vigência, tantas vezes quantas forem julgadas convenientes, a critério dos órgãos técnicos municipais, em função do dimensionamento ou estrutura das obras a executar e, a critério do SMPCDU nos casos de vias com função de ligação entre setores urbanos estruturados.
+**§ 2 º** - Os prazos referidos neste artigo poderão ser prorrogados, quando requerido, ainda na sua vigência, tantas vezes quantas forem julgadas convenientes, a critério dos órgãos técnicos municipais, em função do dimensionamento ou estrutura das obras a executar e, a critério do SMPCDU nos casos de vias com função de ligação entre setores urbanos estruturados. I I I I
 
 L -'
+
+I
 
 **§ 3º** - o Municipio poderá licenciar as edificações simultaneamente à execução das obras de urbanização, condicionado o fornecimento da Carta de Habitação à conclusão das obras vinculadas ao cronograma aprovado, com exceção dos lotes hipotecados ao Municipio.
 
@@ -233,13 +236,13 @@ IV - seguro garantia.
 
 I - o valor do bem oferecido para subhipoteca deve ser superior ao da divida garantida pela primeira hipoteca; 11 - comprovação pelo loteador, através de competente documentação, do comprometimento do imóvel, objeto de 10- teamento, em mútuo hipotecário, acordado com entidade administra tiva oficial, pública ou privada, que aplique diretamente seus investimentos próprios ou atue como agente financeiro da Caixa Econômica Federal ou outro órgão oficial federal que coordene o Sistema Financeiro da Habitação.
 
-**§ 3º** - A garantia prestada poderá ser liberada, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano, à medida em que forem entregues as obras, desde que não desfigure a efetiva garantia para o restante das obras. , § 4º - Não poderão ser dadas em garantia hipotecá ria as areas de destinação pública constantes do projeto de loteamento.
+**§ 3º** - A garantia prestada poderá ser liberada, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano, à medida em que forem entregues as obras, desde que não desfigure a efetiva garantia para o restante das obras. , § 4º - Não poderão ser dadas em garantia hipotecá ria as areas de destinação pública constantes do projeto de loteamento. I I I I
 
 L .J
 
-**§ 5** º - Fica dispensada a prestação de garantia prevista neste artigo, na implantação de loteamentos pelo Muni- c!pio.
+**§ 5 º** - Fica dispensada a prestação de garantia prevista neste artigo, na implantação de loteamentos pelo Munic!pio.
 
-**Art. 196** - O Executivo Municipal aprovará, atendidas todas as normas pertinentes em vigor, o loteamento, desme~ bramento ou fracionamento pretendido, no prazo de 90 (noventa) dias, contados da data de apresentação dos projetos urbanisticos e complementares, desde que, dentro deste prazo, sejam prestadas pelo loteador as garantias quanto à execução das obras projeta- das.
+**Art. 196** - O Executivo Municipal aprovará, atendidas todas as normas pertinentes em vigor, o loteamento, desme~ bramento ou fracionamento pretendido, no prazo de 90 (noventa) dias, contados da data de apresentação dos projetos urbanisticos e complementares, desde que, dentro deste prazo, sejam prestadas pelo loteador as garantias quanto à execução das obras projetadas.
 
 **§ 1º** - Na hipótese da documentação estar incompleta, ou se fazer necessária qualquer diligência, o prazo será contado da data em que a documentação for plenamente completada ou a diligência satisfatoriamente atendida.
 
@@ -251,7 +254,7 @@ L .J
 
 I - caducidade do ato administrativo de aprovação; 11 - cancelamento do registro de loteamento; 111 - alteração do loteamento registrado.
 
-**Art. 198** - O Município promoverá a notificação do loteador quando verificar que o loteamento não se acha licenciado ou foi executado em desacordo com os projetos aprovados.
+**Art. 198** - O Município promoverá a notificação do loteador quando verificar que o loteamento não se acha licenciado ou foi executado em desacordo com os projetos aprovados. I I I I
 
 L
 
@@ -273,7 +276,7 @@ SEÇÃO 111 DO DESMEMBRAMENTO
 
 **§ 3º** - A contribuição em áreas de destinação pública a que se refere o § 1º deste artigo pode, a critério do SMPCDU, ser convertida em moeda corrente nacional, cujo valor será destinado ao FMDU, observados os critérios de avaliação :estabelecidos pelo Poder Executivo Municipal, sendo que o paga- ,mento poderá ser feito até a concessão do habite-se em valor de- 'vidamente atualizado. L ..... -1
 
-r 15
+r 15 I
 
 **Art. 201** - É vedado o parcelamento do solo, sob a forma de desmembramento, na Área Urbana de Ocupação Intensiva, em imóveis com testada e área superiores , respectivamente, a 200,00m (duzentos metros) e 22.500,00m2 (vinte e dois mil metros quadrados) .
 
@@ -285,7 +288,7 @@ r 15
 
 I - aproveitamento da rede viária existente, sem que se abram novos logradouros públicos e sem que se prolonguem, modifiquem ou ampliem os já existentes; 11 - o imóvel a ser fracionado, quando si tuado na Área Urbana de Ocupação Intensiva e Extensiva, tenha área igualou inferior ao módulo de fracionamento vigorante na respe~ tiva Unidade Territorial de Planejamento, conforme disposto no Anexo 12.2 que acompanha esta Lei. 111 - o imóvel a ser fracionado, com qualquer área, tenha origem em loteamento aprovado a partir da vigência da Lei Municipal nº 1233, de 06 de janeiro de 1954, ou sob a forma de desmembramento, na forma prevista na Seção 111 deste Capitulo.
 
-**Parágrafo único** - Os lotes resultantes de fracionamento de lotes provenientes de desmembramento, na forma previs ta na Seção 111 deste Capi tulo, deverão atender os padrões do desmembramento no que se refere a proporcionalidade entre testa- da e profundidade. Art. 203 Considera-se também fracionamento, :desde que não implique em agravamento do traçado, do regime ur-
+**Parágrafo único** - Os lotes resultantes de fracionamento de lotes provenientes de desmembramento, na forma previs ta na Seção 111 deste Capi tulo, deverão atender os padrões do desmembramento no que se refere a proporcionalidade entre testada e profundidade. Art. 203 Considera-se também fracionamento, :desde que não implique em agravamento do traçado, do regime ur- I I
 
 L .J
 
@@ -299,7 +302,7 @@ a) dissolução da sociedade conjugal;
 
 b) sucessão "causa mortis";
 
-c) dissolução de sociedade ou associações consti- tu1das anteriormente à data de vigência da Lei Federal nº 6766, de 19 de dezembro de 1979;
+c) dissolução de sociedade ou associações constitu1das anteriormente à data de vigência da Lei Federal nº 6766, de 19 de dezembro de 1979;
 
 d) extinção de condomínio consti tuldo anteriormente à data da vigência da Lei Federal nº 6766, de 19 de dezembro de 1979;
 
@@ -307,7 +310,7 @@ IV - o parcelamento de imóvel com o objetivo de destacar parte do mesmo, o qual
 
 V - a divisão de imóvel, objetivando o posterior parcelamento por qualquer das formas nesta Lei admi tidas, de parcela ou parcelas resultantes, observado o disposto no artigo 181 e nas seguintes condições:
 
-a) a parcela ou a soma das parcelas destinadas para imediato aprovei tamento, bem como aquela sob a qual não se pretender alguma forma de parcelamento, não poderão ter área inferior a 5 (cinco) hectares na UTSI, com exceção das UTls que deverão observar área de 16 (dezesseis) hectares e 10 (dez) hec- Itares na UTSE;
+a) a parcela ou a soma das parcelas destinadas para imediato aprovei tamento, bem como aquela sob a qual não se pretender alguma forma de parcelamento, não poderão ter área inferior a 5 (cinco) hectares na UTSI, com exceção das UTls que deverão observar área de 16 (dezesseis) hectares e 10 (dez) hec- Itares na UTSE; I I I
 
 L
 
@@ -325,15 +328,13 @@ VI - o parcelamento do solo de imóvel com qualquer dimensão localizado na Áre
 
 I - um ou mais lotes originários, objeto de remem bramento, já esteja em desacordo com tais padrões; - 11 o remembramento e posterior fracionamento implique na formação de lotes mais próximos aos padrões vigentes do que os lotes originários.
 
-**§ 2** º - Do fracionamento previsto no artigo 203, inciso 111, não poderá resul tar maior número de lotes do que de condôminos, observada, em qualquer hipótese, frente para a via pública e testada e áreas mínimas, conforme os padrões estabelecidos no Anexo 12.1.
+**§ 2 º** - Do fracionamento previsto no artigo 203, inciso 111, não poderá resul tar maior número de lotes do que de condôminos, observada, em qualquer hipótese, frente para a via pública e testada e áreas mínimas, conforme os padrões estabelecidos no Anexo 12.1.
 
 ##### SEÇÃO V DO REPARCELAMENTO
 
 Art. 20S - O reparcelamento consiste na divisão de área resultante de remembramento, por qualquer das modalidades previstas nesta Lei.
 
-**§ 1** º - Considera-se remembramento a reunião de :imóveis em lotes maiores, destinados à edificação ou posterior Iparcelamento.
-
-L .....--1
+**§ 1 º** - Considera-se remembramento a reunião de :imóveis em lotes maiores, destinados à edificação ou posterior Iparcelamento. I L .....--1
 
 **§ 2º** - Aplica-se ao reparcelamento as disposições à modalidade de divisão do solo nele efetuado.
 
@@ -349,7 +350,7 @@ L .....--1
 
 **Parágrafo único** - Na hipótese em que a área remanescente nio atenda ~s dimensões mínimas definidas pelo regime urbanístico vigorante na Unidade Territorial de Planejamento de situaçio de imóvel e, nio havendo acerto com os proprietários dos lotes lindeiros, estas áreas serio destinadas ~:
 
-I - alienaçio a qualquer outro comprador, desde que fique demonstrada a possibilidade de edificaçio, nesta parcela, de um prédio autônomo; 11 - incorporaçio a logradouro público.
+I - alienaçio a qualquer outro comprador, desde que fique demonstrada a possibilidade de edificaçio, nesta parcela, de um prédio autônomo; 11 - incorporaçio a logradouro público. I I I I
 
 L
 
@@ -375,13 +376,11 @@ I - dimensões máximas de testada e área do imóvel objeto de instituição de
 
 111 - acesso à via pública, adequado ao trânsito de veiculos e de pedestres;
 
-IV - locais de estacionamento; V afastamentos minimos das edificações às vias de acesso;
-
-I VI - o plano d~ fachada das edificações, quando Ilimitar com os acessos, devera atender as disposições relativas :~~ artigo 51 da Lei Complementar nº 284, de 27 de outubro de.J 1J.Z192;
+IV - locais de estacionamento; V afastamentos minimos das edificações às vias de acesso; I I VI - o plano d~ fachada das edificações, quando Ilimitar com os acessos, devera atender as disposições relativas :~~ artigo 51 da Lei Complementar nº 284, de 27 de outubro de.J 1J.Z192;
 
 VII - destinação de áreas livres de uso comum para jardins, acessos, lazer e recreação, quando se tratar de condomi nios em imóveis com origem em loteamento anterior à Lei Munici: paI nº 1233, de 06 de janeiro de 1954, ou desmembramento anterior a Lei Complementar nº 43, de 30 de julho de 1979.
 
-**§ 1** º - Não estão sujei tos às dimensões máximas de testada e área os imóveis, objeto de instituição de condomínio por unidades autônomas, localizados em áreas do Município, onde a rede viária existente ou projetado tornar desnecessária aquela restrição, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano.
+**§ 1 º** - Não estão sujei tos às dimensões máximas de testada e área os imóveis, objeto de instituição de condomínio por unidades autônomas, localizados em áreas do Município, onde a rede viária existente ou projetado tornar desnecessária aquela restrição, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano.
 
 **§ 2º** Apl icam-se os disposi tivos de controle das edificações de acordo com os padrões do Anexo 12.3. ,
 
@@ -395,7 +394,7 @@ I - imóvel resul tante de loteamento efetuado na forma de legislação especifi
 
 IV - imóvel resultante do remembramento de imóveis com areas iguais ou inferiores ao módulo de fracionamento da respectiva Unidade Territorial de Planejamento.
 
-**§ 1º** - Equipara-se ao loteamento referido no inc! so I deste artigo, para os efeitos nele previstos, aquele onde tenha ocorrido destinação de área pública equivalente à exigida Ipela Lei Municipal nº 1233, de 06 de janeiro de 1954, ainda que Ianteriormente à data de sua entrada em vigor.
+**§ 1º** - Equipara-se ao loteamento referido no inc! so I deste artigo, para os efeitos nele previstos, aquele onde tenha ocorrido destinação de área pública equivalente à exigida Ipela Lei Municipal nº 1233, de 06 de janeiro de 1954, ainda que Ianteriormente à data de sua entrada em vigor. I I
 
 L ..... -.J
 
@@ -415,9 +414,11 @@ VI - as edificações deverão obedecer aos dispositivos de controle a elas rela
 
 **Art. 216** - A instituição de condomínio por unidades autônomas em Áreas Funcionais de Interesse Ambiental, quando permitida, além do disposto no artigo 212, deverá atender aos seguintes requisitos:
 
-I - vedação de execução de obras nos locais onde I ocorrerem elementos naturais significativos, em especial vegeta- lção, a serem preservados;
+I - vedação de execução de obras nos locais onde I ocorrerem elementos naturais significativos, em especial vegetalção, a serem preservados; I I
 
 L .... -..J
+
+I
 
 11 adequado afastamento entre as edificações constituidas em cada unidade autônoma, com vista à predominância dos elementos naturais significativos.
 
@@ -425,15 +426,15 @@ L .... -..J
 
 **Art. 217** Somente será admitida a edificação em imóveis resul tantes de parcelamento do solo, os quais apresentem titulo de propriedade devidamente matriculado no Cartório de Registro de Imóveis.
 
-**§ 1º** - Os imóveis que não atendam aos padrões ur- banisticos de parcelamento do solo estabelecidos pelo Primeiro Plano Diretor de Desenvolvimento Urbano, serão considerados efi- ficáveis desde que tenham frente para via pública. 2º - Considera-se via pública, para os efeitos § desta Lei, e, nomeadamente para efeito de implemento de condição para edificação de determinado lote, as vias integrantes da rede viária estabelecida pelo Primeiro Plano Diretor de Desenvolvimento Urbano, . efetivamente oficializadas pelo Poder Público Municipal, e os cursos d'água navegáveis, quando públicos.
+**§ 1º** - Os imóveis que não atendam aos padrões urbanisticos de parcelamento do solo estabelecidos pelo Primeiro Plano Diretor de Desenvolvimento Urbano, serão considerados efificáveis desde que tenham frente para via pública. 2º - Considera-se via pública, para os efeitos § desta Lei, e, nomeadamente para efeito de implemento de condição para edificação de determinado lote, as vias integrantes da rede viária estabelecida pelo Primeiro Plano Diretor de Desenvolvimento Urbano, . efetivamente oficializadas pelo Poder Público Municipal, e os cursos d'água navegáveis, quando públicos.
 
-**§ 3º** - A aprovação do estudo de viabilidade urba- nistica de loteamento ou desmembramento permi tirá, a cri tério do SMPCDU, a aprovação do projeto de edificação, caso em que o licenciamento da obra ficará condicionado:
+**§ 3º** - A aprovação do estudo de viabilidade urbanistica de loteamento ou desmembramento permi tirá, a cri tério do SMPCDU, a aprovação do projeto de edificação, caso em que o licenciamento da obra ficará condicionado:
 
 a) nos casos de loteamento, ao licenciamento do
 
 b) nos casos de desmembramento, à apresentação da matricula do lote com destinação pública em nome do Município.
 
-**Art. 218** - Fica vedada a edificação conforme o regime urbanistico da Unidade Terri torial de Planejamento aos imóveis com frente para as vias do tipo RV.III.3 e RV.III.4, com exceção dos usos de habitação unifamiliar, comércio, serviços e indústria de pequeno porte, desde que previstos no respectivo grupamento de atividades da Unidade Territorial de Pla- najamento.
+**Art. 218** - Fica vedada a edificação conforme o regime urbanistico da Unidade Terri torial de Planejamento aos imóveis com frente para as vias do tipo RV.III.3 e RV.III.4, com exceção dos usos de habitação unifamiliar, comércio, serviços e indústria de pequeno porte, desde que previstos no respectivo grupamento de atividades da Unidade Territorial de Planajamento.
 
 **§ 1º** - Poderá ser liberado o regime urbanístico previsto pelo Plano Diretor para o imóvel, a requerimento dos :interessados, quando as vias do tipo RV. 111,3 evoluírem para IRV.III.2. I ..... L .J
 
@@ -441,7 +442,9 @@ b) nos casos de desmembramento, à apresentação da matricula do lote com desti
 
 ~ • o•••••••••
 
-**§ 2** º - As obras previstas no § 1 º poderão ser custeadas pelos proprietários dos imóveis a serem beneficiados na alteração, conforme regulamentação em lei, sendo o mesmo critério utilizado para áreas que venham a mudar o regime urbanistico de habitação unifamiliar para habitação coletiva, a pedido dos interessados, e que necessi tem para tal fim complementação de obras viárias, de saneamento e equipamentos públicos.
+I
+
+**§ 2º** - As obras previstas no § 1º poderão ser custeadas pelos proprietários dos imóveis a serem beneficiados na alteração, conforme regulamentação em lei, sendo o mesmo critério utilizado para áreas que venham a mudar o regime urbanistico de habitação unifamiliar para habitação coletiva, a pedido dos interessados, e que necessi tem para tal fim complementação de obras viárias, de saneamento e equipamentos públicos.
 
 **Art. 219** - É permi tida a construção de prédio único de habi tação coletiva em imóveis resul tantes de parcel~ mento do solo efetuado sob a forma de desmembramento, anteriormente a 30 de julho de 1979, ou que, realizados no periodo de 30 de julho de 1979 a 20 de dezembro do mesmo ano, tenham obtido registro, com base na Circular nº 02/80-CGJ, de 15 de abril de 1980, da Corregedoria Geral da Justiça do Estado do Rio Grande do Sul, além de prédio destinado a habi tação unifamil iar e da insti tuição de condominio por unidades autônomas, consti tuidos por casas térreas ou assobradadas de habi tação unifamiliar, na forma do artigo 8º, letra "a", da Lei Federal nº 4591, de 16 de dezembro de 1964.
 
@@ -453,7 +456,7 @@ b) nos casos de desmembramento, à apresentação da matricula do lote com desti
 
 **Parágrafo único** - Equipara-se ao loteamento referido no caput deste artigo, para os efeitos nele previstos, aqu~ le onde tenha ocorrido destinação de área públ ica equivalente à exigida pela Lei Municipal nº 1233, de 06 de janeiro de 1954, I ainda que anteriormente à data de sua entrada em vigor. L .... :-J
 
-OS!
+OS! I
 
 **Art. 221** - Nos imóveis si tuados na Área Urbana de Ocupação, Extensiva, resultantes de parcelamento do solo efetuado sob a modalidade de loteamento ou desmembramento, na forma prevista, respectivamente, nas Seções 11 e 111 deste Capitulo, fica permitida:
 
@@ -463,7 +466,7 @@ I - que acederem em imóveis com superficie igual ou inferior ao módulo de frac
 
 **Art. 223** - A vedação de edificar prédio único não abrange prédios com outra destinação, os quais serão admitidos, em qualquer número, inclusive juntamente com o de habitação, desde que observado o regime urban:1.stico, em espec ial os dispositivos de controle da edificação vigorante na Unidade Territorial de Planejamento de situação do imóvel e os padrões da rede viária previstos no Anexo 17.1.
 
-**Art. 224** - As vias existentes que não atendam os gabaritos viários previstos no Anexo 17.2. serão classificadas, à cri tério do SMPCDU, nos gabari tos mais próximos, desde : que assegurada a funcionalidade proposta para a via e atendidas I as condições de pavimentação da pista.
+**Art. 224** - As vias existentes que não atendam os gabaritos viários previstos no Anexo 17.2. serão classificadas, à cri tério do SMPCDU, nos gabari tos mais próximos, desde : que assegurada a funcionalidade proposta para a via e atendidas I as condições de pavimentação da pista. I
 
 L ....:J
 
@@ -478,6 +481,8 @@ L ....:J
 **Art. 62** - Revogam-se as disposições em contrário .
 
 ,.. .• I\A,A..JO Sonia Be enlce Secretár"o do responde do.
+
+I I I I
 
 L .J
 
@@ -539,9 +544,9 @@ i i I ! ~J ... I
 
 101.'1lY4'MI o. E
 
-· . . . . . -. I I 2 ~ " ~ '.",r 1I1.,IUII<I MYlIUU' -- •• :.~ --,.. I
+· . ....-. I I 2 ~ " ~ '.",r 1I1.,IUII<I MYlIUU' -- •• :.~ --,.. I
 
-~::.::. nl.O'l 11lI1UI.nt ~
+~::.::. nl.O'l 11lI1UI.nt ~ I I
 
 L .J
 
@@ -579,17 +584,19 @@ UM 000 10000
 
 lIr.'[ 1111' -- ."~,,
 
+I I I I
+
 L
 
 ane;c;-I PADROES 12 PARA CONDOMINIOS POR UNIDADES AUTONOMAS
 
 =mds:-tCAS klC\ ~R&\"~ DE CCUP~ IIfI'INSIVI\ AAD. \_ DE rn;p~ txm;sr:,.
 
-~,""III!4JlIIa un r.1loo de pcote- çio I. 7.F. de .,. ..,..
+~,""III!4JlIIa un r.1loo de pcoteçio I. 7.F. de .,. ..,..
 
 :.::aç.io ••. ;ia Ia do ~ li. do
 
--- - -- - &a:A&.l1l\Q(G ••.•.••• rveçio
+------ &a:A&.l1l\Q(G ••.•.••• rveçio
 
 - \_"'te
 
@@ -621,11 +628,13 @@ ConCVI\_ .MUG \_ v\_ por-. oado ..- autã ••• (11 '-119&Il:tU"a nuc ICI'\o
 
 hvl••••.• t.aç.io Iba Uadco do doc:UvlAlada ) " - 111 ••••••• do.çÃo d. Ara. d. D•• th,.çÃo .Gbllc. lADPl • 1",6vel. COII or19•••• lot ••••• nto anterior 1·1.41 12JJ/S. ou d. d•• "'.lhbr••• nto Interior. vlt'net, d. LC43/". \_\_ çio d. An. d. D.nl".çÃo .úbUco lADPI • J ••6"IU eOIa 01'19' ••• lot •••• nto • p.rtir di Yl,'ncl1 41 lAi 121J/S. ou de d •••• lnbc•• nto na to"... pr ••. t.tl pel8 seção 111 do capitulo do parc.l\_nto do .010 d. r.c U/1' • • $.'UCDU •• ~.n1Aul O •• 101'••• Ir•••• lnlaal • fr.nt ••• ln1 ••• d.ntro do lntenl10 d •• te anlxo.
 
-AI • 1. do 11'6"." HF • M6dulo d. rraclon.",.ntol 1•. AM • Ar •• "1\_1"1 do Il1l6vIl '.r. o coapa:l•• nto .1.1-0 da SO,OO.0\1 nú•• ro d••• teclona.antoa da atl 50 valculo., a \_la d. IC"'O podar' t.r ),00 • 4. 1.r9url e 'et •• d•• te. VIlor •• "1'1 Ix!qid •• l.reJur. di ',OO~ 0\1 • crlt6rlo do IMfCDU. confor •• dl.po.l.çio •• projeto bolaõa. d •• !trap •••• ' •• " •• condl.çõo •• 1"1 ••• do d ••• """ ••••• 0. U 00 I . t
+AI • 1. do 11'6"." HF • M6dulo d. rraclon.",.ntol 1•. AM • Ar •• "1\_1"1 do Il1l6vIl '.r. o coapa:l•• nto .1.1-0 da SO,OO.0\1 nú•• ro d••• teclona.antoa da atl 50 valculo., a \_la d. IC"'O podar' t.r ),00 • 4. 1.r9url e 'et •• d•• te. VIlor •• "1'1 Ix!qid •• l.reJur. di ',OO~ 0\1 • crlt6rlo do IMfCDU. confor •• dl.po.l.çio •• projeto bolaõa. d•• !trap •••• ' •• " •• condl.çõo •• 1"1 ••• do d••• """ ••••• 0. U 00 I . t
 
-wrtur •• 1"•.•• do Ic•• ao de velculol d •• 00 • 400 ",.tro' •• r' d.12,50 • acea\_---ór'\_•• C~: 151 •••• 111 •••• L""'.rl'o do .t••t •••• nto 01 •• tlclon.",.ntol •• pr'dl0. lob piloU.
+wrtur •• 1"•.•• do Ic••ao de velculol d•• 00 • 400 ",.tro' •• r' d.12,50 • acea\_---ór'\_•• C~: 151 •••• 111 •••• L""'.rl'o do .t••t •••• nto 01 •• tlclon.",.ntol •• pr'dl0. lob piloU.
 
-::~ç!:.;:O ,,:::::íd::. 4:0 cr;;:;::~~o: ~;I::~~:.dO 1'1 •••• -.: •• "'1" p.r. cI41 un1414. lutõnam. ou U.' VIVI plll çld. 100 1"2 d. le•• eo.putl •• l no IneSlcl di .prov.u. ••• n - '=~~ú,,~od'l'io•••. ~"Illl"oa oa ••taelon••••.to. obe 1'8t6r 10' - I 111 •••• C\*a• .."•••••• 'pO". no I ••do Art.l,o 2LJ.
+::~ç!:.;:O ,,:::::íd::. 4:0 cr;;:;::~~o: ~;I::~~:.dO 1'1 •••• -.: •• "'1" p.r. cI41 un1414. lutõnam. ou U.' VIVI plll çld. 100 1"2 d. le•• eo.putl •• l no IneSlcl di .prov.u. ••• n - '=~~ú ,,~od'l'io•••.~"Illl"oa oa••taelon••••.to. obe 1'8t6r 10'- I 111 •••• C\*a• .."•••••• 'pO". no I ••do Art.l,o 2LJ.
+
+I I I
 
 L
 
@@ -633,7 +642,7 @@ L
 
 ~I I •
 
-. ; J I ; ! \ .. •i •i
+I . ; J I ; ! \ .. •i •i
 
 UBi
 
@@ -659,15 +668,13 @@ RV.I.J - CORREDOR DE TRANSPORTE
 
 I t... , !gOL. .\_. 1Il00 ,'00 ~ I
 
-I I t!IO •• !'O. t·'ODI\_'~ ..\_\_ •.. ·.. . \_.!.oll. ----t ..lOll\_j .. -\_·.90 . \_\_ -+\_J.'l!.~20-4-!.'! ..•. l'? •. I ~oo= -+- '!'.!?O\_ t 1!".-4. '\_' ''!''!! f OOO\_\_ -+. \_. \_\_ • ... \_ .. . --!'l.OO ... ... ".
+I I t!IO •• !'O. t·'ODI\_'~ ..\_\_ •.. ·.. . \_.!.oll. ----t ..lOll\_j .. -\_·.90 . \_\_ -+\_J.'l!.~20-4-!.'! ..•. l'? •. I ~oo= -+- '!'.!?O\_ t 1!".-4. '\_' ''!''!! f OOO\_\_ -+. \_. \_\_ • ... \_ .. . --!'l.OO ... ... ". I
 
 L ..J
 
 PADROESPARA PERFIS TRANSVERSA.IS
 
-I '''' I "O I'" I -+- \_\_ "-U I 100 I •ao I lU 1 •• 0
-
-I ''''~ .,. --\_ .• 4 · ..\_.\_\_-----'~I.~?O~ 1400 \_
+I '''' I "O I'" I -+-\_\_"-U I 100 I •ao I lU 1 •• 0 I I ''''~ .,. --\_ .• 4 · ..\_.\_\_-----'~I.~?O~ 1400 \_
 
 RV.lI.1.2 ••• \_ ••• ~ .•••.• , •• COMI CIQDwt. o. M'OU ~ ••••• -==.. U i rr••,.·... ..~~ I I ~f-W---fJQQ I '00 111I I 10A I ')o I "lI..-.~~ ~a~-t 4~\_-I-----\_-.\_.- .-.-I~.~-\_ ..\_-----.-.- ·\_------l Ull •. ..----...•\_ '-'0 .- -----t- .•. - ----
 
@@ -683,7 +690,7 @@ onoJlO PADROESPARA 17 PERFIS TRANSVERSAIS
 
 RV.m - REDE ,~ VIARIA LOCAL
 
-J
+J I
 
 +J-Ul 110 I'PA, 'k.--, 'OOt~1O ,'ft-.+. I ". I I I"
 
@@ -713,7 +720,7 @@ o~o 8n'!IlD
 
 ~~t ::::::::::::::::::':..DD.... ~ f -~ ., . i-ici.Õõ-"
 
-VIAS ESPECIAIS E ALTERNATIVAS SÃO AQUELAS QUE A CRITSRIo DO S.M.P.C.D.U., PODERÃO TER GABARITOS E PERFIS TRANSVERSAIS E LONGITUDINAIS DISTINTOS DOS SASICOS. CO~I VISTAS NOMEADAMENTB A: • manutenção da continuidade de vias existentes. • mudança da hierarquia de vias existentes em áreas já estruturadas. • adaptação às condições topográficas e geológicas do terreno. • preservação da paisagem quando da ocorrência de elementos naturais ou culturais significativos. - recuperação de loteamentos existentes sob responsabilidade do município • I - recuperação de núcleos deteriorados ou de subabitação. I • viabilização de funções específicas (transporte de massas, de I carga, ligações muuicipais e intermunicipais) •
+VIAS ESPECIAIS E ALTERNATIVAS SÃO AQUELAS QUE A CRITSRIo DO S.M.P.C.D.U., PODERÃO TER GABARITOS E PERFIS TRANSVERSAIS E LONGITUDINAIS DISTINTOS DOS SASICOS. CO~I VISTAS NOMEADAMENTB A: • manutenção da continuidade de vias existentes. • mudança da hierarquia de vias existentes em áreas já estruturadas. • adaptação às condições topográficas e geológicas do terreno. • preservação da paisagem quando da ocorrência de elementos naturais ou culturais significativos. - recuperação de loteamentos existentes sob responsabilidade do município • I - recuperação de núcleos deteriorados ou de subabitação. I • viabilização de funções específicas (transporte de massas, de I carga, ligações muuicipais e intermunicipais) • I
 
 L OB5: nm qualquer caso deve ser aS5cgurada a funcionalidade da 'hierarquia proposta poro a via.
 

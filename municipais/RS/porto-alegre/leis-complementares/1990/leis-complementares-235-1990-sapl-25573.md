@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 20249/1990 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25573"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20235.pdf"
 sha256_fonte: "dbcd383e24ae341ca050ec07eff03a03309591fda76bc80c3e6bf5f9bf83d17b"
-sha256_texto: "3c6c06e51b7f84916f9e67fe5789c870102ee273e70257fbcad85a5b38224ac9"
-baixado_em: "2026-12-07"
+sha256_texto: "33a00f6d1697396f1f3793e5cb73da865f4c0915c75378b85bd0ec6034e42b4a"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 235, de 19 de outubro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ?~~ /6<f~/F-o C' .. " ~ t. ~ \,- Y. ..•... l ',-, j •.
 

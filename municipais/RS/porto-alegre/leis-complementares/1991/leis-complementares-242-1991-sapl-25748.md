@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3284932849/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25748"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20242.pdf"
 sha256_fonte: "0c78bb34074740c3f28fc88b9839cf0b98df4a843aea942d36a7a85f95e18726"
-sha256_texto: "33346ae333652b88954695279e6a33ac830fe7780a09f728470181b3c0eb4ea5"
+sha256_texto: "3e8e7eb0f1c5bc13b125e2b60a7f958caaa61ee8430e927a036452b9b430f645"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 242, de 09 de janeiro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 • " ,,' • I '" (~
 
