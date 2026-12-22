@@ -321,8 +321,13 @@ def render_runs(runs):
     s = re.sub(r" {2,}", " ", s).strip()
     s = re.sub(r"\*\*\s*\*\*", " ", s)  # negritos vazios / colados
     s = re.sub(r"###[A-Z0-9-]*@@@", "", s)
+    s = MARCA_DA_PUBLICACAO.sub(lambda m: "" if m[1] and m[2] else m[1] + m[2], s)
     s = s.replace("<<Anexo>>", "").replace("<<ANEXO>>", "").replace("<<ANEXOS>>", "")
     return s.strip()
+
+
+# "RET01+++", "REP01+++", "VET01+++": o rótulo interno da retificação, da republicação e do veto nas páginas do Senado
+MARCA_DA_PUBLICACAO = re.compile(r"^(\**)@?(?:RET|REP|VET)O?-?\d{0,3}\+{3,}\s*(\**)", re.I)
 
 
 def escape_inline(s):

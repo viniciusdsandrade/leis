@@ -25,6 +25,53 @@ class TextoIntegral(unittest.TestCase):
         errata = {'contentUrl': 'https://normas.leg.br/errata', 'version': 'Intermediate', 'datePublished': '2000-02-01'}
         self.assertEqual(f.escolher_texto({'encoding': [original, errata]}), original)
 
+    PUBLICACOES = [{'contentUrl': 'https://normas.leg.br/api/binario/' + c, 'version': v, 'datePublished': d, 'name': n} for c, v, d, n in [
+        ('b', 'Intermediate', '2011-12-12', 'Retificação [Lei nº 1 de 08/12/2011] (Seq. 1) [Diário Oficial da União  de 12/12/2011] (p. 2, col. 1)'),
+        ('a', 'Original', '2011-12-09', 'Publicação Original [Lei nº 1 de 08/12/2011]  [Diário Oficial da União  de 09/12/2011] (p. 1, col. 1)'),
+        ('d', 'Intermediate', '2012-07-08', 'Publicação de Veto Parcialmente Rejeitado [Lei nº 1 de 08/12/2011]  [Diário Oficial da União - Edição Extra  de '
+                                            '08/07/2012 - nº 128-B] (p. 1, col. 1)'),
+        ('c', 'Intermediate', '2012-01-05', 'Republicação Integral [Lei nº 1 de 08/12/2011] (Seq. 2) [Diário Oficial da União  de 05/01/2012] (p. 5, col. 1)')]]
+
+    def test_a_norma_inteira_e_o_que_saiu_depois_dela(self):
+        def lidos(meta):
+            escolhido = f.escolher_texto(meta)
+            return [e['contentUrl'][-1] for e in [escolhido] + f.publicacoes_posteriores(meta, escolhido)]
+        b, a, d, c = self.PUBLICACOES
+        self.assertEqual(lidos({'encoding': [b, a, d, c]}), ['c', 'd'])  # a republicação já traz a retificação anterior a ela
+        self.assertEqual(lidos({'encoding': [d, b, a]}), ['a', 'b', 'd'])
+        self.assertEqual(lidos({'encoding': [d, b, a, {**a, 'version': 'Current', 'contentUrl': 'https://normas.leg.br/api/binario/v'}]}), ['v'])
+        self.assertEqual(lidos({'encoding': b}), ['b'])
+
+    def test_nome_da_publicacao_posterior(self):
+        self.assertEqual([f.nome_da_publicacao(e) for e in self.PUBLICACOES[::2]], [
+            'Retificação (Diário Oficial da União de 12/12/2011, p. 2, col. 1)',
+            'Publicação de veto parcialmente rejeitado (Diário Oficial da União - Edição Extra de 08/07/2012 - nº 128-B, p. 1, col. 1)'])
+
+    def test_a_retificacao_vem_depois_do_texto_da_lei(self):
+        d = {'tipo': 'LEI-n', 'numero': '1', 'dataassinatura': '08/12/2011', 'normaNome': 'Lei nº 1 de 08/12/2011', 'norma': 'LEI-1-2011-12-08',
+             'id': 'fixture', 'ementa': 'Fixa normas.'}
+        paginas = {'a': '<p>LEI Nº 1</p><p>Art. 1º Fica criado.</p><p>Francisco Caetani</p>', 'b': '<p>RET01+++</p><p>RETIFICAÇÃO</p><p>leia-se: Francisco Gaetani.</p>'}
+        for publicacoes, esperado in ((self.PUBLICACOES[:2], 'ok'), (self.PUBLICACOES[:1], 'sem_texto')):
+            with self.subTest(esperado), tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')):
+                info = f.montar(d)
+                Path(info['md']).parent.mkdir(parents=True)
+                Path(info['md']).write_text('---\nversao_texto: "republicação/retificação"\n---\nRETIFICAÇÃO\n', encoding='utf-8')
+                meta = json.dumps({'legislationIdentifier': info['urn'], 'encoding': publicacoes}).encode()
+                with patch.object(f, 'http_get', lambda url, *a, **k: (200, meta if '/normas?' in url else paginas[url[-1]].encode())):
+                    status, _, motivo = f.processar(d, refazer_republicacao=True)
+                self.assertEqual(status, esperado)
+                texto = Path(info['md']).read_text(encoding='utf-8')
+                if esperado == 'ok':
+                    self.assertTrue(texto.endswith('---\n# Lei nº 1 de 08/12/2011\n\nLEI Nº 1\n\n**Art. 1º** Fica criado.\n\nFrancisco Caetani\n\n'
+                                                   '## Retificação (Diário Oficial da União de 12/12/2011, p. 2, col. 1)\n\nRETIFICAÇÃO\n\n'
+                                                   'leia-se: Francisco Gaetani.\n'), texto)
+                    self.assertIn('versao_texto: "original"\n', texto)
+                    self.assertIn('publicacoes_posteriores: "Retificação (Diário Oficial da União de 12/12/2011, p. 2, col. 1)"\n', texto)
+                    self.assertEqual(sorted(p.name for p in Path(info['fonte']).parent.iterdir()),
+                                     ['lei-1-2011-12-08.html.gz', 'lei-1-2011-12-08.posterior-1.html.gz'])
+                else:  # a fonte só tem a errata: o arquivo antigo fica, e a falta é registrada
+                    self.assertIn('só tem um trecho da norma: Retificação (', motivo['motivo'])
+
     def test_refazer_so_regrava_republicacao(self):
         with tempfile.TemporaryDirectory() as tmp:
             a = Path(tmp) / 'a.md'; b = Path(tmp) / 'b.md'

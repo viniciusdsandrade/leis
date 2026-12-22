@@ -152783,6 +152783,129 @@
           "maior_imagem_bytes": 96
         }
       }
+    },
+    {
+      "path": "federal/decretos/2000/dec-3476-2000-05-22.md",
+      "sha256_md": "909e7a4bdc4919ebc7ca6868673205a828575f3e320d91c41c6799c5fb4e6f17",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+      "evidencia": {
+        "manifesto": "federal/_anexo_pendente.jsonl",
+        "sha256_manifesto": "51f44119e7647d116c3990494ea38147e8adc5787130cb7b2321b1aabc52507a",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/decreto/d3476.htm",
+        "sha256_fonte": "42d77a8af6b38666881bf1dc7b50844c3a5d4a2fc6ce77e9ea7effc3e8423e4b",
+        "regra": "--anexo-pendente",
+        "trecho": {
+          "anexos": [
+            "AND3476-00.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2001/dec-4070-2001-12-28.md",
+      "sha256_md": "080ab50e058e92b2b9d273bfa2fc83dedb266f01f552f0db56b91347cc71e44c",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+      "evidencia": {
+        "manifesto": "federal/_anexo_pendente.jsonl",
+        "sha256_manifesto": "51f44119e7647d116c3990494ea38147e8adc5787130cb7b2321b1aabc52507a",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/decreto/2001/d4070.htm",
+        "sha256_fonte": "3d923e2e72db6de431d6c73d4e71a04e845d8180d9dc722da7566f44129474c4",
+        "regra": "--anexo-pendente",
+        "trecho": {
+          "anexos": [
+            "ANparte1D4070-01.doc"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2005/dec-5641-2005-12-26.md",
+      "sha256_md": "f3cfd1e4b8997f9bc1521d12c8507d720671ef9081a02df4c72fa801bb17fd72",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "4088d712aa5d0a6360e46a0b20c9cec36cdbc43db27575bb4ee5dcebcb37dda6",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/decreto/d5641.htm",
+        "sha256_fonte": "2f386bde88cf4b33ae6b2414cb7c16c906dd4c8016e0cb7c97cc38a3e7232381",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 21
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2006/dec-6006-2006-12-28.md",
+      "sha256_md": "6c4ec7a54e19359b6d2d1c6f0c8de2d252c06179134d2d76416d80fc05ed7d18",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "4088d712aa5d0a6360e46a0b20c9cec36cdbc43db27575bb4ee5dcebcb37dda6",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d6006.htm",
+        "sha256_fonte": "cfb00eb1d4a27e2b243e05ee01ec1f1770f9812d694a7b7f4baab567b4be1798",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 22
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2011/dec-7660-2011-12-23.md",
+      "sha256_md": "d895c9fca1f605215e90f5798856df43410d22e55cdbfdca6bf43e2e4884a251",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+      "evidencia": {
+        "manifesto": "federal/_anexo_pendente.jsonl",
+        "sha256_manifesto": "51f44119e7647d116c3990494ea38147e8adc5787130cb7b2321b1aabc52507a",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7660.htm",
+        "sha256_fonte": "4efbb1820d516d74ddd6aa2c0dd02363b2a0865f3310f999f47de6dc9c320a71",
+        "regra": "--anexo-pendente",
+        "trecho": {
+          "anexos": [
+            "And7660.doc"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2018/dec-9539-2018-10-24.md",
+      "sha256_md": "02d8763f326959db0005e8f20385d43912c9efb9c77678a0a48b77cb36059123",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+      "evidencia": {
+        "manifesto": "federal/_anexo_pendente.jsonl",
+        "sha256_manifesto": "51f44119e7647d116c3990494ea38147e8adc5787130cb7b2321b1aabc52507a",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9539.htm",
+        "sha256_fonte": "e9d940be04e759e52eafbbbb351e1e0561abbcf36eb305a8df173b1a23e3b09c",
+        "regra": "--anexo-pendente",
+        "trecho": {
+          "anexos": [
+            "o anexo não está na página da fonte"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos/2019/dec-9745-2019-04-08.md",
+      "sha256_md": "993d1f4081d70b0b103211ac8de1ad567d71d8ba4c34b8ab342005d665377f17",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+      "evidencia": {
+        "manifesto": "federal/_anexo_pendente.jsonl",
+        "sha256_manifesto": "51f44119e7647d116c3990494ea38147e8adc5787130cb7b2321b1aabc52507a",
+        "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9745.htm",
+        "sha256_fonte": "52f071e97a1011ccd7580d8f7e10d0934757dcc75065763a229307f659cda1e0",
+        "regra": "--anexo-pendente",
+        "trecho": {
+          "anexos": [
+            "AnexoVId9745.htm",
+            "AnexoVIId9745.htm"
+          ]
+        }
+      }
     }
   ]
 }

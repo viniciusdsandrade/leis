@@ -1,0 +1,59 @@
+"""Leva para o registro de integralidade (pendencias_integralidade.py) os decretos federais gravados com uma lacuna.
+
+Os coletores (baixar_federal.py e baixar_decretos_planalto.py) anotam em `federal/_anexo_pendente.jsonl` o decreto cuja página não
+traz o anexo e em `federal/_conteudo_visual_pendente.jsonl` o que tem imagem na página. Aqui a anotação de cada decreto que está no
+acervo entra no registro com o SHA-256 do arquivo; a de um decreto já registrado por outro motivo não entra; e a que um dos dois
+arquivos deixou de ter, porque o texto foi completado, sai do registro.
+
+    python3 scripts/registrar_lacunas_federais.py
+"""
+import datetime as dt
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pendencias_integralidade  # noqa: E402
+
+REGRAS = {
+    "federal/_anexo_pendente.jsonl": (
+        "suplemento_ausente_na_transcricao",
+        "O decreto remete a um anexo que a página da fonte não traz, ou que está num arquivo sem texto legível: o arquivo traz o decreto sem ele.",
+        "--anexo-pendente"),
+    "federal/_conteudo_visual_pendente.jsonl": (
+        "conteudo_visual_sem_transcricao",
+        "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+        "--visual-pendente"),
+}
+
+
+def atualizar(raiz, data):
+    """(entradas novas, entradas retiradas) no registro da árvore `raiz`."""
+    raiz = Path(raiz)
+    pendentes = pendencias_integralidade.ler(raiz)
+    anotados = {}
+    for manifesto, (estado, motivo, opcao) in REGRAS.items():
+        arquivo = raiz / manifesto
+        bruto = arquivo.read_bytes() if arquivo.exists() else b""
+        for linha in bruto.decode("utf-8").splitlines():
+            r = json.loads(linha)
+            md = raiz / r["path"]
+            if r["path"] in anotados or not md.exists():
+                continue
+            evidencia = {"manifesto": manifesto, "sha256_manifesto": hashlib.sha256(bruto).hexdigest(), "fonte": r["url"],
+                         "sha256_fonte": r["sha256_html"], "regra": opcao,
+                         "trecho": {k: r[k] for k in ("anexos", "remissao", "imagens", "maior_imagem_bytes") if r.get(k) is not None}}
+            anotados[r["path"]] = {"path": r["path"], "sha256_md": hashlib.sha256(md.read_bytes()).hexdigest(),
+                                   "estado": r.get("estado") or estado, "motivo": r.get("motivo") or motivo, "evidencia": evidencia}
+    daqui = {x["path"] for x in pendentes if x["evidencia"].get("manifesto") in REGRAS}
+    ficam = [x for x in pendentes if x["path"] not in daqui or x["path"] in anotados]
+    registrados = {x["path"] for x in ficam}
+    novos = [anotados[p] for p in sorted(anotados) if p not in registrados]
+    pendencias_integralidade.gravar(raiz, ficam + novos, data)
+    return novos, sorted(daqui - set(anotados))
+
+
+if __name__ == "__main__":
+    novos, retirados = atualizar(Path(__file__).resolve().parent.parent, dt.date.today())
+    print(f"{len(novos)} decretos novos no registro de integralidade; {len(retirados)} saíram dele")

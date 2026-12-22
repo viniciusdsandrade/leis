@@ -23,5 +23,11 @@ class ListaNumerada(unittest.TestCase):
         self.assertEqual(convert('<ol><li> </li></ol><p>depois</p>'), "depois\n")  # item vazio não numera o parágrafo seguinte
 
 
+class RotuloInterno(unittest.TestCase):
+    def test_marcas_do_sistema_do_senado(self):
+        self.assertEqual(convert('<p>###LEI-000001-0-000-08-12-2011-PUB-01@@@</p><p>RET01+++</p><p><b>REP01+++</b></p><p><b>VET01+++ Lei</b></p>'
+                                 '<p>C+++ e RET</p>'), "**Lei**\n\nC+++ e RET\n")
+
+
 if __name__ == "__main__":
     unittest.main()
