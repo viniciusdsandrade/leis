@@ -5,27 +5,21 @@ tipo: "Súmula"
 numero: "345"
 data: 2003-11-21
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 345 do TST
 
-SUM-345 BANDEPE. REGULAMENTO INTERNO DE PESSOAL
-NÃO CONFERE ESTABILIDADE AOS EMPREGADOS (man-
-tida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+**SUM-345 BANDEPE. REGULAMENTO INTERNO DE PESSOAL NÃO CONFERE ESTABILIDADE AOS EMPREGADOS (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003**
 
-A-105
-Súmulas
+O Regulamento Interno de Pessoal (RIP) do Banco do Estado de Pernambuco - BANDEPE, na parte que trata de seu regime disciplinar, não confere estabilidade aos seus empregados.
 
-O Regulamento Interno de Pessoal (RIP) do Banco do Estado de Per-
-nambuco - BANDEPE, na parte que trata de seu regime disciplinar,
-não confere estabilidade aos seus empregados.
-Histórico:
-Redação original - Res. 54/1996, DJ 19, 22 e 23.04.1996 - Republicada DJ 09, 10
-e 13.05.1996
-Nº 345 Bandepe – Regulamento interno de pessoal não confere estabilidade aos
-empregados.
-O Regulamento Interno de Pessoal (RIP) do Banco do Estado de Pernambuco -
-BANDEPE, na parte que trata do seu regime disciplinar, não confere estabili-
-dade em favor dos seus empregados.
+## Histórico
+
+Redação original - Res. 54/1996, DJ 19, 22 e 23.04.1996 - Republicada DJ 09, 10 e 13.05.1996
+
+*Nº 345 Bandepe – Regulamento interno de pessoal não confere estabilidade aos empregados.*
+
+*O Regulamento Interno de Pessoal (RIP) do Banco do Estado de Pernambuco - BANDEPE, na parte que trata do seu regime disciplinar, não confere estabilidade em favor dos seus empregados.*

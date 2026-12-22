@@ -3,40 +3,35 @@ titulo: "Súmula nº 392 do TST"
 tribunal: "TST"
 tipo: "Súmula"
 numero: "392"
-data: 2015-10-27
+data: 2015-10-29
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 392 do TST
 
-SUM-392 DANO MORAL E MATERIAL. RELAÇÃO DE TRABA-
-LHO. COMPETÊNCIA DA JUSTIÇA DO TRABALHO (reda-
-ção alterada na sessão do Tribunal Pleno realizada em
-27.10.2015) - Res. 200/2015, DEJT divulgado em 29.10.2015 e 03 e
-04.11.2015
+**SUM-392 DANO MORAL E MATERIAL. RELAÇÃO DE TRABALHO. COMPETÊNCIA DA JUSTIÇA DO TRABALHO (redação alterada na sessão do Tribunal Pleno realizada em 27.10.2015 - Res. 200/2015, DEJT divulgado em 29.10.2015 e 03 e 04.11.2015). – Entendimento reafirmado no IRR nº 224.**
 
-A-124
-Súmulas
+Nos termos do art. 114, inc. VI, da Constituição da República, a Justiça do Trabalho é competente para processar e julgar ações de indenização por dano moral e material, decorrentes da relação de trabalho, inclusive as oriundas de acidente de trabalho e doenças a ele equiparadas, ainda que propostas pelos dependentes ou sucessores do trabalhador falecido.
 
-Nos termos do art. 114, inc. VI, da Constituição da República, a Justi-
-ça do Trabalho é competente para processar e julgar ações de indeni-
-zação por dano moral e material, decorrentes da relação de trabalho,
-inclusive as oriundas de acidente de trabalho e doenças a ele equipa-
-radas, ainda que propostas pelos dependentes ou sucessores do traba-
-lhador falecido.
-Histórico:
+**IRR-224 DANO MORAL E MATERIAL. RELAÇÃO DE TRABALHO. COMPETÊNCIA DA JUSTIÇA DO TRABALHO. (RR-0000146-58.2022.5.05.0017, Tribunal Pleno, publicado em 02.09.2025, rel. Min. Aloysio Silva Corrêa da Veiga)**
+
+Nos termos do art. 114, inc. VI, da Constituição da República, a Justiça do Trabalho é competente para processar e julgar ações de indenização por dano moral e material, decorrentes da relação de trabalho, inclusive as oriundas de acidente de trabalho e doenças a ele equiparadas, ainda que propostas pelos dependentes ou sucessores do trabalhador falecido.
+
+## Histórico
+
 Nova redação - Res. 193/2013, DEJT divulgado em 13, 16 e 17.12.2013
-Nº 392 Dano moral e material. Relação de trabalho. Competência da Justiça do
-Trabalho
-Nos termos do art. 114, inc. VI, da Constituição da República, a Justiça do Traba-
-lho é competente para processar e julgar ações de indenização por dano moral e
-material, decorrentes da relação de trabalho, inclusive as oriundas de acidente de
-trabalho e doenças a ele equiparadas.
+
+*Nº 392 Dano moral e material. Relação de trabalho. Competência da Justiça do Trabalho*
+
+Nos termos do art. 114, inc. VI, da Constituição da República, a Justiça do Trabalho é competente para processar e julgar ações de indenização por dano moral e material, decorrentes da relação de trabalho, inclusive as oriundas de acidente de trabalho e doenças a ele equiparadas.
+
 Redação original (conversão da Orientação Jurisprudencial nº 327 da SBDI-I)
+
 - Res. 129/2005, DJ 20, 22 e 25.04.2005
-Nº 392 Dano moral. Competência da Justiça do Trabalho
-Nos termos do art. 114 da CF/1988, a Justiça do Trabalho é competente para
-dirimir controvérsias referentes à indenização por dano moral, quando decor-
-rente da relação de trabalho.(ex-OJ nº 327 da SBDI-I - DJ 09.12.2003)
+
+*Nº 392 Dano moral. Competência da Justiça do Trabalho*
+
+*Nos termos do art. 114 da CF/1988, a Justiça do Trabalho é competente para dirimir controvérsias referentes à indenização por dano moral, quando decorrente da relação de trabalho.(ex-OJ nº 327 da SBDI-I - DJ 09.12.2003)*

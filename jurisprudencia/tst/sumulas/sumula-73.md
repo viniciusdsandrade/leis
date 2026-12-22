@@ -5,21 +5,21 @@ tipo: "Súmula"
 numero: "73"
 data: 2003-11-21
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 73 do TST
 
-SUM-73 DESPEDIDA. JUSTA CAUSA (nova redação) - Res. 121/2003,
-DJ 19, 20 e 21.11.2003
-A ocorrência de justa causa, salvo a de abandono de emprego, no de-
-curso do prazo do aviso prévio dado pelo empregador, retira do em-
-pregado qualquer direito às verbas rescisórias de natureza indenizató-
-ria.
-Histórico:
+**SUM-73 DESPEDIDA. JUSTA CAUSA (nova redação) - Res. 121/2003, DJ 19, 20 e 21.11.2003**
+
+A ocorrência de justa causa, salvo a de abandono de emprego, no decurso do prazo do aviso prévio dado pelo empregador, retira do empregado qualquer direito às verbas rescisórias de natureza indenizatória.
+
+## Histórico
+
 Redação original - RA 69/1978, DJ 26.09.1978
-Nº 73 Falta grave.
-Falta grave, salvo a de abandono de emprego, praticada pelo empregado no
-decurso do prazo do aviso prévio dado pelo empregador, retira àquele qualquer
-direito a indenização
+
+*Nº 73 Falta grave.*
+
+*Falta grave, salvo a de abandono de emprego, praticada pelo empregado no decurso do prazo do aviso prévio dado pelo empregador, retira àquele qualquer direito a indenização*

@@ -5,40 +5,23 @@ tipo: "Súmula"
 numero: "456"
 data: 2016-08-26
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 456 do TST
 
-SUM-456 REPRESENTAÇÃO. PESSOA JURÍDICA. PROCURAÇÃO.
-INVALIDADE. IDENTIFICAÇÃO DO OUTORGANTE E DE
-SEU REPRESENTANTE. (inseridos os itens II e III em decor-
-rência do CPC de 2015) - Res. 211/2016, DEJT divulgado em 24,
-25 e 26.08.2016
-I - É inválido o instrumento de mandato firmado em nome de pessoa
-jurídica que não contenha, pelo menos, o nome do outorgante e do
-signatário da procuração, pois estes dados constituem elementosque
-os individualizam.
-II – Verificada a irregularidade de representação da parte na instância
-originária, o juiz designará prazo de 5 (cinco) dias para que seja sana-
-do o vício. Descumprida a determinação, extinguirá o processo, sem
-resolução de mérito, se a providência couber ao reclamante, ou consi-
-derará revel o reclamado, se a providência lhe couber (art. 76, § 1º, do
-CPC de 2015).
-III – Caso a irregularidade de representação da parte seja constatada
-em fase recursal, o relator designará prazo de 5 (cinco) dias para que
-seja sanado o vício. Descumprida a determinação, o relator não co-
-nhecerá do recurso, se a providência couber ao recorrente, ou deter-
-minará o desentranhamento das contrarrazões, se a providência cou-
-ber ao recorrido (art. 76, § 2º, do CPC de2015).
+**SUM-456 REPRESENTAÇÃO. PESSOA JURÍDICA. PROCURAÇÃO. INVALIDADE. IDENTIFICAÇÃO DO OUTORGANTE E DE SEU REPRESENTANTE. (inseridos os itens II e III em decorrência do CPC de 2015) - Res. 211/2016, DEJT divulgado em 24, 25 e 26.08.2016**
 
-A-148
-Súmulas
+I - É inválido o instrumento de mandato firmado em nome de pessoa jurídica que não contenha, pelo menos, o nome do outorgante e do signatário da procuração, pois estes dados constituem elementosque os individualizam.
 
-Histórico:
-Redação original - (conversão da Orientação Jurisprudencial nº 373 da SBDI-1
-com nova redação) – Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
-É inválido o instrumento de mandato firmado em nome de pessoa jurídica que
-não contenha, pelo menos, o nome do outorgante e do signatário da procura-
-ção, pois estes dados constituem elementos que os individualizam.
+II – Verificada a irregularidade de representação da parte na instância originária, o juiz designará prazo de 5 (cinco) dias para que seja sanado o vício. Descumprida a determinação, extinguirá o processo, sem resolução de mérito, se a providência couber ao reclamante, ou considerará revel o reclamado, se a providência lhe couber (art. 76, § 1º, do CPC de 2015).
+
+III – Caso a irregularidade de representação da parte seja constatada em fase recursal, o relator designará prazo de 5 (cinco) dias para que seja sanado o vício. Descumprida a determinação, o relator não conhecerá do recurso, se a providência couber ao recorrente, ou determinará o desentranhamento das contrarrazões, se a providência couber ao recorrido (art. 76, § 2º, do CPC de2015).
+
+## Histórico
+
+Redação original - (conversão da Orientação Jurisprudencial nº 373 da SBDI-1 com nova redação) – Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
+
+*É inválido o instrumento de mandato firmado em nome de pessoa jurídica que não contenha, pelo menos, o nome do outorgante e do signatário da procuração, pois estes dados constituem elementos que os individualizam.*

@@ -5,19 +5,17 @@ tipo: "Súmula"
 numero: "304"
 data: 2003-11-21
 revogada: false
-versao_texto: "caderno consolidado do tribunal"
-fonte: "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf"
-baixado_em: 2026-10-15
+versao_texto: "Livro de Súmulas, OJs e PNs do TST, edição de setembro de 2025"
+fonte: "https://www.tst.jus.br/documents/d/guest/livrointernet-12-rtf"
+sha256_fonte: "be8fb02abac17660e00b21190d6a56e0a1e6dfcbccb7aee2fc2b204861ad754e"
+baixado_em: 2026-12-21
 ---
 # Súmula nº 304 do TST
 
-SUM-304 CORREÇÃO MONETÁRIA. EMPRESAS EM LIQUIDA-
-ÇÃO. ART. 46 DO ADCT/CF (mantida) - Res. 121/2003, DJ 19,
-20 e 21.11.2003 e republicada DJ 25.11.2003
-Os débitos trabalhistas das entidades submetidas aos regimes de interven-
-ção ou liquidação extrajudicial estão sujeitos a correção monetária desde o
-respectivo vencimento até seu efetivo pagamento, sem interrupção ou sus-
-pensão, não incidindo, entretanto, sobre tais débitos, juros de mora.
-Histórico:
-Redação original (revisão da Súmula nº 284) - Res. 2/1992, DJ 05, 12 e
-19.11.1992
+**SUM-304 CORREÇÃO MONETÁRIA. EMPRESAS EM LIQUIDAÇÃO. ART. 46 DO ADCT/CF (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003 e republicada DJ 25.11.2003**
+
+Os débitos trabalhistas das entidades submetidas aos regimes de intervenção ou liquidação extrajudicial estão sujeitos a correção monetária desde o respectivo vencimento até seu efetivo pagamento, sem interrupção ou suspensão, não incidindo, entretanto, sobre tais débitos, juros de mora.
+
+## Histórico
+
+Redação original (revisão da Súmula nº 284) - Res. 2/1992, DJ 05, 12 e 19.11.1992
