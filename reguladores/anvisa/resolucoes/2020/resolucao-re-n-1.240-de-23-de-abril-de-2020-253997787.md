@@ -12,12 +12,157 @@ edicao: "79"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.240-de-23-de-abril-de-2020-253997787"
 sha256_html_fonte: 819a81e7d9a86349c361066d660f372fd09f12650c18aa4f6c39b14830d30de3
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.240, de 23 de ABRIL de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.240, de 23 de ABRIL de 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Cancelar o registro sanitário de medicamentos, produtos biológicos e insumos farmacêuticos, ou de apresentações, conforme anexo;</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor a partir da data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >Aché Laboratórios Farmacêuticos S.A 60659463002992</p><p class="dou-paragraph" >rosuvastatina cálcica</p><p class="dou-paragraph" >SANCOL 25351.864264/2018-72 10/2029</p><p class="dou-paragraph" >10087 SIMILARES - CANCELAMENTO DE REGISTRO DO MEDICAMENTO - ANVISA 1226114/20-9</p><p class="dou-paragraph" >1.0573.0727.001-6 24 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL/AL X 5</p><p class="dou-paragraph" >1.0573.0727.002-4 24 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL/AL X 10</p><p class="dou-paragraph" >1.0573.0727.003-2 24 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL/AL X 15</p><p class="dou-paragraph" >1.0573.0727.004-0 24 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL/AL X 30</p><p class="dou-paragraph" >1.0573.0727.005-9 24 Meses</p><p class="dou-paragraph" >20 MG COM REV CT BL AL/AL X 5</p><p class="dou-paragraph" >1.0573.0727.006-7 24 Meses</p><p class="dou-paragraph" >20 MG COM REV CT BL AL/AL X 10</p><p class="dou-paragraph" >1.0573.0727.007-5 24 Meses</p><p class="dou-paragraph" >20 MG COM REV CT BL AL/AL X 15</p><p class="dou-paragraph" >1.0573.0727.008-3 24 Meses</p><p class="dou-paragraph" >20 MG COM REV CT BL AL/AL X 30</p><p class="dou-paragraph" >1.0573.0727.009-1 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 10</p><p class="dou-paragraph" >1.0573.0727.010-5 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 30</p><p class="dou-paragraph" >1.0573.0727.011-3 36 Meses</p><p class="dou-paragraph" >40 MG COM REV CT BL AL AL X 10</p><p class="dou-paragraph" >1.0573.0727.012-1 36 Meses</p><p class="dou-paragraph" >40 MG COM REV CT BL AL AL X 30</p><p class="dou-paragraph" >1.0573.0727.013-1 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 60</p><p class="dou-paragraph" >1.0573.0727.014-8 24 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL AL X 60</p><p class="dou-paragraph" >1.0573.0727.015-6 24 Meses</p><p class="dou-paragraph" >20 MG COM REV CT BL AL AL X 60</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EMS S/A 57507378000365</p><p class="dou-paragraph" >NITRATO DE TIAMINA + RIBOFLAVINA + CLORIDRATO DE PIRIDOXINA + NICOTINAMIDA + PANTOTENATO DE CÁLCIO</p><p class="dou-paragraph" >COMPLEXO B 12 25991.001074/80 11/2029</p><p class="dou-paragraph" >1373 ESPECIFICO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO DO MEDICAMENTO 0216495/17-7</p><p class="dou-paragraph" >1.0235.0242.010-8 24 Meses</p><p class="dou-paragraph" >5 MG + 2 MG + 2 MG + 20 MG + 3 MG COM REV CT FR PLAS OPC X 100</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOVA QUIMICA FARMACÊUTICA S/A 72593791000111</p><p class="dou-paragraph" >CLORIDRATO DE FEXOFENADINA 25351.035231/2003-36 04/2029</p><p class="dou-paragraph" >10833 GENÉRICO - CANCELAMENTO DE REGISTRO PARA ADEQUAÇÃO À RDC 31/2014 3545802/19-0</p><p class="dou-paragraph" >1.2675.0052.001-0 24 Meses</p><p class="dou-paragraph" >120 MG COM REV CT BL AL PLAS TRANS X 10</p><p class="dou-paragraph" >1.2675.0052.002-9 24 Meses</p><p class="dou-paragraph" >180 MG COM REV CT BL AL PLAS TRANS X 10</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOME DA EMPRESA AUTORIZAÇÃO/CADASTRO - UF</p><p class="dou-paragraph" >NOME DO INSUMO NUMERO DO PROCESSO</p><p class="dou-paragraph" >ROTA</p><p class="dou-paragraph" >VENCIMENTO NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >ASSUNTO DESCRIÇÃO</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CIFARMA CIENTÍFICA FARMACÊUTICA LTDA 1.01560-1</p><p class="dou-paragraph" >CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO 25351.335890/2019-37</p><p class="dou-paragraph" >001</p><p class="dou-paragraph" >03/2030 15.1560.0210.002-2 18 Meses</p><p class="dou-paragraph" >10368 INSUMOS FARMACÊUTICOS ATIVOS - CANCELAMENTO DE REGISTRO - ANVISA</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.240, de 23 de ABRIL de 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Cancelar o registro sanitário de medicamentos, produtos biológicos e insumos farmacêuticos, ou de apresentações, conforme anexo;
+
+**Art. 2º** Esta Resolução entra em vigor a partir da data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+COMPLEMENTO DIFERENCIAL DA APRESENTAÇÃO
+
+----------------------------
+
+Aché Laboratórios Farmacêuticos S.A 60659463002992
+
+rosuvastatina cálcica
+
+SANCOL 25351.864264/2018-72 10/2029
+
+10087 SIMILARES - CANCELAMENTO DE REGISTRO DO MEDICAMENTO - ANVISA 1226114/20-9
+
+1.0573.0727.001-6 24 Meses
+
+10 MG COM REV CT BL AL/AL X 5
+
+1.0573.0727.002-4 24 Meses
+
+10 MG COM REV CT BL AL/AL X 10
+
+1.0573.0727.003-2 24 Meses
+
+10 MG COM REV CT BL AL/AL X 15
+
+1.0573.0727.004-0 24 Meses
+
+10 MG COM REV CT BL AL/AL X 30
+
+1.0573.0727.005-9 24 Meses
+
+20 MG COM REV CT BL AL/AL X 5
+
+1.0573.0727.006-7 24 Meses
+
+20 MG COM REV CT BL AL/AL X 10
+
+1.0573.0727.007-5 24 Meses
+
+20 MG COM REV CT BL AL/AL X 15
+
+1.0573.0727.008-3 24 Meses
+
+20 MG COM REV CT BL AL/AL X 30
+
+1.0573.0727.009-1 36 Meses
+
+5 MG COM REV CT BL AL AL X 10
+
+1.0573.0727.010-5 36 Meses
+
+5 MG COM REV CT BL AL AL X 30
+
+1.0573.0727.011-3 36 Meses
+
+40 MG COM REV CT BL AL AL X 10
+
+1.0573.0727.012-1 36 Meses
+
+40 MG COM REV CT BL AL AL X 30
+
+1.0573.0727.013-1 36 Meses
+
+5 MG COM REV CT BL AL AL X 60
+
+1.0573.0727.014-8 24 Meses
+
+10 MG COM REV CT BL AL AL X 60
+
+1.0573.0727.015-6 24 Meses
+
+20 MG COM REV CT BL AL AL X 60
+
+----------------------------
+
+EMS S/A 57507378000365
+
+NITRATO DE TIAMINA + RIBOFLAVINA + CLORIDRATO DE PIRIDOXINA + NICOTINAMIDA + PANTOTENATO DE CÁLCIO
+
+COMPLEXO B 12 25991.001074/80 11/2029
+
+1373 ESPECIFICO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO DO MEDICAMENTO 0216495/17-7
+
+1.0235.0242.010-8 24 Meses
+
+5 MG + 2 MG + 2 MG + 20 MG + 3 MG COM REV CT FR PLAS OPC X 100
+
+----------------------------
+
+NOVA QUIMICA FARMACÊUTICA S/A 72593791000111
+
+CLORIDRATO DE FEXOFENADINA 25351.035231/2003-36 04/2029
+
+10833 GENÉRICO - CANCELAMENTO DE REGISTRO PARA ADEQUAÇÃO À RDC 31/2014 3545802/19-0
+
+1.2675.0052.001-0 24 Meses
+
+120 MG COM REV CT BL AL PLAS TRANS X 10
+
+1.2675.0052.002-9 24 Meses
+
+180 MG COM REV CT BL AL PLAS TRANS X 10
+
+----------------------------
+
+NOME DA EMPRESA AUTORIZAÇÃO/CADASTRO - UF
+
+NOME DO INSUMO NUMERO DO PROCESSO
+
+ROTA
+
+VENCIMENTO NUMERO DE REGISTRO VALIDADE
+
+ASSUNTO DESCRIÇÃO
+
+----------------------------
+
+CIFARMA CIENTÍFICA FARMACÊUTICA LTDA 1.01560-1
+
+CLORIDRATO DE CIPROFLOXACINO MONOIDRATADO 25351.335890/2019-37
+
+001
+
+03/2030 15.1560.0210.002-2 18 Meses
+
+10368 INSUMOS FARMACÊUTICOS ATIVOS - CANCELAMENTO DE REGISTRO - ANVISA

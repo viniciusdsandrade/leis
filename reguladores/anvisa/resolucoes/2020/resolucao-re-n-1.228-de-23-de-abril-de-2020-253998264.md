@@ -12,12 +12,221 @@ edicao: "79"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.228-de-23-de-abril-de-2020-253998264"
 sha256_html_fonte: 1a0b5c8c0f87e7007dc6c9515093640c15402a58c3ea117ac912d6955c8e86e6
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.228, DE 23 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.228, DE 23 DE ABRIL DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 251820</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >CHR HANSEN INDUSTRIA E COMERCIO LTDA. 48.871.545/0001-08</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - DINAMARCA (ROSKILDE)</p><p class="dou-paragraph" >25351.314203/2019-40 6.5954.0006.001-1</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025</p><p class="dou-paragraph" >MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /</p><p class="dou-paragraph" >VITASAY50+</p><p class="dou-paragraph" >MARCA NÃO APROVADA: TAMARINE</p><p class="dou-paragraph" >4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - DINAMARCA (HVIDOVRE)</p><p class="dou-paragraph" >25351.314203/2019-40 6.5954.0006.002-8</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025</p><p class="dou-paragraph" >MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /</p><p class="dou-paragraph" >VITASAY50+</p><p class="dou-paragraph" >MARCA NÃO APROVADA: TAMARINE</p><p class="dou-paragraph" >4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - ITÁLIA</p><p class="dou-paragraph" >25351.314203/2019-40 6.5954.0006.003-6</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025</p><p class="dou-paragraph" >MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /</p><p class="dou-paragraph" >VITASAY50+</p><p class="dou-paragraph" >MARCA NÃO APROVADA: TAMARINE</p><p class="dou-paragraph" >4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - ESTADOS UNIDOS</p><p class="dou-paragraph" >25351.314203/2019-40 6.5954.0006.004-4</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025</p><p class="dou-paragraph" >MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE</p><p class="dou-paragraph" >PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /</p><p class="dou-paragraph" >VITASAY50+</p><p class="dou-paragraph" >MARCA NÃO APROVADA: TAMARINE</p><p class="dou-paragraph" >4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - MORANGO - HOLANDA</p><p class="dou-paragraph" >25351.527855/2009-10 6.6577.0005.001-3</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >4096 Revalidação de registro de fórmulas modificadas para nutrição enteral</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - BAUNILHA - HOLANDA</p><p class="dou-paragraph" >25351.527855/2009-10 6.6577.0005.002-1</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >4096 Revalidação de registro de fórmulas modificadas para nutrição enteral</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL ALEMANHA</p><p class="dou-paragraph" >25004.121397/2002-15 6.2047.9941.001-0</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2023</p><p class="dou-paragraph" >437 Revalidação de Registro</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >JGS INDUSTRIA E COMERCIO DE ALIMENTOS LTDA 26.691.705/0001-96</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILLUS NCFM EM PÓ</p><p class="dou-paragraph" >25351.311686/2019-21 6.7489.0001.001-2</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >CELULOSICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025</p><p class="dou-paragraph" >KATRINNA / KATRINNA PRO / LARA / THALITHA / HELENE / FLORENCE / FLORENCE PRÓ / LACID PRO</p><p class="dou-paragraph" >4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >NESTLE BRASIL LTDA 60.409.075/0001-52</p><p class="dou-paragraph" >PAPINHA DE PERA SÃO JOSÉ DO RIO PARDO/SP</p><p class="dou-paragraph" >25004.001157/93 4.0076.0429.001-1</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >CELULOSICA 15 Meses</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ELASTOMERICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 08/2023</p><p class="dou-paragraph" >437 Revalidação de Registro</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS COM RESTRIÇÃO DE LACTOSEHOLANDA (PAÍSES BAIXOS)</p><p class="dou-paragraph" >25004.310081/2008-17 4.0076.1899.001-0</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.228, DE 23 DE ABRIL DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 251820
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+------------------------------------------------
+
+CHR HANSEN INDUSTRIA E COMERCIO LTDA. 48.871.545/0001-08
+
+SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - DINAMARCA (ROSKILDE)
+
+25351.314203/2019-40 6.5954.0006.001-1
+
+PLASTICA 24 Meses
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025
+
+MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE
+
+PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE
+
+PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /
+
+VITASAY50+
+
+MARCA NÃO APROVADA: TAMARINE
+
+4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - DINAMARCA (HVIDOVRE)
+
+25351.314203/2019-40 6.5954.0006.002-8
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025
+
+MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE
+
+PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE
+
+PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /
+
+VITASAY50+
+
+MARCA NÃO APROVADA: TAMARINE
+
+4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - ITÁLIA
+
+25351.314203/2019-40 6.5954.0006.003-6
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025
+
+MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE
+
+PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE
+
+PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /
+
+VITASAY50+
+
+MARCA NÃO APROVADA: TAMARINE
+
+4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+SUPLEMENTO ALIMENTAR COM PROBIÓTICO LGG EM PÓ - ESTADOS UNIDOS
+
+25351.314203/2019-40 6.5954.0006.004-4
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025
+
+MARCAS APROVADAS: PROBIUM / BIFILAC / GEFLORA / PROBILIUM / FIX FLORA / FLORA / FORT FLORA BIFILAC GEGLORA / BIFILAC FIX FLORA / BIFILAC FLORA / GEFLORA PROBILIUM / TAMARINE FIX FLORA / TAMARINE FLORA / TAMARINE FORT FLORA / TAMARINE
+
+PROBIUM / TAMARINE PROBIUM FIX FLORA / TAMARINE PROBIUM FLORA / TAMARINE
+
+PROBIUM FORT FLORA / NOUVE / NOUVE DA / NOUVE-DA / NOUVE ATOP / BLUMEL /
+
+VITASAY50+
+
+MARCA NÃO APROVADA: TAMARINE
+
+4074 Registro Único de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+------------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - MORANGO - HOLANDA
+
+25351.527855/2009-10 6.6577.0005.001-3
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+4096 Revalidação de registro de fórmulas modificadas para nutrição enteral
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - BAUNILHA - HOLANDA
+
+25351.527855/2009-10 6.6577.0005.002-1
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+4096 Revalidação de registro de fórmulas modificadas para nutrição enteral
+
+------------------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL ALEMANHA
+
+25004.121397/2002-15 6.2047.9941.001-0
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2023
+
+437 Revalidação de Registro
+
+------------------------------------------------
+
+JGS INDUSTRIA E COMERCIO DE ALIMENTOS LTDA 26.691.705/0001-96
+
+SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILLUS NCFM EM PÓ
+
+25351.311686/2019-21 6.7489.0001.001-2
+
+METALICA 24 Meses
+
+CELULOSICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 04/2025
+
+KATRINNA / KATRINNA PRO / LARA / THALITHA / HELENE / FLORENCE / FLORENCE PRÓ / LACID PRO
+
+4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+------------------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+PAPINHA DE PERA SÃO JOSÉ DO RIO PARDO/SP
+
+25004.001157/93 4.0076.0429.001-1
+
+VIDRO 15 Meses
+
+CELULOSICA 15 Meses
+
+PLASTICA 15 Meses
+
+METALICA 15 Meses
+
+ELASTOMERICA 15 Meses
+
+ALIMENTOS INFANTIS 08/2023
+
+437 Revalidação de Registro
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS COM RESTRIÇÃO DE LACTOSEHOLANDA (PAÍSES BAIXOS)
+
+25004.310081/2008-17 4.0076.1899.001-0
+
+METALICA 24 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas

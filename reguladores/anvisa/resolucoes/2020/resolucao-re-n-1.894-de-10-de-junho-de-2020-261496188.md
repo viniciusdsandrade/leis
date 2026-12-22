@@ -12,12 +12,591 @@ edicao: "112"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.894-de-10-de-junho-de-2020-261496188"
 sha256_html_fonte: 09badff92d6eba879880dda306469d459317c3139777f2d166b12e65c0ce5a7f
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.894, DE 10 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.894, DE 10 DE JUNHO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 357020</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >-------------------------------------------------</p><p class="dou-paragraph" >DANISCO BRASIL LTDA 46.278.016/0003-23</p><p class="dou-paragraph" >BIFIDOBACTERIUM LACTIS HNO19 EM CÁPSULAS - ITAQUAQUECETUBA/SP</p><p class="dou-paragraph" >25351.446131/2016-74 6.7366.0001.002-1</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 03/2023</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >-------------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.001-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.002-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.003-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.004-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.005-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - WE</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.006-2</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - MA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.007-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.008-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.009-7</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.010-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.011-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.012-7</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.013-5</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.014-3</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.015-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - WE</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.016-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - MA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.017-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.018-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.019-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.020-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.021-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.550721/2014-52 6.6577.0126.022-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.001-7</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.002-5</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.003-3</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.004-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.005-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - WE</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.006-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - MA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.007-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.008-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.009-2</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POLONIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.010-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.011-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.012-2</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.013-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.014-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.015-7</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - WE</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.016-5</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - MA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.017-3</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.018-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.019-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POLONIA</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.020-3</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.021-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.550777/2014-12 6.6577.0127.022-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-------------------------------------------------</p><p class="dou-paragraph" >JOSIMARA WESSLER 04792946905 34.756.980/0001-79</p><p class="dou-paragraph" >SOPA COM PEDAÇOS - PEITO DE FRANGO, VAGEM, MANDIOCA SALSA, ABÓBORA CABOTIÁ E ACELGA</p><p class="dou-paragraph" >25351.464442/2020-83 6.7483.0007.001-4</p><p class="dou-paragraph" >PLASTICA 03 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2025</p><p class="dou-paragraph" >NUTRE+ ALIMENTAÇÃO INFANTIL</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >SOPINHA COM PEDAÇOS - MÚSCULO MOÍDO, LENTILHA, INHAME, CENOURA E BRÓCOLIS</p><p class="dou-paragraph" >25351.464446/2020-61 6.7483.0008.001-1</p><p class="dou-paragraph" >PLASTICA 03 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2025</p><p class="dou-paragraph" >NUTRE+ ALIMENTAÇÃO INFANTIL</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >-------------------------------------------------</p><p class="dou-paragraph" >NESTLE BRASIL LTDA 60.409.075/0001-52</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ - FEIRA DE SANTANA/BA</p><p class="dou-paragraph" >25004.330116/2008-14 4.0076.1898.003-1</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - FEIRA DE SANTANA/BA - EMBALAGEM 1</p><p class="dou-paragraph" >25004.330117/2008-37 4.0076.1929.004-7</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 11/2020</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - FEIRA DE SANTANA/BA - EMBALAGEM 2</p><p class="dou-paragraph" >25004.330117/2008-37 4.0076.1929.005-5</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 11/2020</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - FEIRA DE SANTANA/BA - EMBALAGEM 1</p><p class="dou-paragraph" >25004.330119/2008-95 4.0076.1933.003-0</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - FEIRA DE SANTANA/BA - EMBALAGEM 2</p><p class="dou-paragraph" >25004.330119/2008-95 4.0076.1933.004-9</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >4051 Inclusão de Unidade Fabril</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ESTADOS UNIDOS</p><p class="dou-paragraph" >25351.035082/2016-60 6.5965.0047.001-3</p><p class="dou-paragraph" >CELULOSICA 21 Meses</p><p class="dou-paragraph" >ELASTOMERICA 21 Meses</p><p class="dou-paragraph" >METALICA 21 Meses</p><p class="dou-paragraph" >PLASTICA 21 Meses</p><p class="dou-paragraph" >VIDRO 21 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2022</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: DA / PH / PPH / PRO</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.035082/2016-60 6.5965.0047.002-1</p><p class="dou-paragraph" >VIDRO 21 Meses</p><p class="dou-paragraph" >PLASTICA 21 Meses</p><p class="dou-paragraph" >METALICA 21 Meses</p><p class="dou-paragraph" >ELASTOMERICA 21 Meses</p><p class="dou-paragraph" >CELULOSICA 21 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2022</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: DA / PH / PPH / PRO</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARAÇATUBA/SP</p><p class="dou-paragraph" >25351.035082/2016-60 6.5965.0047.003-1</p><p class="dou-paragraph" >VIDRO 21 Meses</p><p class="dou-paragraph" >PLASTICA 21 Meses</p><p class="dou-paragraph" >METALICA 21 Meses</p><p class="dou-paragraph" >ELASTOMERICA 21 Meses</p><p class="dou-paragraph" >CELULOSICA 21 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2022</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: DA / PH / PPH / PRO</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >-------------------------------------------------</p><p class="dou-paragraph" >PHL INDUSTRIA E COMERCIO DE PRODUTOS NUTRICIONAIS LTDA ME 10.861.595/0001-23</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM CÁPSULA</p><p class="dou-paragraph" >25351.441045/2019-08 6.7310.0004.001-8</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025</p><p class="dou-paragraph" >LACTO / LACTO-PHILLOS / INTERPHILLOS / LACTOBACILAR / MAXX</p><p class="dou-paragraph" >4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM PÓ</p><p class="dou-paragraph" >25351.441058/2019-79 6.7310.0005.001-3</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025</p><p class="dou-paragraph" >LACTO / LACTO-PHILLOS / INTERPHILLOS / LACTOBACILAR / MAXX</p><p class="dou-paragraph" >4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.894, DE 10 DE JUNHO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 357020
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+-------------------------------------------------
+
+DANISCO BRASIL LTDA 46.278.016/0003-23
+
+BIFIDOBACTERIUM LACTIS HNO19 EM CÁPSULAS - ITAQUAQUECETUBA/SP
+
+25351.446131/2016-74 6.7366.0001.002-1
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 03/2023
+
+4051 Inclusão de Unidade Fabril
+
+-------------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA
+
+25351.550721/2014-52 6.6577.0126.001-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA
+
+25351.550721/2014-52 6.6577.0126.002-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA
+
+25351.550721/2014-52 6.6577.0126.003-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.550721/2014-52 6.6577.0126.004-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA
+
+25351.550721/2014-52 6.6577.0126.005-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - WE
+
+25351.550721/2014-52 6.6577.0126.006-2
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - MA
+
+25351.550721/2014-52 6.6577.0126.007-0
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA
+
+25351.550721/2014-52 6.6577.0126.008-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA
+
+25351.550721/2014-52 6.6577.0126.009-7
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA
+
+25351.550721/2014-52 6.6577.0126.010-0
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA
+
+25351.550721/2014-52 6.6577.0126.011-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA
+
+25351.550721/2014-52 6.6577.0126.012-7
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA
+
+25351.550721/2014-52 6.6577.0126.013-5
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.550721/2014-52 6.6577.0126.014-3
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA
+
+25351.550721/2014-52 6.6577.0126.015-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - WE
+
+25351.550721/2014-52 6.6577.0126.016-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA - MA
+
+25351.550721/2014-52 6.6577.0126.017-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA
+
+25351.550721/2014-52 6.6577.0126.018-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA
+
+25351.550721/2014-52 6.6577.0126.019-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA
+
+25351.550721/2014-52 6.6577.0126.020-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS - MG
+
+25351.550721/2014-52 6.6577.0126.021-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS - MG
+
+25351.550721/2014-52 6.6577.0126.022-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.550777/2014-12 6.6577.0127.001-7
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA
+
+25351.550777/2014-12 6.6577.0127.002-5
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - FRANÇA
+
+25351.550777/2014-12 6.6577.0127.003-3
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - HOLANDA
+
+25351.550777/2014-12 6.6577.0127.004-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - INDONESIA
+
+25351.550777/2014-12 6.6577.0127.005-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - WE
+
+25351.550777/2014-12 6.6577.0127.006-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - MA
+
+25351.550777/2014-12 6.6577.0127.007-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - MALASIA
+
+25351.550777/2014-12 6.6577.0127.008-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA
+
+25351.550777/2014-12 6.6577.0127.009-2
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - POLONIA
+
+25351.550777/2014-12 6.6577.0127.010-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.550777/2014-12 6.6577.0127.011-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA
+
+25351.550777/2014-12 6.6577.0127.012-2
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - FRANÇA
+
+25351.550777/2014-12 6.6577.0127.013-0
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - HOLANDA
+
+25351.550777/2014-12 6.6577.0127.014-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - INDONESIA
+
+25351.550777/2014-12 6.6577.0127.015-7
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - WE
+
+25351.550777/2014-12 6.6577.0127.016-5
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA - MA
+
+25351.550777/2014-12 6.6577.0127.017-3
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - MALASIA
+
+25351.550777/2014-12 6.6577.0127.018-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA
+
+25351.550777/2014-12 6.6577.0127.019-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - POLONIA
+
+25351.550777/2014-12 6.6577.0127.020-3
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG
+
+25351.550777/2014-12 6.6577.0127.021-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG
+
+25351.550777/2014-12 6.6577.0127.022-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-------------------------------------------------
+
+JOSIMARA WESSLER 04792946905 34.756.980/0001-79
+
+SOPA COM PEDAÇOS - PEITO DE FRANGO, VAGEM, MANDIOCA SALSA, ABÓBORA CABOTIÁ E ACELGA
+
+25351.464442/2020-83 6.7483.0007.001-4
+
+PLASTICA 03 Meses
+
+ALIMENTOS INFANTIS 06/2025
+
+NUTRE+ ALIMENTAÇÃO INFANTIL
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+SOPINHA COM PEDAÇOS - MÚSCULO MOÍDO, LENTILHA, INHAME, CENOURA E BRÓCOLIS
+
+25351.464446/2020-61 6.7483.0008.001-1
+
+PLASTICA 03 Meses
+
+ALIMENTOS INFANTIS 06/2025
+
+NUTRE+ ALIMENTAÇÃO INFANTIL
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+-------------------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ - FEIRA DE SANTANA/BA
+
+25004.330116/2008-14 4.0076.1898.003-1
+
+PLASTICO 09 Meses
+
+METALICA 09 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+4051 Inclusão de Unidade Fabril
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - FEIRA DE SANTANA/BA - EMBALAGEM 1
+
+25004.330117/2008-37 4.0076.1929.004-7
+
+PLASTICO 09 Meses
+
+METALICA 09 Meses
+
+ALIMENTOS INFANTIS 11/2020
+
+4051 Inclusão de Unidade Fabril
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - FEIRA DE SANTANA/BA - EMBALAGEM 2
+
+25004.330117/2008-37 4.0076.1929.005-5
+
+VIDRO 09 Meses
+
+ELASTOMERICA 09 Meses
+
+CELULOSICA 09 Meses
+
+ALIMENTOS INFANTIS 11/2020
+
+4051 Inclusão de Unidade Fabril
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - FEIRA DE SANTANA/BA - EMBALAGEM 1
+
+25004.330119/2008-95 4.0076.1933.003-0
+
+METALICA 09 Meses
+
+PLASTICO 09 Meses
+
+CELULOSICA 09 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+4051 Inclusão de Unidade Fabril
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - FEIRA DE SANTANA/BA - EMBALAGEM 2
+
+25004.330119/2008-95 4.0076.1933.004-9
+
+ELASTOMERICA 09 Meses
+
+VIDRO 09 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+4051 Inclusão de Unidade Fabril
+
+FÓRMULA INFANTIL PARA LACTENTES - ESTADOS UNIDOS
+
+25351.035082/2016-60 6.5965.0047.001-3
+
+CELULOSICA 21 Meses
+
+ELASTOMERICA 21 Meses
+
+METALICA 21 Meses
+
+PLASTICA 21 Meses
+
+VIDRO 21 Meses
+
+ALIMENTOS INFANTIS 01/2022
+
+MARCAS INCLUÍDAS: DA / PH / PPH / PRO
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.035082/2016-60 6.5965.0047.002-1
+
+VIDRO 21 Meses
+
+PLASTICA 21 Meses
+
+METALICA 21 Meses
+
+ELASTOMERICA 21 Meses
+
+CELULOSICA 21 Meses
+
+ALIMENTOS INFANTIS 01/2022
+
+MARCAS INCLUÍDAS: DA / PH / PPH / PRO
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES - ARAÇATUBA/SP
+
+25351.035082/2016-60 6.5965.0047.003-1
+
+VIDRO 21 Meses
+
+PLASTICA 21 Meses
+
+METALICA 21 Meses
+
+ELASTOMERICA 21 Meses
+
+CELULOSICA 21 Meses
+
+ALIMENTOS INFANTIS 01/2022
+
+MARCAS INCLUÍDAS: DA / PH / PPH / PRO
+
+457 Inclusão de Marca
+
+-------------------------------------------------
+
+PHL INDUSTRIA E COMERCIO DE PRODUTOS NUTRICIONAIS LTDA ME 10.861.595/0001-23
+
+SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM CÁPSULA
+
+25351.441045/2019-08 6.7310.0004.001-8
+
+PLASTICA 24 Meses
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025
+
+LACTO / LACTO-PHILLOS / INTERPHILLOS / LACTOBACILAR / MAXX
+
+4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM PÓ
+
+25351.441058/2019-79 6.7310.0005.001-3
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025
+
+LACTO / LACTO-PHILLOS / INTERPHILLOS / LACTOBACILAR / MAXX
+
+4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas

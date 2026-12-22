@@ -12,12 +12,1055 @@ edicao: "142"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.624-de-23-de-julho-de-2020-268679586"
 sha256_html_fonte: 126aed851a30ff6628bdcbfb9a2aa1d128cccb728e0ddaedb47da3f5e83f502d
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.624, DE 23 DE JULHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.624, DE 23 DE JULHO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ACCORD FARMACÊUTICA LTDA 64171697000146</p><p class="dou-paragraph" >fumarato de dimetila 25351.188525/2019-27 07/2030</p><p class="dou-paragraph" >155 GENERICO - REGISTRO DE MEDICAMENTO 0289421/19-1</p><p class="dou-paragraph" >1.5537.0088.001-1 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 14</p><p class="dou-paragraph" >1.5537.0088.002-8 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 28</p><p class="dou-paragraph" >1.5537.0088.003-6 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 56</p><p class="dou-paragraph" >1.5537.0088.004-4 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 112</p><p class="dou-paragraph" >1.5537.0088.005-2 24 Meses</p><p class="dou-paragraph" >240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 14</p><p class="dou-paragraph" >1.5537.0088.006-0 24 Meses</p><p class="dou-paragraph" >240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 28</p><p class="dou-paragraph" >1.5537.0088.007-9 24 Meses</p><p class="dou-paragraph" >240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 56</p><p class="dou-paragraph" >1.5537.0088.008-7 24 Meses</p><p class="dou-paragraph" >240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 112</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >Aché Laboratórios Farmacêuticos S.A 60659463002992</p><p class="dou-paragraph" >ORLISTATE 25351.546106/2014-17 07/2030</p><p class="dou-paragraph" >155 GENERICO - REGISTRO DE MEDICAMENTO 0760336/14-3</p><p class="dou-paragraph" >1.0573.0748.001-0 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 14</p><p class="dou-paragraph" >1.0573.0748.002-9 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 21</p><p class="dou-paragraph" >1.0573.0748.003-7 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30</p><p class="dou-paragraph" >1.0573.0748.004-5 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 42</p><p class="dou-paragraph" >1.0573.0748.005-3 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60</p><p class="dou-paragraph" >1.0573.0748.006-1 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 84</p><p class="dou-paragraph" >1.0573.0748.007-1 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 14</p><p class="dou-paragraph" >1.0573.0748.008-8 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 21</p><p class="dou-paragraph" >1.0573.0748.009-6 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 30</p><p class="dou-paragraph" >1.0573.0748.010-1 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 42</p><p class="dou-paragraph" >1.0573.0748.011-8 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 60</p><p class="dou-paragraph" >1.0573.0748.012-6 24 Meses</p><p class="dou-paragraph" >120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 84</p><p class="dou-paragraph" >HEMITARTARATO DE RIVASTIGMINA 25351.693851/2018-71 04/2027</p><p class="dou-paragraph" >10176 GENÉRICO - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO 0616719/15-5</p><p class="dou-paragraph" >10188 GENÉRICO - INCLUSÃO DE EQUIPAMENTO COM DIFERENTE DESENHO E PRINCÍPIO DE FUNCIONAMENTO 0616726/15-8</p><p class="dou-paragraph" >10200 GENÉRICO - ALTERAÇÃO MODERADA DE EXCIPIENTE 0616723/15-3</p><p class="dou-paragraph" >1.0573.0595.001-1 24 Meses</p><p class="dou-paragraph" >1,5 MG CAP DURA CT BL AL PLAS TRANS X 15</p><p class="dou-paragraph" >1.0573.0595.002-8 24 Meses</p><p class="dou-paragraph" >1,5 MG CAP DURA CT BL AL PLAS TRANS X 30</p><p class="dou-paragraph" >1.0573.0595.003-6 24 Meses</p><p class="dou-paragraph" >1,5 MG CAP DURA CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0573.0595.004-4 24 Meses</p><p class="dou-paragraph" >1,5 MG CAP DURA CT BL AL PLAS TRANS X 500</p><p class="dou-paragraph" >1.0573.0595.005-2 24 Meses</p><p class="dou-paragraph" >3 MG CAP DURA CT BL AL PLAS TRANS X 15</p><p class="dou-paragraph" >1.0573.0595.006-0 24 Meses</p><p class="dou-paragraph" >3 MG CAP DURA CT BL AL PLAS TRANS X 30</p><p class="dou-paragraph" >1.0573.0595.007-9 24 Meses</p><p class="dou-paragraph" >3 MG CAP DURA CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0573.0595.008-7 24 Meses</p><p class="dou-paragraph" >3 MG CAP DURA CT BL AL PLAS TRANS X 500</p><p class="dou-paragraph" >1.0573.0595.009-5 24 Meses</p><p class="dou-paragraph" >4,5 MG CAP DURA CT BL AL PLAS TRANS X 15</p><p class="dou-paragraph" >1.0573.0595.010-9 24 Meses</p><p class="dou-paragraph" >4,5 MG CAP DURA CT BL AL PLAS TRANS X 30</p><p class="dou-paragraph" >1.0573.0595.011-7 24 Meses</p><p class="dou-paragraph" >4,5 MG CAP DURA CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0573.0595.012-5 24 Meses</p><p class="dou-paragraph" >4,5 MG CAP DURA CT BL AL PLAS TRANS X 500</p><p class="dou-paragraph" >1.0573.0595.013-3 24 Meses</p><p class="dou-paragraph" >6 MG CAP DURA CT BL AL PLAS TRANS X 15</p><p class="dou-paragraph" >1.0573.0595.014-1 24 Meses</p><p class="dou-paragraph" >6 MG CAP DURA CT BL AL PLAS TRANS X 30</p><p class="dou-paragraph" >1.0573.0595.015-1 24 Meses</p><p class="dou-paragraph" >6 MG CAP DURA CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0573.0595.016-8 24 Meses</p><p class="dou-paragraph" >6 MG CAP DURA CT BL AL PLAS TRANS X 500</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >APSEN FARMACEUTICA S/A 62462015000129</p><p class="dou-paragraph" >CLORIDRATO DE MEMANTINA</p><p class="dou-paragraph" >ALOIS 25351.355801/2008-16 06/2027</p><p class="dou-paragraph" >10942 RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA 0963124/18-1</p><p class="dou-paragraph" >10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0990134/18-5</p><p class="dou-paragraph" >10981 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE EXCIPIENTES PARA FORMAS FARMACÊUTICAS EM SOLUÇÃO 0990083/18-7</p><p class="dou-paragraph" >1.0118.0615.001-8 24 Meses</p><p class="dou-paragraph" >10 MG/ML SOL OR CT FR GOT VD AMB X 15 ML</p><p class="dou-paragraph" >1.0118.0615.002-6 24 Meses</p><p class="dou-paragraph" >10 MG/ML SOL OR CT FR GOT VD AMB X 30 ML</p><p class="dou-paragraph" >1.0118.0615.003-4 24 Meses</p><p class="dou-paragraph" >10 MG/ML SOL OR CT FR GOT VD AMB X 50 ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >Arese Pharma Ltda 07670111000154</p><p class="dou-paragraph" >CLORIDRATO DE TIAMINA + CLORIDRATO DE PIRIDOXINA + CIANOCOBALAMINA</p><p class="dou-paragraph" >NEVRIX IM 25351.062739/2017-05 02/2025</p><p class="dou-paragraph" >10207 ESPECÍFICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODOS ANALÍTICOS 1061128/20-2</p><p class="dou-paragraph" >1.5819.0002.001-1 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 6 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.5819.0002.002-8 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 3 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.5819.0002.003-6 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 1 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.5819.0002.004-4 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 2 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.5819.0002.005-2 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 6 AMP VD AMB X 2 ML + 6 SER</p><p class="dou-paragraph" >1.5819.0002.006-0 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 3 AMP VD AMB X 2 ML + 3 SER</p><p class="dou-paragraph" >1.5819.0002.007-9 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 1 AMP VD AMB X 2 ML +1 SER</p><p class="dou-paragraph" >1.5819.0002.008-7 24 Meses</p><p class="dou-paragraph" >(50 + 50 + 2,5) MG/ML SOL INJ IM CT 2 AMP VD AMB X 2 ML + 2 SER</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ASTRAZENECA DO BRASIL LTDA 60318797000100</p><p class="dou-paragraph" >dapagliflozina</p><p class="dou-paragraph" >FORXIGA 25351.012411/2017-02 07/2028</p><p class="dou-paragraph" >11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 3199202/19-1</p><p class="dou-paragraph" >1.1618.0259.001-6 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 7</p><p class="dou-paragraph" >1.1618.0259.002-4 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 14</p><p class="dou-paragraph" >1.1618.0259.003-2 36 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL AL X 7</p><p class="dou-paragraph" >1.1618.0259.004-0 36 Meses</p><p class="dou-paragraph" >5 MG COM REV CT BL AL AL X 30</p><p class="dou-paragraph" >1.1618.0259.005-9 36 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL AL X 14</p><p class="dou-paragraph" >1.1618.0259.006-7 36 Meses</p><p class="dou-paragraph" >10 MG COM REV CT BL AL AL X 30</p><p class="dou-paragraph" >DURVALUMABE</p><p class="dou-paragraph" >IMFINZI 25351.112555/2017-08 12/2027</p><p class="dou-paragraph" >10394 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL REFERENTES A PRODUTOS DE DEGRADAÇÃO E MÉTODO BIOLÓGICO DE QUANTIFICAÇÃO DE TEOR 0426133/20-0</p><p class="dou-paragraph" >10394 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL REFERENTES A PRODUTOS DE DEGRADAÇÃO E MÉTODO BIOLÓGICO DE QUANTIFICAÇÃO DE TEOR 3546643/19-0</p><p class="dou-paragraph" >1.1618.0266.001-4 36 Meses</p><p class="dou-paragraph" >500 MG/10 ML SOL INJ CT FA VD TRANS X 10 ML</p><p class="dou-paragraph" >1.1618.0266.002-2 36 Meses</p><p class="dou-paragraph" >120 MG/2,4 ML SOL INJ CT FA VD TRANS X 2,4 ML</p><p class="dou-paragraph" >ACALABRUTINIBE</p><p class="dou-paragraph" >CALQUENCE 25351.304194/2018-06 12/2023</p><p class="dou-paragraph" >11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 3546182/19-9</p><p class="dou-paragraph" >1.1618.0269.001-0 24 Meses</p><p class="dou-paragraph" >100 MG CAP DURA CT BL AL AL X 60</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BELFAR LTDA 18324343000177</p><p class="dou-paragraph" >CLORIDRATO DE METOCLOPRAMIDA monoidratado</p><p class="dou-paragraph" >PLABEL 25000.005706/88-86 02/2028</p><p class="dou-paragraph" >11099 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1295667/20-8</p><p class="dou-paragraph" >1.0571.0086.004-3 24 Meses</p><p class="dou-paragraph" >4,0 MG/ML SOL OR CT 25 FR PLAS OPC GOT X 10 ML</p><p class="dou-paragraph" >1.0571.0086.005-1 24 Meses</p><p class="dou-paragraph" >4,0 MG/ML SOL OR CT 50 FR PLAS OPC GOT X 10 ML</p><p class="dou-paragraph" >1.0571.0086.006-1 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 500</p><p class="dou-paragraph" >1.0571.0086.007-8 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 1000</p><p class="dou-paragraph" >1.0571.0086.008-6 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 2000</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CELGENE BRASIL PRODUTOS FARMACÊUTICOS LTDA. 17625281000170</p><p class="dou-paragraph" >lenalidomida</p><p class="dou-paragraph" >REVLIMID 25351.757160/2015-60 12/2027</p><p class="dou-paragraph" >11098 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1338607/20-7</p><p class="dou-paragraph" >1.9614.0002.013-5 24 Meses</p><p class="dou-paragraph" >5 MG CAP DURA CT BL AL PLAS TRANS X 7</p><p class="dou-paragraph" >1.9614.0002.014-3 24 Meses</p><p class="dou-paragraph" >10 MG CAP DURA CT BL AL PLAS TRANS X 7</p><p class="dou-paragraph" >1.9614.0002.015-1 24 Meses</p><p class="dou-paragraph" >15 MG CAP DURA CT BL AL PLAS TRANS X 7</p><p class="dou-paragraph" >1.9614.0002.016-1 24 Meses</p><p class="dou-paragraph" >20 MG CP DURA CT BL AL PLAS TRANS X 7</p><p class="dou-paragraph" >1.9614.0002.017-8 24 Meses</p><p class="dou-paragraph" >25 MG CAP DURA CT BL AL PLAS TRANS X 7</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. 61082426000207</p><p class="dou-paragraph" >PARACETAMOL + FOSFATO DE CODEÍNA HEMI-HIDRATADO</p><p class="dou-paragraph" >PRATCO 25351.090723/2015-28 07/2030</p><p class="dou-paragraph" >10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0129760/15-1</p><p class="dou-paragraph" >(155 GENERICO - REGISTRO DE MEDICAMENTO - 0024004/15-4 - 25351.015583/2015-93)</p><p class="dou-paragraph" >1.7817.0886.001-6 24 Meses</p><p class="dou-paragraph" >(500,0 + 7,5) MG COM CT BL AL PLAS PVC TRANS X 12</p><p class="dou-paragraph" >1.7817.0886.002-4 24 Meses</p><p class="dou-paragraph" >(500,0 + 7,5) MG COM CT BL AL PLAS PVC TRANS X 24</p><p class="dou-paragraph" >1.7817.0886.003-2 24 Meses</p><p class="dou-paragraph" >(500,0 + 7,5) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 12</p><p class="dou-paragraph" >1.7817.0886.004-0 24 Meses</p><p class="dou-paragraph" >(500,0 + 7,5) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 24</p><p class="dou-paragraph" >1.7817.0886.005-9 24 Meses</p><p class="dou-paragraph" >(500,0 + 30,0) MG COM CT BL AL PLAS PVC TRANS X 12</p><p class="dou-paragraph" >1.7817.0886.006-7 24 Meses</p><p class="dou-paragraph" >(500,0 + 30,0) MG COM CT BL AL PLAS PVC TRANS X 24</p><p class="dou-paragraph" >1.7817.0886.007-5 24 Meses</p><p class="dou-paragraph" >(500,0 + 30,0) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 12</p><p class="dou-paragraph" >1.7817.0886.008-3 24 Meses</p><p class="dou-paragraph" >(500,0 + 30,0) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 24</p><p class="dou-paragraph" >FUROATO DE MOMETASONA MONOIDRATADO</p><p class="dou-paragraph" >AMOME 25351.508448/2020-70 07/2030</p><p class="dou-paragraph" >10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 1778998/20-2</p><p class="dou-paragraph" >(155 GENERICO - REGISTRO DE MEDICAMENTO - 0292595/18-8 - 25351.207801/2018-82)</p><p class="dou-paragraph" >1.7817.0887.001-1 24 Meses</p><p class="dou-paragraph" >50 MCG SUS SPR NAS CT FR SPR PLAS PEAD OPC X 60 ACIONAMENTOS</p><p class="dou-paragraph" >1.7817.0887.002-1 24 Meses</p><p class="dou-paragraph" >50 MCG SUS SPR NAS CT FR SPR PLAS PEAD OPC X 120 ACIONAMENTOS</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. 44734671000151</p><p class="dou-paragraph" >ARIPIPRAZOL</p><p class="dou-paragraph" >SENSAZ 25351.214526/2016-96 07/2030</p><p class="dou-paragraph" >150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 2083545/16-1</p><p class="dou-paragraph" >1.0298.0530.001-9 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL AL X 10</p><p class="dou-paragraph" >1.0298.0530.002-7 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL AL X 30</p><p class="dou-paragraph" >1.0298.0530.003-5 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL AL X 500</p><p class="dou-paragraph" >1.0298.0530.004-3 24 Meses</p><p class="dou-paragraph" >15 MG COM CT BL AL AL X 10</p><p class="dou-paragraph" >1.0298.0530.005-1 24 Meses</p><p class="dou-paragraph" >15 MG COM CT BL AL AL X 30</p><p class="dou-paragraph" >1.0298.0530.006-1 24 Meses</p><p class="dou-paragraph" >15 MG COM CT BL AL AL X 500</p><p class="dou-paragraph" >1.0298.0530.007-8 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL AL X 10</p><p class="dou-paragraph" >1.0298.0530.008-6 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL AL X 30</p><p class="dou-paragraph" >1.0298.0530.009-4 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL AL X 500</p><p class="dou-paragraph" >1.0298.0530.010-8 24 Meses</p><p class="dou-paragraph" >30 MG COM CT BL AL AL X 10</p><p class="dou-paragraph" >1.0298.0530.011-6 24 Meses</p><p class="dou-paragraph" >30 MG COM CT BL AL AL X 30</p><p class="dou-paragraph" >1.0298.0530.012-4 24 Meses</p><p class="dou-paragraph" >30 MG COM CT BL AL AL X 500</p><p class="dou-paragraph" >HIALURONATO DE SÓDIO</p><p class="dou-paragraph" >LUNAH 25351.632174/2019-03 07/2030</p><p class="dou-paragraph" >1577 ESPECÍFICO - REGISTRO DE MEDICAMENTO 2663364/19-7</p><p class="dou-paragraph" >1.0298.0529.001-3 24 Meses</p><p class="dou-paragraph" >1 MG/ML SOL OFT CT FR PLAS OPC GOT X 5ML</p><p class="dou-paragraph" >1.0298.0529.002-1 24 Meses</p><p class="dou-paragraph" >1 MG /ML SOL OFT CT FR PLAS OPC GOT X 10ML</p><p class="dou-paragraph" >1.0298.0529.003-1 24 Meses</p><p class="dou-paragraph" >2 MG/ML SOL OFT CT FR PLAS OPC GOT X 5ML</p><p class="dou-paragraph" >1.0298.0529.004-8 24 Meses</p><p class="dou-paragraph" >2 MG/ML SOL OFT CT FR PLAS OPC GOT X 10ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198</p><p class="dou-paragraph" >Vacina Influenza Trivalente (subunitária, inativada) 25351.633975/2019-88 12/2029</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 2114236/19-0</p><p class="dou-paragraph" >1.0151.0132.001-2 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 1 SER PREENC VD TRANS X 0,5 ML</p><p class="dou-paragraph" >1.0151.0132.002-0 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 10 SER PREENC VD TRANS X 0,5 ML</p><p class="dou-paragraph" >1.0151.0132.003-9 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 1 SER PREENC VD TRANS X 0,25 ML</p><p class="dou-paragraph" >1.0151.0132.004-7 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 10 SER PREENC VD TRANS X 0,25 ML</p><p class="dou-paragraph" >Cepa influenza tipo A (H1N1) + Cepa influenza tipo A (H3N2) + CEPA INFLUENZA TIPO B</p><p class="dou-paragraph" >Vacina influenza (inativada, subunitária, adjuvada) 25351.633984/2019-79 03/2025</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 2114215/19-7</p><p class="dou-paragraph" >1.0151.0131.001-7 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 1 SER VD INC PREENCH X 0,5 ML</p><p class="dou-paragraph" >1.0151.0131.002-5 12 Meses</p><p class="dou-paragraph" >SUS INJ CT 10 SER VD INC PREENCH X 0,5 ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EUROFARMA LABORATÓRIOS S.A. 61190096000192</p><p class="dou-paragraph" >DROSPIRENONA + ETINILESTRADIOL</p><p class="dou-paragraph" >drospirenona+etinilestradiol 25351.546092/2020-72 07/2030</p><p class="dou-paragraph" >10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1896525/20-3</p><p class="dou-paragraph" >(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 748505/09-1 - 25351.575657/2009-11)</p><p class="dou-paragraph" >1.0043.1314.001-2 24 Meses</p><p class="dou-paragraph" >3 MG + 0,03 MG COM REV CT BL AL PLAS TRANS X 21</p><p class="dou-paragraph" >1.0043.1314.002-0 24 Meses</p><p class="dou-paragraph" >3 MG + 0,03 MG COM REV CT BL AL PLAS TRANS X 63</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >FUNDAÇÃO OSWALDO CRUZ 33781055000135</p><p class="dou-paragraph" >DIFOSFATO DE PRIMAQUINA</p><p class="dou-paragraph" >Farmanguinhos Primaquina 25351.668686/2019-08 07/2030</p><p class="dou-paragraph" >150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 3198301/19-4</p><p class="dou-paragraph" >1.1063.0152.001-2 24 Meses</p><p class="dou-paragraph" >15 MG COM CT BL AL PLAS PVC/PCTFE OPC X 500</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >GRÜNENTHAL DO BRASIL FARMACÊUTICA LTDA. 10555143000113</p><p class="dou-paragraph" >CLORIDRATO DE TRAMADOL + DICLOFENACO SÓDICO</p><p class="dou-paragraph" >ADORLAN 25351.559471/2016-09 07/2030</p><p class="dou-paragraph" >1460 MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS 2590106/16-3</p><p class="dou-paragraph" >1.8610.0017.001-1 24 Meses</p><p class="dou-paragraph" >(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 10</p><p class="dou-paragraph" >1.8610.0017.002-8 24 Meses</p><p class="dou-paragraph" >(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 20</p><p class="dou-paragraph" >1.8610.0017.003-6 24 Meses</p><p class="dou-paragraph" >(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 30</p><p class="dou-paragraph" >1.8610.0017.004-4 24 Meses</p><p class="dou-paragraph" >(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 50</p><p class="dou-paragraph" >1.8610.0017.005-2 24 Meses</p><p class="dou-paragraph" >(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 10</p><p class="dou-paragraph" >1.8610.0017.006-0 24 Meses</p><p class="dou-paragraph" >(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 20</p><p class="dou-paragraph" >1.8610.0017.007-9 24 Meses</p><p class="dou-paragraph" >(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 30</p><p class="dou-paragraph" >1.8610.0017.008-7 24 Meses</p><p class="dou-paragraph" >(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 50</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >HEEL DO BRASIL BIOMÉDICA LTDA 05994539000127</p><p class="dou-paragraph" >ACONITUM NAPELLUS + BRYONIA CRETICA L. + PHOSPHORUS + LACHESIS MUTA + EUPATORIUM PERFOLIATUM L.</p><p class="dou-paragraph" >GRIPPHEEL 25351.391327/2007-13 04/2028</p><p class="dou-paragraph" >10275 DINAMIZADO - ALTERAÇÃO DE TEXTO DE BULA (OU FOLHETO) 0246161/19-7</p><p class="dou-paragraph" >1.6198.0005.001-5 36 Meses</p><p class="dou-paragraph" >301,5 MG COM SUB-LING CT CART FR PLAS OPC X 50</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LABORATÓRIO GLOBO LTDA 17115437000173</p><p class="dou-paragraph" >PREDNISONA</p><p class="dou-paragraph" >FLAMAPE 25351.671702/2012-81 07/2030</p><p class="dou-paragraph" >150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0961790/12-6</p><p class="dou-paragraph" >1.0535.0217.001-4 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL PLAS PVC TRANS X 10</p><p class="dou-paragraph" >1.0535.0217.002-2 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL PLAS PVC TRANS X 20</p><p class="dou-paragraph" >1.0535.0217.003-0 24 Meses</p><p class="dou-paragraph" >20 MG COM CT BL AL PLAS PVC TRANS X 240</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LABORATÓRIOS SERVIER DO BRASIL LTDA 42374207000176</p><p class="dou-paragraph" >perindopril arginina + INDAPAMIDA + BESILATO DE ANLODIPINO</p><p class="dou-paragraph" >TRIPLIXAM 25351.593668/2016-01 07/2030</p><p class="dou-paragraph" >1460 MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS 2658336/16-5</p><p class="dou-paragraph" >1.1278.0084.001-5 36 Meses</p><p class="dou-paragraph" >(5,0 + 1,25 + 5,0) MG COM REV CT FR PLAS PP OPC X 30</p><p class="dou-paragraph" >1.1278.0084.002-3 36 Meses</p><p class="dou-paragraph" >(5,0 + 1,25 + 10,0) MG COM REV CT FR PLAS PP OPC X 30</p><p class="dou-paragraph" >1.1278.0084.003-1 36 Meses</p><p class="dou-paragraph" >(10,0 + 2,5 + 5,0) MG COM REV CT FR PLAS PP OPC X 30</p><p class="dou-paragraph" >1.1278.0084.004-1 36 Meses</p><p class="dou-paragraph" >(10,0 + 2,5 + 10,0) MG COM REV CT FR PLAS PP OPC X 30</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA 05044984000126</p><p class="dou-paragraph" >NITAZOXANIDA</p><p class="dou-paragraph" >NAXXAGRAN 25351.346060/2014-21 07/2030</p><p class="dou-paragraph" >10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0476379/14-3</p><p class="dou-paragraph" >(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 0443029/14-8 - 25351.322378/2014-66)</p><p class="dou-paragraph" >1.6773.0651.001-6 24 Meses</p><p class="dou-paragraph" >20MG/ML PO SUS OR CT FR VD AMB X 45 ML + SER DOS</p><p class="dou-paragraph" >1.6773.0651.002-4 24 Meses</p><p class="dou-paragraph" >20MG/ML PO SUS OR CT FR VD AMB X 100 ML + SER DOS</p><p class="dou-paragraph" >1.6773.0651.003-2 24 Meses</p><p class="dou-paragraph" >20MG/ML PO SUS OR CT FR PLAS PEAD OPC X 45 ML + SER DOS</p><p class="dou-paragraph" >1.6773.0651.004-0 24 Meses</p><p class="dou-paragraph" >20MG/ML PO SUS OR CT FR PLAS PEAD OPC X 100 ML + SER DOS</p><p class="dou-paragraph" >1.6773.0651.005-9 24 Meses</p><p class="dou-paragraph" >500MG COM REV CT BL AL PLAS PVDC OPC X 6</p><p class="dou-paragraph" >1.6773.0651.006-7 24 Meses</p><p class="dou-paragraph" >500MG COM REV CT BL AL PLAS PVDC OPC X 14</p><p class="dou-paragraph" >1.6773.0651.007-5 24 Meses</p><p class="dou-paragraph" >500MG COM REV CT BL AL PLAS PVDC OPC X 18</p><p class="dou-paragraph" >1.6773.0651.008-3 24 Meses</p><p class="dou-paragraph" >500MG COM REV CT BL AL PLAS PVDC OPC X 60</p><p class="dou-paragraph" >CLORIDRATO DE ONDANSETRONA DI-hIDRATADO</p><p class="dou-paragraph" >VOLIG 25351.433687/2020-69 07/2030</p><p class="dou-paragraph" >10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 1552302/20-1</p><p class="dou-paragraph" >(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 2312108/17-4 - 25351.722712/2017-81)</p><p class="dou-paragraph" >1.6773.0652.001-1 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 10</p><p class="dou-paragraph" >1.6773.0652.002-1 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 20</p><p class="dou-paragraph" >1.6773.0652.003-8 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 40</p><p class="dou-paragraph" >1.6773.0652.004-6 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 60</p><p class="dou-paragraph" >1.6773.0652.005-4 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 100 (EMB FRAC)</p><p class="dou-paragraph" >1.6773.0652.006-2 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 480</p><p class="dou-paragraph" >1.6773.0652.007-0 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 10</p><p class="dou-paragraph" >1.6773.0652.008-9 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 20</p><p class="dou-paragraph" >1.6773.0652.009-7 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 40</p><p class="dou-paragraph" >1.6773.0652.010-0 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 100 (EMB FRAC)</p><p class="dou-paragraph" >1.6773.0652.011-9 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 60</p><p class="dou-paragraph" >1.6773.0652.012-7 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 240</p><p class="dou-paragraph" >1.6773.0652.013-5 24 Meses</p><p class="dou-paragraph" >8 MG COM ORODISP CT BL AL AL X 480</p><p class="dou-paragraph" >1.6773.0652.014-3 24 Meses</p><p class="dou-paragraph" >4 MG COM ORODISP CT BL AL AL X 240</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LIBBS FARMACÊUTICA LTDA 61230314000175</p><p class="dou-paragraph" >RAMIPRIL</p><p class="dou-paragraph" >NAPRIX 25000.013796/99-87 08/2029</p><p class="dou-paragraph" >11099 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1209912/20-1</p><p class="dou-paragraph" >1.0033.0086.014-5 24 Meses</p><p class="dou-paragraph" >2,5 MG COM CT BL AL AL X 60</p><p class="dou-paragraph" >1.0033.0086.015-3 24 Meses</p><p class="dou-paragraph" >2,5 MG COM CT BL AL AL X 90</p><p class="dou-paragraph" >1.0033.0086.016-1 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL AL X 60</p><p class="dou-paragraph" >1.0033.0086.017-1 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL AL X 90</p><p class="dou-paragraph" >1.0033.0086.018-8 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL AL X 60</p><p class="dou-paragraph" >1.0033.0086.019-6 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL AL X 90</p><p class="dou-paragraph" >CLORIDRATO DE BUSPIRONA</p><p class="dou-paragraph" >ANSITEC 25001.005266/86 05/2028</p><p class="dou-paragraph" >10178 SIMILAR - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO 0650526/12-1</p><p class="dou-paragraph" >10186 SIMILAR - ALTERAÇÃO DE EQUIPAMENTO COM DIFERENTE DESENHO E PRINCÍPIO DE FUNCIONAMENTO 0650440/12-0</p><p class="dou-paragraph" >10206 SIMILAR - ALTERAÇÃO MAIOR DE EXCIPIENTE 0650525/12-2</p><p class="dou-paragraph" >142 SIMILAR - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0680116/12-1</p><p class="dou-paragraph" >1.0033.0042.001-3 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL PLAS TRANS X 20</p><p class="dou-paragraph" >1.0033.0042.002-1 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 20</p><p class="dou-paragraph" >1.0033.0042.003-1 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0033.0042.004-8 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL PLAS TRANS X 90</p><p class="dou-paragraph" >1.0033.0042.005-6 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >1.0033.0042.006-4 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS TRANS X 90</p><p class="dou-paragraph" >1.0033.0042.007-2 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL PLAS TRANS X 8</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MYRALIS INDÚSTRIA FARMACÊUTICA LTDA 17440261000125</p><p class="dou-paragraph" >PASSIFLORA INCARNATA</p><p class="dou-paragraph" >TENSART 25351.624057/2018-87 07/2029</p><p class="dou-paragraph" >10646 PRODUTO TRADICIONAL FITOTERÁPICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO 1044912/20-4</p><p class="dou-paragraph" >1.1462.0024.004-8 24 Meses</p><p class="dou-paragraph" >100 MG/ML SOL OR CT FR VD AMB X 30 ML + COP</p><p class="dou-paragraph" >1.1462.0024.005-6 24 Meses</p><p class="dou-paragraph" >100 MG/ML SOL OR CT FR VD AMB X 100 ML + COP</p><p class="dou-paragraph" >1.1462.0024.006-4 24 Meses</p><p class="dou-paragraph" >100 MG/ML SOL OR CT FR PLAS AMB X 30 ML + COP</p><p class="dou-paragraph" >1.1462.0024.007-2 24 Meses</p><p class="dou-paragraph" >100 MG/ML SOL OR CT FR PLAS AMB X 100 ML + COP</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOVARTIS BIOCIENCIAS S.A 56994502000130</p><p class="dou-paragraph" >nilotinibe</p><p class="dou-paragraph" >TASIGNA 25351.462415/2006-18 01/2029</p><p class="dou-paragraph" >11118 RDC 73/2016 - NOVO - ALTERAÇÃO DE POSOLOGIA 2348035/16-8</p><p class="dou-paragraph" >1.0068.1060.005-0 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 28</p><p class="dou-paragraph" >1.0068.1060.006-9 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 42</p><p class="dou-paragraph" >1.0068.1060.007-7 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 112</p><p class="dou-paragraph" >1.0068.1060.008-5 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 168</p><p class="dou-paragraph" >1.0068.1060.009-3 24 Meses</p><p class="dou-paragraph" >150 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 120</p><p class="dou-paragraph" >1.0068.1060.010-7 24 Meses</p><p class="dou-paragraph" >150 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 40</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. 33009945000123</p><p class="dou-paragraph" >tocilizumabe</p><p class="dou-paragraph" >Actemra 25351.222177/2008-71 01/2029</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247889/20-0</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247909/20-8</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247924/20-1</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247945/20-4</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247961/20-6</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247976/20-4</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247978/20-1</p><p class="dou-paragraph" >10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1248033/20-9</p><p class="dou-paragraph" >1.0100.0655.001-3 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 4 ML</p><p class="dou-paragraph" >1.0100.0655.002-1 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 4 ML</p><p class="dou-paragraph" >1.0100.0655.003-1 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 10 ML</p><p class="dou-paragraph" >1.0100.0655.004-8 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 10 ML</p><p class="dou-paragraph" >1.0100.0655.005-6 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 20 ML</p><p class="dou-paragraph" >1.0100.0655.006-4 30 Meses</p><p class="dou-paragraph" >20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 20 ML</p><p class="dou-paragraph" >1.0100.0655.007-2 24 Meses</p><p class="dou-paragraph" >162 MG SOL INJ SC CT 1 SER PREENC VD TRANS X 0,9 ML</p><p class="dou-paragraph" >1.0100.0655.008-0 24 Meses</p><p class="dou-paragraph" >162 MG SOL INJ SC CT 4 SER PREENC VD TRANS X 0,9 ML</p><p class="dou-paragraph" >1.0100.0655.009-9 24 Meses</p><p class="dou-paragraph" >162 MG SOL INJ SC CT 1 SER PREENC VD TRANS X 0,9 ML + ENV LENÇO COM ÁLCOOL</p><p class="dou-paragraph" >1.0100.0655.010-2 24 Meses</p><p class="dou-paragraph" >162 MG SOL INJ SC CT 4 SER PREENC VD TRANS X 0,9 ML + ENV LENÇO COM ÁLCOOL</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >RANBAXY FARMACÊUTICA LTDA 73663650000190</p><p class="dou-paragraph" >BESILATO DE ANLODIPINO 25351.005134/02-58 08/2027</p><p class="dou-paragraph" >11091 RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVA APRESENTAÇÃO 1247287/20-5</p><p class="dou-paragraph" >1.2352.0111.011-4 24 Meses</p><p class="dou-paragraph" >5 MG COM CT BL AL PLAS OPC X 1000</p><p class="dou-paragraph" >1.2352.0111.012-2 24 Meses</p><p class="dou-paragraph" >10 MG COM CT BL AL PLAS OPC X 1000</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A 60665981000118</p><p class="dou-paragraph" >SEVOFLURANO 25351.248120/2013-78 11/2027</p><p class="dou-paragraph" >11058 RDC 73/2016 - GENÉRICO - INCLUSÃO MAIOR DE TAMANHO DE LOTE DO MEDICAMENTO 3546353/19-8</p><p class="dou-paragraph" >1.0497.1414.001-3 24 Meses</p><p class="dou-paragraph" >1ML/ML LIQ INAL CT FR VD AMB X 250ML</p><p class="dou-paragraph" >1.0497.1414.002-1 24 Meses</p><p class="dou-paragraph" >1ML/ML LIQ INAL CT 6 FR VD AMB X 250ML</p><p class="dou-paragraph" >SEVOFLURANO</p><p class="dou-paragraph" >VOFLUR 25351.279550/2013-39 05/2028</p><p class="dou-paragraph" >10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 0155957/20-5</p><p class="dou-paragraph" >1.0497.1420.001-6 24 Meses</p><p class="dou-paragraph" >1ML/ML LIQ INAL CT FR VD AMB X 250ML</p><p class="dou-paragraph" >1.0497.1420.002-4 24 Meses</p><p class="dou-paragraph" >1ML/ML LIQ INAL CT 6 FR VD AMB X 250ML</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.624, DE 23 DE JULHO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+ACCORD FARMACÊUTICA LTDA 64171697000146
+
+fumarato de dimetila 25351.188525/2019-27 07/2030
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0289421/19-1
+
+1.5537.0088.001-1 24 Meses
+
+120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 14
+
+1.5537.0088.002-8 24 Meses
+
+120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 28
+
+1.5537.0088.003-6 24 Meses
+
+120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 56
+
+1.5537.0088.004-4 24 Meses
+
+120 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 112
+
+1.5537.0088.005-2 24 Meses
+
+240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 14
+
+1.5537.0088.006-0 24 Meses
+
+240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 28
+
+1.5537.0088.007-9 24 Meses
+
+240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 56
+
+1.5537.0088.008-7 24 Meses
+
+240 MG CAP DURA LIB RETARD CT BL AL PLAS PVC/PE/PVDC TRANS X 112
+
+----------------------------
+
+Aché Laboratórios Farmacêuticos S.A 60659463002992
+
+ORLISTATE 25351.546106/2014-17 07/2030
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0760336/14-3
+
+1.0573.0748.001-0 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 14
+
+1.0573.0748.002-9 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 21
+
+1.0573.0748.003-7 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 30
+
+1.0573.0748.004-5 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 42
+
+1.0573.0748.005-3 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 60
+
+1.0573.0748.006-1 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 84
+
+1.0573.0748.007-1 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 14
+
+1.0573.0748.008-8 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 21
+
+1.0573.0748.009-6 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 30
+
+1.0573.0748.010-1 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 42
+
+1.0573.0748.011-8 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 60
+
+1.0573.0748.012-6 24 Meses
+
+120 MG CAP DURA CT BL AL PLAS PVC/PCTFE TRANS X 84
+
+HEMITARTARATO DE RIVASTIGMINA 25351.693851/2018-71 04/2027
+
+10176 GENÉRICO - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO 0616719/15-5
+
+10188 GENÉRICO - INCLUSÃO DE EQUIPAMENTO COM DIFERENTE DESENHO E PRINCÍPIO DE FUNCIONAMENTO 0616726/15-8
+
+10200 GENÉRICO - ALTERAÇÃO MODERADA DE EXCIPIENTE 0616723/15-3
+
+1.0573.0595.001-1 24 Meses
+
+1,5 MG CAP DURA CT BL AL PLAS TRANS X 15
+
+1.0573.0595.002-8 24 Meses
+
+1,5 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.0573.0595.003-6 24 Meses
+
+1,5 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.0573.0595.004-4 24 Meses
+
+1,5 MG CAP DURA CT BL AL PLAS TRANS X 500
+
+1.0573.0595.005-2 24 Meses
+
+3 MG CAP DURA CT BL AL PLAS TRANS X 15
+
+1.0573.0595.006-0 24 Meses
+
+3 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.0573.0595.007-9 24 Meses
+
+3 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.0573.0595.008-7 24 Meses
+
+3 MG CAP DURA CT BL AL PLAS TRANS X 500
+
+1.0573.0595.009-5 24 Meses
+
+4,5 MG CAP DURA CT BL AL PLAS TRANS X 15
+
+1.0573.0595.010-9 24 Meses
+
+4,5 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.0573.0595.011-7 24 Meses
+
+4,5 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.0573.0595.012-5 24 Meses
+
+4,5 MG CAP DURA CT BL AL PLAS TRANS X 500
+
+1.0573.0595.013-3 24 Meses
+
+6 MG CAP DURA CT BL AL PLAS TRANS X 15
+
+1.0573.0595.014-1 24 Meses
+
+6 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.0573.0595.015-1 24 Meses
+
+6 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.0573.0595.016-8 24 Meses
+
+6 MG CAP DURA CT BL AL PLAS TRANS X 500
+
+----------------------------
+
+APSEN FARMACEUTICA S/A 62462015000129
+
+CLORIDRATO DE MEMANTINA
+
+ALOIS 25351.355801/2008-16 06/2027
+
+10942 RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA 0963124/18-1
+
+10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0990134/18-5
+
+10981 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE EXCIPIENTES PARA FORMAS FARMACÊUTICAS EM SOLUÇÃO 0990083/18-7
+
+1.0118.0615.001-8 24 Meses
+
+10 MG/ML SOL OR CT FR GOT VD AMB X 15 ML
+
+1.0118.0615.002-6 24 Meses
+
+10 MG/ML SOL OR CT FR GOT VD AMB X 30 ML
+
+1.0118.0615.003-4 24 Meses
+
+10 MG/ML SOL OR CT FR GOT VD AMB X 50 ML
+
+----------------------------
+
+Arese Pharma Ltda 07670111000154
+
+CLORIDRATO DE TIAMINA + CLORIDRATO DE PIRIDOXINA + CIANOCOBALAMINA
+
+NEVRIX IM 25351.062739/2017-05 02/2025
+
+10207 ESPECÍFICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODOS ANALÍTICOS 1061128/20-2
+
+1.5819.0002.001-1 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 6 AMP VD AMB X 2 ML
+
+1.5819.0002.002-8 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 3 AMP VD AMB X 2 ML
+
+1.5819.0002.003-6 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 1 AMP VD AMB X 2 ML
+
+1.5819.0002.004-4 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 2 AMP VD AMB X 2 ML
+
+1.5819.0002.005-2 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 6 AMP VD AMB X 2 ML + 6 SER
+
+1.5819.0002.006-0 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 3 AMP VD AMB X 2 ML + 3 SER
+
+1.5819.0002.007-9 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 1 AMP VD AMB X 2 ML +1 SER
+
+1.5819.0002.008-7 24 Meses
+
+(50 + 50 + 2,5) MG/ML SOL INJ IM CT 2 AMP VD AMB X 2 ML + 2 SER
+
+----------------------------
+
+ASTRAZENECA DO BRASIL LTDA 60318797000100
+
+dapagliflozina
+
+FORXIGA 25351.012411/2017-02 07/2028
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 3199202/19-1
+
+1.1618.0259.001-6 36 Meses
+
+5 MG COM REV CT BL AL AL X 7
+
+1.1618.0259.002-4 36 Meses
+
+5 MG COM REV CT BL AL AL X 14
+
+1.1618.0259.003-2 36 Meses
+
+10 MG COM REV CT BL AL AL X 7
+
+1.1618.0259.004-0 36 Meses
+
+5 MG COM REV CT BL AL AL X 30
+
+1.1618.0259.005-9 36 Meses
+
+10 MG COM REV CT BL AL AL X 14
+
+1.1618.0259.006-7 36 Meses
+
+10 MG COM REV CT BL AL AL X 30
+
+DURVALUMABE
+
+IMFINZI 25351.112555/2017-08 12/2027
+
+10394 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL REFERENTES A PRODUTOS DE DEGRADAÇÃO E MÉTODO BIOLÓGICO DE QUANTIFICAÇÃO DE TEOR 0426133/20-0
+
+10394 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL REFERENTES A PRODUTOS DE DEGRADAÇÃO E MÉTODO BIOLÓGICO DE QUANTIFICAÇÃO DE TEOR 3546643/19-0
+
+1.1618.0266.001-4 36 Meses
+
+500 MG/10 ML SOL INJ CT FA VD TRANS X 10 ML
+
+1.1618.0266.002-2 36 Meses
+
+120 MG/2,4 ML SOL INJ CT FA VD TRANS X 2,4 ML
+
+ACALABRUTINIBE
+
+CALQUENCE 25351.304194/2018-06 12/2023
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 3546182/19-9
+
+1.1618.0269.001-0 24 Meses
+
+100 MG CAP DURA CT BL AL AL X 60
+
+----------------------------
+
+BELFAR LTDA 18324343000177
+
+CLORIDRATO DE METOCLOPRAMIDA monoidratado
+
+PLABEL 25000.005706/88-86 02/2028
+
+11099 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1295667/20-8
+
+1.0571.0086.004-3 24 Meses
+
+4,0 MG/ML SOL OR CT 25 FR PLAS OPC GOT X 10 ML
+
+1.0571.0086.005-1 24 Meses
+
+4,0 MG/ML SOL OR CT 50 FR PLAS OPC GOT X 10 ML
+
+1.0571.0086.006-1 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 500
+
+1.0571.0086.007-8 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 1000
+
+1.0571.0086.008-6 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 2000
+
+----------------------------
+
+CELGENE BRASIL PRODUTOS FARMACÊUTICOS LTDA. 17625281000170
+
+lenalidomida
+
+REVLIMID 25351.757160/2015-60 12/2027
+
+11098 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1338607/20-7
+
+1.9614.0002.013-5 24 Meses
+
+5 MG CAP DURA CT BL AL PLAS TRANS X 7
+
+1.9614.0002.014-3 24 Meses
+
+10 MG CAP DURA CT BL AL PLAS TRANS X 7
+
+1.9614.0002.015-1 24 Meses
+
+15 MG CAP DURA CT BL AL PLAS TRANS X 7
+
+1.9614.0002.016-1 24 Meses
+
+20 MG CP DURA CT BL AL PLAS TRANS X 7
+
+1.9614.0002.017-8 24 Meses
+
+25 MG CAP DURA CT BL AL PLAS TRANS X 7
+
+----------------------------
+
+COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. 61082426000207
+
+PARACETAMOL + FOSFATO DE CODEÍNA HEMI-HIDRATADO
+
+PRATCO 25351.090723/2015-28 07/2030
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0129760/15-1
+
+(155 GENERICO - REGISTRO DE MEDICAMENTO - 0024004/15-4 - 25351.015583/2015-93)
+
+1.7817.0886.001-6 24 Meses
+
+(500,0 + 7,5) MG COM CT BL AL PLAS PVC TRANS X 12
+
+1.7817.0886.002-4 24 Meses
+
+(500,0 + 7,5) MG COM CT BL AL PLAS PVC TRANS X 24
+
+1.7817.0886.003-2 24 Meses
+
+(500,0 + 7,5) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 12
+
+1.7817.0886.004-0 24 Meses
+
+(500,0 + 7,5) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 24
+
+1.7817.0886.005-9 24 Meses
+
+(500,0 + 30,0) MG COM CT BL AL PLAS PVC TRANS X 12
+
+1.7817.0886.006-7 24 Meses
+
+(500,0 + 30,0) MG COM CT BL AL PLAS PVC TRANS X 24
+
+1.7817.0886.007-5 24 Meses
+
+(500,0 + 30,0) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 12
+
+1.7817.0886.008-3 24 Meses
+
+(500,0 + 30,0) MG COM CT BL AL PLAS PVC/PCTFE TRANS X 24
+
+FUROATO DE MOMETASONA MONOIDRATADO
+
+AMOME 25351.508448/2020-70 07/2030
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 1778998/20-2
+
+(155 GENERICO - REGISTRO DE MEDICAMENTO - 0292595/18-8 - 25351.207801/2018-82)
+
+1.7817.0887.001-1 24 Meses
+
+50 MCG SUS SPR NAS CT FR SPR PLAS PEAD OPC X 60 ACIONAMENTOS
+
+1.7817.0887.002-1 24 Meses
+
+50 MCG SUS SPR NAS CT FR SPR PLAS PEAD OPC X 120 ACIONAMENTOS
+
+----------------------------
+
+CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. 44734671000151
+
+ARIPIPRAZOL
+
+SENSAZ 25351.214526/2016-96 07/2030
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 2083545/16-1
+
+1.0298.0530.001-9 24 Meses
+
+10 MG COM CT BL AL AL X 10
+
+1.0298.0530.002-7 24 Meses
+
+10 MG COM CT BL AL AL X 30
+
+1.0298.0530.003-5 24 Meses
+
+10 MG COM CT BL AL AL X 500
+
+1.0298.0530.004-3 24 Meses
+
+15 MG COM CT BL AL AL X 10
+
+1.0298.0530.005-1 24 Meses
+
+15 MG COM CT BL AL AL X 30
+
+1.0298.0530.006-1 24 Meses
+
+15 MG COM CT BL AL AL X 500
+
+1.0298.0530.007-8 24 Meses
+
+20 MG COM CT BL AL AL X 10
+
+1.0298.0530.008-6 24 Meses
+
+20 MG COM CT BL AL AL X 30
+
+1.0298.0530.009-4 24 Meses
+
+20 MG COM CT BL AL AL X 500
+
+1.0298.0530.010-8 24 Meses
+
+30 MG COM CT BL AL AL X 10
+
+1.0298.0530.011-6 24 Meses
+
+30 MG COM CT BL AL AL X 30
+
+1.0298.0530.012-4 24 Meses
+
+30 MG COM CT BL AL AL X 500
+
+HIALURONATO DE SÓDIO
+
+LUNAH 25351.632174/2019-03 07/2030
+
+1577 ESPECÍFICO - REGISTRO DE MEDICAMENTO 2663364/19-7
+
+1.0298.0529.001-3 24 Meses
+
+1 MG/ML SOL OFT CT FR PLAS OPC GOT X 5ML
+
+1.0298.0529.002-1 24 Meses
+
+1 MG /ML SOL OFT CT FR PLAS OPC GOT X 10ML
+
+1.0298.0529.003-1 24 Meses
+
+2 MG/ML SOL OFT CT FR PLAS OPC GOT X 5ML
+
+1.0298.0529.004-8 24 Meses
+
+2 MG/ML SOL OFT CT FR PLAS OPC GOT X 10ML
+
+----------------------------
+
+CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198
+
+Vacina Influenza Trivalente (subunitária, inativada) 25351.633975/2019-88 12/2029
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 2114236/19-0
+
+1.0151.0132.001-2 12 Meses
+
+SUS INJ CT 1 SER PREENC VD TRANS X 0,5 ML
+
+1.0151.0132.002-0 12 Meses
+
+SUS INJ CT 10 SER PREENC VD TRANS X 0,5 ML
+
+1.0151.0132.003-9 12 Meses
+
+SUS INJ CT 1 SER PREENC VD TRANS X 0,25 ML
+
+1.0151.0132.004-7 12 Meses
+
+SUS INJ CT 10 SER PREENC VD TRANS X 0,25 ML
+
+Cepa influenza tipo A (H1N1) + Cepa influenza tipo A (H3N2) + CEPA INFLUENZA TIPO B
+
+Vacina influenza (inativada, subunitária, adjuvada) 25351.633984/2019-79 03/2025
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 2114215/19-7
+
+1.0151.0131.001-7 12 Meses
+
+SUS INJ CT 1 SER VD INC PREENCH X 0,5 ML
+
+1.0151.0131.002-5 12 Meses
+
+SUS INJ CT 10 SER VD INC PREENCH X 0,5 ML
+
+----------------------------
+
+EUROFARMA LABORATÓRIOS S.A. 61190096000192
+
+DROSPIRENONA + ETINILESTRADIOL
+
+drospirenona+etinilestradiol 25351.546092/2020-72 07/2030
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1896525/20-3
+
+(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 748505/09-1 - 25351.575657/2009-11)
+
+1.0043.1314.001-2 24 Meses
+
+3 MG + 0,03 MG COM REV CT BL AL PLAS TRANS X 21
+
+1.0043.1314.002-0 24 Meses
+
+3 MG + 0,03 MG COM REV CT BL AL PLAS TRANS X 63
+
+----------------------------
+
+FUNDAÇÃO OSWALDO CRUZ 33781055000135
+
+DIFOSFATO DE PRIMAQUINA
+
+Farmanguinhos Primaquina 25351.668686/2019-08 07/2030
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 3198301/19-4
+
+1.1063.0152.001-2 24 Meses
+
+15 MG COM CT BL AL PLAS PVC/PCTFE OPC X 500
+
+----------------------------
+
+GRÜNENTHAL DO BRASIL FARMACÊUTICA LTDA. 10555143000113
+
+CLORIDRATO DE TRAMADOL + DICLOFENACO SÓDICO
+
+ADORLAN 25351.559471/2016-09 07/2030
+
+1460 MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS 2590106/16-3
+
+1.8610.0017.001-1 24 Meses
+
+(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 10
+
+1.8610.0017.002-8 24 Meses
+
+(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 20
+
+1.8610.0017.003-6 24 Meses
+
+(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 30
+
+1.8610.0017.004-4 24 Meses
+
+(25,0 + 25,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 50
+
+1.8610.0017.005-2 24 Meses
+
+(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 10
+
+1.8610.0017.006-0 24 Meses
+
+(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 20
+
+1.8610.0017.007-9 24 Meses
+
+(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 30
+
+1.8610.0017.008-7 24 Meses
+
+(50,0 + 50,0) MG COM CT BL AL PLAS PVC/PEBD/PVDC TRANS X 50
+
+----------------------------
+
+HEEL DO BRASIL BIOMÉDICA LTDA 05994539000127
+
+ACONITUM NAPELLUS + BRYONIA CRETICA L. + PHOSPHORUS + LACHESIS MUTA + EUPATORIUM PERFOLIATUM L.
+
+GRIPPHEEL 25351.391327/2007-13 04/2028
+
+10275 DINAMIZADO - ALTERAÇÃO DE TEXTO DE BULA (OU FOLHETO) 0246161/19-7
+
+1.6198.0005.001-5 36 Meses
+
+301,5 MG COM SUB-LING CT CART FR PLAS OPC X 50
+
+----------------------------
+
+LABORATÓRIO GLOBO LTDA 17115437000173
+
+PREDNISONA
+
+FLAMAPE 25351.671702/2012-81 07/2030
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0961790/12-6
+
+1.0535.0217.001-4 24 Meses
+
+20 MG COM CT BL AL PLAS PVC TRANS X 10
+
+1.0535.0217.002-2 24 Meses
+
+20 MG COM CT BL AL PLAS PVC TRANS X 20
+
+1.0535.0217.003-0 24 Meses
+
+20 MG COM CT BL AL PLAS PVC TRANS X 240
+
+----------------------------
+
+LABORATÓRIOS SERVIER DO BRASIL LTDA 42374207000176
+
+perindopril arginina + INDAPAMIDA + BESILATO DE ANLODIPINO
+
+TRIPLIXAM 25351.593668/2016-01 07/2030
+
+1460 MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS 2658336/16-5
+
+1.1278.0084.001-5 36 Meses
+
+(5,0 + 1,25 + 5,0) MG COM REV CT FR PLAS PP OPC X 30
+
+1.1278.0084.002-3 36 Meses
+
+(5,0 + 1,25 + 10,0) MG COM REV CT FR PLAS PP OPC X 30
+
+1.1278.0084.003-1 36 Meses
+
+(10,0 + 2,5 + 5,0) MG COM REV CT FR PLAS PP OPC X 30
+
+1.1278.0084.004-1 36 Meses
+
+(10,0 + 2,5 + 10,0) MG COM REV CT FR PLAS PP OPC X 30
+
+----------------------------
+
+LEGRAND PHARMA INDÚSTRIA FARMACÊUTICA LTDA 05044984000126
+
+NITAZOXANIDA
+
+NAXXAGRAN 25351.346060/2014-21 07/2030
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0476379/14-3
+
+(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 0443029/14-8 - 25351.322378/2014-66)
+
+1.6773.0651.001-6 24 Meses
+
+20MG/ML PO SUS OR CT FR VD AMB X 45 ML + SER DOS
+
+1.6773.0651.002-4 24 Meses
+
+20MG/ML PO SUS OR CT FR VD AMB X 100 ML + SER DOS
+
+1.6773.0651.003-2 24 Meses
+
+20MG/ML PO SUS OR CT FR PLAS PEAD OPC X 45 ML + SER DOS
+
+1.6773.0651.004-0 24 Meses
+
+20MG/ML PO SUS OR CT FR PLAS PEAD OPC X 100 ML + SER DOS
+
+1.6773.0651.005-9 24 Meses
+
+500MG COM REV CT BL AL PLAS PVDC OPC X 6
+
+1.6773.0651.006-7 24 Meses
+
+500MG COM REV CT BL AL PLAS PVDC OPC X 14
+
+1.6773.0651.007-5 24 Meses
+
+500MG COM REV CT BL AL PLAS PVDC OPC X 18
+
+1.6773.0651.008-3 24 Meses
+
+500MG COM REV CT BL AL PLAS PVDC OPC X 60
+
+CLORIDRATO DE ONDANSETRONA DI-hIDRATADO
+
+VOLIG 25351.433687/2020-69 07/2030
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 1552302/20-1
+
+(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 2312108/17-4 - 25351.722712/2017-81)
+
+1.6773.0652.001-1 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 10
+
+1.6773.0652.002-1 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 20
+
+1.6773.0652.003-8 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 40
+
+1.6773.0652.004-6 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 60
+
+1.6773.0652.005-4 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 100 (EMB FRAC)
+
+1.6773.0652.006-2 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 480
+
+1.6773.0652.007-0 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 10
+
+1.6773.0652.008-9 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 20
+
+1.6773.0652.009-7 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 40
+
+1.6773.0652.010-0 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 100 (EMB FRAC)
+
+1.6773.0652.011-9 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 60
+
+1.6773.0652.012-7 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 240
+
+1.6773.0652.013-5 24 Meses
+
+8 MG COM ORODISP CT BL AL AL X 480
+
+1.6773.0652.014-3 24 Meses
+
+4 MG COM ORODISP CT BL AL AL X 240
+
+----------------------------
+
+LIBBS FARMACÊUTICA LTDA 61230314000175
+
+RAMIPRIL
+
+NAPRIX 25000.013796/99-87 08/2029
+
+11099 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1209912/20-1
+
+1.0033.0086.014-5 24 Meses
+
+2,5 MG COM CT BL AL AL X 60
+
+1.0033.0086.015-3 24 Meses
+
+2,5 MG COM CT BL AL AL X 90
+
+1.0033.0086.016-1 24 Meses
+
+5 MG COM CT BL AL AL X 60
+
+1.0033.0086.017-1 24 Meses
+
+5 MG COM CT BL AL AL X 90
+
+1.0033.0086.018-8 24 Meses
+
+10 MG COM CT BL AL AL X 60
+
+1.0033.0086.019-6 24 Meses
+
+10 MG COM CT BL AL AL X 90
+
+CLORIDRATO DE BUSPIRONA
+
+ANSITEC 25001.005266/86 05/2028
+
+10178 SIMILAR - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO 0650526/12-1
+
+10186 SIMILAR - ALTERAÇÃO DE EQUIPAMENTO COM DIFERENTE DESENHO E PRINCÍPIO DE FUNCIONAMENTO 0650440/12-0
+
+10206 SIMILAR - ALTERAÇÃO MAIOR DE EXCIPIENTE 0650525/12-2
+
+142 SIMILAR - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0680116/12-1
+
+1.0033.0042.001-3 24 Meses
+
+5 MG COM CT BL AL PLAS TRANS X 20
+
+1.0033.0042.002-1 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 20
+
+1.0033.0042.003-1 24 Meses
+
+5 MG COM CT BL AL PLAS TRANS X 60
+
+1.0033.0042.004-8 24 Meses
+
+5 MG COM CT BL AL PLAS TRANS X 90
+
+1.0033.0042.005-6 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 60
+
+1.0033.0042.006-4 24 Meses
+
+10 MG COM CT BL AL PLAS TRANS X 90
+
+1.0033.0042.007-2 24 Meses
+
+5 MG COM CT BL AL PLAS TRANS X 8
+
+----------------------------
+
+MYRALIS INDÚSTRIA FARMACÊUTICA LTDA 17440261000125
+
+PASSIFLORA INCARNATA
+
+TENSART 25351.624057/2018-87 07/2029
+
+10646 PRODUTO TRADICIONAL FITOTERÁPICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO 1044912/20-4
+
+1.1462.0024.004-8 24 Meses
+
+100 MG/ML SOL OR CT FR VD AMB X 30 ML + COP
+
+1.1462.0024.005-6 24 Meses
+
+100 MG/ML SOL OR CT FR VD AMB X 100 ML + COP
+
+1.1462.0024.006-4 24 Meses
+
+100 MG/ML SOL OR CT FR PLAS AMB X 30 ML + COP
+
+1.1462.0024.007-2 24 Meses
+
+100 MG/ML SOL OR CT FR PLAS AMB X 100 ML + COP
+
+----------------------------
+
+NOVARTIS BIOCIENCIAS S.A 56994502000130
+
+nilotinibe
+
+TASIGNA 25351.462415/2006-18 01/2029
+
+11118 RDC 73/2016 - NOVO - ALTERAÇÃO DE POSOLOGIA 2348035/16-8
+
+1.0068.1060.005-0 24 Meses
+
+200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 28
+
+1.0068.1060.006-9 24 Meses
+
+200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 42
+
+1.0068.1060.007-7 24 Meses
+
+200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 112
+
+1.0068.1060.008-5 24 Meses
+
+200 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 168
+
+1.0068.1060.009-3 24 Meses
+
+150 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 120
+
+1.0068.1060.010-7 24 Meses
+
+150 MG CAP DURA CT BL AL PLAS PVC/PVDC TRANS X 40
+
+----------------------------
+
+PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A. 33009945000123
+
+tocilizumabe
+
+Actemra 25351.222177/2008-71 01/2029
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247889/20-0
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247909/20-8
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247924/20-1
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247945/20-4
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247961/20-6
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247976/20-4
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1247978/20-1
+
+10393 PRODUTO BIOLÓGICO - ATUALIZAÇÃO DE ESPECIFICAÇÕES E MÉTODO ANALÍTICO DO PRINCÍPIO ATIVO, DO PRODUTO A GRANEL, DO PRODUTO TERMINADO, DO ADJUVANTE E DOS ESTABILIZANTES QUE NÃO CONSTAM EM COMPÊNDIO OFICIAL 1248033/20-9
+
+1.0100.0655.001-3 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 4 ML
+
+1.0100.0655.002-1 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 4 ML
+
+1.0100.0655.003-1 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 10 ML
+
+1.0100.0655.004-8 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 10 ML
+
+1.0100.0655.005-6 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT FA VD TRANS X 20 ML
+
+1.0100.0655.006-4 30 Meses
+
+20 MG/ML SOL DIL INFUS IV CT 4 FA VD TRANS X 20 ML
+
+1.0100.0655.007-2 24 Meses
+
+162 MG SOL INJ SC CT 1 SER PREENC VD TRANS X 0,9 ML
+
+1.0100.0655.008-0 24 Meses
+
+162 MG SOL INJ SC CT 4 SER PREENC VD TRANS X 0,9 ML
+
+1.0100.0655.009-9 24 Meses
+
+162 MG SOL INJ SC CT 1 SER PREENC VD TRANS X 0,9 ML + ENV LENÇO COM ÁLCOOL
+
+1.0100.0655.010-2 24 Meses
+
+162 MG SOL INJ SC CT 4 SER PREENC VD TRANS X 0,9 ML + ENV LENÇO COM ÁLCOOL
+
+----------------------------
+
+RANBAXY FARMACÊUTICA LTDA 73663650000190
+
+BESILATO DE ANLODIPINO 25351.005134/02-58 08/2027
+
+11091 RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVA APRESENTAÇÃO 1247287/20-5
+
+1.2352.0111.011-4 24 Meses
+
+5 MG COM CT BL AL PLAS OPC X 1000
+
+1.2352.0111.012-2 24 Meses
+
+10 MG COM CT BL AL PLAS OPC X 1000
+
+----------------------------
+
+UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A 60665981000118
+
+SEVOFLURANO 25351.248120/2013-78 11/2027
+
+11058 RDC 73/2016 - GENÉRICO - INCLUSÃO MAIOR DE TAMANHO DE LOTE DO MEDICAMENTO 3546353/19-8
+
+1.0497.1414.001-3 24 Meses
+
+1ML/ML LIQ INAL CT FR VD AMB X 250ML
+
+1.0497.1414.002-1 24 Meses
+
+1ML/ML LIQ INAL CT 6 FR VD AMB X 250ML
+
+SEVOFLURANO
+
+VOFLUR 25351.279550/2013-39 05/2028
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 0155957/20-5
+
+1.0497.1420.001-6 24 Meses
+
+1ML/ML LIQ INAL CT FR VD AMB X 250ML
+
+1.0497.1420.002-4 24 Meses
+
+1ML/ML LIQ INAL CT 6 FR VD AMB X 250ML

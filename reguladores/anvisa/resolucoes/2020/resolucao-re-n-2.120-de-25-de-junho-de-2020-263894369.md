@@ -12,12 +12,243 @@ edicao: "122"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.120-de-25-de-junho-de-2020-263894369"
 sha256_html_fonte: 93cae25e41ad701a722130af60ded7a7bed92577df09551134793d3d4673574d
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.120, DE 25 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.120, DE 25 DE JUNHO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 385420</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >CRISTALPET SUL INDUSTRIA COMERCIO DE EMBALAGENS LTDA 19.328.827/0001-57</p><p class="dou-paragraph" >PRÉ FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - RESINA TEPX</p><p class="dou-paragraph" >25351.308160/2020-05 6.7486.0003.001-8</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 06/2025</p><p class="dou-paragraph" >CRISTALPET SUL</p><p class="dou-paragraph" >4044 Registro de Embalagem Reciclada</p><p class="dou-paragraph" >PRÉ FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - RESINA GLOBAL PET</p><p class="dou-paragraph" >25351.308160/2020-05 6.7486.0003.002-6</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 06/2025</p><p class="dou-paragraph" >CRISTALPET SUL</p><p class="dou-paragraph" >4044 Registro de Embalagem Reciclada</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA PEDIÁTRICA PARA NUTRIÇÃO ENTERAL - CHINA</p><p class="dou-paragraph" >25004.110023/2011-02 6.6577.0089.001-1</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >VIDRO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA PEDIÁTRICA PARA NUTRIÇÃO ENTERAL - HOLANDA</p><p class="dou-paragraph" >25004.110023/2011-02 6.6577.0089.002-1</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >VIDRO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.001-4</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.002-2</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CHINA</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.003-0</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CHINA</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.004-9</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - SOROCABA/SP</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.005-7</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CASTRO/PR</p><p class="dou-paragraph" >25351.528415/2009-18 6.6577.0051.006-5</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - HOLANDA</p><p class="dou-paragraph" >25351.528677/2009-90 6.6577.0045.001-1</p><p class="dou-paragraph" >VIDRO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - CHINA</p><p class="dou-paragraph" >25351.528677/2009-90 6.6577.0045.008-9</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - SOROCABA/SP</p><p class="dou-paragraph" >25351.528677/2009-90 6.6577.0045.010-0</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - CASTRO/PR</p><p class="dou-paragraph" >25351.528677/2009-90 6.6577.0045.012-7</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >JOSIMARA WESSLER 04792946905 34.756.980/0001-79</p><p class="dou-paragraph" >SOPINHA COM PEDAÇOS - MÚSCULO MOÍDO, FEIJÃO AZUKI, ARROZ INTEGRAL, BERINJELA E REPOLHO</p><p class="dou-paragraph" >25351.476959/2020-15 6.7483.0009.001-5</p><p class="dou-paragraph" >PLASTICA 03 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2025</p><p class="dou-paragraph" >NUTRE+ ALIMENTAÇÃO INFANTIL</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >VIDORA FARMACÊUTICA LTDA 92.762.277/0001-70</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR DE LACTASE EM PÓ</p><p class="dou-paragraph" >25351.854131/2016-91 6.2103.0041.001-0</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025</p><p class="dou-paragraph" >LACTIV/ ESSENCE/ FORTHIBEN/ ARRAIAL BRASIL/ MELHORYS/ SANTO HÁBITO/ VIDORA/ LACTASE COM.SAÚDE/ LACTASE VIDORA</p><p class="dou-paragraph" >4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.120, DE 25 DE JUNHO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 385420
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+------------------------------------------------
+
+CRISTALPET SUL INDUSTRIA COMERCIO DE EMBALAGENS LTDA 19.328.827/0001-57
+
+PRÉ FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - RESINA TEPX
+
+25351.308160/2020-05 6.7486.0003.001-8
+
+PLASTICA 24 Meses
+
+EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 06/2025
+
+CRISTALPET SUL
+
+4044 Registro de Embalagem Reciclada
+
+PRÉ FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - RESINA GLOBAL PET
+
+25351.308160/2020-05 6.7486.0003.002-6
+
+PLASTICA 24 Meses
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 06/2025
+
+CRISTALPET SUL
+
+4044 Registro de Embalagem Reciclada
+
+------------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA PEDIÁTRICA PARA NUTRIÇÃO ENTERAL - CHINA
+
+25004.110023/2011-02 6.6577.0089.001-1
+
+PLASTICA 12 Meses
+
+VIDRO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA PEDIÁTRICA PARA NUTRIÇÃO ENTERAL - HOLANDA
+
+25004.110023/2011-02 6.6577.0089.002-1
+
+PLASTICA 12 Meses
+
+VIDRO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA
+
+25351.528415/2009-18 6.6577.0051.001-4
+
+VIDRO 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA
+
+25351.528415/2009-18 6.6577.0051.002-2
+
+PLASTICO 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CHINA
+
+25351.528415/2009-18 6.6577.0051.003-0
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CHINA
+
+25351.528415/2009-18 6.6577.0051.004-9
+
+VIDRO 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - SOROCABA/SP
+
+25351.528415/2009-18 6.6577.0051.005-7
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - CASTRO/PR
+
+25351.528415/2009-18 6.6577.0051.006-5
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - HOLANDA
+
+25351.528677/2009-90 6.6577.0045.001-1
+
+VIDRO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - CHINA
+
+25351.528677/2009-90 6.6577.0045.008-9
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - SOROCABA/SP
+
+25351.528677/2009-90 6.6577.0045.010-0
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+FÓRMULA PADRÃO PARA NUTRIÇAO ENTERAL - CASTRO/PR
+
+25351.528677/2009-90 6.6577.0045.012-7
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2025
+
+456 Alteração de Rotulagem
+
+------------------------------------------------
+
+JOSIMARA WESSLER 04792946905 34.756.980/0001-79
+
+SOPINHA COM PEDAÇOS - MÚSCULO MOÍDO, FEIJÃO AZUKI, ARROZ INTEGRAL, BERINJELA E REPOLHO
+
+25351.476959/2020-15 6.7483.0009.001-5
+
+PLASTICA 03 Meses
+
+ALIMENTOS INFANTIS 06/2025
+
+NUTRE+ ALIMENTAÇÃO INFANTIL
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+------------------------------------------------
+
+VIDORA FARMACÊUTICA LTDA 92.762.277/0001-70
+
+SUPLEMENTO ALIMENTAR DE LACTASE EM PÓ
+
+25351.854131/2016-91 6.2103.0041.001-0
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 06/2025
+
+LACTIV/ ESSENCE/ FORTHIBEN/ ARRAIAL BRASIL/ MELHORYS/ SANTO HÁBITO/ VIDORA/ LACTASE COM.SAÚDE/ LACTASE VIDORA
+
+4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas

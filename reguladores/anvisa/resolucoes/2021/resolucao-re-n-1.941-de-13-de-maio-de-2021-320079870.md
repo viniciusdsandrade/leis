@@ -12,515 +12,1003 @@ edicao: "91"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.941-de-13-de-maio-de-2021-320079870"
 sha256_html_fonte: 1b96aadfd5b17dad6b575e864d95bb0c93a07c8b97710e23f03fe10592a7e79c
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 1.941, DE 13 DE Maio DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 1.941, DE 13 DE Maio DE 2021</p>
-  <p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">GUSTAVO MENDES LIMA SANTOS</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CNPJ</p>
-  <p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p>
-  <p class="dou-paragraph" >NOME DO MEDICAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NUMERO DO PROCESSO &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VENCIMENTO DO REGISTRO</p>
-  <p class="dou-paragraph" >ASSUNTO DA PETIÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; EXPEDIENTE</p>
-  <p class="dou-paragraph" >NUMERO DE REGISTRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; VALIDADE</p>
-  <p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p>
-  <p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >ACCORD FARMACÊUTICA LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64171697000146</p>
-  <p class="dou-paragraph" >apixabana</p>
-  <p class="dou-paragraph" >APIXORD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.045870/2021-91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10490&nbsp;SIMILAR - REGISTRO DE PRODUTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0577315/21-6</p>
-  <p class="dou-paragraph" >(155&nbsp;GENERICO - REGISTRO DE MEDICAMENTO - 0466533/18-3 - 25351.327141/2018-55)</p>
-  <p class="dou-paragraph" >1.5537.0097.001-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10</p>
-  <p class="dou-paragraph" >1.5537.0097.002-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20</p>
-  <p class="dou-paragraph" >1.5537.0097.003-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60</p>
-  <p class="dou-paragraph" >1.5537.0097.004-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 100</p>
-  <p class="dou-paragraph" >1.5537.0097.005-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 200</p>
-  <p class="dou-paragraph" >1.5537.0097.006-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10</p>
-  <p class="dou-paragraph" >1.5537.0097.007-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20</p>
-  <p class="dou-paragraph" >1.5537.0097.008-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60</p>
-  <p class="dou-paragraph" >1.5537.0097.009-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 100</p>
-  <p class="dou-paragraph" >1.5537.0097.010-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 200</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >Aché Laboratórios Farmacêuticos S.A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60659463002992</p>
-  <p class="dou-paragraph" >DICLORIDRATO DE TRIMETAZIDINA</p>
-  <p class="dou-paragraph" >SOANZA XR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.261331/2020-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03/2031</p>
-  <p class="dou-paragraph" >1989&nbsp;SIMILAR - ALTERAÇÃO DE NOME COMERCIAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1134520/21-9</p>
-  <p class="dou-paragraph" >1.0573.0759.001-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 10</p>
-  <p class="dou-paragraph" >1.0573.0759.002-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 15</p>
-  <p class="dou-paragraph" >1.0573.0759.003-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 30</p>
-  <p class="dou-paragraph" >1.0573.0759.004-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 60</p>
-  <p class="dou-paragraph" >1.0573.0759.005-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 10</p>
-  <p class="dou-paragraph" >1.0573.0759.006-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 15</p>
-  <p class="dou-paragraph" >1.0573.0759.007-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 30</p>
-  <p class="dou-paragraph" >1.0573.0759.008-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 60</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >BELFAR LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18324343000177</p>
-  <p class="dou-paragraph" >MIKANIA GLOMERATA SPRENG.</p>
-  <p class="dou-paragraph" >XAROPE DE GUACO BELFAR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.676564/2009-14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2025</p>
-  <p class="dou-paragraph" >10639&nbsp;PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO OU INCLUSÃO DE FABRICANTE DA MATÉRIA-PRIMA VEGETAL, QUANDO FOREM MANTIDAS AS ESPECIFICAÇÕES APROVADAS NO DOSSIÊ&nbsp;3314248/20-3</p>
-  <p class="dou-paragraph" >1.0571.0144.001-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT FR PLAS AMB X 100 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.002-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT FR PLAS AMB X 120 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.003-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT FR PLAS AMB X 200 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.004-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML SOL OR CT FR PLAS AMB X 100 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.005-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT 50 FR PLAS AMB X 100 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.006-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT 50 FR PLAS AMB X 120 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.007-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML XPE CT 50 FR PLAS AMB X 200 ML</p>
-  <p class="dou-paragraph" >1.0571.0144.008-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,0583 ML/ML SOL OR CT 50 FR PLAS AMB X 100 ML</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >BIOLAB SANUS FARMACÊUTICA LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49475833000106</p>
-  <p class="dou-paragraph" >HEMITARTARATO DE ZOLPIDEM</p>
-  <p class="dou-paragraph" >NOCTIDEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.015982/00-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06/2026</p>
-  <p class="dou-paragraph" >11099&nbsp;RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS&nbsp;1149811/21-1</p>
-  <p class="dou-paragraph" >1.0974.0129.005-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS AMB X 200</p>
-  <p class="dou-paragraph" >hemitartarato de zolpidem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.200797/2018-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06/2028</p>
-  <p class="dou-paragraph" >10506&nbsp;GENÉRICO - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1297009/21-3</p>
-  <p class="dou-paragraph" >1.0974.0260.005-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS AMB X 200</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >Camber Farmaceutica Ltda&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24633934000129</p>
-  <p class="dou-paragraph" >cloridrato de lidocaina&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.198502/2021-45&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10488&nbsp;GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1033935/21-3</p>
-  <p class="dou-paragraph" >(150&nbsp;SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 3322239/19-8 - 25351.692662/2019-61)</p>
-  <p class="dou-paragraph" >1.6507.0015.001-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG/ML SOL INJ/DIL INFUS IV/IM/SC/EPI CT FA VD TRANS X 20 ML</p>
-  <p class="dou-paragraph" >1.6507.0015.002-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG/ML SOL INJ/DIL INFUS IV/IM/SC/EPI CT 10 FA VD TRANS X 20 ML</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;44010437000181</p>
-  <p class="dou-paragraph" >MIKANIA GLOMERATA SPRENG.</p>
-  <p class="dou-paragraph" >EXPECTRAT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.423411/2009-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2025</p>
-  <p class="dou-paragraph" >10690&nbsp;PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO&nbsp;0150024/15-4</p>
-  <p class="dou-paragraph" >1.0715.0177.001-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >0,083 ML/ML XPE CT FR VD AMB X 150 ML + COP</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >CHIESI FARMACÊUTICA LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61363032000146</p>
-  <p class="dou-paragraph" >FOSFATO DE LEVOTREONINA + GLUTAMINA + TRIPTOFANo + CLORIDRATO DE HIDROXOCOBALAMINA + DEXFOSFOSSERINA + CLORIDRATO DE ARGININA</p>
-  <p class="dou-paragraph" >FORTEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25992.019937/75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04/2026</p>
-  <p class="dou-paragraph" >1657&nbsp;ESPECÍFICO - ALTERAÇÃO NOS CUIDADOS DE CONSERVAÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3182685/20-7</p>
-  <p class="dou-paragraph" >1.0058.0014.001-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >PO OR + SOL OR CT 10 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO&nbsp;</p>
-  <p class="dou-paragraph" >1.0058.0014.004-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >PO OR + SOL OR CT 15 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO&nbsp;</p>
-  <p class="dou-paragraph" >1.0058.0014.005-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >PO OR + SOL OR CT 20 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO&nbsp;</p>
-  <p class="dou-paragraph" >1.0058.0014.006-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >PO OR + SOL OR CT 30 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO&nbsp;</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61082426000207</p>
-  <p class="dou-paragraph" >HARPAGOPHYTUM PROCUMBENS DC. EX MEISSN.</p>
-  <p class="dou-paragraph" >Artroflan&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.062203/2019-59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03/2027</p>
-  <p class="dou-paragraph" >10651&nbsp;PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO MODERADA DE EXCIPIENTE&nbsp;3259605/20-7</p>
-  <p class="dou-paragraph" >1.7817.0870.001-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 15</p>
-  <p class="dou-paragraph" >1.7817.0870.002-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.7817.0870.003-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 45</p>
-  <p class="dou-paragraph" >1.7817.0870.004-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 60</p>
-  <p class="dou-paragraph" >1.7817.0870.005-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 20</p>
-  <p class="dou-paragraph" >1.7817.0870.006-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 40</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >ELI LILLY DO BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43940618000144</p>
-  <p class="dou-paragraph" >CLORIDRATO DE FLUOXETINA</p>
-  <p class="dou-paragraph" >PROZAC&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25001.000507/87&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2028</p>
-  <p class="dou-paragraph" >10957&nbsp;RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2485209/20-1</p>
-  <p class="dou-paragraph" >10957&nbsp;RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2485211/20-2</p>
-  <p class="dou-paragraph" >10990&nbsp;RDC 73/2016 - NOVO - MUDANÇA MENOR DE EXCIPIENTE PARA FORMAS FARMACÊUTICAS SÓLIDAS&nbsp;2485305/20-4</p>
-  <p class="dou-paragraph" >10999&nbsp;RDC 73/2016 - NOVO - MUDANÇA DE EXCIPIENTES RESPONSÁVEIS PELA COR E SABOR&nbsp;2485307/20-1</p>
-  <p class="dou-paragraph" >11014&nbsp;RDC 73/2016 - NOVO - SUBSTITUIÇÃO DE LOCAL DE EMBALAGEM PRIMÁRIA DO MEDICAMENTO&nbsp;2485321/20-6</p>
-  <p class="dou-paragraph" >11020&nbsp;RDC 73/2016 - NOVO - SUBSTITUIÇÃO DE LOCAL DE FABRICAÇÃO DE MEDICAMENTO DE LIBERAÇÃO CONVENCIONAL&nbsp;2485197/20-3</p>
-  <p class="dou-paragraph" >11044&nbsp;RDC 73/2016 - NOVO - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO DO MEDICAMENTO&nbsp;2485326/20-7</p>
-  <p class="dou-paragraph" >11056&nbsp;RDC 73/2016 - NOVO - SUBSTITUIÇÃO MAIOR DE EQUIPAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2485329/20-1</p>
-  <p class="dou-paragraph" >1.1260.0007.005-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 14</p>
-  <p class="dou-paragraph" >1.1260.0007.007-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 28</p>
-  <p class="dou-paragraph" >1.1260.0007.013-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 7</p>
-  <p class="dou-paragraph" >1.1260.0007.018-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.1260.0007.019-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 60</p>
-  <p class="dou-paragraph" >1.1260.0007.020-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 90</p>
-  <p class="dou-paragraph" >1.1260.0007.021-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG CAP DURA CT BL AL PLAS TRANS X 15</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >EMS S/A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;57507378000365</p>
-  <p class="dou-paragraph" >amoxicilina + claritromicina + esomeprazol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.045869/2021-67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10488&nbsp;GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0577312/21-1</p>
-  <p class="dou-paragraph" >(1460&nbsp;MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS - 986036/11-3 - 25351.762354/2011-12)</p>
-  <p class="dou-paragraph" >1.0235.1368.001-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 28 +14 + 42</p>
-  <p class="dou-paragraph" >AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico di-hidratado</p>
-  <p class="dou-paragraph" >1.0235.1368.002-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 28 +14 + 28</p>
-  <p class="dou-paragraph" >AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico tri-hidratado</p>
-  <p class="dou-paragraph" >1.0235.1368.003-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 56 + 28 + 42</p>
-  <p class="dou-paragraph" >AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico tri-hidratado</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >EUROFARMA LABORATÓRIOS S.A.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61190096000192</p>
-  <p class="dou-paragraph" >GESTODENO + ETINILESTRADIOL</p>
-  <p class="dou-paragraph" >TÂMISA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25000.001903/98-15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2028</p>
-  <p class="dou-paragraph" >10178&nbsp;SIMILAR - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482803/19-8</p>
-  <p class="dou-paragraph" >10940&nbsp;RDC 73/2016 - SIMILAR - SUBSTITUIÇÃO DE FABRICANTE DO IFA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482775/19-9</p>
-  <p class="dou-paragraph" >10940&nbsp;RDC 73/2016 - SIMILAR - SUBSTITUIÇÃO DE FABRICANTE DO IFA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482948/19-4</p>
-  <p class="dou-paragraph" >10952&nbsp;RDC 73/2016 - SIMILAR - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0520759/19-2</p>
-  <p class="dou-paragraph" >10952&nbsp;RDC 73/2016 - SIMILAR - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0520883/19-1</p>
-  <p class="dou-paragraph" >10955&nbsp;RDC 73/2016 - SIMILAR - AMPLIAÇÃO DOS LIMITES DE ESPECIFICAÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0520944/19-7</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482828/19-3</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482837/19-2</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482853/19-4</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482858/19-5</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482860/19-7</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482883/19-6</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482885/19-2</p>
-  <p class="dou-paragraph" >10958&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482888/19-7</p>
-  <p class="dou-paragraph" >10994&nbsp;RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE EXCIPIENTE PARA FORMAS FARMACÊUTICAS SÓLIDAS&nbsp;0482765/19-1</p>
-  <p class="dou-paragraph" >11051&nbsp;RDC 73/2016 - SIMILAR - INCLUSÃO MAIOR DE EQUIPAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0482812/19-7</p>
-  <p class="dou-paragraph" >1.0043.0652.002-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS X 21&nbsp;</p>
-  <p class="dou-paragraph" >1.0043.0652.004-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS X 63</p>
-  <p class="dou-paragraph" >1.0043.0652.007-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS CALEND X 28</p>
-  <p class="dou-paragraph" >1.0043.0652.008-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS CALEND X 84</p>
-  <p class="dou-paragraph" >HEMITARTARATO DE ZOLPIDEM</p>
-  <p class="dou-paragraph" >TURNO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.110011/2021-81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10490&nbsp;SIMILAR - REGISTRO DE PRODUTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0769046/21-1</p>
-  <p class="dou-paragraph" >(155&nbsp;GENERICO - REGISTRO DE MEDICAMENTO - 0859543/18-7 - 25351.619446/2018-91)</p>
-  <p class="dou-paragraph" >1.0043.1332.001-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 7</p>
-  <p class="dou-paragraph" >1.0043.1332.002-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10</p>
-  <p class="dou-paragraph" >1.0043.1332.003-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20</p>
-  <p class="dou-paragraph" >1.0043.1332.004-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30</p>
-  <p class="dou-paragraph" >1.0043.1332.005-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 7</p>
-  <p class="dou-paragraph" >1.0043.1332.006-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 10</p>
-  <p class="dou-paragraph" >1.0043.1332.007-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 20</p>
-  <p class="dou-paragraph" >1.0043.1332.008-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 30</p>
-  <p class="dou-paragraph" >valsartana&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.259545/2021-12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10488&nbsp;GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1214914/21-4</p>
-  <p class="dou-paragraph" >(150&nbsp;SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 0600415/12-6 - 25351.419768/2012-40)</p>
-  <p class="dou-paragraph" >1.0043.1333.001-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >80 MG COM REV CT BL AL AL X 15</p>
-  <p class="dou-paragraph" >1.0043.1333.002-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >80 MG COM REV CT BL AL AL X 30</p>
-  <p class="dou-paragraph" >1.0043.1333.003-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >80 MG COM REV CT BL AL AL X 60</p>
-  <p class="dou-paragraph" >1.0043.1333.004-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >80 MG COM REV CT BL AL AL X 90</p>
-  <p class="dou-paragraph" >1.0043.1333.005-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >160 MG COM REV CT BL AL AL X 15</p>
-  <p class="dou-paragraph" >1.0043.1333.006-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >160 MG COM REV CT BL AL AL X 30</p>
-  <p class="dou-paragraph" >1.0043.1333.007-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >160 MG COM REV CT BL AL AL X 60</p>
-  <p class="dou-paragraph" >1.0043.1333.008-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >160 MG COM REV CT BL AL AL X 90</p>
-  <p class="dou-paragraph" >1.0043.1333.009-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >320 MG COM REV CT BL AL AL X 15&nbsp;</p>
-  <p class="dou-paragraph" >1.0043.1333.010-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >320 MG COM REV CT BL AL AL X 30</p>
-  <p class="dou-paragraph" >1.0043.1333.011-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >320 MG COM REV CT BL AL AL X 60</p>
-  <p class="dou-paragraph" >1.0043.1333.012-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >320 MG COM REV CT BL AL AL X 90</p>
-  <p class="dou-paragraph" >HEMITARTARATO DE ZOLPIDEM</p>
-  <p class="dou-paragraph" >TURNO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.287364/2017-91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/2027</p>
-  <p class="dou-paragraph" >10507&nbsp;SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1443115/21-7</p>
-  <p class="dou-paragraph" >1.0043.1225.005-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS AMB X 200</p>
-  <p class="dou-paragraph" >hemitartarato de zolpidem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.502476/2017-88&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/2027</p>
-  <p class="dou-paragraph" >10506&nbsp;GENÉRICO - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1443072/21-0</p>
-  <p class="dou-paragraph" >1.0043.1224.005-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >10 MG COM REV CT BL AL PLAS AMB X 200</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >KLEY HERTZ FARMACEUTICA S.A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;92695691000103</p>
-  <p class="dou-paragraph" >ACICLOVIR</p>
-  <p class="dou-paragraph" >ACICLOR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.851846/2018-99&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >150&nbsp;SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1202205/18-5</p>
-  <p class="dou-paragraph" >1.0689.0205.001-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >200 MG COM CT BL AL PLAS PVC TRANS X 25</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >LABORATORIO CATARINENSE LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;84684620000187</p>
-  <p class="dou-paragraph" >HEDERA HELIX L.</p>
-  <p class="dou-paragraph" >TUKELIX&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.533164/2020-11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03/2031</p>
-  <p class="dou-paragraph" >1790&nbsp;MEDICAMENTO FITOTERÁPICO - ALTERAÇÃO DE NOME COMERCIAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1592941/21-8</p>
-  <p class="dou-paragraph" >1.0066.3400.001-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >7 MG/ML XPE CT FR PLAS AMB X 150 ML + COP</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >LABORATÓRIO TEUTO BRASILEIRO S/A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17159229000176</p>
-  <p class="dou-paragraph" >CLORIDRATO DE CLINDAMICINA monoidratado</p>
-  <p class="dou-paragraph" >CLORIDRATO DE CLINDAMICINA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.144362/2005-75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2025</p>
-  <p class="dou-paragraph" >10941&nbsp;RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVO FABRICANTE DO IFA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1292173/19-4</p>
-  <p class="dou-paragraph" >10950&nbsp;RDC 73/2016 - GENÉRICO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4255021/20-1</p>
-  <p class="dou-paragraph" >10956&nbsp;RDC 73/2016 - GENÉRICO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1292180/19-7</p>
-  <p class="dou-paragraph" >10956&nbsp;RDC 73/2016 - GENÉRICO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4255025/20-4</p>
-  <p class="dou-paragraph" >1.0370.0471.001-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS PVC TRANS X 16</p>
-  <p class="dou-paragraph" >1.0370.0471.002-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS PVC TRANS X 100</p>
-  <p class="dou-paragraph" >1.0370.0471.003-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS PVC TRANS X 10</p>
-  <p class="dou-paragraph" >1.0370.0471.004-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS PVC TRANS X 200</p>
-  <p class="dou-paragraph" >1.0370.0471.005-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS PVC TRANS X 320</p>
-  <p class="dou-paragraph" >CLORIDRATO DE CLINDAMICINA monoidratado</p>
-  <p class="dou-paragraph" >Clindamin-C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.747375/2014-91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06/2025</p>
-  <p class="dou-paragraph" >10507&nbsp;SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1966673/19-0</p>
-  <p class="dou-paragraph" >10507&nbsp;SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1966675/19-6</p>
-  <p class="dou-paragraph" >10507&nbsp;SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4370403/20-4</p>
-  <p class="dou-paragraph" >10507&nbsp;SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4370407/20-7</p>
-  <p class="dou-paragraph" >1.0370.0627.001-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS TRANS X 16</p>
-  <p class="dou-paragraph" >1.0370.0627.002-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS TRANS X 100 (EMB HOSP)</p>
-  <p class="dou-paragraph" >1.0370.0627.003-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS TRANS X 10</p>
-  <p class="dou-paragraph" >1.0370.0627.004-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS TRANS X 200 (EMB HOSP)</p>
-  <p class="dou-paragraph" >1.0370.0627.005-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >300 MG CAP DURA CT BL AL PLAS TRANS X 320 (EMB HOSP)</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >MARJAN INDÚSTRIA E COMÉRCIO LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60726692000181</p>
-  <p class="dou-paragraph" >GARCINIA CAMBOGIA DESR.</p>
-  <p class="dou-paragraph" >TOPSLIM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.887143/2020-13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >1697&nbsp;MEDICAMENTO FITOTERÁPICO - REGISTRO DE MEDICAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2936946/20-1</p>
-  <p class="dou-paragraph" >1.0155.0250.001-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA CT BL AL PLAS TRANS X 10</p>
-  <p class="dou-paragraph" >1.0155.0250.002-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.0155.0250.003-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA CT BL AL PLAS TRANS X 60</p>
-  <p class="dou-paragraph" >1.0155.0250.004-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >500 MG CAP DURA CT BL AL PLAS TRANS X 90</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >MYLAN LABORATORIOS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11643096000122</p>
-  <p class="dou-paragraph" >PLANTAGO OVATA FORSSK.</p>
-  <p class="dou-paragraph" >PLANTABEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.067929/2018-05&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2025</p>
-  <p class="dou-paragraph" >10776&nbsp;MEDICAMENTO FITOTERÁPICO - EXCLUSÃO DE LOCAL DE FABRICAÇÃO E FABRICANTE DA MATÉRIA-PRIMA VEGETAL, LOCAL DE EMBALAGEM PRIMÁRIA, LOCAL DE EMBALAGEM SECUNDÁRIA OU LOCAL DE FABRICAÇÃO DO PRODUTO&nbsp;0477412/21-4</p>
-  <p class="dou-paragraph" >1.8830.0051.001-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3,5 G PO EFEV CT 10 ENV AL/PLAS PE X 5 G (SABOR LARANJA)</p>
-  <p class="dou-paragraph" >1.8830.0051.002-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3,5 G PO EFEV CT 20 ENV AL/PLAS PE X 5 G (SABOR LARANJA)</p>
-  <p class="dou-paragraph" >1.8830.0051.003-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3,5 G PO EFEV CT 30 ENV AL/PLAS PE X 5 G (SABOR LARANJA)</p>
-  <p class="dou-paragraph" >1.8830.0051.004-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3,5 G PO EFEV CT 50 ENV AL/PLAS PE X 5 G (SABOR LARANJA)</p>
-  <p class="dou-paragraph" >1.8830.0051.005-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3,5 G PO EFEV CT 100 ENV AL/PLAS PE X 5 G (SABOR LARANJA)</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >NOVARTIS BIOCIENCIAS S.A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;56994502000130</p>
-  <p class="dou-paragraph" >ofatumumabe</p>
-  <p class="dou-paragraph" >KESIMPTA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.481485/2020-23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >1528&nbsp;PRODUTO BIOLÓGICO - REGISTRO DE PRODUTO NOVO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1696690/20-2</p>
-  <p class="dou-paragraph" >1.0068.1176.001-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG/0,4 ML SOL INJ CT 1 CAN PREENC PLAS TRANS X 0,4 ML</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61286647000116</p>
-  <p class="dou-paragraph" >letrozol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.254183/2021-65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10488&nbsp;GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1198997/21-1</p>
-  <p class="dou-paragraph" >(1458&nbsp;MEDICAMENTO NOVO - REGISTRO DE MEDICAMENTO NOVO - 098382/96-9 - 25000.037180/96-21)</p>
-  <p class="dou-paragraph" >1.0047.0637.001-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS INC X 28</p>
-  <p class="dou-paragraph" >1.0047.0637.002-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2,5 MG COM REV CT BL AL PLAS INC X 100 (EMB HOSP)</p>
-  <p class="dou-paragraph" >mesilato de imatinibe&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.254186/2021-07&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10488&nbsp;GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1199044/21-9</p>
-  <p class="dou-paragraph" >(175&nbsp;REGISTRO DE MEDICAMENTO NOVO - 036835/01-1 - 25351.009004/01-11)</p>
-  <p class="dou-paragraph" >1.0047.0638.001-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >100 MG COM REV CT BL AL PVC/PE/PVDC X 60</p>
-  <p class="dou-paragraph" >1.0047.0638.002-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >400 MG COM REV CT BL AL PVC/PE/PVDC X 30</p>
-  <p class="dou-paragraph" >1.0047.0638.003-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >400 MG COM REV CT BL AL/AL X 30</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10588595001092</p>
-  <p class="dou-paragraph" >alirocumabe</p>
-  <p class="dou-paragraph" >PRALUENT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.189722/2019-63&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >10408&nbsp;PRODUTO BIOLÓGICO - AMPLIAÇÃO DO PRAZO DE VALIDADE DO PRODUTO TERMINADO&nbsp;3379563/20-1</p>
-  <p class="dou-paragraph" >1.8326.0339.001-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT SER PREENC VD TRANS X 1,0 ML</p>
-  <p class="dou-paragraph" >1.8326.0339.002-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT 2 SER PREENC VD TRANS X 1,0 ML</p>
-  <p class="dou-paragraph" >1.8326.0339.003-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT 6 SER PREENC VD TRANS X 1,0 ML</p>
-  <p class="dou-paragraph" >1.8326.0339.004-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT SER PREENC VD TRANS X 1,0 ML + CAN APLIC</p>
-  <p class="dou-paragraph" >1.8326.0339.005-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT 2 SER PREENC VD TRANS X 1,0 ML + 2 CAN APLIC</p>
-  <p class="dou-paragraph" >1.8326.0339.006-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 Meses</p>
-  <p class="dou-paragraph" >75 MG/ML SOL INJ SC CT 6 SER PREENC VD TRANS X 1,0 ML + 6 CAN APLIC</p>
-  <p class="dou-paragraph" >LEVOTIROXINA SÓDICA</p>
-  <p class="dou-paragraph" >PURAN T4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.190236/2019-98&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06/2028</p>
-  <p class="dou-paragraph" >10942&nbsp;RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1753884/20-0</p>
-  <p class="dou-paragraph" >10951&nbsp;RDC 73/2016 - NOVO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1753952/20-8</p>
-  <p class="dou-paragraph" >10957&nbsp;RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1753950/20-1</p>
-  <p class="dou-paragraph" >1.8326.0353.008-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >88 MCG COM CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.8326.0353.009-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >112 MCG COM CT BL AL PLAS TRANS X 30&nbsp;</p>
-  <p class="dou-paragraph" >1.8326.0353.018-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >88 MCG COM CT BL AL PLAS TRANS X 28</p>
-  <p class="dou-paragraph" >1.8326.0353.019-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >112 MCG COM CT BL AL PLAS TRANS X 28</p>
-  <p class="dou-paragraph" >10942&nbsp;RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2470698/20-1</p>
-  <p class="dou-paragraph" >10951&nbsp;RDC 73/2016 - NOVO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2470764/20-3</p>
-  <p class="dou-paragraph" >10957&nbsp;RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2470762/20-7</p>
-  <p class="dou-paragraph" >1.8326.0353.010-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >200 MCG COM CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.8326.0353.020-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >200 MCG COM CT BL AL PLAS TRANS X 28</p>
-  <p class="dou-paragraph" >risperidona&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.856777/2018-09&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >155&nbsp;GENERICO - REGISTRO DE MEDICAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1210166/18-1</p>
-  <p class="dou-paragraph" >1.8326.0478.001-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >1 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30</p>
-  <p class="dou-paragraph" >1.8326.0478.002-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >2 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30</p>
-  <p class="dou-paragraph" >1.8326.0478.003-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >3 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >TAKEDA PHARMA LTDA.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60397775000174</p>
-  <p class="dou-paragraph" >BRIGATINIBE</p>
-  <p class="dou-paragraph" >EVOBRIG&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.802213/2018-57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2029</p>
-  <p class="dou-paragraph" >11121&nbsp;RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0802098/20-1</p>
-  <p class="dou-paragraph" >1.0639.0281.001-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >30 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28</p>
-  <p class="dou-paragraph" >1.0639.0281.002-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 7</p>
-  <p class="dou-paragraph" >1.0639.0281.003-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >180 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28</p>
-  <p class="dou-paragraph" >1.0639.0281.004-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 7 + 180 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 21</p>
-  <p class="dou-paragraph" >1.0639.0281.005-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28</p>
-  <p class="dou-paragraph" >Rheum palmatum L. + Frangula purshiana (DC.) A. Gray + PEUMUS BOLDUS MOLINA</p>
-  <p class="dou-paragraph" >EPAREMA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25992.004943/34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/2029</p>
-  <p class="dou-paragraph" >10637&nbsp;PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO OU INCLUSÃO DE LOCAL DE EMBALAGEM SECUNDÁRIA&nbsp;0463551/21-5</p>
-  <p class="dou-paragraph" >1.0639.0030.001-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 20&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >1.0639.0030.009-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 120</p>
-  <p class="dou-paragraph" >1.0639.0030.010-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 300</p>
-  <p class="dou-paragraph" >1.0639.0030.011-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 4</p>
-  <p class="dou-paragraph" >1.0639.0030.012-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 10</p>
-  <p class="dou-paragraph" >1.0639.0030.015-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS X 30</p>
-  <p class="dou-paragraph" >1.0639.0030.019-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 10 FLAC PLAS OPC X 10 ML</p>
-  <p class="dou-paragraph" >1.0639.0030.020-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML&nbsp;(EMB MULT)</p>
-  <p class="dou-paragraph" >1.0639.0030.021-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT)</p>
-  <p class="dou-paragraph" >1.0639.0030.022-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML&nbsp;(EMB MULT)</p>
-  <p class="dou-paragraph" >1.0639.0030.023-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >206 MG/ML SOL OR CT FR PLAS OPC X 200 ML</p>
-  <p class="dou-paragraph" >1.0639.0030.024-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)</p>
-  <p class="dou-paragraph" >1.0639.0030.025-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)</p>
-  <p class="dou-paragraph" >1.0639.0030.026-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)</p>
-  <p class="dou-paragraph" >1.0639.0030.027-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >206 MG/ML SOL OR CT FR PLAS OPC X 200 ML (GUARANÁ)</p>
-  <p class="dou-paragraph" >1.0639.0030.028-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)</p>
-  <p class="dou-paragraph" >1.0639.0030.029-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)</p>
-  <p class="dou-paragraph" >1.0639.0030.030-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)</p>
-  <p class="dou-paragraph" >1.0639.0030.031-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >206 MG/ML SOL OR CT FR PLAS OPC X 200 ML (LARANJA)</p>
-  <p class="dou-paragraph" >1.0639.0030.032-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 04 FLAC PLAS OPC X 10 ML</p>
-  <p class="dou-paragraph" >1.0639.0030.033-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 05 FLAC PLAS OPC X 10 ML</p>
-  <p class="dou-paragraph" >1.0639.0030.034-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >103 MG/ML SOL OR CT 06 FLAC PLAS OPC X 10 ML</p>
-  <p class="dou-paragraph" >1.0639.0030.035-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 4</p>
-  <p class="dou-paragraph" >1.0639.0030.036-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 10</p>
-  <p class="dou-paragraph" >1.0639.0030.037-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 20</p>
-  <p class="dou-paragraph" >1.0639.0030.038-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 30</p>
-  <p class="dou-paragraph" >1.0639.0030.039-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 120</p>
-  <p class="dou-paragraph" >1.0639.0030.040-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 300</p>
-  <p class="dou-paragraph" >----------------------------</p>
-  <p class="dou-paragraph" >UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60665981000118</p>
-  <p class="dou-paragraph" >CLORIDRATO DE NAFAZOLINA + MALEATO DE FENIRAMINA</p>
-  <p class="dou-paragraph" >UNICLARIN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.022690/2017-55&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2031</p>
-  <p class="dou-paragraph" >10490&nbsp;SIMILAR - REGISTRO DE PRODUTO - CLONE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0065270/17-9</p>
-  <p class="dou-paragraph" >(132&nbsp;ALTERAÇÃO TITULAR DE REG. (INCORPORAÇÃO DE EMPRESA) - 072695/03-8 - 25351.019234/2003-22)</p>
-  <p class="dou-paragraph" >1.0497.1463.001-0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >0,25 MG/ML + 3 MG/ML SOL OFT CT FR GOT PLAS OPC X 10 ML</p>
-  <p class="dou-paragraph" >1.0497.1463.002-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36 Meses</p>
-  <p class="dou-paragraph" >0,25 MG/ML + 3 MG/ML SOL OFT CT FR GOT PLAS OPC X 15 ML</p>
-  <p class="dou-paragraph" >SACARATO DE HIDRÓXIDO FÉRRICO</p>
-  <p class="dou-paragraph" >SUCROFER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351.617376/2020-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01/2027</p>
-  <p class="dou-paragraph" >10248&nbsp;ESPECÍFICO - INCLUSÃO DE LOCAL DE FABRICAÇÃO DO MEDICAMENTO DE LIBERAÇÃO CONVENCIONAL COM PRAZO DE ANÁLISE&nbsp;1461208/21-9</p>
-  <p class="dou-paragraph" >1.0497.1447.004-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG/ML SOL INJ CT 5 FA VD TRANS X 5 ML</p>
-  <p class="dou-paragraph" >1.0497.1447.006-4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >20 MG/ML SOL INJ CT 10 FA VD TRANS X 5 ML</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 1.941, DE 13 DE Maio DE 2021
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+ACCORD FARMACÊUTICA LTDA 64171697000146
+
+apixabana
+
+APIXORD 25351.045870/2021-91 05/2031
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0577315/21-6
+
+(155 GENERICO - REGISTRO DE MEDICAMENTO - 0466533/18-3 - 25351.327141/2018-55)
+
+1.5537.0097.001-9 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10
+
+1.5537.0097.002-7 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20
+
+1.5537.0097.003-5 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60
+
+1.5537.0097.004-3 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 100
+
+1.5537.0097.005-1 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 200
+
+1.5537.0097.006-1 36 Meses
+
+5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10
+
+1.5537.0097.007-8 36 Meses
+
+5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20
+
+1.5537.0097.008-6 36 Meses
+
+5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60
+
+1.5537.0097.009-4 36 Meses
+
+5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 100
+
+1.5537.0097.010-8 36 Meses
+
+5,0 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 200
+
+----------------------------
+
+Aché Laboratórios Farmacêuticos S.A 60659463002992
+
+DICLORIDRATO DE TRIMETAZIDINA
+
+SOANZA XR 25351.261331/2020-17 03/2031
+
+1989 SIMILAR - ALTERAÇÃO DE NOME COMERCIAL 1134520/21-9
+
+1.0573.0759.001-0 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 10
+
+1.0573.0759.002-9 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 15
+
+1.0573.0759.003-7 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 30
+
+1.0573.0759.004-5 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVC/PCTFE TRANS X 60
+
+1.0573.0759.005-3 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 10
+
+1.0573.0759.006-1 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 15
+
+1.0573.0759.007-1 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 30
+
+1.0573.0759.008-8 24 Meses
+
+35 MG COM REV LIB PROL CT BL AL PLAS PVDC/PVC TRANS X 60
+
+----------------------------
+
+BELFAR LTDA 18324343000177
+
+MIKANIA GLOMERATA SPRENG.
+
+XAROPE DE GUACO BELFAR 25351.676564/2009-14 12/2025
+
+10639 PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO OU INCLUSÃO DE FABRICANTE DA MATÉRIA-PRIMA VEGETAL, QUANDO FOREM MANTIDAS AS ESPECIFICAÇÕES APROVADAS NO DOSSIÊ 3314248/20-3
+
+1.0571.0144.001-3 24 Meses
+
+0,0583 ML/ML XPE CT FR PLAS AMB X 100 ML
+
+1.0571.0144.002-1 24 Meses
+
+0,0583 ML/ML XPE CT FR PLAS AMB X 120 ML
+
+1.0571.0144.003-1 24 Meses
+
+0,0583 ML/ML XPE CT FR PLAS AMB X 200 ML
+
+1.0571.0144.004-8 24 Meses
+
+0,0583 ML/ML SOL OR CT FR PLAS AMB X 100 ML
+
+1.0571.0144.005-6 24 Meses
+
+0,0583 ML/ML XPE CT 50 FR PLAS AMB X 100 ML
+
+1.0571.0144.006-4 24 Meses
+
+0,0583 ML/ML XPE CT 50 FR PLAS AMB X 120 ML
+
+1.0571.0144.007-2 24 Meses
+
+0,0583 ML/ML XPE CT 50 FR PLAS AMB X 200 ML
+
+1.0571.0144.008-0 24 Meses
+
+0,0583 ML/ML SOL OR CT 50 FR PLAS AMB X 100 ML
+
+----------------------------
+
+BIOLAB SANUS FARMACÊUTICA LTDA 49475833000106
+
+HEMITARTARATO DE ZOLPIDEM
+
+NOCTIDEN 25351.015982/00-21 06/2026
+
+11099 RDC 73/2016 - SIMILAR - INCLUSÃO DE NOVA APRESENTAÇÃO RESTRITA AO NÚMERO DE UNIDADES FARMACOTÉCNICAS 1149811/21-1
+
+1.0974.0129.005-9 24 Meses
+
+10 MG COM REV CT BL AL PLAS AMB X 200
+
+hemitartarato de zolpidem 25351.200797/2018-21 06/2028
+
+10506 GENÉRICO - MODIFICAÇÃO PÓS-REGISTRO - CLONE 1297009/21-3
+
+1.0974.0260.005-1 24 Meses
+
+10 MG COM REV CT BL AL PLAS AMB X 200
+
+----------------------------
+
+Camber Farmaceutica Ltda 24633934000129
+
+cloridrato de lidocaina 25351.198502/2021-45 05/2031
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1033935/21-3
+
+(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 3322239/19-8 - 25351.692662/2019-61)
+
+1.6507.0015.001-3 24 Meses
+
+20 MG/ML SOL INJ/DIL INFUS IV/IM/SC/EPI CT FA VD TRANS X 20 ML
+
+1.6507.0015.002-1 24 Meses
+
+20 MG/ML SOL INJ/DIL INFUS IV/IM/SC/EPI CT 10 FA VD TRANS X 20 ML
+
+----------------------------
+
+CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA 44010437000181
+
+MIKANIA GLOMERATA SPRENG.
+
+EXPECTRAT 25351.423411/2009-16 08/2025
+
+10690 PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0150024/15-4
+
+1.0715.0177.001-6 24 Meses
+
+0,083 ML/ML XPE CT FR VD AMB X 150 ML + COP
+
+----------------------------
+
+CHIESI FARMACÊUTICA LTDA 61363032000146
+
+FOSFATO DE LEVOTREONINA + GLUTAMINA + TRIPTOFANo + CLORIDRATO DE HIDROXOCOBALAMINA + DEXFOSFOSSERINA + CLORIDRATO DE ARGININA
+
+FORTEN 25992.019937/75 04/2026
+
+1657 ESPECÍFICO - ALTERAÇÃO NOS CUIDADOS DE CONSERVAÇÃO 3182685/20-7
+
+1.0058.0014.001-0 24 Meses
+
+PO OR + SOL OR CT 10 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO
+
+1.0058.0014.004-0 24 Meses
+
+PO OR + SOL OR CT 15 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO
+
+1.0058.0014.005-9 24 Meses
+
+PO OR + SOL OR CT 20 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO
+
+1.0058.0014.006-7 24 Meses
+
+PO OR + SOL OR CT 30 FR PLAS TRANS X 10 ML + TAMPA RESERVATORIO
+
+----------------------------
+
+COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A. 61082426000207
+
+HARPAGOPHYTUM PROCUMBENS DC. EX MEISSN.
+
+Artroflan 25351.062203/2019-59 03/2027
+
+10651 PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO MODERADA DE EXCIPIENTE 3259605/20-7
+
+1.7817.0870.001-9 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 15
+
+1.7817.0870.002-7 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 30
+
+1.7817.0870.003-5 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 45
+
+1.7817.0870.004-3 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 60
+
+1.7817.0870.005-1 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 20
+
+1.7817.0870.006-1 24 Meses
+
+150 MG COM REV LIB RETARD CT BL AL PLAS TRANS X 40
+
+----------------------------
+
+ELI LILLY DO BRASIL LTDA 43940618000144
+
+CLORIDRATO DE FLUOXETINA
+
+PROZAC 25001.000507/87 05/2028
+
+10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 2485209/20-1
+
+10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 2485211/20-2
+
+10990 RDC 73/2016 - NOVO - MUDANÇA MENOR DE EXCIPIENTE PARA FORMAS FARMACÊUTICAS SÓLIDAS 2485305/20-4
+
+10999 RDC 73/2016 - NOVO - MUDANÇA DE EXCIPIENTES RESPONSÁVEIS PELA COR E SABOR 2485307/20-1
+
+11014 RDC 73/2016 - NOVO - SUBSTITUIÇÃO DE LOCAL DE EMBALAGEM PRIMÁRIA DO MEDICAMENTO 2485321/20-6
+
+11020 RDC 73/2016 - NOVO - SUBSTITUIÇÃO DE LOCAL DE FABRICAÇÃO DE MEDICAMENTO DE LIBERAÇÃO CONVENCIONAL 2485197/20-3
+
+11044 RDC 73/2016 - NOVO - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO DO MEDICAMENTO 2485326/20-7
+
+11056 RDC 73/2016 - NOVO - SUBSTITUIÇÃO MAIOR DE EQUIPAMENTO 2485329/20-1
+
+1.1260.0007.005-5 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 14
+
+1.1260.0007.007-1 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 28
+
+1.1260.0007.013-6 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 7
+
+1.1260.0007.018-7 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.1260.0007.019-5 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.1260.0007.020-9 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 90
+
+1.1260.0007.021-7 24 Meses
+
+20 MG CAP DURA CT BL AL PLAS TRANS X 15
+
+----------------------------
+
+EMS S/A 57507378000365
+
+amoxicilina + claritromicina + esomeprazol 25351.045869/2021-67 05/2031
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 0577312/21-1
+
+(1460 MEDICAMENTO NOVO - REGISTRO DE NOVA ASSOCIAÇÃO NO PAÍS - 986036/11-3 - 25351.762354/2011-12)
+
+1.0235.1368.001-7 24 Meses
+
+500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 28 +14 + 42
+
+AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico di-hidratado
+
+1.0235.1368.002-5 24 Meses
+
+500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 28 +14 + 28
+
+AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico tri-hidratado
+
+1.0235.1368.003-3 24 Meses
+
+500 MG CAP DURA + 500 MG COM REV + 20 MG COM REV LIB RETARD CT BL AL AL X 56 + 28 + 42
+
+AMOXICILINA TRI-hIDRATADA + CLARITROMICINA + esomeprazol magnésico tri-hidratado
+
+----------------------------
+
+EUROFARMA LABORATÓRIOS S.A. 61190096000192
+
+GESTODENO + ETINILESTRADIOL
+
+TÂMISA 25000.001903/98-15 12/2028
+
+10178 SIMILAR - ALTERAÇÃO MAIOR DO PROCESSO DE PRODUÇÃO 0482803/19-8
+
+10940 RDC 73/2016 - SIMILAR - SUBSTITUIÇÃO DE FABRICANTE DO IFA 0482775/19-9
+
+10940 RDC 73/2016 - SIMILAR - SUBSTITUIÇÃO DE FABRICANTE DO IFA 0482948/19-4
+
+10952 RDC 73/2016 - SIMILAR - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO 0520759/19-2
+
+10952 RDC 73/2016 - SIMILAR - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO 0520883/19-1
+
+10955 RDC 73/2016 - SIMILAR - AMPLIAÇÃO DOS LIMITES DE ESPECIFICAÇÃO 0520944/19-7
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482828/19-3
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482837/19-2
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482853/19-4
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482858/19-5
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482860/19-7
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482883/19-6
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482885/19-2
+
+10958 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 0482888/19-7
+
+10994 RDC 73/2016 - SIMILAR - MUDANÇA MAIOR DE EXCIPIENTE PARA FORMAS FARMACÊUTICAS SÓLIDAS 0482765/19-1
+
+11051 RDC 73/2016 - SIMILAR - INCLUSÃO MAIOR DE EQUIPAMENTO 0482812/19-7
+
+1.0043.0652.002-6 18 Meses
+
+0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS X 21
+
+1.0043.0652.004-2 18 Meses
+
+0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS X 63
+
+1.0043.0652.007-7 18 Meses
+
+0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS CALEND X 28
+
+1.0043.0652.008-5 18 Meses
+
+0,075 MG + 0,030 MG COM REV CT BL AL PLAS TRANS CALEND X 84
+
+HEMITARTARATO DE ZOLPIDEM
+
+TURNO 25351.110011/2021-81 05/2031
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0769046/21-1
+
+(155 GENERICO - REGISTRO DE MEDICAMENTO - 0859543/18-7 - 25351.619446/2018-91)
+
+1.0043.1332.001-0 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 7
+
+1.0043.1332.002-9 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 10
+
+1.0043.1332.003-7 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 20
+
+1.0043.1332.004-5 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30
+
+1.0043.1332.005-3 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 7
+
+1.0043.1332.006-1 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 10
+
+1.0043.1332.007-1 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 20
+
+1.0043.1332.008-8 24 Meses
+
+10 MG COM REV CT BL AL PLAS PVC/PCTFE TRANS X 30
+
+valsartana 25351.259545/2021-12 05/2031
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1214914/21-4
+
+(150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR - 0600415/12-6 - 25351.419768/2012-40)
+
+1.0043.1333.001-6 24 Meses
+
+80 MG COM REV CT BL AL AL X 15
+
+1.0043.1333.002-4 24 Meses
+
+80 MG COM REV CT BL AL AL X 30
+
+1.0043.1333.003-2 24 Meses
+
+80 MG COM REV CT BL AL AL X 60
+
+1.0043.1333.004-0 24 Meses
+
+80 MG COM REV CT BL AL AL X 90
+
+1.0043.1333.005-9 24 Meses
+
+160 MG COM REV CT BL AL AL X 15
+
+1.0043.1333.006-7 24 Meses
+
+160 MG COM REV CT BL AL AL X 30
+
+1.0043.1333.007-5 24 Meses
+
+160 MG COM REV CT BL AL AL X 60
+
+1.0043.1333.008-3 24 Meses
+
+160 MG COM REV CT BL AL AL X 90
+
+1.0043.1333.009-1 24 Meses
+
+320 MG COM REV CT BL AL AL X 15
+
+1.0043.1333.010-5 24 Meses
+
+320 MG COM REV CT BL AL AL X 30
+
+1.0043.1333.011-3 24 Meses
+
+320 MG COM REV CT BL AL AL X 60
+
+1.0043.1333.012-1 24 Meses
+
+320 MG COM REV CT BL AL AL X 90
+
+HEMITARTARATO DE ZOLPIDEM
+
+TURNO 25351.287364/2017-91 10/2027
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 1443115/21-7
+
+1.0043.1225.005-1 24 Meses
+
+10 MG COM REV CT BL AL PLAS AMB X 200
+
+hemitartarato de zolpidem 25351.502476/2017-88 10/2027
+
+10506 GENÉRICO - MODIFICAÇÃO PÓS-REGISTRO - CLONE 1443072/21-0
+
+1.0043.1224.005-6 24 Meses
+
+10 MG COM REV CT BL AL PLAS AMB X 200
+
+----------------------------
+
+KLEY HERTZ FARMACEUTICA S.A 92695691000103
+
+ACICLOVIR
+
+ACICLOR 25351.851846/2018-99 05/2031
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 1202205/18-5
+
+1.0689.0205.001-4 24 Meses
+
+200 MG COM CT BL AL PLAS PVC TRANS X 25
+
+----------------------------
+
+LABORATORIO CATARINENSE LTDA 84684620000187
+
+HEDERA HELIX L.
+
+TUKELIX 25351.533164/2020-11 03/2031
+
+1790 MEDICAMENTO FITOTERÁPICO - ALTERAÇÃO DE NOME COMERCIAL 1592941/21-8
+
+1.0066.3400.001-7 24 Meses
+
+7 MG/ML XPE CT FR PLAS AMB X 150 ML + COP
+
+----------------------------
+
+LABORATÓRIO TEUTO BRASILEIRO S/A 17159229000176
+
+CLORIDRATO DE CLINDAMICINA monoidratado
+
+CLORIDRATO DE CLINDAMICINA 25351.144362/2005-75 09/2025
+
+10941 RDC 73/2016 - GENÉRICO - INCLUSÃO DE NOVO FABRICANTE DO IFA 1292173/19-4
+
+10950 RDC 73/2016 - GENÉRICO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO 4255021/20-1
+
+10956 RDC 73/2016 - GENÉRICO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 1292180/19-7
+
+10956 RDC 73/2016 - GENÉRICO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 4255025/20-4
+
+1.0370.0471.001-5 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS PVC TRANS X 16
+
+1.0370.0471.002-3 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS PVC TRANS X 100
+
+1.0370.0471.003-1 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS PVC TRANS X 10
+
+1.0370.0471.004-1 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS PVC TRANS X 200
+
+1.0370.0471.005-8 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS PVC TRANS X 320
+
+CLORIDRATO DE CLINDAMICINA monoidratado
+
+Clindamin-C 25351.747375/2014-91 06/2025
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 1966673/19-0
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 1966675/19-6
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 4370403/20-4
+
+10507 SIMILAR - MODIFICAÇÃO PÓS-REGISTRO - CLONE 4370407/20-7
+
+1.0370.0627.001-2 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS TRANS X 16
+
+1.0370.0627.002-0 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS TRANS X 100 (EMB HOSP)
+
+1.0370.0627.003-9 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS TRANS X 10
+
+1.0370.0627.004-7 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS TRANS X 200 (EMB HOSP)
+
+1.0370.0627.005-5 24 Meses
+
+300 MG CAP DURA CT BL AL PLAS TRANS X 320 (EMB HOSP)
+
+----------------------------
+
+MARJAN INDÚSTRIA E COMÉRCIO LTDA 60726692000181
+
+GARCINIA CAMBOGIA DESR.
+
+TOPSLIM 25351.887143/2020-13 05/2031
+
+1697 MEDICAMENTO FITOTERÁPICO - REGISTRO DE MEDICAMENTO 2936946/20-1
+
+1.0155.0250.001-1 24 Meses
+
+500 MG CAP DURA CT BL AL PLAS TRANS X 10
+
+1.0155.0250.002-1 24 Meses
+
+500 MG CAP DURA CT BL AL PLAS TRANS X 30
+
+1.0155.0250.003-8 24 Meses
+
+500 MG CAP DURA CT BL AL PLAS TRANS X 60
+
+1.0155.0250.004-6 24 Meses
+
+500 MG CAP DURA CT BL AL PLAS TRANS X 90
+
+----------------------------
+
+MYLAN LABORATORIOS LTDA 11643096000122
+
+PLANTAGO OVATA FORSSK.
+
+PLANTABEN 25351.067929/2018-05 12/2025
+
+10776 MEDICAMENTO FITOTERÁPICO - EXCLUSÃO DE LOCAL DE FABRICAÇÃO E FABRICANTE DA MATÉRIA-PRIMA VEGETAL, LOCAL DE EMBALAGEM PRIMÁRIA, LOCAL DE EMBALAGEM SECUNDÁRIA OU LOCAL DE FABRICAÇÃO DO PRODUTO 0477412/21-4
+
+1.8830.0051.001-6 36 Meses
+
+3,5 G PO EFEV CT 10 ENV AL/PLAS PE X 5 G (SABOR LARANJA)
+
+1.8830.0051.002-4 36 Meses
+
+3,5 G PO EFEV CT 20 ENV AL/PLAS PE X 5 G (SABOR LARANJA)
+
+1.8830.0051.003-2 36 Meses
+
+3,5 G PO EFEV CT 30 ENV AL/PLAS PE X 5 G (SABOR LARANJA)
+
+1.8830.0051.004-0 36 Meses
+
+3,5 G PO EFEV CT 50 ENV AL/PLAS PE X 5 G (SABOR LARANJA)
+
+1.8830.0051.005-9 36 Meses
+
+3,5 G PO EFEV CT 100 ENV AL/PLAS PE X 5 G (SABOR LARANJA)
+
+----------------------------
+
+NOVARTIS BIOCIENCIAS S.A 56994502000130
+
+ofatumumabe
+
+KESIMPTA 25351.481485/2020-23 05/2031
+
+1528 PRODUTO BIOLÓGICO - REGISTRO DE PRODUTO NOVO 1696690/20-2
+
+1.0068.1176.001-9 24 Meses
+
+20 MG/0,4 ML SOL INJ CT 1 CAN PREENC PLAS TRANS X 0,4 ML
+
+----------------------------
+
+SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA 61286647000116
+
+letrozol 25351.254183/2021-65 05/2031
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1198997/21-1
+
+(1458 MEDICAMENTO NOVO - REGISTRO DE MEDICAMENTO NOVO - 098382/96-9 - 25000.037180/96-21)
+
+1.0047.0637.001-3 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS INC X 28
+
+1.0047.0637.002-1 36 Meses
+
+2,5 MG COM REV CT BL AL PLAS INC X 100 (EMB HOSP)
+
+mesilato de imatinibe 25351.254186/2021-07 05/2031
+
+10488 GENÉRICO - REGISTRO DE MEDICAMENTO - CLONE 1199044/21-9
+
+(175 REGISTRO DE MEDICAMENTO NOVO - 036835/01-1 - 25351.009004/01-11)
+
+1.0047.0638.001-9 24 Meses
+
+100 MG COM REV CT BL AL PVC/PE/PVDC X 60
+
+1.0047.0638.002-7 18 Meses
+
+400 MG COM REV CT BL AL PVC/PE/PVDC X 30
+
+1.0047.0638.003-5 24 Meses
+
+400 MG COM REV CT BL AL/AL X 30
+
+----------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092
+
+alirocumabe
+
+PRALUENT 25351.189722/2019-63 08/2026
+
+10408 PRODUTO BIOLÓGICO - AMPLIAÇÃO DO PRAZO DE VALIDADE DO PRODUTO TERMINADO 3379563/20-1
+
+1.8326.0339.001-8 30 Meses
+
+75 MG/ML SOL INJ SC CT SER PREENC VD TRANS X 1,0 ML
+
+1.8326.0339.002-6 30 Meses
+
+75 MG/ML SOL INJ SC CT 2 SER PREENC VD TRANS X 1,0 ML
+
+1.8326.0339.003-4 30 Meses
+
+75 MG/ML SOL INJ SC CT 6 SER PREENC VD TRANS X 1,0 ML
+
+1.8326.0339.004-2 30 Meses
+
+75 MG/ML SOL INJ SC CT SER PREENC VD TRANS X 1,0 ML + CAN APLIC
+
+1.8326.0339.005-0 30 Meses
+
+75 MG/ML SOL INJ SC CT 2 SER PREENC VD TRANS X 1,0 ML + 2 CAN APLIC
+
+1.8326.0339.006-9 30 Meses
+
+75 MG/ML SOL INJ SC CT 6 SER PREENC VD TRANS X 1,0 ML + 6 CAN APLIC
+
+LEVOTIROXINA SÓDICA
+
+PURAN T4 25351.190236/2019-98 06/2028
+
+10942 RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA 1753884/20-0
+
+10951 RDC 73/2016 - NOVO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO 1753952/20-8
+
+10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 1753950/20-1
+
+1.8326.0353.008-1 24 Meses
+
+88 MCG COM CT BL AL PLAS TRANS X 30
+
+1.8326.0353.009-1 24 Meses
+
+112 MCG COM CT BL AL PLAS TRANS X 30
+
+1.8326.0353.018-9 24 Meses
+
+88 MCG COM CT BL AL PLAS TRANS X 28
+
+1.8326.0353.019-7 24 Meses
+
+112 MCG COM CT BL AL PLAS TRANS X 28
+
+10942 RDC 73/2016 - NOVO - INCLUSÃO DE NOVO FABRICANTE DO IFA 2470698/20-1
+
+10951 RDC 73/2016 - NOVO - EXCLUSÃO DE UM TESTE OU MÉTODO OBSOLETO 2470764/20-3
+
+10957 RDC 73/2016 - NOVO - MUDANÇA MAIOR DE MÉTODO ANALÍTICO 2470762/20-7
+
+1.8326.0353.010-3 24 Meses
+
+200 MCG COM CT BL AL PLAS TRANS X 30
+
+1.8326.0353.020-0 24 Meses
+
+200 MCG COM CT BL AL PLAS TRANS X 28
+
+risperidona 25351.856777/2018-09 05/2031
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 1210166/18-1
+
+1.8326.0478.001-4 24 Meses
+
+1 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30
+
+1.8326.0478.002-2 36 Meses
+
+2 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30
+
+1.8326.0478.003-0 36 Meses
+
+3 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 30
+
+----------------------------
+
+TAKEDA PHARMA LTDA. 60397775000174
+
+BRIGATINIBE
+
+EVOBRIG 25351.802213/2018-57 12/2029
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 0802098/20-1
+
+1.0639.0281.001-8 36 Meses
+
+30 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28
+
+1.0639.0281.002-6 36 Meses
+
+90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 7
+
+1.0639.0281.003-4 36 Meses
+
+180 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28
+
+1.0639.0281.004-2 36 Meses
+
+90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 7 + 180 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 21
+
+1.0639.0281.005-0 36 Meses
+
+90 MG COM REV CT BL AL PLAS PCTFE/PVC TRANS X 28
+
+Rheum palmatum L. + Frangula purshiana (DC.) A. Gray + PEUMUS BOLDUS MOLINA
+
+EPAREMA 25992.004943/34 10/2029
+
+10637 PRODUTO TRADICIONAL FITOTERÁPICO - ALTERAÇÃO OU INCLUSÃO DE LOCAL DE EMBALAGEM SECUNDÁRIA 0463551/21-5
+
+1.0639.0030.001-2 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 20
+
+1.0639.0030.009-8 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 120
+
+1.0639.0030.010-1 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 300
+
+1.0639.0030.011-1 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 4
+
+1.0639.0030.012-8 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 10
+
+1.0639.0030.015-2 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS X 30
+
+1.0639.0030.019-5 24 Meses
+
+103 MG/ML SOL OR CT 10 FLAC PLAS OPC X 10 ML
+
+1.0639.0030.020-9 24 Meses
+
+103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML (EMB MULT)
+
+1.0639.0030.021-7 24 Meses
+
+103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT)
+
+1.0639.0030.022-5 24 Meses
+
+103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML (EMB MULT)
+
+1.0639.0030.023-3 24 Meses
+
+206 MG/ML SOL OR CT FR PLAS OPC X 200 ML
+
+1.0639.0030.024-1 24 Meses
+
+103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)
+
+1.0639.0030.025-1 24 Meses
+
+103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)
+
+1.0639.0030.026-8 24 Meses
+
+103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML (EMB MULT) (GUARANÁ)
+
+1.0639.0030.027-6 24 Meses
+
+206 MG/ML SOL OR CT FR PLAS OPC X 200 ML (GUARANÁ)
+
+1.0639.0030.028-4 24 Meses
+
+103 MG/ML SOL OR CT 12 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)
+
+1.0639.0030.029-2 24 Meses
+
+103 MG/ML SOL OR CT 36 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)
+
+1.0639.0030.030-6 24 Meses
+
+103 MG/ML SOL OR CT 60 FLAC PLAS OPC X 10 ML (EMB MULT) (LARANJA)
+
+1.0639.0030.031-4 24 Meses
+
+206 MG/ML SOL OR CT FR PLAS OPC X 200 ML (LARANJA)
+
+1.0639.0030.032-2 24 Meses
+
+103 MG/ML SOL OR CT 04 FLAC PLAS OPC X 10 ML
+
+1.0639.0030.033-0 24 Meses
+
+103 MG/ML SOL OR CT 05 FLAC PLAS OPC X 10 ML
+
+1.0639.0030.034-9 24 Meses
+
+103 MG/ML SOL OR CT 06 FLAC PLAS OPC X 10 ML
+
+1.0639.0030.035-7 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 4
+
+1.0639.0030.036-5 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 10
+
+1.0639.0030.037-3 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 20
+
+1.0639.0030.038-1 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 30
+
+1.0639.0030.039-1 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 120
+
+1.0639.0030.040-3 18 Meses
+
+125 MG DRG CT BL AL PLAS TRANS PVC/PVDC X 300
+
+----------------------------
+
+UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A 60665981000118
+
+CLORIDRATO DE NAFAZOLINA + MALEATO DE FENIRAMINA
+
+UNICLARIN 25351.022690/2017-55 05/2031
+
+10490 SIMILAR - REGISTRO DE PRODUTO - CLONE 0065270/17-9
+
+(132 ALTERAÇÃO TITULAR DE REG. (INCORPORAÇÃO DE EMPRESA) - 072695/03-8 - 25351.019234/2003-22)
+
+1.0497.1463.001-0 36 Meses
+
+0,25 MG/ML + 3 MG/ML SOL OFT CT FR GOT PLAS OPC X 10 ML
+
+1.0497.1463.002-9 36 Meses
+
+0,25 MG/ML + 3 MG/ML SOL OFT CT FR GOT PLAS OPC X 15 ML
+
+SACARATO DE HIDRÓXIDO FÉRRICO
+
+SUCROFER 25351.617376/2020-51 01/2027
+
+10248 ESPECÍFICO - INCLUSÃO DE LOCAL DE FABRICAÇÃO DO MEDICAMENTO DE LIBERAÇÃO CONVENCIONAL COM PRAZO DE ANÁLISE 1461208/21-9
+
+1.0497.1447.004-8 24 Meses
+
+20 MG/ML SOL INJ CT 5 FA VD TRANS X 5 ML
+
+1.0497.1447.006-4 24 Meses
+
+20 MG/ML SOL INJ CT 10 FA VD TRANS X 5 ML

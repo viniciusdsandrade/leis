@@ -12,256 +12,249 @@ edicao: "16"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-10-de-21-de-janeiro-de-2019-60164811"
 sha256_html_fonte: a1f9c6af162f70c8a4d0b4092979f682abd5d0cb264c709ca7e445765953bfa4
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 10, DE 21 DE JANEIRO DE 2019
 
-<div class="texto-dou"><p class="dou-paragraph">&nbsp;</p>
+PORTARIA Nº 10, DE 21 DE JANEIRO DE 2019
 
-<p class="identifica">PORTARIA Nº 10, DE 21 DE JANEIRO DE 2019</p>
+O Diretor do Departamento de Promoção de Políticas de Justiça - Substituto, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:
 
-<p class="dou-paragraph">O Diretor do Departamento de Promoção de Políticas de Justiça - Substituto, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:</p>
+Filme: QUERIDO MENINO (BEAUTIFUL BOY, Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Filme: QUERIDO MENINO (BEAUTIFUL BOY, Estados Unidos da América - 2018)</p>
+Produtor(es): Amazon Studios/Big Indie Pictures/Plan B Etertainment
 
-<p class="dou-paragraph">Produtor(es): Amazon Studios/Big Indie Pictures/Plan B Etertainment</p>
+Diretor(es): Felix Van Groeningen
 
-<p class="dou-paragraph">Diretor(es): Felix Van Groeningen</p>
+Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA
 
-<p class="dou-paragraph">Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA</p>
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Digital
 
-<p class="dou-paragraph">Tipo de Material Analisado: Digital</p>
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p>
+Contém: Conteúdo Sexual e Drogas Ilícitas
 
-<p class="dou-paragraph">Contém: Conteúdo Sexual e Drogas Ilícitas</p>
+Processo: 08000.001609/2019-26
 
-<p class="dou-paragraph">Processo: 08000.001609/2019-26</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: HOMEM-ARANHA - LONGE DE CASA (SPIDER-MAN - FAR FROM HOME, Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Trailer: HOMEM-ARANHA - LONGE DE CASA (SPIDER-MAN - FAR FROM HOME, Estados Unidos da América - 2018)</p>
+Produtor(es): Candice Abela
 
-<p class="dou-paragraph">Produtor(es): Candice Abela</p>
+Diretor(es): Jon Watts
 
-<p class="dou-paragraph">Diretor(es): Jon Watts</p>
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
 
-<p class="dou-paragraph">Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p>
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p>
+Gênero: Ação/Fantasia
 
-<p class="dou-paragraph">Gênero: Ação/Fantasia</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p>
+Contém: Violência
 
-<p class="dou-paragraph">Contém: Violência</p>
+Processo: 08000.001995/2019-56
 
-<p class="dou-paragraph">Processo: 08000.001995/2019-56</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Conjunto de Episódios: PAIS DE PRIMEIRA (Brasil - 2018)
 
-<p class="dou-paragraph">Conjunto de Episódios: PAIS DE PRIMEIRA (Brasil - 2018)</p>
+Produtor(es): Central Globo de Produção
 
-<p class="dou-paragraph">Produtor(es): Central Globo de Produção</p>
+Diretor(es): Luiz Henrique Rios
 
-<p class="dou-paragraph">Diretor(es): Luiz Henrique Rios</p>
+Distribuidor(es): Globo Comunicações e Participações S/A
 
-<p class="dou-paragraph">Distribuidor(es): Globo Comunicações e Participações S/A</p>
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p>
+Gênero: Comédia
 
-<p class="dou-paragraph">Gênero: Comédia</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p>
+Contém: Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Drogas Lícitas</p>
+Processo: 08000.039328/2018-65
 
-<p class="dou-paragraph">Processo: 08000.039328/2018-65</p>
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
 
-<p class="dou-paragraph">Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p>
+Filme: CAÇADORES DE RECOMPENSA (BOUNTY KILLER, Estados Unidos da América - 2012)
 
-<p class="dou-paragraph">Filme: CAÇADORES DE RECOMPENSA (BOUNTY KILLER, Estados Unidos da América - 2012)</p>
+Produtor(es): Jason Netter/Colin Ebeling/Henry Saine
 
-<p class="dou-paragraph">Produtor(es): Jason Netter/Colin Ebeling/Henry Saine</p>
+Diretor(es): Henry Saine
 
-<p class="dou-paragraph">Diretor(es): Henry Saine</p>
+Distribuidor(es): Swen do Brasil Ltda.
 
-<p class="dou-paragraph">Distribuidor(es): Swen do Brasil Ltda.</p>
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p>
+Gênero: Ação
 
-<p class="dou-paragraph">Gênero: Ação</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p>
+Contém: Atos criminosos , Conteúdo Sexual e Violência Extrema
 
-<p class="dou-paragraph">Contém: Atos criminosos , Conteúdo Sexual e Violência Extrema</p>
+Processo: 08000.041414/2018-38
 
-<p class="dou-paragraph">Processo: 08000.041414/2018-38</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Filme: VAMOS A LA PLAYA (EL VIAJE HACIA EL MAR, Uruguai - 2003)
 
-<p class="dou-paragraph">Filme: VAMOS A LA PLAYA (EL VIAJE HACIA EL MAR, Uruguai - 2003)</p>
+Produtor(es): Lavoragine Films
 
-<p class="dou-paragraph">Produtor(es): Lavoragine Films</p>
+Diretor(es): Guillermo Casanova
 
-<p class="dou-paragraph">Diretor(es): Guillermo Casanova</p>
+Distribuidor(es): CONDE INTERNATIONAL INTERMEDIAÇÃO DE NEGÓCIOS LTDA.
 
-<p class="dou-paragraph">Distribuidor(es): CONDE INTERNATIONAL INTERMEDIAÇÃO DE NEGÓCIOS LTDA.</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama/Comédia
 
-<p class="dou-paragraph">Gênero: Drama/Comédia</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Drogas Lícitas</p>
+Processo: 08000.044702/2018-44
 
-<p class="dou-paragraph">Processo: 08000.044702/2018-44</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Programa: ELTON JOHN - I`M STILL STANDING (ELTON JOHN - I`M STILL STANDING - A GRAMMY SALUTE, Brasil - 2018)
 
-<p class="dou-paragraph">Programa: ELTON JOHN - I`M STILL STANDING (ELTON JOHN - I`M STILL STANDING - A GRAMMY SALUTE, Brasil - 2018)</p>
+Produtor(es): Renato Basile/David Wild
 
-<p class="dou-paragraph">Produtor(es): Renato Basile/David Wild</p>
+Diretor(es): Leon Knoles
 
-<p class="dou-paragraph">Diretor(es): Leon Knoles</p>
+Distribuidor(es): BBC WORLDWIDE AMERICAS, INC
 
-<p class="dou-paragraph">Distribuidor(es): BBC WORLDWIDE AMERICAS, INC</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Musical
 
-<p class="dou-paragraph">Gênero: Musical</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: livre
 
-<p class="dou-paragraph">Classificação Atribuída: livre</p>
+Processo: 08000.048621/2018-13
 
-<p class="dou-paragraph">Processo: 08000.048621/2018-13</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Filme: UM TOQUE DE FELICIDADE (LOST CHRISTMAS, Reino Unido - 2011)
 
-<p class="dou-paragraph">Filme: UM TOQUE DE FELICIDADE (LOST CHRISTMAS, Reino Unido - 2011)</p>
+Produtor(es): André Relis/Rafael Primorac
 
-<p class="dou-paragraph">Produtor(es): André Relis/Rafael Primorac</p>
+Diretor(es): John Hay
 
-<p class="dou-paragraph">Diretor(es): John Hay</p>
+Distribuidor(es): Swen do Brasil Ltda.
 
-<p class="dou-paragraph">Distribuidor(es): Swen do Brasil Ltda.</p>
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p>
+Contém: Violência e Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Violência e Drogas Lícitas</p>
+Processo: 08000.048622/2018-68
 
-<p class="dou-paragraph">Processo: 08000.048622/2018-68</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Filme: O BILHETE PREMIADO (Brasil - 2018)
 
-<p class="dou-paragraph">Filme: O BILHETE PREMIADO (Brasil - 2018)</p>
+Produtor(es): Jean Victor Castilhos
 
-<p class="dou-paragraph">Produtor(es): Jean Victor Castilhos</p>
+Diretor(es): Jean Victor Castilhos
 
-<p class="dou-paragraph">Diretor(es): Jean Victor Castilhos</p>
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Linguagem Imprópria
 
-<p class="dou-paragraph">Contém: Linguagem Imprópria</p>
+Processo: 08017.000016/2019-63
 
-<p class="dou-paragraph">Processo: 08017.000016/2019-63</p>
+Requerente: JEAN VICTOR CASTILHOS
 
-<p class="dou-paragraph">Requerente: JEAN VICTOR CASTILHOS</p>
+Filme: HAPPY HOUR (Argentina / Brasil - 2018)
 
-<p class="dou-paragraph">Filme: HAPPY HOUR (Argentina / Brasil - 2018)</p>
+Produtor(es): Leonardo Edde/Vanessa Ragone
 
-<p class="dou-paragraph">Produtor(es): Leonardo Edde/Vanessa Ragone</p>
+Diretor(es): Eduardo Albergaria
 
-<p class="dou-paragraph">Diretor(es): Eduardo Albergaria</p>
+Distribuidor(es): IMOVISION
 
-<p class="dou-paragraph">Distribuidor(es): IMOVISION</p>
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p>
+Gênero: Comédia
 
-<p class="dou-paragraph">Gênero: Comédia</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p>
+Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria
 
-<p class="dou-paragraph">Contém: Conteúdo Sexual , Drogas Lícitas e Linguagem Imprópria</p>
+Processo: 08017.001734/2018-76
 
-<p class="dou-paragraph">Processo: 08017.001734/2018-76</p>
+Requerente: IMOVISION - RESERVA NACIONAL DISTRIBUIDORA DE FILMES LTDA.
 
-<p class="dou-paragraph">Requerente: IMOVISION - RESERVA NACIONAL DISTRIBUIDORA DE FILMES LTDA.</p>
+Filme: TUDO O QUE TIVEMOS (WHAT THEY HAD, Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Filme: TUDO O QUE TIVEMOS (WHAT THEY HAD, Estados Unidos da América - 2018)</p>
+Produtor(es): Unified Pictures/Bona Fide Productions/Look To The Sky Films
 
-<p class="dou-paragraph">Produtor(es): Unified Pictures/Bona Fide Productions/Look To The Sky Films</p>
+Diretor(es): Elizabeth Chomko
 
-<p class="dou-paragraph">Diretor(es): Elizabeth Chomko</p>
+Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA
 
-<p class="dou-paragraph">Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA</p>
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Drogas Lícitas , Linguagem Imprópria e Temas Sensíveis
 
-<p class="dou-paragraph">Contém: Drogas Lícitas , Linguagem Imprópria e Temas Sensíveis</p>
+Processo: 08000.001204/2019-98
 
-<p class="dou-paragraph">Processo: 08000.001204/2019-98</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Conjunto de Episódios: GUERRAS DO BRASIL.DOC (Brasil - 2018)
 
-<p class="dou-paragraph">Conjunto de Episódios: GUERRAS DO BRASIL.DOC (Brasil - 2018)</p>
+Episódio(s): 01 A 05
 
-<p class="dou-paragraph">Episódio(s): 01 A 05</p>
+Produtor(es): Buriti Filmes Ltda - ME
 
-<p class="dou-paragraph">Produtor(es): Buriti Filmes Ltda - ME</p>
+Diretor(es): Luiz Bolognesi
 
-<p class="dou-paragraph">Diretor(es): Luiz Bolognesi</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Documentário
 
-<p class="dou-paragraph">Gênero: Documentário</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Drogas e Violência
 
-<p class="dou-paragraph">Contém: Drogas e Violência</p>
+Processo: 08017.001583/2018-56
 
-<p class="dou-paragraph">Processo: 08017.001583/2018-56</p>
+Requerente: BURITI FILMES LTDA. ME
 
-<p class="dou-paragraph">Requerente: BURITI FILMES LTDA. ME</p>
-
-<p class="assina">JULIO CESAR BERTUZZI</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
-
-&#32;&#32;&#32;&#32;&#32;&#32;
+JULIO CESAR BERTUZZI

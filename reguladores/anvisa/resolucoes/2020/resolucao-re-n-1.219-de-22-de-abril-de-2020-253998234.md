@@ -12,12 +12,107 @@ edicao: "79"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.219-de-22-de-abril-de-2020-253998234"
 sha256_html_fonte: 95659224c6a14bcf440cb7c94572e04c9e840ced7451aae314b31182ff5556c8
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.219, DE 22 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.219, DE 22 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018,</p><p class="dou-paragraph" >considerando o cumprimento dos requisitos dispostos no art. 43, da Resolução de Diretoria Colegiada -RDC nº 39, de 14 de agosto de 2013, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde por meio de sua renovação automática.</p><p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">RONALDO LUCIO PONCIANO GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Fabricante: Colgate Palmolive Industrial Ltda. CNPJ: 03.816.532/0001-90</p><p class="dou-paragraph" >Endereço: Via Anchieta S/Nº, Km 14, Rudge Ramos, São Bernardo do Campo/SP CEP: 09696-000</p><p class="dou-paragraph" >Autorização: 8.05.086-6 Expediente: 2441770/19-5</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico da classe IV.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: DMC Importação e Exportação de Equipamentos Ltda. CNPJ: 02.827.605/0001-86</p><p class="dou-paragraph" >Endereço: Rua Sebastião de Moraes 831, Jardim Santa Felícia, São Carlos/SP CEP: 13562-030</p><p class="dou-paragraph" >Autorização: 8.00.308-1 Expediente: 2131495/19-6</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico das classes III e IV e equipamentos de uso médico da classe III.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: FANEM Ltda CNPJ: 61.100.244/0001-30</p><p class="dou-paragraph" >Endereço: Rua Arthur Carl Schmidt 186, Cumbica, Guarulhos/SP CEP: 07222-050</p><p class="dou-paragraph" >Autorização: 1.02.246-2 Expediente: 2364216/19-2</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Equipamentos de uso médico da classe III.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Óssea Technology Indústria e Comércio Ltda. CNPJ: 03.951.240/0001-60</p><p class="dou-paragraph" >Endereço: Rua Pedro Stancatto 295, Campo dos Amarais, Campinas/SP CEP: 13082-050</p><p class="dou-paragraph" >Autorização: 8.00.784-5 Expediente: 2218154/19-6</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico da classe III.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Shanghai MicroPort EP Meditech Co., Ltd.</p><p class="dou-paragraph" >Endereço: Building 23 and 28, 588 Tianxiong Rd. Simz, Bio Business Park, 201318, Shanghai, China</p><p class="dou-paragraph" >Solicitante: MicroPort Scientific Vascular Brasil Ltda. CNPJ: 29.182.018/0001-33</p><p class="dou-paragraph" >Autorização: 8.16.671-0 Expediente: 2510014/19-6</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Equipamentos de uso médico da classe III e Materiais de uso médico da classe IV.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Sistema de Implantes Nacionais e de Próteses Comércio Ltda. CNPJ: 71.676.803/0001-09</p><p class="dou-paragraph" >Endereço: Rua Marquês de Maricá 1230, Sacomã, São Paulo/SP CEP: 04.252-000</p><p class="dou-paragraph" >Autorização: 1.02.723-1 Expediente: 2314818/19-9</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico da classe III.</p><p class="dou-paragraph" >-----------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Clinico Medical Sp. Zoo</p><p class="dou-paragraph" >Endereço: Runde ZZ 41 7881HM, Emmer-Compascuum, Holanda</p><p class="dou-paragraph" >Solicitante: Fresenius Hemocare Brasil Ltda. CNPJ: 49.601.107/0001-84</p><p class="dou-paragraph" >Autorização: 1.01.544-5 Expediente: 1043593/18-0</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico da classe III.</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.219, DE 22 DE ABRIL DE 2020
 
+O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018,
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+considerando o cumprimento dos requisitos dispostos no art. 43, da Resolução de Diretoria Colegiada -RDC nº 39, de 14 de agosto de 2013, resolve:
+
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde por meio de sua renovação automática.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+RONALDO LUCIO PONCIANO GOMES
+
+## ANEXO
+
+Fabricante: Colgate Palmolive Industrial Ltda. CNPJ: 03.816.532/0001-90
+
+Endereço: Via Anchieta S/Nº, Km 14, Rudge Ramos, São Bernardo do Campo/SP CEP: 09696-000
+
+Autorização: 8.05.086-6 Expediente: 2441770/19-5
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico da classe IV.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: DMC Importação e Exportação de Equipamentos Ltda. CNPJ: 02.827.605/0001-86
+
+Endereço: Rua Sebastião de Moraes 831, Jardim Santa Felícia, São Carlos/SP CEP: 13562-030
+
+Autorização: 8.00.308-1 Expediente: 2131495/19-6
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico das classes III e IV e equipamentos de uso médico da classe III.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: FANEM Ltda CNPJ: 61.100.244/0001-30
+
+Endereço: Rua Arthur Carl Schmidt 186, Cumbica, Guarulhos/SP CEP: 07222-050
+
+Autorização: 1.02.246-2 Expediente: 2364216/19-2
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Equipamentos de uso médico da classe III.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: Óssea Technology Indústria e Comércio Ltda. CNPJ: 03.951.240/0001-60
+
+Endereço: Rua Pedro Stancatto 295, Campo dos Amarais, Campinas/SP CEP: 13082-050
+
+Autorização: 8.00.784-5 Expediente: 2218154/19-6
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico da classe III.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: Shanghai MicroPort EP Meditech Co., Ltd.
+
+Endereço: Building 23 and 28, 588 Tianxiong Rd. Simz, Bio Business Park, 201318, Shanghai, China
+
+Solicitante: MicroPort Scientific Vascular Brasil Ltda. CNPJ: 29.182.018/0001-33
+
+Autorização: 8.16.671-0 Expediente: 2510014/19-6
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Equipamentos de uso médico da classe III e Materiais de uso médico da classe IV.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: Sistema de Implantes Nacionais e de Próteses Comércio Ltda. CNPJ: 71.676.803/0001-09
+
+Endereço: Rua Marquês de Maricá 1230, Sacomã, São Paulo/SP CEP: 04.252-000
+
+Autorização: 1.02.723-1 Expediente: 2314818/19-9
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico da classe III.
+
+-----------------------------------------------------------------------------------
+
+Fabricante: Clinico Medical Sp. Zoo
+
+Endereço: Runde ZZ 41 7881HM, Emmer-Compascuum, Holanda
+
+Solicitante: Fresenius Hemocare Brasil Ltda. CNPJ: 49.601.107/0001-84
+
+Autorização: 1.01.544-5 Expediente: 1043593/18-0
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico da classe III.

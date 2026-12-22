@@ -12,34 +12,41 @@ edicao: "25"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-395-de-1-de-fevereiro-de-2024-541247336"
 sha256_html_fonte: f1ac58967cc53659ccd21b928f4a3def785feb220f8629587e038d9152d63577
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 395, DE 1° DE FEVEREIRO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 395, DE 1° DE FEVEREIRO DE 2024</p>
-  <p class="dou-paragraph" >A GERENTE-GERAL SUBSTITUTA DE TOXICOLOGIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA no uso das atribuições que lhe confere o art.114, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise, em cumprimento a decisão judicial (Processo Judicial: 1090608-41.2023.4.01.3400- 6ª Vara Federal/SJDF - Agravo de Instrumento: 1042713-02.2023.4.01.0000 - TRF1 - NUP:00774.001417/2023-33 - Autor(a): CROPCHEM LTDA.) que determinou que a Anvisa procedesse a avaliação toxicológica do produto DHARMA 100 SL.</p>
-  <p class="dou-paragraph" >Art. 2º A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.</p>
-  <p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIELLE CHRISTINE DE SOUZA FILADELPHO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >RAZÃO SOCIAL - CNPJ</p>
-  <p class="dou-paragraph" >MARCA COMERCIAL</p>
-  <p class="dou-paragraph" >NÚMERO DO PROCESSO</p>
-  <p class="dou-paragraph" >PETIÇÃO(ÕES), EXPEDIENTE(S)</p>
-  <p class="dou-paragraph" >CLASSIFICAÇÃO TOXICOLÓGICA</p>
-  <p class="dou-paragraph" >-----------------------------</p>
-  <p class="dou-paragraph" >CROPCHEM LTDA. - 03.625.679/0001-00</p>
-  <p class="dou-paragraph" >DHARMA 100 SL</p>
-  <p class="dou-paragraph" >25351.018178/2018-95</p>
-  <p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0023792/18-2</p>
-  <p class="dou-paragraph" >CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 395, DE 1° DE FEVEREIRO DE 2024
 
+A GERENTE-GERAL SUBSTITUTA DE TOXICOLOGIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA no uso das atribuições que lhe confere o art.114, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise, em cumprimento a decisão judicial (Processo Judicial: 1090608-41.2023.4.01.3400- 6ª Vara Federal/SJDF - Agravo de Instrumento: 1042713-02.2023.4.01.0000 - TRF1 - NUP:00774.001417/2023-33 - Autor(a): CROPCHEM LTDA.) que determinou que a Anvisa procedesse a avaliação toxicológica do produto DHARMA 100 SL.
+
+**Art. 2º** A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIELLE CHRISTINE DE SOUZA FILADELPHO
+
+## ANEXO
+
+RAZÃO SOCIAL - CNPJ
+
+MARCA COMERCIAL
+
+NÚMERO DO PROCESSO
+
+PETIÇÃO(ÕES), EXPEDIENTE(S)
+
+CLASSIFICAÇÃO TOXICOLÓGICA
+
+-----------------------------
+
+CROPCHEM LTDA. - 03.625.679/0001-00
+
+DHARMA 100 SL
+
+25351.018178/2018-95
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0023792/18-2
+
+CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO

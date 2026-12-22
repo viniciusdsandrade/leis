@@ -12,12 +12,203 @@ edicao: "181"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-161-de-17-de-setembro-de-2018-41420779"
 sha256_html_fonte: 5b74c83414177ff8db762614e42c8cfb9d0a2b05329621e92ea1b20eb11d15ce
 baixado_em: 2026-10-27
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 161, DE 17 DE SETEMBRO DE 2018
 
-<div class="texto-dou"><p class="dou-paragraph" ></p><p class="identifica">PORTARIA Nº 161, DE 17 DE SETEMBRO DE 2018</p><p class="dou-paragraph" >O Diretor, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:</p><p class="dou-paragraph" >Filme: QUEBRANDO REGRAS 3 - NÃO SE RENDAM (NEVER BACK DOWN - NO SURRENDER, Estados Unidos da América - 2016)</p><p class="dou-paragraph" >Produtor(es): Craig Baumgarten/David Zelon</p><p class="dou-paragraph" >Diretor(es): Michael Jai White</p><p class="dou-paragraph" >Distribuidor(es): Sony Pictures Releasing Of Brasil, Inc.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Tipo de Material Analisado: Monitoramento</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Contém: Drogas, Violência e Conteúdo Sexual</p><p class="dou-paragraph" >Processo: 08000.010218/2018-11</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p><p class="dou-paragraph" >Filme: PODRES DE RICOS (CRAZY RICH ASIANS, Estados Unidos da América - 2018)</p><p class="dou-paragraph" >Produtor(es): Kevin Kwan</p><p class="dou-paragraph" >Diretor(es): John Mi. Chu</p><p class="dou-paragraph" >Distribuidor(es): Warner Bros. (South), Inc.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Gênero: Romance</p><p class="dou-paragraph" >Tipo de Material Analisado: Digital</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Conteúdo Sexual e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08000.033231/2018-49</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p><p class="dou-paragraph" >Show Musical: FELIPE ARAUJO POR INTEIRO (Brasil - 2018)</p><p class="dou-paragraph" >Produtor(es): Universal Music International Ltda.</p><p class="dou-paragraph" >Diretor(es): Fernando Trevisan ``Catatau``</p><p class="dou-paragraph" >Distribuidor(es): Universal Music International Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Musical</p><p class="dou-paragraph" >Tipo de Material Analisado: DVD</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Conteúdo Sexual e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08000.033667/2018-38</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p><p class="dou-paragraph" >Filme: UMA NOITE DE 12 ANOS (LA NOCHE DE 12 AÑOS, Brasil - 2017)</p><p class="dou-paragraph" >Produtor(es): Tornasol Films</p><p class="dou-paragraph" >Diretor(es): Álvaro Brechner</p><p class="dou-paragraph" >Distribuidor(es): VITRINE FILMES</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p><p class="dou-paragraph" >Contém: Violência e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001114/2018-37</p><p class="dou-paragraph" >Requerente: VITRINE FILMES</p><p class="dou-paragraph" >Filme: UMA QUESTÃO PESSOAL (UNA QUESTIONE PRIVATA, França / Itália - 2017)</p><p class="dou-paragraph" >Produtor(es): Stemal Entertainment</p><p class="dou-paragraph" >Diretor(es): Paolo/Vittorio Taviani</p><p class="dou-paragraph" >Distribuidor(es): SUPO MUNGAM FILMS</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p><p class="dou-paragraph" >Contém: Violência e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001176/2018-49</p><p class="dou-paragraph" >Requerente: SUPO MUNGAM FILMS LTDA. - ME</p><p class="dou-paragraph" >Conjunto de Episódios: VIAGEM DE BOLSO (Brasil - 2018)</p><p class="dou-paragraph" >Episódio(s): 01 A 13</p><p class="dou-paragraph" >Produtor(es): Mira Filmes</p><p class="dou-paragraph" >Diretor(es): Lia Kulakauslka</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Documentário</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08017.001217/2018-05</p><p class="dou-paragraph" >Requerente: MIRA FILMES</p><p class="dou-paragraph" >Filme: AMIGOS ALIENÍGENAS (LUIS AND THE ALIENS, Alemanha / Dinamarca / Luxemburgo - 2018)</p><p class="dou-paragraph" >Diretor(es): Christoph Lauenstein/Wolfgang Lauentein</p><p class="dou-paragraph" >Distribuidor(es): Playarte Pictures</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Aventura/Comédia/Animação</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Processo: 08017.001250/2018-27</p><p class="dou-paragraph" >Requerente: PLAYARTE PICTURES ENTRETENIMENTO LTDA.</p><p class="dou-paragraph" >Trailer: MEU ANJO (GUEULE D`ANGE, França - 2018)</p><p class="dou-paragraph" >Produtor(es): Carole Lambert</p><p class="dou-paragraph" >Diretor(es): Vanessa Filho</p><p class="dou-paragraph" >Distribuidor(es): IMOVISION</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001267/2018-84</p><p class="dou-paragraph" >Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.</p><p class="dou-paragraph" >Trailer: MARIA CALLAS - EM SUAS PRÓPRIAS PALAVRAS (MARIA BY CALLAS, França - 2017)</p><p class="dou-paragraph" >Produtor(es): Thierry Bizot/Emmanuel Chain/Gael Leiblang/Emmanuelle Lepers/Tom Volf</p><p class="dou-paragraph" >Diretor(es): Tom Volf</p><p class="dou-paragraph" >Distribuidor(es): IMOVISION</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Documentário</p><p class="dou-paragraph" >Tipo de Material Analisado: Link Internet</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Processo: 08017.001268/2018-29</p><p class="dou-paragraph" >Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.</p><p class="assina">GERALDO LUIZ NUGOLI COSTA</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+PORTARIA Nº 161, DE 17 DE SETEMBRO DE 2018
 
+O Diretor, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+Filme: QUEBRANDO REGRAS 3 - NÃO SE RENDAM (NEVER BACK DOWN - NO SURRENDER, Estados Unidos da América - 2016)
+
+Produtor(es): Craig Baumgarten/David Zelon
+
+Diretor(es): Michael Jai White
+
+Distribuidor(es): Sony Pictures Releasing Of Brasil, Inc.
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Drama
+
+Tipo de Material Analisado: Monitoramento
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas, Violência e Conteúdo Sexual
+
+Processo: 08000.010218/2018-11
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
+
+Filme: PODRES DE RICOS (CRAZY RICH ASIANS, Estados Unidos da América - 2018)
+
+Produtor(es): Kevin Kwan
+
+Diretor(es): John Mi. Chu
+
+Distribuidor(es): Warner Bros. (South), Inc.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Romance
+
+Tipo de Material Analisado: Digital
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08000.033231/2018-49
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
+
+Show Musical: FELIPE ARAUJO POR INTEIRO (Brasil - 2018)
+
+Produtor(es): Universal Music International Ltda.
+
+Diretor(es): Fernando Trevisan ``Catatau``
+
+Distribuidor(es): Universal Music International Ltda.
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Tipo de Material Analisado: DVD
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08000.033667/2018-38
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
+
+Filme: UMA NOITE DE 12 ANOS (LA NOCHE DE 12 AÑOS, Brasil - 2017)
+
+Produtor(es): Tornasol Films
+
+Diretor(es): Álvaro Brechner
+
+Distribuidor(es): VITRINE FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência e Drogas Lícitas
+
+Processo: 08017.001114/2018-37
+
+Requerente: VITRINE FILMES
+
+Filme: UMA QUESTÃO PESSOAL (UNA QUESTIONE PRIVATA, França / Itália - 2017)
+
+Produtor(es): Stemal Entertainment
+
+Diretor(es): Paolo/Vittorio Taviani
+
+Distribuidor(es): SUPO MUNGAM FILMS
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência e Drogas Lícitas
+
+Processo: 08017.001176/2018-49
+
+Requerente: SUPO MUNGAM FILMS LTDA. - ME
+
+Conjunto de Episódios: VIAGEM DE BOLSO (Brasil - 2018)
+
+Episódio(s): 01 A 13
+
+Produtor(es): Mira Filmes
+
+Diretor(es): Lia Kulakauslka
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Documentário
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Linguagem Imprópria
+
+Processo: 08017.001217/2018-05
+
+Requerente: MIRA FILMES
+
+Filme: AMIGOS ALIENÍGENAS (LUIS AND THE ALIENS, Alemanha / Dinamarca / Luxemburgo - 2018)
+
+Diretor(es): Christoph Lauenstein/Wolfgang Lauentein
+
+Distribuidor(es): Playarte Pictures
+
+Classificação Pretendida: livre
+
+Gênero: Aventura/Comédia/Animação
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: livre
+
+Processo: 08017.001250/2018-27
+
+Requerente: PLAYARTE PICTURES ENTRETENIMENTO LTDA.
+
+Trailer: MEU ANJO (GUEULE D`ANGE, França - 2018)
+
+Produtor(es): Carole Lambert
+
+Diretor(es): Vanessa Filho
+
+Distribuidor(es): IMOVISION
+
+Classificação Pretendida: livre
+
+Gênero: Drama
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001267/2018-84
+
+Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.
+
+Trailer: MARIA CALLAS - EM SUAS PRÓPRIAS PALAVRAS (MARIA BY CALLAS, França - 2017)
+
+Produtor(es): Thierry Bizot/Emmanuel Chain/Gael Leiblang/Emmanuelle Lepers/Tom Volf
+
+Diretor(es): Tom Volf
+
+Distribuidor(es): IMOVISION
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Tipo de Material Analisado: Link Internet
+
+Classificação Atribuída: livre
+
+Processo: 08017.001268/2018-29
+
+Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.
+
+GERALDO LUIZ NUGOLI COSTA

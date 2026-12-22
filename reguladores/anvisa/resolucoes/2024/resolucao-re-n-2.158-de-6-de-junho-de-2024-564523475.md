@@ -12,72 +12,117 @@ edicao: "109"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.158-de-6-de-junho-de-2024-564523475"
 sha256_html_fonte: a5ab46c5971c556719d47f1016a800d5ea3a44dfa5767fcd664e4bc2f7397e02
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.158, DE 6 DE JUNHO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 2.158, DE 6 DE JUNHO DE 2024</p>
-  <p class="dou-paragraph" >O GERENTE-GERAL DE INSPEÇÃO E FISCALIZAÇÃO SANITÁRIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 140, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021;</p>
-  <p class="dou-paragraph" >Considerando o cumprimento dos requisitos de Boas Práticas de Fabricação preconizados em legislação vigente, para a área de Insumos Farmacêuticos, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Conceder à(s) empresa(s) constante(s) no anexo, a Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos.</p>
-  <p class="dou-paragraph" >Art. 2º A presente Certificação tem validade de 02 (dois) anos a partir da sua publicação.</p>
-  <p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">MARCUS AURÉLIO MIRANDA DE ARAÚJO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Fabricante: Bal Pharma Limited - Unit 2</p>
-  <p class="dou-paragraph" >Endereço: 61 - B, Bommasandra Industrial Area, Bangalore, 560 099</p>
-  <p class="dou-paragraph" >País: Índia Código único: B.000836</p>
-  <p class="dou-paragraph" >Expediente(s): 4998958/22-4</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por síntese química: cloridrato de benzidamina.</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Curia France S.A.S.</p>
-  <p class="dou-paragraph" >Endereço: Avenue du Docteur Nicole Bru, Tonneins, 47400</p>
-  <p class="dou-paragraph" >País: França Código único: B.001227</p>
-  <p class="dou-paragraph" >Expediente(s): 1323007/23-7</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por síntese química: aztreonam.</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Emcure Pharmaceuticals Ltd.</p>
-  <p class="dou-paragraph" >Endereço: Plot No. D-24 &amp; D-24/1, M.I.D.C. Kurkumbh, Tal.: Daund, Dist.: Pune. PIN -413802. Maharashtra State</p>
-  <p class="dou-paragraph" >País: Índia Código Único: B.000915</p>
-  <p class="dou-paragraph" >Expediente(s): 1405941/23-5</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumos farmacêuticos ativos obtidos por síntese química: bussulfano, cloridrato de dexmedetomidina, cloridrato de melfalana, micofenolato de mofetila, leflunomida, milrinona, teriflunomida,</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Saurav Chemicals Limited - Unit 3</p>
-  <p class="dou-paragraph" >Endereço: Derabassi-Barwala Road, Village Bhagwanpura, Tehsil Derabassi, District Sahibzada Ajit Singh Nagar, Punjab - - 140507</p>
-  <p class="dou-paragraph" >País: Índia Código único: B.000944</p>
-  <p class="dou-paragraph" >Expediente(s): 1198649/23-2</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por síntese química: trometamol cetorolaco.</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: SIMS Societa' Italiana Medicinali Scandicci S.r.L.</p>
-  <p class="dou-paragraph" >Endereço: Filarone, Reggello, Firenze - 50066</p>
-  <p class="dou-paragraph" >País: Itália Código Único: B.000726</p>
-  <p class="dou-paragraph" >Expediente(s): 1021477/23-1</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por síntese química: cetoprofeno.</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Vistin Pharma AS</p>
-  <p class="dou-paragraph" >Endereço: Stuttlidalen 4, Fikkjebakke, Sannidal, 3766</p>
-  <p class="dou-paragraph" >País: Noruega Código único: B.000930</p>
-  <p class="dou-paragraph" >Expediente(s): 0458573/24-8</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por síntese química: cloridrato de metformina.</p>
-  <p class="dou-paragraph" >----------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Yichang Sanxia Pharmaceutical Co., Ltd.</p>
-  <p class="dou-paragraph" >Endereço: No. 8, Ziyang Road, Dianjun District, Yichang, 443002</p>
-  <p class="dou-paragraph" >País: República Popular da China Código Único: B.000320</p>
-  <p class="dou-paragraph" >Expediente(s): 0539437/24-7</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:</p>
-  <p class="dou-paragraph" >Insumo farmacêutico ativo obtido por fermentação clássica: sulfato de neomicina.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.158, DE 6 DE JUNHO DE 2024
 
+O GERENTE-GERAL DE INSPEÇÃO E FISCALIZAÇÃO SANITÁRIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 140, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021;
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+Considerando o cumprimento dos requisitos de Boas Práticas de Fabricação preconizados em legislação vigente, para a área de Insumos Farmacêuticos, resolve:
+
+**Art. 1º** Conceder à(s) empresa(s) constante(s) no anexo, a Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos.
+
+**Art. 2º** A presente Certificação tem validade de 02 (dois) anos a partir da sua publicação.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+MARCUS AURÉLIO MIRANDA DE ARAÚJO
+
+## ANEXO
+
+Fabricante: Bal Pharma Limited - Unit 2
+
+Endereço: 61 - B, Bommasandra Industrial Area, Bangalore, 560 099
+
+País: Índia Código único: B.000836
+
+Expediente(s): 4998958/22-4
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por síntese química: cloridrato de benzidamina.
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: Curia France S.A.S.
+
+Endereço: Avenue du Docteur Nicole Bru, Tonneins, 47400
+
+País: França Código único: B.001227
+
+Expediente(s): 1323007/23-7
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por síntese química: aztreonam.
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: Emcure Pharmaceuticals Ltd.
+
+Endereço: Plot No. D-24 & D-24/1, M.I.D.C. Kurkumbh, Tal.: Daund, Dist.: Pune. PIN -413802. Maharashtra State
+
+País: Índia Código Único: B.000915
+
+Expediente(s): 1405941/23-5
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumos farmacêuticos ativos obtidos por síntese química: bussulfano, cloridrato de dexmedetomidina, cloridrato de melfalana, micofenolato de mofetila, leflunomida, milrinona, teriflunomida,
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: Saurav Chemicals Limited - Unit 3
+
+Endereço: Derabassi-Barwala Road, Village Bhagwanpura, Tehsil Derabassi, District Sahibzada Ajit Singh Nagar, Punjab - - 140507
+
+País: Índia Código único: B.000944
+
+Expediente(s): 1198649/23-2
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por síntese química: trometamol cetorolaco.
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: SIMS Societa' Italiana Medicinali Scandicci S.r.L.
+
+Endereço: Filarone, Reggello, Firenze - 50066
+
+País: Itália Código Único: B.000726
+
+Expediente(s): 1021477/23-1
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por síntese química: cetoprofeno.
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: Vistin Pharma AS
+
+Endereço: Stuttlidalen 4, Fikkjebakke, Sannidal, 3766
+
+País: Noruega Código único: B.000930
+
+Expediente(s): 0458573/24-8
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por síntese química: cloridrato de metformina.
+
+----------------------------------------------------------------------------------------------------
+
+Fabricante: Yichang Sanxia Pharmaceutical Co., Ltd.
+
+Endereço: No. 8, Ziyang Road, Dianjun District, Yichang, 443002
+
+País: República Popular da China Código Único: B.000320
+
+Expediente(s): 0539437/24-7
+
+Certificado de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos:
+
+Insumo farmacêutico ativo obtido por fermentação clássica: sulfato de neomicina.

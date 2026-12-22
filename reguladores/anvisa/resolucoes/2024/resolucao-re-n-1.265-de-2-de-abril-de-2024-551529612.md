@@ -12,406 +12,785 @@ edicao: "64"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.265-de-2-de-abril-de-2024-551529612"
 sha256_html_fonte: 0db6c49b8c635e210023489962250e19cbba0567a4c2c7f6838a3e118105c7e1
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.265, DE 2 DE ABRIL DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 1.265, DE 2 DE ABRIL DE 2024</p>
-  <p class="dou-paragraph" >O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º. Conceder Autorização de Funcionamento para Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="dou-paragraph" >ANEXO</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0009-24</p>
-  <p class="dou-paragraph" >25351.147459/2024-01 / 5085442</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398610240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TÊM MANUTENÇÃO DE EQUIPAMENTOS ODONTOLÓGICOS LTDA / 41.344.477/0001-71</p>
-  <p class="dou-paragraph" >25351.147794/2024-09 / 8290073</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398995249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0015-72</p>
-  <p class="dou-paragraph" >25351.147873/2024-10 / 5085624</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399079246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0014-91</p>
-  <p class="dou-paragraph" >25351.147487/2024-10 / 5085533</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398641242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogabel avenida ltda / 52.817.713/0001-46</p>
-  <p class="dou-paragraph" >25351.148852/2024-11 / 5085763</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0400670241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0008-43</p>
-  <p class="dou-paragraph" >25351.147457/2024-11 / 5085425</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398608245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >dona farma padre miguel ltda / 53.056.686/0001-07</p>
-  <p class="dou-paragraph" >25351.147279/2024-11 / 5085382</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398420246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA DA FEIRA MEDICAMENTOS LTDA / 51.183.308/0001-50</p>
-  <p class="dou-paragraph" >25351.149445/2024-13 / 5085781</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0401879241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DERMIX COMERCIO EXTERIOR LTDA / 35.917.441/0001-37</p>
-  <p class="dou-paragraph" >25351.783116/2023-15 / 4067746</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >IMPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTAR (SOMENTE MATRIZ) / 1298126231</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ELITEMED COMERCIO DE MATERIAIS CIRURGICOS LTDA / 53.008.103/0001-64</p>
-  <p class="dou-paragraph" >25351.147802/2024-17 / 8290087</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399003240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BRAS MEDICA IMPORTAÇÃO EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 51.811.422/0001-88</p>
-  <p class="dou-paragraph" >25351.147993/2024-17 / 1309669</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0399216243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35</p>
-  <p class="dou-paragraph" >25351.148018/2024-18 / 4067777</p>
-  <p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS</p>
-  <p class="dou-paragraph" >728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTAR (SOMENTE MATRIZ) / 0399243241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00</p>
-  <p class="dou-paragraph" >25351.147857/2024-19 / 4067763</p>
-  <p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTAR (SOMENTE MATRIZ) / 0399063242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >pires ltda / 53.404.594/0003-24</p>
-  <p class="dou-paragraph" >25351.147658/2024-19 / 5085578</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398837244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00</p>
-  <p class="dou-paragraph" >25351.148175/2024-23 / 1309564</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTAR (SOMENTE MATRIZ) / 0399413243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AUSTIN MEDICAL INNOVATION LTDA / 51.327.380/0001-04</p>
-  <p class="dou-paragraph" >25351.126230/2024-24 / 8290039</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >FABRICAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >REEMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >861 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - FABRICAR / 0358570247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA NOSSA SENHORA APARECIDA DO MARACANA LTDA / 53.257.892/0022-00</p>
-  <p class="dou-paragraph" >25351.147460/2024-27 / 5085456</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398612242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0010-68</p>
-  <p class="dou-paragraph" >25351.148016/2024-29 / 5085655</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399241248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35</p>
-  <p class="dou-paragraph" >25351.148014/2024-30 / 1309624</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTAR (SOMENTE MATRIZ) / 0399239243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AG MED COMERCIO DE ARTIGOS HOSPITALARES E FARMACÊUTICOS LTDA / 49.868.465/0001-58</p>
-  <p class="dou-paragraph" >25351.147525/2024-34 / 1309641</p>
-  <p class="dou-paragraph" >ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0398686246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Air Liquide brasil ltda / 00.331.788/0099-22</p>
-  <p class="dou-paragraph" >25351.147878/2024-34 / 8290091</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399084240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA NEW LTDA / 54.109.841/0001-60</p>
-  <p class="dou-paragraph" >25351.149970/2024-39 / 5085411</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0403020247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HOSPDROGAS COMERCIAL LTDA / 08.774.906/0003-37</p>
-  <p class="dou-paragraph" >25351.147989/2024-41 / 8290102</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399212248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA VITORINO LTDA / 53.174.262/0001-39</p>
-  <p class="dou-paragraph" >25351.961370/2024-41 / 5085794</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0125234244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGATIM DROGARIAS LTDA / 06.198.619/0100-10</p>
-  <p class="dou-paragraph" >25351.147474/2024-41 / 5085502</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398626243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GUSTAVO HENRIQUE GARCIA &amp; CIA LTDA / 04.990.616/0002-99</p>
-  <p class="dou-paragraph" >25351.148100/2024-42 / 5085690</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399332243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0012-20</p>
-  <p class="dou-paragraph" >25351.147472/2024-51 / 5085491</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398624241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AVANTE COMERCIO DE PRODUTOS FARMACÊUTICOS LTDA / 33.012.877/0001-51</p>
-  <p class="dou-paragraph" >25351.148074/2024-52 / 1309551</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0399304240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MARCIA DIAS PAES LANDIM PINTO / 26.094.001/0002-17</p>
-  <p class="dou-paragraph" >25351.147994/2024-53 / 5085641</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399217240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUPERMED DISTRIBUIDORA LTDA / 53.341.213/0001-43</p>
-  <p class="dou-paragraph" >25351.148081/2024-54 / 4067750</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIR (SOMENTE MATRIZ) / 0399312242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA REDE MENOR PRECO JARDIM ROSALIA LTDA / 54.216.747/0001-00</p>
-  <p class="dou-paragraph" >25351.147602/2024-56 / 5085547</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398780242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora do maracana ltda / 53.257.892/0002-58</p>
-  <p class="dou-paragraph" >25351.147458/2024-58 / 5085439</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398609241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0013-00</p>
-  <p class="dou-paragraph" >25351.147463/2024-61 / 5085487</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398615241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria central de bangu ltda / 49.435.087/0001-19</p>
-  <p class="dou-paragraph" >25351.147255/2024-61 / 5085365</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398394245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SM2 - COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 54.233.463/0001-22</p>
-  <p class="dou-paragraph" >25351.148065/2024-61 / 5085686</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399295241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0005-09</p>
-  <p class="dou-paragraph" >25351.148019/2024-62 / 5085669</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399244247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00</p>
-  <p class="dou-paragraph" >25351.147801/2024-64 / 3130717</p>
-  <p class="dou-paragraph" >TRANSPORTAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >737 - AFE - CONCESSÃO - SANEANTES - TRANSPORTAR (SOMENTE MATRIZ) / 0399002243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0004-10</p>
-  <p class="dou-paragraph" >25351.147872/2024-67 / 5085595</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399078240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >E SAUDE DROGARIA LTDA / 54.108.034/0001-23</p>
-  <p class="dou-paragraph" >25351.148264/2024-70 / 5085701</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399556249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA NOSSA SENHORA APARECIDA DO MARACANA LTDA / 53.257.892/0003-39</p>
-  <p class="dou-paragraph" >25351.147461/2024-71 / 5085460</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398613249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LYNTTON SANTIAGO LTDA / 53.769.178/0001-68</p>
-  <p class="dou-paragraph" >25351.148560/2024-71 / 5085732</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0400100240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0006-81</p>
-  <p class="dou-paragraph" >25351.147486/2024-75 / 5085520</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398640246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A M MEDEIROS DROGARIA / 43.909.012/0001-46</p>
-  <p class="dou-paragraph" >25351.148024/2024-75 / 5085672</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399250247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >farmacia vende barato mesmo pindobacu ltda / 53.426.079/0001-83</p>
-  <p class="dou-paragraph" >25351.147736/2024-77 / 5085581</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398927243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0026-25</p>
-  <p class="dou-paragraph" >25351.147447/2024-78 / 5085396</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398597243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria ultra vix varejo ltda / 53.436.965/0001-98</p>
-  <p class="dou-paragraph" >25351.147239/2024-79 / 5085351</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398367248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BRAS MEDICA IMPORTAÇÃO EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 51.811.422/0001-88</p>
-  <p class="dou-paragraph" >25351.147685/2024-83 / 8290060</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398867241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35</p>
-  <p class="dou-paragraph" >25351.148022/2024-86 / 8290011</p>
-  <p class="dou-paragraph" >TRANSPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTAR / 0399248242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00</p>
-  <p class="dou-paragraph" >25351.148174/2024-89 / 8290025</p>
-  <p class="dou-paragraph" >TRANSPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTAR / 0399412247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUPERMED DISTRIBUIDORA LTDA / 53.341.213/0001-43</p>
-  <p class="dou-paragraph" >25351.147764/2024-94 / 1309690</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0398963240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LE FORT SURGICAL COMERCIO DE MATERIAL CIRURGICO E HOSPITALAR LTDA / 49.790.055/0001-31</p>
-  <p class="dou-paragraph" >25351.147637/2024-95 / 8290042</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398816247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDFARMA COMERCIO DE MEDICAMENTOS LTDA / 53.631.936/0001-87</p>
-  <p class="dou-paragraph" >25351.147644/2024-97 / 5085551</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398823243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >silva &amp; paulino farmacia e drogaria ltda / 53.613.046/0001-42</p>
-  <p class="dou-paragraph" >25351.149426/2024-97 / 5085777</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0401781241</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.265, DE 2 DE ABRIL DE 2024
 
+O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Conceder Autorização de Funcionamento para Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0009-24
+
+25351.147459/2024-01 / 5085442
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398610240
+
+--------------------------------------
+
+TÊM MANUTENÇÃO DE EQUIPAMENTOS ODONTOLÓGICOS LTDA / 41.344.477/0001-71
+
+25351.147794/2024-09 / 8290073
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398995249
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0015-72
+
+25351.147873/2024-10 / 5085624
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399079246
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0014-91
+
+25351.147487/2024-10 / 5085533
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398641242
+
+--------------------------------------
+
+drogabel avenida ltda / 52.817.713/0001-46
+
+25351.148852/2024-11 / 5085763
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0400670241
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0008-43
+
+25351.147457/2024-11 / 5085425
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398608245
+
+--------------------------------------
+
+dona farma padre miguel ltda / 53.056.686/0001-07
+
+25351.147279/2024-11 / 5085382
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398420246
+
+--------------------------------------
+
+DROGARIA DA FEIRA MEDICAMENTOS LTDA / 51.183.308/0001-50
+
+25351.149445/2024-13 / 5085781
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0401879241
+
+--------------------------------------
+
+DERMIX COMERCIO EXTERIOR LTDA / 35.917.441/0001-37
+
+25351.783116/2023-15 / 4067746
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+IMPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTAR (SOMENTE MATRIZ) / 1298126231
+
+--------------------------------------
+
+ELITEMED COMERCIO DE MATERIAIS CIRURGICOS LTDA / 53.008.103/0001-64
+
+25351.147802/2024-17 / 8290087
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399003240
+
+--------------------------------------
+
+BRAS MEDICA IMPORTAÇÃO EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 51.811.422/0001-88
+
+25351.147993/2024-17 / 1309669
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0399216243
+
+--------------------------------------
+
+MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35
+
+25351.148018/2024-18 / 4067777
+
+TRANSPORTAR: COSMÉTICOS
+
+728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTAR (SOMENTE MATRIZ) / 0399243241
+
+--------------------------------------
+
+ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00
+
+25351.147857/2024-19 / 4067763
+
+TRANSPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTAR (SOMENTE MATRIZ) / 0399063242
+
+--------------------------------------
+
+pires ltda / 53.404.594/0003-24
+
+25351.147658/2024-19 / 5085578
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398837244
+
+--------------------------------------
+
+ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00
+
+25351.148175/2024-23 / 1309564
+
+TRANSPORTAR: MEDICAMENTO
+
+701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTAR (SOMENTE MATRIZ) / 0399413243
+
+--------------------------------------
+
+AUSTIN MEDICAL INNOVATION LTDA / 51.327.380/0001-04
+
+25351.126230/2024-24 / 8290039
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+FABRICAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+REEMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+861 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - FABRICAR / 0358570247
+
+--------------------------------------
+
+DROGARIA NOSSA SENHORA APARECIDA DO MARACANA LTDA / 53.257.892/0022-00
+
+25351.147460/2024-27 / 5085456
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398612242
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0010-68
+
+25351.148016/2024-29 / 5085655
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399241248
+
+--------------------------------------
+
+MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35
+
+25351.148014/2024-30 / 1309624
+
+TRANSPORTAR: MEDICAMENTO
+
+701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTAR (SOMENTE MATRIZ) / 0399239243
+
+--------------------------------------
+
+AG MED COMERCIO DE ARTIGOS HOSPITALARES E FARMACÊUTICOS LTDA / 49.868.465/0001-58
+
+25351.147525/2024-34 / 1309641
+
+ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+DISTRIBUIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0398686246
+
+--------------------------------------
+
+Air Liquide brasil ltda / 00.331.788/0099-22
+
+25351.147878/2024-34 / 8290091
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399084240
+
+--------------------------------------
+
+DROGA NEW LTDA / 54.109.841/0001-60
+
+25351.149970/2024-39 / 5085411
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0403020247
+
+--------------------------------------
+
+HOSPDROGAS COMERCIAL LTDA / 08.774.906/0003-37
+
+25351.147989/2024-41 / 8290102
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0399212248
+
+--------------------------------------
+
+FARMACIA VITORINO LTDA / 53.174.262/0001-39
+
+25351.961370/2024-41 / 5085794
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0125234244
+
+--------------------------------------
+
+DROGATIM DROGARIAS LTDA / 06.198.619/0100-10
+
+25351.147474/2024-41 / 5085502
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398626243
+
+--------------------------------------
+
+GUSTAVO HENRIQUE GARCIA & CIA LTDA / 04.990.616/0002-99
+
+25351.148100/2024-42 / 5085690
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399332243
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0012-20
+
+25351.147472/2024-51 / 5085491
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398624241
+
+--------------------------------------
+
+AVANTE COMERCIO DE PRODUTOS FARMACÊUTICOS LTDA / 33.012.877/0001-51
+
+25351.148074/2024-52 / 1309551
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0399304240
+
+--------------------------------------
+
+MARCIA DIAS PAES LANDIM PINTO / 26.094.001/0002-17
+
+25351.147994/2024-53 / 5085641
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399217240
+
+--------------------------------------
+
+SUPERMED DISTRIBUIDORA LTDA / 53.341.213/0001-43
+
+25351.148081/2024-54 / 4067750
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIR (SOMENTE MATRIZ) / 0399312242
+
+--------------------------------------
+
+DROGARIA REDE MENOR PRECO JARDIM ROSALIA LTDA / 54.216.747/0001-00
+
+25351.147602/2024-56 / 5085547
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398780242
+
+--------------------------------------
+
+drogaria nossa senhora do maracana ltda / 53.257.892/0002-58
+
+25351.147458/2024-58 / 5085439
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398609241
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0013-00
+
+25351.147463/2024-61 / 5085487
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398615241
+
+--------------------------------------
+
+drogaria central de bangu ltda / 49.435.087/0001-19
+
+25351.147255/2024-61 / 5085365
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398394245
+
+--------------------------------------
+
+SM2 - COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 54.233.463/0001-22
+
+25351.148065/2024-61 / 5085686
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399295241
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0005-09
+
+25351.148019/2024-62 / 5085669
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399244247
+
+--------------------------------------
+
+ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00
+
+25351.147801/2024-64 / 3130717
+
+TRANSPORTAR: SANEANTE DOMIS.
+
+737 - AFE - CONCESSÃO - SANEANTES - TRANSPORTAR (SOMENTE MATRIZ) / 0399002243
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0004-10
+
+25351.147872/2024-67 / 5085595
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399078240
+
+--------------------------------------
+
+E SAUDE DROGARIA LTDA / 54.108.034/0001-23
+
+25351.148264/2024-70 / 5085701
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399556249
+
+--------------------------------------
+
+DROGARIA NOSSA SENHORA APARECIDA DO MARACANA LTDA / 53.257.892/0003-39
+
+25351.147461/2024-71 / 5085460
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398613249
+
+--------------------------------------
+
+LYNTTON SANTIAGO LTDA / 53.769.178/0001-68
+
+25351.148560/2024-71 / 5085732
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0400100240
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0006-81
+
+25351.147486/2024-75 / 5085520
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398640246
+
+--------------------------------------
+
+A M MEDEIROS DROGARIA / 43.909.012/0001-46
+
+25351.148024/2024-75 / 5085672
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0399250247
+
+--------------------------------------
+
+farmacia vende barato mesmo pindobacu ltda / 53.426.079/0001-83
+
+25351.147736/2024-77 / 5085581
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398927243
+
+--------------------------------------
+
+drogaria nossa senhora aparecida do maracana ltda / 53.257.892/0026-25
+
+25351.147447/2024-78 / 5085396
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398597243
+
+--------------------------------------
+
+drogaria ultra vix varejo ltda / 53.436.965/0001-98
+
+25351.147239/2024-79 / 5085351
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398367248
+
+--------------------------------------
+
+BRAS MEDICA IMPORTAÇÃO EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 51.811.422/0001-88
+
+25351.147685/2024-83 / 8290060
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398867241
+
+--------------------------------------
+
+MCS TRANSLOG LOGISTICA E SERVICOS DE TRANSPORTE LTDA / 23.039.490/0001-35
+
+25351.148022/2024-86 / 8290011
+
+TRANSPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTAR / 0399248242
+
+--------------------------------------
+
+ipovile transporte de cargas e locacao de veiculos ltda / 05.874.648/0001-00
+
+25351.148174/2024-89 / 8290025
+
+TRANSPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTAR / 0399412247
+
+--------------------------------------
+
+SUPERMED DISTRIBUIDORA LTDA / 53.341.213/0001-43
+
+25351.147764/2024-94 / 1309690
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIR (SOMENTE MATRIZ) / 0398963240
+
+--------------------------------------
+
+LE FORT SURGICAL COMERCIO DE MATERIAL CIRURGICO E HOSPITALAR LTDA / 49.790.055/0001-31
+
+25351.147637/2024-95 / 8290042
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIR / 0398816247
+
+--------------------------------------
+
+MEDFARMA COMERCIO DE MEDICAMENTOS LTDA / 53.631.936/0001-87
+
+25351.147644/2024-97 / 5085551
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0398823243
+
+--------------------------------------
+
+silva & paulino farmacia e drogaria ltda / 53.613.046/0001-42
+
+25351.149426/2024-97 / 5085777
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 0401781241

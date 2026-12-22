@@ -12,12 +12,389 @@ edicao: "117"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.051-de-19-de-junho-de-2020-262750743"
 sha256_html_fonte: ac4fbefe07879a55c602342e661b3a4b118b42d4d68bd4344dfa3b3a177de6eb
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.051, DE 19 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.051, DE 19 DE JUNHO DE 2020</p><p class="dou-paragraph" >O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ITAMAR DE FALCO JÚNIOR</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA/ AUTORIZAÇÃO</p><p class="dou-paragraph" >NOME DO PRODUTO E MARCA</p><p class="dou-paragraph" >NUMERO DE PROCESSO</p><p class="dou-paragraph" >_________________________________________</p><p class="dou-paragraph" >ALLEATO INDUSTRIA E COMERCIO DE COSMETICO LTDA ME/2.09311-9</p><p class="dou-paragraph" >AFFINITAT ÁLCOOL EM GEL 70%</p><p class="dou-paragraph" >25351.216971/2020-72</p><p class="dou-paragraph" >TRIACE ÁLCOOL EM GEL 70%,</p><p class="dou-paragraph" >25351.221296/2020-01</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >AROVIDA INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.07749-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL AROVIDA</p><p class="dou-paragraph" >25351.267692/2020-77</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ATSUM INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04088-8</p><p class="dou-paragraph" >ÁLCOOL EM GEL - NATU-CLEAN</p><p class="dou-paragraph" >25351.213160/2020-10</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BLEND COSMÉTICOS INDÚSTRIA LTDA. - ME/2.04254-1</p><p class="dou-paragraph" >VARICLEAR - EVERLIVE</p><p class="dou-paragraph" >25351.083992/2020-03</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >BIG BEAUTY COSMETICOS LTDA/2.08809-4</p><p class="dou-paragraph" >ÁLCOOL EM GEL EICO</p><p class="dou-paragraph" >25351.225453/2020-40</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >CINORD SUDESTE QUÍMICA LTDA ME/2.03825-7</p><p class="dou-paragraph" >LOÇÃO ANTISSÉPTICA CINORD SUDESTE</p><p class="dou-paragraph" >25351.025211/2020-58</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >COSMEWALE INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.08986-5</p><p class="dou-paragraph" >ÁLCOOL EM GEL SHOXX</p><p class="dou-paragraph" >25351.243393/2020-47</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >D FLORENCE INDUSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/4.00815-0</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO 70% BONAFFIDE 500ML</p><p class="dou-paragraph" >25351.249865/2020-75</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >DIMARI INDUSTRIA COMERCIO EXPORTACAO E IMPORTACAO LTDA - ME/2.04645-1</p><p class="dou-paragraph" >AMORA SILVESTRE ÁLCOOL EM GEL PARA AS MÃOS 55G</p><p class="dou-paragraph" >25351.720865/2019-55</p><p class="dou-paragraph" >CUPUAÇU ÁLCOOL EM GEL PARA AS MÃOS 55G</p><p class="dou-paragraph" >25351.720836/2019-93</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >DEPIMAXX COSMÉTICA LTDA - EPP/2.06101-4</p><p class="dou-paragraph" >ÁLCOOL EM GEL HIGIENIZADOR PARA AS MÃOS - SENSORIUM</p><p class="dou-paragraph" >25351.323836/2020-82</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ECS INDÚSTRIA COSMÉTICA LTDA - EPP/2.05967-1</p><p class="dou-paragraph" >CONDICIONADOR BRAZILIAN KERATIN DELUXE</p><p class="dou-paragraph" >25351.119255/2016-69</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ESTORIL IND E COM DE PRODS DE TOUCADOR LTDA-ME/2.01957-0</p><p class="dou-paragraph" >GEL HIGIENIZADOR NATURY'S</p><p class="dou-paragraph" >25351.844791/2018-61</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >FRÂNRE DISTRIBUIDORA DE COSMÉTICOS COMÉRCIO E INDÚSTRIA LTDA/2.04647-9</p><p class="dou-paragraph" >SUPER HANDS CLEAN HIGIENIZADOR DE MÃOS VANGARD BRAZIL COSMETICS</p><p class="dou-paragraph" >25351.436488/2020-11</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >FÓRMULA ARTESANAL INDÚSTRIA DE COSMÉTICOS LTDA/2.02933-3</p><p class="dou-paragraph" >ÁLCOOL EM GEL GLICERINADO - TATTOO CLEAN</p><p class="dou-paragraph" >25351.249842/2020-61</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >GABRIELA DE OLIVEIRA CORREA COSMÉTICOS - LTDA/4.00509-3</p><p class="dou-paragraph" >ALCOOL EM GEL SOUPLELISS BEAUTY</p><p class="dou-paragraph" >25351.194498/2020-65</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >GOLD HAIR INDÚSTRIA E COMÉRCIO DE COMÉSTICOS LTDA ME/2.04802-3</p><p class="dou-paragraph" >ÁLCOOL EM GEL BELLADONNA 300G / 500G</p><p class="dou-paragraph" >25351.217050/2020-27</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO/2.05639-8</p><p class="dou-paragraph" >DAUF ÁLCOOL EM GEL SWEET BABY</p><p class="dou-paragraph" >25351.063095/2016-23</p><p class="dou-paragraph" >DAUF ÁLCOOL EM GEL TRAVEL</p><p class="dou-paragraph" >25351.063097/2016-38</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >IVANI APARECIDA SOARES DE ANDRADE BATISTA/2.03213-2</p><p class="dou-paragraph" >ÁLCOOL EM GEL CHUVA DE OUTONO - BEAUTY TO GO</p><p class="dou-paragraph" >25351.030832/2015-48</p><p class="dou-paragraph" >ÁLCOOL EM GEL CHUVA DE OUTONO - BEAUTY TO GO</p><p class="dou-paragraph" >25351.030822/2015-00</p><p class="dou-paragraph" >ÁLCOOL EM GEL TARDE DE PRIMAVERA - BEAUTY TO GO</p><p class="dou-paragraph" >25351.031478/2015-05</p><p class="dou-paragraph" >ÁLCOOL EM GEL MANHÃ DE VERÃO - BEAUTY TO GO</p><p class="dou-paragraph" >25351.031884/2015-96</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/2.03808-9</p><p class="dou-paragraph" >VISAT HAIR PERFECTLISS CONDICIONADOR ANTIESTÁTICO</p><p class="dou-paragraph" >25351.209473/2019-30</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >J.W. INDÚSTRIA E COMÉRCIO COSMÉTICOS LTDA/2.04249-4</p><p class="dou-paragraph" >B-BTOX ANTI-AGING - LET ME BE</p><p class="dou-paragraph" >25351776368/2015-29</p><p class="dou-paragraph" >B-BTOX BLOND MATIZ - LET ME BE</p><p class="dou-paragraph" >25351021332/2016-48</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >L`AROMATIC INDUSTRIA E COMERCIO LTDA/2.07009-4</p><p class="dou-paragraph" >ÁLCOOL EM GEL-PROTECT GEL</p><p class="dou-paragraph" >25351.234185/2020-57</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >LIFE HAIR DISTRIBUIDORA DE COSMETICOS LTDA-ME/4.00514-0</p><p class="dou-paragraph" >ÁLCOOL EM GEL 70° INPM ANTI-BACTERIANO LIFE HAIR COSMÉTICOS</p><p class="dou-paragraph" >25351.225401/2020-73</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >MARGY COSMETICOS LTDA - ME/2.06720-2</p><p class="dou-paragraph" >ÁLCOOL EM GEL - FARMA PONTE</p><p class="dou-paragraph" >25351.021440/2016-50</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >MARY HILL PERFUMES EIRELI/2.00971-1</p><p class="dou-paragraph" >REDUTOR TÉRMICO ANTI FRIZZ -SINGLE HAIR</p><p class="dou-paragraph" >25351.679471/2017-96</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >MORANDINI INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/2.05835-4</p><p class="dou-paragraph" >ÁLCOOL EM GEL HIDRATANTE ANTI BACTERIANO SAUVAGE MAGNIFIC</p><p class="dou-paragraph" >25351.221368/2020-11</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NATUS BRASILIENSIS COSMÉTICA LTDA/2.05733-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL HANDS &amp; FEET</p><p class="dou-paragraph" >25351.157128/2020-47</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >PERFUMARIA ELANS IND COM EXP E IMP LTDA/2.00274-4</p><p class="dou-paragraph" >MÁSCARA CONDICIONANTE CAPILAR LET ME BE</p><p class="dou-paragraph" >25351568424/2019-36</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >PERLAND PHARMACOS LTDA/2.04475-4</p><p class="dou-paragraph" >PERLAND ÁLCOOL EM GEL 70%</p><p class="dou-paragraph" >25351.201943/2020-51</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >PHYTO GREEN BRASIL INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/4.00679-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL HIGIENIZADOR DE MÃOS HIDRATANTE COM ALOE VERA - LUNIX</p><p class="dou-paragraph" >25351.201991/2020-49</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >RODRIGO FELIX DA SILVA OLIVEIRA ME/2.09950-6</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS 500G - BMARTI PROFISSIONAL</p><p class="dou-paragraph" >25351.243446/2020-20</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS 500G - ROFFE PROFESSIONAL</p><p class="dou-paragraph" >25351.235219/2020-21</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ROYAL OPERA IMPORTAÇÃO EXPORTAÇÃO E COMERCIO LTDA/2.03397-9</p><p class="dou-paragraph" >REVLON PROFESSIONAL UNIQ ONE ALL IN ONE HAIR TREATMENT</p><p class="dou-paragraph" >25351.764328/2018-36</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SACHE PROFESSIONAL EIRELI ME/2.07925-8</p><p class="dou-paragraph" >ÁLCOOL EM GEL 70% SACHÊ PROFESSIONAL</p><p class="dou-paragraph" >25351.213086/2020-31</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SAFIRA INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.06314-1</p><p class="dou-paragraph" >PANTER GEL ÁLCOOL EM GEL 70% ANTISSÉPTICO PARA AS MÃOSPERLAND PHARMACOS LTDA</p><p class="dou-paragraph" >25351.221345/2020-06</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SANFARMA INDÚSTRIA, COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA/2.06839-5</p><p class="dou-paragraph" >DOUTORSAN ADESIVO</p><p class="dou-paragraph" >25351.523770/2019-95</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SALUTARIS INDÚSTRIA DE COSMÉTICOS LTDA/2.05264-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL MONDE /BLOOM</p><p class="dou-paragraph" >25351.340204/2017-91</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SMELL IT INDÚSTRIA E COMÉRCIO LTDA/2.05009-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL ENDEVOUR BOAS VIBRAÇÕES</p><p class="dou-paragraph" >25351.332139/2019-89</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >STHEFFANNY M B DA SILVA - ME/2.09194-5</p><p class="dou-paragraph" >ÁLCOOL EM GEL GLÍSSER</p><p class="dou-paragraph" >25351.286058/2020-33</p><p class="dou-paragraph" >ÁLCOOL EM GEL SOYANG PROFESSIONAL</p><p class="dou-paragraph" >25351.361144/2020-32</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SUL MIX COSMÉTICOS LTDA/2.03893-1</p><p class="dou-paragraph" >RENOVA ÁLCOOL EM GEL 70% - BRASIL BELEZA</p><p class="dou-paragraph" >25351.213041/2020-67</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SHT INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.09162-4</p><p class="dou-paragraph" >HIGIENIZADOR PARA AS MÃOS ÁLCOOL EM GEL - TIGO COSMÉTICOS</p><p class="dou-paragraph" >25351.309486/2020-41</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >RS INDÚSTRIA ER COMÉRCIO DE COSMÉTICOS E PERFUMARIA LTDA/2.09779-7</p><p class="dou-paragraph" >LUVGEL ÁLCOOL GEL HIGIENIZANTE EXCELLENCY</p><p class="dou-paragraph" >25351.493663/2020-69</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >VIA BRASIL COSMÉTICOS E PERFUMARIA LTDA/2.05964-0</p><p class="dou-paragraph" >GEL HIGIENIZANTE RHENUKS COSMÉTICOS</p><p class="dou-paragraph" >25351.190631/2020-12</p><p class="dou-paragraph" >-------------------------------------</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.051, DE 19 DE JUNHO DE 2020
 
+O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+ITAMAR DE FALCO JÚNIOR
+
+## ANEXO
+
+NOME DA EMPRESA/ AUTORIZAÇÃO
+
+NOME DO PRODUTO E MARCA
+
+NUMERO DE PROCESSO
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+ALLEATO INDUSTRIA E COMERCIO DE COSMETICO LTDA ME/2.09311-9
+
+AFFINITAT ÁLCOOL EM GEL 70%
+
+25351.216971/2020-72
+
+TRIACE ÁLCOOL EM GEL 70%,
+
+25351.221296/2020-01
+
+------------------------------------
+
+AROVIDA INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.07749-1
+
+ÁLCOOL EM GEL AROVIDA
+
+25351.267692/2020-77
+
+-------------------------------------
+
+ATSUM INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04088-8
+
+ÁLCOOL EM GEL - NATU-CLEAN
+
+25351.213160/2020-10
+
+-------------------------------------
+
+BLEND COSMÉTICOS INDÚSTRIA LTDA. - ME/2.04254-1
+
+VARICLEAR - EVERLIVE
+
+25351.083992/2020-03
+
+------------------------------------
+
+BIG BEAUTY COSMETICOS LTDA/2.08809-4
+
+ÁLCOOL EM GEL EICO
+
+25351.225453/2020-40
+
+-------------------------------------
+
+CINORD SUDESTE QUÍMICA LTDA ME/2.03825-7
+
+LOÇÃO ANTISSÉPTICA CINORD SUDESTE
+
+25351.025211/2020-58
+
+-------------------------------------
+
+COSMEWALE INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.08986-5
+
+ÁLCOOL EM GEL SHOXX
+
+25351.243393/2020-47
+
+-------------------------------------
+
+D FLORENCE INDUSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/4.00815-0
+
+ÁLCOOL EM GEL ANTISSÉPTICO 70% BONAFFIDE 500ML
+
+25351.249865/2020-75
+
+-------------------------------------
+
+DIMARI INDUSTRIA COMERCIO EXPORTACAO E IMPORTACAO LTDA - ME/2.04645-1
+
+AMORA SILVESTRE ÁLCOOL EM GEL PARA AS MÃOS 55G
+
+25351.720865/2019-55
+
+CUPUAÇU ÁLCOOL EM GEL PARA AS MÃOS 55G
+
+25351.720836/2019-93
+
+-------------------------------------
+
+DEPIMAXX COSMÉTICA LTDA - EPP/2.06101-4
+
+ÁLCOOL EM GEL HIGIENIZADOR PARA AS MÃOS - SENSORIUM
+
+25351.323836/2020-82
+
+-------------------------------------
+
+ECS INDÚSTRIA COSMÉTICA LTDA - EPP/2.05967-1
+
+CONDICIONADOR BRAZILIAN KERATIN DELUXE
+
+25351.119255/2016-69
+
+-------------------------------------
+
+ESTORIL IND E COM DE PRODS DE TOUCADOR LTDA-ME/2.01957-0
+
+GEL HIGIENIZADOR NATURY'S
+
+25351.844791/2018-61
+
+-------------------------------------
+
+FRÂNRE DISTRIBUIDORA DE COSMÉTICOS COMÉRCIO E INDÚSTRIA LTDA/2.04647-9
+
+SUPER HANDS CLEAN HIGIENIZADOR DE MÃOS VANGARD BRAZIL COSMETICS
+
+25351.436488/2020-11
+
+-------------------------------------
+
+FÓRMULA ARTESANAL INDÚSTRIA DE COSMÉTICOS LTDA/2.02933-3
+
+ÁLCOOL EM GEL GLICERINADO - TATTOO CLEAN
+
+25351.249842/2020-61
+
+-------------------------------------
+
+GABRIELA DE OLIVEIRA CORREA COSMÉTICOS - LTDA/4.00509-3
+
+ALCOOL EM GEL SOUPLELISS BEAUTY
+
+25351.194498/2020-65
+
+-------------------------------------
+
+GOLD HAIR INDÚSTRIA E COMÉRCIO DE COMÉSTICOS LTDA ME/2.04802-3
+
+ÁLCOOL EM GEL BELLADONNA 300G / 500G
+
+25351.217050/2020-27
+
+-------------------------------------
+
+HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO/2.05639-8
+
+DAUF ÁLCOOL EM GEL SWEET BABY
+
+25351.063095/2016-23
+
+DAUF ÁLCOOL EM GEL TRAVEL
+
+25351.063097/2016-38
+
+-------------------------------------
+
+IVANI APARECIDA SOARES DE ANDRADE BATISTA/2.03213-2
+
+ÁLCOOL EM GEL CHUVA DE OUTONO - BEAUTY TO GO
+
+25351.030832/2015-48
+
+ÁLCOOL EM GEL CHUVA DE OUTONO - BEAUTY TO GO
+
+25351.030822/2015-00
+
+ÁLCOOL EM GEL TARDE DE PRIMAVERA - BEAUTY TO GO
+
+25351.031478/2015-05
+
+ÁLCOOL EM GEL MANHÃ DE VERÃO - BEAUTY TO GO
+
+25351.031884/2015-96
+
+-------------------------------------
+
+JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/2.03808-9
+
+VISAT HAIR PERFECTLISS CONDICIONADOR ANTIESTÁTICO
+
+25351.209473/2019-30
+
+-------------------------------------
+
+J.W. INDÚSTRIA E COMÉRCIO COSMÉTICOS LTDA/2.04249-4
+
+B-BTOX ANTI-AGING - LET ME BE
+
+25351776368/2015-29
+
+B-BTOX BLOND MATIZ - LET ME BE
+
+25351021332/2016-48
+
+-------------------------------------
+
+L`AROMATIC INDUSTRIA E COMERCIO LTDA/2.07009-4
+
+ÁLCOOL EM GEL-PROTECT GEL
+
+25351.234185/2020-57
+
+-------------------------------------
+
+LIFE HAIR DISTRIBUIDORA DE COSMETICOS LTDA-ME/4.00514-0
+
+ÁLCOOL EM GEL 70° INPM ANTI-BACTERIANO LIFE HAIR COSMÉTICOS
+
+25351.225401/2020-73
+
+-------------------------------------
+
+MARGY COSMETICOS LTDA - ME/2.06720-2
+
+ÁLCOOL EM GEL - FARMA PONTE
+
+25351.021440/2016-50
+
+-------------------------------------
+
+MARY HILL PERFUMES EIRELI/2.00971-1
+
+REDUTOR TÉRMICO ANTI FRIZZ -SINGLE HAIR
+
+25351.679471/2017-96
+
+-------------------------------------
+
+MORANDINI INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/2.05835-4
+
+ÁLCOOL EM GEL HIDRATANTE ANTI BACTERIANO SAUVAGE MAGNIFIC
+
+25351.221368/2020-11
+
+-------------------------------------
+
+NATUS BRASILIENSIS COSMÉTICA LTDA/2.05733-1
+
+ÁLCOOL EM GEL HANDS & FEET
+
+25351.157128/2020-47
+
+-------------------------------------
+
+PERFUMARIA ELANS IND COM EXP E IMP LTDA/2.00274-4
+
+MÁSCARA CONDICIONANTE CAPILAR LET ME BE
+
+25351568424/2019-36
+
+-------------------------------------
+
+PERLAND PHARMACOS LTDA/2.04475-4
+
+PERLAND ÁLCOOL EM GEL 70%
+
+25351.201943/2020-51
+
+-------------------------------------
+
+PHYTO GREEN BRASIL INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/4.00679-1
+
+ÁLCOOL EM GEL HIGIENIZADOR DE MÃOS HIDRATANTE COM ALOE VERA - LUNIX
+
+25351.201991/2020-49
+
+-------------------------------------
+
+RODRIGO FELIX DA SILVA OLIVEIRA ME/2.09950-6
+
+ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS 500G - BMARTI PROFISSIONAL
+
+25351.243446/2020-20
+
+ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS 500G - ROFFE PROFESSIONAL
+
+25351.235219/2020-21
+
+-------------------------------------
+
+ROYAL OPERA IMPORTAÇÃO EXPORTAÇÃO E COMERCIO LTDA/2.03397-9
+
+REVLON PROFESSIONAL UNIQ ONE ALL IN ONE HAIR TREATMENT
+
+25351.764328/2018-36
+
+-------------------------------------
+
+SACHE PROFESSIONAL EIRELI ME/2.07925-8
+
+ÁLCOOL EM GEL 70% SACHÊ PROFESSIONAL
+
+25351.213086/2020-31
+
+-------------------------------------
+
+SAFIRA INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.06314-1
+
+PANTER GEL ÁLCOOL EM GEL 70% ANTISSÉPTICO PARA AS MÃOSPERLAND PHARMACOS LTDA
+
+25351.221345/2020-06
+
+-------------------------------------
+
+SANFARMA INDÚSTRIA, COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA/2.06839-5
+
+DOUTORSAN ADESIVO
+
+25351.523770/2019-95
+
+-------------------------------------
+
+SALUTARIS INDÚSTRIA DE COSMÉTICOS LTDA/2.05264-1
+
+ÁLCOOL EM GEL MONDE /BLOOM
+
+25351.340204/2017-91
+
+-------------------------------------
+
+SMELL IT INDÚSTRIA E COMÉRCIO LTDA/2.05009-1
+
+ÁLCOOL EM GEL ENDEVOUR BOAS VIBRAÇÕES
+
+25351.332139/2019-89
+
+-------------------------------------
+
+STHEFFANNY M B DA SILVA - ME/2.09194-5
+
+ÁLCOOL EM GEL GLÍSSER
+
+25351.286058/2020-33
+
+ÁLCOOL EM GEL SOYANG PROFESSIONAL
+
+25351.361144/2020-32
+
+-------------------------------------
+
+SUL MIX COSMÉTICOS LTDA/2.03893-1
+
+RENOVA ÁLCOOL EM GEL 70% - BRASIL BELEZA
+
+25351.213041/2020-67
+
+-------------------------------------
+
+SHT INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.09162-4
+
+HIGIENIZADOR PARA AS MÃOS ÁLCOOL EM GEL - TIGO COSMÉTICOS
+
+25351.309486/2020-41
+
+-------------------------------------
+
+RS INDÚSTRIA ER COMÉRCIO DE COSMÉTICOS E PERFUMARIA LTDA/2.09779-7
+
+LUVGEL ÁLCOOL GEL HIGIENIZANTE EXCELLENCY
+
+25351.493663/2020-69
+
+-------------------------------------
+
+VIA BRASIL COSMÉTICOS E PERFUMARIA LTDA/2.05964-0
+
+GEL HIGIENIZANTE RHENUKS COSMÉTICOS
+
+25351.190631/2020-12
+
+-------------------------------------

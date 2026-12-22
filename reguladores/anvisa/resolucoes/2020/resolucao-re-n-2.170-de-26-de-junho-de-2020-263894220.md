@@ -12,12 +12,101 @@ edicao: "122"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.170-de-26-de-junho-de-2020-263894220"
 sha256_html_fonte: 6ae6b5fc2672f0e044b72acd3013fd2a6061a0854192018800ff9f38933af0ae
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.170, DE 26 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.170, DE 26 DE JUNHO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Toxicologia, no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p><p class="dou-paragraph" >Art. 2º A publicação do extrato desta avaliação de resíduos não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">CARLOS ALEXANDRE OLIVEIRA GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RAZÃO SOCIAL/CNPJ</p><p class="dou-paragraph" >MARCA COMERCIAL</p><p class="dou-paragraph" >NÚMERO DO PROCESSO</p><p class="dou-paragraph" >PETIÇÃO(ÕES)/EXPEDIENTE(S)</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ADAMA BRASIL S/A / 02.290.510/0001-76</p><p class="dou-paragraph" >CAPRI</p><p class="dou-paragraph" >25000.007349/95-19</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0906309/20-4</p><p class="dou-paragraph" >BAVISTIN</p><p class="dou-paragraph" >25351.021606/01-75</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0991001/20-6</p><p class="dou-paragraph" >CLORPIRIFÓS 480 EC MILENIA</p><p class="dou-paragraph" >25351.002530/00-15</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0991004/20-5</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >AMERIBRAS INDUSTRIA E COMERCIO LTDA / 51.833.994/0001-68</p><p class="dou-paragraph" >CAPTAN FERSOL 500 PM</p><p class="dou-paragraph" >25000.017742/93-12</p><p class="dou-paragraph" >5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 0913967/20-3</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >BAYER S.A. / 18.459.628/0001-15</p><p class="dou-paragraph" >BIXAFEN TÉCNICO</p><p class="dou-paragraph" >25351.738346/2011-82</p><p class="dou-paragraph" >5052 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE COMPOSIÇÃO OU DO PROCESSO DE SÍNTESE DE PRODUTO TÉCNICO, 0218819/19-5</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >NUFARM INDÚSTRIA QUÍMICA E FARMACÊUTICA S/A / 07.467.822/0001-26</p><p class="dou-paragraph" >TRACTOR</p><p class="dou-paragraph" >25351.006566/2006-90</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0593156/20-0</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90</p><p class="dou-paragraph" >AMPLIGO PRO</p><p class="dou-paragraph" >25351.755592/2010-01</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0881419/20-6</p><p class="dou-paragraph" >PROCLAIM 50</p><p class="dou-paragraph" >25351.498056/2013-05</p><p class="dou-paragraph" >5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 0881557/20-0</p><p class="dou-paragraph" >CYPRESS 400 EC</p><p class="dou-paragraph" >25351.059144/2008-89</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0906370/20-5</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.170, DE 26 DE JUNHO DE 2020
 
+O Gerente-Geral de Toxicologia, no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** A publicação do extrato desta avaliação de resíduos não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+CARLOS ALEXANDRE OLIVEIRA GOMES
+
+## ANEXO
+
+RAZÃO SOCIAL/CNPJ
+
+MARCA COMERCIAL
+
+NÚMERO DO PROCESSO
+
+PETIÇÃO(ÕES)/EXPEDIENTE(S)
+
+-----------------------------
+
+ADAMA BRASIL S/A / 02.290.510/0001-76
+
+CAPRI
+
+25000.007349/95-19
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0906309/20-4
+
+BAVISTIN
+
+25351.021606/01-75
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0991001/20-6
+
+CLORPIRIFÓS 480 EC MILENIA
+
+25351.002530/00-15
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0991004/20-5
+
+-----------------------------
+
+AMERIBRAS INDUSTRIA E COMERCIO LTDA / 51.833.994/0001-68
+
+CAPTAN FERSOL 500 PM
+
+25000.017742/93-12
+
+5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 0913967/20-3
+
+-----------------------------
+
+BAYER S.A. / 18.459.628/0001-15
+
+BIXAFEN TÉCNICO
+
+25351.738346/2011-82
+
+5052 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE COMPOSIÇÃO OU DO PROCESSO DE SÍNTESE DE PRODUTO TÉCNICO, 0218819/19-5
+
+-----------------------------
+
+NUFARM INDÚSTRIA QUÍMICA E FARMACÊUTICA S/A / 07.467.822/0001-26
+
+TRACTOR
+
+25351.006566/2006-90
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0593156/20-0
+
+-----------------------------
+
+SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90
+
+AMPLIGO PRO
+
+25351.755592/2010-01
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0881419/20-6
+
+PROCLAIM 50
+
+25351.498056/2013-05
+
+5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 0881557/20-0
+
+CYPRESS 400 EC
+
+25351.059144/2008-89
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0906370/20-5

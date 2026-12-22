@@ -12,12 +12,335 @@ edicao: "8"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-91-de-9-de-janeiro-de-2020-237661138"
 sha256_html_fonte: fff77b3dc2da296eee6ca0deff1ffefa47d723c11360b074a531f9d3be85bcf9
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 91, DE 9 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 91, DE 9 DE JANEIRO DE 2020</p><p class="dou-paragraph" >A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">PATRICIA AZEVEDO CHAGAS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: F F COMERCIO DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: TRAVESSA JEQUITIBA 279</p><p class="dou-paragraph" >BAIRRO: URUGUAI CEP: 40450480 - SALVADOR/BA</p><p class="dou-paragraph" >CNPJ: 23.121.879/0001-25</p><p class="dou-paragraph" >PROCESSO: 25351.457761/2019-07</p><p class="dou-paragraph" >AUTORIZ/MS: 7.66921-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >FRACIONAMENTO: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA ARAUJO S.A.</p><p class="dou-paragraph" >ENDEREÇO: Av. Governador Valadares, nº 838</p><p class="dou-paragraph" >BAIRRO: centro CEP: 32600212 - BETIM/MG</p><p class="dou-paragraph" >CNPJ: 17.256.512/0237-52</p><p class="dou-paragraph" >PROCESSO: 25351.700194/2019-14</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70045-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA APIACA LTDA</p><p class="dou-paragraph" >ENDEREÇO: EST. XEREM 133 LOJA</p><p class="dou-paragraph" >BAIRRO: XEREM CEP: 25241390 - DUQUE DE CAXIAS/RJ</p><p class="dou-paragraph" >CNPJ: 27.744.228/0002-23</p><p class="dou-paragraph" >PROCESSO: 25351.529260/2019-21</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70048-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >FRACIONAMENTO: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA 2 IRMAOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV DO EXERCITO, 17 B LOJA</p><p class="dou-paragraph" >BAIRRO: SAO CRISTOVÃO CEP: 20910025 - RIO DE JANEIRO/RJ</p><p class="dou-paragraph" >CNPJ: 14.701.157/0001-59</p><p class="dou-paragraph" >PROCESSO: 25351.338519/2019-27</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70077-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: TAIS FERREIRA DO NASCIMENTO MIOTO - DISTRIBUIDORA MIOTO</p><p class="dou-paragraph" >ENDEREÇO: Rua Onofre Holthman, 768</p><p class="dou-paragraph" >BAIRRO: Rio Pequeno CEP: 83085520 - SÃO JOSÉ DOS PINHAIS/PR</p><p class="dou-paragraph" >CNPJ: 10.237.495/0001-20</p><p class="dou-paragraph" >PROCESSO: 25351.667503/2019-29</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70043-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ANSELMO &amp; BARBOSA FARMACIA DE MANIPULAÇÃO LTDA</p><p class="dou-paragraph" >ENDEREÇO: Av. Major Alfredo Camargo Fonseca, 315</p><p class="dou-paragraph" >BAIRRO: Cidade Nova I CEP: 13334060 - INDAIATUBA/SP</p><p class="dou-paragraph" >CNPJ: 33.387.444/0001-80</p><p class="dou-paragraph" >PROCESSO: 25351.671981/2019-33</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70049-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA ARAUJO S.A.</p><p class="dou-paragraph" >ENDEREÇO: Rua Rio de Janeiro, nº 910, Loja 46 a 48</p><p class="dou-paragraph" >BAIRRO: Centro CEP: 30160043 - BELO HORIZONTE/MG</p><p class="dou-paragraph" >CNPJ: 17.256.512/0238-33</p><p class="dou-paragraph" >PROCESSO: 25351.700214/2019-49</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70046-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: SAÚDE FARMA DROGARIAS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA MARUÍPE, 1319 LOJA 01</p><p class="dou-paragraph" >BAIRRO: MARUÍPE CEP: 29043215 - VITÓRIA/ES</p><p class="dou-paragraph" >CNPJ: 31.369.265/0008-61</p><p class="dou-paragraph" >PROCESSO: 25351.513670/2019-51</p><p class="dou-paragraph" >AUTORIZ/MS: 7.67671-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CECILIA FREIRES DA SILVA EIRELI</p><p class="dou-paragraph" >ENDEREÇO: AV TIRADENTES, 325</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 39460000 - MANGA/MG</p><p class="dou-paragraph" >CNPJ: 33.111.227/0001-63</p><p class="dou-paragraph" >PROCESSO: 25351.647014/2019-51</p><p class="dou-paragraph" >AUTORIZ/MS: 7.69403-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Irmãos Mattar e CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV: Pedro Abrantes, 254</p><p class="dou-paragraph" >BAIRRO: Centro CEP: 39690000 - MALACACHETA/MG</p><p class="dou-paragraph" >CNPJ: 25.102.146/0118-80</p><p class="dou-paragraph" >PROCESSO: 25351.691438/2019-52</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70044-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA ARAUJO S.A.</p><p class="dou-paragraph" >ENDEREÇO: Av. Doutor Cristiano Guimarães, nº 2743</p><p class="dou-paragraph" >BAIRRO: Planalto CEP: 31720300 - BELO HORIZONTE/MG</p><p class="dou-paragraph" >CNPJ: 17.256.512/0239-14</p><p class="dou-paragraph" >PROCESSO: 25351.700215/2019-93</p><p class="dou-paragraph" >AUTORIZ/MS: 7.70047-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 91, DE 9 DE JANEIRO DE 2020
 
+A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRICIA AZEVEDO CHAGAS
+
+## ANEXO
+
+EMPRESA: F F COMERCIO DE MEDICAMENTOS LTDA
+
+ENDEREÇO: TRAVESSA JEQUITIBA 279
+
+BAIRRO: URUGUAI CEP: 40450480 - SALVADOR/BA
+
+CNPJ: 23.121.879/0001-25
+
+PROCESSO: 25351.457761/2019-07
+
+AUTORIZ/MS: 7.66921-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA ARAUJO S.A.
+
+ENDEREÇO: Av. Governador Valadares, nº 838
+
+BAIRRO: centro CEP: 32600212 - BETIM/MG
+
+CNPJ: 17.256.512/0237-52
+
+PROCESSO: 25351.700194/2019-14
+
+AUTORIZ/MS: 7.70045-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA APIACA LTDA
+
+ENDEREÇO: EST. XEREM 133 LOJA
+
+BAIRRO: XEREM CEP: 25241390 - DUQUE DE CAXIAS/RJ
+
+CNPJ: 27.744.228/0002-23
+
+PROCESSO: 25351.529260/2019-21
+
+AUTORIZ/MS: 7.70048-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+FRACIONAMENTO: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA 2 IRMAOS LTDA
+
+ENDEREÇO: AV DO EXERCITO, 17 B LOJA
+
+BAIRRO: SAO CRISTOVÃO CEP: 20910025 - RIO DE JANEIRO/RJ
+
+CNPJ: 14.701.157/0001-59
+
+PROCESSO: 25351.338519/2019-27
+
+AUTORIZ/MS: 7.70077-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: TAIS FERREIRA DO NASCIMENTO MIOTO - DISTRIBUIDORA MIOTO
+
+ENDEREÇO: Rua Onofre Holthman, 768
+
+BAIRRO: Rio Pequeno CEP: 83085520 - SÃO JOSÉ DOS PINHAIS/PR
+
+CNPJ: 10.237.495/0001-20
+
+PROCESSO: 25351.667503/2019-29
+
+AUTORIZ/MS: 7.70043-8
+
+ATIVIDADE/CLASSE:
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ANSELMO & BARBOSA FARMACIA DE MANIPULAÇÃO LTDA
+
+ENDEREÇO: Av. Major Alfredo Camargo Fonseca, 315
+
+BAIRRO: Cidade Nova I CEP: 13334060 - INDAIATUBA/SP
+
+CNPJ: 33.387.444/0001-80
+
+PROCESSO: 25351.671981/2019-33
+
+AUTORIZ/MS: 7.70049-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA ARAUJO S.A.
+
+ENDEREÇO: Rua Rio de Janeiro, nº 910, Loja 46 a 48
+
+BAIRRO: Centro CEP: 30160043 - BELO HORIZONTE/MG
+
+CNPJ: 17.256.512/0238-33
+
+PROCESSO: 25351.700214/2019-49
+
+AUTORIZ/MS: 7.70046-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: SAÚDE FARMA DROGARIAS LTDA
+
+ENDEREÇO: AVENIDA MARUÍPE, 1319 LOJA 01
+
+BAIRRO: MARUÍPE CEP: 29043215 - VITÓRIA/ES
+
+CNPJ: 31.369.265/0008-61
+
+PROCESSO: 25351.513670/2019-51
+
+AUTORIZ/MS: 7.67671-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: CECILIA FREIRES DA SILVA EIRELI
+
+ENDEREÇO: AV TIRADENTES, 325
+
+BAIRRO: CENTRO CEP: 39460000 - MANGA/MG
+
+CNPJ: 33.111.227/0001-63
+
+PROCESSO: 25351.647014/2019-51
+
+AUTORIZ/MS: 7.69403-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: Irmãos Mattar e CIA LTDA
+
+ENDEREÇO: AV: Pedro Abrantes, 254
+
+BAIRRO: Centro CEP: 39690000 - MALACACHETA/MG
+
+CNPJ: 25.102.146/0118-80
+
+PROCESSO: 25351.691438/2019-52
+
+AUTORIZ/MS: 7.70044-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA ARAUJO S.A.
+
+ENDEREÇO: Av. Doutor Cristiano Guimarães, nº 2743
+
+BAIRRO: Planalto CEP: 31720300 - BELO HORIZONTE/MG
+
+CNPJ: 17.256.512/0239-14
+
+PROCESSO: 25351.700215/2019-93
+
+AUTORIZ/MS: 7.70047-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -

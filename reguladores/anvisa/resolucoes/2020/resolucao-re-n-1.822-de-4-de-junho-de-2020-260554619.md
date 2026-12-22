@@ -12,12 +12,115 @@ edicao: "108"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.822-de-4-de-junho-de-2020-260554619"
 sha256_html_fonte: c3f438ac2b7847f560675da2bdb7856909bd66cfc41084a9680eacb47f1943d7
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.822, DE 4 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.822, DE 4 DE JUNHO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Indeferir o pedido de Autorização de Funcionamento para as Empresas constantes no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >SAUDE BRAZIL INDUSTRIA E COMERCIO DE MASCARAS LTDA / 028.354.251/0001-93</p><p class="dou-paragraph" >25351.452626/2020-09 /</p><p class="dou-paragraph" >861 - AFE - CONCESSÃO - PRODUTO PARA SAÚDE - FABRICANTE / 1607174203</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BIOSCIENCE PHARM - PRODUTOS HOSPITALARES E SAUDE LTD / 026.980.750/0001-60</p><p class="dou-paragraph" >25351.452857/2020-12 /</p><p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1607458201</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07</p><p class="dou-paragraph" >25351.452331/2020-24 /</p><p class="dou-paragraph" >746 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ARMAZENADORA (SOMENTE MATRIZ) / 1606795209</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07</p><p class="dou-paragraph" >25351.462322/2020-41 /</p><p class="dou-paragraph" >734 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - ARMAZENADORA (SOMENTE MATRIZ) / 1639094206</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MEDYCAMENTHA PRODUTOS ONCOLOGICOS E HOSPITALARES LTDA / 013.778.147/0001-59</p><p class="dou-paragraph" >25351.452313/2020-42 /</p><p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1606752205</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SALES MACHADO REPRESENTAÇÃO E COMERCIO DE MATERIAIS HOSPITALARES EIRELI / 031.937.164/0001-73</p><p class="dou-paragraph" >25351.448729/2020-66 /</p><p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1595258204</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SUPORTE IMAGEM COMERCIO E SERVICOS DE EQUIPAMENTOS MEDICOS LTDA ME / 007.589.862/0001-40</p><p class="dou-paragraph" >25351.462327/2020-74 /</p><p class="dou-paragraph" >855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 1639197207</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação do relatório de inspeção ou documento equivalente que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitidos pela autoridade sanitária local competente; conforme disposto nos artigos 15 e 18 da RDC nº 16/2014.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07</p><p class="dou-paragraph" >25351.452325/2020-77 /</p><p class="dou-paragraph" >855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 1606784203</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Quantidade total: 9</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.822, DE 4 DE JUNHO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Indeferir o pedido de Autorização de Funcionamento para as Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+SAUDE BRAZIL INDUSTRIA E COMERCIO DE MASCARAS LTDA / 028.354.251/0001-93
+
+25351.452626/2020-09 /
+
+861 - AFE - CONCESSÃO - PRODUTO PARA SAÚDE - FABRICANTE / 1607174203
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.
+
+--------------------------------------
+
+BIOSCIENCE PHARM - PRODUTOS HOSPITALARES E SAUDE LTD / 026.980.750/0001-60
+
+25351.452857/2020-12 /
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1607458201
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.
+
+--------------------------------------
+
+GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07
+
+25351.452331/2020-24 /
+
+746 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ARMAZENADORA (SOMENTE MATRIZ) / 1606795209
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.
+
+--------------------------------------
+
+GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07
+
+25351.462322/2020-41 /
+
+734 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - ARMAZENADORA (SOMENTE MATRIZ) / 1639094206
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.
+
+--------------------------------------
+
+MEDYCAMENTHA PRODUTOS ONCOLOGICOS E HOSPITALARES LTDA / 013.778.147/0001-59
+
+25351.452313/2020-42 /
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1606752205
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.
+
+--------------------------------------
+
+SALES MACHADO REPRESENTAÇÃO E COMERCIO DE MATERIAIS HOSPITALARES EIRELI / 031.937.164/0001-73
+
+25351.448729/2020-66 /
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 1595258204
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de relatório de inspeção que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitido pela autoridade sanitária local competente. Conforme estabelecido pelo artigo 51 da Lei Nº 6.360/76 e pelo artigo 3º do Decreto Nº 8.077/13, a Autorização emitida pela Anvisa precede o licenciamento sanitário.
+
+--------------------------------------
+
+SUPORTE IMAGEM COMERCIO E SERVICOS DE EQUIPAMENTOS MEDICOS LTDA ME / 007.589.862/0001-40
+
+25351.462327/2020-74 /
+
+855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 1639197207
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação do relatório de inspeção ou documento equivalente que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, emitidos pela autoridade sanitária local competente; conforme disposto nos artigos 15 e 18 da RDC nº 16/2014.
+
+--------------------------------------
+
+GOLD ARMAZENS, LOGISTICA E DISTRIBUICAO LTDA / 003.685.405/0001-07
+
+25351.452325/2020-77 /
+
+855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 1606784203
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014. O endereço informado no documento não corresponde àquele cadastrado nos sistemas da agência.
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Quantidade total: 9

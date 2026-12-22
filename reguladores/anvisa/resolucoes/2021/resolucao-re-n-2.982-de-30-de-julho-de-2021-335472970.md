@@ -12,287 +12,547 @@ edicao: "144"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.982-de-30-de-julho-de-2021-335472970"
 sha256_html_fonte: 54d76be1c06ddbf5bd07e1c17c7fb2277f3231a07a6ed0beee1c353a900f4842
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 2.982, DE 30 DE Julho DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 2.982, DE 30 DE Julho DE 2021</p>
-  <p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei nº 9.279, de 14 de maio de 1996, e na Resolução de Diretoria Colegiada - RDC nº 168, de 8 de agosto de 2017, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.</p>
-  <p class="dou-paragraph" >Art. 2º&nbsp;Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">GUSTAVO MENDES LIMA SANTOS</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >ENQUADRAMENTO: Art. 4º, §1º da Resolução - RDC nº 168, de 2017</p>
-  <p class="dou-paragraph" >PROCESSO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >DEPOSITANTE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >PROCURADOR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >PARECER&nbsp;</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >PI 0611166-1</p>
-  <p class="dou-paragraph" >JANSSEN PHARMACEUTICA N.V.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEM, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >293/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >PI 0908127-5</p>
-  <p class="dou-paragraph" >FERRING INTERNATIONAL CENTER S.A. (CH)</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >297/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >PI 0921048-2</p>
-  <p class="dou-paragraph" >EWHA UNIVERSITY-INDUSTRY COLLABORATION FOUNDATION / SK CHEMICALS CO., LTD</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >288/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >PI 0921429-1</p>
-  <p class="dou-paragraph" >UNIVERSITY OF CONNECTICUT; BAXALTA INCORPORATED E BAXALTA GMBH</p>
-  <p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p>
-  <p class="dou-paragraph" >298/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018002152-4</p>
-  <p class="dou-paragraph" >GILEAD SCIENCES, INC</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018002879-0</p>
-  <p class="dou-paragraph" >GILEAD SCIENCES, INC.&nbsp;</p>
-  <p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018004952-6</p>
-  <p class="dou-paragraph" >GILEAD SCIENCES, INC.&nbsp;</p>
-  <p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018005595-0</p>
-  <p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO PARANA</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018007385-0</p>
-  <p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO CEARÁ</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018014764-1</p>
-  <p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018017054-6</p>
-  <p class="dou-paragraph" >PALACKY UNIVERSITY OLOMOUC</p>
-  <p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018074775-4</p>
-  <p class="dou-paragraph" >HANMI PHARM. CO., LTD.</p>
-  <p class="dou-paragraph" >CAROLINA NAKATA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102018076249-4</p>
-  <p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 102019008173-2</p>
-  <p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP&nbsp;</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019011931-0</p>
-  <p class="dou-paragraph" >UCB BIOPHARMA SPRL</p>
-  <p class="dou-paragraph" >LUIZ LEONARDOS &amp;ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019011932-9</p>
-  <p class="dou-paragraph" >UCB BIOPHARMA SPRL</p>
-  <p class="dou-paragraph" >LUIZ LEONARDOS &amp;ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019012464-0</p>
-  <p class="dou-paragraph" >PALOBIOFARMA, S.L.</p>
-  <p class="dou-paragraph" >GRUENBAUM, POSSINHAS &amp;TEIXEIRA LTDA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019013449-2</p>
-  <p class="dou-paragraph" >ALFASIGMA S.P.A.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019014192-8</p>
-  <p class="dou-paragraph" >ANTEV LIMITED</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019014193-6</p>
-  <p class="dou-paragraph" >ARCUS BIOSCIENCES, INC.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR112019014549-4</p>
-  <p class="dou-paragraph" >GENENTECH, INC.</p>
-  <p class="dou-paragraph" >JACQUES LABRUNIE</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019014917-1</p>
-  <p class="dou-paragraph" >OSE IMMUNOTHERAPEUTICS</p>
-  <p class="dou-paragraph" >MÜLLER, CID, NORONHA, CRUZ &amp;GORENSTEIN ADVOGADOS ASSOCIADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019015011-0</p>
-  <p class="dou-paragraph" >EXELIXIS, INC.</p>
-  <p class="dou-paragraph" >FLÁVIA SALIM LOPES</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019015278-4</p>
-  <p class="dou-paragraph" >GLAXOSMITHKLINE INTELLECTUAL PROPERTY DEVELOPMENT LIMITED</p>
-  <p class="dou-paragraph" >DANIEL ADVOGADOS (ALT.DE DANIEL &amp;CIA)</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019015352-7</p>
-  <p class="dou-paragraph" >ONO PHARMACEUTICAL CO., LTD.</p>
-  <p class="dou-paragraph" >DANIEL ADVOGADOS (ALT.DE DANIEL &amp;CIA)</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019015389-6</p>
-  <p class="dou-paragraph" >ASTRAZENECA AB</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019015484-1</p>
-  <p class="dou-paragraph" >ARVINAS OPERATIONS, INC.</p>
-  <p class="dou-paragraph" >MARCELO DREON</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019016291-7</p>
-  <p class="dou-paragraph" >DAEWOONG PHARMACEUTICAL CO., LTD.</p>
-  <p class="dou-paragraph" >DANIEL ADVOGADOS (ALT.DE DANIEL &amp;CIA)</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019016339-5</p>
-  <p class="dou-paragraph" >NELSON MANDELA METROPOLITAN UNIVERSITY</p>
-  <p class="dou-paragraph" >LICKS ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019016625-4</p>
-  <p class="dou-paragraph" >INNATE TUMOR IMMUNITY, INC.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019016764-1</p>
-  <p class="dou-paragraph" >TAIHO PHARMACEUTICAL CO., LTD.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019017333-1</p>
-  <p class="dou-paragraph" >RAQUALIA PHARMA INC. / ASAHI KASEI PHARMA CORPORATION</p>
-  <p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019017755-8</p>
-  <p class="dou-paragraph" >MEDIMMUNE LIMITED</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >299/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019018482-1</p>
-  <p class="dou-paragraph" >PROXIMAGEN, LLC</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019018615-8&nbsp;</p>
-  <p class="dou-paragraph" >LAKEWOOD AMEDEX, INC.</p>
-  <p class="dou-paragraph" >LICKS ADVOGADOS</p>
-  <p class="dou-paragraph" >300/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019019748-6</p>
-  <p class="dou-paragraph" >QBIOTICS PTY LTD</p>
-  <p class="dou-paragraph" >LICKS ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019019872-5</p>
-  <p class="dou-paragraph" >DAEGU-GYEONGBUK MEDICAL INNOVATION FOUNDATION / KOREA RESEARCH INSTITUTE OF BIOSCIENCE AND BIOTECHNOLOGY / DAEGU GYEONGBUK INSTITUTE OF SCIENCE AND TECHNOLOGY</p>
-  <p class="dou-paragraph" >HERRERO &amp;ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019021078-4</p>
-  <p class="dou-paragraph" >ITALFARMACO S.P.A.</p>
-  <p class="dou-paragraph" >HERRERO &amp;ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019021320-1</p>
-  <p class="dou-paragraph" >IL DONG PHARMACEUTICAL CO., LTD.</p>
-  <p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019022902-7</p>
-  <p class="dou-paragraph" >EXCIVA GMBH / SREENIVASARAO&nbsp; VEPACHEDU</p>
-  <p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019024528-6</p>
-  <p class="dou-paragraph" >ABBISKO THERAPEUTICS CO., LTD.</p>
-  <p class="dou-paragraph" >IGOR LEONARDO GUIMARÃES SIMÕES</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019025836-1</p>
-  <p class="dou-paragraph" >BEIJING ADAMADLE BIOTECHNOLOGY LIMITED LIABILITY COMPANY</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112019027545-2</p>
-  <p class="dou-paragraph" >HORST PRZUNTEK / AIDEN HAGHIKIA</p>
-  <p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020000570-3</p>
-  <p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE PONTA GROSSA</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020005823-8</p>
-  <p class="dou-paragraph" >HK INNO.N CORPORATION</p>
-  <p class="dou-paragraph" >HERRERO &amp;ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020007684-8</p>
-  <p class="dou-paragraph" >PELEMED CO., LTD.</p>
-  <p class="dou-paragraph" >CARLOS ANDRÉ BARBOSA CAVALCANTI</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020008499-9</p>
-  <p class="dou-paragraph" >METABOMED LTD.</p>
-  <p class="dou-paragraph" >PINHEIRO NETO ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020009729-2</p>
-  <p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP</p>
-  <p class="dou-paragraph" >-</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020010905-3</p>
-  <p class="dou-paragraph" >HANMI PHARM. CO., LTD.</p>
-  <p class="dou-paragraph" >CAROLINA NAKATA</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020011602-5</p>
-  <p class="dou-paragraph" >GENFLEET THERAPEUTICS (SHANGHAI) INC.</p>
-  <p class="dou-paragraph" >LICKS ADVOGADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 112020013308-6</p>
-  <p class="dou-paragraph" >GUANGZHOU CELLPROTEK PHARMACEUTICAL CO., LTD</p>
-  <p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p>
-  <p class="dou-paragraph" >286/21</p>
-  <p class="dou-paragraph" >--------------------------------------------------</p>
-  <p class="dou-paragraph" >BR 122015032641-9</p>
-  <p class="dou-paragraph" >JANSSEN, PHARMACEUTICA N.V.</p>
-  <p class="dou-paragraph" >DANNEMANN, SIENSEM, BIGLER &amp;IPANEMA MOREIRA</p>
-  <p class="dou-paragraph" >292/21</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 2.982, DE 30 DE Julho DE 2021
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei nº 9.279, de 14 de maio de 1996, e na Resolução de Diretoria Colegiada - RDC nº 168, de 8 de agosto de 2017, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+ENQUADRAMENTO: Art. 4º, §1º da Resolução - RDC nº 168, de 2017
+
+PROCESSO
+
+DEPOSITANTE
+
+PROCURADOR
+
+PARECER
+
+--------------------------------------------------
+
+PI 0611166-1
+
+JANSSEN PHARMACEUTICA N.V.
+
+DANNEMANN, SIEMSEM, BIGLER &IPANEMA MOREIRA
+
+293/21
+
+--------------------------------------------------
+
+PI 0908127-5
+
+FERRING INTERNATIONAL CENTER S.A. (CH)
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+297/21
+
+--------------------------------------------------
+
+PI 0921048-2
+
+EWHA UNIVERSITY-INDUSTRY COLLABORATION FOUNDATION / SK CHEMICALS CO., LTD
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+288/21
+
+--------------------------------------------------
+
+PI 0921429-1
+
+UNIVERSITY OF CONNECTICUT; BAXALTA INCORPORATED E BAXALTA GMBH
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+298/21
+
+--------------------------------------------------
+
+BR 102018002152-4
+
+GILEAD SCIENCES, INC
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 102018002879-0
+
+GILEAD SCIENCES, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+286/21
+
+--------------------------------------------------
+
+BR 102018004952-6
+
+GILEAD SCIENCES, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+286/21
+
+--------------------------------------------------
+
+BR 102018005595-0
+
+UNIVERSIDADE FEDERAL DO PARANA
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 102018007385-0
+
+UNIVERSIDADE FEDERAL DO CEARÁ
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 102018014764-1
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 102018017054-6
+
+PALACKY UNIVERSITY OLOMOUC
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+286/21
+
+--------------------------------------------------
+
+BR 102018074775-4
+
+HANMI PHARM. CO., LTD.
+
+CAROLINA NAKATA
+
+286/21
+
+--------------------------------------------------
+
+BR 102018076249-4
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 102019008173-2
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 112019011931-0
+
+UCB BIOPHARMA SPRL
+
+LUIZ LEONARDOS &ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019011932-9
+
+UCB BIOPHARMA SPRL
+
+LUIZ LEONARDOS &ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019012464-0
+
+PALOBIOFARMA, S.L.
+
+GRUENBAUM, POSSINHAS &TEIXEIRA LTDA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019013449-2
+
+ALFASIGMA S.P.A.
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019014192-8
+
+ANTEV LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019014193-6
+
+ARCUS BIOSCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR112019014549-4
+
+GENENTECH, INC.
+
+JACQUES LABRUNIE
+
+286/21
+
+--------------------------------------------------
+
+BR 112019014917-1
+
+OSE IMMUNOTHERAPEUTICS
+
+MÜLLER, CID, NORONHA, CRUZ &GORENSTEIN ADVOGADOS ASSOCIADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019015011-0
+
+EXELIXIS, INC.
+
+FLÁVIA SALIM LOPES
+
+286/21
+
+--------------------------------------------------
+
+BR 112019015278-4
+
+GLAXOSMITHKLINE INTELLECTUAL PROPERTY DEVELOPMENT LIMITED
+
+DANIEL ADVOGADOS (ALT.DE DANIEL &CIA)
+
+286/21
+
+--------------------------------------------------
+
+BR 112019015352-7
+
+ONO PHARMACEUTICAL CO., LTD.
+
+DANIEL ADVOGADOS (ALT.DE DANIEL &CIA)
+
+286/21
+
+--------------------------------------------------
+
+BR 112019015389-6
+
+ASTRAZENECA AB
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019015484-1
+
+ARVINAS OPERATIONS, INC.
+
+MARCELO DREON
+
+286/21
+
+--------------------------------------------------
+
+BR 112019016291-7
+
+DAEWOONG PHARMACEUTICAL CO., LTD.
+
+DANIEL ADVOGADOS (ALT.DE DANIEL &CIA)
+
+286/21
+
+--------------------------------------------------
+
+BR 112019016339-5
+
+NELSON MANDELA METROPOLITAN UNIVERSITY
+
+LICKS ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019016625-4
+
+INNATE TUMOR IMMUNITY, INC.
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019016764-1
+
+TAIHO PHARMACEUTICAL CO., LTD.
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019017333-1
+
+RAQUALIA PHARMA INC. / ASAHI KASEI PHARMA CORPORATION
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+286/21
+
+--------------------------------------------------
+
+BR 112019017755-8
+
+MEDIMMUNE LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+299/21
+
+--------------------------------------------------
+
+BR 112019018482-1
+
+PROXIMAGEN, LLC
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019018615-8
+
+LAKEWOOD AMEDEX, INC.
+
+LICKS ADVOGADOS
+
+300/21
+
+--------------------------------------------------
+
+BR 112019019748-6
+
+QBIOTICS PTY LTD
+
+LICKS ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019019872-5
+
+DAEGU-GYEONGBUK MEDICAL INNOVATION FOUNDATION / KOREA RESEARCH INSTITUTE OF BIOSCIENCE AND BIOTECHNOLOGY / DAEGU GYEONGBUK INSTITUTE OF SCIENCE AND TECHNOLOGY
+
+HERRERO &ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.
+
+286/21
+
+--------------------------------------------------
+
+BR 112019021078-4
+
+ITALFARMACO S.P.A.
+
+HERRERO &ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.
+
+286/21
+
+--------------------------------------------------
+
+BR 112019021320-1
+
+IL DONG PHARMACEUTICAL CO., LTD.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019022902-7
+
+EXCIVA GMBH / SREENIVASARAO VEPACHEDU
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112019024528-6
+
+ABBISKO THERAPEUTICS CO., LTD.
+
+IGOR LEONARDO GUIMARÃES SIMÕES
+
+286/21
+
+--------------------------------------------------
+
+BR 112019025836-1
+
+BEIJING ADAMADLE BIOTECHNOLOGY LIMITED LIABILITY COMPANY
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112019027545-2
+
+HORST PRZUNTEK / AIDEN HAGHIKIA
+
+DANNEMANN, SIEMSEN, BIGLER &IPANEMA MOREIRA
+
+286/21
+
+--------------------------------------------------
+
+BR 112020000570-3
+
+UNIVERSIDADE ESTADUAL DE PONTA GROSSA
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 112020005823-8
+
+HK INNO.N CORPORATION
+
+HERRERO &ASSOCIADOS BRASIL PROPRIEDADE INTELECTUAL LTDA.
+
+286/21
+
+--------------------------------------------------
+
+BR 112020007684-8
+
+PELEMED CO., LTD.
+
+CARLOS ANDRÉ BARBOSA CAVALCANTI
+
+286/21
+
+--------------------------------------------------
+
+BR 112020008499-9
+
+METABOMED LTD.
+
+PINHEIRO NETO ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112020009729-2
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+-
+
+286/21
+
+--------------------------------------------------
+
+BR 112020010905-3
+
+HANMI PHARM. CO., LTD.
+
+CAROLINA NAKATA
+
+286/21
+
+--------------------------------------------------
+
+BR 112020011602-5
+
+GENFLEET THERAPEUTICS (SHANGHAI) INC.
+
+LICKS ADVOGADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 112020013308-6
+
+GUANGZHOU CELLPROTEK PHARMACEUTICAL CO., LTD
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+286/21
+
+--------------------------------------------------
+
+BR 122015032641-9
+
+JANSSEN, PHARMACEUTICA N.V.
+
+DANNEMANN, SIENSEM, BIGLER &IPANEMA MOREIRA
+
+292/21

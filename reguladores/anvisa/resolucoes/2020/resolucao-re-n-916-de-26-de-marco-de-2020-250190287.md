@@ -12,12 +12,147 @@ edicao: "61"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-916-de-26-de-marco-de-2020-250190287"
 sha256_html_fonte: 392bcad18075355aecb02eb68ad452890f5de1224559dbdf2e5b9c5afd7e1795
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 916, DE 26 DE MARÇO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 916, DE 26 DE MARÇO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o Art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Conceder Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes do anexo desta Resolução, de acordo com a Portaria n°. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: J. MICHELON &amp; CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. PRIMEIRO DE JANEIRO, 1069, QD 07 LOTE 02-C</p><p class="dou-paragraph" >BAIRRO: SETOR CENTRAL CEP: 77803140 - ARAGUAÍNA/TO</p><p class="dou-paragraph" >CNPJ: 33.855.293/0001-48</p><p class="dou-paragraph" >PROCESSO: 25351.167159/2020-14 AUTORIZ/MS: 1.23003.3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: cunha &amp; madureira ltda</p><p class="dou-paragraph" >ENDEREÇO: rua esperidião rodrigues, 208A</p><p class="dou-paragraph" >BAIRRO: centro CEP: 57300060 - ARAPIRACA/AL</p><p class="dou-paragraph" >CNPJ: 04.735.910/0003-35</p><p class="dou-paragraph" >PROCESSO: 25351.181744/2020-19 AUTORIZ/MS: 1.23653.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: SARAIVA &amp; PEPE FARMÁCIA DE MANIPULAÇÃO LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA REGIT ARAB, Nº 335</p><p class="dou-paragraph" >BAIRRO: CIDADE ARACY CEP: 13573050 - SÃO CARLOS/SP</p><p class="dou-paragraph" >CNPJ: 33.631.472/0001-00</p><p class="dou-paragraph" >PROCESSO: 25351.112140/2020-22 AUTORIZ/MS: 1.23662.0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: OLYMPIO GARCIA BATISTA &amp; BATISTA LTDA EPP.</p><p class="dou-paragraph" >ENDEREÇO: RUA CAPITÃO AMERICO F. DA VEIGA Nº617</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 18745000 - CORONEL MACEDO/SP</p><p class="dou-paragraph" >CNPJ: 03.248.159/0001-18</p><p class="dou-paragraph" >PROCESSO: 25351.193572/2020-26 AUTORIZ/MS: 1.23661.6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: estimavet manipulacao veterinaria ltda</p><p class="dou-paragraph" >ENDEREÇO: R DECIMO CASSETARI, 96</p><p class="dou-paragraph" >BAIRRO: vila carmelo CEP: 18609540 - BOTUCATU/SP</p><p class="dou-paragraph" >CNPJ: 30.056.318/0001-55</p><p class="dou-paragraph" >PROCESSO: 25351.167160/2020-31 AUTORIZ/MS: 1.23655.6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS (VETERINÁRIOS)</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Inove Fórmulas Lopes&amp;Togashi</p><p class="dou-paragraph" >ENDEREÇO: Av. Barão de Itapura, 3079</p><p class="dou-paragraph" >BAIRRO: jardim Guanabara CEP: 1307330 - CAMPINAS/SP</p><p class="dou-paragraph" >CNPJ: 33.637.197/0001-23</p><p class="dou-paragraph" >PROCESSO: 25351.141475/2020-58 AUTORIZ/MS: 1.23667.8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RG FARMACIA DE MANIPULACAO LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: Rua Cel Pedro Benedet, 190 sala 6</p><p class="dou-paragraph" >BAIRRO: centro CEP: 88801250 - CRICIÚMA/SC</p><p class="dou-paragraph" >CNPJ: 36.100.879/0001-90</p><p class="dou-paragraph" >PROCESSO: 25351.167158/2020-61 AUTORIZ/MS: 1.23011.1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: M. P. FONSECA &amp; CIA JUNDIAI LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: RUA CARLOS GOMES Nº 913</p><p class="dou-paragraph" >BAIRRO: PONTE SAO JOAO CEP: 13215020 - JUNDIAÍ/SP</p><p class="dou-paragraph" >CNPJ: 03.106.316/0001-50</p><p class="dou-paragraph" >PROCESSO: 25351.181743/2020-74 AUTORIZ/MS: 1.23042.8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas: 8</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 916, DE 26 DE MARÇO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o Art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Conceder Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes do anexo desta Resolução, de acordo com a Portaria n°. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: J. MICHELON & CIA LTDA
+
+ENDEREÇO: AV. PRIMEIRO DE JANEIRO, 1069, QD 07 LOTE 02-C
+
+BAIRRO: SETOR CENTRAL CEP: 77803140 - ARAGUAÍNA/TO
+
+CNPJ: 33.855.293/0001-48
+
+PROCESSO: 25351.167159/2020-14 AUTORIZ/MS: 1.23003.3
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: cunha & madureira ltda
+
+ENDEREÇO: rua esperidião rodrigues, 208A
+
+BAIRRO: centro CEP: 57300060 - ARAPIRACA/AL
+
+CNPJ: 04.735.910/0003-35
+
+PROCESSO: 25351.181744/2020-19 AUTORIZ/MS: 1.23653.9
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: SARAIVA & PEPE FARMÁCIA DE MANIPULAÇÃO LTDA
+
+ENDEREÇO: AVENIDA REGIT ARAB, Nº 335
+
+BAIRRO: CIDADE ARACY CEP: 13573050 - SÃO CARLOS/SP
+
+CNPJ: 33.631.472/0001-00
+
+PROCESSO: 25351.112140/2020-22 AUTORIZ/MS: 1.23662.0
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: OLYMPIO GARCIA BATISTA & BATISTA LTDA EPP.
+
+ENDEREÇO: RUA CAPITÃO AMERICO F. DA VEIGA Nº617
+
+BAIRRO: CENTRO CEP: 18745000 - CORONEL MACEDO/SP
+
+CNPJ: 03.248.159/0001-18
+
+PROCESSO: 25351.193572/2020-26 AUTORIZ/MS: 1.23661.6
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: estimavet manipulacao veterinaria ltda
+
+ENDEREÇO: R DECIMO CASSETARI, 96
+
+BAIRRO: vila carmelo CEP: 18609540 - BOTUCATU/SP
+
+CNPJ: 30.056.318/0001-55
+
+PROCESSO: 25351.167160/2020-31 AUTORIZ/MS: 1.23655.6
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS (VETERINÁRIOS)
+
+----------------------------------------------------
+
+EMPRESA: Inove Fórmulas Lopes&Togashi
+
+ENDEREÇO: Av. Barão de Itapura, 3079
+
+BAIRRO: jardim Guanabara CEP: 1307330 - CAMPINAS/SP
+
+CNPJ: 33.637.197/0001-23
+
+PROCESSO: 25351.141475/2020-58 AUTORIZ/MS: 1.23667.8
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: RG FARMACIA DE MANIPULACAO LTDA ME
+
+ENDEREÇO: Rua Cel Pedro Benedet, 190 sala 6
+
+BAIRRO: centro CEP: 88801250 - CRICIÚMA/SC
+
+CNPJ: 36.100.879/0001-90
+
+PROCESSO: 25351.167158/2020-61 AUTORIZ/MS: 1.23011.1
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: M. P. FONSECA & CIA JUNDIAI LTDA ME
+
+ENDEREÇO: RUA CARLOS GOMES Nº 913
+
+BAIRRO: PONTE SAO JOAO CEP: 13215020 - JUNDIAÍ/SP
+
+CNPJ: 03.106.316/0001-50
+
+PROCESSO: 25351.181743/2020-74 AUTORIZ/MS: 1.23042.8
+
+ATIVIDADE/CLASSE
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas: 8

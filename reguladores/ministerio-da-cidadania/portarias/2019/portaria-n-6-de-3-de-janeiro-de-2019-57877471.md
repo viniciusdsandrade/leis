@@ -12,19574 +12,19563 @@ edicao: "3"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-6-de-3-de-janeiro-de-2019-57877471"
 sha256_html_fonte: eafb9a87b6b15447566aba8d86e5ba82023d826e0a762bc95134e3a06d8d41dc
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 6, DE 3 DE JANEIRO DE 2019
 
-<div class="texto-dou"><p class="dou-paragraph">&nbsp;</p>
+PORTARIA Nº 6, DE 3 DE JANEIRO DE 2019
 
-<p class="identifica">PORTARIA Nº 6, DE 3 DE JANEIRO DE 2019</p>
+O SECRETÁRIO DE FOMENTO E INCENTIVO À CULTURA, no uso das atribuições legais, que lhe confere a Portaria nº 1317, de 01 de julho de 2016 e o art. 4º da Portaria nº 120, de 30 de março de 2010, resolve:
 
-<p class="dou-paragraph">O SECRETÁRIO DE FOMENTO E INCENTIVO À CULTURA, no uso das atribuições legais, que lhe confere a Portaria nº 1317, de 01 de julho de 2016 e o art. 4º da Portaria nº 120, de 30 de março de 2010, resolve:</p>
+**Art. 1.º** - Prorrogar o prazo de captação de recursos do(s) projeto(s) cultural(is), relacionado(s) no(s) anexo(s) desta Portaria, para o(s) qual(is) o(s) proponente(s) fica(m) autorizado(s) a captar recursos, mediante doações ou patrocínios, na forma prevista no § 1º do Artigo 18 e no Artigo 26 da Lei n.º 8.313, de 23 de dezembro de 1991, alterada pela Lei nº 9.874, de 23 de novembro de 1999.
 
-<p class="dou-paragraph">Art. 1.º - Prorrogar o prazo de captação de recursos do(s) projeto(s) cultural(is), relacionado(s) no(s) anexo(s) desta Portaria, para o(s) qual(is) o(s) proponente(s) fica(m) autorizado(s) a captar recursos, mediante doações ou patrocínios, na forma prevista no § 1º do Artigo 18 e no Artigo 26 da Lei n.º 8.313, de 23 de dezembro de 1991, alterada pela Lei nº 9.874, de 23 de novembro de 1999.</p>
+**Art. 2.º** - Esta portaria entra em vigor na data de sua publicação.
 
-<p class="dou-paragraph">Art. 2.º - Esta portaria entra em vigor na data de sua publicação.</p>
+JOSÉ PAULO SOARES MARTINS
 
-<p class="assina">JOSÉ PAULO SOARES MARTINS</p>
+## ANEXO I — ÁREA: 1 ARTES CÊNICAS (Artigo 18 , § 1º )
 
-<p class="subtitulo">ANEXO I</p>
+185217 - A ÁRVORE DA VIDA
 
-<p class="dou-paragraph">ÁREA: 1 ARTES CÊNICAS (Artigo 18 , § 1º )</p>
+CRISPIM GOMES JUNIOR
 
-<p class="dou-paragraph">185217 - A ÁRVORE DA VIDA</p>
+CNPJ/CPF: 966.864.058-68
 
-<p class="dou-paragraph">CRISPIM GOMES JUNIOR</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 966.864.058-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185595 - BESAME MUCHO - Uma História de Amor e Bolero
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 002.562.817-85
 
-<p class="dou-paragraph">185595 - BESAME MUCHO - Uma História de Amor e Bolero</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 002.562.817-85</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186207 - Circuito Estadual dos Velhos Palhaços
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 06.262.727/0001-23
 
-<p class="dou-paragraph">186207 - Circuito Estadual dos Velhos Palhaços</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.262.727/0001-23</p>
+Prazo de Captação: 01/01/2019 à 26/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+184961 - Lona Lúdica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 26/12/2019</p>
+CNPJ/CPF: 08.719.580/0001-83
 
-<p class="dou-paragraph">184961 - Lona Lúdica</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.719.580/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186260 - Nave de Luz - Uma Viagem Sensorial
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ETE
 
-<p class="dou-paragraph">186260 - Nave de Luz - Uma Viagem Sensorial</p>
+CNPJ/CPF: 06.293.692/0001-90
 
-<p class="dou-paragraph">INSTITUTO ETE</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.293.692/0001-90</p>
+Prazo de Captação: 01/01/2019 à 02/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185710 - !Runners 2 - O Retorno
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/08/2019</p>
+CNPJ/CPF: 11.663.720/0001-53
 
-<p class="dou-paragraph">185710 - !Runners 2 - O Retorno</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.663.720/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161631 - #meudinheirovaleouro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 71.743.611/0001-78
 
-<p class="dou-paragraph">161631 - #meudinheirovaleouro</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.743.611/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+163453 - ?A PAIXÃO SEGUNDO ADÉLIA PRADO ? ? Circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SELENE & CIBELE PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">163453 - ?A PAIXÃO SEGUNDO ADÉLIA PRADO ? ? Circulação</p>
+CNPJ/CPF: 05.954.775/0001-10
 
-<p class="dou-paragraph">SELENE &amp; CIBELE PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.954.775/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163522 - ?AGORA EU VOU FICAR BONITA ? Circulação?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 44.769.131/0001-03
 
-<p class="dou-paragraph">163522 - ?AGORA EU VOU FICAR BONITA ? Circulação?</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 44.769.131/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510185 - ?Hamlet ou Morte - Uma Trágica Comédia?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.278.271/0001-18
 
-<p class="dou-paragraph">1510185 - ?Hamlet ou Morte - Uma Trágica Comédia?</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.278.271/0001-18</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+159448 - ?SYLVIA?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 12.329.478/0001-49
 
-<p class="dou-paragraph">159448 - ?SYLVIA?</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.329.478/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185426 - "Como conquistar o homem dos seus sonhos"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.964.492/0001-14
 
-<p class="dou-paragraph">185426 - "Como conquistar o homem dos seus sonhos"</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.964.492/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185917 - "DANÇA ITALIANA NO OESTE CATARINENSE"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GRUPO CULTURAL ITALIANO COLONIA CELLA
 
-<p class="dou-paragraph">185917 - "DANÇA ITALIANA NO OESTE CATARINENSE"</p>
+CNPJ/CPF: 12.367.486/0001-80
 
-<p class="dou-paragraph">GRUPO CULTURAL ITALIANO COLONIA CELLA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.367.486/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170406 - "KISS FOR KIDS"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.953.673/0001-45
 
-<p class="dou-paragraph">170406 - "KISS FOR KIDS"</p>
+Cidade: Barueri - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.953.673/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barueri - SP;</p>
+164547 - "Margens - sobre rios, crocodilos e vaga-lumes"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.163.327/0001-06
 
-<p class="dou-paragraph">164547 - "Margens - sobre rios, crocodilos e vaga-lumes"</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.163.327/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164851 - "O ALIENISTA"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.990.414/0001-01
 
-<p class="dou-paragraph">164851 - "O ALIENISTA"</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.990.414/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163595 - "O LAGO DOS CISNES"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO PRO-DANCA
 
-<p class="dou-paragraph">163595 - "O LAGO DOS CISNES"</p>
+CNPJ/CPF: 11.035.916/0001-01
 
-<p class="dou-paragraph">ASSOCIACAO PRO-DANCA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.035.916/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164869 - "ÓPERA MONSTRA"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.990.414/0001-01
 
-<p class="dou-paragraph">164869 - "ÓPERA MONSTRA"</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.990.414/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170053 - "SÃO PAULO COMPANHIA DE DANÇA ITINERANTE"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO PRO-DANCA
 
-<p class="dou-paragraph">170053 - "SÃO PAULO COMPANHIA DE DANÇA ITINERANTE"</p>
+CNPJ/CPF: 11.035.916/0001-01
 
-<p class="dou-paragraph">ASSOCIACAO PRO-DANCA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.035.916/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160443 - "SERGIO REIS - CORAÇÃO ESTRADEIRO"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.084.546/0001-42
 
-<p class="dou-paragraph">160443 - "SERGIO REIS - CORAÇÃO ESTRADEIRO"</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.084.546/0001-42</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185866 - "Super Trio Elétrico contra a Sobrecarga"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+FERNANDA JONAS DEARO 09335751650
 
-<p class="dou-paragraph">185866 - "Super Trio Elétrico contra a Sobrecarga"</p>
+CNPJ/CPF: 30.762.596/0001-28
 
-<p class="dou-paragraph">FERNANDA JONAS DEARO 09335751650</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.762.596/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+163840 - 1° MultiArte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.896.992/0001-80
 
-<p class="dou-paragraph">163840 - 1° MultiArte</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.896.992/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185510 - 11º Forrozão do Galo - Evento Cultural, Folclórico, Junino do Nordeste Brasileiro.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CLUBE DAS MASCARAS O GALO DA MADRUGADA
 
-<p class="dou-paragraph">185510 - 11º Forrozão do Galo - Evento Cultural, Folclórico, Junino do Nordeste Brasileiro.</p>
+CNPJ/CPF: 11.451.275/0001-68
 
-<p class="dou-paragraph">CLUBE DAS MASCARAS O GALO DA MADRUGADA</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.451.275/0001-68</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+186121 - 16º Rodeio Crioulo Nacional de Flores da Cunha: programação cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 91.110.007/0001-11
 
-<p class="dou-paragraph">186121 - 16º Rodeio Crioulo Nacional de Flores da Cunha: programação cultural</p>
+Cidade: Flores da Cunha - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 91.110.007/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Flores da Cunha - RS;</p>
+185708 - 19º Festival Dançaraxá
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 068.480.636-30
 
-<p class="dou-paragraph">185708 - 19º Festival Dançaraxá</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 068.480.636-30</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+161773 - 19º Unesc em Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 83.661.074/0001-04
 
-<p class="dou-paragraph">161773 - 19º Unesc em Dança</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.661.074/0001-04</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+160369 - 1ª edição do Festival Internacional de Bonecos SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+NIVA PRODUCOES ARTISTICAS LTDA - EPP
 
-<p class="dou-paragraph">160369 - 1ª edição do Festival Internacional de Bonecos SP</p>
+CNPJ/CPF: 11.780.700/0001-62
 
-<p class="dou-paragraph">NIVA PRODUCOES ARTISTICAS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.780.700/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185477 - 1º Cena Gaúcha - Encontro de Arte e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+JBA PRODUCOES CULTURAIS
 
-<p class="dou-paragraph">185477 - 1º Cena Gaúcha - Encontro de Arte e Cultura</p>
+CNPJ/CPF: 14.568.565/0001-84
 
-<p class="dou-paragraph">JBA PRODUCOES CULTURAIS</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.568.565/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185216 - 1º Circuito Cultural de Danças Germânicas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CLAUDETE MORIM PEREIRA
 
-<p class="dou-paragraph">185216 - 1º Circuito Cultural de Danças Germânicas</p>
+CNPJ/CPF: 31.010.379/0001-44
 
-<p class="dou-paragraph">CLAUDETE MORIM PEREIRA</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.010.379/0001-44</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185578 - 1º Festival CulturArt do Vale do Jari
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 359.472.507-30
 
-<p class="dou-paragraph">185578 - 1º Festival CulturArt do Vale do Jari</p>
+Cidade: Laranjal do Jari - AP;
 
-<p class="dou-paragraph">CNPJ/CPF: 359.472.507-30</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Laranjal do Jari - AP;</p>
+185565 - 26ª Festitalia - Blumenau - SC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Fred Duerk Wacholz
 
-<p class="dou-paragraph">185565 - 26ª Festitalia - Blumenau - SC</p>
+CNPJ/CPF: 146.670.029-72
 
-<p class="dou-paragraph">Fred Duerk Wacholz</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 146.670.029-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185579 - 26º Porto Alegre em Cena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.099.135/0001-84
 
-<p class="dou-paragraph">185579 - 26º Porto Alegre em Cena</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.099.135/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185456 - 2º Festirua - Festival Internacional de Teatro e Títeres de Rua
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sandra Regina Baron Eventos ME
 
-<p class="dou-paragraph">185456 - 2º Festirua - Festival Internacional de Teatro e Títeres de Rua</p>
+CNPJ/CPF: 15.128.023/0001-53
 
-<p class="dou-paragraph">Sandra Regina Baron Eventos ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.128.023/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185288 - 30 ANOS DE SONHOS - ACADEMIA DE DANÇA ANA ELIZA ANTUNES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANA ELIZA ANTUNES DE SOUZA - ME
 
-<p class="dou-paragraph">185288 - 30 ANOS DE SONHOS - ACADEMIA DE DANÇA ANA ELIZA ANTUNES</p>
+CNPJ/CPF: 12.566.339/0001-39
 
-<p class="dou-paragraph">ANA ELIZA ANTUNES DE SOUZA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.566.339/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186052 - 3ª Edição A ESCOLA VAI AO TEATRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+G. H. SILVA - ME
 
-<p class="dou-paragraph">186052 - 3ª Edição A ESCOLA VAI AO TEATRO</p>
+CNPJ/CPF: 16.992.921/0001-18
 
-<p class="dou-paragraph">G. H. SILVA - ME</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.992.921/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+185443 - 3ª Edição do Festival Cubatão em Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Juliana Luiz da Silva
 
-<p class="dou-paragraph">185443 - 3ª Edição do Festival Cubatão em Dança</p>
+CNPJ/CPF: 003.457.889-74
 
-<p class="dou-paragraph">Juliana Luiz da Silva</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 003.457.889-74</p>
+Prazo de Captação: 01/01/2019 à 21/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161103 - 4° ALÉM DA RUA - FESTIVAL DE ARTES E CONEXÕES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 21/10/2019</p>
+ATO PRODUCAO E MARKETING CULTURAL LTDA - ME
 
-<p class="dou-paragraph">161103 - 4° ALÉM DA RUA - FESTIVAL DE ARTES E CONEXÕES</p>
+CNPJ/CPF: 11.306.840/0001-01
 
-<p class="dou-paragraph">ATO PRODUCAO E MARKETING CULTURAL LTDA - ME</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.306.840/0001-01</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+186127 - 41ª FEARG Música, Teatro e Dança na FEARG
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+ASSOCIACAO DAS MICROS PEQUENAS E MEDIAS EMPRESAS DO RG
 
-<p class="dou-paragraph">186127 - 41ª FEARG Música, Teatro e Dança na FEARG</p>
+CNPJ/CPF: 92.003.227/0001-09
 
-<p class="dou-paragraph">ASSOCIACAO DAS MICROS PEQUENAS E MEDIAS EMPRESAS DO RG</p>
+Cidade: Rio Grande - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.003.227/0001-09</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio Grande - RS;</p>
+185026 - 47º Estandarte de Ouro com oficinas de carnaval
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+UNICA GESTAO E PRODUCAO LTDA
 
-<p class="dou-paragraph">185026 - 47º Estandarte de Ouro com oficinas de carnaval</p>
+CNPJ/CPF: 26.411.055/0001-88
 
-<p class="dou-paragraph">UNICA GESTAO E PRODUCAO LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.411.055/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185692 - 4º. FESTKAOS - Festival Teatro do Kaos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Teatro do Kaos
 
-<p class="dou-paragraph">185692 - 4º. FESTKAOS - Festival Teatro do Kaos</p>
+CNPJ/CPF: 02.316.301/0001-54
 
-<p class="dou-paragraph">Teatro do Kaos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.316.301/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185242 - 50 Ninguém Aguenta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RUMO EMPREENDIMENTOS CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">185242 - 50 Ninguém Aguenta</p>
+CNPJ/CPF: 75.069.179/0001-32
 
-<p class="dou-paragraph">RUMO EMPREENDIMENTOS CULTURAIS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 75.069.179/0001-32</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170520 - 5ª Festival de Artes e Artesanato de Nova Petrópolis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 02.471.957/0001-41
 
-<p class="dou-paragraph">170520 - 5ª Festival de Artes e Artesanato de Nova Petrópolis</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.471.957/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185883 - 6º Festival de Circo de Taquaruçu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.079.443/0001-52
 
-<p class="dou-paragraph">185883 - 6º Festival de Circo de Taquaruçu</p>
+Cidade: Palmas - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.079.443/0001-52</p>
+Prazo de Captação: 01/01/2019 à 20/05/2019
 
-<p class="dou-paragraph">Cidade: Palmas - TO;</p>
+185463 - 8º edição do Projeto Entre Lugares, terras que pisei, histórias que contei
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/05/2019</p>
+CNPJ/CPF: 22.507.528/0001-94
 
-<p class="dou-paragraph">185463 - 8º edição do Projeto Entre Lugares, terras que pisei, histórias que contei</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.507.528/0001-94</p>
+Prazo de Captação: 01/01/2019 à 01/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185588 - A ARTE DE DANÇAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/04/2019</p>
+CLUBE RIOGRANDENSE
 
-<p class="dou-paragraph">185588 - A ARTE DE DANÇAR</p>
+CNPJ/CPF: 91.364.240/0001-20
 
-<p class="dou-paragraph">CLUBE RIOGRANDENSE</p>
+Cidade: Montenegro - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 91.364.240/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Montenegro - RS;</p>
+185326 - A Arte e a Cultura em Não-Me-Toque Edição 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIO CESAR GLENZEL ME
 
-<p class="dou-paragraph">185326 - A Arte e a Cultura em Não-Me-Toque Edição 2019</p>
+CNPJ/CPF: 03.958.438/0001-75
 
-<p class="dou-paragraph">JULIO CESAR GLENZEL ME</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.958.438/0001-75</p>
+Prazo de Captação: 01/01/2019 à 14/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+1511146 - A ARTE GERANDO RENDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/12/2019</p>
+Favela Mundo
 
-<p class="dou-paragraph">1511146 - A ARTE GERANDO RENDA</p>
+CNPJ/CPF: 13.439.523/0001-80
 
-<p class="dou-paragraph">Favela Mundo</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.439.523/0001-80</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170403 - A ARTE TIRA SAMPA PRA DANÇAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 55.051.783/0001-24
 
-<p class="dou-paragraph">170403 - A ARTE TIRA SAMPA PRA DANÇAR</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 55.051.783/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185877 - A Bela Adormecida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GISLAINE BARETTA LISE
 
-<p class="dou-paragraph">185877 - A Bela Adormecida</p>
+CNPJ/CPF: 020.752.149-21
 
-<p class="dou-paragraph">GISLAINE BARETTA LISE</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 020.752.149-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185686 - A Branca de Neve no Encantamento das Águas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lucimeire de Moraes da Silva
 
-<p class="dou-paragraph">185686 - A Branca de Neve no Encantamento das Águas</p>
+CNPJ/CPF: 12.645.969/0001-07
 
-<p class="dou-paragraph">Lucimeire de Moraes da Silva</p>
+Cidade: Valinhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.645.969/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Valinhos - SP;</p>
+185285 - A Dama e o Vagabundo em Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+KARINA MATHIAS EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185285 - A Dama e o Vagabundo em Musical</p>
+CNPJ/CPF: 13.808.818/0001-87
 
-<p class="dou-paragraph">KARINA MATHIAS EVENTOS LTDA - ME</p>
+Cidade: Atibaia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.808.818/0001-87</p>
+Prazo de Captação: 01/01/2019 à 27/09/2019
 
-<p class="dou-paragraph">Cidade: Atibaia - SP;</p>
+165091 - A descoberta de Quim Labareda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/09/2019</p>
+CNPJ/CPF: 71.743.611/0001-78
 
-<p class="dou-paragraph">165091 - A descoberta de Quim Labareda</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.743.611/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+170308 - A DONA DA HISTÓRIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RIVADAVIA COMUNICACAO E NEGOCIOS EIRELI - ME
 
-<p class="dou-paragraph">170308 - A DONA DA HISTÓRIA</p>
+CNPJ/CPF: 24.818.399/0001-80
 
-<p class="dou-paragraph">RIVADAVIA COMUNICACAO E NEGOCIOS EIRELI - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.818.399/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162615 - A ESCOLA VAI AO TEATRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+G. H. SILVA - ME
 
-<p class="dou-paragraph">162615 - A ESCOLA VAI AO TEATRO</p>
+CNPJ/CPF: 16.992.921/0001-18
 
-<p class="dou-paragraph">G. H. SILVA - ME</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.992.921/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+185140 - A escola vai ao teatro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Teatro do Kaos
 
-<p class="dou-paragraph">185140 - A escola vai ao teatro</p>
+CNPJ/CPF: 02.316.301/0001-54
 
-<p class="dou-paragraph">Teatro do Kaos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.316.301/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185487 - A Exceção e a Regra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ENSAIO ABERTO
 
-<p class="dou-paragraph">185487 - A Exceção e a Regra</p>
+CNPJ/CPF: 10.289.112/0001-68
 
-<p class="dou-paragraph">INSTITUTO ENSAIO ABERTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.289.112/0001-68</p>
+Prazo de Captação: 01/01/2019 à 26/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161258 - A Família Addams - Turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 26/09/2019</p>
+4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &#x2013; ME
 
-<p class="dou-paragraph">161258 - A Família Addams - Turnê</p>
+CNPJ/CPF: 11.063.027/0001-40
 
-<p class="dou-paragraph">4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.063.027/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159335 - A Festa dos Meus Quinze Anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+APARECIDA SOARES DE FREITAS PRODUCOES ARTISTICAS &#x2013; ME
 
-<p class="dou-paragraph">159335 - A Festa dos Meus Quinze Anos</p>
+CNPJ/CPF: 10.918.771/0001-16
 
-<p class="dou-paragraph">APARECIDA SOARES DE FREITAS PRODUCOES ARTISTICAS &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.918.771/0001-16</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510912 - A Florestinha da Pati
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Alan Silva Oliveira 69229996149
 
-<p class="dou-paragraph">1510912 - A Florestinha da Pati</p>
+CNPJ/CPF: 19.024.803/0001-04
 
-<p class="dou-paragraph">Alan Silva Oliveira 69229996149</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.024.803/0001-04</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+154949 - A História da Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 19.541.589/0001-63
 
-<p class="dou-paragraph">154949 - A História da Arte</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.541.589/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185104 - A História da Lapa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+LEVE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185104 - A História da Lapa</p>
+CNPJ/CPF: 10.497.496/0001-04
 
-<p class="dou-paragraph">LEVE EVENTOS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.497.496/0001-04</p>
+Prazo de Captação: 01/01/2019 à 19/07/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164749 - A História do Amor de Fernando e Isaura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 19/07/2019</p>
+CNPJ/CPF: 08.575.048/0001-30
 
-<p class="dou-paragraph">164749 - A História do Amor de Fernando e Isaura</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.575.048/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170529 - A ILHA DESCONHECIDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.051.516/0001-72
 
-<p class="dou-paragraph">170529 - A ILHA DESCONHECIDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.051.516/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185051 - A Incrível e Triste História de Cândida Erendira e Sua Avó Desalmada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DALTROZO PRODUCOES LIMITADA - ME
 
-<p class="dou-paragraph">185051 - A Incrível e Triste História de Cândida Erendira e Sua Avó Desalmada</p>
+CNPJ/CPF: 63.928.865/0001-32
 
-<p class="dou-paragraph">DALTROZO PRODUCOES LIMITADA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 63.928.865/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185190 - A Lenda de Naipi e Tarobá - A História das Cataratas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Mauricio J Figueira Araujo ME
 
-<p class="dou-paragraph">185190 - A Lenda de Naipi e Tarobá - A História das Cataratas</p>
+CNPJ/CPF: 20.233.182/0001-58
 
-<p class="dou-paragraph">Mauricio J Figueira Araujo ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.233.182/0001-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186203 - A MAGIA DO BALÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.992.843/0001-75
 
-<p class="dou-paragraph">186203 - A MAGIA DO BALÃO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.992.843/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185301 - A MAGIA DO MOVIMENTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RGKR8 PROMOCOES E EVENTOS LTDA.
 
-<p class="dou-paragraph">185301 - A MAGIA DO MOVIMENTO</p>
+CNPJ/CPF: 21.573.129/0001-69
 
-<p class="dou-paragraph">RGKR8 PROMOCOES E EVENTOS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.573.129/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170287 - A Maldição do Vale Negro - o Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+THOME DIAS PRODUCOES ARTISTICAS E CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">170287 - A Maldição do Vale Negro - o Musical</p>
+CNPJ/CPF: 26.454.815/0001-34
 
-<p class="dou-paragraph">THOME DIAS PRODUCOES ARTISTICAS E CULTURAIS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.454.815/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185211 - A metamorfose
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Paloma Dantas da Silva
 
-<p class="dou-paragraph">185211 - A metamorfose</p>
+CNPJ/CPF: 118.758.887-30
 
-<p class="dou-paragraph">Paloma Dantas da Silva</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 118.758.887-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185892 - A MULHER DE OUTRORA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.171.624/0001-25
 
-<p class="dou-paragraph">185892 - A MULHER DE OUTRORA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.171.624/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185068 - A Música é o meu Refúgio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.535.973/0001-08
 
-<p class="dou-paragraph">185068 - A Música é o meu Refúgio</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.535.973/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170483 - A Namoradeira, O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AHAM SOLUCOES EM ARTE E CULTURA LTDA - ME
 
-<p class="dou-paragraph">170483 - A Namoradeira, O Musical</p>
+CNPJ/CPF: 25.355.502/0001-66
 
-<p class="dou-paragraph">AHAM SOLUCOES EM ARTE E CULTURA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.355.502/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+158700 - A NOITE DO FIM DO MUNDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.346.382/0001-96
 
-<p class="dou-paragraph">158700 - A NOITE DO FIM DO MUNDO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.346.382/0001-96</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161911 - A Noite do Meu Bem - Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Tema Eventos Culturais Ltda
 
-<p class="dou-paragraph">161911 - A Noite do Meu Bem - Musical</p>
+CNPJ/CPF: 97.453.393/0001-20
 
-<p class="dou-paragraph">Tema Eventos Culturais Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.453.393/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164322 - A Paixão de Cristo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.044.456/0012-55
 
-<p class="dou-paragraph">164322 - A Paixão de Cristo</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.044.456/0012-55</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+185711 - A PEQUENA LOJA DE HORRORES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.202.193/0001-02
 
-<p class="dou-paragraph">185711 - A PEQUENA LOJA DE HORRORES</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.202.193/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+159554 - A Pequena Sereia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rafael Junqueira Tebet
 
-<p class="dou-paragraph">159554 - A Pequena Sereia</p>
+CNPJ/CPF: 358.806.908-90
 
-<p class="dou-paragraph">Rafael Junqueira Tebet</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 358.806.908-90</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165081 - A Ponte e a Água de Piscina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ESTUPIDO CUPIDO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">165081 - A Ponte e a Água de Piscina</p>
+CNPJ/CPF: 52.576.691/0001-70
 
-<p class="dou-paragraph">ESTUPIDO CUPIDO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 52.576.691/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185676 - A princesa desconstruída
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GIOVANA ARRUDA FRATE
 
-<p class="dou-paragraph">185676 - A princesa desconstruída</p>
+CNPJ/CPF: 442.575.198-19
 
-<p class="dou-paragraph">GIOVANA ARRUDA FRATE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 442.575.198-19</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170035 - A RAINHA DA BELEZA DE LEENANE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+TICKETSPAY.COM COMPREINGRESSOS.COM AGENCIA DE VENDAS DE INGRESSOS LTDA - EPP
 
-<p class="dou-paragraph">170035 - A RAINHA DA BELEZA DE LEENANE</p>
+CNPJ/CPF: 11.665.394/0001-13
 
-<p class="dou-paragraph">TICKETSPAY.COM COMPREINGRESSOS.COM AGENCIA DE VENDAS DE INGRESSOS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.665.394/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162975 - A VALSA DE LILI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.560.238/0001-95
 
-<p class="dou-paragraph">162975 - A VALSA DE LILI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.560.238/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185309 - A vingança de Penélope
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RIOS NIVEL A PRODUCOES ARTISTICAS LTDA - EPP
 
-<p class="dou-paragraph">185309 - A vingança de Penélope</p>
+CNPJ/CPF: 14.378.743/0001-04
 
-<p class="dou-paragraph">RIOS NIVEL A PRODUCOES ARTISTICAS LTDA - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.378.743/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511142 - ABRAÇÃO NO PARANÁ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CEU VERMELHO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">1511142 - ABRAÇÃO NO PARANÁ</p>
+CNPJ/CPF: 07.116.774/0001-21
 
-<p class="dou-paragraph">CEU VERMELHO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.116.774/0001-21</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160566 - ABRAM-SE AS CORTINAS!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 16.841.045/0001-29
 
-<p class="dou-paragraph">160566 - ABRAM-SE AS CORTINAS!</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.841.045/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+164643 - ACASOS DO AMOR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 02.303.114/0001-36
 
-<p class="dou-paragraph">164643 - ACASOS DO AMOR</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.303.114/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185174 - AGOSTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.986.046/0001-61
 
-<p class="dou-paragraph">185174 - AGOSTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.986.046/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185518 - Agriman e o esquadrão da Segurança Alimentar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+D. MARIN DA SILVA - ME
 
-<p class="dou-paragraph">185518 - Agriman e o esquadrão da Segurança Alimentar</p>
+CNPJ/CPF: 08.430.920/0001-51
 
-<p class="dou-paragraph">D. MARIN DA SILVA - ME</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.430.920/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+186246 - ÁGUA, O CICLO DA VIDA! NA TERRA, NO MAR E NO AR.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOAO MANOEL IDIART GOMES - PRODUTORA
 
-<p class="dou-paragraph">186246 - ÁGUA, O CICLO DA VIDA! NA TERRA, NO MAR E NO AR.</p>
+CNPJ/CPF: 30.168.321/0001-60
 
-<p class="dou-paragraph">JOAO MANOEL IDIART GOMES - PRODUTORA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.168.321/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163427 - Além do que os nossos olhos registram
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ymbu Entretenimento LTDA
 
-<p class="dou-paragraph">163427 - Além do que os nossos olhos registram</p>
+CNPJ/CPF: 15.399.709/0001-89
 
-<p class="dou-paragraph">Ymbu Entretenimento LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.399.709/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185687 - ALETHEA DREAMS- Temporada SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FANTASIA PRODUCOES CULTURAIS LTDA
 
-<p class="dou-paragraph">185687 - ALETHEA DREAMS- Temporada SP</p>
+CNPJ/CPF: 18.343.864/0001-71
 
-<p class="dou-paragraph">FANTASIA PRODUCOES CULTURAIS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.343.864/0001-71</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185600 - Alguns outros
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Celso Alves de Moraes Filho
 
-<p class="dou-paragraph">185600 - Alguns outros</p>
+CNPJ/CPF: 18.498.174/0001-91
 
-<p class="dou-paragraph">Celso Alves de Moraes Filho</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.498.174/0001-91</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+185099 - ALICE - nome provisório
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+AMBIVIUM EVENTOS CULTURAIS EIRELI - EPP
 
-<p class="dou-paragraph">185099 - ALICE - nome provisório</p>
+CNPJ/CPF: 10.495.536/0001-89
 
-<p class="dou-paragraph">AMBIVIUM EVENTOS CULTURAIS EIRELI - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.495.536/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162475 - AMAZON DANCE MIX 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.959.251/0001-78
 
-<p class="dou-paragraph">162475 - AMAZON DANCE MIX 2017</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.959.251/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+160281 - AMORES DO PALCO ou O PALCO DOS AMORES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 804.494.500-82
 
-<p class="dou-paragraph">160281 - AMORES DO PALCO ou O PALCO DOS AMORES</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 804.494.500-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163540 - AMPLIANDO O RISO - Circulação Nacional Riso Nervoso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AS OLIVIAS PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">163540 - AMPLIANDO O RISO - Circulação Nacional Riso Nervoso</p>
+CNPJ/CPF: 11.072.047/0001-87
 
-<p class="dou-paragraph">AS OLIVIAS PRODUCOES ARTISTICAS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.072.047/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164491 - Anchieta para todas as tribos - Escolas Públicas - SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.308.397/0001-01
 
-<p class="dou-paragraph">164491 - Anchieta para todas as tribos - Escolas Públicas - SP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.308.397/0001-01</p>
+Prazo de Captação: 01/01/2019 à 03/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510423 - Anchieta Para Todas as Tribos - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 03/06/2019</p>
+Wilton da Silva Leal
 
-<p class="dou-paragraph">1510423 - Anchieta Para Todas as Tribos - O Musical</p>
+CNPJ/CPF: 032.535.103-10
 
-<p class="dou-paragraph">Wilton da Silva Leal</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 032.535.103-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510516 - Anchieta para todas as tribos, de volta às origens
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.308.397/0001-01
 
-<p class="dou-paragraph">1510516 - Anchieta para todas as tribos, de volta às origens</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.308.397/0001-01</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164956 - ANIMAL DOMÉSTICO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 08.636.751/0001-00
 
-<p class="dou-paragraph">164956 - ANIMAL DOMÉSTICO</p>
+Cidade: Itapecerica da Serra - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.636.751/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itapecerica da Serra - SP;</p>
+161884 - Anjo Azul
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.201.428/0001-70
 
-<p class="dou-paragraph">161884 - Anjo Azul</p>
+Cidade: Rio de Janeiro - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.201.428/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - MG;</p>
+184939 - Anjo de Pedra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VELLONI PRODUCOES ARTISTICAS - EIRELI
 
-<p class="dou-paragraph">184939 - Anjo de Pedra</p>
+CNPJ/CPF: 03.162.410/0001-27
 
-<p class="dou-paragraph">VELLONI PRODUCOES ARTISTICAS - EIRELI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.162.410/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185042 - ANNA KARIÊNINA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO AMATO TOLEZANI
 
-<p class="dou-paragraph">185042 - ANNA KARIÊNINA</p>
+CNPJ/CPF: 287.388.798-24
 
-<p class="dou-paragraph">FLAVIO AMATO TOLEZANI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 287.388.798-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165040 - Ao Pôr do Sou
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SIGNORINIMKT PRODUCOES CULTURAIS LTDA.
 
-<p class="dou-paragraph">165040 - Ao Pôr do Sou</p>
+CNPJ/CPF: 07.590.040/0001-80
 
-<p class="dou-paragraph">SIGNORINIMKT PRODUCOES CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.590.040/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159331 - APARECIDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARIA EUGENIA MALAGODI - EVENTOS &#x2013; EPP
 
-<p class="dou-paragraph">159331 - APARECIDA</p>
+CNPJ/CPF: 05.857.866/0001-37
 
-<p class="dou-paragraph">MARIA EUGENIA MALAGODI - EVENTOS &amp;#x2013; EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.857.866/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186037 - Aprendendo com Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Marilei Vaz De Oliveira Wesner
 
-<p class="dou-paragraph">186037 - Aprendendo com Cultura</p>
+CNPJ/CPF: 924.611.159-15
 
-<p class="dou-paragraph">Marilei Vaz De Oliveira Wesner</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 924.611.159-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161208 - Apresentações da Opera Rock Jesus Cristo Super Star
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Identidade Marketing Cultural e Responsabilidade Social Eireli
 
-<p class="dou-paragraph">161208 - Apresentações da Opera Rock Jesus Cristo Super Star</p>
+CNPJ/CPF: 15.191.246/0001-65
 
-<p class="dou-paragraph">Identidade Marketing Cultural e Responsabilidade Social Eireli</p>
+Cidade: Apucarana - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.191.246/0001-65</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Apucarana - PR;</p>
+162591 - Apresentações do espetáculo teatral SER TÃO DE ORIGEM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+MAKOWSKI ARQUITETURA E ARTE LTDA
 
-<p class="dou-paragraph">162591 - Apresentações do espetáculo teatral SER TÃO DE ORIGEM</p>
+CNPJ/CPF: 11.814.090/0001-70
 
-<p class="dou-paragraph">MAKOWSKI ARQUITETURA E ARTE LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.814.090/0001-70</p>
+Prazo de Captação: 01/05/2018 à 31/12/2018
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162591 - Apresentações do espetáculo teatral SER TÃO DE ORIGEM
 
-<p class="dou-paragraph">Prazo de Captação: 01/05/2018 à 31/12/2018</p>
+MAKOWSKI ARQUITETURA E ARTE LTDA
 
-<p class="dou-paragraph">162591 - Apresentações do espetáculo teatral SER TÃO DE ORIGEM</p>
+CNPJ/CPF: 11.814.090/0001-70
 
-<p class="dou-paragraph">MAKOWSKI ARQUITETURA E ARTE LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.814.090/0001-70</p>
+Prazo de Captação: 01/01/2019 à 20/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185916 - ARENA ALEGRIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/10/2019</p>
+LUNA PRODUCOES E EVENTOS LTDA ME
 
-<p class="dou-paragraph">185916 - ARENA ALEGRIA</p>
+CNPJ/CPF: 21.625.381/0001-74
 
-<p class="dou-paragraph">LUNA PRODUCOES E EVENTOS LTDA ME</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.625.381/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+185728 - Arena de Verão: mais cultura no litoral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+L C DRUZIAN CONSULTORIA
 
-<p class="dou-paragraph">185728 - Arena de Verão: mais cultura no litoral</p>
+CNPJ/CPF: 15.237.091/0001-50
 
-<p class="dou-paragraph">L C DRUZIAN CONSULTORIA</p>
+Cidade: Montenegro - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.237.091/0001-50</p>
+Prazo de Captação: 01/01/2019 à 01/06/2019
 
-<p class="dou-paragraph">Cidade: Montenegro - RS;</p>
+185582 - Arraiá da Leste
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/06/2019</p>
+CNPJ/CPF: 12.453.057/0001-25
 
-<p class="dou-paragraph">185582 - Arraiá da Leste</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.453.057/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170239 - Arrastão pelas Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 43.082.197/0001-68
 
-<p class="dou-paragraph">170239 - Arrastão pelas Artes</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 43.082.197/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185275 - ARRUMAÇÃO (2° edição)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO PROVAVI - PROJETO VALORIZANDO A VIDA
 
-<p class="dou-paragraph">185275 - ARRUMAÇÃO (2° edição)</p>
+CNPJ/CPF: 12.469.523/0001-60
 
-<p class="dou-paragraph">INSTITUTO PROVAVI - PROJETO VALORIZANDO A VIDA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.469.523/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186212 - ARTE & CULTURA EM PROL DE QUEM MAIS PRECISA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO ISRAELITA DE APOIO MULTIDISCIPLINAR - CIAM
 
-<p class="dou-paragraph">186212 - ARTE &amp; CULTURA EM PROL DE QUEM MAIS PRECISA</p>
+CNPJ/CPF: 61.683.272/0001-28
 
-<p class="dou-paragraph">CENTRO ISRAELITA DE APOIO MULTIDISCIPLINAR - CIAM</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 61.683.272/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185025 - Arte de Dançar III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 088.515.938-17
 
-<p class="dou-paragraph">185025 - Arte de Dançar III</p>
+Cidade: Serrana - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 088.515.938-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Serrana - SP;</p>
+185432 - Arte e Comunidade: aproximação, pratica e fruição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 020.759.459-77
 
-<p class="dou-paragraph">185432 - Arte e Comunidade: aproximação, pratica e fruição</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 020.759.459-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185568 - ARTE E CULTURA EM JUSSARA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO JUSSARENSE DE BASQUETE
 
-<p class="dou-paragraph">185568 - ARTE E CULTURA EM JUSSARA</p>
+CNPJ/CPF: 21.148.506/0001-12
 
-<p class="dou-paragraph">ASSOCIACAO JUSSARENSE DE BASQUETE</p>
+Cidade: Jussara - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.148.506/0001-12</p>
+Prazo de Captação: 01/01/2019 à 17/12/2019
 
-<p class="dou-paragraph">Cidade: Jussara - GO;</p>
+162314 - ARTE EM CENA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/12/2019</p>
+LEA MARCIA BALZANELLO DE FREITAS
 
-<p class="dou-paragraph">162314 - ARTE EM CENA</p>
+CNPJ/CPF: 601.823.429-72
 
-<p class="dou-paragraph">LEA MARCIA BALZANELLO DE FREITAS</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 601.823.429-72</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+160505 - ARTE ENCENA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 13.172.646/0001-06
 
-<p class="dou-paragraph">160505 - ARTE ENCENA</p>
+Cidade: Porto Alegre - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.172.646/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RN;</p>
+185101 - Arte no Centro 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+GRUPO TEATRAL ESPANCA LTDA - EPP
 
-<p class="dou-paragraph">185101 - Arte no Centro 2019</p>
+CNPJ/CPF: 08.918.028/0001-14
 
-<p class="dou-paragraph">GRUPO TEATRAL ESPANCA LTDA - EPP</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.918.028/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185887 - Arte para Todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA
 
-<p class="dou-paragraph">185887 - Arte para Todos</p>
+CNPJ/CPF: 20.947.381/0001-28
 
-<p class="dou-paragraph">ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.947.381/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+164470 - ARTE PARA TODOS 3
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 81.144.065/0001-02
 
-<p class="dou-paragraph">164470 - ARTE PARA TODOS 3</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 81.144.065/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185889 - Arte por Todo Canto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ostermann & Ostermann Ltda.
 
-<p class="dou-paragraph">185889 - Arte por Todo Canto</p>
+CNPJ/CPF: 72.228.877/0001-45
 
-<p class="dou-paragraph">Ostermann &amp; Ostermann Ltda.</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 72.228.877/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185589 - Artistas na Educação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ROSANGELA APARECIDA BIZZOTTI
 
-<p class="dou-paragraph">185589 - Artistas na Educação</p>
+CNPJ/CPF: 381.290.946-49
 
-<p class="dou-paragraph">ROSANGELA APARECIDA BIZZOTTI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 381.290.946-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161251 - AS APARÊNCIAS ENGANAM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.964.492/0001-14
 
-<p class="dou-paragraph">161251 - AS APARÊNCIAS ENGANAM</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.964.492/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161848 - As Aventuras de Peter Pan e Chapeuzinho Vermelho
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Claudiana Pereira do Nascimento
 
-<p class="dou-paragraph">161848 - As Aventuras de Peter Pan e Chapeuzinho Vermelho</p>
+CNPJ/CPF: 768.406.203-44
 
-<p class="dou-paragraph">Claudiana Pereira do Nascimento</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 768.406.203-44</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164935 - As canções que eu fiz para você
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 06.304.773/0001-48
 
-<p class="dou-paragraph">164935 - As canções que eu fiz para você</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.304.773/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164994 - As Cidades
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 879.696.375-15
 
-<p class="dou-paragraph">164994 - As Cidades</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 879.696.375-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+186092 - AS CRIANÇAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+REALEJO PRODUCOES CULTURAIS LTDA
 
-<p class="dou-paragraph">186092 - AS CRIANÇAS</p>
+CNPJ/CPF: 01.610.114/0001-16
 
-<p class="dou-paragraph">REALEJO PRODUCOES CULTURAIS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.610.114/0001-16</p>
+Prazo de Captação: 01/01/2019 à 16/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185584 - As Irmãs Siamesas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/12/2019</p>
+CNPJ/CPF: 05.907.913/0001-00
 
-<p class="dou-paragraph">185584 - As Irmãs Siamesas</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.907.913/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186050 - As Lacraias Drilha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+ASSOCIACAO COMUNITARIA ESPORTIVA E CULTURAL DE PERNAMBUCO
 
-<p class="dou-paragraph">186050 - As Lacraias Drilha</p>
+CNPJ/CPF: 16.781.057/0001-05
 
-<p class="dou-paragraph">ASSOCIACAO COMUNITARIA ESPORTIVA E CULTURAL DE PERNAMBUCO</p>
+Cidade: Serra Talhada - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.781.057/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Serra Talhada - PE;</p>
+186068 - As Palavras e O Tempo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ENSAIO ABERTO
 
-<p class="dou-paragraph">186068 - As Palavras e O Tempo</p>
+CNPJ/CPF: 10.289.112/0001-68
 
-<p class="dou-paragraph">INSTITUTO ENSAIO ABERTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.289.112/0001-68</p>
+Prazo de Captação: 01/01/2019 à 02/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186035 - As Vozes Que Mudaram o Mundo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/06/2019</p>
+CNPJ/CPF: 17.189.067/0001-19
 
-<p class="dou-paragraph">186035 - As Vozes Que Mudaram o Mundo</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.189.067/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185697 - Assassinato para dois
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MORENTEFORTE COMUNICACOES LTDA
 
-<p class="dou-paragraph">185697 - Assassinato para dois</p>
+CNPJ/CPF: 55.236.483/0001-10
 
-<p class="dou-paragraph">MORENTEFORTE COMUNICACOES LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 55.236.483/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170050 - Até que a TPM Nos Separe
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ERICO DAMIAO OLIVEIRA
 
-<p class="dou-paragraph">170050 - Até que a TPM Nos Separe</p>
+CNPJ/CPF: 352.854.058-31
 
-<p class="dou-paragraph">ERICO DAMIAO OLIVEIRA</p>
+Cidade: Caieiras - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 352.854.058-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caieiras - SP;</p>
+1510987 - ATINJ ? EM CANTOS DO PARANÁ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.856.376/0001-44
 
-<p class="dou-paragraph">1510987 - ATINJ ? EM CANTOS DO PARANÁ</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.856.376/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185861 - Atividades Associação de Arte e Ensino Superior
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ASSOCIACAO DE ARTE E ENSINO SUPERIOR
 
-<p class="dou-paragraph">185861 - Atividades Associação de Arte e Ensino Superior</p>
+CNPJ/CPF: 07.763.516/0001-37
 
-<p class="dou-paragraph">ASSOCIACAO DE ARTE E ENSINO SUPERIOR</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.763.516/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185153 - ATIVIDADES CULTURAIS ALIANÇA FRANCESA RIO DE JANEIRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE CULTURA FRANCO BRASILEIRA
 
-<p class="dou-paragraph">185153 - ATIVIDADES CULTURAIS ALIANÇA FRANCESA RIO DE JANEIRO</p>
+CNPJ/CPF: 33.075.722/0001-64
 
-<p class="dou-paragraph">ASSOCIACAO DE CULTURA FRANCO BRASILEIRA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 33.075.722/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185325 - ATmimos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 51.910.842/0001-11
 
-<p class="dou-paragraph">185325 - ATmimos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.910.842/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164154 - AUÊ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP
 
-<p class="dou-paragraph">164154 - AUÊ</p>
+CNPJ/CPF: 00.185.247/0001-20
 
-<p class="dou-paragraph">SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.185.247/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185519 - Auto Eus
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RODAFILMES PRODUCAO ARTISTICA E CULTURAL LTDA
 
-<p class="dou-paragraph">185519 - Auto Eus</p>
+CNPJ/CPF: 21.368.732/0001-09
 
-<p class="dou-paragraph">RODAFILMES PRODUCAO ARTISTICA E CULTURAL LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.368.732/0001-09</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164164 - Baile do Menino Deus
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 03.795.086/0001-84
 
-<p class="dou-paragraph">164164 - Baile do Menino Deus</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.795.086/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162450 - BAILE MUNICIPAL DE OLINDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANNA CATHARINA HONORIO DE OLIVEIRA 02255604450
 
-<p class="dou-paragraph">162450 - BAILE MUNICIPAL DE OLINDA</p>
+CNPJ/CPF: 18.533.934/0001-54
 
-<p class="dou-paragraph">ANNA CATHARINA HONORIO DE OLIVEIRA 02255604450</p>
+Cidade: Olinda - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.533.934/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Olinda - PE;</p>
+164675 - BAIXA SOCIEDADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 30.048.193/0001-11
 
-<p class="dou-paragraph">164675 - BAIXA SOCIEDADE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.048.193/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185869 - BALÉ DA CIDADE DE SANTOS - APRESENTAÇÕES 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.979.995/0001-35
 
-<p class="dou-paragraph">185869 - BALÉ DA CIDADE DE SANTOS - APRESENTAÇÕES 2019</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.979.995/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+170197 - Balé Teatro Guaíra - circulação Paraná
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG
 
-<p class="dou-paragraph">170197 - Balé Teatro Guaíra - circulação Paraná</p>
+CNPJ/CPF: 09.234.896/0001-48
 
-<p class="dou-paragraph">ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.234.896/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185703 - Ballet e Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OH! ARTES, PUBLICIDADE, PRODUCAO E EVENTOS LTDA - EPP
 
-<p class="dou-paragraph">185703 - Ballet e Dança</p>
+CNPJ/CPF: 17.831.944/0001-03
 
-<p class="dou-paragraph">OH! ARTES, PUBLICIDADE, PRODUCAO E EVENTOS LTDA - EPP</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.831.944/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+165063 - BALLETS THEATRO MUNICIPAL DO RJ - TEMPORADA 2017 - PRIMEIRO SEMESTRE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DOS AM DO TEATRO MUNICIPAL DO RIO DE JANEIRO
 
-<p class="dou-paragraph">165063 - BALLETS THEATRO MUNICIPAL DO RJ - TEMPORADA 2017 - PRIMEIRO SEMESTRE</p>
+CNPJ/CPF: 28.247.526/0001-90
 
-<p class="dou-paragraph">ASSOCIACAO DOS AM DO TEATRO MUNICIPAL DO RIO DE JANEIRO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.247.526/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185464 - Baquetinhá
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.030.403/0001-01
 
-<p class="dou-paragraph">185464 - Baquetinhá</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.030.403/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185907 - Bastidores da Crucificação - O julgamento de Lúcifer
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.199.904/0001-13
 
-<p class="dou-paragraph">185907 - Bastidores da Crucificação - O julgamento de Lúcifer</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.199.904/0001-13</p>
+Prazo de Captação: 01/01/2019 à 18/11/2019
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+1511037 - Batalha na Vila
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 18/11/2019</p>
+PONTO DE PRODUCAO LTDA - ME
 
-<p class="dou-paragraph">1511037 - Batalha na Vila</p>
+CNPJ/CPF: 04.992.156/0001-57
 
-<p class="dou-paragraph">PONTO DE PRODUCAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.992.156/0001-57</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163383 - Bee Gees, Por Gerações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+SO DE SAPATO PRODUCOES E PROMOCOES ARTISTICA LTDA ME
 
-<p class="dou-paragraph">163383 - Bee Gees, Por Gerações</p>
+CNPJ/CPF: 00.993.247/0001-56
 
-<p class="dou-paragraph">SO DE SAPATO PRODUCOES E PROMOCOES ARTISTICA LTDA ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.993.247/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185447 - Beije minha lápide
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PEQUENA CENTRAL DE PRODUCOES ARTISTICAS LTDA - EPP
 
-<p class="dou-paragraph">185447 - Beije minha lápide</p>
+CNPJ/CPF: 31.606.247/0002-60
 
-<p class="dou-paragraph">PEQUENA CENTRAL DE PRODUCOES ARTISTICAS LTDA - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.606.247/0002-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185274 - BENDITA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+silvia de andrade rezende
 
-<p class="dou-paragraph">185274 - BENDITA</p>
+CNPJ/CPF: 888.848.057-91
 
-<p class="dou-paragraph">silvia de andrade rezende</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 888.848.057-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164343 - BENJA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.447.697/0001-43
 
-<p class="dou-paragraph">164343 - BENJA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.447.697/0001-43</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511209 - BIBI, UMA VIDA EM MUSICAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 10.189.081/0001-73
 
-<p class="dou-paragraph">1511209 - BIBI, UMA VIDA EM MUSICAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.189.081/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186093 - BICHOS DA MATA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">186093 - BICHOS DA MATA</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185876 - BICICULTURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.315.056/0001-63
 
-<p class="dou-paragraph">185876 - BICICULTURA</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.315.056/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+170525 - Blackbird
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.303.121/0001-78
 
-<p class="dou-paragraph">170525 - Blackbird</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.303.121/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185805 - Bloco Afro Didá 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 73.904.641/0001-44
 
-<p class="dou-paragraph">185805 - Bloco Afro Didá 2019</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 73.904.641/0001-44</p>
+Prazo de Captação: 01/01/2019 à 10/04/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+161401 - Bonecomédia Circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 10/04/2019</p>
+CNPJ/CPF: 19.534.606/0001-35
 
-<p class="dou-paragraph">161401 - Bonecomédia Circulação</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.534.606/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160361 - BOOM BOOM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 32.224.313/0001-10
 
-<p class="dou-paragraph">160361 - BOOM BOOM</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 32.224.313/0001-10</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+158885 - Borboleta ? Montagem/Temporada e Publicação de Livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+IRIS FIGUEIREDO PRATES
 
-<p class="dou-paragraph">158885 - Borboleta ? Montagem/Temporada e Publicação de Livro</p>
+CNPJ/CPF: 027.596.666-62
 
-<p class="dou-paragraph">IRIS FIGUEIREDO PRATES</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 027.596.666-62</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+162049 - Bossa Nova - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Romulo Duarte de Oliveira 63472473134
 
-<p class="dou-paragraph">162049 - Bossa Nova - O Musical</p>
+CNPJ/CPF: 21.574.726/0001-08
 
-<p class="dou-paragraph">Romulo Duarte de Oliveira 63472473134</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.574.726/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162093 - Branca de Neve e Zangado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.905.745/0001-62
 
-<p class="dou-paragraph">162093 - Branca de Neve e Zangado</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.905.745/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186041 - Brasil de Verdade, A Nossa Mistura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+AVENTURA TEATROS LTDA
 
-<p class="dou-paragraph">186041 - Brasil de Verdade, A Nossa Mistura</p>
+CNPJ/CPF: 13.310.565/0001-17
 
-<p class="dou-paragraph">AVENTURA TEATROS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.565/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186123 - Brasilidade Sensorial
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.586.458/0001-37
 
-<p class="dou-paragraph">186123 - Brasilidade Sensorial</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.586.458/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+164348 - Breaking Combate
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Eder Mendes Devesa
 
-<p class="dou-paragraph">164348 - Breaking Combate</p>
+CNPJ/CPF: 309.964.368-80
 
-<p class="dou-paragraph">Eder Mendes Devesa</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 309.964.368-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186051 - Brincadeiras Musicais Palavra Cantada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.823.768/0001-53
 
-<p class="dou-paragraph">186051 - Brincadeiras Musicais Palavra Cantada</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.823.768/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185575 - Brincando na Praça
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.337.773/0001-32
 
-<p class="dou-paragraph">185575 - Brincando na Praça</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.337.773/0001-32</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185502 - BrinCanto - cantos e encantos da tradição popular brasileira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+CGC-CSA CONSULTORIA E ASSESSORIA LTDA - ME
 
-<p class="dou-paragraph">185502 - BrinCanto - cantos e encantos da tradição popular brasileira</p>
+CNPJ/CPF: 07.981.568/0001-80
 
-<p class="dou-paragraph">CGC-CSA CONSULTORIA E ASSESSORIA LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.981.568/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170388 - Brincar de Viver 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS HENRIQUE DELICIO - ME
 
-<p class="dou-paragraph">170388 - Brincar de Viver 2017</p>
+CNPJ/CPF: 04.566.973/0001-43
 
-<p class="dou-paragraph">CARLOS HENRIQUE DELICIO - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.566.973/0001-43</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185867 - BROADWAY BABY
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+BALTHAZAR M&B PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">185867 - BROADWAY BABY</p>
+CNPJ/CPF: 31.258.625/0001-81
 
-<p class="dou-paragraph">BALTHAZAR M&amp;B PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.258.625/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185901 - BUTIÁ - DANÇAS E ANDANÇAS FARROUPILHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M.J. PRODUTORA DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185901 - BUTIÁ - DANÇAS E ANDANÇAS FARROUPILHA</p>
+CNPJ/CPF: 10.911.103/0001-67
 
-<p class="dou-paragraph">M.J. PRODUTORA DE EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.911.103/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185873 - C.A.S.A. Ações 2019\_20
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Companhia Suspensa
 
-<p class="dou-paragraph">185873 - C.A.S.A. Ações 2019_20</p>
+CNPJ/CPF: 01.767.563/0001-72
 
-<p class="dou-paragraph">Companhia Suspensa</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.767.563/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185537 - CAÇA AO TESOURO - A DESCOBERTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 036.249.746-02
 
-<p class="dou-paragraph">185537 - CAÇA AO TESOURO - A DESCOBERTA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 036.249.746-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163728 - Cadê o amor que estava aqui ? (Circulação)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME
 
-<p class="dou-paragraph">163728 - Cadê o amor que estava aqui ? (Circulação)</p>
+CNPJ/CPF: 08.776.212/0001-77
 
-<p class="dou-paragraph">CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.776.212/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162414 - Café Paris
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.529.948/0001-92
 
-<p class="dou-paragraph">162414 - Café Paris</p>
+Cidade: Osasco - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.529.948/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Osasco - SP;</p>
+185523 - Caixa de Surpresas - Teatro de Bonecos e Meio Ambiente
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+BRUNO MORAES REGENTHAL 31805903861
 
-<p class="dou-paragraph">185523 - Caixa de Surpresas - Teatro de Bonecos e Meio Ambiente</p>
+CNPJ/CPF: 20.004.575/0001-90
 
-<p class="dou-paragraph">BRUNO MORAES REGENTHAL 31805903861</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.004.575/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+185149 - Caminhos do Espetáculo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+SPIRAL CRIATIVA PRODUCOES CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">185149 - Caminhos do Espetáculo</p>
+CNPJ/CPF: 07.662.725/0001-94
 
-<p class="dou-paragraph">SPIRAL CRIATIVA PRODUCOES CULTURAIS LTDA - ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.662.725/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+164895 - CAMPANHA VÁ AO TEATRO - 23ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 563.938.656-87
 
-<p class="dou-paragraph">164895 - CAMPANHA VÁ AO TEATRO - 23ª Edição</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 563.938.656-87</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186126 - CAMPO MOURÃO CIDADE NATAL 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 11.189.780/0001-86
 
-<p class="dou-paragraph">186126 - CAMPO MOURÃO CIDADE NATAL 2019</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.189.780/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+185908 - Campus Festival Arts João Pessoa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+WILLIAMS SEGUNDO COSTA FONSECA ME
 
-<p class="dou-paragraph">185908 - Campus Festival Arts João Pessoa</p>
+CNPJ/CPF: 22.216.192/0001-00
 
-<p class="dou-paragraph">WILLIAMS SEGUNDO COSTA FONSECA ME</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.216.192/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+185888 - Canção dos Direitos da Criança - Circulação -Temporada 2019/2020
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 51.439.586/0001-26
 
-<p class="dou-paragraph">185888 - Canção dos Direitos da Criança - Circulação -Temporada 2019/2020</p>
+Cidade: Embu das Artes - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.439.586/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Embu das Artes - SP;</p>
+161607 - Canta Pra Sarar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SARACURA SERVICOS MUSICAIS LTDA - ME
 
-<p class="dou-paragraph">161607 - Canta Pra Sarar</p>
+CNPJ/CPF: 13.125.379/0001-08
 
-<p class="dou-paragraph">SARACURA SERVICOS MUSICAIS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.125.379/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161535 - CANTAR - V EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+INSTITUTO JOSE GONZAGA VIEIRA
 
-<p class="dou-paragraph">161535 - CANTAR - V EDIÇÃO</p>
+CNPJ/CPF: 06.885.165/0001-74
 
-<p class="dou-paragraph">INSTITUTO JOSE GONZAGA VIEIRA</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.885.165/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+184954 - CANTOS DE COXIA E RIBALTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+GUSTAVO DITTRICHI NEVES NOGUEIRA
 
-<p class="dou-paragraph">184954 - CANTOS DE COXIA E RIBALTA</p>
+CNPJ/CPF: 368.206.128-26
 
-<p class="dou-paragraph">GUSTAVO DITTRICHI NEVES NOGUEIRA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 368.206.128-26</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163454 - Capacitação Técnica e Artística no Método Ivaldo Bertazzo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 61.181.558/0001-05
 
-<p class="dou-paragraph">163454 - Capacitação Técnica e Artística no Método Ivaldo Bertazzo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 61.181.558/0001-05</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159429 - Capoeira, Cultura da Gente: Joga Piá (V Edição)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 09.287.265/0001-97
 
-<p class="dou-paragraph">159429 - Capoeira, Cultura da Gente: Joga Piá (V Edição)</p>
+Cidade: Pinhais - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.287.265/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Pinhais - PR;</p>
+154427 - CARAVANA CULTURAL BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+M.L.M.DI BLASI PRODUCOES E EVENTOS - ME
 
-<p class="dou-paragraph">154427 - CARAVANA CULTURAL BRASIL</p>
+CNPJ/CPF: 06.940.023/0001-62
 
-<p class="dou-paragraph">M.L.M.DI BLASI PRODUCOES E EVENTOS - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.940.023/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+158558 - Caravana da Cultura ? Etapa I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+LEMI RIO PRODUCOES ARTISTICAS LTDA ME
 
-<p class="dou-paragraph">158558 - Caravana da Cultura ? Etapa I</p>
+CNPJ/CPF: 09.201.207/0001-07
 
-<p class="dou-paragraph">LEMI RIO PRODUCOES ARTISTICAS LTDA ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.201.207/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160731 - Caravana das Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Instituto Eco Ambiental e Social
 
-<p class="dou-paragraph">160731 - Caravana das Artes</p>
+CNPJ/CPF: 07.200.091/0001-58
 
-<p class="dou-paragraph">Instituto Eco Ambiental e Social</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.200.091/0001-58</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185206 - Caravana Horizontes Culturais (2° edição)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+INSTITUTO PROVAVI - PROJETO VALORIZANDO A VIDA
 
-<p class="dou-paragraph">185206 - Caravana Horizontes Culturais (2° edição)</p>
+CNPJ/CPF: 12.469.523/0001-60
 
-<p class="dou-paragraph">INSTITUTO PROVAVI - PROJETO VALORIZANDO A VIDA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.469.523/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164147 - Caravana Teatral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Grupo de Teatro Rerigtiba
 
-<p class="dou-paragraph">164147 - Caravana Teatral</p>
+CNPJ/CPF: 01.119.041/0001-64
 
-<p class="dou-paragraph">Grupo de Teatro Rerigtiba</p>
+Cidade: Anchieta - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.119.041/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Anchieta - ES;</p>
+185200 - CARLOS & MÁRIO - A correspondência ente Carlos Drummond de Andrade e Mário de Andrade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">185200 - CARLOS &amp; MÁRIO - A correspondência ente Carlos Drummond de Andrade e Mário de Andrade</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185462 - Carnaval de Porto Alegre
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.944.183/0001-17
 
-<p class="dou-paragraph">185462 - Carnaval de Porto Alegre</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.944.183/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186216 - CARNAVAL DE RUA ITALEGRIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VALDECIR BITTENCOURT
 
-<p class="dou-paragraph">186216 - CARNAVAL DE RUA ITALEGRIA</p>
+CNPJ/CPF: 021.674.859-30
 
-<p class="dou-paragraph">VALDECIR BITTENCOURT</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 021.674.859-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+170467 - Carolina Maria de Jesus, Diário de Bitita
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.797.661/0001-55
 
-<p class="dou-paragraph">170467 - Carolina Maria de Jesus, Diário de Bitita</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.797.661/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170157 - CASA BRASILEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INCENTIVAR FOMENTO DE PROJETOS LTDA &#x2013; EPP
 
-<p class="dou-paragraph">170157 - CASA BRASILEIRA</p>
+CNPJ/CPF: 09.314.456/0001-09
 
-<p class="dou-paragraph">INCENTIVAR FOMENTO DE PROJETOS LTDA &amp;#x2013; EPP</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.314.456/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+165071 - Casa de Bonecas | O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LOALBA PRODUCOES ARTISTICAS E CULTURAIS LIMITADA &#x2013; EPP
 
-<p class="dou-paragraph">165071 - Casa de Bonecas | O Musical</p>
+CNPJ/CPF: 21.258.410/0001-07
 
-<p class="dou-paragraph">LOALBA PRODUCOES ARTISTICAS E CULTURAIS LIMITADA &amp;#x2013; EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.258.410/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161784 - Casa de Brinquedos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 51.439.586/0001-26
 
-<p class="dou-paragraph">161784 - Casa de Brinquedos</p>
+Cidade: Embu das Artes - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.439.586/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Embu das Artes - SP;</p>
+186272 - Casa de Cultura Os Capoeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OFICINA DE ALEGRIA ENTRETENIMENTO LTDA - EPP
 
-<p class="dou-paragraph">186272 - Casa de Cultura Os Capoeira</p>
+CNPJ/CPF: 17.180.270/0001-24
 
-<p class="dou-paragraph">OFICINA DE ALEGRIA ENTRETENIMENTO LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.180.270/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164910 - Casa de Noel
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BRUNO FERNANDES CHAMOCHUMBI - ME
 
-<p class="dou-paragraph">164910 - Casa de Noel</p>
+CNPJ/CPF: 09.461.319/0001-99
 
-<p class="dou-paragraph">BRUNO FERNANDES CHAMOCHUMBI - ME</p>
+Cidade: Piracicaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.461.319/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Piracicaba - SP;</p>
+165052 - CASA VALENTINA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.069.244/0001-35
 
-<p class="dou-paragraph">165052 - CASA VALENTINA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.069.244/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162518 - Casamento Feliz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Produtora Mostarda Ltda.
 
-<p class="dou-paragraph">162518 - Casamento Feliz</p>
+CNPJ/CPF: 07.350.462/0001-88
 
-<p class="dou-paragraph">Produtora Mostarda Ltda.</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.350.462/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+160190 - Cássia Eller o Musical - Turnê Nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.535.973/0001-08
 
-<p class="dou-paragraph">160190 - Cássia Eller o Musical - Turnê Nacional</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.535.973/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+159390 - Castelo Rá-tim-Bum - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &#x2013; ME
 
-<p class="dou-paragraph">159390 - Castelo Rá-tim-Bum - O Musical</p>
+CNPJ/CPF: 11.063.027/0001-40
 
-<p class="dou-paragraph">4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.063.027/0001-40</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185297 - Catarinafest
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 07.006.858/0001-02
 
-<p class="dou-paragraph">185297 - Catarinafest</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.006.858/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185742 - CEARÁ SHOW - O MUSICAL 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.225.262/0001-29
 
-<p class="dou-paragraph">185742 - CEARÁ SHOW - O MUSICAL 2019</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.225.262/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+185864 - Centro Cultural Comunitário de Piquete Velho
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO COMUNITARIA NOVO HORIZONTE B PIQUETE VELHO
 
-<p class="dou-paragraph">185864 - Centro Cultural Comunitário de Piquete Velho</p>
+CNPJ/CPF: 00.928.638/0001-97
 
-<p class="dou-paragraph">ASSOCIACAO COMUNITARIA NOVO HORIZONTE B PIQUETE VELHO</p>
+Cidade: Sapiranga - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.928.638/0001-97</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: Sapiranga - RS;</p>
+186089 - Centro Cultural Estação Férrea
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+CNPJ/CPF: 11.312.179/0001-39
 
-<p class="dou-paragraph">186089 - Centro Cultural Estação Férrea</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.312.179/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+170194 - CENTRO DE INTERCÂMBIO E INVESTIGAÇÃO ARTÍSTICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANTHROPOS COMPANHIA DE ARTE
 
-<p class="dou-paragraph">170194 - CENTRO DE INTERCÂMBIO E INVESTIGAÇÃO ARTÍSTICA</p>
+CNPJ/CPF: 37.426.913/0001-84
 
-<p class="dou-paragraph">ANTHROPOS COMPANHIA DE ARTE</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 37.426.913/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185209 - Chapeuzinho Vermelho
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.988.548/0001-17
 
-<p class="dou-paragraph">185209 - Chapeuzinho Vermelho</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.988.548/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164824 - CHET BAKER, Apenas um Sopro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PAULO ROBERTO DE SOUZA MIKLOS - ME
 
-<p class="dou-paragraph">164824 - CHET BAKER, Apenas um Sopro</p>
+CNPJ/CPF: 14.436.772/0001-85
 
-<p class="dou-paragraph">PAULO ROBERTO DE SOUZA MIKLOS - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.436.772/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162621 - CHOCOBROTHERS - Circulação Estrada Real
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.051.516/0001-72
 
-<p class="dou-paragraph">162621 - CHOCOBROTHERS - Circulação Estrada Real</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.051.516/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186201 - CIA EXPERIMENTUS - 20 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CIA. EXPERIMENTUS TEATRAIS
 
-<p class="dou-paragraph">186201 - CIA EXPERIMENTUS - 20 anos</p>
+CNPJ/CPF: 04.386.229/0001-67
 
-<p class="dou-paragraph">CIA. EXPERIMENTUS TEATRAIS</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.386.229/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164061 - Ciclo Cênico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 40.186.140/0001-10
 
-<p class="dou-paragraph">164061 - Ciclo Cênico</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.186.140/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164924 - CIDADANÇANIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 137.498.638-06
 
-<p class="dou-paragraph">164924 - CIDADANÇANIA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 137.498.638-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185580 - CINE TEATRO SOLAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MAGMA - CULTURA, TURISMO E EVENTOS LTDA
 
-<p class="dou-paragraph">185580 - CINE TEATRO SOLAR</p>
+CNPJ/CPF: 06.126.184/0001-17
 
-<p class="dou-paragraph">MAGMA - CULTURA, TURISMO E EVENTOS LTDA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.126.184/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186209 - Cinema na Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Axis Mundi Editora
 
-<p class="dou-paragraph">186209 - Cinema na Artes</p>
+CNPJ/CPF: 67.568.774/0001-94
 
-<p class="dou-paragraph">Axis Mundi Editora</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 67.568.774/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159330 - CIRANDA DAS ARTES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA
 
-<p class="dou-paragraph">159330 - CIRANDA DAS ARTES</p>
+CNPJ/CPF: 04.379.826/0001-64
 
-<p class="dou-paragraph">NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.379.826/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+185444 - Circo Arte e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+AM PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">185444 - Circo Arte e Cultura</p>
+CNPJ/CPF: 09.322.179/0001-78
 
-<p class="dou-paragraph">AM PRODUCOES LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.322.179/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185160 - CIRCO DA CHINA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+T4F ENTRETENIMENTO S.A.
 
-<p class="dou-paragraph">185160 - CIRCO DA CHINA</p>
+CNPJ/CPF: 02.860.694/0001-62
 
-<p class="dou-paragraph">T4F ENTRETENIMENTO S.A.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.860.694/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185693 - Circo de Pau a Pique
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Tito Livio Firmino de Sousa Filho
 
-<p class="dou-paragraph">185693 - Circo de Pau a Pique</p>
+CNPJ/CPF: 861.854.111-72
 
-<p class="dou-paragraph">Tito Livio Firmino de Sousa Filho</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 861.854.111-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185525 - Circo de RoMa espetáculo Dánubio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+A. T. PINHEIRO EVENTOS - ME
 
-<p class="dou-paragraph">185525 - Circo de RoMa espetáculo Dánubio</p>
+CNPJ/CPF: 07.434.069/0001-72
 
-<p class="dou-paragraph">A. T. PINHEIRO EVENTOS - ME</p>
+Cidade: Campo Limpo Paulista - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.434.069/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Campo Limpo Paulista - SP;</p>
+185585 - CIRCO DOS SONHOS - TURNE 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 13.120.525/0001-02
 
-<p class="dou-paragraph">185585 - CIRCO DOS SONHOS - TURNE 2</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.120.525/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184944 - Circo Kroner - A Mágica da Cultura encantando várias Gerações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIO CESAR GLENZEL ME
 
-<p class="dou-paragraph">184944 - Circo Kroner - A Mágica da Cultura encantando várias Gerações</p>
+CNPJ/CPF: 03.958.438/0001-75
 
-<p class="dou-paragraph">JULIO CESAR GLENZEL ME</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.958.438/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+170172 - Circo na Escola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARMELA DE LOURDES FERRAZ
 
-<p class="dou-paragraph">170172 - Circo na Escola</p>
+CNPJ/CPF: 256.969.318-98
 
-<p class="dou-paragraph">CARMELA DE LOURDES FERRAZ</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 256.969.318-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170417 - CIRCO PLANETÁRIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+IRMAOS BROTHERS LTDA - ME
 
-<p class="dou-paragraph">170417 - CIRCO PLANETÁRIO</p>
+CNPJ/CPF: 03.948.793/0001-63
 
-<p class="dou-paragraph">IRMAOS BROTHERS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.948.793/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185446 - Circo Reder - Nome Provisório
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESPOSITO TRANSPORTES E LOCACAO LTDA - ME
 
-<p class="dou-paragraph">185446 - Circo Reder - Nome Provisório</p>
+CNPJ/CPF: 01.765.337/0001-52
 
-<p class="dou-paragraph">ESPOSITO TRANSPORTES E LOCACAO LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.765.337/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186188 - Circo Saúde & Equilíbrio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.550.277/0001-65
 
-<p class="dou-paragraph">186188 - Circo Saúde &amp; Equilíbrio</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.550.277/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164984 - Circo Social de Sarandi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Casa do Verbo:Assessoria Cultural Pinheiro e Faria Ltda-ME
 
-<p class="dou-paragraph">164984 - Circo Social de Sarandi</p>
+CNPJ/CPF: 04.880.185/0001-27
 
-<p class="dou-paragraph">Casa do Verbo:Assessoria Cultural Pinheiro e Faria Ltda-ME</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.880.185/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+164357 - Circolando
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 205.402.508-99
 
-<p class="dou-paragraph">164357 - Circolando</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 205.402.508-99</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164635 - CIRCUITO ARTE CULTURA - PORTO MARAVILHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+M.L.M.DI BLASI PRODUCOES E EVENTOS - ME
 
-<p class="dou-paragraph">164635 - CIRCUITO ARTE CULTURA - PORTO MARAVILHA</p>
+CNPJ/CPF: 06.940.023/0001-62
 
-<p class="dou-paragraph">M.L.M.DI BLASI PRODUCOES E EVENTOS - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.940.023/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170365 - Circuito Cultural Livro & Cena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.507.934/0001-94
 
-<p class="dou-paragraph">170365 - Circuito Cultural Livro &amp; Cena</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.507.934/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161375 - CIRCUITO CULTURAL TODAS AS ARTES PARA TODAS AS PARTES - III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO JOSE GONZAGA VIEIRA
 
-<p class="dou-paragraph">161375 - CIRCUITO CULTURAL TODAS AS ARTES PARA TODAS AS PARTES - III</p>
+CNPJ/CPF: 06.885.165/0001-74
 
-<p class="dou-paragraph">INSTITUTO JOSE GONZAGA VIEIRA</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.885.165/0001-74</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+170071 - Circuito das Ruas-Carnaval Fora de Época dos Blocos Descentralizados de Porto Alegre
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+KAIPER SOM LUZ E IMAGEM LTDA
 
-<p class="dou-paragraph">170071 - Circuito das Ruas-Carnaval Fora de Época dos Blocos Descentralizados de Porto Alegre</p>
+CNPJ/CPF: 08.343.613/0001-33
 
-<p class="dou-paragraph">KAIPER SOM LUZ E IMAGEM LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.343.613/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+184911 - Circuito de Teatro e Folclore
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCANO CULTURA E MARKETING EIRELI
 
-<p class="dou-paragraph">184911 - Circuito de Teatro e Folclore</p>
+CNPJ/CPF: 05.589.562/0001-36
 
-<p class="dou-paragraph">LUCANO CULTURA E MARKETING EIRELI</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.589.562/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+170202 - CIRCUITO DO OURO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.482.860/0001-01
 
-<p class="dou-paragraph">170202 - CIRCUITO DO OURO</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.482.860/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+162217 - CIRCULAÇAO DE ESPETACULO VERSOS EN`CANTADOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MICHEL JAQUES
 
-<p class="dou-paragraph">162217 - CIRCULAÇAO DE ESPETACULO VERSOS EN`CANTADOS</p>
+CNPJ/CPF: 948.207.409-20
 
-<p class="dou-paragraph">MICHEL JAQUES</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 948.207.409-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+170526 - CIRCULAÇÃO DE REPERTÓRIO DA CANGARAL 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 65.155.947/0001-17
 
-<p class="dou-paragraph">170526 - CIRCULAÇÃO DE REPERTÓRIO DA CANGARAL 2017</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 65.155.947/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185159 - CIRCULAÇÃO DO ESPETÁCULO "ATÉ QUE O FACE OU ZAP ZAP NOS SEPARE ... NOS UNA... OU NOS MATE!"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 075.773.576-26
 
-<p class="dou-paragraph">185159 - CIRCULAÇÃO DO ESPETÁCULO "ATÉ QUE O FACE OU ZAP ZAP NOS SEPARE ... NOS UNA... OU NOS MATE!"</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 075.773.576-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184920 - Circulação do espetáculo ESCAMBO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BONISCH PRODUCOES CULTURAIS EIRELI
 
-<p class="dou-paragraph">184920 - Circulação do espetáculo ESCAMBO</p>
+CNPJ/CPF: 29.184.059/0001-69
 
-<p class="dou-paragraph">BONISCH PRODUCOES CULTURAIS EIRELI</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.184.059/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185701 - CIRCULAÇÃO NACIONAL - SARAU ITINERANTE A POESIA DA PALAVRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ADRIANE PACHECO LOPES 91954045034
 
-<p class="dou-paragraph">185701 - CIRCULAÇÃO NACIONAL - SARAU ITINERANTE A POESIA DA PALAVRA</p>
+CNPJ/CPF: 24.748.166/0001-59
 
-<p class="dou-paragraph">ADRIANE PACHECO LOPES 91954045034</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.748.166/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+184942 - Circulação Os Saltimbancos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO EMCANTAR DE ARTE, EDUCACAO, CULTURA E MEIO AMBIENTE
 
-<p class="dou-paragraph">184942 - Circulação Os Saltimbancos</p>
+CNPJ/CPF: 05.791.083/0001-06
 
-<p class="dou-paragraph">ASSOCIACAO EMCANTAR DE ARTE, EDUCACAO, CULTURA E MEIO AMBIENTE</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.791.083/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164800 - Circulação Repertório Shakespeare
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PENTAMETRO PRODUCOES LTDA
 
-<p class="dou-paragraph">164800 - Circulação Repertório Shakespeare</p>
+CNPJ/CPF: 15.695.374/0001-46
 
-<p class="dou-paragraph">PENTAMETRO PRODUCOES LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.695.374/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186057 - Circulação Teatro Playback
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DIONISOS TEATRO LTDA - ME
 
-<p class="dou-paragraph">186057 - Circulação Teatro Playback</p>
+CNPJ/CPF: 01.941.157/0001-84
 
-<p class="dou-paragraph">DIONISOS TEATRO LTDA - ME</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.941.157/0001-84</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+163855 - Clube da Esquina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+OIA PRODUCOES ARTISTICAS E CULTURAIS EIRELI - ME
 
-<p class="dou-paragraph">163855 - Clube da Esquina</p>
+CNPJ/CPF: 21.891.958/0001-90
 
-<p class="dou-paragraph">OIA PRODUCOES ARTISTICAS E CULTURAIS EIRELI - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.891.958/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161724 - COCK BRIGA DE GALO - CIRCULAÇÃO NACIONAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Felipe de Heraclito Lima
 
-<p class="dou-paragraph">161724 - COCK BRIGA DE GALO - CIRCULAÇÃO NACIONAL</p>
+CNPJ/CPF: 100.554.327-51
 
-<p class="dou-paragraph">Felipe de Heraclito Lima</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 100.554.327-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185684 - Coisas de Cachorro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCELINO DA SILVA
 
-<p class="dou-paragraph">185684 - Coisas de Cachorro</p>
+CNPJ/CPF: 768.227.299-68
 
-<p class="dou-paragraph">MARCELINO DA SILVA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 768.227.299-68</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164118 - Colegas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+T. DE TOLEDO ROSA - ME
 
-<p class="dou-paragraph">164118 - Colegas</p>
+CNPJ/CPF: 16.307.196/0001-00
 
-<p class="dou-paragraph">T. DE TOLEDO ROSA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.307.196/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164238 - COLETIVO DOS ABISMOS - ARTES EM MOVIMENTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 07.137.228/0001-77
 
-<p class="dou-paragraph">164238 - COLETIVO DOS ABISMOS - ARTES EM MOVIMENTO</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.137.228/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163905 - COMÉDIA PARA TODOS - 3ª Edição - PALCO ABC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.463.481/0001-60
 
-<p class="dou-paragraph">163905 - COMÉDIA PARA TODOS - 3ª Edição - PALCO ABC</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.463.481/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185556 - COMO TER SEXO A VIDA TODA COM A MESMA PESSOA - ITINERÂNCIA 2019/2020
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.283.640/0001-70
 
-<p class="dou-paragraph">185556 - COMO TER SEXO A VIDA TODA COM A MESMA PESSOA - ITINERÂNCIA 2019/2020</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.283.640/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185296 - Companhia Jovem de Ballet do Rio de Janeiro 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE BALLET DO RIO DE JANEIRO
 
-<p class="dou-paragraph">185296 - Companhia Jovem de Ballet do Rio de Janeiro 2019</p>
+CNPJ/CPF: 42.141.721/0001-61
 
-<p class="dou-paragraph">ASSOCIACAO DE BALLET DO RIO DE JANEIRO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 42.141.721/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162187 - CONCERTOS PARA JOÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.688.632/0001-39
 
-<p class="dou-paragraph">162187 - CONCERTOS PARA JOÃO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.688.632/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185471 - CONCURSO DE AGREMIAÇÕES DO CARNAVAL DO RECIFE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+BUREAU DE CULTURA E TURISMO LTDA - ME
 
-<p class="dou-paragraph">185471 - CONCURSO DE AGREMIAÇÕES DO CARNAVAL DO RECIFE</p>
+CNPJ/CPF: 11.848.554/0001-60
 
-<p class="dou-paragraph">BUREAU DE CULTURA E TURISMO LTDA - ME</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.848.554/0001-60</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+184943 - CONEXAO CULTURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+PLANETA AGENCIA DE CULTURA LTDA - EPP
 
-<p class="dou-paragraph">184943 - CONEXAO CULTURAL</p>
+CNPJ/CPF: 05.271.899/0001-09
 
-<p class="dou-paragraph">PLANETA AGENCIA DE CULTURA LTDA - EPP</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.271.899/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+164770 - Conexão Socioemocional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO PARA APRENDIZAGEM SOCIAL EMOCIONAL E AADEMICA
 
-<p class="dou-paragraph">164770 - Conexão Socioemocional</p>
+CNPJ/CPF: 13.847.631/0001-92
 
-<p class="dou-paragraph">INSTITUTO PARA APRENDIZAGEM SOCIAL EMOCIONAL E AADEMICA</p>
+Cidade: Parati - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.847.631/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Parati - RJ;</p>
+185918 - Confabulações - Quem és tu, Mulher?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCIA CARDIM DE LIMA ALENCAR VASCONCELLOS
 
-<p class="dou-paragraph">185918 - Confabulações - Quem és tu, Mulher?</p>
+CNPJ/CPF: 645.481.635-49
 
-<p class="dou-paragraph">MARCIA CARDIM DE LIMA ALENCAR VASCONCELLOS</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 645.481.635-49</p>
+Prazo de Captação: 01/01/2019 à 16/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185524 - CONSENTIMENTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/12/2019</p>
+CNPJ/CPF: 13.353.285/0001-96
 
-<p class="dou-paragraph">185524 - CONSENTIMENTO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.353.285/0001-96</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185293 - CONSERTO PARA DOIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+CNPJ/CPF: 06.304.773/0001-48
 
-<p class="dou-paragraph">185293 - CONSERTO PARA DOIS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.304.773/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163294 - Contação de histórias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.377.377/0001-52
 
-<p class="dou-paragraph">163294 - Contação de histórias</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.377.377/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+164985 - Copacabana Palace - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SABIOS PROJETOS E PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">164985 - Copacabana Palace - O Musical</p>
+CNPJ/CPF: 06.751.480/0001-09
 
-<p class="dou-paragraph">SABIOS PROJETOS E PRODUCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.751.480/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185587 - Coral da UFU em La Bohème
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.238.738/0001-61
 
-<p class="dou-paragraph">185587 - Coral da UFU em La Bohème</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.238.738/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+184916 - Criação espetáculo Belli Amore , Anacã Cia de Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SALA DE PRODUCAO LTDA. - EPP
 
-<p class="dou-paragraph">184916 - Criação espetáculo Belli Amore , Anacã Cia de Dança</p>
+CNPJ/CPF: 11.652.280/0001-39
 
-<p class="dou-paragraph">SALA DE PRODUCAO LTDA. - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.652.280/0001-39</p>
+Prazo de Captação: 01/01/2019 à 21/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162534 - Criança EnCena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 21/11/2019</p>
+CNPJ/CPF: 85.482.776/0001-48
 
-<p class="dou-paragraph">162534 - Criança EnCena</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 85.482.776/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185689 - CRUSH!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AZAMBUJA E JUNQUEIRA PRODUCOES CULTURAIS LTDA
 
-<p class="dou-paragraph">185689 - CRUSH!</p>
+CNPJ/CPF: 31.662.989/0001-22
 
-<p class="dou-paragraph">AZAMBUJA E JUNQUEIRA PRODUCOES CULTURAIS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.662.989/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163690 - CTG Velha Querência: Democratizando o acesso a cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CENTRO DE TRADICOES GAUCHAS VELHA QUERENCIA
 
-<p class="dou-paragraph">163690 - CTG Velha Querência: Democratizando o acesso a cultura</p>
+CNPJ/CPF: 05.220.268/0001-52
 
-<p class="dou-paragraph">CENTRO DE TRADICOES GAUCHAS VELHA QUERENCIA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.220.268/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+160038 - Cultura e Arte por toda Parte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.658.530/0001-00
 
-<p class="dou-paragraph">160038 - Cultura e Arte por toda Parte</p>
+Cidade: Arcoverde - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.658.530/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Arcoverde - PE;</p>
+185894 - Cultura e Lazer
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.089.311/0001-10
 
-<p class="dou-paragraph">185894 - Cultura e Lazer</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.089.311/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+1511010 - Cultura em Toda Parte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ACADEMIA INTERNACIONAL DE PRODUCAO LTDA - ME
 
-<p class="dou-paragraph">1511010 - Cultura em Toda Parte</p>
+CNPJ/CPF: 19.106.448/0001-12
 
-<p class="dou-paragraph">ACADEMIA INTERNACIONAL DE PRODUCAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.106.448/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185097 - Cultura na Fecoarti
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+MK PROJETOS & PRODUCOES CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">185097 - Cultura na Fecoarti</p>
+CNPJ/CPF: 09.383.532/0001-20
 
-<p class="dou-paragraph">MK PROJETOS &amp; PRODUCOES CULTURAIS LTDA - ME</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.383.532/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+162029 - Cultura para Todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MURLIKI - EMPREENDIMENTOS COMERCIAIS LTDA
 
-<p class="dou-paragraph">162029 - Cultura para Todos</p>
+CNPJ/CPF: 07.083.950/0001-76
 
-<p class="dou-paragraph">MURLIKI - EMPREENDIMENTOS COMERCIAIS LTDA</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.083.950/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+170191 - CULTURA PARA TODOS \_ 3a edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.653.403/0001-02
 
-<p class="dou-paragraph">170191 - CULTURA PARA TODOS _ 3a edição</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.653.403/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+164724 - Cultura Paranaense em Movimento - III Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 78.101.656/0001-98
 
-<p class="dou-paragraph">164724 - Cultura Paranaense em Movimento - III Edição</p>
+Cidade: Santa Helena - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 78.101.656/0001-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Helena - PR;</p>
+154625 - Cultura Rural Itinera
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.541.589/0001-63
 
-<p class="dou-paragraph">154625 - Cultura Rural Itinera</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.541.589/0001-63</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160364 - Cultura, Arte e Sustentabilidade - 2ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 07.904.377/0001-14
 
-<p class="dou-paragraph">160364 - Cultura, Arte e Sustentabilidade - 2ª Edição</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.904.377/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186256 - DA FAVELA PARA O MUNDO DA DANÇA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Peterson da silva Correia
 
-<p class="dou-paragraph">186256 - DA FAVELA PARA O MUNDO DA DANÇA</p>
+CNPJ/CPF: 382.167.428-86
 
-<p class="dou-paragraph">Peterson da silva Correia</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 382.167.428-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162361 - Dança & Movimento ll
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE ORIENTACAO E SERVICOS A COMUNIDADE
 
-<p class="dou-paragraph">162361 - Dança &amp; Movimento ll</p>
+CNPJ/CPF: 72.195.399/0001-14
 
-<p class="dou-paragraph">CENTRO DE ORIENTACAO E SERVICOS A COMUNIDADE</p>
+Cidade: Itu - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 72.195.399/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itu - SP;</p>
+161719 - Dança RS - Encontro Artístico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M.J. PRODUTORA DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">161719 - Dança RS - Encontro Artístico</p>
+CNPJ/CPF: 10.911.103/0001-67
 
-<p class="dou-paragraph">M.J. PRODUTORA DE EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.911.103/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185574 - Dança: Arte que transforma vidas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.277.461/0001-67
 
-<p class="dou-paragraph">185574 - Dança: Arte que transforma vidas</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.277.461/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+154748 - Dançar é Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.043.355/0001-70
 
-<p class="dou-paragraph">154748 - Dançar é Arte</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.043.355/0001-70</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185486 - DANÇAR PARA SER - como percebemos e vivemos as coisas do mundo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+IADHEC - INSTITUTO APLICADO AO DESENVOLVIMENTO HUMANO - EDUCACAO E CULTURA
 
-<p class="dou-paragraph">185486 - DANÇAR PARA SER - como percebemos e vivemos as coisas do mundo</p>
+CNPJ/CPF: 28.647.765/0001-37
 
-<p class="dou-paragraph">IADHEC - INSTITUTO APLICADO AO DESENVOLVIMENTO HUMANO - EDUCACAO E CULTURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.647.765/0001-37</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185675 - Dançar por Dançar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+NEIVA MARIA DE ABREU VOIGT
 
-<p class="dou-paragraph">185675 - Dançar por Dançar</p>
+CNPJ/CPF: 252.123.469-91
 
-<p class="dou-paragraph">NEIVA MARIA DE ABREU VOIGT</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 252.123.469-91</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185895 - DANÇAS TRADICIONALISTAS - MONTE ALEGRE DOS CAMPOS RS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+JONAS GOMES DOS SANTOS
 
-<p class="dou-paragraph">185895 - DANÇAS TRADICIONALISTAS - MONTE ALEGRE DOS CAMPOS RS</p>
+CNPJ/CPF: 817.338.790-72
 
-<p class="dou-paragraph">JONAS GOMES DOS SANTOS</p>
+Cidade: Vacaria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 817.338.790-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vacaria - RS;</p>
+184933 - Dançurbana em Circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.427.010/0001-85
 
-<p class="dou-paragraph">184933 - Dançurbana em Circulação</p>
+Cidade: Campo Grande - MS;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.427.010/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campo Grande - MS;</p>
+185175 - De Canto em Canto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME
 
-<p class="dou-paragraph">185175 - De Canto em Canto</p>
+CNPJ/CPF: 08.776.212/0001-77
 
-<p class="dou-paragraph">CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.776.212/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185485 - Desfile carnaval de rua fora de época de São Leopoldo 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.710.450/0001-78
 
-<p class="dou-paragraph">185485 - Desfile carnaval de rua fora de época de São Leopoldo 2019</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.710.450/0001-78</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+170351 - DESFILE CARNAVALESCO DE MURIAÉ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 17.066.092/0001-05
 
-<p class="dou-paragraph">170351 - DESFILE CARNAVALESCO DE MURIAÉ</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.066.092/0001-05</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185704 - Desfile de Carnaval Brazopolis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+RIBEIRO NORONHA PROD. ARTIST. E CAPT. DE RECURSOS LTDA ME
 
-<p class="dou-paragraph">185704 - Desfile de Carnaval Brazopolis</p>
+CNPJ/CPF: 22.216.403/0001-05
 
-<p class="dou-paragraph">RIBEIRO NORONHA PROD. ARTIST. E CAPT. DE RECURSOS LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.216.403/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185599 - Desfiles Carnavalescos de Madre de Deus/BA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SHAKE COMERCIO, SERVICOS E REPRESENTACAO LTDA. - ME
 
-<p class="dou-paragraph">185599 - Desfiles Carnavalescos de Madre de Deus/BA</p>
+CNPJ/CPF: 09.462.414/0001-07
 
-<p class="dou-paragraph">SHAKE COMERCIO, SERVICOS E REPRESENTACAO LTDA. - ME</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.462.414/0001-07</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+186124 - Desmontagens em Conexão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">186124 - Desmontagens em Conexão</p>
+CNPJ/CPF: 01.850.913/0001-60
 
-<p class="dou-paragraph">TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.850.913/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185590 - Desrazão- O reino dos deFora
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CITY WEB EIRELI
 
-<p class="dou-paragraph">185590 - Desrazão- O reino dos deFora</p>
+CNPJ/CPF: 31.506.656/0001-04
 
-<p class="dou-paragraph">CITY WEB EIRELI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.506.656/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161745 - Deu a louca no salão - Turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.473.972/0001-04
 
-<p class="dou-paragraph">161745 - Deu a louca no salão - Turnê</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.473.972/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161286 - Dia Branco: A Viagem de Rosa-dos-Ventos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CELIA TERPINS 66972680859
 
-<p class="dou-paragraph">161286 - Dia Branco: A Viagem de Rosa-dos-Ventos</p>
+CNPJ/CPF: 15.037.602/0001-90
 
-<p class="dou-paragraph">CELIA TERPINS 66972680859</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.037.602/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185449 - DIA EM FAMÍLIA COM OS PERALTAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 94.751.641/0001-21
 
-<p class="dou-paragraph">185449 - DIA EM FAMÍLIA COM OS PERALTAS</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 94.751.641/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+1510911 - DIAS DE TEATRO MUSICAL III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.017.777/0001-10
 
-<p class="dou-paragraph">1510911 - DIAS DE TEATRO MUSICAL III</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.777/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164632 - Dionisos Teatro 20 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Eduardo Campos
 
-<p class="dou-paragraph">164632 - Dionisos Teatro 20 anos</p>
+CNPJ/CPF: 045.731.559-88
 
-<p class="dou-paragraph">Eduardo Campos</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 045.731.559-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+185598 - Disney in Concert - Frozen
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ATUAL CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">185598 - Disney in Concert - Frozen</p>
+CNPJ/CPF: 04.320.351/0001-30
 
-<p class="dou-paragraph">ATUAL CONSULTORIA LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.320.351/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185910 - Diverte Teatro Viajante - 6ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 12.424.091/0001-71
 
-<p class="dou-paragraph">185910 - Diverte Teatro Viajante - 6ª Edição</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.424.091/0001-71</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185427 - DM Dance Group Apresenta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JESSICA MARIA ARROYO
 
-<p class="dou-paragraph">185427 - DM Dance Group Apresenta</p>
+CNPJ/CPF: 102.382.149-40
 
-<p class="dou-paragraph">JESSICA MARIA ARROYO</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 102.382.149-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+185102 - Do Homem e seu desejo: uma antropofagia teatral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BRAZILEIRO DE ALCANTARA CRIACAO DE IMAGEM LTDA - ME
 
-<p class="dou-paragraph">185102 - Do Homem e seu desejo: uma antropofagia teatral</p>
+CNPJ/CPF: 18.274.815/0001-24
 
-<p class="dou-paragraph">BRAZILEIRO DE ALCANTARA CRIACAO DE IMAGEM LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.274.815/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186125 - Do outro lado da rua
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.941.438/0001-53
 
-<p class="dou-paragraph">186125 - Do outro lado da rua</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.941.438/0001-53</p>
+Prazo de Captação: 01/01/2019 à 15/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161811 - DOGVILLE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/12/2019</p>
+CNPJ/CPF: 11.419.895/0001-10
 
-<p class="dou-paragraph">161811 - DOGVILLE</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.419.895/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185480 - Dona Esmeralda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BARBARA GUILHERME MACIEL 32940676828
 
-<p class="dou-paragraph">185480 - Dona Esmeralda</p>
+CNPJ/CPF: 14.240.433/0001-29
 
-<p class="dou-paragraph">BARBARA GUILHERME MACIEL 32940676828</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.240.433/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186219 - DONNA SUMMER MUSICAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ATUAL CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">186219 - DONNA SUMMER MUSICAL</p>
+CNPJ/CPF: 04.320.351/0001-30
 
-<p class="dou-paragraph">ATUAL CONSULTORIA LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.320.351/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+160213 - Doutor, Eu Quero Alta!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">160213 - Doutor, Eu Quero Alta!</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161351 - É de Graça ! Festival de Comédia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Bruno Cunha Minafra
 
-<p class="dou-paragraph">161351 - É de Graça ! Festival de Comédia</p>
+CNPJ/CPF: 061.009.056-98
 
-<p class="dou-paragraph">Bruno Cunha Minafra</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 061.009.056-98</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+185260 - É PURA ENERGIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 041.496.189-76
 
-<p class="dou-paragraph">185260 - É PURA ENERGIA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 041.496.189-76</p>
+Prazo de Captação: 01/01/2019 à 27/09/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186206 - É tudo família - Circulação de teatro infanto-juvenil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/09/2019</p>
+CNPJ/CPF: 18.197.577/0001-09
 
-<p class="dou-paragraph">186206 - É tudo família - Circulação de teatro infanto-juvenil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.197.577/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185431 - É TUDO UM JOGO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCIO TAVARES FAGUNDES DOS SANTOS
 
-<p class="dou-paragraph">185431 - É TUDO UM JOGO</p>
+CNPJ/CPF: 052.851.687-67
 
-<p class="dou-paragraph">MARCIO TAVARES FAGUNDES DOS SANTOS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 052.851.687-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165045 - Ecos do Feminino
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.855.113/0001-22
 
-<p class="dou-paragraph">165045 - Ecos do Feminino</p>
+Cidade: Embu das Artes - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.855.113/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Embu das Artes - SP;</p>
+163692 - EDISCA Cia de Dança 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 69.697.662/0001-69
 
-<p class="dou-paragraph">163692 - EDISCA Cia de Dança 2017</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 69.697.662/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+186200 - El General nas escolas: por uma cultura de paz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Rafael Santos de Barros
 
-<p class="dou-paragraph">186200 - El General nas escolas: por uma cultura de paz</p>
+CNPJ/CPF: 358.826.508-28
 
-<p class="dou-paragraph">Rafael Santos de Barros</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 358.826.508-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164035 - ELZA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP
 
-<p class="dou-paragraph">164035 - ELZA</p>
+CNPJ/CPF: 00.185.247/0001-20
 
-<p class="dou-paragraph">SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.185.247/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185881 - EMPREENDER (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.910.211/0001-15
 
-<p class="dou-paragraph">185881 - EMPREENDER (título provisório)</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.910.211/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185594 - ENCANTO DE NATAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO MEMORIA E VIDA
 
-<p class="dou-paragraph">185594 - ENCANTO DE NATAL</p>
+CNPJ/CPF: 10.629.952/0002-03
 
-<p class="dou-paragraph">INSTITUTO MEMORIA E VIDA</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.629.952/0002-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+164530 - Encontro Rosa - Programação Artística
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.592.470/0001-05
 
-<p class="dou-paragraph">164530 - Encontro Rosa - Programação Artística</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.592.470/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185605 - ENCONTRO SESI DE ARTES CÊNICAS - Vale do Rio Grande
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.773.834/0074-83
 
-<p class="dou-paragraph">185605 - ENCONTRO SESI DE ARTES CÊNICAS - Vale do Rio Grande</p>
+Cidade: Uberaba - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.773.834/0074-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Uberaba - MG;</p>
+164038 - Encontro: Festival da Diversidade na Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDGAR DREHER NETO 01618401084
 
-<p class="dou-paragraph">164038 - Encontro: Festival da Diversidade na Dança</p>
+CNPJ/CPF: 21.539.025/0001-38
 
-<p class="dou-paragraph">EDGAR DREHER NETO 01618401084</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.539.025/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+165011 - Energia em Cena 2017/18
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Imagini do Brasil
 
-<p class="dou-paragraph">165011 - Energia em Cena 2017/18</p>
+CNPJ/CPF: 07.843.542/0001-75
 
-<p class="dou-paragraph">Imagini do Brasil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.843.542/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185886 - Ensinando Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SAMIR SELMAN JUNIOR 36751521898
 
-<p class="dou-paragraph">185886 - Ensinando Arte</p>
+CNPJ/CPF: 21.629.475/0001-11
 
-<p class="dou-paragraph">SAMIR SELMAN JUNIOR 36751521898</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.629.475/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1511148 - ENTRE GERTRUDES E OFÉLIAS ? Criação e Circulação de Espetáculo Teatral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RIBEIRO NORONHA PROD. ARTIST. E CAPT. DE RECURSOS LTDA ME
 
-<p class="dou-paragraph">1511148 - ENTRE GERTRUDES E OFÉLIAS ? Criação e Circulação de Espetáculo Teatral</p>
+CNPJ/CPF: 22.216.403/0001-05
 
-<p class="dou-paragraph">RIBEIRO NORONHA PROD. ARTIST. E CAPT. DE RECURSOS LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.216.403/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185165 - Entusiasmo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+O.N.EVENTOS LTDA
 
-<p class="dou-paragraph">185165 - Entusiasmo</p>
+CNPJ/CPF: 03.753.646/0001-38
 
-<p class="dou-paragraph">O.N.EVENTOS LTDA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.753.646/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186197 - ERA UMA VEZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 04.017.777/0001-10
 
-<p class="dou-paragraph">186197 - ERA UMA VEZ</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.777/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186053 - ERA UMA VEZ, CIRCO DE LA COSTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Roberto de Alcantara Costa
 
-<p class="dou-paragraph">186053 - ERA UMA VEZ, CIRCO DE LA COSTA</p>
+CNPJ/CPF: 12.949.060/0001-34
 
-<p class="dou-paragraph">Roberto de Alcantara Costa</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.949.060/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+160441 - ERA UMA VEZ...UMA HISTÓRIA DE PRÍNCIPES E PRINCESAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RTS EMPREENDIMENTOS E PARTICIPACOES S/A
 
-<p class="dou-paragraph">160441 - ERA UMA VEZ...UMA HISTÓRIA DE PRÍNCIPES E PRINCESAS</p>
+CNPJ/CPF: 56.786.874/0001-70
 
-<p class="dou-paragraph">RTS EMPREENDIMENTOS E PARTICIPACOES S/A</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 56.786.874/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185709 - Erêndira Liberta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+ACERCA - ASSOCIACAO CULTURAL CERRADO AMAZONICO
 
-<p class="dou-paragraph">185709 - Erêndira Liberta</p>
+CNPJ/CPF: 27.502.810/0001-00
 
-<p class="dou-paragraph">ACERCA - ASSOCIACAO CULTURAL CERRADO AMAZONICO</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.502.810/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+184912 - ESCOLA DE ARTES INSTITUTO EULÁLIA ZANIN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO EULALIA BARBOSA ZANIN - APAC
 
-<p class="dou-paragraph">184912 - ESCOLA DE ARTES INSTITUTO EULÁLIA ZANIN</p>
+CNPJ/CPF: 05.089.521/0001-80
 
-<p class="dou-paragraph">INSTITUTO EULALIA BARBOSA ZANIN - APAC</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.089.521/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+160341 - Escola de Dança da Associação de Pais, Mestres e Amigos do Ballet da Fundação Cultural de Ibiporã
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.102.780/0001-86
 
-<p class="dou-paragraph">160341 - Escola de Dança da Associação de Pais, Mestres e Amigos do Ballet da Fundação Cultural de Ibiporã</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.102.780/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+164597 - Escola de Teatro da APAC - Ano 07
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+INSTITUTO EULALIA BARBOSA ZANIN - APAC
 
-<p class="dou-paragraph">164597 - Escola de Teatro da APAC - Ano 07</p>
+CNPJ/CPF: 05.089.521/0001-80
 
-<p class="dou-paragraph">INSTITUTO EULALIA BARBOSA ZANIN - APAC</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.089.521/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+170075 - Escrito nas Estrelas - O céu é o limite
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Francisco Emerson de Almeida coutinho
 
-<p class="dou-paragraph">170075 - Escrito nas Estrelas - O céu é o limite</p>
+CNPJ/CPF: 038.974.073-02
 
-<p class="dou-paragraph">Francisco Emerson de Almeida coutinho</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 038.974.073-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+163845 - Espacinho Cultural (Título Provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+COOPERATIVA DOS PRODUTORES CULTURAIS DO ESTADO DE SAO PAULO - COOPCESP
 
-<p class="dou-paragraph">163845 - Espacinho Cultural (Título Provisório)</p>
+CNPJ/CPF: 18.659.166/0001-80
 
-<p class="dou-paragraph">COOPERATIVA DOS PRODUTORES CULTURAIS DO ESTADO DE SAO PAULO - COOPCESP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.659.166/0001-80</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185712 - Espetáculo Ana Aventureira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 000.957.662-27
 
-<p class="dou-paragraph">185712 - Espetáculo Ana Aventureira</p>
+Cidade: Ariquemes - RO;
 
-<p class="dou-paragraph">CNPJ/CPF: 000.957.662-27</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Ariquemes - RO;</p>
+184910 - Espetáculo Birds
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+ASCETUR
 
-<p class="dou-paragraph">184910 - Espetáculo Birds</p>
+CNPJ/CPF: 10.172.307/0001-23
 
-<p class="dou-paragraph">ASCETUR</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.172.307/0001-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+170348 - ESPETÁCULO CENAS BÁRBARAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARIA RAQUEL VASCONCELOS DE ALBERGARIA
 
-<p class="dou-paragraph">170348 - ESPETÁCULO CENAS BÁRBARAS</p>
+CNPJ/CPF: 002.242.526-82
 
-<p class="dou-paragraph">MARIA RAQUEL VASCONCELOS DE ALBERGARIA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 002.242.526-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+185593 - ESPETÁCULO CHICO, EU & BUARQUE - FRAGMENTOS POÉTICOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.060.718/0001-12
 
-<p class="dou-paragraph">185593 - ESPETÁCULO CHICO, EU &amp; BUARQUE - FRAGMENTOS POÉTICOS</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.060.718/0001-12</p>
+Prazo de Captação: 01/01/2019 à 05/04/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+185654 - Espetáculo Completo/Latin Dance Company - Junior Cervilla
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 05/04/2019</p>
+Casa Barcelona
 
-<p class="dou-paragraph">185654 - Espetáculo Completo/Latin Dance Company - Junior Cervilla</p>
+CNPJ/CPF: 06.202.200/0001-03
 
-<p class="dou-paragraph">Casa Barcelona</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.202.200/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186240 - Espetáculo de Dança e Balé Natal Pelo Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESPACO CULTURAL ARTVIDA LTDA - ME
 
-<p class="dou-paragraph">186240 - Espetáculo de Dança e Balé Natal Pelo Brasil</p>
+CNPJ/CPF: 36.351.708/0001-34
 
-<p class="dou-paragraph">ESPACO CULTURAL ARTVIDA LTDA - ME</p>
+Cidade: Colatina - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 36.351.708/0001-34</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Colatina - ES;</p>
+185452 - Espetáculo Dominium - Cultura e Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+F.DE.S.C. DAMETO EVENTOS TURISTICOS - ME
 
-<p class="dou-paragraph">185452 - Espetáculo Dominium - Cultura e Dança</p>
+CNPJ/CPF: 12.691.363/0001-08
 
-<p class="dou-paragraph">F.DE.S.C. DAMETO EVENTOS TURISTICOS - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.691.363/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185404 - Espetáculo Quebra Nozes - Movidança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ana Priscila Henning Garvik
 
-<p class="dou-paragraph">185404 - Espetáculo Quebra Nozes - Movidança</p>
+CNPJ/CPF: 281.976.568-86
 
-<p class="dou-paragraph">Ana Priscila Henning Garvik</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 281.976.568-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+160511 - Espetáculo Teatral - Bonitinha, mas ordinária
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carlos Paschoal Titanero
 
-<p class="dou-paragraph">160511 - Espetáculo Teatral - Bonitinha, mas ordinária</p>
+CNPJ/CPF: 299.935.698-60
 
-<p class="dou-paragraph">Carlos Paschoal Titanero</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 299.935.698-60</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186128 - Espetáculo Teatral João o Alfaiate Um herói Inusitado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 09.238.982/0001-29
 
-<p class="dou-paragraph">186128 - Espetáculo Teatral João o Alfaiate Um herói Inusitado</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.238.982/0001-29</p>
+Prazo de Captação: 01/01/2019 à 27/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160333 - Espetáculo Teatral A Cachorrada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/10/2019</p>
+Renata Benevento Bertelli
 
-<p class="dou-paragraph">160333 - Espetáculo Teatral A Cachorrada</p>
+CNPJ/CPF: 224.345.108-50
 
-<p class="dou-paragraph">Renata Benevento Bertelli</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 224.345.108-50</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159715 - Espetáculo Teatral Aladdin - Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 15.283.755/0001-18
 
-<p class="dou-paragraph">159715 - Espetáculo Teatral Aladdin - Musical</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.283.755/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185531 - Espetáculo Teatral Dengue: O Fim da Picada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Lucimeire de Moraes da Silva
 
-<p class="dou-paragraph">185531 - Espetáculo Teatral Dengue: O Fim da Picada</p>
+CNPJ/CPF: 12.645.969/0001-07
 
-<p class="dou-paragraph">Lucimeire de Moraes da Silva</p>
+Cidade: Valinhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.645.969/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Valinhos - SP;</p>
+160873 - Espetaculo teatral METENDO A COLHER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JORGE FABIANO VALIM MENDES
 
-<p class="dou-paragraph">160873 - Espetaculo teatral METENDO A COLHER</p>
+CNPJ/CPF: 177.154.088-59
 
-<p class="dou-paragraph">JORGE FABIANO VALIM MENDES</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 177.154.088-59</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185281 - Espetáculo: E Agora Saci?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Diogo da Silva Santana
 
-<p class="dou-paragraph">185281 - Espetáculo: E Agora Saci?</p>
+CNPJ/CPF: 334.898.088-78
 
-<p class="dou-paragraph">Diogo da Silva Santana</p>
+Cidade: Osasco - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 334.898.088-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Osasco - SP;</p>
+170187 - ESTRELA PARANÁ 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Processo Multiartes Ltda - ME
 
-<p class="dou-paragraph">170187 - ESTRELA PARANÁ 2017</p>
+CNPJ/CPF: 05.930.707/0001-10
 
-<p class="dou-paragraph">Processo Multiartes Ltda - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.930.707/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170093 - Eu Quero Ser Bombeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PF COMERCIO DE FLORES LTDA - ME
 
-<p class="dou-paragraph">170093 - Eu Quero Ser Bombeira</p>
+CNPJ/CPF: 07.308.330/0001-98
 
-<p class="dou-paragraph">PF COMERCIO DE FLORES LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.308.330/0001-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160106 - EU SÓ QUERO VIVER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DAGOBERTO ANTONIO ZAGONEL
 
-<p class="dou-paragraph">160106 - EU SÓ QUERO VIVER</p>
+CNPJ/CPF: 900.472.650-00
 
-<p class="dou-paragraph">DAGOBERTO ANTONIO ZAGONEL</p>
+Cidade: Tiradentes do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 900.472.650-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Tiradentes do Sul - RS;</p>
+185914 - EU TE AMO, MEU BRASIL - TEMPORADA E APRESENTAÇÕES GRATUITAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 327.162.658-87
 
-<p class="dou-paragraph">185914 - EU TE AMO, MEU BRASIL - TEMPORADA E APRESENTAÇÕES GRATUITAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 327.162.658-87</p>
+Prazo de Captação: 01/01/2019 à 15/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160622 - Ex-Mágico - Murilo Rubião 100 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/07/2019</p>
+giramundo teatro de bonecos
 
-<p class="dou-paragraph">160622 - Ex-Mágico - Murilo Rubião 100 anos</p>
+CNPJ/CPF: 19.295.450/0001-87
 
-<p class="dou-paragraph">giramundo teatro de bonecos</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.295.450/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185236 - Expedição No Curso do Rio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">185236 - Expedição No Curso do Rio</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185874 - EXPEDIÇÃO PACÍFICO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.342.044/0001-07
 
-<p class="dou-paragraph">185874 - EXPEDIÇÃO PACÍFICO</p>
+Cidade: Cataguases - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.342.044/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cataguases - MG;</p>
+185503 - EXPO 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DANIELA TARTARI BRUSCO - ME
 
-<p class="dou-paragraph">185503 - EXPO 2019</p>
+CNPJ/CPF: 14.023.350/0001-88
 
-<p class="dou-paragraph">DANIELA TARTARI BRUSCO - ME</p>
+Cidade: Sananduva - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.023.350/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sananduva - RS;</p>
+185597 - EXPOAGRO - PROGRAMAÇÃO CULTURAL 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cristiano Caraffa Casali e Cia Ltda - ME
 
-<p class="dou-paragraph">185597 - EXPOAGRO - PROGRAMAÇÃO CULTURAL 2019</p>
+CNPJ/CPF: 00.346.095/0001-08
 
-<p class="dou-paragraph">Cristiano Caraffa Casali e Cia Ltda - ME</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.346.095/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+161664 - Expressões Curitibanas - Segunda Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MIND ESTRATEGIAS DE RESULTADOS LTDA - ME
 
-<p class="dou-paragraph">161664 - Expressões Curitibanas - Segunda Edição</p>
+CNPJ/CPF: 10.373.846/0001-20
 
-<p class="dou-paragraph">MIND ESTRATEGIAS DE RESULTADOS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.373.846/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164872 - Êxtase
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 02.972.707/0001-95
 
-<p class="dou-paragraph">164872 - Êxtase</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.972.707/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164033 - Fábrica de Ideias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">164033 - Fábrica de Ideias</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160584 - Fábulas Infantis - No Mundo da Imaginação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.964.492/0001-14
 
-<p class="dou-paragraph">160584 - Fábulas Infantis - No Mundo da Imaginação</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.964.492/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510920 - Face Oculta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 15.589.207/0001-10
 
-<p class="dou-paragraph">1510920 - Face Oculta</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.589.207/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170489 - Falsa Identidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Wilson Trevisan
 
-<p class="dou-paragraph">170489 - Falsa Identidade</p>
+CNPJ/CPF: 835.642.099-72
 
-<p class="dou-paragraph">Wilson Trevisan</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 835.642.099-72</p>
+Prazo de Captação: 01/01/2019 à 27/06/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186199 - FamiliarizAR-TE: vida, cultura e cooperação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/06/2019</p>
+CATAVENTO PRODUCAO CULTURAL EIRELI - ME
 
-<p class="dou-paragraph">186199 - FamiliarizAR-TE: vida, cultura e cooperação</p>
+CNPJ/CPF: 18.066.574/0001-28
 
-<p class="dou-paragraph">CATAVENTO PRODUCAO CULTURAL EIRELI - ME</p>
+Cidade: Pinhalzinho - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.066.574/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pinhalzinho - SC;</p>
+1511018 - Fazendo a Diferença
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.738.643/0001-44
 
-<p class="dou-paragraph">1511018 - Fazendo a Diferença</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.738.643/0001-44</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186218 - Fazer Teatral 2a edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Instituto Verdescola
 
-<p class="dou-paragraph">186218 - Fazer Teatral 2a edição</p>
+CNPJ/CPF: 07.707.869/0001-10
 
-<p class="dou-paragraph">Instituto Verdescola</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.707.869/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185008 - FESTA DA UVA - VIVA UNA BELA GIORNADA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 87.828.000/0001-62
 
-<p class="dou-paragraph">185008 - FESTA DA UVA - VIVA UNA BELA GIORNADA</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 87.828.000/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+185875 - Festa das Nações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sergio Von Tiesenhausen Vaz de Melo
 
-<p class="dou-paragraph">185875 - Festa das Nações</p>
+CNPJ/CPF: 048.657.126-23
 
-<p class="dou-paragraph">Sergio Von Tiesenhausen Vaz de Melo</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 048.657.126-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186000 - FESTA DE SANTO ANTÔNIO DE BARBALHA - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ANTONIA ROQUE SANTOS DA SILVA
 
-<p class="dou-paragraph">186000 - FESTA DE SANTO ANTÔNIO DE BARBALHA - 2019</p>
+CNPJ/CPF: 07.499.831/0001-07
 
-<p class="dou-paragraph">INSTITUTO ANTONIA ROQUE SANTOS DA SILVA</p>
+Cidade: Juazeiro do Norte - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.499.831/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Juazeiro do Norte - CE;</p>
+184918 - Festa Ploc - o musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+LONDON BURNING PRODUCOES ARTISTICAS E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">184918 - Festa Ploc - o musical</p>
+CNPJ/CPF: 07.398.601/0001-43
 
-<p class="dou-paragraph">LONDON BURNING PRODUCOES ARTISTICAS E EVENTOS LTDA - ME</p>
+Cidade: Rio Bonito - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.398.601/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio Bonito - RJ;</p>
+185729 - FESTANÇA JUNINA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 26.593.545/0001-42
 
-<p class="dou-paragraph">185729 - FESTANÇA JUNINA</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.593.545/0001-42</p>
+Prazo de Captação: 01/01/2019 à 19/04/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+185310 - Festerê Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 19/04/2019</p>
+SANDRO HENRIQUE SANTANA MACHADO
 
-<p class="dou-paragraph">185310 - Festerê Cultural</p>
+CNPJ/CPF: 05.282.568/0001-66
 
-<p class="dou-paragraph">SANDRO HENRIQUE SANTANA MACHADO</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.282.568/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+161870 - FESTIT
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO JUBARTE
 
-<p class="dou-paragraph">161870 - FESTIT</p>
+CNPJ/CPF: 13.328.466/0001-62
 
-<p class="dou-paragraph">ASSOCIACAO JUBARTE</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.328.466/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+186129 - Festival Art&Matinê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+FIANDEIRAS PRODUTORA CULTURAL LTDA-EPP
 
-<p class="dou-paragraph">186129 - Festival Art&amp;Matinê</p>
+CNPJ/CPF: 20.924.243/0001-23
 
-<p class="dou-paragraph">FIANDEIRAS PRODUTORA CULTURAL LTDA-EPP</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.924.243/0001-23</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185909 - Festival Carmel - Edição 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 61.139.911/0001-99
 
-<p class="dou-paragraph">185909 - Festival Carmel - Edição 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 61.139.911/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160837 - Festival Cultural California Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.560.314/0001-13
 
-<p class="dou-paragraph">160837 - Festival Cultural California Brasil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.560.314/0001-13</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160200 - Festival de Arte e Cultura de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 09.242.958/0001-63
 
-<p class="dou-paragraph">160200 - Festival de Arte e Cultura de São Paulo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.242.958/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162315 - Festival de artes integradas para crianças São Paulo 2017 - Tucca Fest
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 09.560.314/0001-13
 
-<p class="dou-paragraph">162315 - Festival de artes integradas para crianças São Paulo 2017 - Tucca Fest</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.560.314/0001-13</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185044 - Festival de Joinville 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+CNPJ/CPF: 02.979.605/0001-00
 
-<p class="dou-paragraph">185044 - Festival de Joinville 2019</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.979.605/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+185081 - FESTIVAL DE SÃO JOÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO EMPRES. RURAL E CULTURAL CAMPONOVENSE - ACIRCAN
 
-<p class="dou-paragraph">185081 - FESTIVAL DE SÃO JOÃO</p>
+CNPJ/CPF: 83.826.958/0001-63
 
-<p class="dou-paragraph">ASSOCIACAO EMPRES. RURAL E CULTURAL CAMPONOVENSE - ACIRCAN</p>
+Cidade: Campos Novos - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.826.958/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campos Novos - SC;</p>
+170016 - Festival de Teatro Infantil e Jovem de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.857.615/0001-80
 
-<p class="dou-paragraph">170016 - Festival de Teatro Infantil e Jovem de São Paulo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.857.615/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510874 - FESTIVAL DE TEATRO PARA CRIANÇAS DE CURITIBA - PEQUENO GRANDE ENCONTRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.412.537/0001-10
 
-<p class="dou-paragraph">1510874 - FESTIVAL DE TEATRO PARA CRIANÇAS DE CURITIBA - PEQUENO GRANDE ENCONTRO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.412.537/0001-10</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185604 - Festival do Teatro Infantil de São Gonçalo (Nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 13.659.328/0001-66
 
-<p class="dou-paragraph">185604 - Festival do Teatro Infantil de São Gonçalo (Nome provisório)</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.659.328/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+162750 - Festival Internacional de Dança do Rio de Janeiro 2018 - Premio...
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+SOUZA BRASIL PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">162750 - Festival Internacional de Dança do Rio de Janeiro 2018 - Premio...</p>
+CNPJ/CPF: 31.925.381/0001-43
 
-<p class="dou-paragraph">SOUZA BRASIL PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.925.381/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186062 - Festival Maria Clara
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Flavio Marcelo Ferreira
 
-<p class="dou-paragraph">186062 - Festival Maria Clara</p>
+CNPJ/CPF: 009.191.279-24
 
-<p class="dou-paragraph">Flavio Marcelo Ferreira</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 009.191.279-24</p>
+Prazo de Captação: 01/01/2019 à 12/02/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+165094 - Festival Nelson Rodrigues
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 12/02/2019</p>
+CNPJ/CPF: 09.535.973/0001-08
 
-<p class="dou-paragraph">165094 - Festival Nelson Rodrigues</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.535.973/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185690 - Festival Nipobrasileiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 79.140.315/0001-94
 
-<p class="dou-paragraph">185690 - Festival Nipobrasileiro</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 79.140.315/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+185558 - Festival Nordestino do Coco! Bate o bombo. Faz a roda. Bate o pé
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.704.447/0001-90
 
-<p class="dou-paragraph">185558 - Festival Nordestino do Coco! Bate o bombo. Faz a roda. Bate o pé</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.704.447/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+186195 - FESTIVAL PARAENSE 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MODE ON MARKETING PROMOCIONAL E CONSULTORIA EM EVENTOS LTDA-ME
 
-<p class="dou-paragraph">186195 - FESTIVAL PARAENSE 2019</p>
+CNPJ/CPF: 01.081.341/0001-00
 
-<p class="dou-paragraph">MODE ON MARKETING PROMOCIONAL E CONSULTORIA EM EVENTOS LTDA-ME</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.081.341/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+170352 - FESTLIP - Festival Internacional de Teatro da Língua Portuguesa - 9ª Edição 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 06.147.361/0001-41
 
-<p class="dou-paragraph">170352 - FESTLIP - Festival Internacional de Teatro da Língua Portuguesa - 9ª Edição 2017</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.147.361/0001-41</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163417 - FIM DE CASO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+CNPJ/CPF: 11.419.895/0001-10
 
-<p class="dou-paragraph">163417 - FIM DE CASO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.419.895/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185609 - FLORES DA ESTAÇÃO - O MUSICAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MUSICA & ACAO PRODUTORA LTDA - ME
 
-<p class="dou-paragraph">185609 - FLORES DA ESTAÇÃO - O MUSICAL</p>
+CNPJ/CPF: 03.155.681/0001-55
 
-<p class="dou-paragraph">MUSICA &amp; ACAO PRODUTORA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.155.681/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185542 - Floripa Teatro - 24º Festival Isnard Azevedo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 80.152.051/0001-78
 
-<p class="dou-paragraph">185542 - Floripa Teatro - 24º Festival Isnard Azevedo</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 80.152.051/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+165020 - FRAMES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SANDRO PAMPONET LEAL
 
-<p class="dou-paragraph">165020 - FRAMES</p>
+CNPJ/CPF: 009.664.945-39
 
-<p class="dou-paragraph">SANDRO PAMPONET LEAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 009.664.945-39</p>
+Prazo de Captação: 01/01/2019 à 13/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185192 - FRAMES CIRCULAÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 13/06/2019</p>
+BONEMER SERVICOS ARTISTICOS LTDA - ME
 
-<p class="dou-paragraph">185192 - FRAMES CIRCULAÇÃO</p>
+CNPJ/CPF: 13.185.508/0001-53
 
-<p class="dou-paragraph">BONEMER SERVICOS ARTISTICOS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.185.508/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164051 - Fuerza Bruta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rompecabezas Entretenimento
 
-<p class="dou-paragraph">164051 - Fuerza Bruta</p>
+CNPJ/CPF: 10.597.310/0001-99
 
-<p class="dou-paragraph">Rompecabezas Entretenimento</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.597.310/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185699 - G2 Cia de Dança - Circulação de Repertorio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG
 
-<p class="dou-paragraph">185699 - G2 Cia de Dança - Circulação de Repertorio</p>
+CNPJ/CPF: 09.234.896/0001-48
 
-<p class="dou-paragraph">ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.234.896/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185573 - Gala in Concert - Estrelas do Bolshoi e convidados
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CORVELLO SERVICOS DE PRODUCOES ARTISTICAS E CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">185573 - Gala in Concert - Estrelas do Bolshoi e convidados</p>
+CNPJ/CPF: 10.735.630/0001-68
 
-<p class="dou-paragraph">CORVELLO SERVICOS DE PRODUCOES ARTISTICAS E CULTURAIS LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.735.630/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+162241 - Gaúchos de Sul a Norte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+EDGAR DREHER NETO 01618401084
 
-<p class="dou-paragraph">162241 - Gaúchos de Sul a Norte</p>
+CNPJ/CPF: 21.539.025/0001-38
 
-<p class="dou-paragraph">EDGAR DREHER NETO 01618401084</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.539.025/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+163570 - Giradança 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.495.992/0001-40
 
-<p class="dou-paragraph">163570 - Giradança 2017</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.495.992/0001-40</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+186042 - Giradança 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+CNPJ/CPF: 09.495.992/0001-40
 
-<p class="dou-paragraph">186042 - Giradança 2019</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.495.992/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+186130 - Grande Arraia Circuito Junino Juiz de Fora
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUIZ ARLINDO BATISTA DE SOUZA
 
-<p class="dou-paragraph">186130 - Grande Arraia Circuito Junino Juiz de Fora</p>
+CNPJ/CPF: 07.938.648/0001-52
 
-<p class="dou-paragraph">LUIZ ARLINDO BATISTA DE SOUZA</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.938.648/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170515 - Grande Sertão Veredas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 15.156.700/0001-47
 
-<p class="dou-paragraph">170515 - Grande Sertão Veredas</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.156.700/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185164 - Grande Sertão: Veredas - Tour 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.546.135/0001-24
 
-<p class="dou-paragraph">185164 - Grande Sertão: Veredas - Tour 2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.546.135/0001-24</p>
+Prazo de Captação: 01/01/2019 à 04/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185928 - GREASE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/12/2019</p>
+4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &#x2013; ME
 
-<p class="dou-paragraph">185928 - GREASE</p>
+CNPJ/CPF: 11.063.027/0001-40
 
-<p class="dou-paragraph">4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.063.027/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164980 - Guerreiros 10 anos- Dança, Sonhos e Conquistas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.500.583/0001-97
 
-<p class="dou-paragraph">164980 - Guerreiros 10 anos- Dança, Sonhos e Conquistas</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.500.583/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186205 - HERÓIS NO CIRCO!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sheila Monteiro Vervloet
 
-<p class="dou-paragraph">186205 - HERÓIS NO CIRCO!</p>
+CNPJ/CPF: 088.091.368-10
 
-<p class="dou-paragraph">Sheila Monteiro Vervloet</p>
+Cidade: Itupeva - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 088.091.368-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itupeva - SP;</p>
+163284 - Histórias da Cléo PR2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.474.150/0001-86
 
-<p class="dou-paragraph">163284 - Histórias da Cléo PR2</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.474.150/0001-86</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170067 - Histórias que vieram de trem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+INCENTIVAR FOMENTO DE PROJETOS LTDA &#x2013; EPP
 
-<p class="dou-paragraph">170067 - Histórias que vieram de trem</p>
+CNPJ/CPF: 09.314.456/0001-09
 
-<p class="dou-paragraph">INCENTIVAR FOMENTO DE PROJETOS LTDA &amp;#x2013; EPP</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.314.456/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185284 - Hoje 219
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Chiquito e Bordoneio Ltda
 
-<p class="dou-paragraph">185284 - Hoje 219</p>
+CNPJ/CPF: 07.778.490/0001-09
 
-<p class="dou-paragraph">Chiquito e Bordoneio Ltda</p>
+Cidade: Erechim - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.778.490/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Erechim - RS;</p>
+170553 - Hollywood para circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SELENE & CIBELE PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">170553 - Hollywood para circulação</p>
+CNPJ/CPF: 05.954.775/0001-10
 
-<p class="dou-paragraph">SELENE &amp; CIBELE PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.954.775/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185283 - HOMO TAPIENS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ORQUESTRA BRASILEIRA DE SAPATEADO
 
-<p class="dou-paragraph">185283 - HOMO TAPIENS</p>
+CNPJ/CPF: 15.445.023/0001-87
 
-<p class="dou-paragraph">ORQUESTRA BRASILEIRA DE SAPATEADO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.445.023/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185474 - Human Capital - Espetáculo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M & M CULTURA E ARTE LTDA &#x2013; ME
 
-<p class="dou-paragraph">185474 - Human Capital - Espetáculo</p>
+CNPJ/CPF: 19.218.381/0001-08
 
-<p class="dou-paragraph">M &amp; M CULTURA E ARTE LTDA &amp;#x2013; ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.218.381/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+164471 - I Festival de Teatro de Rua Dona Zica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.238.035/0001-14
 
-<p class="dou-paragraph">164471 - I Festival de Teatro de Rua Dona Zica</p>
+Cidade: Navegantes - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.238.035/0001-14</p>
+Prazo de Captação: 01/01/2019 à 15/07/2019
 
-<p class="dou-paragraph">Cidade: Navegantes - SC;</p>
+185698 - II Festival de Teatro Instituto Casarão das Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/07/2019</p>
+CNPJ/CPF: 15.609.270/0001-71
 
-<p class="dou-paragraph">185698 - II Festival de Teatro Instituto Casarão das Artes</p>
+Cidade: Palmeira - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.609.270/0001-71</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Palmeira - PR;</p>
+160653 - II Festival Nacional de Circo Social e X Mostra de Circo de Toledo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 11.712.762/0001-37
 
-<p class="dou-paragraph">160653 - II Festival Nacional de Circo Social e X Mostra de Circo de Toledo</p>
+Cidade: Toledo - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.712.762/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Toledo - PR;</p>
+185884 - II Semana da Juventude Valenciana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FRANCISCO DADVI PEREIRA DA SILVA
 
-<p class="dou-paragraph">185884 - II Semana da Juventude Valenciana</p>
+CNPJ/CPF: 061.614.893-33
 
-<p class="dou-paragraph">FRANCISCO DADVI PEREIRA DA SILVA</p>
+Cidade: - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 061.614.893-33</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - PI;</p>
+164937 - Incubadora de Grupos Teatrais Os Geraldos - Limeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+Os Geraldos Teatro Ltda - ME
 
-<p class="dou-paragraph">164937 - Incubadora de Grupos Teatrais Os Geraldos - Limeira</p>
+CNPJ/CPF: 22.156.953/0001-86
 
-<p class="dou-paragraph">Os Geraldos Teatro Ltda - ME</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.156.953/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185488 - INDEPENDENTE TRICOLOR - CARNAVAL 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+G.R.C. ESCOLA DE SAMBA INDEPENDENTE TRICOLOR
 
-<p class="dou-paragraph">185488 - INDEPENDENTE TRICOLOR - CARNAVAL 2019</p>
+CNPJ/CPF: 15.006.616/0001-47
 
-<p class="dou-paragraph">G.R.C. ESCOLA DE SAMBA INDEPENDENTE TRICOLOR</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.006.616/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185420 - Infância, natureza e arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+D W R SOM E LUZ PRODUCOES CULTURAIS LTDA ME
 
-<p class="dou-paragraph">185420 - Infância, natureza e arte</p>
+CNPJ/CPF: 08.469.718/0001-33
 
-<p class="dou-paragraph">D W R SOM E LUZ PRODUCOES CULTURAIS LTDA ME</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.469.718/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+162184 - Instituto Ruda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO RUDA
 
-<p class="dou-paragraph">162184 - Instituto Ruda</p>
+CNPJ/CPF: 24.547.238/0001-08
 
-<p class="dou-paragraph">INSTITUTO RUDA</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.547.238/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+160741 - INTERATOS - Mostra e Formação Permanente de Teatro, Dança e Circo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Grupo de Teatro Lavoura
 
-<p class="dou-paragraph">160741 - INTERATOS - Mostra e Formação Permanente de Teatro, Dança e Circo</p>
+CNPJ/CPF: 10.394.455/0001-92
 
-<p class="dou-paragraph">Grupo de Teatro Lavoura</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.394.455/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+163268 - Isso é Bossa Nova
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 08.668.822/0001-57
 
-<p class="dou-paragraph">163268 - Isso é Bossa Nova</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.668.822/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185601 - Itinerância Espetáculos Núcleo Luz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA
 
-<p class="dou-paragraph">185601 - Itinerância Espetáculos Núcleo Luz</p>
+CNPJ/CPF: 00.894.851/0001-25
 
-<p class="dou-paragraph">POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.894.851/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186187 - Jaguariúna Hip Hop
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GAGNANT PRODUCOES, SERVICOS E EVENTOS EIRELI
 
-<p class="dou-paragraph">186187 - Jaguariúna Hip Hop</p>
+CNPJ/CPF: 11.410.969/0001-57
 
-<p class="dou-paragraph">GAGNANT PRODUCOES, SERVICOS E EVENTOS EIRELI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.410.969/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160203 - Jenufa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Tema Eventos Culturais Ltda
 
-<p class="dou-paragraph">160203 - Jenufa</p>
+CNPJ/CPF: 97.453.393/0001-20
 
-<p class="dou-paragraph">Tema Eventos Culturais Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.453.393/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185572 - JOÃO DO VALE, O MUSICAL - Projeto de Circulação Nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 07.060.718/0001-12
 
-<p class="dou-paragraph">185572 - JOÃO DO VALE, O MUSICAL - Projeto de Circulação Nacional</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.060.718/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+1511196 - Jogo do Poder
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">1511196 - Jogo do Poder</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185870 - JORNADA CULTURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+LISBOA & ROCHA CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">185870 - JORNADA CULTURAL</p>
+CNPJ/CPF: 07.420.116/0001-29
 
-<p class="dou-paragraph">LISBOA &amp; ROCHA CONSULTORIA LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.420.116/0001-29</p>
+Prazo de Captação: 01/01/2019 à 28/03/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161769 - José O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/03/2019</p>
+CNPJ/CPF: 11.416.452/0001-75
 
-<p class="dou-paragraph">161769 - José O Musical</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.416.452/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185566 - Juntos Pode Crer
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Luciana Andrade de Souza
 
-<p class="dou-paragraph">185566 - Juntos Pode Crer</p>
+CNPJ/CPF: 250.213.788-80
 
-<p class="dou-paragraph">Luciana Andrade de Souza</p>
+Cidade: Ubatuba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 250.213.788-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ubatuba - SP;</p>
+186046 - Jurado de Morte Por Mim Mesmo - estreia nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.847.918/0001-10
 
-<p class="dou-paragraph">186046 - Jurado de Morte Por Mim Mesmo - estreia nacional</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.847.918/0001-10</p>
+Prazo de Captação: 01/01/2019 à 01/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185445 - Juro que vi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/11/2019</p>
+CNPJ/CPF: 14.219.428/0001-34
 
-<p class="dou-paragraph">185445 - Juro que vi</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.219.428/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185180 - Juruti Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.758.282/0001-70
 
-<p class="dou-paragraph">185180 - Juruti Cultural</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.758.282/0001-70</p>
+Prazo de Captação: 01/01/2019 à 16/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+179315 - Juventude em Cena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/12/2019</p>
+Violeta Vaz Penna 03257906633
 
-<p class="dou-paragraph">179315 - Juventude em Cena</p>
+CNPJ/CPF: 18.646.710/0001-59
 
-<p class="dou-paragraph">Violeta Vaz Penna 03257906633</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.646.710/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186055 - Kerb de São Miguel - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.918.476/0001-79
 
-<p class="dou-paragraph">186055 - Kerb de São Miguel - 2019</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.918.476/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+186193 - KISS ME KATE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MONARCA PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">186193 - KISS ME KATE</p>
+CNPJ/CPF: 12.600.779/0001-65
 
-<p class="dou-paragraph">MONARCA PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.600.779/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185475 - K-TOUR 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PALK ENTERTAINMENT PRODUTORA, ORGANIZADORA E REPRESENTACAO DE EVENTOS E ARTISTAS LTDA.
 
-<p class="dou-paragraph">185475 - K-TOUR 2019</p>
+CNPJ/CPF: 32.001.081/0001-30
 
-<p class="dou-paragraph">PALK ENTERTAINMENT PRODUTORA, ORGANIZADORA E REPRESENTACAO DE EVENTOS E ARTISTAS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 32.001.081/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164371 - KURT & SID
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 22.741.197/0001-52
 
-<p class="dou-paragraph">164371 - KURT &amp; SID</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.741.197/0001-52</p>
+Prazo de Captação: 01/01/2019 à 16/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186047 - La Confeitarie
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/12/2019</p>
+Tai Montana
 
-<p class="dou-paragraph">186047 - La Confeitarie</p>
+CNPJ/CPF: 367.556.168-26
 
-<p class="dou-paragraph">Tai Montana</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 367.556.168-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162008 - LA TRAVIATA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HECKER PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">162008 - LA TRAVIATA</p>
+CNPJ/CPF: 18.966.672/0001-11
 
-<p class="dou-paragraph">HECKER PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.966.672/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186048 - Lajeado Brilha 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAMARA DE DIRIGENTES LOJISTAS DE LAJEADO
 
-<p class="dou-paragraph">186048 - Lajeado Brilha 2019</p>
+CNPJ/CPF: 91.166.801/0001-87
 
-<p class="dou-paragraph">CAMARA DE DIRIGENTES LOJISTAS DE LAJEADO</p>
+Cidade: Lajeado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 91.166.801/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lajeado - RS;</p>
+160848 - Las Heridas Del Viento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SABIOS PROJETOS E PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">160848 - Las Heridas Del Viento</p>
+CNPJ/CPF: 06.751.480/0001-09
 
-<p class="dou-paragraph">SABIOS PROJETOS E PRODUCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.751.480/0001-09</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170421 - LAVAGEM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Komedi Editora e Comercio LTDA EPP
 
-<p class="dou-paragraph">170421 - LAVAGEM</p>
+CNPJ/CPF: 71.743.611/0002-59
 
-<p class="dou-paragraph">Komedi Editora e Comercio LTDA EPP</p>
+Cidade: Barueri - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.743.611/0002-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barueri - SP;</p>
+162279 - Lembranças de Pina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Atelier Cultural Ltda
 
-<p class="dou-paragraph">162279 - Lembranças de Pina</p>
+CNPJ/CPF: 03.591.108/0001-94
 
-<p class="dou-paragraph">Atelier Cultural Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.591.108/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+165053 - Lembro todo dia de Você
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Claudia Miranda
 
-<p class="dou-paragraph">165053 - Lembro todo dia de Você</p>
+CNPJ/CPF: 11.107.036/0001-95
 
-<p class="dou-paragraph">Claudia Miranda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.107.036/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163704 - Lendas da Natureza
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO ARTISTICA LAURA SAVLIS
 
-<p class="dou-paragraph">163704 - Lendas da Natureza</p>
+CNPJ/CPF: 10.621.204/0001-01
 
-<p class="dou-paragraph">ASSOCIACAO ARTISTICA LAURA SAVLIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.621.204/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1511081 - Lendo e Revivendo Stefan Zweig
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.117.981/0001-14
 
-<p class="dou-paragraph">1511081 - Lendo e Revivendo Stefan Zweig</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.117.981/0001-14</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185482 - Leréias - Histórias contadas por eles mesmos (Temporada RJ e SP)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+DECINCO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185482 - Leréias - Histórias contadas por eles mesmos (Temporada RJ e SP)</p>
+CNPJ/CPF: 08.798.049/0001-43
 
-<p class="dou-paragraph">DECINCO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.798.049/0001-43</p>
+Prazo de Captação: 01/01/2019 à 22/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170443 - LONA DE CULTURA E ARTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 22/12/2019</p>
+J.E. PRODUCOES E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">170443 - LONA DE CULTURA E ARTE</p>
+CNPJ/CPF: 11.193.814/0001-06
 
-<p class="dou-paragraph">J.E. PRODUCOES E EVENTOS LTDA - ME</p>
+Cidade: Serra - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.193.814/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Serra - ES;</p>
+185320 - Longa Jornada Noite Adentro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MORENTEFORTE COMUNICACOES LTDA
 
-<p class="dou-paragraph">185320 - Longa Jornada Noite Adentro</p>
+CNPJ/CPF: 55.236.483/0001-10
 
-<p class="dou-paragraph">MORENTEFORTE COMUNICACOES LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 55.236.483/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170367 - Lua de Cetim
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">170367 - Lua de Cetim</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185682 - Luiz e Nazinha - Luiz Gonzaga para Crianças (circulação)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.051.150/0001-76
 
-<p class="dou-paragraph">185682 - Luiz e Nazinha - Luiz Gonzaga para Crianças (circulação)</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.051.150/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170440 - LÚMINA CURITYBA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GENERICKA PUBLICIDADE E PROPAGANDA LTDA. - EPP
 
-<p class="dou-paragraph">170440 - LÚMINA CURITYBA</p>
+CNPJ/CPF: 06.889.843/0001-77
 
-<p class="dou-paragraph">GENERICKA PUBLICIDADE E PROPAGANDA LTDA. - EPP</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.889.843/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164841 - LUZ DIAMANTE - OFICINAS DE ARTE CÊNICAS ANO I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NUCLEO GOUDISHANKA DE DESENVOLVIMENTO DO SER
 
-<p class="dou-paragraph">164841 - LUZ DIAMANTE - OFICINAS DE ARTE CÊNICAS ANO I</p>
+CNPJ/CPF: 16.722.885/0001-72
 
-<p class="dou-paragraph">NUCLEO GOUDISHANKA DE DESENVOLVIMENTO DO SER</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.722.885/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185294 - Madalenas da Paixão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.911.352/0001-06
 
-<p class="dou-paragraph">185294 - Madalenas da Paixão</p>
+Cidade: Olinda - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.911.352/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Olinda - PE;</p>
+165077 - MADAME SANDONI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GABRIELA JOB DI LACCIO 59953039020
 
-<p class="dou-paragraph">165077 - MADAME SANDONI</p>
+CNPJ/CPF: 25.385.569/0001-43
 
-<p class="dou-paragraph">GABRIELA JOB DI LACCIO 59953039020</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.385.569/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+185530 - Madames
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">185530 - Madames</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170457 - Mãe Coragem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.196.419/0001-02
 
-<p class="dou-paragraph">170457 - Mãe Coragem</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.196.419/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162068 - Mães e Filhos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HENRIQUE BENJAMIN - ME
 
-<p class="dou-paragraph">162068 - Mães e Filhos</p>
+CNPJ/CPF: 13.889.620/0001-75
 
-<p class="dou-paragraph">HENRIQUE BENJAMIN - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.889.620/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185520 - Magia de Natal 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.668.225/0001-74
 
-<p class="dou-paragraph">185520 - Magia de Natal 2019</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.668.225/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185163 - Maior Aula Cultural do Planeta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RHIZOMA TECNOLOGIA DA INFORMACAO LTDA
 
-<p class="dou-paragraph">185163 - Maior Aula Cultural do Planeta</p>
+CNPJ/CPF: 20.444.387/0001-82
 
-<p class="dou-paragraph">RHIZOMA TECNOLOGIA DA INFORMACAO LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.444.387/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185557 - MAKURU - um musical de ninar (Temporada SP)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 02.749.637/0001-00
 
-<p class="dou-paragraph">185557 - MAKURU - um musical de ninar (Temporada SP)</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.749.637/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511210 - Malala, a menina que queria ir pra escola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CURIOSA PRODUCOES CULTURAIS LTDA
 
-<p class="dou-paragraph">1511210 - Malala, a menina que queria ir pra escola</p>
+CNPJ/CPF: 22.290.883/0001-54
 
-<p class="dou-paragraph">CURIOSA PRODUCOES CULTURAIS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.290.883/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185808 - MAMMA MIA 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+BALTHAZAR M&B PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">185808 - MAMMA MIA 2019</p>
+CNPJ/CPF: 31.258.625/0001-81
 
-<p class="dou-paragraph">BALTHAZAR M&amp;B PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.258.625/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161892 - Manutenção da Companhia Aplauso 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Stimulu Brasil
 
-<p class="dou-paragraph">161892 - Manutenção da Companhia Aplauso 2016</p>
+CNPJ/CPF: 06.245.887/0001-64
 
-<p class="dou-paragraph">Instituto Stimulu Brasil</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.245.887/0001-64</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186091 - MANUTENÇÃO E TEMPORADA DE CIRCULAÇÃO DA COMPANHIA ECLIPSE CULTURA E ARTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+A. C. R. SILVA
 
-<p class="dou-paragraph">186091 - MANUTENÇÃO E TEMPORADA DE CIRCULAÇÃO DA COMPANHIA ECLIPSE CULTURA E ARTE</p>
+CNPJ/CPF: 06.999.279/0001-45
 
-<p class="dou-paragraph">A. C. R. SILVA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.999.279/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+158745 - Marabá - ?em busca da nossa identidade ?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.782.447/0001-74
 
-<p class="dou-paragraph">158745 - Marabá - ?em busca da nossa identidade ?</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.782.447/0001-74</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+185893 - Marca 175
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Paloma Dantas da Silva
 
-<p class="dou-paragraph">185893 - Marca 175</p>
+CNPJ/CPF: 118.758.887-30
 
-<p class="dou-paragraph">Paloma Dantas da Silva</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 118.758.887-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185878 - MARIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Roberto Carlos Moretto
 
-<p class="dou-paragraph">185878 - MARIAS</p>
+CNPJ/CPF: 107.682.828-02
 
-<p class="dou-paragraph">Roberto Carlos Moretto</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 107.682.828-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185392 - MAURICIO E OS IMAGINARIOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MIM PRODUCOES CULTURAIS LTDA.
 
-<p class="dou-paragraph">185392 - MAURICIO E OS IMAGINARIOS</p>
+CNPJ/CPF: 24.854.460/0001-45
 
-<p class="dou-paragraph">MIM PRODUCOES CULTURAIS LTDA.</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.854.460/0001-45</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161751 - Mazombo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 10.327.941/0001-98
 
-<p class="dou-paragraph">161751 - Mazombo</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.327.941/0001-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+170481 - Medeia - de Consuelo de Castro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.196.419/0001-02
 
-<p class="dou-paragraph">170481 - Medeia - de Consuelo de Castro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.196.419/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185442 - Meierhold - Circulação Sul e Sudeste
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185442 - Meierhold - Circulação Sul e Sudeste</p>
+CNPJ/CPF: 01.850.913/0001-60
 
-<p class="dou-paragraph">TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.850.913/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161852 - MENINOS DE PÉ NO CHÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 801.642.691-34
 
-<p class="dou-paragraph">161852 - MENINOS DE PÉ NO CHÃO</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 801.642.691-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185926 - Mercado do Oriente - Feira Multicultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EVANIA DOS SANTOS JACOBINO
 
-<p class="dou-paragraph">185926 - Mercado do Oriente - Feira Multicultural</p>
+CNPJ/CPF: 102.196.208-22
 
-<p class="dou-paragraph">EVANIA DOS SANTOS JACOBINO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 102.196.208-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185048 - Merlin Turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AVENTURA TEATROS LTDA
 
-<p class="dou-paragraph">185048 - Merlin Turnê</p>
+CNPJ/CPF: 13.310.565/0001-17
 
-<p class="dou-paragraph">AVENTURA TEATROS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.565/0001-17</p>
+Prazo de Captação: 01/01/2019 à 08/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164338 - Mescla Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 08/05/2019</p>
+CNPJ/CPF: 20.453.342/0001-74
 
-<p class="dou-paragraph">164338 - Mescla Cultura</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.453.342/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164511 - Metamorfismo: O Tesouro e a Maldição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.308.397/0001-01
 
-<p class="dou-paragraph">164511 - Metamorfismo: O Tesouro e a Maldição</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.308.397/0001-01</p>
+Prazo de Captação: 01/01/2019 à 03/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185535 - Meu Amigo Plutão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 03/06/2019</p>
+PRIMAVERA PRODUCOES EIRELI
 
-<p class="dou-paragraph">185535 - Meu Amigo Plutão</p>
+CNPJ/CPF: 28.802.943/0001-57
 
-<p class="dou-paragraph">PRIMAVERA PRODUCOES EIRELI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.802.943/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185521 - Meu nome não é Gal
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.467.181/0001-87
 
-<p class="dou-paragraph">185521 - Meu nome não é Gal</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.467.181/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163839 - MEU PAI É UM HOMEM PÁSSARO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+SABIOS PROJETOS E PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">163839 - MEU PAI É UM HOMEM PÁSSARO</p>
+CNPJ/CPF: 06.751.480/0001-09
 
-<p class="dou-paragraph">SABIOS PROJETOS E PRODUCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.751.480/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185674 - Meus Lábios se Mexem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.003.561/0001-56
 
-<p class="dou-paragraph">185674 - Meus Lábios se Mexem</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.003.561/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185727 - Miele - O Showman do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CULTURA INVEST LTDA ME
 
-<p class="dou-paragraph">185727 - Miele - O Showman do Brasil</p>
+CNPJ/CPF: 03.584.714/0001-82
 
-<p class="dou-paragraph">CULTURA INVEST LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.584.714/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185379 - Milagre de São Resíduos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Engenheiros da Comedia Producoes - Eireli - Epp
 
-<p class="dou-paragraph">185379 - Milagre de São Resíduos</p>
+CNPJ/CPF: 17.680.368/0001-40
 
-<p class="dou-paragraph">Engenheiros da Comedia Producoes - Eireli - Epp</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.680.368/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170018 - MINHA ESTRELA DALVA - 100 anos de Rainha da Voz, Dalva de Oliveira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 51.761.260/0001-10
 
-<p class="dou-paragraph">170018 - MINHA ESTRELA DALVA - 100 anos de Rainha da Voz, Dalva de Oliveira</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.761.260/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510430 - Minha Vida Daria um Bolero
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESTUPIDO CUPIDO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">1510430 - Minha Vida Daria um Bolero</p>
+CNPJ/CPF: 52.576.691/0001-70
 
-<p class="dou-paragraph">ESTUPIDO CUPIDO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 52.576.691/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185872 - Mini-Circo Itinerante - turnê pelo Estado do Rio de Janeiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.751.513/0001-37
 
-<p class="dou-paragraph">185872 - Mini-Circo Itinerante - turnê pelo Estado do Rio de Janeiro</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.751.513/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160338 - Miscelânea Popular
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.659.328/0001-66
 
-<p class="dou-paragraph">160338 - Miscelânea Popular</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.659.328/0001-66</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+170536 - MISSÃO SUPER SECRETA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 11.414.424/0001-19
 
-<p class="dou-paragraph">170536 - MISSÃO SUPER SECRETA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.414.424/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185441 - Mistério a Bordo 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Elza Miranda Cavalcante Fonseca
 
-<p class="dou-paragraph">185441 - Mistério a Bordo 2</p>
+CNPJ/CPF: 434.603.721-68
 
-<p class="dou-paragraph">Elza Miranda Cavalcante Fonseca</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 434.603.721-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+186118 - Montagem do espetáculo A SETE CHAVES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 919.783.007-00
 
-<p class="dou-paragraph">186118 - Montagem do espetáculo A SETE CHAVES</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 919.783.007-00</p>
+Prazo de Captação: 01/01/2019 à 14/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185198 - MONTAGEM E CIRCULAÇÃO DO ESPETÁCULO - A CONSTRUÇÃO DE UM BABACA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/10/2019</p>
+CNPJ/CPF: 075.773.576-26
 
-<p class="dou-paragraph">185198 - MONTAGEM E CIRCULAÇÃO DO ESPETÁCULO - A CONSTRUÇÃO DE UM BABACA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 075.773.576-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185672 - Montagem e estreia do espetáculo: Firmes Destilados - Arande Coletivo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Laura Bastos Pimenta Neves
 
-<p class="dou-paragraph">185672 - Montagem e estreia do espetáculo: Firmes Destilados - Arande Coletivo</p>
+CNPJ/CPF: 002.303.846-25
 
-<p class="dou-paragraph">Laura Bastos Pimenta Neves</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 002.303.846-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+170569 - Mostra Cia K.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.913.817/0001-89
 
-<p class="dou-paragraph">170569 - Mostra Cia K.</p>
+Cidade: Cotia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.913.817/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cotia - SP;</p>
+160022 - MOSTRA CULTURAL DA FESTA DA BERGAMOTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.509.261/0001-58
 
-<p class="dou-paragraph">160022 - MOSTRA CULTURAL DA FESTA DA BERGAMOTA</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.509.261/0001-58</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+186194 - Mostra de Arte e Cultura na FEISMA 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CHILI PRODUCOES CULTURAIS LTDA. - ME
 
-<p class="dou-paragraph">186194 - Mostra de Arte e Cultura na FEISMA 2019</p>
+CNPJ/CPF: 09.110.918/0001-68
 
-<p class="dou-paragraph">CHILI PRODUCOES CULTURAIS LTDA. - ME</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.110.918/0001-68</p>
+Prazo de Captação: 01/01/2019 à 17/11/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+164891 - Mostra de Artes Cicuito da Maré 2017\\2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/11/2019</p>
+CNPJ/CPF: 04.647.273/0001-83
 
-<p class="dou-paragraph">164891 - Mostra de Artes Cicuito da Maré 2017\2018</p>
+Cidade: Antonina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.647.273/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Antonina - PR;</p>
+185696 - Mostra de artes de Itaboraí (Nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 13.659.328/0001-66
 
-<p class="dou-paragraph">185696 - Mostra de artes de Itaboraí (Nome provisório)</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.659.328/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+159490 - MOSTRA DE PEÇAS INFANTIS - MOPI 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+RUBIM PRODUCOES CULTURAIS E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">159490 - MOSTRA DE PEÇAS INFANTIS - MOPI 2017</p>
+CNPJ/CPF: 04.823.360/0001-44
 
-<p class="dou-paragraph">RUBIM PRODUCOES CULTURAIS E EVENTOS LTDA - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.823.360/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185103 - MOSTRA DE TEATRO CRIARTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+elizeu candido rodrigues
 
-<p class="dou-paragraph">185103 - MOSTRA DE TEATRO CRIARTE</p>
+CNPJ/CPF: 054.676.606-40
 
-<p class="dou-paragraph">elizeu candido rodrigues</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 054.676.606-40</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186056 - Mostra de teatro e palestras sobre o Sebastianismo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Edinilson Mota Dias
 
-<p class="dou-paragraph">186056 - Mostra de teatro e palestras sobre o Sebastianismo</p>
+CNPJ/CPF: 424.506.405-68
 
-<p class="dou-paragraph">Edinilson Mota Dias</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 424.506.405-68</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+186117 - Mostra de Teatro Popular
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 44.081.933/0001-26
 
-<p class="dou-paragraph">186117 - Mostra de Teatro Popular</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 44.081.933/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164081 - Mostra Paranaense de Dança - 10 Anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG
 
-<p class="dou-paragraph">164081 - Mostra Paranaense de Dança - 10 Anos</p>
+CNPJ/CPF: 09.234.896/0001-48
 
-<p class="dou-paragraph">ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.234.896/0001-48</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170472 - MOSTRA VERÃO 2018 UM MAR DE CULTURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+INSTITUTO MEIO-COM - VALORES INTEGRADOS NO DESENVOLVIMENTO AMBIENTAL E SOCIAL
 
-<p class="dou-paragraph">170472 - MOSTRA VERÃO 2018 UM MAR DE CULTURA</p>
+CNPJ/CPF: 07.354.446/0001-63
 
-<p class="dou-paragraph">INSTITUTO MEIO-COM - VALORES INTEGRADOS NO DESENVOLVIMENTO AMBIENTAL E SOCIAL</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.354.446/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+185459 - Movimenta SESIMINAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.773.834/0074-83
 
-<p class="dou-paragraph">185459 - Movimenta SESIMINAS</p>
+Cidade: Uberaba - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.773.834/0074-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Uberaba - MG;</p>
+186250 - Movimento Teatro pela Educação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MILENA RIBEIRO TEIXEIRA GOMES
 
-<p class="dou-paragraph">186250 - Movimento Teatro pela Educação</p>
+CNPJ/CPF: 032.261.685-92
 
-<p class="dou-paragraph">MILENA RIBEIRO TEIXEIRA GOMES</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 032.261.685-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+170571 - Muito mais Maia para Viver
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+RICARDI BUENO
 
-<p class="dou-paragraph">170571 - Muito mais Maia para Viver</p>
+CNPJ/CPF: 305.877.038-30
 
-<p class="dou-paragraph">RICARDI BUENO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 305.877.038-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164480 - Mulher Invisível
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CMX ASSOCIADOS LTDA ME
 
-<p class="dou-paragraph">164480 - Mulher Invisível</p>
+CNPJ/CPF: 13.637.185/0001-91
 
-<p class="dou-paragraph">CMX ASSOCIADOS LTDA ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.637.185/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162376 - Multiplicando o Saber
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS ALBERTO KLEIN CURTO ARTES - ME
 
-<p class="dou-paragraph">162376 - Multiplicando o Saber</p>
+CNPJ/CPF: 94.623.477/0001-77
 
-<p class="dou-paragraph">CARLOS ALBERTO KLEIN CURTO ARTES - ME</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 94.623.477/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+164053 - Mundo Animal de Bibi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sopa Editora e Produtora Ltda - ME
 
-<p class="dou-paragraph">164053 - Mundo Animal de Bibi</p>
+CNPJ/CPF: 08.277.593/0001-40
 
-<p class="dou-paragraph">Sopa Editora e Produtora Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.277.593/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164564 - Musical Circense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.665.972/0001-03
 
-<p class="dou-paragraph">164564 - Musical Circense</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.665.972/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186039 - MUSICAL DON DILLINGER - NOSSA HISTÓRIA COM O ROCK
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MAXSUEL DO NASCIMENTO OLIVEIRA
 
-<p class="dou-paragraph">186039 - MUSICAL DON DILLINGER - NOSSA HISTÓRIA COM O ROCK</p>
+CNPJ/CPF: 894.023.161-91
 
-<p class="dou-paragraph">MAXSUEL DO NASCIMENTO OLIVEIRA</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 894.023.161-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+165012 - Musical Infantil Monteiro Lobato
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernanda Paulo Marques
 
-<p class="dou-paragraph">165012 - Musical Infantil Monteiro Lobato</p>
+CNPJ/CPF: 400.662.328-30
 
-<p class="dou-paragraph">Fernanda Paulo Marques</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 400.662.328-30</p>
+Prazo de Captação: 01/01/2019 à 02/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185603 - Musical Minha Vida Sertaneja
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/05/2019</p>
+MURILLO GARCIA DE ABREU
 
-<p class="dou-paragraph">185603 - Musical Minha Vida Sertaneja</p>
+CNPJ/CPF: 457.332.208-64
 
-<p class="dou-paragraph">MURILLO GARCIA DE ABREU</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 457.332.208-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+170303 - Na Cola do Sapateado, viajando pelo Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CINELANDIA BRASIL PRODUCOES ARTISTICAS LTDA. - ME
 
-<p class="dou-paragraph">170303 - Na Cola do Sapateado, viajando pelo Brasil</p>
+CNPJ/CPF: 04.864.145/0001-91
 
-<p class="dou-paragraph">CINELANDIA BRASIL PRODUCOES ARTISTICAS LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.864.145/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185680 - NA ESSÊNCIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185680 - NA ESSÊNCIA</p>
+CNPJ/CPF: 07.923.695/0001-22
 
-<p class="dou-paragraph">VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.923.695/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185228 - Na Mão de Deus (Hand to God)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.428.474/0001-88
 
-<p class="dou-paragraph">185228 - Na Mão de Deus (Hand to God)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.428.474/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185586 - Na Pele - Um Musical Off-Broadway
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &#x2013; ME
 
-<p class="dou-paragraph">185586 - Na Pele - Um Musical Off-Broadway</p>
+CNPJ/CPF: 11.063.027/0001-40
 
-<p class="dou-paragraph">4 ACT PERFORMING ARTS ATIVIDADES ARTISTICAS LTDA &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.063.027/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162416 - Natal Gaúcho em Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lindonor de Almeida Oliveira
 
-<p class="dou-paragraph">162416 - Natal Gaúcho em Dança</p>
+CNPJ/CPF: 473.658.110-72
 
-<p class="dou-paragraph">Lindonor de Almeida Oliveira</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 473.658.110-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+186036 - NATAL ILUMINADO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GUAIMBE BUREAU DE CULTURA LTDA &#x2013; EPP
 
-<p class="dou-paragraph">186036 - NATAL ILUMINADO</p>
+CNPJ/CPF: 09.074.835/0001-60
 
-<p class="dou-paragraph">GUAIMBE BUREAU DE CULTURA LTDA &amp;#x2013; EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.074.835/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163609 - Natal Literario Vila Jensen II
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rosane Ballmann
 
-<p class="dou-paragraph">163609 - Natal Literario Vila Jensen II</p>
+CNPJ/CPF: 593.294.089-15
 
-<p class="dou-paragraph">Rosane Ballmann</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 593.294.089-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185484 - Nau 25 anos - circulação A.N.J.O.S
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Alvaro Jose Lobao de Barcellos
 
-<p class="dou-paragraph">185484 - Nau 25 anos - circulação A.N.J.O.S</p>
+CNPJ/CPF: 17.140.600/0001-58
 
-<p class="dou-paragraph">Alvaro Jose Lobao de Barcellos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.140.600/0001-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185602 - Negócio de Família
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185602 - Negócio de Família</p>
+CNPJ/CPF: 00.149.994/0001-02
 
-<p class="dou-paragraph">ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.149.994/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185393 - Neyla
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AVENTURA TEATROS LTDA
 
-<p class="dou-paragraph">185393 - Neyla</p>
+CNPJ/CPF: 13.310.565/0001-17
 
-<p class="dou-paragraph">AVENTURA TEATROS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.565/0001-17</p>
+Prazo de Captação: 01/01/2019 à 01/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164282 - No Rasto de Jorge
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/11/2019</p>
+Douglas Rodrigues Novais
 
-<p class="dou-paragraph">164282 - No Rasto de Jorge</p>
+CNPJ/CPF: 215.120.728-50
 
-<p class="dou-paragraph">Douglas Rodrigues Novais</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 215.120.728-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+184958 - Nos Arraiás da Memória - 10 anos da Flor Mandacaru
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.062.745/0001-52
 
-<p class="dou-paragraph">184958 - Nos Arraiás da Memória - 10 anos da Flor Mandacaru</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.062.745/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+186196 - NOS TEMPOS DA JOVEM GUARDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS ALBERTO MONIZ PERTRINI
 
-<p class="dou-paragraph">186196 - NOS TEMPOS DA JOVEM GUARDA</p>
+CNPJ/CPF: 687.996.758-20
 
-<p class="dou-paragraph">CARLOS ALBERTO MONIZ PERTRINI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 687.996.758-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159548 - NOSSO ELO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CULTURA E CONVENCOES PRODUCOES ARTISTICAS LTDA - EPP
 
-<p class="dou-paragraph">159548 - NOSSO ELO</p>
+CNPJ/CPF: 09.152.241/0001-20
 
-<p class="dou-paragraph">CULTURA E CONVENCOES PRODUCOES ARTISTICAS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.152.241/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186217 - NOSTRADAMUS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ANA PATRICIA VAZ MANSO 45901279468
 
-<p class="dou-paragraph">186217 - NOSTRADAMUS</p>
+CNPJ/CPF: 30.743.005/0001-75
 
-<p class="dou-paragraph">ANA PATRICIA VAZ MANSO 45901279468</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.743.005/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+163395 - Nova Era
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GRES PIRATAS DA BATUCADA
 
-<p class="dou-paragraph">163395 - Nova Era</p>
+CNPJ/CPF: 01.620.254/0001-75
 
-<p class="dou-paragraph">GRES PIRATAS DA BATUCADA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.620.254/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+162124 - Nucleo de Artes Cênicas Sebastian- plano Anual 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 05.571.251/0001-40
 
-<p class="dou-paragraph">162124 - Nucleo de Artes Cênicas Sebastian- plano Anual 2017</p>
+Cidade: Barueri - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.571.251/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barueri - SP;</p>
+170185 - O Afiador de Penas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Quizomba Arte e Cena Ltda.
 
-<p class="dou-paragraph">170185 - O Afiador de Penas</p>
+CNPJ/CPF: 04.376.457/0001-56
 
-<p class="dou-paragraph">Quizomba Arte e Cena Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.376.457/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185280 - O Astronauta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAJA PRODUCOES ARTISTICAS LTDA-ME
 
-<p class="dou-paragraph">185280 - O Astronauta</p>
+CNPJ/CPF: 10.673.790/0001-20
 
-<p class="dou-paragraph">CAJA PRODUCOES ARTISTICAS LTDA-ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.673.790/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186202 - O AUTO DA PAIXÃO DE CRISTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.189.780/0001-86
 
-<p class="dou-paragraph">186202 - O AUTO DA PAIXÃO DE CRISTO</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.189.780/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+158568 - O Auto do Reino do Sol
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP
 
-<p class="dou-paragraph">158568 - O Auto do Reino do Sol</p>
+CNPJ/CPF: 00.185.247/0001-20
 
-<p class="dou-paragraph">SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.185.247/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185277 - O BECO (TITULO PROVISÓRIO)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.346.382/0001-96
 
-<p class="dou-paragraph">185277 - O BECO (TITULO PROVISÓRIO)</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.346.382/0001-96</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163719 - O Bem-Amado - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.268.090/0001-69
 
-<p class="dou-paragraph">163719 - O Bem-Amado - O Musical</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.268.090/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170540 - O Choro de Pixinguinha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.756.404/0001-00
 
-<p class="dou-paragraph">170540 - O Choro de Pixinguinha</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.756.404/0001-00</p>
+Prazo de Captação: 01/01/2019 à 28/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170306 - O Colecionador de Histórias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/06/2019</p>
+Luthero Renato de Almeida
 
-<p class="dou-paragraph">170306 - O Colecionador de Histórias</p>
+CNPJ/CPF: 064.787.869-00
 
-<p class="dou-paragraph">Luthero Renato de Almeida</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 064.787.869-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185679 - O CONTRABAIXO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.078.826/0001-90
 
-<p class="dou-paragraph">185679 - O CONTRABAIXO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.078.826/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511049 - O CORPO HUMANO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ORGANIZACAO CULTURAL SOCIAL AMBIENTAL AGUA DOCE
 
-<p class="dou-paragraph">1511049 - O CORPO HUMANO</p>
+CNPJ/CPF: 05.936.231/0001-25
 
-<p class="dou-paragraph">ORGANIZACAO CULTURAL SOCIAL AMBIENTAL AGUA DOCE</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.936.231/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+162478 - O CORRUPTO - Temporada Paulista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 20.051.516/0001-72
 
-<p class="dou-paragraph">162478 - O CORRUPTO - Temporada Paulista</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.051.516/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185527 - O DESPERTAR DA PRIMAVERA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BALTHAZAR M&B PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">185527 - O DESPERTAR DA PRIMAVERA</p>
+CNPJ/CPF: 31.258.625/0001-81
 
-<p class="dou-paragraph">BALTHAZAR M&amp;B PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.258.625/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160644 - O Empresário de Izmir
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.708.839/0001-03
 
-<p class="dou-paragraph">160644 - O Empresário de Izmir</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.708.839/0001-03</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186040 - O Fim de E.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+PEQUENA CENTRAL DE PRODUCOES ARTISTICAS LTDA - EPP
 
-<p class="dou-paragraph">186040 - O Fim de E.</p>
+CNPJ/CPF: 31.606.247/0002-60
 
-<p class="dou-paragraph">PEQUENA CENTRAL DE PRODUCOES ARTISTICAS LTDA - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.606.247/0002-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186049 - O Incansável Dom Quixote - temporada São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.751.513/0001-37
 
-<p class="dou-paragraph">186049 - O Incansável Dom Quixote - temporada São Paulo</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.751.513/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185571 - O JANTAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+NAIAR DOS SANTOS LIMA 43292925053
 
-<p class="dou-paragraph">185571 - O JANTAR</p>
+CNPJ/CPF: 20.505.652/0001-95
 
-<p class="dou-paragraph">NAIAR DOS SANTOS LIMA 43292925053</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.505.652/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186120 - O JOVEM FRANKENSTEIN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BALTHAZAR M&B PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">186120 - O JOVEM FRANKENSTEIN</p>
+CNPJ/CPF: 31.258.625/0001-81
 
-<p class="dou-paragraph">BALTHAZAR M&amp;B PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.258.625/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160961 - O Jovem Frankenstein
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.541.572/0001-90
 
-<p class="dou-paragraph">160961 - O Jovem Frankenstein</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.541.572/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185903 - O Lago dos Cisnes - A Peça
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Ana Paula Morgado Soares
 
-<p class="dou-paragraph">185903 - O Lago dos Cisnes - A Peça</p>
+CNPJ/CPF: 380.128.518-90
 
-<p class="dou-paragraph">Ana Paula Morgado Soares</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 380.128.518-90</p>
+Prazo de Captação: 01/01/2019 à 02/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+178825 - O Leão e a Rata
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/12/2019</p>
+LEONEL DOS SANTOS - MEI
 
-<p class="dou-paragraph">178825 - O Leão e a Rata</p>
+CNPJ/CPF: 12.039.831/0001-56
 
-<p class="dou-paragraph">LEONEL DOS SANTOS - MEI</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.039.831/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+164646 - O Leão no Inverno
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HENRIQUE BENJAMIN - ME
 
-<p class="dou-paragraph">164646 - O Leão no Inverno</p>
+CNPJ/CPF: 13.889.620/0001-75
 
-<p class="dou-paragraph">HENRIQUE BENJAMIN - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.889.620/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162169 - O Mandão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FATO-MARKETING E PRODUCOES SC LTDA
 
-<p class="dou-paragraph">162169 - O Mandão</p>
+CNPJ/CPF: 00.374.815/0001-30
 
-<p class="dou-paragraph">FATO-MARKETING E PRODUCOES SC LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.374.815/0001-30</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185823 - O Natal do Charlie Brown
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 18.027.376/0001-55
 
-<p class="dou-paragraph">185823 - O Natal do Charlie Brown</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.027.376/0001-55</p>
+Prazo de Captação: 01/01/2019 à 25/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185902 - O Novo Homem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 25/12/2019</p>
+CNPJ/CPF: 07.376.868/0001-30
 
-<p class="dou-paragraph">185902 - O Novo Homem</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.376.868/0001-30</p>
+Prazo de Captação: 01/01/2019 à 07/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185046 - O Palhaço Vendedor de Sonhos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 07/10/2019</p>
+Naiara Maria de Oliveira Cavalheiro
 
-<p class="dou-paragraph">185046 - O Palhaço Vendedor de Sonhos</p>
+CNPJ/CPF: 664.325.290-34
 
-<p class="dou-paragraph">Naiara Maria de Oliveira Cavalheiro</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 664.325.290-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+170103 - O Pequeno Cidadão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.548.936/0001-91
 
-<p class="dou-paragraph">170103 - O Pequeno Cidadão</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.548.936/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161967 - O Pescador e a Estrela
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PALAVRA Z GESTAO E PLANEJAMENTO DE PRJETOS CULTURAIS E DE ENTRETENIMENTO LTDA - ME
 
-<p class="dou-paragraph">161967 - O Pescador e a Estrela</p>
+CNPJ/CPF: 14.075.103/0001-25
 
-<p class="dou-paragraph">PALAVRA Z GESTAO E PLANEJAMENTO DE PRJETOS CULTURAIS E DE ENTRETENIMENTO LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.075.103/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163336 - O PROCESSO DE JOANA DARC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TICKETSPAY.COM COMPREINGRESSOS.COM AGENCIA DE VENDAS DE INGRESSOS LTDA - EPP
 
-<p class="dou-paragraph">163336 - O PROCESSO DE JOANA DARC</p>
+CNPJ/CPF: 11.665.394/0001-13
 
-<p class="dou-paragraph">TICKETSPAY.COM COMPREINGRESSOS.COM AGENCIA DE VENDAS DE INGRESSOS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.665.394/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160033 - O QUEBRA NOZES - Um ballet pela vida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 76.613.835/0001-89
 
-<p class="dou-paragraph">160033 - O QUEBRA NOZES - Um ballet pela vida</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 76.613.835/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164264 - O Reciclador Itinerante - II
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DELB, PRODUCOES DE VIDEOS, EVENTOS, MARKETING CULTURAL E ESPORTIVO LTDA
 
-<p class="dou-paragraph">164264 - O Reciclador Itinerante - II</p>
+CNPJ/CPF: 13.800.108/0001-00
 
-<p class="dou-paragraph">DELB, PRODUCOES DE VIDEOS, EVENTOS, MARKETING CULTURAL E ESPORTIVO LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.800.108/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162366 - O RIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/03/2019</p>
+CNPJ/CPF: 20.297.314/0001-05
 
-<p class="dou-paragraph">162366 - O RIO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.297.314/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163647 - O SR. SHAKESPEARE SUMIU
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Airton Dupin Garcia
 
-<p class="dou-paragraph">163647 - O SR. SHAKESPEARE SUMIU</p>
+CNPJ/CPF: 108.204.758-90
 
-<p class="dou-paragraph">Airton Dupin Garcia</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 108.204.758-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510864 - O TRENZINHO DO CAIPIRA - ABRAÇANDO O BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.412.537/0001-10
 
-<p class="dou-paragraph">1510864 - O TRENZINHO DO CAIPIRA - ABRAÇANDO O BRASIL</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.412.537/0001-10</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+158275 - O URUBU AVARENTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Nilce Aparecida Costomski
 
-<p class="dou-paragraph">158275 - O URUBU AVARENTO</p>
+CNPJ/CPF: 318.248.549-00
 
-<p class="dou-paragraph">Nilce Aparecida Costomski</p>
+Cidade: Guarulhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 318.248.549-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Guarulhos - SP;</p>
+185303 - O VIGÉSIMO QUINTO CONCURSO DE SOLETRAR - O MUSICAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAIO BICHAFF 42288072830
 
-<p class="dou-paragraph">185303 - O VIGÉSIMO QUINTO CONCURSO DE SOLETRAR - O MUSICAL</p>
+CNPJ/CPF: 29.916.363/0001-53
 
-<p class="dou-paragraph">CAIO BICHAFF 42288072830</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.916.363/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186114 - OBS MIX
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ORQUESTRA BRASILEIRA DE SAPATEADO
 
-<p class="dou-paragraph">186114 - OBS MIX</p>
+CNPJ/CPF: 15.445.023/0001-87
 
-<p class="dou-paragraph">ORQUESTRA BRASILEIRA DE SAPATEADO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.445.023/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162592 - Oficina de Teatro Pé Vermelho Rugby
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO LONDRINA RUGBY CLUBE
 
-<p class="dou-paragraph">162592 - Oficina de Teatro Pé Vermelho Rugby</p>
+CNPJ/CPF: 11.552.507/0001-74
 
-<p class="dou-paragraph">ASSOCIACAO LONDRINA RUGBY CLUBE</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.552.507/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+164526 - OFICINAS 4
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 02.093.206/0001-39
 
-<p class="dou-paragraph">164526 - OFICINAS 4</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.093.206/0001-39</p>
+Prazo de Captação: 01/01/2019 à 26/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185700 - Oficinas Artísticas e Espetáculos - Projeto Aladim e Amigos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 26/12/2019</p>
+GABRIEL LOPES DA SILVA SANTOS
 
-<p class="dou-paragraph">185700 - Oficinas Artísticas e Espetáculos - Projeto Aladim e Amigos</p>
+CNPJ/CPF: 122.164.124-73
 
-<p class="dou-paragraph">GABRIEL LOPES DA SILVA SANTOS</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 122.164.124-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185321 - Oficinas Criativas: Arte e Sustentabilidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ALPHA PRODUCOES CULTURAIS LTDA EPP
 
-<p class="dou-paragraph">185321 - Oficinas Criativas: Arte e Sustentabilidade</p>
+CNPJ/CPF: 10.361.232/0001-29
 
-<p class="dou-paragraph">ALPHA PRODUCOES CULTURAIS LTDA EPP</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.361.232/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186210 - OFICINAS CULTURAIS PROJETO ESPERANÇA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 854.200.856-15
 
-<p class="dou-paragraph">186210 - OFICINAS CULTURAIS PROJETO ESPERANÇA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 854.200.856-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185266 - Oficinas Culturais Rugby Para Todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Rugby Para Todos
 
-<p class="dou-paragraph">185266 - Oficinas Culturais Rugby Para Todos</p>
+CNPJ/CPF: 10.979.371/0001-10
 
-<p class="dou-paragraph">Instituto Rugby Para Todos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.979.371/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162318 - OFICINAS DA VILLA - CAPOEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AH SETE PRODUCOES CULTURAIS EIRELI - ME
 
-<p class="dou-paragraph">162318 - OFICINAS DA VILLA - CAPOEIRA</p>
+CNPJ/CPF: 20.848.497/0001-00
 
-<p class="dou-paragraph">AH SETE PRODUCOES CULTURAIS EIRELI - ME</p>
+Cidade: Vinhedo - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.848.497/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vinhedo - SP;</p>
+185314 - Oficinas de Danças Gaúchas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CHILI PRODUCOES CULTURAIS LTDA. - ME
 
-<p class="dou-paragraph">185314 - Oficinas de Danças Gaúchas</p>
+CNPJ/CPF: 09.110.918/0001-68
 
-<p class="dou-paragraph">CHILI PRODUCOES CULTURAIS LTDA. - ME</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.110.918/0001-68</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+160816 - Oficinas de formação cultural Arte para Todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+Instituto de Pesquisa da Arte pelo Movimento
 
-<p class="dou-paragraph">160816 - Oficinas de formação cultural Arte para Todos</p>
+CNPJ/CPF: 13.310.879/0001-10
 
-<p class="dou-paragraph">Instituto de Pesquisa da Arte pelo Movimento</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.879/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+158638 - Oficinas De Formação De Arte E Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 07.103.984/0001-85
 
-<p class="dou-paragraph">158638 - Oficinas De Formação De Arte E Cultura</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.103.984/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164989 - Olavo e Anita
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+OFICIO PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">164989 - Olavo e Anita</p>
+CNPJ/CPF: 07.669.320/0001-88
 
-<p class="dou-paragraph">OFICIO PRODUCOES LTDA - ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.669.320/0001-88</p>
+Prazo de Captação: 01/01/2019 à 17/05/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+184926 - Ópera Traiano in Tracia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/05/2019</p>
+ANDRE P. CATELLI PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">184926 - Ópera Traiano in Tracia</p>
+CNPJ/CPF: 31.458.365/0001-98
 
-<p class="dou-paragraph">ANDRE P. CATELLI PRODUCOES ARTISTICAS EIRELI</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.458.365/0001-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+164920 - OPERAS THEATRO MUNICIPAL DO RJ - TEMPORADA 2017 - PRIMEIRO SEMESTRE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DOS AM DO TEATRO MUNICIPAL DO RIO DE JANEIRO
 
-<p class="dou-paragraph">164920 - OPERAS THEATRO MUNICIPAL DO RJ - TEMPORADA 2017 - PRIMEIRO SEMESTRE</p>
+CNPJ/CPF: 28.247.526/0001-90
 
-<p class="dou-paragraph">ASSOCIACAO DOS AM DO TEATRO MUNICIPAL DO RIO DE JANEIRO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.247.526/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185528 - ORIGENS GAUCHAS com parte artística do 33º Rodeio Crioulo Internacional de Vacaria
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE TRADICOES GAUCHAS PORTEIRA DO RIO GRANDE
 
-<p class="dou-paragraph">185528 - ORIGENS GAUCHAS com parte artística do 33º Rodeio Crioulo Internacional de Vacaria</p>
+CNPJ/CPF: 88.675.434/0001-32
 
-<p class="dou-paragraph">CENTRO DE TRADICOES GAUCHAS PORTEIRA DO RIO GRANDE</p>
+Cidade: Vacaria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 88.675.434/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vacaria - RS;</p>
+164918 - ORIGINAL RUA PE - ENCONTRO PERNAMBUCANO DE DANÇAS URBANAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PABLO ROMERO CAVALCANTI REZENDE BRAGA - ME
 
-<p class="dou-paragraph">164918 - ORIGINAL RUA PE - ENCONTRO PERNAMBUCANO DE DANÇAS URBANAS</p>
+CNPJ/CPF: 19.939.528/0001-59
 
-<p class="dou-paragraph">PABLO ROMERO CAVALCANTI REZENDE BRAGA - ME</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.939.528/0001-59</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+186192 - ORQUESTRAS DE OLINDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+GRUPO FOCLORICO CARNAVALESCO MARACAFREVO
 
-<p class="dou-paragraph">186192 - ORQUESTRAS DE OLINDA</p>
+CNPJ/CPF: 02.928.472/0001-34
 
-<p class="dou-paragraph">GRUPO FOCLORICO CARNAVALESCO MARACAFREVO</p>
+Cidade: Olinda - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.928.472/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Olinda - PE;</p>
+186122 - Os Arqueólogos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.393.960/0001-73
 
-<p class="dou-paragraph">186122 - Os Arqueólogos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.393.960/0001-73</p>
+Prazo de Captação: 01/01/2019 à 01/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160319 - Os Campeiros
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/10/2019</p>
+CNPJ/CPF: 024.994.110-40
 
-<p class="dou-paragraph">160319 - Os Campeiros</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 024.994.110-40</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+185592 - Os Clássicos estão na moda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 03.773.834/0001-28
 
-<p class="dou-paragraph">185592 - Os Clássicos estão na moda</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.773.834/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161923 - Os Dois Porquinhos contra o Lobo Porcalhão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Claudiana Pereira do Nascimento
 
-<p class="dou-paragraph">161923 - Os Dois Porquinhos contra o Lobo Porcalhão</p>
+CNPJ/CPF: 768.406.203-44
 
-<p class="dou-paragraph">Claudiana Pereira do Nascimento</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 768.406.203-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163330 - Os Embalos de Sábado à Noite
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SO DE SAPATO PRODUCOES E PROMOCOES ARTISTICA LTDA ME
 
-<p class="dou-paragraph">163330 - Os Embalos de Sábado à Noite</p>
+CNPJ/CPF: 00.993.247/0001-56
 
-<p class="dou-paragraph">SO DE SAPATO PRODUCOES E PROMOCOES ARTISTICA LTDA ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.993.247/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170500 - Os Fugitivos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ATIVIDARTES PRODUCOES ARTISTICAS E CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">170500 - Os Fugitivos</p>
+CNPJ/CPF: 06.652.057/0001-51
 
-<p class="dou-paragraph">ATIVIDARTES PRODUCOES ARTISTICAS E CULTURAIS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.652.057/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164539 - Os Imbatíveis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCELO NOVAIS GONCALVES 08924785788
 
-<p class="dou-paragraph">164539 - Os Imbatíveis</p>
+CNPJ/CPF: 25.114.763/0001-94
 
-<p class="dou-paragraph">MARCELO NOVAIS GONCALVES 08924785788</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.114.763/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185540 - Os Melhores Momentos de nossas Vidas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.507.528/0001-94
 
-<p class="dou-paragraph">185540 - Os Melhores Momentos de nossas Vidas</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.507.528/0001-94</p>
+Prazo de Captação: 01/01/2019 à 24/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510152 - OS TRÊS MOSQUETEIROS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 24/11/2019</p>
+CNPJ/CPF: 17.560.397/0001-79
 
-<p class="dou-paragraph">1510152 - OS TRÊS MOSQUETEIROS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.560.397/0001-79</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163293 - OSCAR O SOPRO E A CURVA - ESPETÁCULO PARA CRIANÇAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 04.472.177/0001-41
 
-<p class="dou-paragraph">163293 - OSCAR O SOPRO E A CURVA - ESPETÁCULO PARA CRIANÇAS</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.472.177/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186085 - OTROPORTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.633.954/0001-46
 
-<p class="dou-paragraph">186085 - OTROPORTO</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.633.954/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+184951 - OUTONO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.988.548/0001-17
 
-<p class="dou-paragraph">184951 - OUTONO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.988.548/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185436 - OUTRAS CIDADES DESERTAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OS JAVALIS SELVAGENS COMUNICACAO E PRODUCAO EIRELI
 
-<p class="dou-paragraph">185436 - OUTRAS CIDADES DESERTAS</p>
+CNPJ/CPF: 31.044.808/0001-02
 
-<p class="dou-paragraph">OS JAVALIS SELVAGENS COMUNICACAO E PRODUCAO EIRELI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.044.808/0001-02</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185890 - PAIXÃO DE CRISTO MESSIAS DA PAZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+JAIME TELES
 
-<p class="dou-paragraph">185890 - PAIXÃO DE CRISTO MESSIAS DA PAZ</p>
+CNPJ/CPF: 447.086.880-91
 
-<p class="dou-paragraph">JAIME TELES</p>
+Cidade: Vespasiano Correa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 447.086.880-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vespasiano Correa - RS;</p>
+163826 - Palco Gira Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.495.992/0001-40
 
-<p class="dou-paragraph">163826 - Palco Gira Dança</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.495.992/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+161836 - PALCO HIP HOP - DANÇAS URBANAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.855.042/0001-19
 
-<p class="dou-paragraph">161836 - PALCO HIP HOP - DANÇAS URBANAS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.855.042/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185045 - PALCO ITÁLIA 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PONTE ENTRE CULTURAS-MINAS GERAIS (PEC-MG)
 
-<p class="dou-paragraph">185045 - PALCO ITÁLIA 2019</p>
+CNPJ/CPF: 07.435.923/0001-15
 
-<p class="dou-paragraph">PONTE ENTRE CULTURAS-MINAS GERAIS (PEC-MG)</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.435.923/0001-15</p>
+Prazo de Captação: 01/01/2019 à 25/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160214 - Palhaços
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 25/10/2019</p>
+CNPJ/CPF: 17.944.629/0001-92
 
-<p class="dou-paragraph">160214 - Palhaços</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.944.629/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186119 - Palotina - Uma Rica História em Cena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 11.189.780/0001-86
 
-<p class="dou-paragraph">186119 - Palotina - Uma Rica História em Cena</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.189.780/0001-86</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+164771 - Pampa no litoral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+SUZANA PEREIRA SCHWUCHOW - ME
 
-<p class="dou-paragraph">164771 - Pampa no litoral</p>
+CNPJ/CPF: 13.504.512/0001-37
 
-<p class="dou-paragraph">SUZANA PEREIRA SCHWUCHOW - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.504.512/0001-37</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+162084 - Panorâmica Insana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Quadrilha da Arte Ltda - ME
 
-<p class="dou-paragraph">162084 - Panorâmica Insana</p>
+CNPJ/CPF: 14.009.027/0001-50
 
-<p class="dou-paragraph">Quadrilha da Arte Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.009.027/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170504 - Papai Noel na Sumiçolândia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+LABIRINTO PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">170504 - Papai Noel na Sumiçolândia</p>
+CNPJ/CPF: 25.363.229/0001-11
 
-<p class="dou-paragraph">LABIRINTO PRODUCOES LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.363.229/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+161941 - Papo Reto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 71.743.611/0001-78
 
-<p class="dou-paragraph">161941 - Papo Reto</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.743.611/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186045 - Parada das Luzes - Natal Iluminado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.594.684/0001-13
 
-<p class="dou-paragraph">186045 - Parada das Luzes - Natal Iluminado</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.594.684/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186244 - Parque das Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PIA FRAUS PRODUCOES ARTISTICAS E COMERCIO LTDA - ME
 
-<p class="dou-paragraph">186244 - Parque das Artes</p>
+CNPJ/CPF: 16.567.441/0001-00
 
-<p class="dou-paragraph">PIA FRAUS PRODUCOES ARTISTICAS E COMERCIO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.567.441/0001-00</p>
+Prazo de Captação: 01/01/2019 à 01/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164812 - Páscoa Divertida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/10/2019</p>
+CNPJ/CPF: 23.342.548/0001-15
 
-<p class="dou-paragraph">164812 - Páscoa Divertida</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.342.548/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+162277 - Paulinho da Viola - E O Meu Coração Se Deixou Levar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.756.404/0001-00
 
-<p class="dou-paragraph">162277 - Paulinho da Viola - E O Meu Coração Se Deixou Levar</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.756.404/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170270 - Pé de Feijão - Arte e Educação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Rafael Abreu Matos ME
 
-<p class="dou-paragraph">170270 - Pé de Feijão - Arte e Educação</p>
+CNPJ/CPF: 15.178.300/0001-32
 
-<p class="dou-paragraph">Rafael Abreu Matos ME</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.178.300/0001-32</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+170381 - Pé na estrada - Projeto de Circulação da cia. Los Circo Los
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 07.315.085/0001-46
 
-<p class="dou-paragraph">170381 - Pé na estrada - Projeto de Circulação da cia. Los Circo Los</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.315.085/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186257 - Peça Para Adultos Feita por Crianças
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.128.619/0001-53
 
-<p class="dou-paragraph">186257 - Peça Para Adultos Feita por Crianças</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.128.619/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185208 - Pedro, tu me amas? - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TERCEIRO BRAND ROUPAS LTDA
 
-<p class="dou-paragraph">185208 - Pedro, tu me amas? - O Musical</p>
+CNPJ/CPF: 26.918.034/0001-53
 
-<p class="dou-paragraph">TERCEIRO BRAND ROUPAS LTDA</p>
+Cidade: Arapongas - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.918.034/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Arapongas - PR;</p>
+184963 - PEGADA TEATRAL - 1ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">184963 - PEGADA TEATRAL - 1ª Edição</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510389 - Perfume de Mulher
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VIRA LATA PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">1510389 - Perfume de Mulher</p>
+CNPJ/CPF: 22.952.661/0001-50
 
-<p class="dou-paragraph">VIRA LATA PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.952.661/0001-50</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163429 - Peter Pan
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 18.742.001/0001-77
 
-<p class="dou-paragraph">163429 - Peter Pan</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.742.001/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160179 - PIATÃ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ORGANIZACAO CULTURAL SOCIAL AMBIENTAL AGUA DOCE
 
-<p class="dou-paragraph">160179 - PIATÃ</p>
+CNPJ/CPF: 05.936.231/0001-25
 
-<p class="dou-paragraph">ORGANIZACAO CULTURAL SOCIAL AMBIENTAL AGUA DOCE</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.936.231/0001-25</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185318 - Pinóquio - diálogos diversos: montagem cênica do espetáculo Pinóquio e temporada de apresentações. Projeto "Arte para Todos" - BEM+ARTE.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Harley Winter da Silva
 
-<p class="dou-paragraph">185318 - Pinóquio - diálogos diversos: montagem cênica do espetáculo Pinóquio e temporada de apresentações. Projeto "Arte para Todos" - BEM+ARTE.</p>
+CNPJ/CPF: 736.730.996-04
 
-<p class="dou-paragraph">Harley Winter da Silva</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 736.730.996-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185179 - Pipo e Fifi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 67.009.456/0001-93
 
-<p class="dou-paragraph">185179 - Pipo e Fifi</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 67.009.456/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+175950 - PLANO ANUAL CINE THEATRO BRASIL 2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CINE THEATRO BRASIL - VALLOUREC
 
-<p class="dou-paragraph">175950 - PLANO ANUAL CINE THEATRO BRASIL 2018</p>
+CNPJ/CPF: 09.207.902/0001-78
 
-<p class="dou-paragraph">ASSOCIACAO CINE THEATRO BRASIL - VALLOUREC</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.207.902/0001-78</p>
+Prazo de Captação: 01/01/2019 à 15/01/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186222 - Plano Anual de Ações Culturais Luz e Lápis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/01/2019</p>
+CENTRO EDUCACIONAL INFANTIL LUZ E LAPIS
 
-<p class="dou-paragraph">186222 - Plano Anual de Ações Culturais Luz e Lápis</p>
+CNPJ/CPF: 05.238.918/0001-97
 
-<p class="dou-paragraph">CENTRO EDUCACIONAL INFANTIL LUZ E LAPIS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.238.918/0001-97</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164150 - Plano Anual de Atividades do Theatro Municipal de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+INSTITUTO ODEON SP
 
-<p class="dou-paragraph">164150 - Plano Anual de Atividades do Theatro Municipal de São Paulo</p>
+CNPJ/CPF: 02.612.590/0004-81
 
-<p class="dou-paragraph">INSTITUTO ODEON SP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.612.590/0004-81</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160227 - PLANO SOBRE QUEDA ? Circulação de Espetáculo Teatral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 12.035.605/0001-05
 
-<p class="dou-paragraph">160227 - PLANO SOBRE QUEDA ? Circulação de Espetáculo Teatral</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.035.605/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185150 - Plataforma de Circulação das Artes Cênicas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Celso Alves de Moraes Filho
 
-<p class="dou-paragraph">185150 - Plataforma de Circulação das Artes Cênicas</p>
+CNPJ/CPF: 18.498.174/0001-91
 
-<p class="dou-paragraph">Celso Alves de Moraes Filho</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.498.174/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+1510372 - Plunct Plact Zuuum - Use a Imaginação!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 13.051.150/0001-76
 
-<p class="dou-paragraph">1510372 - Plunct Plact Zuuum - Use a Imaginação!</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.051.150/0001-76</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163386 - Pois é, Vizinha... Turnê Nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Deborah Finocchiaro - ME
 
-<p class="dou-paragraph">163386 - Pois é, Vizinha... Turnê Nacional</p>
+CNPJ/CPF: 08.697.928/0001-89
 
-<p class="dou-paragraph">Deborah Finocchiaro - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.697.928/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186038 - Ponto de Partida PAA 2019 - RESISTINDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.556.190/0001-56
 
-<p class="dou-paragraph">186038 - Ponto de Partida PAA 2019 - RESISTINDO</p>
+Cidade: Barbacena - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.556.190/0001-56</p>
+Prazo de Captação: 01/01/2019 à 27/12/2019
 
-<p class="dou-paragraph">Cidade: Barbacena - MG;</p>
+1510879 - PORTO ALEGRE CIA DE DANÇA - ON THE CLOUDS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/12/2019</p>
+Baumann & Baumann
 
-<p class="dou-paragraph">1510879 - PORTO ALEGRE CIA DE DANÇA - ON THE CLOUDS</p>
+CNPJ/CPF: 08.893.575/0001-92
 
-<p class="dou-paragraph">Baumann &amp; Baumann</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.893.575/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185673 - Prática Cultural para o Desenvolvimento Social
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO BUMBA-MEU-BOI BRILHO DO DELTA
 
-<p class="dou-paragraph">185673 - Prática Cultural para o Desenvolvimento Social</p>
+CNPJ/CPF: 04.694.462/0001-07
 
-<p class="dou-paragraph">ASSOCIACAO BUMBA-MEU-BOI BRILHO DO DELTA</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.694.462/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+163558 - Prodança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.016.599/0001-26
 
-<p class="dou-paragraph">163558 - Prodança</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.016.599/0001-26</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186058 - Programação com Acessibilidade - Theatro Net SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+BRAIN SP PRODUES ARTSTICA LTDA ME
 
-<p class="dou-paragraph">186058 - Programação com Acessibilidade - Theatro Net SP</p>
+CNPJ/CPF: 67.385.674/0001-22
 
-<p class="dou-paragraph">BRAIN SP PRODUES ARTSTICA LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 67.385.674/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161287 - Programação Cultural de BH
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA
 
-<p class="dou-paragraph">161287 - Programação Cultural de BH</p>
+CNPJ/CPF: 05.818.903/0001-06
 
-<p class="dou-paragraph">ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.818.903/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+185429 - Projeto Abrigo na Arte - atuando com valores
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Luiz Henrique da Silva Alexandre
 
-<p class="dou-paragraph">185429 - Projeto Abrigo na Arte - atuando com valores</p>
+CNPJ/CPF: 968.314.996-00
 
-<p class="dou-paragraph">Luiz Henrique da Silva Alexandre</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 968.314.996-00</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1511197 - Projeto Arte com Teatro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE MAGE
 
-<p class="dou-paragraph">1511197 - Projeto Arte com Teatro</p>
+CNPJ/CPF: 02.995.820/0001-96
 
-<p class="dou-paragraph">ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE MAGE</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.995.820/0001-96</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164116 - Projeto Beija-Flor - Etapa VII / Dança na Educação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO CRISTA FRANCISCO DE ASSIS
 
-<p class="dou-paragraph">164116 - Projeto Beija-Flor - Etapa VII / Dança na Educação</p>
+CNPJ/CPF: 54.139.860/0001-30
 
-<p class="dou-paragraph">ASSOCIACAO CRISTA FRANCISCO DE ASSIS</p>
+Cidade: Mococa - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 54.139.860/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Mococa - SP;</p>
+185047 - Projeto Carnaval de Rua de Jaguarão 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DOWNLOAD PRODUTORA DE EVENTOS E MARKETING LTDA. EEP
 
-<p class="dou-paragraph">185047 - Projeto Carnaval de Rua de Jaguarão 2019</p>
+CNPJ/CPF: 17.603.449/0001-47
 
-<p class="dou-paragraph">DOWNLOAD PRODUTORA DE EVENTOS E MARKETING LTDA. EEP</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.603.449/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+170121 - Projeto Cênico-Musical Água
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 71.959.159/0001-86
 
-<p class="dou-paragraph">170121 - Projeto Cênico-Musical Água</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.959.159/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170360 - PROJETO COMUNIDADE JUNINA SÃO JOÃO DAS PALMAS - 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO SOMA PALMAS
 
-<p class="dou-paragraph">170360 - PROJETO COMUNIDADE JUNINA SÃO JOÃO DAS PALMAS - 2017</p>
+CNPJ/CPF: 38.136.784/0001-52
 
-<p class="dou-paragraph">INSTITUTO SOMA PALMAS</p>
+Cidade: Palmas - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 38.136.784/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Palmas - TO;</p>
+186054 - Projeto Cultura no Bairro - Ano III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+APP DA ESCOLA DE ENSINO FUNDAMENTAL PREFEITO MARCUS RAUH
 
-<p class="dou-paragraph">186054 - Projeto Cultura no Bairro - Ano III</p>
+CNPJ/CPF: 83.496.570/0001-41
 
-<p class="dou-paragraph">APP DA ESCOLA DE ENSINO FUNDAMENTAL PREFEITO MARCUS RAUH</p>
+Cidade: Indaial - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.496.570/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Indaial - SC;</p>
+160128 - Projeto Cultural Cais de Esperança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.526.026/0001-78
 
-<p class="dou-paragraph">160128 - Projeto Cultural Cais de Esperança</p>
+Cidade: Fazenda Rio Grande - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.526.026/0001-78</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Fazenda Rio Grande - PR;</p>
+185678 - Projeto Dança Cedro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+THAYSA DE MELO ASSUMPCAO MOREIRA
 
-<p class="dou-paragraph">185678 - Projeto Dança Cedro</p>
+CNPJ/CPF: 394.151.178-50
 
-<p class="dou-paragraph">THAYSA DE MELO ASSUMPCAO MOREIRA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 394.151.178-50</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185685 - Projeto de Teatro - A Cerca
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA
 
-<p class="dou-paragraph">185685 - Projeto de Teatro - A Cerca</p>
+CNPJ/CPF: 20.947.381/0001-28
 
-<p class="dou-paragraph">ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.947.381/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+162620 - Projeto Girarte - Itinerância 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Marcus Diego de Almeida e Silva
 
-<p class="dou-paragraph">162620 - Projeto Girarte - Itinerância 2017</p>
+CNPJ/CPF: 093.210.356-13
 
-<p class="dou-paragraph">Marcus Diego de Almeida e Silva</p>
+Cidade: Cataguases - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 093.210.356-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cataguases - MG;</p>
+164755 - PROJETO JÁ PRA CAMA!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.613.627/0001-31
 
-<p class="dou-paragraph">164755 - PROJETO JÁ PRA CAMA!</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.613.627/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170212 - Projeto Lev - Oficinas Cênicas e Encontros Culturais (Título Provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO ISRAELITA DE BENEFICENCIA BEIT CHABAD DO BRASIL
 
-<p class="dou-paragraph">170212 - Projeto Lev - Oficinas Cênicas e Encontros Culturais (Título Provisório)</p>
+CNPJ/CPF: 60.622.073/0001-47
 
-<p class="dou-paragraph">ASSOCIACAO ISRAELITA DE BENEFICENCIA BEIT CHABAD DO BRASIL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 60.622.073/0001-47</p>
+Prazo de Captação: 01/01/2019 à 11/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+154418 - Projeto Movimento - Centro de treinamento em linguagens artísticas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 11/03/2019</p>
+CNPJ/CPF: 058.110.989-95
 
-<p class="dou-paragraph">154418 - Projeto Movimento - Centro de treinamento em linguagens artísticas</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 058.110.989-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164288 - Projeto Por Um Mundo Melhor
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.429.889/0001-40
 
-<p class="dou-paragraph">164288 - Projeto Por Um Mundo Melhor</p>
+Cidade: Cachoeira - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.429.889/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cachoeira - BA;</p>
+163895 - Projeto Teatro Circula-Dô Regional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.810.319/0001-45
 
-<p class="dou-paragraph">163895 - Projeto Teatro Circula-Dô Regional</p>
+Cidade: Lages - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.810.319/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lages - SC;</p>
+185882 - Projeto Unimed 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE RESPONSABILIDADE SOCIAL DA UNIMED DE LONDRINA
 
-<p class="dou-paragraph">185882 - Projeto Unimed 2019</p>
+CNPJ/CPF: 18.784.906/0001-00
 
-<p class="dou-paragraph">INSTITUTO DE RESPONSABILIDADE SOCIAL DA UNIMED DE LONDRINA</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.784.906/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185576 - Provocações Urbanas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sandra Regina Coelho
 
-<p class="dou-paragraph">185576 - Provocações Urbanas</p>
+CNPJ/CPF: 015.424.599-23
 
-<p class="dou-paragraph">Sandra Regina Coelho</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 015.424.599-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163262 - Pulsões - circulacão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OIA PRODUCOES ARTISTICAS E CULTURAIS EIRELI - ME
 
-<p class="dou-paragraph">163262 - Pulsões - circulacão</p>
+CNPJ/CPF: 21.891.958/0001-90
 
-<p class="dou-paragraph">OIA PRODUCOES ARTISTICAS E CULTURAIS EIRELI - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.891.958/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185437 - QUADRA - Espetáculo de Dança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Elza Miranda Cavalcante Fonseca
 
-<p class="dou-paragraph">185437 - QUADRA - Espetáculo de Dança</p>
+CNPJ/CPF: 434.603.721-68
 
-<p class="dou-paragraph">Elza Miranda Cavalcante Fonseca</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 434.603.721-68</p>
+Prazo de Captação: 01/01/2019 à 29/09/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+170205 - Qual vai ser? Temporada 2017-2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/09/2019</p>
+FUNDACAO DE DESENVOLVIMENTO EDUCACIONAL E CULTURAL DO SISTEMA DE CREDITO COOPERATIVO - FUNDACAO SICREDI
 
-<p class="dou-paragraph">170205 - Qual vai ser? Temporada 2017-2018</p>
+CNPJ/CPF: 07.430.210/0001-69
 
-<p class="dou-paragraph">FUNDACAO DE DESENVOLVIMENTO EDUCACIONAL E CULTURAL DO SISTEMA DE CREDITO COOPERATIVO - FUNDACAO SICREDI</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.430.210/0001-69</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164562 - Quando eu for mãe quero amar desse jeito
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">164562 - Quando eu for mãe quero amar desse jeito</p>
+CNPJ/CPF: 00.149.994/0001-02
 
-<p class="dou-paragraph">ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.149.994/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+165028 - Quase no Quintal de Casa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.399.603/0001-10
 
-<p class="dou-paragraph">165028 - Quase no Quintal de Casa</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.399.603/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+186204 - Quasídomo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DALTROZO PRODUCOES LIMITADA - ME
 
-<p class="dou-paragraph">186204 - Quasídomo</p>
+CNPJ/CPF: 63.928.865/0001-32
 
-<p class="dou-paragraph">DALTROZO PRODUCOES LIMITADA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 63.928.865/0001-32</p>
+Prazo de Captação: 01/01/2019 à 01/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185695 - Quebra Ossos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/09/2019</p>
+CNPJ/CPF: 12.998.320/0001-61
 
-<p class="dou-paragraph">185695 - Quebra Ossos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.998.320/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185191 - Quebrada Em Cena
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ENRAIZADOS
 
-<p class="dou-paragraph">185191 - Quebrada Em Cena</p>
+CNPJ/CPF: 24.174.754/0001-26
 
-<p class="dou-paragraph">INSTITUTO ENRAIZADOS</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.174.754/0001-26</p>
+Prazo de Captação: 01/01/2019 à 15/11/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+165043 - QUIXOTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/11/2019</p>
+SIGNORINIMKT PRODUCOES CULTURAIS LTDA.
 
-<p class="dou-paragraph">165043 - QUIXOTE</p>
+CNPJ/CPF: 07.590.040/0001-80
 
-<p class="dou-paragraph">SIGNORINIMKT PRODUCOES CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.590.040/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163683 - Rá Tchim Bus
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">163683 - Rá Tchim Bus</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+184995 - Reciclando Vidas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARV - ASSOCIACAO RECICLANDO VIDAS
 
-<p class="dou-paragraph">184995 - Reciclando Vidas</p>
+CNPJ/CPF: 12.820.799/0001-41
 
-<p class="dou-paragraph">ARV - ASSOCIACAO RECICLANDO VIDAS</p>
+Cidade: Congonhas - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.820.799/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Congonhas - MG;</p>
+170524 - RED
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.293.510/0001-20
 
-<p class="dou-paragraph">170524 - RED</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.293.510/0001-20</p>
+Prazo de Captação: 01/01/2019 à 12/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510332 - Reforma Teatro Municipal de Viradouro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 12/06/2019</p>
+ORIGEM PROMOCAO DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">1510332 - Reforma Teatro Municipal de Viradouro</p>
+CNPJ/CPF: 08.846.097/0001-60
 
-<p class="dou-paragraph">ORIGEM PROMOCAO DE EVENTOS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.846.097/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161586 - Relacionamento das águas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GPEG EVENTOS CULTURAIS IMPORTACAO EXPORTACAO LTDA ME
 
-<p class="dou-paragraph">161586 - Relacionamento das águas</p>
+CNPJ/CPF: 06.186.922/0001-11
 
-<p class="dou-paragraph">GPEG EVENTOS CULTURAIS IMPORTACAO EXPORTACAO LTDA ME</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.186.922/0001-11</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185207 - Repertório Caravan Maschera
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+LEONARDO G GONCALVES PRODUCOES TEATRAIS-ME
 
-<p class="dou-paragraph">185207 - Repertório Caravan Maschera</p>
+CNPJ/CPF: 17.279.892/0001-04
 
-<p class="dou-paragraph">LEONARDO G GONCALVES PRODUCOES TEATRAIS-ME</p>
+Cidade: Atibaia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.279.892/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Atibaia - SP;</p>
+185451 - Repertório Cia do Bife
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CONTORNO PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">185451 - Repertório Cia do Bife</p>
+CNPJ/CPF: 26.340.989/0001-76
 
-<p class="dou-paragraph">CONTORNO PRODUCOES ARTISTICAS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.340.989/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186198 - Repertório EM CriAção
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.507.528/0001-94
 
-<p class="dou-paragraph">186198 - Repertório EM CriAção</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.507.528/0001-94</p>
+Prazo de Captação: 01/01/2019 à 30/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164773 - Resgatando Jovens
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/07/2019</p>
+silvana rosa pereira
 
-<p class="dou-paragraph">164773 - Resgatando Jovens</p>
+CNPJ/CPF: 015.347.569-22
 
-<p class="dou-paragraph">silvana rosa pereira</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 015.347.569-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+1510480 - Resgate Cultural edição 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.792.704/0001-93
 
-<p class="dou-paragraph">1510480 - Resgate Cultural edição 2</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.792.704/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185912 - RespirArte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+NAYARA FERREIRA NASCIMENTO
 
-<p class="dou-paragraph">185912 - RespirArte</p>
+CNPJ/CPF: 312.248.038-76
 
-<p class="dou-paragraph">NAYARA FERREIRA NASCIMENTO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 312.248.038-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185705 - Revisitando Tebas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.376.868/0001-30
 
-<p class="dou-paragraph">185705 - Revisitando Tebas</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.376.868/0001-30</p>
+Prazo de Captação: 01/01/2019 à 01/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160327 - Rins do Riso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/09/2019</p>
+CNPJ/CPF: 79.361.127/0001-96
 
-<p class="dou-paragraph">160327 - Rins do Riso</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 79.361.127/0001-96</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+184938 - Rio Grande do Sul Tradição e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+josiele pereira castro
 
-<p class="dou-paragraph">184938 - Rio Grande do Sul Tradição e Cultura</p>
+CNPJ/CPF: 013.185.840-86
 
-<p class="dou-paragraph">josiele pereira castro</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 013.185.840-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+164992 - RIR É O MELHOR REMÉDIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO CULTURAL EGON FREY
 
-<p class="dou-paragraph">164992 - RIR É O MELHOR REMÉDIO</p>
+CNPJ/CPF: 02.220.027/0001-15
 
-<p class="dou-paragraph">CENTRO CULTURAL EGON FREY</p>
+Cidade: Fraiburgo - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.220.027/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fraiburgo - SC;</p>
+185243 - RISCO DE CONTÁGIO: circulação de repertório
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Grupo Risco de Teatro
 
-<p class="dou-paragraph">185243 - RISCO DE CONTÁGIO: circulação de repertório</p>
+CNPJ/CPF: 18.267.359/0001-95
 
-<p class="dou-paragraph">Grupo Risco de Teatro</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.267.359/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161127 - Rita Braun
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CELIA TERPINS 66972680859
 
-<p class="dou-paragraph">161127 - Rita Braun</p>
+CNPJ/CPF: 15.037.602/0001-90
 
-<p class="dou-paragraph">CELIA TERPINS 66972680859</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.037.602/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185152 - Roda Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Rudimar Martins Machado
 
-<p class="dou-paragraph">185152 - Roda Cultura</p>
+CNPJ/CPF: 008.927.820-80
 
-<p class="dou-paragraph">Rudimar Martins Machado</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 008.927.820-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+185815 - RODEIO ARTÍSTICO DO DTG POLIVALENTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M.J. PRODUTORA DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185815 - RODEIO ARTÍSTICO DO DTG POLIVALENTE</p>
+CNPJ/CPF: 10.911.103/0001-67
 
-<p class="dou-paragraph">M.J. PRODUTORA DE EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.911.103/0001-67</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185694 - Rolé
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+CNPJ/CPF: 19.041.186/0001-55
 
-<p class="dou-paragraph">185694 - Rolé</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.041.186/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185116 - RSSC Connection
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GABRIELY SILVA DE SOUZA
 
-<p class="dou-paragraph">185116 - RSSC Connection</p>
+CNPJ/CPF: 068.203.099-61
 
-<p class="dou-paragraph">GABRIELY SILVA DE SOUZA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 068.203.099-61</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170150 - Santa Paulina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+Karina Cesar
 
-<p class="dou-paragraph">170150 - Santa Paulina</p>
+CNPJ/CPF: 026.058.279-41
 
-<p class="dou-paragraph">Karina Cesar</p>
+Cidade: Imbituba - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 026.058.279-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Imbituba - SC;</p>
+185915 - São Coisas da Vida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCELINO DA SILVA
 
-<p class="dou-paragraph">185915 - São Coisas da Vida</p>
+CNPJ/CPF: 768.227.299-68
 
-<p class="dou-paragraph">MARCELINO DA SILVA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 768.227.299-68</p>
+Prazo de Captação: 01/01/2019 à 21/09/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186094 - Sarau da Maturidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 21/09/2019</p>
+ELIANA MANZAN
 
-<p class="dou-paragraph">186094 - Sarau da Maturidade</p>
+CNPJ/CPF: 150.691.738-04
 
-<p class="dou-paragraph">ELIANA MANZAN</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 150.691.738-04</p>
+Prazo de Captação: 01/01/2019 à 20/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161975 - Sarau Itinerante : A poesia da palavra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/11/2019</p>
+ADRIANE PACHECO LOPES 91954045034
 
-<p class="dou-paragraph">161975 - Sarau Itinerante : A poesia da palavra</p>
+CNPJ/CPF: 24.748.166/0001-59
 
-<p class="dou-paragraph">ADRIANE PACHECO LOPES 91954045034</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.748.166/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161778 - Sassaricando - Turnê e Temporada 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Tema Eventos Culturais Ltda
 
-<p class="dou-paragraph">161778 - Sassaricando - Turnê e Temporada 2017</p>
+CNPJ/CPF: 97.453.393/0001-20
 
-<p class="dou-paragraph">Tema Eventos Culturais Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.453.393/0001-20</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185911 - Se Liga Juventude!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 04.319.160/0001-59
 
-<p class="dou-paragraph">185911 - Se Liga Juventude!</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.319.160/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185567 - Semana comemorativa aos 60 anos de Santo Augusto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SUZANA PEREIRA SCHWUCHOW - ME
 
-<p class="dou-paragraph">185567 - Semana comemorativa aos 60 anos de Santo Augusto</p>
+CNPJ/CPF: 13.504.512/0001-37
 
-<p class="dou-paragraph">SUZANA PEREIRA SCHWUCHOW - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.504.512/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185898 - SEMANA DE PORTO ALEGRE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 19.099.135/0001-84
 
-<p class="dou-paragraph">185898 - SEMANA DE PORTO ALEGRE</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.099.135/0001-84</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+165016 - Semeador Cultural - Circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 02.032.963/0001-00
 
-<p class="dou-paragraph">165016 - Semeador Cultural - Circulação</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.032.963/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185538 - Senti um vazio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 843.013.332-15
 
-<p class="dou-paragraph">185538 - Senti um vazio</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 843.013.332-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+185677 - SENTIMENTAL DEMAIS - O MUSICAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOAO CARLOS VIEIRA MOURAO GRAVACOES - ME
 
-<p class="dou-paragraph">185677 - SENTIMENTAL DEMAIS - O MUSICAL</p>
+CNPJ/CPF: 07.093.140/0001-09
 
-<p class="dou-paragraph">JOAO CARLOS VIEIRA MOURAO GRAVACOES - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.093.140/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185891 - Ser Tão Caipira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Wanderley Francisco Pinto
 
-<p class="dou-paragraph">185891 - Ser Tão Caipira</p>
+CNPJ/CPF: 851.029.628-68
 
-<p class="dou-paragraph">Wanderley Francisco Pinto</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 851.029.628-68</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+160660 - Simões da Literatura à Dramaturgia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 03.817.985/0001-30
 
-<p class="dou-paragraph">160660 - Simões da Literatura à Dramaturgia</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.817.985/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+160435 - Só Sonho Samba
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">160435 - Só Sonho Samba</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162594 - Sobre Ratos e Homens - Turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.049.420/0001-04
 
-<p class="dou-paragraph">162594 - Sobre Ratos e Homens - Turnê</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.049.420/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159348 - Solteira,Viúva,Casada,Divorciada e Ninfomaníaca
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+QUATORZE PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">159348 - Solteira,Viúva,Casada,Divorciada e Ninfomaníaca</p>
+CNPJ/CPF: 09.366.730/0001-85
 
-<p class="dou-paragraph">QUATORZE PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.366.730/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185741 - SOMETHING ROTTEN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 13.779.600/0001-41
 
-<p class="dou-paragraph">185741 - SOMETHING ROTTEN</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.779.600/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160368 - SONHO DE UMA NOITE DE VERÃO E MAGIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 409.495.008-79
 
-<p class="dou-paragraph">160368 - SONHO DE UMA NOITE DE VERÃO E MAGIAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 409.495.008-79</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185897 - Sons da Nossa Terra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+JOSE DA SILVA GONCALVES
 
-<p class="dou-paragraph">185897 - Sons da Nossa Terra</p>
+CNPJ/CPF: 531.653.900-10
 
-<p class="dou-paragraph">JOSE DA SILVA GONCALVES</p>
+Cidade: Sombrio - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 531.653.900-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sombrio - SC;</p>
+159661 - SOPRO HUMANO, sonetos de William Shakespeare
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.117.981/0001-14
 
-<p class="dou-paragraph">159661 - SOPRO HUMANO, sonetos de William Shakespeare</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.117.981/0001-14</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162040 - SORTE NO SERTÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Alessandra Aparecida dos Santos
 
-<p class="dou-paragraph">162040 - SORTE NO SERTÃO</p>
+CNPJ/CPF: 047.886.909-69
 
-<p class="dou-paragraph">Alessandra Aparecida dos Santos</p>
+Cidade: Imbituba - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 047.886.909-69</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Imbituba - SC;</p>
+161131 - Splash - Os Acquanautas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+INSTITUTO PAULO KOBAYASHI
 
-<p class="dou-paragraph">161131 - Splash - Os Acquanautas</p>
+CNPJ/CPF: 07.568.527/0001-66
 
-<p class="dou-paragraph">INSTITUTO PAULO KOBAYASHI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.568.527/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164947 - Starman
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+GAZAROO PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">164947 - Starman</p>
+CNPJ/CPF: 26.070.358/0001-84
 
-<p class="dou-paragraph">GAZAROO PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.070.358/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186131 - Suinofest 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO COMERCIAL E INDUSTRIAL DE ENCANTADO
 
-<p class="dou-paragraph">186131 - Suinofest 2019</p>
+CNPJ/CPF: 89.311.427/0001-14
 
-<p class="dou-paragraph">ASSOCIACAO COMERCIAL E INDUSTRIAL DE ENCANTADO</p>
+Cidade: Encantado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 89.311.427/0001-14</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Encantado - RS;</p>
+185316 - SUL EM DANÇA - 17º EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Margit Kolling
 
-<p class="dou-paragraph">185316 - SUL EM DANÇA - 17º EDIÇÃO</p>
+CNPJ/CPF: 440.821.420-53
 
-<p class="dou-paragraph">Margit Kolling</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 440.821.420-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+161684 - Talentos da Vez 07
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Stimulu Brasil
 
-<p class="dou-paragraph">161684 - Talentos da Vez 07</p>
+CNPJ/CPF: 06.245.887/0001-64
 
-<p class="dou-paragraph">Instituto Stimulu Brasil</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.245.887/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160011 - Tchê Curo!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Movimento Perfeito Consultoria em Desenvolvimento Pessoal Ltda.
 
-<p class="dou-paragraph">160011 - Tchê Curo!</p>
+CNPJ/CPF: 08.328.917/0001-21
 
-<p class="dou-paragraph">Movimento Perfeito Consultoria em Desenvolvimento Pessoal Ltda.</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.328.917/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160657 - TCHEKHOV É UM COGUMELO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.760.800/0001-61
 
-<p class="dou-paragraph">160657 - TCHEKHOV É UM COGUMELO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.760.800/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185904 - TCHEKHOV É UM COGUMELO 2ª Temporada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 04.760.800/0001-61
 
-<p class="dou-paragraph">185904 - TCHEKHOV É UM COGUMELO 2ª Temporada</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.760.800/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170516 - Teatro ao ar livre Sítio do Picapau Amarelo em Brumado-Bahia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.258.539/0001-61
 
-<p class="dou-paragraph">170516 - Teatro ao ar livre Sítio do Picapau Amarelo em Brumado-Bahia</p>
+Cidade: Brumado - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.258.539/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Brumado - BA;</p>
+185083 - Teatro Brincante - Arte Viajante - 2a Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.342.044/0001-07
 
-<p class="dou-paragraph">185083 - Teatro Brincante - Arte Viajante - 2a Edição</p>
+Cidade: Cataguases - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.342.044/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cataguases - MG;</p>
+170375 - TEATRO DE SANTA ISABEL - Programa Cultural e Educativo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+IDG - INSTITUTO DE DESENVOLVIMENTO E GESTAO
 
-<p class="dou-paragraph">170375 - TEATRO DE SANTA ISABEL - Programa Cultural e Educativo</p>
+CNPJ/CPF: 04.393.475/0001-46
 
-<p class="dou-paragraph">IDG - INSTITUTO DE DESENVOLVIMENTO E GESTAO</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.393.475/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+186221 - Teatro do CIC de Navegantes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.238.035/0001-14
 
-<p class="dou-paragraph">186221 - Teatro do CIC de Navegantes</p>
+Cidade: Navegantes - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.238.035/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Navegantes - SC;</p>
+162334 - Teatro em Farroupilha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAMARA DE DIRIGENTES LOJISTAS DE FARROUPILHA
 
-<p class="dou-paragraph">162334 - Teatro em Farroupilha</p>
+CNPJ/CPF: 87.834.891/0001-60
 
-<p class="dou-paragraph">CAMARA DE DIRIGENTES LOJISTAS DE FARROUPILHA</p>
+Cidade: Farroupilha - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 87.834.891/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Farroupilha - RS;</p>
+163592 - Teatro Jovem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">163592 - Teatro Jovem</p>
+CNPJ/CPF: 00.149.994/0001-02
 
-<p class="dou-paragraph">ESTAMOS AQUI PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.149.994/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185541 - Teatro na escola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ADIR FRANCISCO COELHO
 
-<p class="dou-paragraph">185541 - Teatro na escola</p>
+CNPJ/CPF: 681.561.466-20
 
-<p class="dou-paragraph">ADIR FRANCISCO COELHO</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 681.561.466-20</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185311 - Teatro Novo: Um Trânsito Especial
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+INSTITUTO TEATRO NOVO
 
-<p class="dou-paragraph">185311 - Teatro Novo: Um Trânsito Especial</p>
+CNPJ/CPF: 10.620.593/0001-42
 
-<p class="dou-paragraph">INSTITUTO TEATRO NOVO</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.620.593/0001-42</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185973 - Teatro Renaissance - Programação 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CULTA MARKETING LTDA
 
-<p class="dou-paragraph">185973 - Teatro Renaissance - Programação 2019</p>
+CNPJ/CPF: 68.161.629/0001-57
 
-<p class="dou-paragraph">CULTA MARKETING LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 68.161.629/0001-57</p>
+Prazo de Captação: 01/01/2019 à 22/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185504 - TED, NINA E O BOI DO TEMPO - UMA AVENTURA ALIMENTAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 22/12/2019</p>
+ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA
 
-<p class="dou-paragraph">185504 - TED, NINA E O BOI DO TEMPO - UMA AVENTURA ALIMENTAR</p>
+CNPJ/CPF: 20.947.381/0001-28
 
-<p class="dou-paragraph">ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.947.381/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+185106 - Tem muito lobo mau disfarçado de vovozinha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME
 
-<p class="dou-paragraph">185106 - Tem muito lobo mau disfarçado de vovozinha</p>
+CNPJ/CPF: 08.776.212/0001-77
 
-<p class="dou-paragraph">CENTRO DE INTEGRACAO DE ARTES VIVAS INICIACAO E PESQUISA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.776.212/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170026 - Temporada - Salve Dioniso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+VERSA SERVICOS ARTISTICOS E CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">170026 - Temporada - Salve Dioniso</p>
+CNPJ/CPF: 15.394.472/0001-43
 
-<p class="dou-paragraph">VERSA SERVICOS ARTISTICOS E CULTURAIS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.394.472/0001-43</p>
+Prazo de Captação: 01/01/2019 à 02/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185569 - Teoria do Pinguim Imperador
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/05/2019</p>
+Wagner Cristiano de Souza
 
-<p class="dou-paragraph">185569 - Teoria do Pinguim Imperador</p>
+CNPJ/CPF: 293.413.908-50
 
-<p class="dou-paragraph">Wagner Cristiano de Souza</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 293.413.908-50</p>
+Prazo de Captação: 01/01/2019 à 01/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185646 - TERAPEUTA NADA CONVENCIONAL -UM SHOW DE HUMOR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/07/2019</p>
+ALESSANDRA PETRAGLIA DE FREITAS
 
-<p class="dou-paragraph">185646 - TERAPEUTA NADA CONVENCIONAL -UM SHOW DE HUMOR</p>
+CNPJ/CPF: 053.462.476-61
 
-<p class="dou-paragraph">ALESSANDRA PETRAGLIA DE FREITAS</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 053.462.476-61</p>
+Prazo de Captação: 01/01/2019 à 01/03/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+1511082 - Terra à Vista - 2ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/03/2019</p>
+D. MARIN DA SILVA - ME
 
-<p class="dou-paragraph">1511082 - Terra à Vista - 2ª Edição</p>
+CNPJ/CPF: 08.430.920/0001-51
 
-<p class="dou-paragraph">D. MARIN DA SILVA - ME</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.430.920/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+185517 - Terra à Vista 2: A Aventura Continua!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+D. MARIN DA SILVA - ME
 
-<p class="dou-paragraph">185517 - Terra à Vista 2: A Aventura Continua!</p>
+CNPJ/CPF: 08.430.920/0001-51
 
-<p class="dou-paragraph">D. MARIN DA SILVA - ME</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.430.920/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+162119 - TIHANY SPECTACULAR - TURNÊ III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.462.251/0001-49
 
-<p class="dou-paragraph">162119 - TIHANY SPECTACULAR - TURNÊ III</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.462.251/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+164324 - TIRADENTES EM CENA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANA LUIZA CAPEL MORENO - ME
 
-<p class="dou-paragraph">164324 - TIRADENTES EM CENA</p>
+CNPJ/CPF: 17.969.827/0001-00
 
-<p class="dou-paragraph">ANA LUIZA CAPEL MORENO - ME</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.969.827/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185290 - Título Provisório: Anjo Maldito
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS ROBERTO BARBOSA
 
-<p class="dou-paragraph">185290 - Título Provisório: Anjo Maldito</p>
+CNPJ/CPF: 23.033.556/0001-80
 
-<p class="dou-paragraph">CARLOS ROBERTO BARBOSA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.033.556/0001-80</p>
+Prazo de Captação: 01/01/2019 à 21/09/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185591 - Tom & Vinícius - um Rio de Amor
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 21/09/2019</p>
+CNPJ/CPF: 14.219.428/0001-34
 
-<p class="dou-paragraph">185591 - Tom &amp; Vinícius - um Rio de Amor</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.219.428/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184915 - Tom na Fazenda - CCBB BH
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.145.349/0001-75
 
-<p class="dou-paragraph">184915 - Tom na Fazenda - CCBB BH</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.145.349/0001-75</p>
+Prazo de Captação: 01/01/2019 à 06/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185450 - TRABALHOS DE AMOR PERDIDOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 06/05/2019</p>
+RIO MS PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185450 - TRABALHOS DE AMOR PERDIDOS</p>
+CNPJ/CPF: 03.111.428/0001-08
 
-<p class="dou-paragraph">RIO MS PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.111.428/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160601 - Trair e Coçar é só Começar ? Circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.003.561/0001-56
 
-<p class="dou-paragraph">160601 - Trair e Coçar é só Começar ? Circulação</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.003.561/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+161620 - Trair e Coçar é só Começar 30 anos - Temporada Rio de Janeiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 08.003.561/0001-56
 
-<p class="dou-paragraph">161620 - Trair e Coçar é só Começar 30 anos - Temporada Rio de Janeiro</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.003.561/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+164735 - Transforma pela Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+INSTITUTO VISAO FUTURO
 
-<p class="dou-paragraph">164735 - Transforma pela Arte</p>
+CNPJ/CPF: 04.017.295/0001-60
 
-<p class="dou-paragraph">INSTITUTO VISAO FUTURO</p>
+Cidade: Porangaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.295/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porangaba - SP;</p>
+170315 - Transformando Vidas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.500.118/0001-56
 
-<p class="dou-paragraph">170315 - Transformando Vidas</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.500.118/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160812 - Tribo de Atuadores Ói Nóis Aqui Traveiz - Manutenção das Atividades 2016-2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">160812 - Tribo de Atuadores Ói Nóis Aqui Traveiz - Manutenção das Atividades 2016-2018</p>
+CNPJ/CPF: 01.850.913/0001-60
 
-<p class="dou-paragraph">TERREIRA DA TRIBO PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.850.913/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186243 - Trilha Cultural BDMG 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL BANCO DE DESENVOLVIMENTO DE M GERAIS
 
-<p class="dou-paragraph">186243 - Trilha Cultural BDMG 2019</p>
+CNPJ/CPF: 25.462.177/0001-30
 
-<p class="dou-paragraph">INSTITUTO CULTURAL BANCO DE DESENVOLVIMENTO DE M GERAIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.462.177/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185287 - TRIOLOGIA VIAGENS EXTRAORDINÁRIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.917.731/0001-12
 
-<p class="dou-paragraph">185287 - TRIOLOGIA VIAGENS EXTRAORDINÁRIAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.917.731/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185691 - TRIUNFO EM DANÇA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SANDRO HENRIQUE SANTANA MACHADO
 
-<p class="dou-paragraph">185691 - TRIUNFO EM DANÇA</p>
+CNPJ/CPF: 05.282.568/0001-66
 
-<p class="dou-paragraph">SANDRO HENRIQUE SANTANA MACHADO</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.282.568/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+185683 - Tropicalinha - Caetano e Gil para Crianças (circulação)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.051.150/0001-76
 
-<p class="dou-paragraph">185683 - Tropicalinha - Caetano e Gil para Crianças (circulação)</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.051.150/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163714 - Trupe do Riso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JESSICA XAVIER ALVES
 
-<p class="dou-paragraph">163714 - Trupe do Riso</p>
+CNPJ/CPF: 031.047.420-57
 
-<p class="dou-paragraph">JESSICA XAVIER ALVES</p>
+Cidade: Rio Grande - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 031.047.420-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio Grande - RS;</p>
+163714 - Trupe do Riso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JESSICA XAVIER ALVES
 
-<p class="dou-paragraph">163714 - Trupe do Riso</p>
+CNPJ/CPF: 031.047.420-57
 
-<p class="dou-paragraph">JESSICA XAVIER ALVES</p>
+Cidade: Rio Grande - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 031.047.420-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio Grande - RS;</p>
+185868 - Turma do Gugu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DEBORA BORGES SAMORA SILVEIRA
 
-<p class="dou-paragraph">185868 - Turma do Gugu</p>
+CNPJ/CPF: 820.912.850-72
 
-<p class="dou-paragraph">DEBORA BORGES SAMORA SILVEIRA</p>
+Cidade: Passo Fundo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 820.912.850-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Passo Fundo - RS;</p>
+185913 - Turnê - A Turma da Joaninha Douradinha - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lucimeire de Moraes da Silva
 
-<p class="dou-paragraph">185913 - Turnê - A Turma da Joaninha Douradinha - O Musical</p>
+CNPJ/CPF: 12.645.969/0001-07
 
-<p class="dou-paragraph">Lucimeire de Moraes da Silva</p>
+Cidade: Valinhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.645.969/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Valinhos - SP;</p>
+186190 - Turnê - A Turma da Joaninha Douradinha - Uma Aventura na Cidade - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lucimeire de Moraes da Silva
 
-<p class="dou-paragraph">186190 - Turnê - A Turma da Joaninha Douradinha - Uma Aventura na Cidade - O Musical</p>
+CNPJ/CPF: 12.645.969/0001-07
 
-<p class="dou-paragraph">Lucimeire de Moraes da Silva</p>
+Cidade: Valinhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.645.969/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Valinhos - SP;</p>
+170464 - Turnê - Para Tão Longo Amor
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Odeon Companhia Teatral - EIRELI - ME
 
-<p class="dou-paragraph">170464 - Turnê - Para Tão Longo Amor</p>
+CNPJ/CPF: 21.673.971/0001-72
 
-<p class="dou-paragraph">Odeon Companhia Teatral - EIRELI - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.673.971/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+170314 - Turnê do Espetáculo de Dança Tango Seducciòn
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.803.809/0001-40
 
-<p class="dou-paragraph">170314 - Turnê do Espetáculo de Dança Tango Seducciòn</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.803.809/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186105 - Turne teatral teatro para todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARA PRODUCOES LTDA ME - ME
 
-<p class="dou-paragraph">186105 - Turne teatral teatro para todos</p>
+CNPJ/CPF: 10.803.650/0001-29
 
-<p class="dou-paragraph">ARA PRODUCOES LTDA ME - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.803.650/0001-29</p>
+Prazo de Captação: 01/01/2019 à 18/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+162291 - UBERLÂNDIA Em CENA - Festival de Artes Cênicas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 18/12/2019</p>
+CNPJ/CPF: 66.298.399/0001-47
 
-<p class="dou-paragraph">162291 - UBERLÂNDIA Em CENA - Festival de Artes Cênicas</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 66.298.399/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170531 - Ubu Rei
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cleverson Modesto
 
-<p class="dou-paragraph">170531 - Ubu Rei</p>
+CNPJ/CPF: 067.370.589-73
 
-<p class="dou-paragraph">Cleverson Modesto</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 067.370.589-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160301 - UM DIA A TPM ME FALOU...
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 161.737.748-10
 
-<p class="dou-paragraph">160301 - UM DIA A TPM ME FALOU...</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 161.737.748-10</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185871 - UM DIA... UM CIRCO...
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ONG-IMPACTO CULTURAL E ARTISTICO
 
-<p class="dou-paragraph">185871 - UM DIA... UM CIRCO...</p>
+CNPJ/CPF: 22.046.008/0001-21
 
-<p class="dou-paragraph">ONG-IMPACTO CULTURAL E ARTISTICO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.046.008/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510296 - Um instante antes de morrer
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Monica Duarte Marinho Signorin
 
-<p class="dou-paragraph">1510296 - Um instante antes de morrer</p>
+CNPJ/CPF: 023.697.627-30
 
-<p class="dou-paragraph">Monica Duarte Marinho Signorin</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 023.697.627-30</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184959 - UM MUNDO A CIRCULAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+LINGUA PRODUCOES CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">184959 - UM MUNDO A CIRCULAR</p>
+CNPJ/CPF: 10.444.204/0001-75
 
-<p class="dou-paragraph">LINGUA PRODUCOES CULTURAIS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.444.204/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170415 - UM PANORAMA VISTO DA PONTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 46.382.883/0001-42
 
-<p class="dou-paragraph">170415 - UM PANORAMA VISTO DA PONTE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 46.382.883/0001-42</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185596 - Um presente para Ramiro - Turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+KAVANTAN & ASSOCIADOS - PROJETOS E EVENTOS CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">185596 - Um presente para Ramiro - Turnê</p>
+CNPJ/CPF: 56.568.884/0001-30
 
-<p class="dou-paragraph">KAVANTAN &amp; ASSOCIADOS - PROJETOS E EVENTOS CULTURAIS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 56.568.884/0001-30</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159336 - Um punhado de letras para enfeitar os cabelos de Tati
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+APARECIDA SOARES DE FREITAS PRODUCOES ARTISTICAS &#x2013; ME
 
-<p class="dou-paragraph">159336 - Um punhado de letras para enfeitar os cabelos de Tati</p>
+CNPJ/CPF: 10.918.771/0001-16
 
-<p class="dou-paragraph">APARECIDA SOARES DE FREITAS PRODUCOES ARTISTICAS &amp;#x2013; ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.918.771/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185581 - Um Sarau Imperial - Segunda Temporada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Mauricio J Figueira Araujo ME
 
-<p class="dou-paragraph">185581 - Um Sarau Imperial - Segunda Temporada</p>
+CNPJ/CPF: 20.233.182/0001-58
 
-<p class="dou-paragraph">Mauricio J Figueira Araujo ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.233.182/0001-58</p>
+Prazo de Captação: 01/01/2019 à 16/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186116 - UMA HISTÓRIA DE BULLYING!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/12/2019</p>
+Cooperativa Paulista de Teatro
 
-<p class="dou-paragraph">186116 - UMA HISTÓRIA DE BULLYING!</p>
+CNPJ/CPF: 51.561.819/0001-69
 
-<p class="dou-paragraph">Cooperativa Paulista de Teatro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 51.561.819/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161885 - Uma janela para o futuro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DILUVIO FILMES PRODUCOES ARTISTICAS LTDA. -ME
 
-<p class="dou-paragraph">161885 - Uma janela para o futuro</p>
+CNPJ/CPF: 13.571.915/0001-07
 
-<p class="dou-paragraph">DILUVIO FILMES PRODUCOES ARTISTICAS LTDA. -ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.571.915/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164830 - UNIVERSO CASUO SHOW - GRAND SPECTACLE THE CIRQUE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 10.541.490/0001-97
 
-<p class="dou-paragraph">164830 - UNIVERSO CASUO SHOW - GRAND SPECTACLE THE CIRQUE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.541.490/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185905 - VAI TER TEATRO NA ESCOLA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+G. H. SILVA - ME
 
-<p class="dou-paragraph">185905 - VAI TER TEATRO NA ESCOLA</p>
+CNPJ/CPF: 16.992.921/0001-18
 
-<p class="dou-paragraph">G. H. SILVA - ME</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.992.921/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+185681 - Vamos Brincar: teatro para uma vida saudável
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SABIA ASSESSORIA EDUCACIONAL E SOCIOAMBIENTAL LTDA
 
-<p class="dou-paragraph">185681 - Vamos Brincar: teatro para uma vida saudável</p>
+CNPJ/CPF: 21.117.570/0001-36
 
-<p class="dou-paragraph">SABIA ASSESSORIA EDUCACIONAL E SOCIOAMBIENTAL LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.117.570/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185952 - Van Gogh em Museus de Salvador
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Edinilson Mota Dias
 
-<p class="dou-paragraph">185952 - Van Gogh em Museus de Salvador</p>
+CNPJ/CPF: 424.506.405-68
 
-<p class="dou-paragraph">Edinilson Mota Dias</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 424.506.405-68</p>
+Prazo de Captação: 01/01/2019 à 24/02/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162516 - Vem Com a Gente MG Cidades Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 24/02/2019</p>
+CNPJ/CPF: 21.949.458/0001-61
 
-<p class="dou-paragraph">162516 - Vem Com a Gente MG Cidades Brasil</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.949.458/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164065 - Vem Com a Gente SP Cidades Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASAS EMPREENDIMENTOS CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">164065 - Vem Com a Gente SP Cidades Brasil</p>
+CNPJ/CPF: 06.097.195/0001-16
 
-<p class="dou-paragraph">ASAS EMPREENDIMENTOS CULTURAIS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.097.195/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185120 - Venâncio Dança e Encanta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M.J. PRODUTORA DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185120 - Venâncio Dança e Encanta</p>
+CNPJ/CPF: 10.911.103/0001-67
 
-<p class="dou-paragraph">M.J. PRODUTORA DE EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.911.103/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185155 - Ventríloquos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP
 
-<p class="dou-paragraph">185155 - Ventríloquos</p>
+CNPJ/CPF: 00.185.247/0001-20
 
-<p class="dou-paragraph">SARAU AGENCIA DE CULTURA BRASILEIRA EIRELI EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.185.247/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162379 - Verde que te quero ver - O musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LEMI RIO PRODUCOES ARTISTICAS LTDA ME
 
-<p class="dou-paragraph">162379 - Verde que te quero ver - O musical</p>
+CNPJ/CPF: 09.201.207/0001-07
 
-<p class="dou-paragraph">LEMI RIO PRODUCOES ARTISTICAS LTDA ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.201.207/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+165068 - Viagem pelo Mundo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 65.935.280/0001-75
 
-<p class="dou-paragraph">165068 - Viagem pelo Mundo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 65.935.280/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185398 - Viagem Teatral - Ano 7
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HARMONICA ARTE & ENTRETENIMENTO LTDA - ME
 
-<p class="dou-paragraph">185398 - Viagem Teatral - Ano 7</p>
+CNPJ/CPF: 09.373.084/0001-83
 
-<p class="dou-paragraph">HARMONICA ARTE &amp; ENTRETENIMENTO LTDA - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.373.084/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186191 - Vida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.511.741/0001-89
 
-<p class="dou-paragraph">186191 - Vida</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.511.741/0001-89</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186211 - Vida e Morte de Jesus Cristo - A Maior Paixão de Cristo do Piauí/2020
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+CNPJ/CPF: 06.861.140/0001-30
 
-<p class="dou-paragraph">186211 - Vida e Morte de Jesus Cristo - A Maior Paixão de Cristo do Piauí/2020</p>
+Cidade: Floriano - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.861.140/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Floriano - PI;</p>
+185896 - Vida Infinita
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARIA LUISA DA SILVA E SA 07680734488
 
-<p class="dou-paragraph">185896 - Vida Infinita</p>
+CNPJ/CPF: 27.334.676/0001-78
 
-<p class="dou-paragraph">MARIA LUISA DA SILVA E SA 07680734488</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.334.676/0001-78</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170293 - VII Festival de Música, Dança e Cultura Afro-brasileiras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 02.272.800/0001-97
 
-<p class="dou-paragraph">170293 - VII Festival de Música, Dança e Cultura Afro-brasileiras</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.272.800/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163363 - Villa de Noel
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NATALIS EMPREENDIMENTOS CULTURAIS - EIRELI - ME
 
-<p class="dou-paragraph">163363 - Villa de Noel</p>
+CNPJ/CPF: 18.779.982/0001-27
 
-<p class="dou-paragraph">NATALIS EMPREENDIMENTOS CULTURAIS - EIRELI - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.779.982/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185885 - Vingança - O Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MORENTEFORTE COMUNICACOES LTDA
 
-<p class="dou-paragraph">185885 - Vingança - O Musical</p>
+CNPJ/CPF: 55.236.483/0001-10
 
-<p class="dou-paragraph">MORENTEFORTE COMUNICACOES LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 55.236.483/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185394 - VINICIUS, NOME PLURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.201.428/0001-70
 
-<p class="dou-paragraph">185394 - VINICIUS, NOME PLURAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.201.428/0001-70</p>
+Prazo de Captação: 01/01/2019 à 17/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+159285 - Vitrine Cultural & Gastronômica 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/05/2019</p>
+MAGMA - CULTURA, TURISMO E EVENTOS LTDA
 
-<p class="dou-paragraph">159285 - Vitrine Cultural &amp; Gastronômica 2016</p>
+CNPJ/CPF: 06.126.184/0001-17
 
-<p class="dou-paragraph">MAGMA - CULTURA, TURISMO E EVENTOS LTDA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.126.184/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164088 - Viúva, Porém Honesta, Farsa Irresponsável em Três Atos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 16.832.820/0001-80
 
-<p class="dou-paragraph">164088 - Viúva, Porém Honesta, Farsa Irresponsável em Três Atos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.832.820/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185237 - VIVA CAYMMI - TURNÊ NORTE / CENTRO-OESTE / SUL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 53.576.054/0001-66
 
-<p class="dou-paragraph">185237 - VIVA CAYMMI - TURNÊ NORTE / CENTRO-OESTE / SUL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 53.576.054/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159291 - Viva Cultura! - Teatro das Artes | 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LOALBA PRODUCOES ARTISTICAS E CULTURAIS LIMITADA &#x2013; EPP
 
-<p class="dou-paragraph">159291 - Viva Cultura! - Teatro das Artes | 2016</p>
+CNPJ/CPF: 21.258.410/0001-07
 
-<p class="dou-paragraph">LOALBA PRODUCOES ARTISTICAS E CULTURAIS LIMITADA &amp;#x2013; EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.258.410/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186087 - Viva o Cordel
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ELIANA MANZAN
 
-<p class="dou-paragraph">186087 - Viva o Cordel</p>
+CNPJ/CPF: 150.691.738-04
 
-<p class="dou-paragraph">ELIANA MANZAN</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 150.691.738-04</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163970 - Vivências do Corpo Dançante
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+Instituto de Pesquisa da Arte pelo Movimento
 
-<p class="dou-paragraph">163970 - Vivências do Corpo Dançante</p>
+CNPJ/CPF: 13.310.879/0001-10
 
-<p class="dou-paragraph">Instituto de Pesquisa da Arte pelo Movimento</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.879/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+170126 - Volkstanzgruppe Talquelle
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VOLKSTANZGRUPPE TALQUELLE
 
-<p class="dou-paragraph">170126 - Volkstanzgruppe Talquelle</p>
+CNPJ/CPF: 06.064.494/0001-54
 
-<p class="dou-paragraph">VOLKSTANZGRUPPE TALQUELLE</p>
+Cidade: Nova Hartz - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.064.494/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Hartz - RS;</p>
+162596 - Vozes do Porteira - Difusão Cultural e Formação Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CTG Porteira Velha
 
-<p class="dou-paragraph">162596 - Vozes do Porteira - Difusão Cultural e Formação Musical</p>
+CNPJ/CPF: 88.232.707/0001-74
 
-<p class="dou-paragraph">CTG Porteira Velha</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 88.232.707/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+159284 - W Momix FOREVER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AMBIVIUM EVENTOS CULTURAIS EIRELI - EPP
 
-<p class="dou-paragraph">159284 - W Momix FOREVER</p>
+CNPJ/CPF: 10.495.536/0001-89
 
-<p class="dou-paragraph">AMBIVIUM EVENTOS CULTURAIS EIRELI - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.495.536/0001-89</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186208 - We Will Rock You Brazil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+ATUAL CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">186208 - We Will Rock You Brazil</p>
+CNPJ/CPF: 04.320.351/0001-30
 
-<p class="dou-paragraph">ATUAL CONSULTORIA LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.320.351/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+160532 - West Side Story - Um História Tangada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Simone Bonisch Olsen
 
-<p class="dou-paragraph">160532 - West Side Story - Um História Tangada</p>
+CNPJ/CPF: 019.064.899-63
 
-<p class="dou-paragraph">Simone Bonisch Olsen</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 019.064.899-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160475 - X Festival Estadual Nossa Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 75.905.786/0001-95
 
-<p class="dou-paragraph">160475 - X Festival Estadual Nossa Arte</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 75.905.786/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+185395 - XII MOSTRA DE DANÇA DE MATO GROSSO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.264.653/0001-27
 
-<p class="dou-paragraph">185395 - XII MOSTRA DE DANÇA DE MATO GROSSO</p>
+Cidade: - MT;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.264.653/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - MT;</p>
+185707 - XXII Festival Amazonas de Ópera
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 13.659.617/0001-65
 
-<p class="dou-paragraph">185707 - XXII Festival Amazonas de Ópera</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.659.617/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+164725 - Yakecan Vivá O som do céu forte como a natureza
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 18.251.291/0001-56
 
-<p class="dou-paragraph">164725 - Yakecan Vivá O som do céu forte como a natureza</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.251.291/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+170539 - ZECARIOKA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.756.404/0001-00
 
-<p class="dou-paragraph">170539 - ZECARIOKA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.756.404/0001-00</p>
+Prazo de Captação: 01/01/2019 à 08/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+ÁREA: 3 MÚSICA (Artigo 18 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 08/06/2019</p>
+186274 - Cultura & Vida
 
-<p class="dou-paragraph">ÁREA: 3 MÚSICA (Artigo 18 , § 1º )</p>
+FLAVIANA DE JESUS SANTOS 37327952845
 
-<p class="dou-paragraph">186274 - Cultura &amp; Vida</p>
+CNPJ/CPF: 30.315.227/0001-97
 
-<p class="dou-paragraph">FLAVIANA DE JESUS SANTOS 37327952845</p>
+Cidade: Torre de Pedra - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.315.227/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Torre de Pedra - SP;</p>
+185144 - PROJETO VIOLA DE CORDAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ODAIR APARECIDO ROSA
 
-<p class="dou-paragraph">185144 - PROJETO VIOLA DE CORDAS</p>
+CNPJ/CPF: 077.179.698-66
 
-<p class="dou-paragraph">ODAIR APARECIDO ROSA</p>
+Cidade: Cerquilho - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 077.179.698-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cerquilho - SP;</p>
+185199 - Série de concertos comemorativos: 100 anos da Cripta da Catedral da Sé
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CASSOLI PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">185199 - Série de concertos comemorativos: 100 anos da Cripta da Catedral da Sé</p>
+CNPJ/CPF: 12.455.079/0001-24
 
-<p class="dou-paragraph">CASSOLI PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.455.079/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185999 - SPLEEN DE PARIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Eduardo Seincman
 
-<p class="dou-paragraph">185999 - SPLEEN DE PARIS</p>
+CNPJ/CPF: 038.107.578-88
 
-<p class="dou-paragraph">Eduardo Seincman</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 038.107.578-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163792 - ?ENSEMBLE IN CONCERT?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HECKER PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">163792 - ?ENSEMBLE IN CONCERT?</p>
+CNPJ/CPF: 18.966.672/0001-11
 
-<p class="dou-paragraph">HECKER PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.966.672/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186325 - "CHAPECÓ - CIDADE SINFÔNICA"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.112.287/0001-68
 
-<p class="dou-paragraph">186325 - "CHAPECÓ - CIDADE SINFÔNICA"</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.112.287/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185748 - "CIRCULAÇÃO DO CORAL ALEGRIA DE CANTAR"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCICAO CORAL ALEGRIA DE CANTAR
 
-<p class="dou-paragraph">185748 - "CIRCULAÇÃO DO CORAL ALEGRIA DE CANTAR"</p>
+CNPJ/CPF: 05.777.399/0001-35
 
-<p class="dou-paragraph">ASSOCICAO CORAL ALEGRIA DE CANTAR</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.777.399/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164904 - "FESCC - Projeto Festival de Corais de Catanduva"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.325.035/0001-26
 
-<p class="dou-paragraph">164904 - "FESCC - Projeto Festival de Corais de Catanduva"</p>
+Cidade: Catanduva - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.325.035/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Catanduva - SP;</p>
+185611 - "Pixinguinha Como Nunca"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SONATA PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">185611 - "Pixinguinha Como Nunca"</p>
+CNPJ/CPF: 22.863.014/0001-71
 
-<p class="dou-paragraph">SONATA PRODUCOES ARTISTICAS EIRELI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.863.014/0001-71</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186282 - 10º Festival Nacional da Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FENAC PROMOCOES E EVENTOS LTDA - EPP
 
-<p class="dou-paragraph">186282 - 10º Festival Nacional da Cultura</p>
+CNPJ/CPF: 05.950.230/0001-35
 
-<p class="dou-paragraph">FENAC PROMOCOES E EVENTOS LTDA - EPP</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.950.230/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185628 - 1º ENCONTRO DO COLORADO ROAD CYCLE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NELIO FETTER SANTOS
 
-<p class="dou-paragraph">185628 - 1º ENCONTRO DO COLORADO ROAD CYCLE</p>
+CNPJ/CPF: 998.458.060-15
 
-<p class="dou-paragraph">NELIO FETTER SANTOS</p>
+Cidade: Colorado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 998.458.060-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Colorado - RS;</p>
+170161 - 1o Festival de Artes e Tradições de Tiradentes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO AFINAL CULTURA & EDUCACAO
 
-<p class="dou-paragraph">170161 - 1o Festival de Artes e Tradições de Tiradentes</p>
+CNPJ/CPF: 08.214.679/0001-23
 
-<p class="dou-paragraph">ASSOCIACAO AFINAL CULTURA &amp; EDUCACAO</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.214.679/0001-23</p>
+Prazo de Captação: 01/01/2019 à 23/02/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186168 - 1º IntegraSul
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 23/02/2019</p>
+JBA PRODUCOES CULTURAIS
 
-<p class="dou-paragraph">186168 - 1º IntegraSul</p>
+CNPJ/CPF: 14.568.565/0001-84
 
-<p class="dou-paragraph">JBA PRODUCOES CULTURAIS</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.568.565/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+170082 - 24ª Kerb in Ivoti 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.002.529/0001-93
 
-<p class="dou-paragraph">170082 - 24ª Kerb in Ivoti 2017</p>
+Cidade: Ivoti - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.002.529/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ivoti - RS;</p>
+186098 - 2º Matinê in Concert Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DIEGO MASIERO
 
-<p class="dou-paragraph">186098 - 2º Matinê in Concert Instrumental</p>
+CNPJ/CPF: 26.621.753/0001-08
 
-<p class="dou-paragraph">DIEGO MASIERO</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.621.753/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185984 - 42º Festival de Música de Prados - MG
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+eduardo toni raele
 
-<p class="dou-paragraph">185984 - 42º Festival de Música de Prados - MG</p>
+CNPJ/CPF: 227.774.618-56
 
-<p class="dou-paragraph">eduardo toni raele</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 227.774.618-56</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185738 - 5º Poa Jazz Festival
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+MATEUS STANISCUASKI - ME
 
-<p class="dou-paragraph">185738 - 5º Poa Jazz Festival</p>
+CNPJ/CPF: 03.411.629/0001-12
 
-<p class="dou-paragraph">MATEUS STANISCUASKI - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.411.629/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185857 - A ARTE NA MÚSICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PRO-ARTE MOVIMENTO - COMERCIO DE OBRAS DE ARTE LTDA - ME
 
-<p class="dou-paragraph">185857 - A ARTE NA MÚSICA</p>
+CNPJ/CPF: 27.805.196/0001-48
 
-<p class="dou-paragraph">PRO-ARTE MOVIMENTO - COMERCIO DE OBRAS DE ARTE LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.805.196/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+162370 - A Canção Brasileira - Canto, Piano e Percussão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+F. BONELLA CUNHA PROJETOS CULTURAIS - ME
 
-<p class="dou-paragraph">162370 - A Canção Brasileira - Canto, Piano e Percussão</p>
+CNPJ/CPF: 09.117.895/0001-13
 
-<p class="dou-paragraph">F. BONELLA CUNHA PROJETOS CULTURAIS - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.117.895/0001-13</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164858 - A CANÇÃO DAS ILUMINURAS - CONCERTOS DE MÚSICA MEDIEVAL E RENASCENTISTA TEMPORADA 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 04.666.511/0001-06
 
-<p class="dou-paragraph">164858 - A CANÇÃO DAS ILUMINURAS - CONCERTOS DE MÚSICA MEDIEVAL E RENASCENTISTA TEMPORADA 2017</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.666.511/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+186148 - A INCLUSÃO PELA MÚSICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE BIRIGUI
 
-<p class="dou-paragraph">186148 - A INCLUSÃO PELA MÚSICA</p>
+CNPJ/CPF: 45.386.000/0001-00
 
-<p class="dou-paragraph">ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE BIRIGUI</p>
+Cidade: Birigui - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 45.386.000/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Birigui - SP;</p>
+163382 - A música da Gente! (3ª. edição)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carlos Elias Kater
 
-<p class="dou-paragraph">163382 - A música da Gente! (3ª. edição)</p>
+CNPJ/CPF: 489.893.808-63
 
-<p class="dou-paragraph">Carlos Elias Kater</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 489.893.808-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185479 - A música de câmara na comemoração dos 250 anos de Beethoven
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARTESALIS PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">185479 - A música de câmara na comemoração dos 250 anos de Beethoven</p>
+CNPJ/CPF: 09.570.274/0001-90
 
-<p class="dou-paragraph">ARTESALIS PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.570.274/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186334 - A Música e o Ser
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LILIANA MICHELSEN DE ANDRADE
 
-<p class="dou-paragraph">186334 - A Música e o Ser</p>
+CNPJ/CPF: 814.047.430-49
 
-<p class="dou-paragraph">LILIANA MICHELSEN DE ANDRADE</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 814.047.430-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160181 - A Natureza tem Concerto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.904.377/0001-14
 
-<p class="dou-paragraph">160181 - A Natureza tem Concerto</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.904.377/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185374 - A Night at the Opera - Queen Sinfônico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Trevo Criativo Consultoria e Assessoria Ltda
 
-<p class="dou-paragraph">185374 - A Night at the Opera - Queen Sinfônico</p>
+CNPJ/CPF: 14.374.609/0001-35
 
-<p class="dou-paragraph">Trevo Criativo Consultoria e Assessoria Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.374.609/0001-35</p>
+Prazo de Captação: 01/01/2019 à 27/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164296 - A Vida Canta
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/12/2019</p>
+CARLOS H.MADIA PRODUCOES -ME
 
-<p class="dou-paragraph">164296 - A Vida Canta</p>
+CNPJ/CPF: 09.522.225/0001-82
 
-<p class="dou-paragraph">CARLOS H.MADIA PRODUCOES -ME</p>
+Cidade: Sorocaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.522.225/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sorocaba - SP;</p>
+1511218 - Academia Jovem Concertante
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Caioa Arte Musical Ltda.
 
-<p class="dou-paragraph">1511218 - Academia Jovem Concertante</p>
+CNPJ/CPF: 11.257.129/0001-04
 
-<p class="dou-paragraph">Caioa Arte Musical Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.257.129/0001-04</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186143 - Academia Jovem Concertante Sudeste 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Caioa Arte Musical Ltda.
 
-<p class="dou-paragraph">186143 - Academia Jovem Concertante Sudeste 2019</p>
+CNPJ/CPF: 11.257.129/0001-04
 
-<p class="dou-paragraph">Caioa Arte Musical Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.257.129/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163847 - Acervo de Compositores - M.A.D. 1
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+ADRIANO RESENDE MARGOTTI01318240662
 
-<p class="dou-paragraph">163847 - Acervo de Compositores - M.A.D. 1</p>
+CNPJ/CPF: 12.815.416/0001-47
 
-<p class="dou-paragraph">ADRIANO RESENDE MARGOTTI01318240662</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.815.416/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+159992 - Ações de Manutenção das Atividades da Orquestra Sinfônica Jovem de Nova Mutum
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.915.408/0001-47
 
-<p class="dou-paragraph">159992 - Ações de Manutenção das Atividades da Orquestra Sinfônica Jovem de Nova Mutum</p>
+Cidade: Nova Mutum - MT;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.915.408/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Mutum - MT;</p>
+160929 - ACONTECE NA CIDADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.068.057/0001-83
 
-<p class="dou-paragraph">160929 - ACONTECE NA CIDADE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.068.057/0001-83</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164204 - ACORDEON BRASILEIRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Diego Roque Guerro
 
-<p class="dou-paragraph">164204 - ACORDEON BRASILEIRO</p>
+CNPJ/CPF: 053.413.769-51
 
-<p class="dou-paragraph">Diego Roque Guerro</p>
+Cidade: Pato Branco - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 053.413.769-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pato Branco - PR;</p>
+185027 - ALMAS GÊMEAS - ENCONTRO MESTRE & APRENDIZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE PESQUISA E DIFUSAO DA ARTE-IMAGINARIO
 
-<p class="dou-paragraph">185027 - ALMAS GÊMEAS - ENCONTRO MESTRE &amp; APRENDIZ</p>
+CNPJ/CPF: 08.887.707/0001-73
 
-<p class="dou-paragraph">CENTRO DE PESQUISA E DIFUSAO DA ARTE-IMAGINARIO</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.887.707/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+186333 - ALTO JAZZ FESTIVAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LN COMUNICACAO E PRODUCAO CULTURAL LTDA
 
-<p class="dou-paragraph">186333 - ALTO JAZZ FESTIVAL</p>
+CNPJ/CPF: 28.551.833/0001-60
 
-<p class="dou-paragraph">LN COMUNICACAO E PRODUCAO CULTURAL LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.551.833/0001-60</p>
+Prazo de Captação: 01/01/2019 à 25/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164161 - Anoitecer Nativista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 25/05/2019</p>
+CNPJ/CPF: 07.023.116/0001-95
 
-<p class="dou-paragraph">164161 - Anoitecer Nativista</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.023.116/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185181 - AOS MESTRES DA MÚSICA TRADICIONAL GAÚCHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EVANDRO DE FREITAS
 
-<p class="dou-paragraph">185181 - AOS MESTRES DA MÚSICA TRADICIONAL GAÚCHA</p>
+CNPJ/CPF: 960.943.700-15
 
-<p class="dou-paragraph">EVANDRO DE FREITAS</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 960.943.700-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+160764 - Arautos do Gueto- Formando com Arte e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.855.042/0001-19
 
-<p class="dou-paragraph">160764 - Arautos do Gueto- Formando com Arte e Cultura</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.855.042/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163697 - Arena Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RFRL PARTICIPACOES LTDA - ME
 
-<p class="dou-paragraph">163697 - Arena Musical</p>
+CNPJ/CPF: 10.482.854/0001-05
 
-<p class="dou-paragraph">RFRL PARTICIPACOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.482.854/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186280 - Aroma Jazz na praça
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JANICE MARIA ZANATTA
 
-<p class="dou-paragraph">186280 - Aroma Jazz na praça</p>
+CNPJ/CPF: 007.276.729-40
 
-<p class="dou-paragraph">JANICE MARIA ZANATTA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 007.276.729-40</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185024 - ARTE INTERATIVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+ALESSANDRO ANDRIAN FRANCESCHINI
 
-<p class="dou-paragraph">185024 - ARTE INTERATIVA</p>
+CNPJ/CPF: 015.965.616-88
 
-<p class="dou-paragraph">ALESSANDRO ANDRIAN FRANCESCHINI</p>
+Cidade: Tapiratiba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 015.965.616-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Tapiratiba - SP;</p>
+185774 - ARTE NO PARQUE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCIANA OURIQUE DA LUZ
 
-<p class="dou-paragraph">185774 - ARTE NO PARQUE</p>
+CNPJ/CPF: 018.663.004-23
 
-<p class="dou-paragraph">LUCIANA OURIQUE DA LUZ</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 018.663.004-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185231 - ARTE PERCUSSÃO - Realizando sonhos...
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 606.322.241-34
 
-<p class="dou-paragraph">185231 - ARTE PERCUSSÃO - Realizando sonhos...</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 606.322.241-34</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185548 - Arte, um caminho Cultural da Música
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO DE PAIS E MESTRES DO COLEGIO SAO PAULO - APM/CSP
 
-<p class="dou-paragraph">185548 - Arte, um caminho Cultural da Música</p>
+CNPJ/CPF: 31.923.756/0001-36
 
-<p class="dou-paragraph">ASSOCIACAO DE PAIS E MESTRES DO COLEGIO SAO PAULO - APM/CSP</p>
+Cidade: Ascurra - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.923.756/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ascurra - SC;</p>
+185215 - Arthur Moreira Lima Recital em Resende
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 31.846.900/0001-88
 
-<p class="dou-paragraph">185215 - Arthur Moreira Lima Recital em Resende</p>
+Cidade: Resende - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.846.900/0001-88</p>
+Prazo de Captação: 01/01/2019 à 17/12/2019
 
-<p class="dou-paragraph">Cidade: Resende - RJ;</p>
+164341 - As 10 Cordas de Tião Carreiro INSTRUMENTAL 1
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/12/2019</p>
+Noel Andrade do Nascimento
 
-<p class="dou-paragraph">164341 - As 10 Cordas de Tião Carreiro INSTRUMENTAL 1</p>
+CNPJ/CPF: 159.845.618-08
 
-<p class="dou-paragraph">Noel Andrade do Nascimento</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 159.845.618-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186177 - As Melodias do Verbo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOSE LUIS MANRIQUE YANEZ
 
-<p class="dou-paragraph">186177 - As Melodias do Verbo</p>
+CNPJ/CPF: 012.264.569-36
 
-<p class="dou-paragraph">JOSE LUIS MANRIQUE YANEZ</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 012.264.569-36</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+161888 - AS MÚSICAS, AS LUZES E AS HISTÓRIAS DO NATAL.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 07.324.093/0001-59
 
-<p class="dou-paragraph">161888 - AS MÚSICAS, AS LUZES E AS HISTÓRIAS DO NATAL.</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.324.093/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186352 - ATG 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 07.383.696/0001-21
 
-<p class="dou-paragraph">186352 - ATG 2019</p>
+Cidade: Curitibanos - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.383.696/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitibanos - SC;</p>
+185239 - Atividades Culturais alusivas ao Aniversário de Criciúma/SC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.074.312/0001-40
 
-<p class="dou-paragraph">185239 - Atividades Culturais alusivas ao Aniversário de Criciúma/SC</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.074.312/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185767 - Aventura Clássicos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AVENTURA TEATROS LTDA
 
-<p class="dou-paragraph">185767 - Aventura Clássicos</p>
+CNPJ/CPF: 13.310.565/0001-17
 
-<p class="dou-paragraph">AVENTURA TEATROS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.310.565/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160759 - Banda Alana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Alana
 
-<p class="dou-paragraph">160759 - Banda Alana</p>
+CNPJ/CPF: 05.263.071/0001-09
 
-<p class="dou-paragraph">Instituto Alana</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.263.071/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164587 - BANDA DE PERCUSSÃO BATUQUEIRA DE BARRO ALTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.954.269/0001-56
 
-<p class="dou-paragraph">164587 - BANDA DE PERCUSSÃO BATUQUEIRA DE BARRO ALTO</p>
+Cidade: Barro Alto - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.954.269/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barro Alto - GO;</p>
+164902 - Banda Herval - 2ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DOS FUNCIONARIOS DO GRUPO HERVAL
 
-<p class="dou-paragraph">164902 - Banda Herval - 2ª edição</p>
+CNPJ/CPF: 93.242.998/0001-11
 
-<p class="dou-paragraph">ASSOCIACAO DOS FUNCIONARIOS DO GRUPO HERVAL</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 93.242.998/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+158813 - BANDA LEGAL - VERSÃO INSTRUMENTAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BANDA LEGAL EIRELI - ME
 
-<p class="dou-paragraph">158813 - BANDA LEGAL - VERSÃO INSTRUMENTAL</p>
+CNPJ/CPF: 09.157.202/0001-16
 
-<p class="dou-paragraph">BANDA LEGAL EIRELI - ME</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.157.202/0001-16</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+164890 - BANDA MARCIAL - APAE LIMEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 44.759.074/0001-81
 
-<p class="dou-paragraph">164890 - BANDA MARCIAL - APAE LIMEIRA</p>
+Cidade: Limeira - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 44.759.074/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Limeira - SP;</p>
+185990 - BANDA MARCIAL MONSENHOR GAUTSCH
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lisiane Martins Lopes
 
-<p class="dou-paragraph">185990 - BANDA MARCIAL MONSENHOR GAUTSCH</p>
+CNPJ/CPF: 001.337.840-61
 
-<p class="dou-paragraph">Lisiane Martins Lopes</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 001.337.840-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185924 - Banda Sinfônica do Conservatório Musical de Poços de Caldas - Curto Circuito Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANTONIO JOSE GRISOLIA BORTOLOTO 00051192608
 
-<p class="dou-paragraph">185924 - Banda Sinfônica do Conservatório Musical de Poços de Caldas - Curto Circuito Musical</p>
+CNPJ/CPF: 17.528.348/0001-59
 
-<p class="dou-paragraph">ANTONIO JOSE GRISOLIA BORTOLOTO 00051192608</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.528.348/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170297 - Bandos e Bandas - Oficinas Culturais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TIAGO CANOVA MACHADO
 
-<p class="dou-paragraph">170297 - Bandos e Bandas - Oficinas Culturais</p>
+CNPJ/CPF: 053.607.359-70
 
-<p class="dou-paragraph">TIAGO CANOVA MACHADO</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 053.607.359-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+163841 - Batuque na Vida III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS H.MADIA PRODUCOES -ME
 
-<p class="dou-paragraph">163841 - Batuque na Vida III</p>
+CNPJ/CPF: 09.522.225/0001-82
 
-<p class="dou-paragraph">CARLOS H.MADIA PRODUCOES -ME</p>
+Cidade: Sorocaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.522.225/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sorocaba - SP;</p>
+170583 - BATUQUE SINFÔNICO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SUKSES EVENTOS LTDA
 
-<p class="dou-paragraph">170583 - BATUQUE SINFÔNICO</p>
+CNPJ/CPF: 20.183.619/0001-96
 
-<p class="dou-paragraph">SUKSES EVENTOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.183.619/0001-96</p>
+Prazo de Captação: 01/01/2019 à 08/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185241 - Bebê Kramer - VOA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 08/08/2019</p>
+CNPJ/CPF: 11.004.787/0001-86
 
-<p class="dou-paragraph">185241 - Bebê Kramer - VOA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.004.787/0001-86</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170422 - Bella Musica dos Seculos- Orquestra de Cordas da Ilha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+paulo roberto de oliveira matos
 
-<p class="dou-paragraph">170422 - Bella Musica dos Seculos- Orquestra de Cordas da Ilha</p>
+CNPJ/CPF: 149.944.701-97
 
-<p class="dou-paragraph">paulo roberto de oliveira matos</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 149.944.701-97</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186101 - BEM MEB iFestival - Cultura, Tecnologia e Inovação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 14.751.554/0001-35
 
-<p class="dou-paragraph">186101 - BEM MEB iFestival - Cultura, Tecnologia e Inovação</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.751.554/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185434 - BH Experimental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Sergio Von Tiesenhausen Vaz de Melo
 
-<p class="dou-paragraph">185434 - BH Experimental</p>
+CNPJ/CPF: 048.657.126-23
 
-<p class="dou-paragraph">Sergio Von Tiesenhausen Vaz de Melo</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 048.657.126-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185501 - BLOCOS DE CARNAVAL DE RUA DE ARAXÁ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.548.421/0001-05
 
-<p class="dou-paragraph">185501 - BLOCOS DE CARNAVAL DE RUA DE ARAXÁ</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.548.421/0001-05</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185167 - Bocalis Interpreta Cinema
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 14.958.749/0001-50
 
-<p class="dou-paragraph">185167 - Bocalis Interpreta Cinema</p>
+Cidade: Canela - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.958.749/0001-50</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Canela - RS;</p>
+170180 - BR JAZZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 05.320.143/0001-02
 
-<p class="dou-paragraph">170180 - BR JAZZ</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.320.143/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185278 - Brasil - Uva, Turismo e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BLIMDOM PLANEJAMENTO E PROJETOS CULTURAIS LTDA ME
 
-<p class="dou-paragraph">185278 - Brasil - Uva, Turismo e Cultura</p>
+CNPJ/CPF: 92.143.551/0001-22
 
-<p class="dou-paragraph">BLIMDOM PLANEJAMENTO E PROJETOS CULTURAIS LTDA ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.143.551/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164488 - Brasil Jazz Fest 3ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 27.872.415/0001-01
 
-<p class="dou-paragraph">164488 - Brasil Jazz Fest 3ª Edição</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.872.415/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161484 - BRAZILÂNDIA GROOVE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Thiago Rodovalho
 
-<p class="dou-paragraph">161484 - BRAZILÂNDIA GROOVE</p>
+CNPJ/CPF: 369.336.728-08
 
-<p class="dou-paragraph">Thiago Rodovalho</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 369.336.728-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185932 - BREVE FESTIVAL - INSTRUMENTAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Box Entretenimento e Cultura Ltda
 
-<p class="dou-paragraph">185932 - BREVE FESTIVAL - INSTRUMENTAL</p>
+CNPJ/CPF: 11.727.356/0001-48
 
-<p class="dou-paragraph">Box Entretenimento e Cultura Ltda</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.727.356/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186066 - Buraco do Jazz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+GUSTAVO GONCALVES DOS REIS
 
-<p class="dou-paragraph">186066 - Buraco do Jazz</p>
+CNPJ/CPF: 724.478.261-68
 
-<p class="dou-paragraph">GUSTAVO GONCALVES DOS REIS</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 724.478.261-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+163543 - CABARÉ MUSICAL DO FILO: REDE CULTURAL DE INTEGRAÇÃO ECONÔMICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.655.611/0001-10
 
-<p class="dou-paragraph">163543 - CABARÉ MUSICAL DO FILO: REDE CULTURAL DE INTEGRAÇÃO ECONÔMICA</p>
+Cidade: Umuarama - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.655.611/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Umuarama - PR;</p>
+185933 - Caixa de Natal - 2019 - Recife (PE)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OLE-OLA PROMOCOES, EVENTOS E EDICOES MUSICAIS LTDA - EPP
 
-<p class="dou-paragraph">185933 - Caixa de Natal - 2019 - Recife (PE)</p>
+CNPJ/CPF: 10.436.779/0001-46
 
-<p class="dou-paragraph">OLE-OLA PROMOCOES, EVENTOS E EDICOES MUSICAIS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.436.779/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185322 - Camerata Ecofonia nas Igrejas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+C.M.A DE FIGUEIREDO &#x2013; ME
 
-<p class="dou-paragraph">185322 - Camerata Ecofonia nas Igrejas</p>
+CNPJ/CPF: 10.292.875/0001-68
 
-<p class="dou-paragraph">C.M.A DE FIGUEIREDO &amp;#x2013; ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.292.875/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186161 - CAMERATA FLORIANÓPOLIS - Temporada 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 01.962.610/0001-39
 
-<p class="dou-paragraph">186161 - CAMERATA FLORIANÓPOLIS - Temporada 2019</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.962.610/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185455 - CANARINHOS DE BENTO GONÇALVES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO MUSICAL DOS CANARINHOS DE BENTO GONCALVES
 
-<p class="dou-paragraph">185455 - CANARINHOS DE BENTO GONÇALVES</p>
+CNPJ/CPF: 29.975.894/0001-17
 
-<p class="dou-paragraph">INSTITUTO MUSICAL DOS CANARINHOS DE BENTO GONCALVES</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.975.894/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+161610 - CANÇÕES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lourcley Maria Silva Silvestre
 
-<p class="dou-paragraph">161610 - CANÇÕES</p>
+CNPJ/CPF: 320.277.452-20
 
-<p class="dou-paragraph">Lourcley Maria Silva Silvestre</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 320.277.452-20</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186262 - Canta Joinville
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+HS PRODUÇÕES MUSICAIS LTDA
 
-<p class="dou-paragraph">186262 - Canta Joinville</p>
+CNPJ/CPF: 30.198.856/0001-84
 
-<p class="dou-paragraph">HS PRODUÇÕES MUSICAIS LTDA</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.198.856/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+186157 - Carmen Canta Callas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MONARCHA PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">186157 - Carmen Canta Callas</p>
+CNPJ/CPF: 13.283.988/0001-95
 
-<p class="dou-paragraph">MONARCHA PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.283.988/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161270 - CD Banjo e Viola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 15.492.281/0001-14
 
-<p class="dou-paragraph">161270 - CD Banjo e Viola</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.492.281/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185233 - CD DE FREVO VOLTANDO PRA CASA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 102.562.534-04
 
-<p class="dou-paragraph">185233 - CD DE FREVO VOLTANDO PRA CASA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 102.562.534-04</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170241 - CD e Turnê: Dança dos Sons no Vento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+luiz fernando braz marques
 
-<p class="dou-paragraph">170241 - CD e Turnê: Dança dos Sons no Vento</p>
+CNPJ/CPF: 517.043.826-53
 
-<p class="dou-paragraph">luiz fernando braz marques</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 517.043.826-53</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160623 - CD Instrumental SaxPop
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+Paulo Roberto Drage
 
-<p class="dou-paragraph">160623 - CD Instrumental SaxPop</p>
+CNPJ/CPF: 575.184.919-15
 
-<p class="dou-paragraph">Paulo Roberto Drage</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 575.184.919-15</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+170196 - CD/DVD "RIO NEGRO" - GABRIEL SATER - INSTRUMENTAL (2017)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+SATER & CUNHA PRODUCAO MUSICAL EVENTOS E SERVICOS LTDA
 
-<p class="dou-paragraph">170196 - CD/DVD "RIO NEGRO" - GABRIEL SATER - INSTRUMENTAL (2017)</p>
+CNPJ/CPF: 14.597.229/0001-60
 
-<p class="dou-paragraph">SATER &amp; CUNHA PRODUCAO MUSICAL EVENTOS E SERVICOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.597.229/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170281 - Cenas, Sons e Performances Culturais | Edição 2017-2018.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCIANA PRETTO 44008848053
 
-<p class="dou-paragraph">170281 - Cenas, Sons e Performances Culturais | Edição 2017-2018.</p>
+CNPJ/CPF: 23.563.707/0001-01
 
-<p class="dou-paragraph">LUCIANA PRETTO 44008848053</p>
+Cidade: Lajeado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.563.707/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lajeado - RS;</p>
+186140 - Chez L'ami Convida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GUSTAVO BARROS ROCHA
 
-<p class="dou-paragraph">186140 - Chez L'ami Convida</p>
+CNPJ/CPF: 009.195.471-17
 
-<p class="dou-paragraph">GUSTAVO BARROS ROCHA</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 009.195.471-17</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+165001 - CHORO DO AMANHÃ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+INSTITUTO SEU GERALDO DE MUSICA
 
-<p class="dou-paragraph">165001 - CHORO DO AMANHÃ</p>
+CNPJ/CPF: 20.439.602/0001-57
 
-<p class="dou-paragraph">INSTITUTO SEU GERALDO DE MUSICA</p>
+Cidade: Leme - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.439.602/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Leme - SP;</p>
+185202 - Circuito Cultural Sul
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PAULO RICARDO FREITAS MARQUES
 
-<p class="dou-paragraph">185202 - Circuito Cultural Sul</p>
+CNPJ/CPF: 016.748.129-06
 
-<p class="dou-paragraph">PAULO RICARDO FREITAS MARQUES</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 016.748.129-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161207 - Circuito de Encontro de Bandas de Música Minas-Rio-Espírito Santo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.953.160/0002-61
 
-<p class="dou-paragraph">161207 - Circuito de Encontro de Bandas de Música Minas-Rio-Espírito Santo</p>
+Cidade: Carangola - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.953.160/0002-61</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Carangola - MG;</p>
+185405 - Circuito Instrumental e Nativista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+LUCANO CULTURA E MARKETING EIRELI
 
-<p class="dou-paragraph">185405 - Circuito Instrumental e Nativista</p>
+CNPJ/CPF: 05.589.562/0001-36
 
-<p class="dou-paragraph">LUCANO CULTURA E MARKETING EIRELI</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.589.562/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+170201 - Circuito Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCANO CULTURA E MARKETING EIRELI
 
-<p class="dou-paragraph">170201 - Circuito Musical</p>
+CNPJ/CPF: 05.589.562/0001-36
 
-<p class="dou-paragraph">LUCANO CULTURA E MARKETING EIRELI</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.589.562/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+184913 - Circuito Musical 2ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+LUCANO CULTURA E MARKETING EIRELI
 
-<p class="dou-paragraph">184913 - Circuito Musical 2ª edição</p>
+CNPJ/CPF: 05.589.562/0001-36
 
-<p class="dou-paragraph">LUCANO CULTURA E MARKETING EIRELI</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.589.562/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+185289 - Circuito Musical da Oclaje
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Orquestra de Concertos de Lajeado
 
-<p class="dou-paragraph">185289 - Circuito Musical da Oclaje</p>
+CNPJ/CPF: 93.323.434/0001-03
 
-<p class="dou-paragraph">Orquestra de Concertos de Lajeado</p>
+Cidade: Lajeado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 93.323.434/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lajeado - RS;</p>
+185214 - Circuito Norte-Nordeste de Arte nas Escolas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PATRICIA RITA LEAL CORREA
 
-<p class="dou-paragraph">185214 - Circuito Norte-Nordeste de Arte nas Escolas</p>
+CNPJ/CPF: 635.029.762-87
 
-<p class="dou-paragraph">PATRICIA RITA LEAL CORREA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 635.029.762-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+185438 - Circuito Orquestra de Campos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto DellArte
 
-<p class="dou-paragraph">185438 - Circuito Orquestra de Campos</p>
+CNPJ/CPF: 20.824.428/0001-66
 
-<p class="dou-paragraph">Instituto DellArte</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.824.428/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160715 - CIRCUÍTO PARELHA INSTRUMENTAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">160715 - CIRCUÍTO PARELHA INSTRUMENTAL</p>
+CNPJ/CPF: 07.923.695/0001-22
 
-<p class="dou-paragraph">VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.923.695/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185469 - Circuito Violão Popular in Concert
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+JOSEMAR VIDAL DE OLIVEIRA JUNIOR
 
-<p class="dou-paragraph">185469 - Circuito Violão Popular in Concert</p>
+CNPJ/CPF: 046.559.209-04
 
-<p class="dou-paragraph">JOSEMAR VIDAL DE OLIVEIRA JUNIOR</p>
+Cidade: Rio Negrinho - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 046.559.209-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio Negrinho - SC;</p>
+185757 - Circuito: Corpo e Alma Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCANO CULTURA E MARKETING EIRELI
 
-<p class="dou-paragraph">185757 - Circuito: Corpo e Alma Instrumental</p>
+CNPJ/CPF: 05.589.562/0001-36
 
-<p class="dou-paragraph">LUCANO CULTURA E MARKETING EIRELI</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.589.562/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+163834 - CIRCULAÇÃO - CEM GONZAGA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.571.262/0001-46
 
-<p class="dou-paragraph">163834 - CIRCULAÇÃO - CEM GONZAGA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.571.262/0001-46</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185549 - Circulação Estefan Iatcekiw
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+MATEUS STANISCUASKI - ME
 
-<p class="dou-paragraph">185549 - Circulação Estefan Iatcekiw</p>
+CNPJ/CPF: 03.411.629/0001-12
 
-<p class="dou-paragraph">MATEUS STANISCUASKI - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.411.629/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160992 - Circulação Orquestra Minas Barroca
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+guilherme matozinhos da silva
 
-<p class="dou-paragraph">160992 - Circulação Orquestra Minas Barroca</p>
+CNPJ/CPF: 075.437.266-96
 
-<p class="dou-paragraph">guilherme matozinhos da silva</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 075.437.266-96</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185201 - Clássicos (na Areia) - nome provisório
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA
 
-<p class="dou-paragraph">185201 - Clássicos (na Areia) - nome provisório</p>
+CNPJ/CPF: 63.375.505/0001-50
 
-<p class="dou-paragraph">INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 63.375.505/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+186247 - Clássicos Unimed Fortaleza
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+institituto unimed Fortaleza de cidadania, ciencia, cultura e esporte
 
-<p class="dou-paragraph">186247 - Clássicos Unimed Fortaleza</p>
+CNPJ/CPF: 13.644.727/0001-53
 
-<p class="dou-paragraph">institituto unimed Fortaleza de cidadania, ciencia, cultura e esporte</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.644.727/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+184977 - CLÁSSICOS UNIVERSAIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">184977 - CLÁSSICOS UNIVERSAIS</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185161 - Com o corpo, alma e coração
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.841.676/0001-21
 
-<p class="dou-paragraph">185161 - Com o corpo, alma e coração</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.841.676/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163994 - Comemoração aos 60 anos Colégio Doutor Blumenau - Pomerode/SC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO HOSPITALAR E EDUCACIONAL DE POMERODE
 
-<p class="dou-paragraph">163994 - Comemoração aos 60 anos Colégio Doutor Blumenau - Pomerode/SC</p>
+CNPJ/CPF: 85.461.093/0001-04
 
-<p class="dou-paragraph">ASSOCIACAO HOSPITALAR E EDUCACIONAL DE POMERODE</p>
+Cidade: Pomerode - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 85.461.093/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pomerode - SC;</p>
+161206 - Composição Ferroviária
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Luiz Guilherme Wolf Borges
 
-<p class="dou-paragraph">161206 - Composição Ferroviária</p>
+CNPJ/CPF: 495.628.516-72
 
-<p class="dou-paragraph">Luiz Guilherme Wolf Borges</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 495.628.516-72</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164798 - COMPOSIÇÃO FERROVIÁRIA INSTRUMENTAL (nos trilhos)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+JUCILENE BUOSI FECHUS 73875988604
 
-<p class="dou-paragraph">164798 - COMPOSIÇÃO FERROVIÁRIA INSTRUMENTAL (nos trilhos)</p>
+CNPJ/CPF: 17.725.712/0001-70
 
-<p class="dou-paragraph">JUCILENE BUOSI FECHUS 73875988604</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.725.712/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186043 - Concerto Clássico Rock
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANDRE LUIS DA SILVA SAMPAIO
 
-<p class="dou-paragraph">186043 - Concerto Clássico Rock</p>
+CNPJ/CPF: 071.407.497-79
 
-<p class="dou-paragraph">ANDRE LUIS DA SILVA SAMPAIO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 071.407.497-79</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161469 - Concerto na Gaiola: Uma Expedição Músical na Amazônia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Agencia Moby Dock Ltda
 
-<p class="dou-paragraph">161469 - Concerto na Gaiola: Uma Expedição Músical na Amazônia</p>
+CNPJ/CPF: 15.535.863/0001-30
 
-<p class="dou-paragraph">Agencia Moby Dock Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.535.863/0001-30</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161285 - CONCERTO PARA MOVIOLA - CIRCULAÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+RICARDO BACELAR PAIVA
 
-<p class="dou-paragraph">161285 - CONCERTO PARA MOVIOLA - CIRCULAÇÃO</p>
+CNPJ/CPF: 265.426.093-34
 
-<p class="dou-paragraph">RICARDO BACELAR PAIVA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 265.426.093-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+160258 - Concerto Sinfônico - Os Grandes Clássicos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARTESALIS PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">160258 - Concerto Sinfônico - Os Grandes Clássicos</p>
+CNPJ/CPF: 09.570.274/0001-90
 
-<p class="dou-paragraph">ARTESALIS PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.570.274/0001-90</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161141 - Concerto Tonight - Jean William
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+RAFAEL ALTRO FERREIRA PRODUCOES
 
-<p class="dou-paragraph">161141 - Concerto Tonight - Jean William</p>
+CNPJ/CPF: 06.974.754/0001-29
 
-<p class="dou-paragraph">RAFAEL ALTRO FERREIRA PRODUCOES</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.974.754/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170254 - CONCERTOS CLÁSSICOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Kurt Marterer
 
-<p class="dou-paragraph">170254 - CONCERTOS CLÁSSICOS</p>
+CNPJ/CPF: 253.226.569-87
 
-<p class="dou-paragraph">Kurt Marterer</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 253.226.569-87</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164552 - CONCERTOS DE EVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 40.390.429/0001-57
 
-<p class="dou-paragraph">164552 - CONCERTOS DE EVA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.390.429/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185109 - Concertos de Natal
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.165.547/0001-23
 
-<p class="dou-paragraph">185109 - Concertos de Natal</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.165.547/0001-23</p>
+Prazo de Captação: 23/12/2018 à 31/12/2018
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185985 - Concertos Didáticos Musicoop / Sesi Minas
 
-<p class="dou-paragraph">Prazo de Captação: 23/12/2018 à 31/12/2018</p>
+MUSICOOP-COOPERATIVA DOS MUSICOS PROFISSIONAIS DE MINAS GERAIS
 
-<p class="dou-paragraph">185985 - Concertos Didáticos Musicoop / Sesi Minas</p>
+CNPJ/CPF: 00.959.769/0001-31
 
-<p class="dou-paragraph">MUSICOOP-COOPERATIVA DOS MUSICOS PROFISSIONAIS DE MINAS GERAIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.959.769/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+170542 - Concertos em família
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.342.548/0001-15
 
-<p class="dou-paragraph">170542 - Concertos em família</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.342.548/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+185758 - CONCERTOS HISTÓRICOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lucio Mauro Brasil Vasconcellos
 
-<p class="dou-paragraph">185758 - CONCERTOS HISTÓRICOS</p>
+CNPJ/CPF: 11.940.062/0001-08
 
-<p class="dou-paragraph">Lucio Mauro Brasil Vasconcellos</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.940.062/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+186337 - Concertos Oficiais da Orquestra Sinfônica de Porto Alegre - Ospa 69 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.313.211/0001-47
 
-<p class="dou-paragraph">186337 - Concertos Oficiais da Orquestra Sinfônica de Porto Alegre - Ospa 69 anos</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.313.211/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186299 - CONCERTOS PELO CAMINHO DA FÉ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.884.763/0001-48
 
-<p class="dou-paragraph">186299 - CONCERTOS PELO CAMINHO DA FÉ</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.884.763/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161598 - CONCERTOS PRIMOVERE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO PRIMOVERE
 
-<p class="dou-paragraph">161598 - CONCERTOS PRIMOVERE</p>
+CNPJ/CPF: 04.985.165/0001-10
 
-<p class="dou-paragraph">INSTITUTO PRIMOVERE</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.985.165/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+170041 - Concertos Temáticos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+UILIAM MICHELON BIZOTTO 00118988018
 
-<p class="dou-paragraph">170041 - Concertos Temáticos</p>
+CNPJ/CPF: 24.140.395/0001-96
 
-<p class="dou-paragraph">UILIAM MICHELON BIZOTTO 00118988018</p>
+Cidade: Vacaria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.140.395/0001-96</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vacaria - RS;</p>
+161424 - CONFRARIA CULTURAL COM PEDRO ERNESTO DENARDIN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SANDRO HENRIQUE SANTANA MACHADO
 
-<p class="dou-paragraph">161424 - CONFRARIA CULTURAL COM PEDRO ERNESTO DENARDIN</p>
+CNPJ/CPF: 05.282.568/0001-66
 
-<p class="dou-paragraph">SANDRO HENRIQUE SANTANA MACHADO</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.282.568/0001-66</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+1510093 - CORAL CANTARES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 01.918.476/0001-79
 
-<p class="dou-paragraph">1510093 - CORAL CANTARES</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.918.476/0001-79</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185295 - Coral Curumim 30a.Temporada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Carlos Todeschini
 
-<p class="dou-paragraph">185295 - Coral Curumim 30a.Temporada</p>
+CNPJ/CPF: 402.743.309-20
 
-<p class="dou-paragraph">Carlos Todeschini</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 402.743.309-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186341 - CORAL DE CHAPECÓ: 43 ANOS CANTANDO E ENCANTANDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 83.220.749/0001-71
 
-<p class="dou-paragraph">186341 - CORAL DE CHAPECÓ: 43 ANOS CANTANDO E ENCANTANDO</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.220.749/0001-71</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185323 - Coral e Orquestra Experimental SOBEI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SOCIEDADE BENEFICIENTE EQUILIBRIO DE INTERLAGOS
 
-<p class="dou-paragraph">185323 - Coral e Orquestra Experimental SOBEI</p>
+CNPJ/CPF: 53.818.191/0001-60
 
-<p class="dou-paragraph">SOCIEDADE BENEFICIENTE EQUILIBRIO DE INTERLAGOS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 53.818.191/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165039 - Coral Infantil Sociedade Cultural Lírica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Helmuth Alfonso Kirinus 02512835936
 
-<p class="dou-paragraph">165039 - Coral Infantil Sociedade Cultural Lírica</p>
+CNPJ/CPF: 19.759.043/0001-83
 
-<p class="dou-paragraph">Helmuth Alfonso Kirinus 02512835936</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.759.043/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186263 - Coral Palavra Cantada RJ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ERICA CAMPOS DE PAULA 07165444742
 
-<p class="dou-paragraph">186263 - Coral Palavra Cantada RJ</p>
+CNPJ/CPF: 12.004.777/0001-03
 
-<p class="dou-paragraph">ERICA CAMPOS DE PAULA 07165444742</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.004.777/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186248 - Coral para Todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 24.330.379/0001-66
 
-<p class="dou-paragraph">186248 - Coral para Todos</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.330.379/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185286 - CORAL SANTA CECÍLIA UM SÉCULO DE ARTE E CULTURA EM TURNÊ 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Juliano Luis Sowa
 
-<p class="dou-paragraph">185286 - CORAL SANTA CECÍLIA UM SÉCULO DE ARTE E CULTURA EM TURNÊ 2019</p>
+CNPJ/CPF: 021.680.830-88
 
-<p class="dou-paragraph">Juliano Luis Sowa</p>
+Cidade: Santo Cristo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 021.680.830-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santo Cristo - RS;</p>
+185172 - Coro Cênico-Musical SER PRATI - II Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SOCIEDADE ESPORTIVA E RECREATIVA PRATI DONADUZZI - SER PRATI
 
-<p class="dou-paragraph">185172 - Coro Cênico-Musical SER PRATI - II Edição</p>
+CNPJ/CPF: 07.754.723/0001-25
 
-<p class="dou-paragraph">SOCIEDADE ESPORTIVA E RECREATIVA PRATI DONADUZZI - SER PRATI</p>
+Cidade: Toledo - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.754.723/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Toledo - PR;</p>
+161894 - Coro da Sociedade de Concertos de Brasília
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.107.928/0001-75
 
-<p class="dou-paragraph">161894 - Coro da Sociedade de Concertos de Brasília</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.107.928/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+161894 - Coro da Sociedade de Concertos de Brasília
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.107.928/0001-75
 
-<p class="dou-paragraph">161894 - Coro da Sociedade de Concertos de Brasília</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.107.928/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+163586 - Corporação Musical União Operária - Tradição e Cultura - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.453.899/0001-26
 
-<p class="dou-paragraph">163586 - Corporação Musical União Operária - Tradição e Cultura - Plano Anual</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.453.899/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+186242 - Crescendo com Música
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+F. BONELLA CUNHA PROJETOS CULTURAIS - ME
 
-<p class="dou-paragraph">186242 - Crescendo com Música</p>
+CNPJ/CPF: 09.117.895/0001-13
 
-<p class="dou-paragraph">F. BONELLA CUNHA PROJETOS CULTURAIS - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.117.895/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185406 - CULTURA BRASILEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VAGNER JOSE VIEIRA BRANDAO
 
-<p class="dou-paragraph">185406 - CULTURA BRASILEIRA</p>
+CNPJ/CPF: 288.543.858-40
 
-<p class="dou-paragraph">VAGNER JOSE VIEIRA BRANDAO</p>
+Cidade: Pilar do Sul - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 288.543.858-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pilar do Sul - SP;</p>
+185658 - CULTURA FEST
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIO CESAR PACHECO
 
-<p class="dou-paragraph">185658 - CULTURA FEST</p>
+CNPJ/CPF: 296.168.858-20
 
-<p class="dou-paragraph">JULIO CESAR PACHECO</p>
+Cidade: Tanabi - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 296.168.858-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Tanabi - SP;</p>
+160689 - Cultura Itinerante
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.321.273/0001-45
 
-<p class="dou-paragraph">160689 - Cultura Itinerante</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.321.273/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185824 - CULTURA NA PRIMEIRA INFÂNCIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CIRCULO DE PAIS E MESTRES DA ESCOLA MUNICIPAL DE EDUCACAO INFANTIL SANTO ANTONIO
 
-<p class="dou-paragraph">185824 - CULTURA NA PRIMEIRA INFÂNCIA</p>
+CNPJ/CPF: 03.541.874/0001-44
 
-<p class="dou-paragraph">CIRCULO DE PAIS E MESTRES DA ESCOLA MUNICIPAL DE EDUCACAO INFANTIL SANTO ANTONIO</p>
+Cidade: Montenegro - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.541.874/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Montenegro - RS;</p>
+161166 - Cultura na Terra do Mel
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FELIPPE DA FONSECA BATISTA - ME
 
-<p class="dou-paragraph">161166 - Cultura na Terra do Mel</p>
+CNPJ/CPF: 11.523.950/0001-17
 
-<p class="dou-paragraph">FELIPPE DA FONSECA BATISTA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.523.950/0001-17</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185135 - Curso de Iniciação para DJ produtor e DJ Set
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+EGLACI ALMEIDA PAULA NETO
 
-<p class="dou-paragraph">185135 - Curso de Iniciação para DJ produtor e DJ Set</p>
+CNPJ/CPF: 008.390.395-06
 
-<p class="dou-paragraph">EGLACI ALMEIDA PAULA NETO</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 008.390.395-06</p>
+Prazo de Captação: 01/01/2019 à 14/09/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170376 - DESVENDANDO NOVOS CAMINHOS - Oficinas e shows em escolas públicas.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/09/2019</p>
+HUGO TEIXEIRA SILVA
 
-<p class="dou-paragraph">170376 - DESVENDANDO NOVOS CAMINHOS - Oficinas e shows em escolas públicas.</p>
+CNPJ/CPF: 041.158.396-43
 
-<p class="dou-paragraph">HUGO TEIXEIRA SILVA</p>
+Cidade: Betim - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 041.158.396-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Betim - MG;</p>
+186154 - Do.re.mi.fa.sol,la Rio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO BENEFICENTE SANDRA SILVA
 
-<p class="dou-paragraph">186154 - Do.re.mi.fa.sol,la Rio</p>
+CNPJ/CPF: 24.282.754/0001-40
 
-<p class="dou-paragraph">ASSOCIACAO BENEFICENTE SANDRA SILVA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.282.754/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511242 - Domingo no Teatro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MAURICIO MACHADO VIEIRA PRODUCOES ARTISTICAS - ME
 
-<p class="dou-paragraph">1511242 - Domingo no Teatro</p>
+CNPJ/CPF: 01.142.861/0001-77
 
-<p class="dou-paragraph">MAURICIO MACHADO VIEIRA PRODUCOES ARTISTICAS - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.142.861/0001-77</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185713 - Douglas Hahn 50 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+GUILHERME AUGUSTO HEINEMANN GASSENFERTH
 
-<p class="dou-paragraph">185713 - Douglas Hahn 50 anos</p>
+CNPJ/CPF: 29.886.669/0001-04
 
-<p class="dou-paragraph">GUILHERME AUGUSTO HEINEMANN GASSENFERTH</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.886.669/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+165036 - DUAS MARIAS - RE EDIÇÃO CD E CONCERTOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Artbuying Ltda.
 
-<p class="dou-paragraph">165036 - DUAS MARIAS - RE EDIÇÃO CD E CONCERTOS</p>
+CNPJ/CPF: 11.171.787/0001-70
 
-<p class="dou-paragraph">Artbuying Ltda.</p>
+Cidade: Brumadinho - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.171.787/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Brumadinho - MG;</p>
+185390 - DVD declaração - Nilo Ricar (Instrumental)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JR7 GESTAO, PRODUCAO E EDITORA ARTISTICA MUSICAL EIRELI - ME
 
-<p class="dou-paragraph">185390 - DVD declaração - Nilo Ricar (Instrumental)</p>
+CNPJ/CPF: 18.569.934/0001-04
 
-<p class="dou-paragraph">JR7 GESTAO, PRODUCAO E EDITORA ARTISTICA MUSICAL EIRELI - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.569.934/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185171 - DVD e Turnê Armandinho Macêdo e Hamilton de Holanda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TREVO COMUNICACAO E PRODUCOES ARTISTICAS LTDA ME
 
-<p class="dou-paragraph">185171 - DVD e Turnê Armandinho Macêdo e Hamilton de Holanda</p>
+CNPJ/CPF: 11.486.323/0001-53
 
-<p class="dou-paragraph">TREVO COMUNICACAO E PRODUCOES ARTISTICAS LTDA ME</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.486.323/0001-53</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+170256 - DVD Henrique Annes - 50 Anos de violão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 10.553.840/0001-35
 
-<p class="dou-paragraph">170256 - DVD Henrique Annes - 50 Anos de violão</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.553.840/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+161430 - DVD: Banda Musical Euterpina Juvenil Nazarena - Capa Bode
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 809.730.194-68
 
-<p class="dou-paragraph">161430 - DVD: Banda Musical Euterpina Juvenil Nazarena - Capa Bode</p>
+Cidade: - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 809.730.194-68</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - PE;</p>
+159501 - EDUCAÇÃO MUSICAL- 3 edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+RICARDO EMANUEL GONCALVES LEANDRO 02945675935
 
-<p class="dou-paragraph">159501 - EDUCAÇÃO MUSICAL- 3 edição</p>
+CNPJ/CPF: 13.435.004/0001-44
 
-<p class="dou-paragraph">RICARDO EMANUEL GONCALVES LEANDRO 02945675935</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.435.004/0001-44</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+185773 - EDUCAÇÃO MUSICAL COM A ORQUESTRA SINFÔNICA JOVEM DE LINS - OSJL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 14.775.008/0001-34
 
-<p class="dou-paragraph">185773 - EDUCAÇÃO MUSICAL COM A ORQUESTRA SINFÔNICA JOVEM DE LINS - OSJL</p>
+Cidade: Lins - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.775.008/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lins - SP;</p>
+161632 - Educando com Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PROART PROM E PROD ARTISTICAS CULTURAIS E ENSINO LTDA
 
-<p class="dou-paragraph">161632 - Educando com Arte</p>
+CNPJ/CPF: 00.708.178/0001-91
 
-<p class="dou-paragraph">PROART PROM E PROD ARTISTICAS CULTURAIS E ENSINO LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.708.178/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185651 - Em Canto Coral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+HS PRODUÇÕES MUSICAIS LTDA
 
-<p class="dou-paragraph">185651 - Em Canto Coral</p>
+CNPJ/CPF: 30.198.856/0001-84
 
-<p class="dou-paragraph">HS PRODUÇÕES MUSICAIS LTDA</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.198.856/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+160533 - EMERSON GOTTARDO, MISSIONEIRO POR HERANÇA - INSTRUMENTAL I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.416.660/0001-74
 
-<p class="dou-paragraph">160533 - EMERSON GOTTARDO, MISSIONEIRO POR HERANÇA - INSTRUMENTAL I</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.416.660/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+158401 - Encantando o Aprendiz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+Cristiano de Campos Rodrigues
 
-<p class="dou-paragraph">158401 - Encantando o Aprendiz</p>
+CNPJ/CPF: 135.471.498-94
 
-<p class="dou-paragraph">Cristiano de Campos Rodrigues</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 135.471.498-94</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185825 - ENCONTRO DE ARTE E CULTURA DE ESTEIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">185825 - ENCONTRO DE ARTE E CULTURA DE ESTEIO</p>
+CNPJ/CPF: 07.923.695/0001-22
 
-<p class="dou-paragraph">VH - PRODUCOES CULTURAIS E ARTISTICAS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.923.695/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185826 - ENCONTRO DE COROS DAS ASSOCIAÇÕES ATLÉTICAS DO BANCO DO BRASIL - BRASÍLIA (DF)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LISBOA & ROCHA CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">185826 - ENCONTRO DE COROS DAS ASSOCIAÇÕES ATLÉTICAS DO BANCO DO BRASIL - BRASÍLIA (DF)</p>
+CNPJ/CPF: 07.420.116/0001-29
 
-<p class="dou-paragraph">LISBOA &amp; ROCHA CONSULTORIA LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.420.116/0001-29</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185988 - ENCONTRO ESTADUAL DE COROS DAS ASSOCIAÇÕES ATLÉTICAS BANCO DO BRASIL NOVA PRATA (RS)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+LISBOA & ROCHA CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">185988 - ENCONTRO ESTADUAL DE COROS DAS ASSOCIAÇÕES ATLÉTICAS BANCO DO BRASIL NOVA PRATA (RS)</p>
+CNPJ/CPF: 07.420.116/0001-29
 
-<p class="dou-paragraph">LISBOA &amp; ROCHA CONSULTORIA LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.420.116/0001-29</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186166 - ENCONTRO ESTADUAL DE COROS DAS ASSOCIAÇÕES ATLÉTICAS BANCO DO BRASIL - NOVA PRATA (RS)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 241.060.380-72
 
-<p class="dou-paragraph">186166 - ENCONTRO ESTADUAL DE COROS DAS ASSOCIAÇÕES ATLÉTICAS BANCO DO BRASIL - NOVA PRATA (RS)</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 241.060.380-72</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161146 - Encontro Internacional de Corais de Cabo Frio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 10.860.034/0001-00
 
-<p class="dou-paragraph">161146 - Encontro Internacional de Corais de Cabo Frio</p>
+Cidade: Cabo Frio - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.860.034/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cabo Frio - RJ;</p>
+163693 - ENCONTRO NACIONAL DE SANFONAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.763.223/0001-50
 
-<p class="dou-paragraph">163693 - ENCONTRO NACIONAL DE SANFONAS</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.763.223/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185319 - Encontros regionais de taiko
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernando Shigueo Horie
 
-<p class="dou-paragraph">185319 - Encontros regionais de taiko</p>
+CNPJ/CPF: 337.281.789-34
 
-<p class="dou-paragraph">Fernando Shigueo Horie</p>
+Cidade: Ponta Grossa - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 337.281.789-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ponta Grossa - PR;</p>
+170474 - Entre ares e ventos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.241.258/0001-44
 
-<p class="dou-paragraph">170474 - Entre ares e ventos</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.241.258/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185656 - Entrecores
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Nilton Nascimento Santiago
 
-<p class="dou-paragraph">185656 - Entrecores</p>
+CNPJ/CPF: 983.611.476-91
 
-<p class="dou-paragraph">Nilton Nascimento Santiago</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 983.611.476-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186261 - ESCOLA DE ARTES ABADEUS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 83.852.764/0001-32
 
-<p class="dou-paragraph">186261 - ESCOLA DE ARTES ABADEUS</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.852.764/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186348 - Espetáculo - Poranduba Amazonense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M APOLO M DE ARAUJO - ME
 
-<p class="dou-paragraph">186348 - Espetáculo - Poranduba Amazonense</p>
+CNPJ/CPF: 17.696.886/0001-52
 
-<p class="dou-paragraph">M APOLO M DE ARAUJO - ME</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.696.886/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+164045 - ESTRELAS DO PIANO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+INSTITUTO ARTE PLENA
 
-<p class="dou-paragraph">164045 - ESTRELAS DO PIANO</p>
+CNPJ/CPF: 11.026.496/0001-99
 
-<p class="dou-paragraph">INSTITUTO ARTE PLENA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.026.496/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164740 - Fazendo música - programa de formação de jovens músicos no Recife
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.539.347/0001-32
 
-<p class="dou-paragraph">164740 - Fazendo música - programa de formação de jovens músicos no Recife</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.539.347/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185219 - Fenachamp - espetáculos culturais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.793.081/0001-73
 
-<p class="dou-paragraph">185219 - Fenachamp - espetáculos culturais</p>
+Cidade: Nova Prata - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.793.081/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Prata - RS;</p>
+185238 - Festa das Nações - Criciúma/SC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.074.312/0001-40
 
-<p class="dou-paragraph">185238 - Festa das Nações - Criciúma/SC</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.074.312/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186335 - Festival "Choro e Alegria"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JFP Eventos Ltda - ME
 
-<p class="dou-paragraph">186335 - Festival "Choro e Alegria"</p>
+CNPJ/CPF: 16.927.607/0001-51
 
-<p class="dou-paragraph">JFP Eventos Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.927.607/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185205 - FESTIVAL ASSAD 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Clac Artes e Cultura Ltda - ME
 
-<p class="dou-paragraph">185205 - FESTIVAL ASSAD 2019</p>
+CNPJ/CPF: 03.014.559/0001-69
 
-<p class="dou-paragraph">Clac Artes e Cultura Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.014.559/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185606 - Festival Café Com Música 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RE-MI-FO PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">185606 - Festival Café Com Música 2019</p>
+CNPJ/CPF: 03.726.853/0001-01
 
-<p class="dou-paragraph">RE-MI-FO PRODUCOES LTDA - ME</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.726.853/0001-01</p>
+Prazo de Captação: 01/01/2019 à 23/06/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186144 - Festival Califórnia Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 23/06/2019</p>
+CALIFORNIA PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">186144 - Festival Califórnia Instrumental</p>
+CNPJ/CPF: 24.692.647/0001-90
 
-<p class="dou-paragraph">CALIFORNIA PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.692.647/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+160161 - Festival Cultural 24ª Temporada do Pinhão de Visconde de Mauá
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.476.601/0001-29
 
-<p class="dou-paragraph">160161 - Festival Cultural 24ª Temporada do Pinhão de Visconde de Mauá</p>
+Cidade: Itatiaia - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.476.601/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itatiaia - RJ;</p>
+170188 - Festival Cultural do Sul de Minas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA
 
-<p class="dou-paragraph">170188 - Festival Cultural do Sul de Minas</p>
+CNPJ/CPF: 05.818.903/0001-06
 
-<p class="dou-paragraph">ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.818.903/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+186111 - Festival Cultural FAROFA - 1ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PRAZERES DA MESA - SOCIEDADE SIMPLES - EPP
 
-<p class="dou-paragraph">186111 - Festival Cultural FAROFA - 1ª edição</p>
+CNPJ/CPF: 09.237.658/0001-96
 
-<p class="dou-paragraph">PRAZERES DA MESA - SOCIEDADE SIMPLES - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.237.658/0001-96</p>
+Prazo de Captação: 01/01/2019 à 04/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186155 - Festival da Família de Cascavel
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/12/2019</p>
+LUCIANO DIAS BERTI & CIA LTDA - ME
 
-<p class="dou-paragraph">186155 - Festival da Família de Cascavel</p>
+CNPJ/CPF: 97.410.468/0001-96
 
-<p class="dou-paragraph">LUCIANO DIAS BERTI &amp; CIA LTDA - ME</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.410.468/0001-96</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+184941 - Festival da Vida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.521.676/0001-06
 
-<p class="dou-paragraph">184941 - Festival da Vida</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.521.676/0001-06</p>
+Prazo de Captação: 01/01/2019 à 02/11/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163588 - Festival de Blues
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/11/2019</p>
+CNPJ/CPF: 09.560.314/0001-13
 
-<p class="dou-paragraph">163588 - Festival de Blues</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.560.314/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185616 - FESTIVAL DE BLUES E JAZZ DE TIRADENTES 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MILTON FLORES FURTADO - CPF 664.874.206-20 - ME
 
-<p class="dou-paragraph">185616 - FESTIVAL DE BLUES E JAZZ DE TIRADENTES 2019</p>
+CNPJ/CPF: 71.000.186/0001-27
 
-<p class="dou-paragraph">MILTON FLORES FURTADO - CPF 664.874.206-20 - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 71.000.186/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161840 - Festival de Cultura da Longevidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+PRUMOPRO PROJETOS E PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">161840 - Festival de Cultura da Longevidade</p>
+CNPJ/CPF: 09.540.377/0001-08
 
-<p class="dou-paragraph">PRUMOPRO PROJETOS E PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.540.377/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163712 - Festival de Inverno
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 441.346.901-10
 
-<p class="dou-paragraph">163712 - Festival de Inverno</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 441.346.901-10</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+1510471 - Festival de Jazz e Ritmos Tradicionais de New Orleans - Bourbon Street Fest 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+MISSISSIPI PRODUCOES LTDA - EPP
 
-<p class="dou-paragraph">1510471 - Festival de Jazz e Ritmos Tradicionais de New Orleans - Bourbon Street Fest 2017</p>
+CNPJ/CPF: 01.221.439/0001-07
 
-<p class="dou-paragraph">MISSISSIPI PRODUCOES LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.221.439/0001-07</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163611 - Festival de Música Contemporânea Brasileira Edino Krieger
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Sintonize Produtora Cultural LTDA - ME
 
-<p class="dou-paragraph">163611 - Festival de Música Contemporânea Brasileira Edino Krieger</p>
+CNPJ/CPF: 19.727.082/0001-07
 
-<p class="dou-paragraph">Sintonize Produtora Cultural LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.727.082/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160803 - Festival de Música de Angustura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MUSEU DE HISTORIA E CIENCIAS NATURAIS
 
-<p class="dou-paragraph">160803 - Festival de Música de Angustura</p>
+CNPJ/CPF: 00.152.352/0001-62
 
-<p class="dou-paragraph">MUSEU DE HISTORIA E CIENCIAS NATURAIS</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.152.352/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+184972 - Festival de Viola Paulista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+5FIVE COMUNICACAO & CULTURA LTDA
 
-<p class="dou-paragraph">184972 - Festival de Viola Paulista</p>
+CNPJ/CPF: 18.527.858/0001-74
 
-<p class="dou-paragraph">5FIVE COMUNICACAO &amp; CULTURA LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.527.858/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160628 - Festival della Cultura Brasiliana a Roma - Brasília Roma
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BRA.ZIL ARTE E CULTURA ORGANIZACAO DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">160628 - Festival della Cultura Brasiliana a Roma - Brasília Roma</p>
+CNPJ/CPF: 10.451.742/0001-97
 
-<p class="dou-paragraph">BRA.ZIL ARTE E CULTURA ORGANIZACAO DE EVENTOS LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.451.742/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+160696 - Festival Diamantina Jazz & Blues
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ALPENIANO SILVA FILHO - ME
 
-<p class="dou-paragraph">160696 - Festival Diamantina Jazz &amp; Blues</p>
+CNPJ/CPF: 02.752.485/0001-03
 
-<p class="dou-paragraph">ALPENIANO SILVA FILHO - ME</p>
+Cidade: Governador Valadares - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.752.485/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Governador Valadares - MG;</p>
+185665 - Festival Feminino
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+VIVA CULTURA E SUSTENTABILIDADE LTDA
 
-<p class="dou-paragraph">185665 - Festival Feminino</p>
+CNPJ/CPF: 23.972.468/0001-43
 
-<p class="dou-paragraph">VIVA CULTURA E SUSTENTABILIDADE LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.972.468/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186133 - FESTIVAL GASTRONÔMICO COMITIVA DOS CHEFS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DEDE CESCO BUFFET LTDA - ME
 
-<p class="dou-paragraph">186133 - FESTIVAL GASTRONÔMICO COMITIVA DOS CHEFS</p>
+CNPJ/CPF: 70.354.006/0001-42
 
-<p class="dou-paragraph">DEDE CESCO BUFFET LTDA - ME</p>
+Cidade: Campo Grande - MS;
 
-<p class="dou-paragraph">CNPJ/CPF: 70.354.006/0001-42</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Campo Grande - MS;</p>
+184909 - Festival Internacional de Jazz de Brasilia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 15.521.676/0001-06
 
-<p class="dou-paragraph">184909 - Festival Internacional de Jazz de Brasilia</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.521.676/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184919 - Festival Internacional de Jazz de Ouro Preto - Tudo é Jazz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO LIVRE DE CULTURA E ESPORTE - ALCE
 
-<p class="dou-paragraph">184919 - Festival Internacional de Jazz de Ouro Preto - Tudo é Jazz</p>
+CNPJ/CPF: 28.308.478/0001-00
 
-<p class="dou-paragraph">ASSOCIACAO LIVRE DE CULTURA E ESPORTE - ALCE</p>
+Cidade: Itabirito - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.308.478/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itabirito - MG;</p>
+185778 - Festival Internacional de Música Instrumental do Ceará ( FIM ) 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 69.726.693/0001-09
 
-<p class="dou-paragraph">185778 - Festival Internacional de Música Instrumental do Ceará ( FIM ) 2019</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 69.726.693/0001-09</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+163451 - FESTIVAL LORENZO FERNANDEZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+DUO PRODUCOES EIRELI - ME
 
-<p class="dou-paragraph">163451 - FESTIVAL LORENZO FERNANDEZ</p>
+CNPJ/CPF: 21.281.041/0001-73
 
-<p class="dou-paragraph">DUO PRODUCOES EIRELI - ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.281.041/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161973 - Festival Musica Estranha - Mostra Internacional de Música Exploratória
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.310.686/0001-29
 
-<p class="dou-paragraph">161973 - Festival Musica Estranha - Mostra Internacional de Música Exploratória</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.310.686/0001-29</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165017 - Festival Nacional de Música em Florianópolis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+IVANNA TOLOTTI PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">165017 - Festival Nacional de Música em Florianópolis</p>
+CNPJ/CPF: 10.402.702/0001-55
 
-<p class="dou-paragraph">IVANNA TOLOTTI PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.402.702/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163594 - Festival Novas Frequências - 8ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARDAPIO DE IDEIAS COMUNICACAO E EVENTOS LTDA. - ME
 
-<p class="dou-paragraph">163594 - Festival Novas Frequências - 8ª Edição</p>
+CNPJ/CPF: 09.368.780/0001-00
 
-<p class="dou-paragraph">CARDAPIO DE IDEIAS COMUNICACAO E EVENTOS LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.368.780/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185958 - Festival Sertanejo é Vida
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+RAFAEL MACHADO RAINHO
 
-<p class="dou-paragraph">185958 - Festival Sertanejo é Vida</p>
+CNPJ/CPF: 322.782.998-32
 
-<p class="dou-paragraph">RAFAEL MACHADO RAINHO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 322.782.998-32</p>
+Prazo de Captação: 01/01/2019 à 28/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185534 - FILARMONIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/11/2019</p>
+Universidade Livre da Cultura
 
-<p class="dou-paragraph">185534 - FILARMONIA</p>
+CNPJ/CPF: 10.505.300/0001-86
 
-<p class="dou-paragraph">Universidade Livre da Cultura</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.505.300/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170095 - FILARMÔNICA JOVEM CAMARGO GUARNIERI - ÍNDIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.058.732/0001-06
 
-<p class="dou-paragraph">170095 - FILARMÔNICA JOVEM CAMARGO GUARNIERI - ÍNDIA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.058.732/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185259 - FILME CONCERTO - AS AVENTURAS DO PRÍNCIPE ACHMED
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">185259 - FILME CONCERTO - AS AVENTURAS DO PRÍNCIPE ACHMED</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185608 - FILME CONCERTO - TEMPOS MODERNOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">185608 - FILME CONCERTO - TEMPOS MODERNOS</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+161282 - FIMS - FEIRA INTERNACIONAL DE MÚSICA DO SUL 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.951.532/0001-56
 
-<p class="dou-paragraph">161282 - FIMS - FEIRA INTERNACIONAL DE MÚSICA DO SUL 2017</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.951.532/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+163827 - FINA 2017 - Festival Instrumental Nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.763.223/0001-50
 
-<p class="dou-paragraph">163827 - FINA 2017 - Festival Instrumental Nacional</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.763.223/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170560 - Flor Atlântica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.691.469/0001-40
 
-<p class="dou-paragraph">170560 - Flor Atlântica</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.691.469/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+159683 - Formação Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.393.323/0001-95
 
-<p class="dou-paragraph">159683 - Formação Musical</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.393.323/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164698 - Fundação de Educação Artística - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ASSOC.DE AMIGOS DA FUNDACAO DE EDUC.ARTISTICA FLAMA
 
-<p class="dou-paragraph">164698 - Fundação de Educação Artística - Plano Anual</p>
+CNPJ/CPF: 01.294.121/0001-56
 
-<p class="dou-paragraph">ASSOC.DE AMIGOS DA FUNDACAO DE EDUC.ARTISTICA FLAMA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.294.121/0001-56</p>
+Prazo de Captação: 01/01/2019 à 12/03/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185276 - Fundação de Educação Artística - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 12/03/2019</p>
+ASSOC.DE AMIGOS DA FUNDACAO DE EDUC.ARTISTICA FLAMA
 
-<p class="dou-paragraph">185276 - Fundação de Educação Artística - Plano Anual</p>
+CNPJ/CPF: 01.294.121/0001-56
 
-<p class="dou-paragraph">ASSOC.DE AMIGOS DA FUNDACAO DE EDUC.ARTISTICA FLAMA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.294.121/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185107 - Gaita & Ponto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GUIDE SONORIZACAO LTDA - ME
 
-<p class="dou-paragraph">185107 - Gaita &amp; Ponto</p>
+CNPJ/CPF: 21.727.791/0001-26
 
-<p class="dou-paragraph">GUIDE SONORIZACAO LTDA - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.727.791/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186278 - GAITAÇO - Oficina de Gaiteiros
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CHILI PRODUCOES CULTURAIS LTDA. - ME
 
-<p class="dou-paragraph">186278 - GAITAÇO - Oficina de Gaiteiros</p>
+CNPJ/CPF: 09.110.918/0001-68
 
-<p class="dou-paragraph">CHILI PRODUCOES CULTURAIS LTDA. - ME</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.110.918/0001-68</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+162105 - Gourmet Jazz Festival 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 09.475.670/0001-39
 
-<p class="dou-paragraph">162105 - Gourmet Jazz Festival 2016</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.475.670/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163447 - Gravação do CD do Grupo Instrumental Canjerana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+M. HORN & CIA LTDA - ME
 
-<p class="dou-paragraph">163447 - Gravação do CD do Grupo Instrumental Canjerana</p>
+CNPJ/CPF: 11.539.766/0001-65
 
-<p class="dou-paragraph">M. HORN &amp; CIA LTDA - ME</p>
+Cidade: Encantado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.539.766/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Encantado - RS;</p>
+186178 - Gravação de CD dos Irmãos Barbosa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIA FERNANDES GUIMARAES
 
-<p class="dou-paragraph">186178 - Gravação de CD dos Irmãos Barbosa</p>
+CNPJ/CPF: 023.568.658-10
 
-<p class="dou-paragraph">JULIA FERNANDES GUIMARAES</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 023.568.658-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186277 - GREEN MOVE FESTIVAL - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.809.326/0001-88
 
-<p class="dou-paragraph">186277 - GREEN MOVE FESTIVAL - 2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.809.326/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+186239 - Grupo camerístico resgatando clássicos sinfônicos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARTESALIS PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">186239 - Grupo camerístico resgatando clássicos sinfônicos</p>
+CNPJ/CPF: 09.570.274/0001-90
 
-<p class="dou-paragraph">ARTESALIS PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.570.274/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185467 - Hanami - Contemplando a Cultura Japonesa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.962.694/0001-64
 
-<p class="dou-paragraph">185467 - Hanami - Contemplando a Cultura Japonesa</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.962.694/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+170084 - I Mostra Instrumental Riograndense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+KAIPER SOM LUZ E IMAGEM LTDA
 
-<p class="dou-paragraph">170084 - I Mostra Instrumental Riograndense</p>
+CNPJ/CPF: 08.343.613/0001-33
 
-<p class="dou-paragraph">KAIPER SOM LUZ E IMAGEM LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.343.613/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160160 - I SEMANA CULTURAL RIOGRANDENSE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SANDRO HENRIQUE SANTANA MACHADO
 
-<p class="dou-paragraph">160160 - I SEMANA CULTURAL RIOGRANDENSE</p>
+CNPJ/CPF: 05.282.568/0001-66
 
-<p class="dou-paragraph">SANDRO HENRIQUE SANTANA MACHADO</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.282.568/0001-66</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+163659 - Ibitipoca Choro e Bossa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 40.265.225/0001-94
 
-<p class="dou-paragraph">163659 - Ibitipoca Choro e Bossa</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.265.225/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185624 - III MOSTRA INTERNACIONAL DE MÚSICA NAS MISSÕES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.926.717/0001-82
 
-<p class="dou-paragraph">185624 - III MOSTRA INTERNACIONAL DE MÚSICA NAS MISSÕES</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.926.717/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185536 - IMA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.136.626/0001-37
 
-<p class="dou-paragraph">185536 - IMA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.136.626/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185387 - Imin Matsuri e Haru Matsuri 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CULTURAL E BENEFICENTE NIPO-BRASILEIRA DE CURITIBA - NIKKEI CURITIBA
 
-<p class="dou-paragraph">185387 - Imin Matsuri e Haru Matsuri 2019</p>
+CNPJ/CPF: 76.715.101/0001-00
 
-<p class="dou-paragraph">ASSOCIACAO CULTURAL E BENEFICENTE NIPO-BRASILEIRA DE CURITIBA - NIKKEI CURITIBA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 76.715.101/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185755 - Integração
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+5FIVE COMUNICACAO & CULTURA LTDA
 
-<p class="dou-paragraph">185755 - Integração</p>
+CNPJ/CPF: 18.527.858/0001-74
 
-<p class="dou-paragraph">5FIVE COMUNICACAO &amp; CULTURA LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.527.858/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185930 - Interação, Cultura e Lazer - Fanfarra WC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+APP DA ESCOLA BASICA MUNICIPAL WALDEMAR DE COSTA
 
-<p class="dou-paragraph">185930 - Interação, Cultura e Lazer - Fanfarra WC</p>
+CNPJ/CPF: 79.357.240/0001-06
 
-<p class="dou-paragraph">APP DA ESCOLA BASICA MUNICIPAL WALDEMAR DE COSTA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 79.357.240/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+162142 - ISHINDAIKO: O SOM DOS SONS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Nelson Hidemi Okano
 
-<p class="dou-paragraph">162142 - ISHINDAIKO: O SOM DOS SONS</p>
+CNPJ/CPF: 703.821.668-68
 
-<p class="dou-paragraph">Nelson Hidemi Okano</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 703.821.668-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+161082 - IV Japan Fest Cultural do Paraná
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 78.019.825/0001-45
 
-<p class="dou-paragraph">161082 - IV Japan Fest Cultural do Paraná</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 78.019.825/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185065 - JAZZ & BLUES FEST QUITANDINHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+DEGUSTE PROMOCOES E EVENTOS LTDA
 
-<p class="dou-paragraph">185065 - JAZZ &amp; BLUES FEST QUITANDINHA</p>
+CNPJ/CPF: 27.075.243/0001-45
 
-<p class="dou-paragraph">DEGUSTE PROMOCOES E EVENTOS LTDA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.075.243/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186314 - Jazz All Nights
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 40.186.140/0001-10
 
-<p class="dou-paragraph">186314 - Jazz All Nights</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.186.140/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163358 - JAZZ CARNIVAL - BRAZILIAN INSTRUMENTAL MUSIC IN THE WORLD | TOUR JAPAN.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDUARDO GOMES MULLER - ME
 
-<p class="dou-paragraph">163358 - JAZZ CARNIVAL - BRAZILIAN INSTRUMENTAL MUSIC IN THE WORLD | TOUR JAPAN.</p>
+CNPJ/CPF: 22.164.361/0001-06
 
-<p class="dou-paragraph">EDUARDO GOMES MULLER - ME</p>
+Cidade: Lajeado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.164.361/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lajeado - RS;</p>
+185623 - JAZZ DAY - HOMENAGEM AO JAZZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MATEUS STANISCUASKI - ME
 
-<p class="dou-paragraph">185623 - JAZZ DAY - HOMENAGEM AO JAZZ</p>
+CNPJ/CPF: 03.411.629/0001-12
 
-<p class="dou-paragraph">MATEUS STANISCUASKI - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.411.629/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164080 - Jazz Pra Você
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.145.004/0001-70
 
-<p class="dou-paragraph">164080 - Jazz Pra Você</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.145.004/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+1511239 - JEQUITICANTO - BATENDO ROUPA, CANTANDO A VIDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 66.234.303/0001-87
 
-<p class="dou-paragraph">1511239 - JEQUITICANTO - BATENDO ROUPA, CANTANDO A VIDA</p>
+Cidade: Almenara - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 66.234.303/0001-87</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Almenara - MG;</p>
+163619 - JOÃO CARLOS E BANDA - VENTOS DO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+JOAO CARLOS DA COSTA BARROS
 
-<p class="dou-paragraph">163619 - JOÃO CARLOS E BANDA - VENTOS DO BRASIL</p>
+CNPJ/CPF: 152.957.588-50
 
-<p class="dou-paragraph">JOAO CARLOS DA COSTA BARROS</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 152.957.588-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+184993 - João Donato
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ADNET MUSICA EMPREENDIMENTOS CULTURAIS LTDA.-ME
 
-<p class="dou-paragraph">184993 - João Donato</p>
+CNPJ/CPF: 39.509.492/0001-80
 
-<p class="dou-paragraph">ADNET MUSICA EMPREENDIMENTOS CULTURAIS LTDA.-ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 39.509.492/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185470 - Jóias Italianas do Século XIX
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 90.479.965/0001-00
 
-<p class="dou-paragraph">185470 - Jóias Italianas do Século XIX</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.479.965/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+161954 - Juarez Moreira interpreta Tom Jobim
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Juarez Ferreira Moreira
 
-<p class="dou-paragraph">161954 - Juarez Moreira interpreta Tom Jobim</p>
+CNPJ/CPF: 401.461.896-04
 
-<p class="dou-paragraph">Juarez Ferreira Moreira</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 401.461.896-04</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184950 - Kuribi Cidades
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Calil Abumanssur
 
-<p class="dou-paragraph">184950 - Kuribi Cidades</p>
+CNPJ/CPF: 012.531.218-00
 
-<p class="dou-paragraph">Calil Abumanssur</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 012.531.218-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+162238 - Liceu de Formação Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.107.928/0001-75
 
-<p class="dou-paragraph">162238 - Liceu de Formação Musical</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.107.928/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+162580 - LUIZINHO SANTOS OCTETO TOCA LUPI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Luiz Fernando Kruter Santos
 
-<p class="dou-paragraph">162580 - LUIZINHO SANTOS OCTETO TOCA LUPI</p>
+CNPJ/CPF: 05.554.071/0001-50
 
-<p class="dou-paragraph">Luiz Fernando Kruter Santos</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.554.071/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185302 - Mais Música: Programa de Incentivo à Música Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">185302 - Mais Música: Programa de Incentivo à Música Instrumental</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+186305 - Mano a Mano
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO MANO DOWN
 
-<p class="dou-paragraph">186305 - Mano a Mano</p>
+CNPJ/CPF: 23.684.121/0001-03
 
-<p class="dou-paragraph">INSTITUTO MANO DOWN</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.684.121/0001-03</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185465 - Manutenção da Escola de Música Maestro Quique Todescan
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+WCA SERVICOS EMPRESARIAIS LTDA ME
 
-<p class="dou-paragraph">185465 - Manutenção da Escola de Música Maestro Quique Todescan</p>
+CNPJ/CPF: 02.437.864/0001-09
 
-<p class="dou-paragraph">WCA SERVICOS EMPRESARIAIS LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.437.864/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185397 - Manutenção das Atividades dos Corpos Artísticos da FCS - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO PRO-CULTURA E PROMOCAO DAS ARTES
 
-<p class="dou-paragraph">185397 - Manutenção das Atividades dos Corpos Artísticos da FCS - 2019</p>
+CNPJ/CPF: 70.945.209/0001-03
 
-<p class="dou-paragraph">ASSOCIACAO PRO-CULTURA E PROMOCAO DAS ARTES</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 70.945.209/0001-03</p>
+Prazo de Captação: 01/01/2019 à 13/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164579 - MANUTENÇÃO DO CORAL SÃO JERÔNIMO - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 13/12/2019</p>
+CNPJ/CPF: 90.262.668/0001-08
 
-<p class="dou-paragraph">164579 - MANUTENÇÃO DO CORAL SÃO JERÔNIMO - Plano Anual</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.262.668/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+159562 - Marcas Inesquecíveis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Renata Castelo Branco Miranda
 
-<p class="dou-paragraph">159562 - Marcas Inesquecíveis</p>
+CNPJ/CPF: 792.316.753-20
 
-<p class="dou-paragraph">Renata Castelo Branco Miranda</p>
+Cidade: Teresina - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 792.316.753-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Teresina - PI;</p>
+159447 - Marília Sinfônica-Série de Concertos da Orquestra Sinfônica de Marília
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carlos Hamilton Martins Feltrin
 
-<p class="dou-paragraph">159447 - Marília Sinfônica-Série de Concertos da Orquestra Sinfônica de Marília</p>
+CNPJ/CPF: 01.472.044/0001-87
 
-<p class="dou-paragraph">Carlos Hamilton Martins Feltrin</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.472.044/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510876 - Maringá Jazz Festival - 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 029.456.759-35
 
-<p class="dou-paragraph">1510876 - Maringá Jazz Festival - 2016</p>
+Cidade: Toledo - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 029.456.759-35</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Toledo - PR;</p>
+185618 - MARIO ADNET - 40 anos de musica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+ADNET MUSICA EMPREENDIMENTOS CULTURAIS LTDA.-ME
 
-<p class="dou-paragraph">185618 - MARIO ADNET - 40 anos de musica</p>
+CNPJ/CPF: 39.509.492/0001-80
 
-<p class="dou-paragraph">ADNET MUSICA EMPREENDIMENTOS CULTURAIS LTDA.-ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 39.509.492/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163771 - Medianeira Instrumental - 2ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.962.281/0001-66
 
-<p class="dou-paragraph">163771 - Medianeira Instrumental - 2ª Edição</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.962.281/0001-66</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+185279 - Meninas Cantoras de Novo Hamburgo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO DOS PAIS E AMIGOS DAS MENINAS CANTORAS DE NOVO HAMBURGO
 
-<p class="dou-paragraph">185279 - Meninas Cantoras de Novo Hamburgo</p>
+CNPJ/CPF: 21.310.801/0001-23
 
-<p class="dou-paragraph">ASSOCIACAO DOS PAIS E AMIGOS DAS MENINAS CANTORAS DE NOVO HAMBURGO</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.310.801/0001-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+185185 - MEU PRIMEIRO CONCERTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.997.839/0001-62
 
-<p class="dou-paragraph">185185 - MEU PRIMEIRO CONCERTO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.997.839/0001-62</p>
+Prazo de Captação: 01/01/2019 à 23/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164528 - MIMO - PARATY - 5ª EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 23/09/2019</p>
+CNPJ/CPF: 07.688.405/0001-03
 
-<p class="dou-paragraph">164528 - MIMO - PARATY - 5ª EDIÇÃO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.688.405/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185388 - MIMO FESTIVAL - Rio de Janeiro - 5ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.688.405/0001-03
 
-<p class="dou-paragraph">185388 - MIMO FESTIVAL - Rio de Janeiro - 5ª Edição</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.688.405/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184930 - MINHA ESCOLA É SHOW
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.653.701/0001-80
 
-<p class="dou-paragraph">184930 - MINHA ESCOLA É SHOW</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.653.701/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185142 - Minha História Minha Vida - Vencendo o Preconceito com Cultura e Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.224.786/0001-59
 
-<p class="dou-paragraph">185142 - Minha História Minha Vida - Vencendo o Preconceito com Cultura e Arte</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.224.786/0001-59</p>
+Prazo de Captação: 01/01/2019 à 25/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+163507 - MISERICÓRDIA INSTRUMENTAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 25/12/2019</p>
+CNPJ/CPF: 07.587.172/0001-52
 
-<p class="dou-paragraph">163507 - MISERICÓRDIA INSTRUMENTAL</p>
+Cidade: Goiana - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.587.172/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Goiana - PE;</p>
+160447 - MOSTRA CULTURAL DA CAMPEREADA INTERNACIONAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Coordenadoria Municipal de Tradicionalismo
 
-<p class="dou-paragraph">160447 - MOSTRA CULTURAL DA CAMPEREADA INTERNACIONAL</p>
+CNPJ/CPF: 07.536.498/0001-50
 
-<p class="dou-paragraph">Coordenadoria Municipal de Tradicionalismo</p>
+Cidade: Santana do Livramento - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.536.498/0001-50</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Santana do Livramento - RS;</p>
+185784 - MOSTRA INSTRUMENTAL DA EXPOBASSANO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Lopes & Storniolo LTDA
 
-<p class="dou-paragraph">185784 - MOSTRA INSTRUMENTAL DA EXPOBASSANO</p>
+CNPJ/CPF: 12.532.618/0001-81
 
-<p class="dou-paragraph">Lopes &amp; Storniolo LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.532.618/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186356 - Move
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ACADEMIA INTERNACIONAL DE PRODUCAO LTDA - ME
 
-<p class="dou-paragraph">186356 - Move</p>
+CNPJ/CPF: 19.106.448/0001-12
 
-<p class="dou-paragraph">ACADEMIA INTERNACIONAL DE PRODUCAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.106.448/0001-12</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185766 - Movidos Pelo Coração Segunda Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+MALAGUETA PROJETOS CONVERGENTES LTDA - ME
 
-<p class="dou-paragraph">185766 - Movidos Pelo Coração Segunda Edição</p>
+CNPJ/CPF: 18.152.252/0001-00
 
-<p class="dou-paragraph">MALAGUETA PROJETOS CONVERGENTES LTDA - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.152.252/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164011 - MPB em Cena 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.473.972/0001-04
 
-<p class="dou-paragraph">164011 - MPB em Cena 2017</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.473.972/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+170216 - Mulher Encanto Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GILNEI FERNANDO KEIBER - ME
 
-<p class="dou-paragraph">170216 - Mulher Encanto Instrumental</p>
+CNPJ/CPF: 10.709.140/0001-97
 
-<p class="dou-paragraph">GILNEI FERNANDO KEIBER - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.709.140/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186102 - Mulher Maravilha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.841.676/0001-21
 
-<p class="dou-paragraph">186102 - Mulher Maravilha</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.841.676/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170149 - Mulheres & Violão
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 82.241.258/0001-44
 
-<p class="dou-paragraph">170149 - Mulheres &amp; Violão</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.241.258/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185466 - Música & poesia nos Caminhos da Estrada Real
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RAPHAEL ANTONIO BARBOSA SIMOES 05564635604
 
-<p class="dou-paragraph">185466 - Música &amp; poesia nos Caminhos da Estrada Real</p>
+CNPJ/CPF: 29.176.248/0001-90
 
-<p class="dou-paragraph">RAPHAEL ANTONIO BARBOSA SIMOES 05564635604</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.176.248/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+160718 - Música e Tecnologia, Um Elo de Solidariedade V
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASS-ASSOCIACAO SOLIDARIEDADE SEMPRE
 
-<p class="dou-paragraph">160718 - Música e Tecnologia, Um Elo de Solidariedade V</p>
+CNPJ/CPF: 05.617.703/0001-87
 
-<p class="dou-paragraph">ASS-ASSOCIACAO SOLIDARIEDADE SEMPRE</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.617.703/0001-87</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+161827 - Musica Erudita - Orquestra Sinfônica de Limeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 06.291.245/0001-00
 
-<p class="dou-paragraph">161827 - Musica Erudita - Orquestra Sinfônica de Limeira</p>
+Cidade: Limeira - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.291.245/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Limeira - SP;</p>
+161047 - MÚSICA NA ÁRVORE INSTRUMENTAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+ROBSON GERALDO NOIA DE ASSIS
 
-<p class="dou-paragraph">161047 - MÚSICA NA ÁRVORE INSTRUMENTAL</p>
+CNPJ/CPF: 556.082.216-72
 
-<p class="dou-paragraph">ROBSON GERALDO NOIA DE ASSIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 556.082.216-72</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161348 - MÚSICA NA CIDADE - INSTRUMENTAL E ERUDITA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 13.951.532/0001-56
 
-<p class="dou-paragraph">161348 - MÚSICA NA CIDADE - INSTRUMENTAL E ERUDITA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.951.532/0001-56</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186152 - Música na Escola - Maringá
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+INSTITUTO DA MUSICA LTDA - ME
 
-<p class="dou-paragraph">186152 - Música na Escola - Maringá</p>
+CNPJ/CPF: 07.522.326/0001-28
 
-<p class="dou-paragraph">INSTITUTO DA MUSICA LTDA - ME</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.522.326/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+160347 - Música na Escola - NRE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Bwa Assessoria e Consultoria Ltda
 
-<p class="dou-paragraph">160347 - Música na Escola - NRE</p>
+CNPJ/CPF: 05.704.401/0001-46
 
-<p class="dou-paragraph">Bwa Assessoria e Consultoria Ltda</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.704.401/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+185439 - Música nas Cidades Históricas - Muci
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+DUO PRODUCOES EIRELI - ME
 
-<p class="dou-paragraph">185439 - Música nas Cidades Históricas - Muci</p>
+CNPJ/CPF: 21.281.041/0001-73
 
-<p class="dou-paragraph">DUO PRODUCOES EIRELI - ME</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.281.041/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+1511183 - Música no Museu - OS IMORTAIS DA MÚSICA BRASILEIRA E OS GÊNIOS INTERNACIONAIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME
 
-<p class="dou-paragraph">1511183 - Música no Museu - OS IMORTAIS DA MÚSICA BRASILEIRA E OS GÊNIOS INTERNACIONAIS</p>
+CNPJ/CPF: 30.019.483/0001-37
 
-<p class="dou-paragraph">CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.019.483/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170549 - Música no Museu da Pampulha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+VEREDAS PRODUCOES EIRELI - EPP
 
-<p class="dou-paragraph">170549 - Música no Museu da Pampulha</p>
+CNPJ/CPF: 00.614.034/0001-76
 
-<p class="dou-paragraph">VEREDAS PRODUCOES EIRELI - EPP</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.614.034/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161090 - Musica no Museu Internacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME
 
-<p class="dou-paragraph">161090 - Musica no Museu Internacional</p>
+CNPJ/CPF: 30.019.483/0001-37
 
-<p class="dou-paragraph">CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.019.483/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185240 - Música no Pequeno Príncipe
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CGC-CSA CONSULTORIA E ASSESSORIA LTDA - ME
 
-<p class="dou-paragraph">185240 - Música no Pequeno Príncipe</p>
+CNPJ/CPF: 07.981.568/0001-80
 
-<p class="dou-paragraph">CGC-CSA CONSULTORIA E ASSESSORIA LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.981.568/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170129 - Música no Vale Europeu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LIGIA SARA FROEHNER STEIN 57550980934
 
-<p class="dou-paragraph">170129 - Música no Vale Europeu</p>
+CNPJ/CPF: 16.748.793/0001-61
 
-<p class="dou-paragraph">LIGIA SARA FROEHNER STEIN 57550980934</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.748.793/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+186279 - Música nos Fortes - Temporada Anual de Música e Jazz Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.999.361/0001-00
 
-<p class="dou-paragraph">186279 - Música nos Fortes - Temporada Anual de Música e Jazz Instrumental</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.999.361/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162012 - MÚSICA PARA TODOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 989.330.190-49
 
-<p class="dou-paragraph">162012 - MÚSICA PARA TODOS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 989.330.190-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163279 - MÚSICA PARA TODOS - III EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DIOGO K. SEVERO PRODUCOES - ME
 
-<p class="dou-paragraph">163279 - MÚSICA PARA TODOS - III EDIÇÃO</p>
+CNPJ/CPF: 09.291.614/0001-44
 
-<p class="dou-paragraph">DIOGO K. SEVERO PRODUCOES - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.291.614/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+184974 - MÚSICA PARA TODOS - IV EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DIOGO K. SEVERO PRODUCOES - ME
 
-<p class="dou-paragraph">184974 - MÚSICA PARA TODOS - IV EDIÇÃO</p>
+CNPJ/CPF: 09.291.614/0001-44
 
-<p class="dou-paragraph">DIOGO K. SEVERO PRODUCOES - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.291.614/0001-44</p>
+Prazo de Captação: 01/01/2019 à 30/08/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164280 - Música para Todos XVII (Plano Anual 2017)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/08/2019</p>
+INSTITUTO CULTURAL SANTA RITA
 
-<p class="dou-paragraph">164280 - Música para Todos XVII (Plano Anual 2017)</p>
+CNPJ/CPF: 05.586.884/0001-21
 
-<p class="dou-paragraph">INSTITUTO CULTURAL SANTA RITA</p>
+Cidade: Teresina - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.586.884/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Teresina - PI;</p>
+163264 - Música pelos Rincões
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+F. BONELLA CUNHA PROJETOS CULTURAIS - ME
 
-<p class="dou-paragraph">163264 - Música pelos Rincões</p>
+CNPJ/CPF: 09.117.895/0001-13
 
-<p class="dou-paragraph">F. BONELLA CUNHA PROJETOS CULTURAIS - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.117.895/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185232 - Musica Total 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.581.719/0001-05
 
-<p class="dou-paragraph">185232 - Musica Total 2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.581.719/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185324 - Música Viva - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Olinto Marques de Paulo
 
-<p class="dou-paragraph">185324 - Música Viva - 2019</p>
+CNPJ/CPF: 09.006.749/0001-10
 
-<p class="dou-paragraph">Instituto Olinto Marques de Paulo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.006.749/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163887 - MUSICALIZANDO - ANO VIII
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.402.599/0001-39
 
-<p class="dou-paragraph">163887 - MUSICALIZANDO - ANO VIII</p>
+Cidade: Cianorte - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.402.599/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cianorte - PR;</p>
+170339 - MusiCAMPL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Circulo de Amigos do Menino Patrulheiro de Limeira - CAMPL
 
-<p class="dou-paragraph">170339 - MusiCAMPL</p>
+CNPJ/CPF: 44.754.786/0001-08
 
-<p class="dou-paragraph">Circulo de Amigos do Menino Patrulheiro de Limeira - CAMPL</p>
+Cidade: Limeira - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 44.754.786/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Limeira - SP;</p>
+185533 - Musicando: Usina de Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RM Investimentos Sociais, Culturais e Ambientais Ltda.
 
-<p class="dou-paragraph">185533 - Musicando: Usina de Artes</p>
+CNPJ/CPF: 15.929.469/0001-87
 
-<p class="dou-paragraph">RM Investimentos Sociais, Culturais e Ambientais Ltda.</p>
+Cidade: Entre Rios do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.929.469/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Entre Rios do Sul - RS;</p>
+186340 - Natal em Estrela 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 92.893.841/0001-93
 
-<p class="dou-paragraph">186340 - Natal em Estrela 2019</p>
+Cidade: Estrela - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.893.841/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Estrela - RS;</p>
+186342 - Natal nas Águas 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUME-ORGANIZACAO DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">186342 - Natal nas Águas 2019</p>
+CNPJ/CPF: 09.142.121/0001-42
 
-<p class="dou-paragraph">LUME-ORGANIZACAO DE EVENTOS LTDA - ME</p>
+Cidade: Encantado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.142.121/0001-42</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Encantado - RS;</p>
+185483 - Nesse CEU tem SOL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA
 
-<p class="dou-paragraph">185483 - Nesse CEU tem SOL</p>
+CNPJ/CPF: 05.818.903/0001-06
 
-<p class="dou-paragraph">ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.818.903/0001-06</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+185505 - NIGHT MUSIC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+ASSOCIACAO COMUNIDADE TERAPEUTICA ESPERANCA MARIAH
 
-<p class="dou-paragraph">185505 - NIGHT MUSIC</p>
+CNPJ/CPF: 15.159.534/0001-32
 
-<p class="dou-paragraph">ASSOCIACAO COMUNIDADE TERAPEUTICA ESPERANCA MARIAH</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.159.534/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186238 - Noite Cultural 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HS PRODUÇÕES MUSICAIS LTDA
 
-<p class="dou-paragraph">186238 - Noite Cultural 2019</p>
+CNPJ/CPF: 30.198.856/0001-84
 
-<p class="dou-paragraph">HS PRODUÇÕES MUSICAIS LTDA</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.198.856/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+186173 - NOITE DE GALA VI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO MEMBRA VOCAL E ORQUESTRA DE CAMARA DE CASCAVEL
 
-<p class="dou-paragraph">186173 - NOITE DE GALA VI</p>
+CNPJ/CPF: 26.219.342/0001-90
 
-<p class="dou-paragraph">ASSOCIACAO MEMBRA VOCAL E ORQUESTRA DE CAMARA DE CASCAVEL</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.219.342/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+184991 - NOS BARES DA CIDADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDNEI RIBEIRO DE CARVALHO
 
-<p class="dou-paragraph">184991 - NOS BARES DA CIDADE</p>
+CNPJ/CPF: 014.762.646-35
 
-<p class="dou-paragraph">EDNEI RIBEIRO DE CARVALHO</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 014.762.646-35</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164157 - Notas da Cidadania
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 17.825.394/0001-10
 
-<p class="dou-paragraph">164157 - Notas da Cidadania</p>
+Cidade: Vacaria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.825.394/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vacaria - RS;</p>
+185779 - Notas da Cidadania - II Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.825.394/0001-10
 
-<p class="dou-paragraph">185779 - Notas da Cidadania - II Edição</p>
+Cidade: Vacaria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.825.394/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vacaria - RS;</p>
+160554 - Novos Horizontes Musicais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FAHM CULTURA E ARTE LTDA. - ME
 
-<p class="dou-paragraph">160554 - Novos Horizontes Musicais</p>
+CNPJ/CPF: 02.113.430/0001-45
 
-<p class="dou-paragraph">FAHM CULTURA E ARTE LTDA. - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.113.430/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161691 - O Quinteto para Piano
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARTESALIS PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">161691 - O Quinteto para Piano</p>
+CNPJ/CPF: 09.570.274/0001-90
 
-<p class="dou-paragraph">ARTESALIS PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.570.274/0001-90</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185612 - O Sanfoneiro Mirim e o Caipira - Apresentações Culturais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+WILLIAM CARLOS CASSIANO
 
-<p class="dou-paragraph">185612 - O Sanfoneiro Mirim e o Caipira - Apresentações Culturais</p>
+CNPJ/CPF: 299.053.348-66
 
-<p class="dou-paragraph">WILLIAM CARLOS CASSIANO</p>
+Cidade: Franca - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 299.053.348-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Franca - SP;</p>
+170580 - O VIOLINO E O CINEMA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+WILLIAN SILVESTRE BENDAZZOLI
 
-<p class="dou-paragraph">170580 - O VIOLINO E O CINEMA</p>
+CNPJ/CPF: 101.930.778-17
 
-<p class="dou-paragraph">WILLIAN SILVESTRE BENDAZZOLI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 101.930.778-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163889 - Oficinas de Música Caipira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.089.311/0001-10
 
-<p class="dou-paragraph">163889 - Oficinas de Música Caipira</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.089.311/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185457 - OFICINAS DE MÚSICA DO CCMAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.633.954/0001-46
 
-<p class="dou-paragraph">185457 - OFICINAS DE MÚSICA DO CCMAR</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.633.954/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+185100 - OJSE - Orquestra Jovem de Sergipe
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO BANESE
 
-<p class="dou-paragraph">185100 - OJSE - Orquestra Jovem de Sergipe</p>
+CNPJ/CPF: 10.645.538/0001-07
 
-<p class="dou-paragraph">INSTITUTO BANESE</p>
+Cidade: Aracaju - SE;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.645.538/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Aracaju - SE;</p>
+185204 - OPERA ITALIANA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 072.425.218-58
 
-<p class="dou-paragraph">185204 - OPERA ITALIANA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 072.425.218-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161679 - OPERA ORCHESTRA CURYTIBA ITINERANTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+OPERA ORCHESTRA CURYTIBA EIRELI - ME
 
-<p class="dou-paragraph">161679 - OPERA ORCHESTRA CURYTIBA ITINERANTE</p>
+CNPJ/CPF: 18.170.318/0001-86
 
-<p class="dou-paragraph">OPERA ORCHESTRA CURYTIBA EIRELI - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.170.318/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+158730 - Orgão de Tubo - Catedral Metropolitana de Vitória
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental
 
-<p class="dou-paragraph">158730 - Orgão de Tubo - Catedral Metropolitana de Vitória</p>
+CNPJ/CPF: 08.636.850/0001-92
 
-<p class="dou-paragraph">Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.636.850/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+185619 - Orquestra Antífona - 1ª turnê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ESCOLA DE MUSICA WAVE STATION LTDA
 
-<p class="dou-paragraph">185619 - Orquestra Antífona - 1ª turnê</p>
+CNPJ/CPF: 20.063.599/0001-10
 
-<p class="dou-paragraph">ESCOLA DE MUSICA WAVE STATION LTDA</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.063.599/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+186146 - Orquestra Canto da Viola nas escolas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESTACAO CASA AMARELA PRODUCOES E SERVICOS EIRELI
 
-<p class="dou-paragraph">186146 - Orquestra Canto da Viola nas escolas</p>
+CNPJ/CPF: 25.158.111/0001-51
 
-<p class="dou-paragraph">ESTACAO CASA AMARELA PRODUCOES E SERVICOS EIRELI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.158.111/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163544 - ORQUESTRA CIDADES- CAMERATA DE VIOLÕES DE BARRO ALTO - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.350.617/0001-13
 
-<p class="dou-paragraph">163544 - ORQUESTRA CIDADES- CAMERATA DE VIOLÕES DE BARRO ALTO - Plano Anual</p>
+Cidade: Barro Alto - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.350.617/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barro Alto - GO;</p>
+170176 - Orquestra Contemporânea Brasileira - Série Concertos no Ceará
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.552.303/0001-30
 
-<p class="dou-paragraph">170176 - Orquestra Contemporânea Brasileira - Série Concertos no Ceará</p>
+Cidade: Pindoretama - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.552.303/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: Pindoretama - CE;</p>
+185203 - Orquestra de Câmara de Suzano - Temporada 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+ASSOCIACAO EDUCACIONAL VALE DO SONHO
 
-<p class="dou-paragraph">185203 - Orquestra de Câmara de Suzano - Temporada 2019</p>
+CNPJ/CPF: 22.548.646/0001-40
 
-<p class="dou-paragraph">ASSOCIACAO EDUCACIONAL VALE DO SONHO</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.548.646/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+160547 - Orquestra de Câmara de Volta Redonda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Melos Empreendimentos Culturais
 
-<p class="dou-paragraph">160547 - Orquestra de Câmara de Volta Redonda</p>
+CNPJ/CPF: 15.268.432/0001-55
 
-<p class="dou-paragraph">Melos Empreendimentos Culturais</p>
+Cidade: Volta Redonda - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.268.432/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Volta Redonda - RJ;</p>
+185822 - Orquestra de Câmara Paranhana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+F. BONELLA CUNHA PROJETOS CULTURAIS - ME
 
-<p class="dou-paragraph">185822 - Orquestra de Câmara Paranhana</p>
+CNPJ/CPF: 09.117.895/0001-13
 
-<p class="dou-paragraph">F. BONELLA CUNHA PROJETOS CULTURAIS - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.117.895/0001-13</p>
+Prazo de Captação: 01/01/2019 à 01/04/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161468 - Orquestra de Câmara Solistas de Londrina - Mostra de Música de Câmara - "do erudito ao popular"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/04/2019</p>
+CNPJ/CPF: 03.266.184/0001-24
 
-<p class="dou-paragraph">161468 - Orquestra de Câmara Solistas de Londrina - Mostra de Música de Câmara - "do erudito ao popular"</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.266.184/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185407 - ORQUESTRA DE CÂMARA VEREDA CULTURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 23.884.763/0001-48
 
-<p class="dou-paragraph">185407 - ORQUESTRA DE CÂMARA VEREDA CULTURAL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.884.763/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+182401 - Orquestra de Cordas Dedilhadas e Coral Nova Vida Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 24.811.085/0001-56
 
-<p class="dou-paragraph">182401 - Orquestra de Cordas Dedilhadas e Coral Nova Vida Plano Anual</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.811.085/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185300 - ORQUESTRA DE IMIGRANTE | TURNÊ CIDADES GAÚCHAS - 2019/2020
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.522.603/0001-28
 
-<p class="dou-paragraph">185300 - ORQUESTRA DE IMIGRANTE | TURNÊ CIDADES GAÚCHAS - 2019/2020</p>
+Cidade: Imigrante - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.522.603/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Imigrante - RS;</p>
+184967 - ORQUESTRA DE SUCATA NAS ESCOLAS CUIABANAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.034.465/0001-33
 
-<p class="dou-paragraph">184967 - ORQUESTRA DE SUCATA NAS ESCOLAS CUIABANAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.034.465/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160482 - ORQUESTRA DE TEUTÔNIA: Nova Temporada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.841.045/0001-29
 
-<p class="dou-paragraph">160482 - ORQUESTRA DE TEUTÔNIA: Nova Temporada</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.841.045/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+160802 - Orquestra e Coral Cristo Rei
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 17.404.948/0001-05
 
-<p class="dou-paragraph">160802 - Orquestra e Coral Cristo Rei</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.404.948/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184981 - Orquestra Eleazar de Carvalho convida Paulo José
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO EDUCACIONAL VALE DO SONHO
 
-<p class="dou-paragraph">184981 - Orquestra Eleazar de Carvalho convida Paulo José</p>
+CNPJ/CPF: 22.548.646/0001-40
 
-<p class="dou-paragraph">ASSOCIACAO EDUCACIONAL VALE DO SONHO</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.548.646/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185435 - Orquestra Família Aroeira - Cultura, Convivência e Sustentabilidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+MARIA DA CONCEICAO GOMES DOS SANTOS
 
-<p class="dou-paragraph">185435 - Orquestra Família Aroeira - Cultura, Convivência e Sustentabilidade</p>
+CNPJ/CPF: 507.637.508-59
 
-<p class="dou-paragraph">MARIA DA CONCEICAO GOMES DOS SANTOS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 507.637.508-59</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159637 - Orquestra Filarmônica de Paraisópolis Temporada 2016
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+CNPJ/CPF: 01.908.589/0001-93
 
-<p class="dou-paragraph">159637 - Orquestra Filarmônica de Paraisópolis Temporada 2016</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.908.589/0001-93</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160188 - Orquestra Filarmônica e Coro Jovem do Instituto Tarcísio Michelon
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 13.601.417/0001-51
 
-<p class="dou-paragraph">160188 - Orquestra Filarmônica e Coro Jovem do Instituto Tarcísio Michelon</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.601.417/0001-51</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+164085 - Orquestra Filarmônica Jovem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 08.171.956/0001-68
 
-<p class="dou-paragraph">164085 - Orquestra Filarmônica Jovem</p>
+Cidade: Barueri - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.171.956/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barueri - SP;</p>
+164387 - Orquestra Jovem Divina Providência
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CULTURAL DIVINA PROVIDENCIA
 
-<p class="dou-paragraph">164387 - Orquestra Jovem Divina Providência</p>
+CNPJ/CPF: 04.792.229/0001-67
 
-<p class="dou-paragraph">ASSOCIACAO CULTURAL DIVINA PROVIDENCIA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.792.229/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185939 - Orquestra Jovem do Pampa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANDERSON MADRUGA DE QUADROS 91296897087
 
-<p class="dou-paragraph">185939 - Orquestra Jovem do Pampa</p>
+CNPJ/CPF: 18.554.033/0001-49
 
-<p class="dou-paragraph">ANDERSON MADRUGA DE QUADROS 91296897087</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.554.033/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+185764 - ORQUESTRA JOVEM GERANDO FALCÕES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.463.148/0001-28
 
-<p class="dou-paragraph">185764 - ORQUESTRA JOVEM GERANDO FALCÕES</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.463.148/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186326 - Orquestra Municipal de Carlos Barbosa - Concertos Especiais 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.344.292/0001-66
 
-<p class="dou-paragraph">186326 - Orquestra Municipal de Carlos Barbosa - Concertos Especiais 2019</p>
+Cidade: Carlos Barbosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.344.292/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Carlos Barbosa - RS;</p>
+164269 - ORQUESTRA NOS BAIRROS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Grupo de Teatro Lavoura
 
-<p class="dou-paragraph">164269 - ORQUESTRA NOS BAIRROS</p>
+CNPJ/CPF: 10.394.455/0001-92
 
-<p class="dou-paragraph">Grupo de Teatro Lavoura</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.394.455/0001-92</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+161781 - Orquestra Novo Alvorecer 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 02.397.926/0001-98
 
-<p class="dou-paragraph">161781 - Orquestra Novo Alvorecer 2</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.397.926/0001-98</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185053 - Orquestra Prelúdio Difusão Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Rafael Daniel Huch
 
-<p class="dou-paragraph">185053 - Orquestra Prelúdio Difusão Cultural</p>
+CNPJ/CPF: 048.823.849-81
 
-<p class="dou-paragraph">Rafael Daniel Huch</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 048.823.849-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+170122 - Orquestra Sinfônica de Cultura Artística de São José do Rio Preto - 2º Temporada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Jonas Schneck Ferreira - ME
 
-<p class="dou-paragraph">170122 - Orquestra Sinfônica de Cultura Artística de São José do Rio Preto - 2º Temporada</p>
+CNPJ/CPF: 04.579.070/0001-05
 
-<p class="dou-paragraph">Jonas Schneck Ferreira - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.579.070/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164957 - Orquestra Sinfônica Jovem do Rio de Janeiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ACAO SOCIAL PELA MUSICA - A.S.M.
 
-<p class="dou-paragraph">164957 - Orquestra Sinfônica Jovem do Rio de Janeiro</p>
+CNPJ/CPF: 03.313.239/0001-00
 
-<p class="dou-paragraph">ACAO SOCIAL PELA MUSICA - A.S.M.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.313.239/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161928 - Orquestra Sinfônica Sol e Coral ALAM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.794.546/0001-26
 
-<p class="dou-paragraph">161928 - Orquestra Sinfônica Sol e Coral ALAM</p>
+Cidade: Lages - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.794.546/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Lages - SC;</p>
+159475 - Orquestra Unicesumar na Estrada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 02.464.418/0001-85
 
-<p class="dou-paragraph">159475 - Orquestra Unicesumar na Estrada</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.464.418/0001-85</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+165013 - Orquestra Unisul nas Comunidades
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+CNPJ/CPF: 11.087.792/0001-08
 
-<p class="dou-paragraph">165013 - Orquestra Unisul nas Comunidades</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.087.792/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+184925 - Orquestra Viva Música - Tocantins em Concerto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.911.647/0001-78
 
-<p class="dou-paragraph">184925 - Orquestra Viva Música - Tocantins em Concerto</p>
+Cidade: Palmas - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.911.647/0001-78</p>
+Prazo de Captação: 01/01/2019 à 03/06/2019
 
-<p class="dou-paragraph">Cidade: Palmas - TO;</p>
+185385 - Orquestrando Talentos - 3ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 03/06/2019</p>
+Orquestra de Concertos de Erechim
 
-<p class="dou-paragraph">185385 - Orquestrando Talentos - 3ª edição</p>
+CNPJ/CPF: 90.983.131/0001-29
 
-<p class="dou-paragraph">Orquestra de Concertos de Erechim</p>
+Cidade: Erechim - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.983.131/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Erechim - RS;</p>
+160504 - Orquestras in Concert
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+A DOIS EVENTOS LTDA - ME
 
-<p class="dou-paragraph">160504 - Orquestras in Concert</p>
+CNPJ/CPF: 10.641.733/0001-69
 
-<p class="dou-paragraph">A DOIS EVENTOS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.641.733/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160856 - OS MONARCAS E OS NOVOS TALENTOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CAROLINA VALENCIO SILVEIRA DA SILVA
 
-<p class="dou-paragraph">160856 - OS MONARCAS E OS NOVOS TALENTOS</p>
+CNPJ/CPF: 20.908.969/0001-72
 
-<p class="dou-paragraph">CAROLINA VALENCIO SILVEIRA DA SILVA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.908.969/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163686 - OUTRO SUL - CONCERTOS DA ORQUESTRA SANFÔNICA DE PATO BRANCO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 12.547.283/0001-75
 
-<p class="dou-paragraph">163686 - OUTRO SUL - CONCERTOS DA ORQUESTRA SANFÔNICA DE PATO BRANCO</p>
+Cidade: Pato Branco - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.547.283/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pato Branco - PR;</p>
+186281 - Panela do Jazz - Festival de Música Instrumental do Poço da Panela
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.359.091/0001-06
 
-<p class="dou-paragraph">186281 - Panela do Jazz - Festival de Música Instrumental do Poço da Panela</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.359.091/0001-06</p>
+Prazo de Captação: 01/01/2019 à 28/06/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185610 - Parcerias Criativas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/06/2019</p>
+AUDIO PORTO PRODUCOES LTDA
 
-<p class="dou-paragraph">185610 - Parcerias Criativas</p>
+CNPJ/CPF: 10.749.896/0001-60
 
-<p class="dou-paragraph">AUDIO PORTO PRODUCOES LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.749.896/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+153986 - PELO CAMINHO DAS VIOLAS DE MINAS.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.324.093/0001-59
 
-<p class="dou-paragraph">153986 - PELO CAMINHO DAS VIOLAS DE MINAS.</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.324.093/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1511192 - Pequenas Cantoras e o encanto das meninas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 07.993.766/0001-63
 
-<p class="dou-paragraph">1511192 - Pequenas Cantoras e o encanto das meninas</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.993.766/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+164106 - Periférias - Curso de Férias em Percussão da Periferia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rabecas & Percussao Instrumentos Musicais
 
-<p class="dou-paragraph">164106 - Periférias - Curso de Férias em Percussão da Periferia</p>
+CNPJ/CPF: 11.771.851/0001-54
 
-<p class="dou-paragraph">Rabecas &amp; Percussao Instrumentos Musicais</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.771.851/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+161123 - PERNAMBUCO: CARNAVAL MULTICULTURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 06.864.616/0001-97
 
-<p class="dou-paragraph">161123 - PERNAMBUCO: CARNAVAL MULTICULTURAL</p>
+Cidade: - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.864.616/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PE;</p>
+159657 - PIANO APPASSIONATO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ALEXANDRE DIETTRICH
 
-<p class="dou-paragraph">159657 - PIANO APPASSIONATO</p>
+CNPJ/CPF: 024.749.949-80
 
-<p class="dou-paragraph">ALEXANDRE DIETTRICH</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 024.749.949-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186266 - Plano Anual Crescer com Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.284.781/0001-81
 
-<p class="dou-paragraph">186266 - Plano Anual Crescer com Arte</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.284.781/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+176998 - PLANO ANUAL DE ATIVIDADES GAROTO CIDADÃO 2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUNDACAO CSN PARA O DESENVOLVIMENTO SOCIAL E A CONSTRUCAO DA CIDADANIA
 
-<p class="dou-paragraph">176998 - PLANO ANUAL DE ATIVIDADES GAROTO CIDADÃO 2018</p>
+CNPJ/CPF: 19.690.999/0007-61
 
-<p class="dou-paragraph">FUNDACAO CSN PARA O DESENVOLVIMENTO SOCIAL E A CONSTRUCAO DA CIDADANIA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.690.999/0007-61</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+176726 - Plano Anual de Atividades Osesp 2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+CNPJ/CPF: 07.495.643/0001-00
 
-<p class="dou-paragraph">176726 - Plano Anual de Atividades Osesp 2018</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.495.643/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165086 - Plano Anual para Manutenção das atividades do Instituto Ciranda/ Rondonópolis.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+INSTITUTO CIRANDA - MUSICA E CIDADANIA
 
-<p class="dou-paragraph">165086 - Plano Anual para Manutenção das atividades do Instituto Ciranda/ Rondonópolis.</p>
+CNPJ/CPF: 05.527.180/0001-88
 
-<p class="dou-paragraph">INSTITUTO CIRANDA - MUSICA E CIDADANIA</p>
+Cidade: - MT;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.527.180/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MT;</p>
+165015 - Polyphonia Khoros Concertos Hispânicos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO POLYPHONIA
 
-<p class="dou-paragraph">165015 - Polyphonia Khoros Concertos Hispânicos</p>
+CNPJ/CPF: 04.771.027/0001-39
 
-<p class="dou-paragraph">INSTITUTO POLYPHONIA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.771.027/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185555 - POP OPERA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ZUMALELO EMPREENDIMENTOS CULTURAIS CRIATIVOS LTDA. - ME
 
-<p class="dou-paragraph">185555 - POP OPERA</p>
+CNPJ/CPF: 19.231.524/0001-11
 
-<p class="dou-paragraph">ZUMALELO EMPREENDIMENTOS CULTURAIS CRIATIVOS LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.231.524/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163409 - Práticas da Viola: Circuito de oficinas de viola caipira.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCELO ADRIANO DA SILVA
 
-<p class="dou-paragraph">163409 - Práticas da Viola: Circuito de oficinas de viola caipira.</p>
+CNPJ/CPF: 070.680.236-57
 
-<p class="dou-paragraph">MARCELO ADRIANO DA SILVA</p>
+Cidade: Contagem - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 070.680.236-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Contagem - MG;</p>
+164975 - Programa Cubatão Sinfonia - Série III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE AMIGOS DA BANDA SINFONICA DE CUBATAO
 
-<p class="dou-paragraph">164975 - Programa Cubatão Sinfonia - Série III</p>
+CNPJ/CPF: 04.733.938/0001-71
 
-<p class="dou-paragraph">ASSOCIACAO DE AMIGOS DA BANDA SINFONICA DE CUBATAO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.733.938/0001-71</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161692 - Programa Mais Música: Incentivo à música instrumental e realização de encontro de bandas.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">161692 - Programa Mais Música: Incentivo à música instrumental e realização de encontro de bandas.</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+170142 - Programação Cultural de Caxambu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA
 
-<p class="dou-paragraph">170142 - Programação Cultural de Caxambu</p>
+CNPJ/CPF: 05.818.903/0001-06
 
-<p class="dou-paragraph">ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.818.903/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+164953 - Projeto Banda Liceu Noroeste
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO MUSICAL LICEU NOROESTE
 
-<p class="dou-paragraph">164953 - Projeto Banda Liceu Noroeste</p>
+CNPJ/CPF: 24.057.478/0001-16
 
-<p class="dou-paragraph">ASSOCIACAO MUSICAL LICEU NOROESTE</p>
+Cidade: Bauru - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.057.478/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Bauru - SP;</p>
+163987 - Projeto Beija- Flor - Música no Campo V-Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CRISTA FRANCISCO DE ASSIS
 
-<p class="dou-paragraph">163987 - Projeto Beija- Flor - Música no Campo V-Plano Anual</p>
+CNPJ/CPF: 54.139.860/0001-30
 
-<p class="dou-paragraph">ASSOCIACAO CRISTA FRANCISCO DE ASSIS</p>
+Cidade: Mococa - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 54.139.860/0001-30</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Mococa - SP;</p>
+185382 - Projeto Belos Acordes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+ELIAS FERREIRA DE OLIVEIRA
 
-<p class="dou-paragraph">185382 - Projeto Belos Acordes</p>
+CNPJ/CPF: 011.580.676-82
 
-<p class="dou-paragraph">ELIAS FERREIRA DE OLIVEIRA</p>
+Cidade: Belo Oriente - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 011.580.676-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Oriente - MG;</p>
+164130 - Projeto Bem Me Quer Paquetá 2017- No tom do Tim
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.931.031/0001-66
 
-<p class="dou-paragraph">164130 - Projeto Bem Me Quer Paquetá 2017- No tom do Tim</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.931.031/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164502 - Projeto Chorinho no Coreto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 071.835.836-86
 
-<p class="dou-paragraph">164502 - Projeto Chorinho no Coreto</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 071.835.836-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186149 - Projeto Coral O canto da Lagoa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 526.076.316-53
 
-<p class="dou-paragraph">186149 - Projeto Coral O canto da Lagoa</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 526.076.316-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186271 - Projeto de Formação e Educação Musical do Instituto Banda Sinfônica de Brasília - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.260.374/0001-13
 
-<p class="dou-paragraph">186271 - Projeto de Formação e Educação Musical do Instituto Banda Sinfônica de Brasília - 2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.260.374/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+162196 - Projeto Fabricando Música em Atibaia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HEBER DE SOUZA GERMANO
 
-<p class="dou-paragraph">162196 - Projeto Fabricando Música em Atibaia</p>
+CNPJ/CPF: 156.880.298-62
 
-<p class="dou-paragraph">HEBER DE SOUZA GERMANO</p>
+Cidade: Atibaia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 156.880.298-62</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Atibaia - SP;</p>
+160642 - PROJETO FILARMONICO ALBERT EINSTEIN 2016 / 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sociedade Beneficiente Israelita Brasileira - Hospital Albert Einstein
 
-<p class="dou-paragraph">160642 - PROJETO FILARMONICO ALBERT EINSTEIN 2016 / 2017</p>
+CNPJ/CPF: 60.765.823/0001-30
 
-<p class="dou-paragraph">Sociedade Beneficiente Israelita Brasileira - Hospital Albert Einstein</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 60.765.823/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160285 - Projeto Forma Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 35.797.968/0001-75
 
-<p class="dou-paragraph">160285 - Projeto Forma Instrumental</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 35.797.968/0001-75</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184917 - PROJETO LOCOMOTIVA - PLANO ANUAL 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 10.925.654/0001-80
 
-<p class="dou-paragraph">184917 - PROJETO LOCOMOTIVA - PLANO ANUAL 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.925.654/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+154476 - Projeto Orquestra Experimental Uberlândia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 382.532.831-72
 
-<p class="dou-paragraph">154476 - Projeto Orquestra Experimental Uberlândia</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 382.532.831-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+186355 - PROJETO OS MÚLTIPLOS - CIRCULAÇÃO DO ESPETÁCULO MUSICAL O "SEGREDO DO SOM"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SILVIO RAMIRES DOS SANTOS 01015545084
 
-<p class="dou-paragraph">186355 - PROJETO OS MÚLTIPLOS - CIRCULAÇÃO DO ESPETÁCULO MUSICAL O "SEGREDO DO SOM"</p>
+CNPJ/CPF: 21.751.181/0001-68
 
-<p class="dou-paragraph">SILVIO RAMIRES DOS SANTOS 01015545084</p>
+Cidade: Planalto - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.751.181/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Planalto - RS;</p>
+184923 - Projeto Som da Banda - VIII
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CULTURAL BANDA DE MUSICA BRANCA DA MOTA FERNANDES
 
-<p class="dou-paragraph">184923 - Projeto Som da Banda - VIII</p>
+CNPJ/CPF: 03.456.568/0001-00
 
-<p class="dou-paragraph">ASSOCIACAO CULTURAL BANDA DE MUSICA BRANCA DA MOTA FERNANDES</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.456.568/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+163613 - Projeto Tempo de Música
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Leilto de Oliveira Carvalho
 
-<p class="dou-paragraph">163613 - Projeto Tempo de Música</p>
+CNPJ/CPF: 928.562.177-53
 
-<p class="dou-paragraph">Leilto de Oliveira Carvalho</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 928.562.177-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185730 - PROJETO VIOLINO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE ENSINO CARAMORI - EIRELI
 
-<p class="dou-paragraph">185730 - PROJETO VIOLINO</p>
+CNPJ/CPF: 28.699.711/0001-15
 
-<p class="dou-paragraph">CENTRO DE ENSINO CARAMORI - EIRELI</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.699.711/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+163949 - PROJETO VIVA XERÉM! 2017 - MAESTRO ANACLETO TERNA SAUDADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.931.031/0001-66
 
-<p class="dou-paragraph">163949 - PROJETO VIVA XERÉM! 2017 - MAESTRO ANACLETO TERNA SAUDADE</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.931.031/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185136 - Projeto Zé Ninguém
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EURIDES SERVICOS DE CHAVEIROS LTDA - ME
 
-<p class="dou-paragraph">185136 - Projeto Zé Ninguém</p>
+CNPJ/CPF: 37.597.374/0001-46
 
-<p class="dou-paragraph">EURIDES SERVICOS DE CHAVEIROS LTDA - ME</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 37.597.374/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+161605 - Quarteto DhPharo & Daniel Torres - Grandes Clássicos da Música Latina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ELIZEU LUIZ FERRO ME
 
-<p class="dou-paragraph">161605 - Quarteto DhPharo &amp; Daniel Torres - Grandes Clássicos da Música Latina</p>
+CNPJ/CPF: 00.559.172/0001-08
 
-<p class="dou-paragraph">ELIZEU LUIZ FERRO ME</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.559.172/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+185631 - Queijo, Cachaça e Viola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">185631 - Queijo, Cachaça e Viola</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+186321 - Reabilitando Através da Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO MEDIANEIRENSE DE ATENDIMENTO ESPECIALIZADO, REABILITACAO E ASSISTENCIA A CRIANCA E AO ADOLESCENTE
 
-<p class="dou-paragraph">186321 - Reabilitando Através da Cultura</p>
+CNPJ/CPF: 07.736.225/0001-50
 
-<p class="dou-paragraph">ASSOCIACAO MEDIANEIRENSE DE ATENDIMENTO ESPECIALIZADO, REABILITACAO E ASSISTENCIA A CRIANCA E AO ADOLESCENTE</p>
+Cidade: Medianeira - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.736.225/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Medianeira - PR;</p>
+1510868 - Renato Borghetti Quarteto - Gaita Na Fabrica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCOS BORGHETTI - ME
 
-<p class="dou-paragraph">1510868 - Renato Borghetti Quarteto - Gaita Na Fabrica</p>
+CNPJ/CPF: 08.676.570/0001-08
 
-<p class="dou-paragraph">MARCOS BORGHETTI - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.676.570/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160314 - Rio Food Parque - Festival Gastronômico e Música Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 02.047.451/0001-00
 
-<p class="dou-paragraph">160314 - Rio Food Parque - Festival Gastronômico e Música Instrumental</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.047.451/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164648 - Rio Montreux Jazz Festival
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARDUME COMUNICACAO LTDA - EPP
 
-<p class="dou-paragraph">164648 - Rio Montreux Jazz Festival</p>
+CNPJ/CPF: 07.661.686/0001-00
 
-<p class="dou-paragraph">CARDUME COMUNICACAO LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.661.686/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186164 - RITMO DA TRABALHO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Unidos do Cabral
 
-<p class="dou-paragraph">186164 - RITMO DA TRABALHO</p>
+CNPJ/CPF: 076.471.937-83
 
-<p class="dou-paragraph">Unidos do Cabral</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 076.471.937-83</p>
+Prazo de Captação: 01/01/2019 à 30/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+165018 - Ritos Sacros e Profanos - A Espiritualidade na Música Contemporânea
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/07/2019</p>
+CNPJ/CPF: 843.474.148-20
 
-<p class="dou-paragraph">165018 - Ritos Sacros e Profanos - A Espiritualidade na Música Contemporânea</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 843.474.148-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161805 - Rompendo Barreiras-Habilitação e Reabilitação de Deficiente Visual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.581.050/0001-40
 
-<p class="dou-paragraph">161805 - Rompendo Barreiras-Habilitação e Reabilitação de Deficiente Visual</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.581.050/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185313 - SALA DE CONCERTOS - 3ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CHILI PRODUCOES CULTURAIS LTDA. - ME
 
-<p class="dou-paragraph">185313 - SALA DE CONCERTOS - 3ª edição</p>
+CNPJ/CPF: 09.110.918/0001-68
 
-<p class="dou-paragraph">CHILI PRODUCOES CULTURAIS LTDA. - ME</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.110.918/0001-68</p>
+Prazo de Captação: 01/01/2019 à 15/10/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+186268 - SALA NEOJIBA: Série Internacional 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/10/2019</p>
+Gaclo Producoes LTDA - EPP
 
-<p class="dou-paragraph">186268 - SALA NEOJIBA: Série Internacional 2019</p>
+CNPJ/CPF: 21.195.971/0001-04
 
-<p class="dou-paragraph">Gaclo Producoes LTDA - EPP</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.195.971/0001-04</p>
+Prazo de Captação: 01/01/2019 à 29/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185662 - Sarau Itinerante Adolpho Mello
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/12/2019</p>
+INSTITUTO CULTURAL ADOLPHO FERREIRA DE MELLO
 
-<p class="dou-paragraph">185662 - Sarau Itinerante Adolpho Mello</p>
+CNPJ/CPF: 30.363.347/0001-60
 
-<p class="dou-paragraph">INSTITUTO CULTURAL ADOLPHO FERREIRA DE MELLO</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.363.347/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161483 - Sarau nas Escolas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 872.192.559-34
 
-<p class="dou-paragraph">161483 - Sarau nas Escolas</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 872.192.559-34</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+163796 - Saraus no ECA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 24.532.788/0001-45
 
-<p class="dou-paragraph">163796 - Saraus no ECA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.532.788/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186106 - Sempre às Quartas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MUSICOOP-COOPERATIVA DOS MUSICOS PROFISSIONAIS DE MINAS GERAIS
 
-<p class="dou-paragraph">186106 - Sempre às Quartas</p>
+CNPJ/CPF: 00.959.769/0001-31
 
-<p class="dou-paragraph">MUSICOOP-COOPERATIVA DOS MUSICOS PROFISSIONAIS DE MINAS GERAIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.959.769/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161788 - SÉRIE ?CONCERTOS POPULARES?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 78.035.458/0001-73
 
-<p class="dou-paragraph">161788 - SÉRIE ?CONCERTOS POPULARES?</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 78.035.458/0001-73</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185919 - Série Concertos Um Duo de Três
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+ANA CLARA LAZARO VENANCIO
 
-<p class="dou-paragraph">185919 - Série Concertos Um Duo de Três</p>
+CNPJ/CPF: 296.689.018-51
 
-<p class="dou-paragraph">ANA CLARA LAZARO VENANCIO</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 296.689.018-51</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+170049 - Série de Concertos - Orquestra Harmônicas de Curitiba
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 80.035.009/0001-77
 
-<p class="dou-paragraph">170049 - Série de Concertos - Orquestra Harmônicas de Curitiba</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 80.035.009/0001-77</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+184975 - Série de Intermezzos nas Casas de Ópera de Ouro Preto e Sabará
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+Guilherme Matozinhos da Silva
 
-<p class="dou-paragraph">184975 - Série de Intermezzos nas Casas de Ópera de Ouro Preto e Sabará</p>
+CNPJ/CPF: 19.909.430/0001-59
 
-<p class="dou-paragraph">Guilherme Matozinhos da Silva</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.909.430/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185737 - Série internacional de concertos com solistas convidados - Lang Lang
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">185737 - Série internacional de concertos com solistas convidados - Lang Lang</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185113 - SÉRIE INTERNACIONAL DE CONCERTOS COM SOLISTAS CONVIDADOS - TANJA TETZLAFF
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">185113 - SÉRIE INTERNACIONAL DE CONCERTOS COM SOLISTAS CONVIDADOS - TANJA TETZLAFF</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186100 - Série internacional de concertos com solistas convidados - Vilde Frang
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA
 
-<p class="dou-paragraph">186100 - Série internacional de concertos com solistas convidados - Vilde Frang</p>
+CNPJ/CPF: 27.211.256/0001-02
 
-<p class="dou-paragraph">INSTITUTO DE APOIO A ORQUESTRA SINFONICA DO PARANA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.211.256/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185195 - SÉRIE JATOBÁ - GRANDES NOMES DA MÚSICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.997.839/0001-62
 
-<p class="dou-paragraph">185195 - SÉRIE JATOBÁ - GRANDES NOMES DA MÚSICA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.997.839/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163554 - SÉRIE MPB & JAZZ 2016 - Um século de músicas: samba e jazz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 07.763.223/0001-50
 
-<p class="dou-paragraph">163554 - SÉRIE MPB &amp; JAZZ 2016 - Um século de músicas: samba e jazz</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.763.223/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160275 - SÉRIE PALCOS MUSICAIS 2016 - MOSTRA DE MÚSICA BRASILEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.266.184/0001-24
 
-<p class="dou-paragraph">160275 - SÉRIE PALCOS MUSICAIS 2016 - MOSTRA DE MÚSICA BRASILEIRA</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.266.184/0001-24</p>
+Prazo de Captação: 01/01/2019 à 30/08/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+164877 - SÉRIE SINFÔNICA COM CONVIDADOS, TEMPORADA 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/08/2019</p>
+CNPJ/CPF: 72.680.044/0001-10
 
-<p class="dou-paragraph">164877 - SÉRIE SINFÔNICA COM CONVIDADOS, TEMPORADA 2017</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 72.680.044/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185726 - Simone Leitão - Tour Orquestral 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Caioa Arte Musical Ltda.
 
-<p class="dou-paragraph">185726 - Simone Leitão - Tour Orquestral 2019</p>
+CNPJ/CPF: 11.257.129/0001-04
 
-<p class="dou-paragraph">Caioa Arte Musical Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.257.129/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185476 - SINFONIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CHILI PRODUCOES CULTURAIS LTDA. - ME
 
-<p class="dou-paragraph">185476 - SINFONIA</p>
+CNPJ/CPF: 09.110.918/0001-68
 
-<p class="dou-paragraph">CHILI PRODUCOES CULTURAIS LTDA. - ME</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.110.918/0001-68</p>
+Prazo de Captação: 01/01/2019 à 29/09/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+163910 - Sinfonia para todos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/09/2019</p>
+Instituto DellArte
 
-<p class="dou-paragraph">163910 - Sinfonia para todos</p>
+CNPJ/CPF: 20.824.428/0001-66
 
-<p class="dou-paragraph">Instituto DellArte</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.824.428/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170397 - Sobre Rodas de Choro e Chimarrão - conectando manifestações culturais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BLIMDOM PLANEJAMENTO E PROJETOS CULTURAIS LTDA ME
 
-<p class="dou-paragraph">170397 - Sobre Rodas de Choro e Chimarrão - conectando manifestações culturais</p>
+CNPJ/CPF: 92.143.551/0001-22
 
-<p class="dou-paragraph">BLIMDOM PLANEJAMENTO E PROJETOS CULTURAIS LTDA ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.143.551/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185769 - Sociedade do Choro - O Chorinho pelas Praças de Boa Vista - RR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ELI DE MATOS ARAUJO
 
-<p class="dou-paragraph">185769 - Sociedade do Choro - O Chorinho pelas Praças de Boa Vista - RR</p>
+CNPJ/CPF: 368.527.428-73
 
-<p class="dou-paragraph">ELI DE MATOS ARAUJO</p>
+Cidade: Boa Vista - RR;
 
-<p class="dou-paragraph">CNPJ/CPF: 368.527.428-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Boa Vista - RR;</p>
+185182 - Soltando a Voz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.693.813/0001-68
 
-<p class="dou-paragraph">185182 - Soltando a Voz</p>
+Cidade: Lages - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.693.813/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Lages - SC;</p>
+185154 - SOM CLUBE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.521.676/0001-06
 
-<p class="dou-paragraph">185154 - SOM CLUBE</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.521.676/0001-06</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161357 - Som de Minas: Circuito de Bandas e Música (Ano 3)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">161357 - Som de Minas: Circuito de Bandas e Música (Ano 3)</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+186253 - Som do Natal
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Isaias Salustiano Bezerra
 
-<p class="dou-paragraph">186253 - Som do Natal</p>
+CNPJ/CPF: 104.600.598-74
 
-<p class="dou-paragraph">Isaias Salustiano Bezerra</p>
+Cidade: Osasco - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 104.600.598-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Osasco - SP;</p>
+186316 - Som+Eu - Plano Anual 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.565.560/0001-35
 
-<p class="dou-paragraph">186316 - Som+Eu - Plano Anual 2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.565.560/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170538 - Sonoridades - Shows e Workshops de Música Instrumental Cearense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GLEYDSON FROTA DE ALMEIDA
 
-<p class="dou-paragraph">170538 - Sonoridades - Shows e Workshops de Música Instrumental Cearense</p>
+CNPJ/CPF: 973.526.403-04
 
-<p class="dou-paragraph">GLEYDSON FROTA DE ALMEIDA</p>
+Cidade: Sobral - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 973.526.403-04</p>
+Prazo de Captação: 01/01/2019 à 01/01/2019
 
-<p class="dou-paragraph">Cidade: Sobral - CE;</p>
+163266 - SONS DUO BRASIL TOUR 2016/2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/01/2019</p>
+JOAO PAULO PEREIRA DA SILVA 11071527711
 
-<p class="dou-paragraph">163266 - SONS DUO BRASIL TOUR 2016/2017</p>
+CNPJ/CPF: 15.694.866/0001-17
 
-<p class="dou-paragraph">JOAO PAULO PEREIRA DA SILVA 11071527711</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.694.866/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185430 - SOPROS EM CONCERTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.143.113/0001-89
 
-<p class="dou-paragraph">185430 - SOPROS EM CONCERTO</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.143.113/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185186 - SPIRITUS SELVATICUS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RM Investimentos Sociais, Culturais e Ambientais Ltda.
 
-<p class="dou-paragraph">185186 - SPIRITUS SELVATICUS</p>
+CNPJ/CPF: 15.929.469/0001-87
 
-<p class="dou-paragraph">RM Investimentos Sociais, Culturais e Ambientais Ltda.</p>
+Cidade: Entre Rios do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.929.469/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Entre Rios do Sul - RS;</p>
+185112 - Sul America Musica em Movimento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.006.532/0001-00
 
-<p class="dou-paragraph">185112 - Sul America Musica em Movimento</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.006.532/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164146 - Sustentabilidade e Cultura: Arte Itinerante
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DIOGO K. SEVERO PRODUCOES - ME
 
-<p class="dou-paragraph">164146 - Sustentabilidade e Cultura: Arte Itinerante</p>
+CNPJ/CPF: 09.291.614/0001-44
 
-<p class="dou-paragraph">DIOGO K. SEVERO PRODUCOES - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.291.614/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161906 - Syntonias - Festival de Música
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 68.159.532/0001-00
 
-<p class="dou-paragraph">161906 - Syntonias - Festival de Música</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 68.159.532/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185783 - Taiko - ZenshinDaiko III - 3ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 76.428.598/0001-86
 
-<p class="dou-paragraph">185783 - Taiko - ZenshinDaiko III - 3ª Edição</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 76.428.598/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+185292 - Talento Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.037.150/0001-56
 
-<p class="dou-paragraph">185292 - Talento Cultural</p>
+Cidade: Contagem - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.037.150/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Contagem - MG;</p>
+186336 - Taubaté Jazz Orchestra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANTONIO CESAR PIMENTA
 
-<p class="dou-paragraph">186336 - Taubaté Jazz Orchestra</p>
+CNPJ/CPF: 248.544.858-25
 
-<p class="dou-paragraph">ANTONIO CESAR PIMENTA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 248.544.858-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165075 - TEMPORADA DE CONCERTOS - OSP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 96.511.266/0001-78
 
-<p class="dou-paragraph">165075 - TEMPORADA DE CONCERTOS - OSP</p>
+Cidade: Piracicaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 96.511.266/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Piracicaba - SP;</p>
+1510265 - Temporada de Concertos da Orquestra Sinfônica de Limeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.291.245/0001-00
 
-<p class="dou-paragraph">1510265 - Temporada de Concertos da Orquestra Sinfônica de Limeira</p>
+Cidade: Limeira - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.291.245/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Limeira - SP;</p>
+185745 - Temporada Orquestra Johann Sebastian Rio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Trevo Criativo Consultoria e Assessoria Ltda
 
-<p class="dou-paragraph">185745 - Temporada Orquestra Johann Sebastian Rio</p>
+CNPJ/CPF: 14.374.609/0001-35
 
-<p class="dou-paragraph">Trevo Criativo Consultoria e Assessoria Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.374.609/0001-35</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185230 - Timon Caboblo - Festival instrumentista maranhense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+F G DA SILVA PROMOCOES E PUBLICIDADE
 
-<p class="dou-paragraph">185230 - Timon Caboblo - Festival instrumentista maranhense</p>
+CNPJ/CPF: 06.337.761/0002-09
 
-<p class="dou-paragraph">F G DA SILVA PROMOCOES E PUBLICIDADE</p>
+Cidade: Timon - MA;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.337.761/0002-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Timon - MA;</p>
+186134 - Toda Quinta Instrumental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.847.918/0001-10
 
-<p class="dou-paragraph">186134 - Toda Quinta Instrumental</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.847.918/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184932 - Tour Energy Simão Wolf
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SIMAO ELIAS WOLF - ME
 
-<p class="dou-paragraph">184932 - Tour Energy Simão Wolf</p>
+CNPJ/CPF: 09.356.573/0001-27
 
-<p class="dou-paragraph">SIMAO ELIAS WOLF - ME</p>
+Cidade: Campos Novos - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.356.573/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campos Novos - SC;</p>
+185929 - Trancoso Jazz Festival
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Maria Clara Amorim
 
-<p class="dou-paragraph">185929 - Trancoso Jazz Festival</p>
+CNPJ/CPF: 066.018.736-16
 
-<p class="dou-paragraph">Maria Clara Amorim</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 066.018.736-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+162430 - Tributo à Natureza
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.597.403/0001-62
 
-<p class="dou-paragraph">162430 - Tributo à Natureza</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.597.403/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163425 - Trio La do B
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ELIAS DA SILVA MARIA
 
-<p class="dou-paragraph">163425 - Trio La do B</p>
+CNPJ/CPF: 140.202.148-83
 
-<p class="dou-paragraph">ELIAS DA SILVA MARIA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 140.202.148-83</p>
+Prazo de Captação: 01/07/2018 à 30/12/2018
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185148 - Tudo é Jazz on the Beach
 
-<p class="dou-paragraph">Prazo de Captação: 01/07/2018 à 30/12/2018</p>
+CNPJ/CPF: 15.521.676/0001-06
 
-<p class="dou-paragraph">185148 - Tudo é Jazz on the Beach</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.521.676/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186320 - Turnê Ciclo Sentimentos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Quartim de Moraes & Cia. Ltda.
 
-<p class="dou-paragraph">186320 - Turnê Ciclo Sentimentos</p>
+CNPJ/CPF: 03.138.174/0001-03
 
-<p class="dou-paragraph">Quartim de Moraes &amp; Cia. Ltda.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.138.174/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186170 - TURNÊ DE MUSICA CLÁSSICA DELAZERI & JUAN PABLO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARA PRODUCOES LTDA ME - ME
 
-<p class="dou-paragraph">186170 - TURNÊ DE MUSICA CLÁSSICA DELAZERI &amp; JUAN PABLO</p>
+CNPJ/CPF: 10.803.650/0001-29
 
-<p class="dou-paragraph">ARA PRODUCOES LTDA ME - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.803.650/0001-29</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170485 - TURNÊ DE MUSICA CLÁSSICA GIOVANNI MARQUEZELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+ARA PRODUCOES LTDA ME - ME
 
-<p class="dou-paragraph">170485 - TURNÊ DE MUSICA CLÁSSICA GIOVANNI MARQUEZELI</p>
+CNPJ/CPF: 10.803.650/0001-29
 
-<p class="dou-paragraph">ARA PRODUCOES LTDA ME - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.803.650/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+158906 - TURNÊ DUO CLAVIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 535.369.679-49
 
-<p class="dou-paragraph">158906 - TURNÊ DUO CLAVIS</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 535.369.679-49</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+163640 - Turnê Orquestra de Campos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Instituto DellArte
 
-<p class="dou-paragraph">163640 - Turnê Orquestra de Campos</p>
+CNPJ/CPF: 20.824.428/0001-66
 
-<p class="dou-paragraph">Instituto DellArte</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.824.428/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511139 - Turnê Orquestras Gaúchas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ELIZEU LUIZ FERRO ME
 
-<p class="dou-paragraph">1511139 - Turnê Orquestras Gaúchas</p>
+CNPJ/CPF: 00.559.172/0001-08
 
-<p class="dou-paragraph">ELIZEU LUIZ FERRO ME</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.559.172/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+170528 - Turnê: Jéssica Queiroz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+THAIS ANGELICA ZACHARIAS
 
-<p class="dou-paragraph">170528 - Turnê: Jéssica Queiroz</p>
+CNPJ/CPF: 316.198.748-90
 
-<p class="dou-paragraph">THAIS ANGELICA ZACHARIAS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 316.198.748-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185050 - V Festival de Cultura e Gastronomia do Cerrado Mineiro em Patrocínio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VANIA CRISTINA BORGES
 
-<p class="dou-paragraph">185050 - V Festival de Cultura e Gastronomia do Cerrado Mineiro em Patrocínio</p>
+CNPJ/CPF: 036.677.106-07
 
-<p class="dou-paragraph">VANIA CRISTINA BORGES</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 036.677.106-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185782 - V Nipofest Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 76.428.598/0001-86
 
-<p class="dou-paragraph">185782 - V Nipofest Cultural</p>
+Cidade: Cascavel - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 76.428.598/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cascavel - PR;</p>
+184964 - Vale da Música - 2ª edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUTURA FONTE MIDIA DE RESPONSABILIDADE SOCIAL LTDA
 
-<p class="dou-paragraph">184964 - Vale da Música - 2ª edição</p>
+CNPJ/CPF: 16.899.316/0001-05
 
-<p class="dou-paragraph">FUTURA FONTE MIDIA DE RESPONSABILIDADE SOCIAL LTDA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.899.316/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185927 - VALORES DO SUL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDILVANO DOS SANTOS
 
-<p class="dou-paragraph">185927 - VALORES DO SUL</p>
+CNPJ/CPF: 048.841.069-03
 
-<p class="dou-paragraph">EDILVANO DOS SANTOS</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 048.841.069-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170068 - VI Concurso Internacional BNDES de Piano
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ARTE PLENA
 
-<p class="dou-paragraph">170068 - VI Concurso Internacional BNDES de Piano</p>
+CNPJ/CPF: 11.026.496/0001-99
 
-<p class="dou-paragraph">INSTITUTO ARTE PLENA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.026.496/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510559 - Vi Jazz na Autêntica - Juarez Moreira e Marco Lobo convidam
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Bernardo Sampaio Dias
 
-<p class="dou-paragraph">1510559 - Vi Jazz na Autêntica - Juarez Moreira e Marco Lobo convidam</p>
+CNPJ/CPF: 034.363.936-06
 
-<p class="dou-paragraph">Bernardo Sampaio Dias</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 034.363.936-06</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164329 - VIA SACRA BRASILEIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 07.890.453/0001-80
 
-<p class="dou-paragraph">164329 - VIA SACRA BRASILEIRA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.890.453/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163473 - Viagem Musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernando Cesar de Brito Silva
 
-<p class="dou-paragraph">163473 - Viagem Musical</p>
+CNPJ/CPF: 255.712.638-14
 
-<p class="dou-paragraph">Fernando Cesar de Brito Silva</p>
+Cidade: Presidente Prudente - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 255.712.638-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Presidente Prudente - SP;</p>
+163353 - VIII CIRCUITO MUSICA BRASILIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Musica Brasilis
 
-<p class="dou-paragraph">163353 - VIII CIRCUITO MUSICA BRASILIS</p>
+CNPJ/CPF: 11.024.672/0001-53
 
-<p class="dou-paragraph">Instituto Musica Brasilis</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.024.672/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186255 - VIJAZZ & BLUES FESTIVAL ANO X
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 740.329.176-04
 
-<p class="dou-paragraph">186255 - VIJAZZ &amp; BLUES FESTIVAL ANO X</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 740.329.176-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164622 - Vindima 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Vinho de Altitude Produtores e Associados
 
-<p class="dou-paragraph">164622 - Vindima 2017</p>
+CNPJ/CPF: 22.899.674/0001-02
 
-<p class="dou-paragraph">Vinho de Altitude Produtores e Associados</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.899.674/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186142 - Viola & Violetas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ELIANA MANZAN
 
-<p class="dou-paragraph">186142 - Viola &amp; Violetas</p>
+CNPJ/CPF: 150.691.738-04
 
-<p class="dou-paragraph">ELIANA MANZAN</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 150.691.738-04</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185657 - Violão Erudito - Gravações, Remasterizações e Conteúdo digital
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+CNPJ/CPF: 21.276.594/0001-38
 
-<p class="dou-paragraph">185657 - Violão Erudito - Gravações, Remasterizações e Conteúdo digital</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.276.594/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165019 - violão|intercâmbio em ação e reflexão 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Frederico Tavares Herrmann
 
-<p class="dou-paragraph">165019 - violão|intercâmbio em ação e reflexão 2017</p>
+CNPJ/CPF: 013.189.476-50
 
-<p class="dou-paragraph">Frederico Tavares Herrmann</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 013.189.476-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185749 - Virada Cultural Belém
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Antonio Pedro Martins Vianna Neto
 
-<p class="dou-paragraph">185749 - Virada Cultural Belém</p>
+CNPJ/CPF: 574.768.452-34
 
-<p class="dou-paragraph">Antonio Pedro Martins Vianna Neto</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 574.768.452-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+164078 - Viva a Viola
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.145.004/0001-70
 
-<p class="dou-paragraph">164078 - Viva a Viola</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.145.004/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186132 - Vivaldi In Concert - As Quatro Estações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MORGANA DENISE SCHVETLER
 
-<p class="dou-paragraph">186132 - Vivaldi In Concert - As Quatro Estações</p>
+CNPJ/CPF: 075.655.339-39
 
-<p class="dou-paragraph">MORGANA DENISE SCHVETLER</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 075.655.339-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170543 - Vivência e educação musical para infância e adolescência - Vem Piá
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M. HORN & CIA LTDA - ME
 
-<p class="dou-paragraph">170543 - Vivência e educação musical para infância e adolescência - Vem Piá</p>
+CNPJ/CPF: 11.539.766/0001-65
 
-<p class="dou-paragraph">M. HORN &amp; CIA LTDA - ME</p>
+Cidade: Encantado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.539.766/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Encantado - RS;</p>
+186136 - Você e a Paz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Bruno Wellington Domingues - EPP
 
-<p class="dou-paragraph">186136 - Você e a Paz</p>
+CNPJ/CPF: 09.402.853/0001-24
 
-<p class="dou-paragraph">Bruno Wellington Domingues - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.402.853/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186301 - Vozes em Movimento: Formação musical para crianças e adolescentes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 02.539.347/0001-32
 
-<p class="dou-paragraph">186301 - Vozes em Movimento: Formação musical para crianças e adolescentes</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.539.347/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185614 - XI RioWindsFestival - Festival Internacional de Sopros 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME
 
-<p class="dou-paragraph">185614 - XI RioWindsFestival - Festival Internacional de Sopros 2019</p>
+CNPJ/CPF: 30.019.483/0001-37
 
-<p class="dou-paragraph">CARPEX EMPREENDIMENTOS E PROMOCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.019.483/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185620 - XVII Encontro Brasileiro de Coros Universitários
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.804.642/0001-08
 
-<p class="dou-paragraph">185620 - XVII Encontro Brasileiro de Coros Universitários</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.804.642/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/10/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/10/2019</p>
+185166 - FREEARTH
 
-<p class="dou-paragraph">ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )</p>
+CNPJ/CPF: 31.010.217/0001-06
 
-<p class="dou-paragraph">185166 - FREEARTH</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.010.217/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185996 - #BRASILqueVALE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BUZZLINE SERVICOS ENTRETENIMENTO E PRODUCAO EIRELI ME
 
-<p class="dou-paragraph">185996 - #BRASILqueVALE</p>
+CNPJ/CPF: 20.040.269/0001-09
 
-<p class="dou-paragraph">BUZZLINE SERVICOS ENTRETENIMENTO E PRODUCAO EIRELI ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.040.269/0001-09</p>
+Prazo de Captação: 01/01/2019 à 14/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185253 - 18a. Festival Arte Serrinha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/09/2019</p>
+ARTE SERRINHA PRODUES CULTURAIS LTDA
 
-<p class="dou-paragraph">185253 - 18a. Festival Arte Serrinha</p>
+CNPJ/CPF: 22.713.288/0001-84
 
-<p class="dou-paragraph">ARTE SERRINHA PRODUES CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.713.288/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186295 - 1o. TECH ART FESTIVAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FABRICA DO FUTURO TECNOLOGIA E INOVACAO LTDA
 
-<p class="dou-paragraph">186295 - 1o. TECH ART FESTIVAL</p>
+CNPJ/CPF: 28.496.848/0001-72
 
-<p class="dou-paragraph">FABRICA DO FUTURO TECNOLOGIA E INOVACAO LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.496.848/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186086 - 30 anos de MPB - Dario Zalis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 22.748.994/0001-61
 
-<p class="dou-paragraph">186086 - 30 anos de MPB - Dario Zalis</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.748.994/0001-61</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185899 - A EMERGÊNCIA DA PALAVRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185899 - A EMERGÊNCIA DA PALAVRA</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185807 - A arte em prol da Natureza (nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.343.838/0001-64
 
-<p class="dou-paragraph">185807 - A arte em prol da Natureza (nome provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.343.838/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185183 - A Exposição que ninguém queria ver - Circulação Nacional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+INFINITO GESTAO DE INOVACAO E AGENCIAMENTO DE NEGOCIOS EIRELI
 
-<p class="dou-paragraph">185183 - A Exposição que ninguém queria ver - Circulação Nacional</p>
+CNPJ/CPF: 15.721.700/0001-42
 
-<p class="dou-paragraph">INFINITO GESTAO DE INOVACAO E AGENCIAMENTO DE NEGOCIOS EIRELI</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.721.700/0001-42</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160772 - A Invenção da Praia: Aparições
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Paula Alzugaray van Steen
 
-<p class="dou-paragraph">160772 - A Invenção da Praia: Aparições</p>
+CNPJ/CPF: 130.146.288-83
 
-<p class="dou-paragraph">Paula Alzugaray van Steen</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 130.146.288-83</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160419 - A MISSÃO FRANCESA/ 200 Anos - Coleção Museus Castro Maya
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+RPLR PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">160419 - A MISSÃO FRANCESA/ 200 Anos - Coleção Museus Castro Maya</p>
+CNPJ/CPF: 21.209.146/0001-11
 
-<p class="dou-paragraph">RPLR PRODUCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.209.146/0001-11</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170534 - A MODA DA MÚSICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+LA STRADA COMUNICACAO LTDA - ME
 
-<p class="dou-paragraph">170534 - A MODA DA MÚSICA</p>
+CNPJ/CPF: 20.342.524/0001-78
 
-<p class="dou-paragraph">LA STRADA COMUNICACAO LTDA - ME</p>
+Cidade: Cotia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.342.524/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cotia - SP;</p>
+185249 - A Obra de Umberto Nigi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Umberto Nigi
 
-<p class="dou-paragraph">185249 - A Obra de Umberto Nigi</p>
+CNPJ/CPF: 015.696.616-69
 
-<p class="dou-paragraph">Umberto Nigi</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 015.696.616-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164665 - Abraham Palatnik
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.262.392/0001-79
 
-<p class="dou-paragraph">164665 - Abraham Palatnik</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.262.392/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164639 - Acervo Malinverni Filho - Restauração e Preservação de Acervo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 78.492.006/0001-10
 
-<p class="dou-paragraph">164639 - Acervo Malinverni Filho - Restauração e Preservação de Acervo</p>
+Cidade: Lages - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 78.492.006/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Lages - SC;</p>
+161399 - Acervo Memorias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 10.332.199/0001-09
 
-<p class="dou-paragraph">161399 - Acervo Memorias</p>
+Cidade: Mafra - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.332.199/0001-09</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Mafra - SC;</p>
+185975 - Ainda não é o fim nem o princípio do mundo calma é apenas um pouco tarde
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185975 - Ainda não é o fim nem o princípio do mundo calma é apenas um pouco tarde</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186084 - Amador Perez DVWC Fotos e Variações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AMADOR DE CARVALHO PEREZ 37447653772
 
-<p class="dou-paragraph">186084 - Amador Perez DVWC Fotos e Variações</p>
+CNPJ/CPF: 30.579.466/0001-54
 
-<p class="dou-paragraph">AMADOR DE CARVALHO PEREZ 37447653772</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.579.466/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185753 - APARECIDA AZÊDO - A MENINA DE BRODOWSKI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JUSELE DE JESUS SA : PRODUCAO E PROMOCAO DE EVENTOS. - ME
 
-<p class="dou-paragraph">185753 - APARECIDA AZÊDO - A MENINA DE BRODOWSKI</p>
+CNPJ/CPF: 21.051.433/0001-46
 
-<p class="dou-paragraph">JUSELE DE JESUS SA : PRODUCAO E PROMOCAO DE EVENTOS. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.051.433/0001-46</p>
+Prazo de Captação: 01/01/2019 à 19/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185098 - AQUARELA DAS ÁGUAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 19/03/2019</p>
+RGKR8 PROMOCOES E EVENTOS LTDA.
 
-<p class="dou-paragraph">185098 - AQUARELA DAS ÁGUAS</p>
+CNPJ/CPF: 21.573.129/0001-69
 
-<p class="dou-paragraph">RGKR8 PROMOCOES E EVENTOS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.573.129/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185957 - Aquilo que eu li naquilo que eu vi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MOSAIKY EVENTOS LTDA
 
-<p class="dou-paragraph">185957 - Aquilo que eu li naquilo que eu vi</p>
+CNPJ/CPF: 23.486.796/0001-30
 
-<p class="dou-paragraph">MOSAIKY EVENTOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.486.796/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185858 - Art Battle Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fresh Ink Eventos Ltda
 
-<p class="dou-paragraph">185858 - Art Battle Brasil</p>
+CNPJ/CPF: 20.504.391/0001-99
 
-<p class="dou-paragraph">Fresh Ink Eventos Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.504.391/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185409 - Art Car
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO SANNA
 
-<p class="dou-paragraph">185409 - Art Car</p>
+CNPJ/CPF: 30.037.070/0001-85
 
-<p class="dou-paragraph">FLAVIO SANNA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.037.070/0001-85</p>
+Prazo de Captação: 01/01/2019 à 22/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185038 - Arte Core 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 22/12/2019</p>
+CNPJ/CPF: 05.320.143/0001-02
 
-<p class="dou-paragraph">185038 - Arte Core 2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.320.143/0001-02</p>
+Prazo de Captação: 01/01/2019 à 27/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160399 - ARTE E CIÊNCIA SOBRE RODAS 2016-2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/12/2019</p>
+SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ
 
-<p class="dou-paragraph">160399 - ARTE E CIÊNCIA SOBRE RODAS 2016-2018</p>
+CNPJ/CPF: 31.157.860/0001-67
 
-<p class="dou-paragraph">SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.157.860/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185416 - Arte na Lona
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Joaquim Jomas Mendes Lemes
 
-<p class="dou-paragraph">185416 - Arte na Lona</p>
+CNPJ/CPF: 552.152.976-49
 
-<p class="dou-paragraph">Joaquim Jomas Mendes Lemes</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 552.152.976-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185340 - Arte por toda Parte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PATRICIA REIS DE SOUZA
 
-<p class="dou-paragraph">185340 - Arte por toda Parte</p>
+CNPJ/CPF: 004.981.429-06
 
-<p class="dou-paragraph">PATRICIA REIS DE SOUZA</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 004.981.429-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+185744 - Arte Povera
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.177.312/0001-26
 
-<p class="dou-paragraph">185744 - Arte Povera</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.177.312/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+154664 - Arte Sacra no interior da Igreja Divino Espírito Santo do Cerrado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.660.488/0001-83
 
-<p class="dou-paragraph">154664 - Arte Sacra no interior da Igreja Divino Espírito Santo do Cerrado</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.660.488/0001-83</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185731 - Artesanato é Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+SILVANIA RIBEIRO DA SILVA
 
-<p class="dou-paragraph">185731 - Artesanato é Cultura</p>
+CNPJ/CPF: 601.906.121-34
 
-<p class="dou-paragraph">SILVANIA RIBEIRO DA SILVA</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 601.906.121-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+184968 - ARTRIO 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BEX FEIRAS E EVENTOS CULTURAIS LTDA
 
-<p class="dou-paragraph">184968 - ARTRIO 2019</p>
+CNPJ/CPF: 11.472.564/0001-43
 
-<p class="dou-paragraph">BEX FEIRAS E EVENTOS CULTURAIS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.472.564/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+165078 - ARTS SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.262.919/0001-07
 
-<p class="dou-paragraph">165078 - ARTS SP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.262.919/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184949 - BIENALSUR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">184949 - BIENALSUR</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185906 - Bossa Sempre Nova
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 782.568.608-04
 
-<p class="dou-paragraph">185906 - Bossa Sempre Nova</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 782.568.608-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+160766 - Brasília da Utopia a Capital
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Artetude Assessoria Cultural
 
-<p class="dou-paragraph">160766 - Brasília da Utopia a Capital</p>
+CNPJ/CPF: 06.118.979/0001-83
 
-<p class="dou-paragraph">Artetude Assessoria Cultural</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.118.979/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+170278 - Brasília faz História
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Artetude Assessoria Cultural
 
-<p class="dou-paragraph">170278 - Brasília faz História</p>
+CNPJ/CPF: 06.118.979/0001-83
 
-<p class="dou-paragraph">Artetude Assessoria Cultural</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.118.979/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+161747 - Brecheret - Esculturas e Desenhos ? 1919/1955
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Victor Brecheret
 
-<p class="dou-paragraph">161747 - Brecheret - Esculturas e Desenhos ? 1919/1955</p>
+CNPJ/CPF: 03.729.509/0001-68
 
-<p class="dou-paragraph">Instituto Victor Brecheret</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.729.509/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185339 - BRUMAL E SEUS ENCANTOS : TECELÃS PELA VALORIZAÇÃO DA CULTURA LOCAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DAS TECELAS DE BRUMAL
 
-<p class="dou-paragraph">185339 - BRUMAL E SEUS ENCANTOS : TECELÃS PELA VALORIZAÇÃO DA CULTURA LOCAL</p>
+CNPJ/CPF: 19.698.226/0001-36
 
-<p class="dou-paragraph">ASSOCIACAO DAS TECELAS DE BRUMAL</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.698.226/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185270 - CAATINGA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto de Estudos Socio-Culturais e Ambientais -Colibri
 
-<p class="dou-paragraph">185270 - CAATINGA</p>
+CNPJ/CPF: 09.477.528/0001-20
 
-<p class="dou-paragraph">Instituto de Estudos Socio-Culturais e Ambientais -Colibri</p>
+Cidade: Parati - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.477.528/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Parati - RJ;</p>
+164263 - CABELO, CABELO MEU
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">164263 - CABELO, CABELO MEU</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185424 - Caminho das Águas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA
 
-<p class="dou-paragraph">185424 - Caminho das Águas</p>
+CNPJ/CPF: 04.379.826/0001-64
 
-<p class="dou-paragraph">NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.379.826/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+185335 - Cansei, vou viver de arte na Praça!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TRIOCOM DESIGN GRAFICO LTDA ME
 
-<p class="dou-paragraph">185335 - Cansei, vou viver de arte na Praça!</p>
+CNPJ/CPF: 17.888.924/0001-79
 
-<p class="dou-paragraph">TRIOCOM DESIGN GRAFICO LTDA ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.888.924/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185222 - Carmela Gross
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Daiana Castilho Dias ME
 
-<p class="dou-paragraph">185222 - Carmela Gross</p>
+CNPJ/CPF: 09.220.312/0001-85
 
-<p class="dou-paragraph">Daiana Castilho Dias ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.220.312/0001-85</p>
+Prazo de Captação: 01/01/2019 à 29/09/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185362 - Carpinteiros do Futuro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/09/2019</p>
+ZEPPELIN PRODUCOES E LOGISTICA LTDA
 
-<p class="dou-paragraph">185362 - Carpinteiros do Futuro</p>
+CNPJ/CPF: 18.423.139/0001-03
 
-<p class="dou-paragraph">ZEPPELIN PRODUCOES E LOGISTICA LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.423.139/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163408 - Cartas: A arte reencontra a emoção das mensagens escritas.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO
 
-<p class="dou-paragraph">163408 - Cartas: A arte reencontra a emoção das mensagens escritas.</p>
+CNPJ/CPF: 18.017.215/0001-80
 
-<p class="dou-paragraph">EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.017.215/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+162121 - CASA DOS SENTIDOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES & EVENTOS LTDA &#x2013; ME
 
-<p class="dou-paragraph">162121 - CASA DOS SENTIDOS</p>
+CNPJ/CPF: 12.932.765/0001-49
 
-<p class="dou-paragraph">MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES &amp; EVENTOS LTDA &amp;#x2013; ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.932.765/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185193 - Centro Mulheres de Barro de Exposição e Educação Patrimonial da Serra dos Carajás - Microrregião de Parauapebas - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 18.816.035/0001-69
 
-<p class="dou-paragraph">185193 - Centro Mulheres de Barro de Exposição e Educação Patrimonial da Serra dos Carajás - Microrregião de Parauapebas - 2019</p>
+Cidade: Parauapebas - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.816.035/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Parauapebas - PA;</p>
+164135 - CICLO DE EXPOSIÇÕES ARTÍSTICAS EM BELO JARDIM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.491.492/0001-04
 
-<p class="dou-paragraph">164135 - CICLO DE EXPOSIÇÕES ARTÍSTICAS EM BELO JARDIM</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.491.492/0001-04</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185111 - Circuito das Esculturas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+FUTURA FONTE MIDIA DE RESPONSABILIDADE SOCIAL LTDA
 
-<p class="dou-paragraph">185111 - Circuito das Esculturas</p>
+CNPJ/CPF: 16.899.316/0001-05
 
-<p class="dou-paragraph">FUTURA FONTE MIDIA DE RESPONSABILIDADE SOCIAL LTDA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.899.316/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185162 - Circuito de Exposições Claro Gustavo Jansson - O fotógrafo do Contestado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ROSA MARIA TESSER
 
-<p class="dou-paragraph">185162 - Circuito de Exposições Claro Gustavo Jansson - O fotógrafo do Contestado</p>
+CNPJ/CPF: 376.184.669-04
 
-<p class="dou-paragraph">ROSA MARIA TESSER</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 376.184.669-04</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163263 - Circulação Legados da Grécia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+Aloha Consultoria e Eventos Ltda
 
-<p class="dou-paragraph">163263 - Circulação Legados da Grécia</p>
+CNPJ/CPF: 09.545.326/0001-79
 
-<p class="dou-paragraph">Aloha Consultoria e Eventos Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.545.326/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185224 - Coleção Santander
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">185224 - Coleção Santander</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185336 - Cultura Japonesa em Minas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+yoshiko Inoue Honda
 
-<p class="dou-paragraph">185336 - Cultura Japonesa em Minas</p>
+CNPJ/CPF: 002.583.636-65
 
-<p class="dou-paragraph">yoshiko Inoue Honda</p>
+Cidade: Ipatinga - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 002.583.636-65</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Ipatinga - MG;</p>
+159687 - Curtain Call
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+ARARA COMUNICACOES LTDA
 
-<p class="dou-paragraph">159687 - Curtain Call</p>
+CNPJ/CPF: 11.826.568/0001-82
 
-<p class="dou-paragraph">ARARA COMUNICACOES LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.826.568/0001-82</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185226 - Diálogo com o Tempo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CALINA PROJETOS CULTURAIS E SOCIAIS LTDA
 
-<p class="dou-paragraph">185226 - Diálogo com o Tempo</p>
+CNPJ/CPF: 05.817.149/0001-81
 
-<p class="dou-paragraph">CALINA PROJETOS CULTURAIS E SOCIAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.817.149/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164323 - DIÁLOGO NO ESCURO - Temporada 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CALINA PROJETOS CULTURAIS E SOCIAIS LTDA
 
-<p class="dou-paragraph">164323 - DIÁLOGO NO ESCURO - Temporada 2017</p>
+CNPJ/CPF: 05.817.149/0001-81
 
-<p class="dou-paragraph">CALINA PROJETOS CULTURAIS E SOCIAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.817.149/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185514 - Direito à Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MOSAIKY EVENTOS LTDA
 
-<p class="dou-paragraph">185514 - Direito à Arte</p>
+CNPJ/CPF: 23.486.796/0001-30
 
-<p class="dou-paragraph">MOSAIKY EVENTOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.486.796/0001-30</p>
+Prazo de Captação: 01/01/2019 à 01/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185733 - DIVERSIDADE: IDENTIDADES E CIDADANIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/11/2019</p>
+Vanessa Santos de Oliveira
 
-<p class="dou-paragraph">185733 - DIVERSIDADE: IDENTIDADES E CIDADANIAS</p>
+CNPJ/CPF: 026.036.589-05
 
-<p class="dou-paragraph">Vanessa Santos de Oliveira</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 026.036.589-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+159702 - Divina Presença
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Victor Brecheret
 
-<p class="dou-paragraph">159702 - Divina Presença</p>
+CNPJ/CPF: 03.729.509/0001-68
 
-<p class="dou-paragraph">Instituto Victor Brecheret</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.729.509/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185423 - DOG AND CAT PARADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO SANNA
 
-<p class="dou-paragraph">185423 - DOG AND CAT PARADE</p>
+CNPJ/CPF: 30.037.070/0001-85
 
-<p class="dou-paragraph">FLAVIO SANNA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.037.070/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+160175 - Dom Paulo Evaristo Arns, coragem, resistência e esperança nos tempos da ditadura militar no Brasil (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Evanize Martins Sydow
 
-<p class="dou-paragraph">160175 - Dom Paulo Evaristo Arns, coragem, resistência e esperança nos tempos da ditadura militar no Brasil (título provisório)</p>
+CNPJ/CPF: 146.790.818-56
 
-<p class="dou-paragraph">Evanize Martins Sydow</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 146.790.818-56</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186237 - Encontro de Cultura Japonesa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+ATELIER DE ARTE YUTAKA TOYOTA DE PRODUTOS ARTESANAIS COMERCIO E SERVICOS LTDA ME
 
-<p class="dou-paragraph">186237 - Encontro de Cultura Japonesa</p>
+CNPJ/CPF: 07.429.452/0001-32
 
-<p class="dou-paragraph">ATELIER DE ARTE YUTAKA TOYOTA DE PRODUTOS ARTESANAIS COMERCIO E SERVICOS LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.429.452/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186088 - ENECAP - Encontro Nacional dos Estudantes do Campo de Públicas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MATHEUS FELIPE ASSIS
 
-<p class="dou-paragraph">186088 - ENECAP - Encontro Nacional dos Estudantes do Campo de Públicas</p>
+CNPJ/CPF: 020.595.721-85
 
-<p class="dou-paragraph">MATHEUS FELIPE ASSIS</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 020.595.721-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185417 - Escola Criativa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDUQATIVO - INSTITUTO CHOQUE CULTURAL
 
-<p class="dou-paragraph">185417 - Escola Criativa</p>
+CNPJ/CPF: 15.335.222/0001-32
 
-<p class="dou-paragraph">EDUQATIVO - INSTITUTO CHOQUE CULTURAL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.335.222/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164764 - Esculturas de Antonio Spinosa - Casa das Rosas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Spinosa Esculturas, Artes LTDA - ME
 
-<p class="dou-paragraph">164764 - Esculturas de Antonio Spinosa - Casa das Rosas</p>
+CNPJ/CPF: 59.691.733/0001-62
 
-<p class="dou-paragraph">Spinosa Esculturas, Artes LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.691.733/0001-62</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186231 - Esculturas Lúdicas (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">186231 - Esculturas Lúdicas (título provisório)</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185273 - ESPAÇO MEMÓRIA PRAÇA 7
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO P7 CRIATIVO
 
-<p class="dou-paragraph">185273 - ESPAÇO MEMÓRIA PRAÇA 7</p>
+CNPJ/CPF: 26.001.007/0001-11
 
-<p class="dou-paragraph">ASSOCIACAO P7 CRIATIVO</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.001.007/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186064 - Espaços Sustentáveis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MELAINE ROCHA RIBEIRO
 
-<p class="dou-paragraph">186064 - Espaços Sustentáveis</p>
+CNPJ/CPF: 353.024.588-70
 
-<p class="dou-paragraph">MELAINE ROCHA RIBEIRO</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 353.024.588-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185291 - Estações de Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Flavio Enninger EPP - Usina Projetos Culturais
 
-<p class="dou-paragraph">185291 - Estações de Arte</p>
+CNPJ/CPF: 18.981.045/0001-50
 
-<p class="dou-paragraph">Flavio Enninger EPP - Usina Projetos Culturais</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.981.045/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185812 - Existência Numérica - circulação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AMBOS SERVICOS DE DESIGN E INTERATIVIDADE LTDA
 
-<p class="dou-paragraph">185812 - Existência Numérica - circulação</p>
+CNPJ/CPF: 27.208.949/0001-38
 
-<p class="dou-paragraph">AMBOS SERVICOS DE DESIGN E INTERATIVIDADE LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.208.949/0001-38</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185481 - Experiência DADO nº 1
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 12.687.206/0001-10
 
-<p class="dou-paragraph">185481 - Experiência DADO nº 1</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.687.206/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186060 - Expo Diversos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CEC Brasil Cultura Esporte e Cidadania LTDA - ME
 
-<p class="dou-paragraph">186060 - Expo Diversos</p>
+CNPJ/CPF: 12.353.620/0001-93
 
-<p class="dou-paragraph">CEC Brasil Cultura Esporte e Cidadania LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.353.620/0001-93</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185033 - Expo São Paulo Sobre Rodas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+SAGRE Consultoria Empresarial Ltda.
 
-<p class="dou-paragraph">185033 - Expo São Paulo Sobre Rodas</p>
+CNPJ/CPF: 07.902.231/0001-30
 
-<p class="dou-paragraph">SAGRE Consultoria Empresarial Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.902.231/0001-30</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185271 - EXPOSIÇÃO - IMIGRAÇÃO E DIVERSIDADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+INSTITUTO EDUCACIONAL, BENEFICENTE, ISRAELITA - BRASILEIRO, RELIGIOSO - ORTODOXO BEIT YAKOV
 
-<p class="dou-paragraph">185271 - EXPOSIÇÃO - IMIGRAÇÃO E DIVERSIDADE</p>
+CNPJ/CPF: 14.755.550/0002-06
 
-<p class="dou-paragraph">INSTITUTO EDUCACIONAL, BENEFICENTE, ISRAELITA - BRASILEIRO, RELIGIOSO - ORTODOXO BEIT YAKOV</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.755.550/0002-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186083 - Exposição - Mini Mu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SAGRE Consultoria Empresarial Ltda.
 
-<p class="dou-paragraph">186083 - Exposição - Mini Mu</p>
+CNPJ/CPF: 07.902.231/0001-30
 
-<p class="dou-paragraph">SAGRE Consultoria Empresarial Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.902.231/0001-30</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185735 - Exposição - Um Século de Futebol pelas Américas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 14.428.330/0001-97
 
-<p class="dou-paragraph">185735 - Exposição - Um Século de Futebol pelas Américas</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.428.330/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185039 - Exposição 1o de Maio (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+MANA PRODUCOES, COMUNICACAO E EVENTOS LTDA - EPP
 
-<p class="dou-paragraph">185039 - Exposição 1o de Maio (título provisório)</p>
+CNPJ/CPF: 10.230.780/0001-10
 
-<p class="dou-paragraph">MANA PRODUCOES, COMUNICACAO E EVENTOS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.230.780/0001-10</p>
+Prazo de Captação: 01/01/2019 à 15/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+158637 - Exposição Ai Wei Wei
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/07/2019</p>
+MAGNETOSCOPIO PRODUCOES LTDA
 
-<p class="dou-paragraph">158637 - Exposição Ai Wei Wei</p>
+CNPJ/CPF: 07.647.467/0001-77
 
-<p class="dou-paragraph">MAGNETOSCOPIO PRODUCOES LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.647.467/0001-77</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160416 - Exposição Bloom Brasil Gold
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TOTALCOM COMUNICACAO E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">160416 - Exposição Bloom Brasil Gold</p>
+CNPJ/CPF: 08.078.643/0001-60
 
-<p class="dou-paragraph">TOTALCOM COMUNICACAO E EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.078.643/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163635 - Exposição Cuidar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+A. LUIZA PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">163635 - Exposição Cuidar</p>
+CNPJ/CPF: 10.237.630/0001-38
 
-<p class="dou-paragraph">A. LUIZA PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.237.630/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185512 - Exposição de Arte Destaque das Bienais. IV
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.734.964/0001-51
 
-<p class="dou-paragraph">185512 - Exposição de Arte Destaque das Bienais. IV</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.734.964/0001-51</p>
+Prazo de Captação: 01/01/2019 à 10/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164503 - Exposição de artes recicláveis 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 10/11/2019</p>
+CNPJ/CPF: 14.393.960/0001-73
 
-<p class="dou-paragraph">164503 - Exposição de artes recicláveis 2017</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.393.960/0001-73</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186044 - Exposição de Artes Visuais - Carioca, o rio do Rio!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+PLANETAPONTOCOM
 
-<p class="dou-paragraph">186044 - Exposição de Artes Visuais - Carioca, o rio do Rio!</p>
+CNPJ/CPF: 06.992.318/0001-82
 
-<p class="dou-paragraph">PLANETAPONTOCOM</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.992.318/0001-82</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185865 - EXPOSIÇÃO DINOSSAUROS DO FIM DO MUNDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+ATUAL CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">185865 - EXPOSIÇÃO DINOSSAUROS DO FIM DO MUNDO</p>
+CNPJ/CPF: 04.320.351/0001-30
 
-<p class="dou-paragraph">ATUAL CONSULTORIA LTDA - ME</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.320.351/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185425 - EXPOSIÇÃO ENERGIA LIMPA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO SANNA
 
-<p class="dou-paragraph">185425 - EXPOSIÇÃO ENERGIA LIMPA</p>
+CNPJ/CPF: 30.037.070/0001-85
 
-<p class="dou-paragraph">FLAVIO SANNA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.037.070/0001-85</p>
+Prazo de Captação: 01/01/2019 à 01/11/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+160133 - Exposição Flávio Scholles
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/11/2019</p>
+UM GESTAO E PROJETOS CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">160133 - Exposição Flávio Scholles</p>
+CNPJ/CPF: 08.876.642/0001-60
 
-<p class="dou-paragraph">UM GESTAO E PROJETOS CULTURAIS LTDA - EPP</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.876.642/0001-60</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+164940 - Exposição Fotográfica "Rosário, sonhos e cores"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 02.242.994/0001-88
 
-<p class="dou-paragraph">164940 - Exposição Fotográfica "Rosário, sonhos e cores"</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.242.994/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+164268 - EXPOSIÇÃO FOTOGRÁFICA CACHOEIRAS DA REGIÃO SUL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 81.600.231/0001-38
 
-<p class="dou-paragraph">164268 - EXPOSIÇÃO FOTOGRÁFICA CACHOEIRAS DA REGIÃO SUL</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 81.600.231/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163435 - Exposição Fritz Plaumann
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.097.128/0001-00
 
-<p class="dou-paragraph">163435 - Exposição Fritz Plaumann</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.097.128/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186225 - Exposição Maleta Mágica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+3 APITOS MARKETING CULTURAL E ESPORTIVO LTDA
 
-<p class="dou-paragraph">186225 - Exposição Maleta Mágica</p>
+CNPJ/CPF: 14.293.235/0001-23
 
-<p class="dou-paragraph">3 APITOS MARKETING CULTURAL E ESPORTIVO LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.293.235/0001-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161655 - Exposição Mauricio 80 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Mauricio de Sousa Editora Ltda
 
-<p class="dou-paragraph">161655 - Exposição Mauricio 80 anos</p>
+CNPJ/CPF: 08.267.787/0001-64
 
-<p class="dou-paragraph">Mauricio de Sousa Editora Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.267.787/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163430 - EXPOSIÇÃO MENTES BRILHANTES- 100 ANOS DE ARTE E INOVAÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Aloha Consultoria e Eventos Ltda
 
-<p class="dou-paragraph">163430 - EXPOSIÇÃO MENTES BRILHANTES- 100 ANOS DE ARTE E INOVAÇÃO</p>
+CNPJ/CPF: 09.545.326/0001-79
 
-<p class="dou-paragraph">Aloha Consultoria e Eventos Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.545.326/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164266 - Exposição Onde a Esperança se Refugiou - Itinerância 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TOTALCOM COMUNICACAO E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">164266 - Exposição Onde a Esperança se Refugiou - Itinerância 2017</p>
+CNPJ/CPF: 08.078.643/0001-60
 
-<p class="dou-paragraph">TOTALCOM COMUNICACAO E EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.078.643/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+170276 - Exposição Poéticas do Erro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ROBERTA GARCIA CAMARGO 04144824764
 
-<p class="dou-paragraph">170276 - Exposição Poéticas do Erro</p>
+CNPJ/CPF: 19.690.769/0001-07
 
-<p class="dou-paragraph">ROBERTA GARCIA CAMARGO 04144824764</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.690.769/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+154838 - Exposição Prêmio Comunique-se
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.547.249/0001-38
 
-<p class="dou-paragraph">154838 - Exposição Prêmio Comunique-se</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.547.249/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161529 - Exposição Raymundo Colares, de volta à estrada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+ARTE NOSSA - COMUNICACAO E CULTURA LTDA - EPP
 
-<p class="dou-paragraph">161529 - Exposição Raymundo Colares, de volta à estrada</p>
+CNPJ/CPF: 16.749.110/0001-90
 
-<p class="dou-paragraph">ARTE NOSSA - COMUNICACAO E CULTURA LTDA - EPP</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.749.110/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163345 - Exposição Rio Grande do Sul - 50 anos retratando a alma gaúcha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Leonid Streliaev
 
-<p class="dou-paragraph">163345 - Exposição Rio Grande do Sul - 50 anos retratando a alma gaúcha</p>
+CNPJ/CPF: 97.144.356/0001-30
 
-<p class="dou-paragraph">Leonid Streliaev</p>
+Cidade: Gramado - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.144.356/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Gramado - RS;</p>
+160755 - Exposição Tecnológica Audiovisual Imigração Italiana no Rio Grande do Sul
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TOTALCOM COMUNICACAO E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">160755 - Exposição Tecnológica Audiovisual Imigração Italiana no Rio Grande do Sul</p>
+CNPJ/CPF: 08.078.643/0001-60
 
-<p class="dou-paragraph">TOTALCOM COMUNICACAO E EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.078.643/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185760 - Exposição Tião Carreiro: pagode, viola e outras emoções
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Instituto Jatobas
 
-<p class="dou-paragraph">185760 - Exposição Tião Carreiro: pagode, viola e outras emoções</p>
+CNPJ/CPF: 07.362.917/0001-85
 
-<p class="dou-paragraph">Instituto Jatobas</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.362.917/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161615 - Exposição Trajetória
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HERMENEGILDO ALMEIDA FERRARI
 
-<p class="dou-paragraph">161615 - Exposição Trajetória</p>
+CNPJ/CPF: 12.803.456/0001-79
 
-<p class="dou-paragraph">HERMENEGILDO ALMEIDA FERRARI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.803.456/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162165 - Exposição Transformando Olhares
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 01.344.821/0001-08
 
-<p class="dou-paragraph">162165 - Exposição Transformando Olhares</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.344.821/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164948 - Exposição Victor Brecheret
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.509.571/0001-10
 
-<p class="dou-paragraph">164948 - Exposição Victor Brecheret</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.509.571/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164457 - Exposições na Casa das Caldeiras: Espaço de dinâmicas artísticas e culturais 2017 - Plano Anual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.844.360/0001-19
 
-<p class="dou-paragraph">164457 - Exposições na Casa das Caldeiras: Espaço de dinâmicas artísticas e culturais 2017 - Plano Anual</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.844.360/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185267 - FAÇA MEMÓRIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CRISTIANE TENANI POMERANZ
 
-<p class="dou-paragraph">185267 - FAÇA MEMÓRIAS</p>
+CNPJ/CPF: 064.505.868-85
 
-<p class="dou-paragraph">CRISTIANE TENANI POMERANZ</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 064.505.868-85</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185337 - FAROL - Festival Internacional de Luzes de São Francisco do Sul
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 10.144.873/0001-21
 
-<p class="dou-paragraph">185337 - FAROL - Festival Internacional de Luzes de São Francisco do Sul</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.144.873/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184973 - FAZENDO ARTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Universidade Livre da Cultura
 
-<p class="dou-paragraph">184973 - FAZENDO ARTE</p>
+CNPJ/CPF: 10.505.300/0001-86
 
-<p class="dou-paragraph">Universidade Livre da Cultura</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.505.300/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185809 - Ferrovias do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.526.698/0001-49
 
-<p class="dou-paragraph">185809 - Ferrovias do Brasil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.526.698/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186307 - Festival da Cultura Imaterial no Fazer Artesanal - ano II
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ARTESOL - ARTESANATO SOLIDARIO
 
-<p class="dou-paragraph">186307 - Festival da Cultura Imaterial no Fazer Artesanal - ano II</p>
+CNPJ/CPF: 05.354.529/0001-27
 
-<p class="dou-paragraph">ARTESOL - ARTESANATO SOLIDARIO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.354.529/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185261 - Festival de luzes de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ALEXIS EVANGELOS ANASTASIOU ME
 
-<p class="dou-paragraph">185261 - Festival de luzes de São Paulo</p>
+CNPJ/CPF: 09.326.006/0001-28
 
-<p class="dou-paragraph">ALEXIS EVANGELOS ANASTASIOU ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.326.006/0001-28</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186224 - Festival Tack
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 11.197.055/0001-50
 
-<p class="dou-paragraph">186224 - Festival Tack</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.197.055/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185257 - Football Parade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO SANNA
 
-<p class="dou-paragraph">185257 - Football Parade</p>
+CNPJ/CPF: 30.037.070/0001-85
 
-<p class="dou-paragraph">FLAVIO SANNA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.037.070/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185269 - FOTO LIVROS PAPIROS E FOTO ESCULTURA MOEBIUS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MILOG TECNOLOGIA DA INFORMACAO LTDA.
 
-<p class="dou-paragraph">185269 - FOTO LIVROS PAPIROS E FOTO ESCULTURA MOEBIUS</p>
+CNPJ/CPF: 10.733.781/0001-87
 
-<p class="dou-paragraph">MILOG TECNOLOGIA DA INFORMACAO LTDA.</p>
+Cidade: Cotia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.733.781/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Cotia - SP;</p>
+164968 - FotoArte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+ImageMagica
 
-<p class="dou-paragraph">164968 - FotoArte</p>
+CNPJ/CPF: 04.159.753/0001-03
 
-<p class="dou-paragraph">ImageMagica</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.159.753/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185998 - Fotografia Engajada - uma história, muitas vidas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RKF RIO EMPREENDIMENTOS ARTISTICOS LTDA
 
-<p class="dou-paragraph">185998 - Fotografia Engajada - uma história, muitas vidas</p>
+CNPJ/CPF: 23.033.777/0001-58
 
-<p class="dou-paragraph">RKF RIO EMPREENDIMENTOS ARTISTICOS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.033.777/0001-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511259 - Frutos da terra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 144.325.838-51
 
-<p class="dou-paragraph">1511259 - Frutos da terra</p>
+Cidade: - MT;
 
-<p class="dou-paragraph">CNPJ/CPF: 144.325.838-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MT;</p>
+170077 - Galeria Container
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Gisele Pennella
 
-<p class="dou-paragraph">170077 - Galeria Container</p>
+CNPJ/CPF: 21.950.933/0001-10
 
-<p class="dou-paragraph">Gisele Pennella</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.950.933/0001-10</p>
+Prazo de Captação: 01/01/2019 à 28/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165026 - Gambiólogos 3.0 - Exposição e hacklab
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/04/2019</p>
+OSSO DESIGN LTDA
 
-<p class="dou-paragraph">165026 - Gambiólogos 3.0 - Exposição e hacklab</p>
+CNPJ/CPF: 05.748.026/0001-36
 
-<p class="dou-paragraph">OSSO DESIGN LTDA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.748.026/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186227 - Gente em Movimento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Selma Barbosa Lima ME
 
-<p class="dou-paragraph">186227 - Gente em Movimento</p>
+CNPJ/CPF: 00.868.815/0001-97
 
-<p class="dou-paragraph">Selma Barbosa Lima ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.868.815/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159639 - II Conversarte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES & EVENTOS LTDA &#x2013; ME
 
-<p class="dou-paragraph">159639 - II Conversarte</p>
+CNPJ/CPF: 12.932.765/0001-49
 
-<p class="dou-paragraph">MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES &amp; EVENTOS LTDA &amp;#x2013; ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.932.765/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185342 - Indumoveis 2019 - 7ª Edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Indumoveis
 
-<p class="dou-paragraph">185342 - Indumoveis 2019 - 7ª Edição</p>
+CNPJ/CPF: 19.991.999/0001-06
 
-<p class="dou-paragraph">Indumoveis</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.991.999/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+185880 - IV COLETIVA E ARTISTAS DO SUL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 83.661.074/0001-04
 
-<p class="dou-paragraph">185880 - IV COLETIVA E ARTISTAS DO SUL</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.661.074/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+1510311 - IV Simpósio Internacional de Escultores em Bento Gonçalves
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 13.601.417/0001-51
 
-<p class="dou-paragraph">1510311 - IV Simpósio Internacional de Escultores em Bento Gonçalves</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.601.417/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185170 - Janela da História - Avenida Paulista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+MARCUS VINICIUS UCHOA DE MENDONCA
 
-<p class="dou-paragraph">185170 - Janela da História - Avenida Paulista</p>
+CNPJ/CPF: 063.507.698-56
 
-<p class="dou-paragraph">MARCUS VINICIUS UCHOA DE MENDONCA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 063.507.698-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185399 - JANGADEIROS, CAVALEIROS DO OCEANO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">185399 - JANGADEIROS, CAVALEIROS DO OCEANO</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163983 - Jardim da Harmonia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Elizabeth Bastos Dias Titton
 
-<p class="dou-paragraph">163983 - Jardim da Harmonia</p>
+CNPJ/CPF: 167.287.699-00
 
-<p class="dou-paragraph">Elizabeth Bastos Dias Titton</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 167.287.699-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185734 - Joan Ponç no Brasil: formas e paisagens desconhecidas (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185734 - Joan Ponç no Brasil: formas e paisagens desconhecidas (título provisório)</p>
+CNPJ/CPF: 46.874.756/0001-60
 
-<p class="dou-paragraph">EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 46.874.756/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160727 - João Câmara. Trajetória e Obra de um artista brasileiro.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO MUSEU AFRO BRASIL
 
-<p class="dou-paragraph">160727 - João Câmara. Trajetória e Obra de um artista brasileiro.</p>
+CNPJ/CPF: 07.258.863/0001-02
 
-<p class="dou-paragraph">ASSOCIACAO MUSEU AFRO BRASIL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.258.863/0001-02</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186223 - Jogo de Imagens
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CRISTIANE BORGO FRANCOIS PRODUCAO CULTURAL - ME
 
-<p class="dou-paragraph">186223 - Jogo de Imagens</p>
+CNPJ/CPF: 20.227.772/0001-78
 
-<p class="dou-paragraph">CRISTIANE BORGO FRANCOIS PRODUCAO CULTURAL - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.227.772/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185879 - KOZÁK - UM OLHAR SOBRE O POVO XETÁ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+luis alejandro mozzo dominguez
 
-<p class="dou-paragraph">185879 - KOZÁK - UM OLHAR SOBRE O POVO XETÁ</p>
+CNPJ/CPF: 610.708.409-63
 
-<p class="dou-paragraph">luis alejandro mozzo dominguez</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 610.708.409-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170156 - Lendas do Muriqui - Histórias da Mata Atlantica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.908.185/0001-16
 
-<p class="dou-paragraph">170156 - Lendas do Muriqui - Histórias da Mata Atlantica</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.908.185/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185223 - Líbano: País da Diversidade e Harmonia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.579.986/0001-08
 
-<p class="dou-paragraph">185223 - Líbano: País da Diversidade e Harmonia</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.579.986/0001-08</p>
+Prazo de Captação: 01/01/2019 à 01/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164486 - Luzescrita
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/10/2019</p>
+CNPJ/CPF: 12.687.206/0001-10
 
-<p class="dou-paragraph">164486 - Luzescrita</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.687.206/0001-10</p>
+Prazo de Captação: 01/01/2019 à 19/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186230 - MACUNAIMA E A IRRUPÇÃO DAS FORMAS SELVAGENS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 19/12/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">186230 - MACUNAIMA E A IRRUPÇÃO DAS FORMAS SELVAGENS</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184931 - MANUTENÇÃO ANUAL INSTITUTO INTERNACIONAL JUAREZ MACHADO - PLANO ANUAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Internacional Juarez Machado
 
-<p class="dou-paragraph">184931 - MANUTENÇÃO ANUAL INSTITUTO INTERNACIONAL JUAREZ MACHADO - PLANO ANUAL</p>
+CNPJ/CPF: 12.218.686/0001-70
 
-<p class="dou-paragraph">Instituto Internacional Juarez Machado</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.218.686/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+164618 - Manutenção das Atividades do CEART
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Centro de Artesanato Mineiro
 
-<p class="dou-paragraph">164618 - Manutenção das Atividades do CEART</p>
+CNPJ/CPF: 06.222.022/0001-82
 
-<p class="dou-paragraph">Centro de Artesanato Mineiro</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.222.022/0001-82</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185859 - MAPEANDO O MODERNO - Arte brasileira nas coleções de instituições financeiras (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185859 - MAPEANDO O MODERNO - Arte brasileira nas coleções de instituições financeiras (título provisório)</p>
+CNPJ/CPF: 46.874.756/0001-60
 
-<p class="dou-paragraph">EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 46.874.756/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185513 - Mercado Central - múltiplo e plural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL SERGIO MAGNANI
 
-<p class="dou-paragraph">185513 - Mercado Central - múltiplo e plural</p>
+CNPJ/CPF: 06.922.630/0001-08
 
-<p class="dou-paragraph">INSTITUTO CULTURAL SERGIO MAGNANI</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.922.630/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164173 - Mobiles
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+EDUARDO S. L. G. SRUR - EPP
 
-<p class="dou-paragraph">164173 - Mobiles</p>
+CNPJ/CPF: 07.597.380/0001-32
 
-<p class="dou-paragraph">EDUARDO S. L. G. SRUR - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.597.380/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510948 - Moradores - A Humanidade do Patrimônio Historico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NITRO IMAGENS LTDA - ME
 
-<p class="dou-paragraph">1510948 - Moradores - A Humanidade do Patrimônio Historico</p>
+CNPJ/CPF: 07.308.879/0001-82
 
-<p class="dou-paragraph">NITRO IMAGENS LTDA - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.308.879/0001-82</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160712 - Moving Galleries
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO BRASILEIRA DE ARTE CONTEMPORANEA - ABACT
 
-<p class="dou-paragraph">160712 - Moving Galleries</p>
+CNPJ/CPF: 09.579.005/0001-95
 
-<p class="dou-paragraph">ASSOCIACAO BRASILEIRA DE ARTE CONTEMPORANEA - ABACT</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.579.005/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186090 - Mulher, Quem e Você?
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CRIATURA MULTIMIDIA - ME
 
-<p class="dou-paragraph">186090 - Mulher, Quem e Você?</p>
+CNPJ/CPF: 00.712.675/0001-63
 
-<p class="dou-paragraph">CRIATURA MULTIMIDIA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.712.675/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185860 - MURAKAMI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">185860 - MURAKAMI</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170300 - Museu de Arte Moderna Aloisio Magalhães - MAMAM: exposições e programa educativo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+IDG - INSTITUTO DE DESENVOLVIMENTO E GESTAO
 
-<p class="dou-paragraph">170300 - Museu de Arte Moderna Aloisio Magalhães - MAMAM: exposições e programa educativo</p>
+CNPJ/CPF: 04.393.475/0001-46
 
-<p class="dou-paragraph">IDG - INSTITUTO DE DESENVOLVIMENTO E GESTAO</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.393.475/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+161730 - Navegando na Pluralidade - Izabel Kiriê
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 366.124.724-72
 
-<p class="dou-paragraph">161730 - Navegando na Pluralidade - Izabel Kiriê</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 366.124.724-72</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+185900 - Novos Talentos em Murais de SP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 12.453.057/0001-25
 
-<p class="dou-paragraph">185900 - Novos Talentos em Murais de SP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.453.057/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164641 - O Desenho na Obra de Anna Bella Geiger
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.303.114/0001-36
 
-<p class="dou-paragraph">164641 - O Desenho na Obra de Anna Bella Geiger</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.303.114/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185402 - O Dilema do Porco-espinho (Nome Provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+M'Baraka Projetos e PRoducoes Culturais Ltda
 
-<p class="dou-paragraph">185402 - O Dilema do Porco-espinho (Nome Provisório)</p>
+CNPJ/CPF: 07.959.913/0001-89
 
-<p class="dou-paragraph">M'Baraka Projetos e PRoducoes Culturais Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.959.913/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186297 - ÔDA + FEIRA NA ROSENBAUM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TICIANA MARTINEZ GUIMARAES MAICHACKI
 
-<p class="dou-paragraph">186297 - ÔDA + FEIRA NA ROSENBAUM</p>
+CNPJ/CPF: 028.426.549-78
 
-<p class="dou-paragraph">TICIANA MARTINEZ GUIMARAES MAICHACKI</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 028.426.549-78</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185341 - Oficinas do patrimônio imaterial japonês
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA
 
-<p class="dou-paragraph">185341 - Oficinas do patrimônio imaterial japonês</p>
+CNPJ/CPF: 05.818.903/0001-06
 
-<p class="dou-paragraph">ESPACO AMPLIAR - ASSESSORIA, PROJETOS E EVENTOS LTDA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.818.903/0001-06</p>
+Prazo de Captação: 01/01/2019 à 30/08/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+164522 - Olhares Tátes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/08/2019</p>
+C.V. Macedo ME
 
-<p class="dou-paragraph">164522 - Olhares Tátes</p>
+CNPJ/CPF: 15.823.973/0001-06
 
-<p class="dou-paragraph">C.V. Macedo ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.823.973/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160732 - Os Signos Reveladores de Caciporé Torres
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Victor Brecheret
 
-<p class="dou-paragraph">160732 - Os Signos Reveladores de Caciporé Torres</p>
+CNPJ/CPF: 03.729.509/0001-68
 
-<p class="dou-paragraph">Instituto Victor Brecheret</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.729.509/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186226 - OUROBOROS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">186226 - OUROBOROS</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185187 - Pakuá - Exposição de Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES & EVENTOS LTDA &#x2013; ME
 
-<p class="dou-paragraph">185187 - Pakuá - Exposição de Arte</p>
+CNPJ/CPF: 12.932.765/0001-49
 
-<p class="dou-paragraph">MONTENEGRO PENSAMENTO CRIATIVO PRODUCOES &amp; EVENTOS LTDA &amp;#x2013; ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.932.765/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185977 - Pasteur
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PONTO DE PRODUCAO LTDA - ME
 
-<p class="dou-paragraph">185977 - Pasteur</p>
+CNPJ/CPF: 04.992.156/0001-57
 
-<p class="dou-paragraph">PONTO DE PRODUCAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.992.156/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185736 - Pelas Lentes de LC Barreto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 35.794.023/0001-08
 
-<p class="dou-paragraph">185736 - Pelas Lentes de LC Barreto</p>
+Cidade: Angra dos Reis - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 35.794.023/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Angra dos Reis - RJ;</p>
+170326 - Personagens - Balé Teatro Guaíra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG
 
-<p class="dou-paragraph">170326 - Personagens - Balé Teatro Guaíra</p>
+CNPJ/CPF: 09.234.896/0001-48
 
-<p class="dou-paragraph">ASSOCIACAO DE BAILARINOS E APOIADORES DO BALE TEATRO GUAIRA - ABABTG</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.234.896/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164982 - Pimp my Carroça em Circuito 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.231.011/0001-97
 
-<p class="dou-paragraph">164982 - Pimp my Carroça em Circuito 2017</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.231.011/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+150141 - Pioneiros e Empreendedores - A Saga do Desenvolvimento no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">150141 - Pioneiros e Empreendedores - A Saga do Desenvolvimento no Brasil</p>
+CNPJ/CPF: 46.874.756/0001-60
 
-<p class="dou-paragraph">EXPOMUS EXPOSICOES MUSEUS PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 46.874.756/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185138 - Plano Anual de Atividades 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.176.236/0001-58
 
-<p class="dou-paragraph">185138 - Plano Anual de Atividades 2019</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.176.236/0001-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186303 - PLANO ANUAL DO INSTITUTO FIGUEIREDO FERRAZ 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO FIGUEIREDO FERRAZ
 
-<p class="dou-paragraph">186303 - PLANO ANUAL DO INSTITUTO FIGUEIREDO FERRAZ 2019</p>
+CNPJ/CPF: 13.691.550/0001-46
 
-<p class="dou-paragraph">INSTITUTO FIGUEIREDO FERRAZ</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.691.550/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186309 - Plano Anual do Paço Imperial 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE AMIGOS DO PACO IMPERIAL
 
-<p class="dou-paragraph">186309 - Plano Anual do Paço Imperial 2019</p>
+CNPJ/CPF: 40.300.154/0001-13
 
-<p class="dou-paragraph">ASSOCIACAO DE AMIGOS DO PACO IMPERIAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.300.154/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+178447 - PLANO ANUAL EDITH CULTURA - ARTE SERRINHA 2018
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.006.857/0001-93
 
-<p class="dou-paragraph">178447 - PLANO ANUAL EDITH CULTURA - ARTE SERRINHA 2018</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.006.857/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164544 - Plano Anual Museu Bispo do Rosário Arte Contemporânea
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+BISPO DO ROSARIO ASSOCIACAO CULTURAL
 
-<p class="dou-paragraph">164544 - Plano Anual Museu Bispo do Rosário Arte Contemporânea</p>
+CNPJ/CPF: 25.112.056/0001-69
 
-<p class="dou-paragraph">BISPO DO ROSARIO ASSOCIACAO CULTURAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.112.056/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185373 - Projeto Abissais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MOACIR SITIBALDI
 
-<p class="dou-paragraph">185373 - Projeto Abissais</p>
+CNPJ/CPF: 030.499.468-57
 
-<p class="dou-paragraph">MOACIR SITIBALDI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 030.499.468-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185803 - Projeto Amparo em Foco
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.732.444/0001-38
 
-<p class="dou-paragraph">185803 - Projeto Amparo em Foco</p>
+Cidade: Valinhos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.732.444/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Valinhos - SP;</p>
+184979 - Projeto Exposição Tony Cragg
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.509.571/0001-10
 
-<p class="dou-paragraph">184979 - Projeto Exposição Tony Cragg</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.509.571/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164017 - Projeto Respiração
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 40.390.429/0001-57
 
-<p class="dou-paragraph">164017 - Projeto Respiração</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 40.390.429/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184104 - PROJETO VIDA NAS TEIAS DA CULTURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Teias da Juventude
 
-<p class="dou-paragraph">184104 - PROJETO VIDA NAS TEIAS DA CULTURA</p>
+CNPJ/CPF: 18.601.075/0001-93
 
-<p class="dou-paragraph">Instituto Teias da Juventude</p>
+Cidade: Sobral - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.601.075/0001-93</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sobral - CE;</p>
+186229 - Retrospectiva Yutaka Toyota - Itinerância Brasília
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ATELIER DE ARTE YUTAKA TOYOTA DE PRODUTOS ARTESANAIS COMERCIO E SERVICOS LTDA ME
 
-<p class="dou-paragraph">186229 - Retrospectiva Yutaka Toyota - Itinerância Brasília</p>
+CNPJ/CPF: 07.429.452/0001-32
 
-<p class="dou-paragraph">ATELIER DE ARTE YUTAKA TOYOTA DE PRODUTOS ARTESANAIS COMERCIO E SERVICOS LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.429.452/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170374 - REVER\_AUGUSTO DE CAMPOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 12.687.206/0001-10
 
-<p class="dou-paragraph">170374 - REVER_AUGUSTO DE CAMPOS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.687.206/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186302 - Revitalização do Beco da Carioca com Monumento às Lavadeiras, Preservando o Patrimônio Cultural de São José/SC.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.320.870/0001-24
 
-<p class="dou-paragraph">186302 - Revitalização do Beco da Carioca com Monumento às Lavadeiras, Preservando o Patrimônio Cultural de São José/SC.</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.320.870/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185974 - Rota Maya
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.179.061/0001-20
 
-<p class="dou-paragraph">185974 - Rota Maya</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.179.061/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+158893 - SARAMAGO - Os Pontos e a Vista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MAGNETOSCOPIO PRODUCOES LTDA
 
-<p class="dou-paragraph">158893 - SARAMAGO - Os Pontos e a Vista</p>
+CNPJ/CPF: 07.647.467/0001-77
 
-<p class="dou-paragraph">MAGNETOSCOPIO PRODUCOES LTDA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.647.467/0001-77</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185119 - SCULP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+MARCIA KASTRUP FONSECA REHEN 02943185779
 
-<p class="dou-paragraph">185119 - SCULP</p>
+CNPJ/CPF: 15.660.516/0001-30
 
-<p class="dou-paragraph">MARCIA KASTRUP FONSECA REHEN 02943185779</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.660.516/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186249 - Sé: Arte, História e Cultura em uma Catedral do tamanho de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 24.996.978/0001-13
 
-<p class="dou-paragraph">186249 - Sé: Arte, História e Cultura em uma Catedral do tamanho de São Paulo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.996.978/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185022 - SOM E IMAGEM - RETRATOS CULTURAIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.074.312/0001-40
 
-<p class="dou-paragraph">185022 - SOM E IMAGEM - RETRATOS CULTURAIS</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.074.312/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163791 - SP URBAN DIGITAL FESTIVAL - QUINTA EDIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.239.848/0001-82
 
-<p class="dou-paragraph">163791 - SP URBAN DIGITAL FESTIVAL - QUINTA EDIÇÃO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.239.848/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185955 - TATO - Um toque de Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fresh Ink Eventos Ltda
 
-<p class="dou-paragraph">185955 - TATO - Um toque de Arte</p>
+CNPJ/CPF: 20.504.391/0001-99
 
-<p class="dou-paragraph">Fresh Ink Eventos Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.504.391/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159685 - TÉRCIO DA GAMA - PINTURAS RECENTES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RMC ASSESSORIA EMPRESARIAL LTDA - ME
 
-<p class="dou-paragraph">159685 - TÉRCIO DA GAMA - PINTURAS RECENTES</p>
+CNPJ/CPF: 17.082.502/0001-01
 
-<p class="dou-paragraph">RMC ASSESSORIA EMPRESARIAL LTDA - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.082.502/0001-01</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185248 - Theodor Preising
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 03.998.247/0001-37
 
-<p class="dou-paragraph">185248 - Theodor Preising</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.998.247/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185740 - Todos iguais, todos diferentes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.301.202/0001-03
 
-<p class="dou-paragraph">185740 - Todos iguais, todos diferentes</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.301.202/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+164417 - TOM & VINICIUS A HISTORIA DE UMA PARCERIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.561.876/0001-68
 
-<p class="dou-paragraph">164417 - TOM &amp; VINICIUS A HISTORIA DE UMA PARCERIA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.561.876/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186082 - Tomie Ohtake: escultura pública na USP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 68.314.830/0001-27
 
-<p class="dou-paragraph">186082 - Tomie Ohtake: escultura pública na USP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 68.314.830/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+158747 - TRABALHADORES - SEBASTIÃO SALGADO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 08.261.665/0001-60
 
-<p class="dou-paragraph">158747 - TRABALHADORES - SEBASTIÃO SALGADO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.261.665/0001-60</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185515 - TRAMA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+MAYA GUIMARAES ISIDORO
 
-<p class="dou-paragraph">185515 - TRAMA</p>
+CNPJ/CPF: 455.410.558-06
 
-<p class="dou-paragraph">MAYA GUIMARAES ISIDORO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 455.410.558-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185863 - Transformando os Olhares da Maré
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Vida Real
 
-<p class="dou-paragraph">185863 - Transformando os Olhares da Maré</p>
+CNPJ/CPF: 08.077.747/0001-50
 
-<p class="dou-paragraph">Instituto Vida Real</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.077.747/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185401 - Uma Coleção de um Futurologista ( The Best of Mr.Chao )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+guilherme gerais greca barbosa
 
-<p class="dou-paragraph">185401 - Uma Coleção de um Futurologista ( The Best of Mr.Chao )</p>
+CNPJ/CPF: 065.901.489-02
 
-<p class="dou-paragraph">guilherme gerais greca barbosa</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 065.901.489-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+186235 - UMA OUTRA ESTÓRIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MOSAIKY EVENTOS LTDA
 
-<p class="dou-paragraph">186235 - UMA OUTRA ESTÓRIA</p>
+CNPJ/CPF: 23.486.796/0001-30
 
-<p class="dou-paragraph">MOSAIKY EVENTOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.486.796/0001-30</p>
+Prazo de Captação: 01/01/2019 à 15/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185032 - VAIVEM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/09/2019</p>
+CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185032 - VAIVEM</p>
+CNPJ/CPF: 05.482.234/0001-36
 
-<p class="dou-paragraph">CONCEITO CONSULTORIA EM PROJETOS CULTURAIS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.482.234/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186061 - VIRADA SUSTENTAVEL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.870.955/0001-32
 
-<p class="dou-paragraph">186061 - VIRADA SUSTENTAVEL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.870.955/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184922 - VIRADA SUSTENTAVEL FORTALEZA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.870.955/0001-32
 
-<p class="dou-paragraph">184922 - VIRADA SUSTENTAVEL FORTALEZA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.870.955/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186059 - VIRADA SUSTENTÁVEL RIO DE JANEIRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.870.955/0001-32
 
-<p class="dou-paragraph">186059 - VIRADA SUSTENTÁVEL RIO DE JANEIRO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.870.955/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185307 - Virado Paulista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">185307 - Virado Paulista</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160339 - Visualismo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.972.707/0001-95
 
-<p class="dou-paragraph">160339 - Visualismo</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.972.707/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164763 - Viver Mais com Menos - Arte e Sustentabilidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.704.390/0001-79
 
-<p class="dou-paragraph">164763 - Viver Mais com Menos - Arte e Sustentabilidade</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.704.390/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186315 - XI FESTIVAL INTERNACIONALDE HUMOR DA AMAZÔNIA - ECOLOGIA NO TRAÇO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA
 
-<p class="dou-paragraph">186315 - XI FESTIVAL INTERNACIONALDE HUMOR DA AMAZÔNIA - ECOLOGIA NO TRAÇO</p>
+CNPJ/CPF: 04.379.826/0001-64
 
-<p class="dou-paragraph">NAMAZONIA -CENTRO DE ESTUDOS PARA DESENV. DE TECNOLOGIAS PARA A AMAZONIA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.379.826/0001-64</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+185862 - XIV Mostra Cultural de Paraisópolis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+UNIAO DOS MORADORES E DO COMERCIO DE PARAISOPOLIS
 
-<p class="dou-paragraph">185862 - XIV Mostra Cultural de Paraisópolis</p>
+CNPJ/CPF: 53.820.619/0001-09
 
-<p class="dou-paragraph">UNIAO DOS MORADORES E DO COMERCIO DE PARAISOPOLIS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 53.820.619/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185246 - Yara Tupynambá - 70 anos de carreira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.644.074/0001-01
 
-<p class="dou-paragraph">185246 - Yara Tupynambá - 70 anos de carreira</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.644.074/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185408 - ZE GOTINHA PARADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIO SANNA
 
-<p class="dou-paragraph">185408 - ZE GOTINHA PARADE</p>
+CNPJ/CPF: 30.037.070/0001-85
 
-<p class="dou-paragraph">FLAVIO SANNA</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.037.070/0001-85</p>
+Prazo de Captação: 01/01/2019 à 02/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185338 - ZOO URBANO 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/12/2019</p>
+MOSAIKY EVENTOS LTDA
 
-<p class="dou-paragraph">185338 - ZOO URBANO 2</p>
+CNPJ/CPF: 23.486.796/0001-30
 
-<p class="dou-paragraph">MOSAIKY EVENTOS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.486.796/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 18 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+131303 - "MEMORIAL RANDON - PRESERVAÇÃO DO PATRIMÔNIO CULTURAL MATERIAL E IMATERIAL DA FORMAÇÃO HISTÓRICA DO MUNICÍPIO DE CAXIAS DO SUL E REGIÃO"
 
-<p class="dou-paragraph">ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 18 , § 1º )</p>
+INSTITUTO ELISABETHA RANDON
 
-<p class="dou-paragraph">131303 - "MEMORIAL RANDON - PRESERVAÇÃO DO PATRIMÔNIO CULTURAL MATERIAL E IMATERIAL DA FORMAÇÃO HISTÓRICA DO MUNICÍPIO DE CAXIAS DO SUL E REGIÃO"</p>
+CNPJ/CPF: 05.768.706/0001-11
 
-<p class="dou-paragraph">INSTITUTO ELISABETHA RANDON</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.768.706/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+161777 - 100 anos de Theatro São Pedro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.462.524/0002-39
 
-<p class="dou-paragraph">161777 - 100 anos de Theatro São Pedro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.462.524/0002-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164380 - 25 anos de Museu da Pessoa no Brasil: Fortalecimento e Consolidação de Acervo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Museu da Pessoa.Net
 
-<p class="dou-paragraph">164380 - 25 anos de Museu da Pessoa no Brasil: Fortalecimento e Consolidação de Acervo</p>
+CNPJ/CPF: 05.210.186/0001-27
 
-<p class="dou-paragraph">Instituto Museu da Pessoa.Net</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.210.186/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164380 - 25 anos de Museu da Pessoa no Brasil: Fortalecimento e Consolidação de Acervo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Museu da Pessoa.Net
 
-<p class="dou-paragraph">164380 - 25 anos de Museu da Pessoa no Brasil: Fortalecimento e Consolidação de Acervo</p>
+CNPJ/CPF: 05.210.186/0001-27
 
-<p class="dou-paragraph">Instituto Museu da Pessoa.Net</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.210.186/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186327 - 34º Rodeio de Extrema - 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NOSSA SENHORA DAS PRODUCOES EIRELI
 
-<p class="dou-paragraph">186327 - 34º Rodeio de Extrema - 2019</p>
+CNPJ/CPF: 10.798.321/0001-37
 
-<p class="dou-paragraph">NOSSA SENHORA DAS PRODUCOES EIRELI</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.798.321/0001-37</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164381 - A HISTÓRIA DA CAPOEIRA, nas férias sim senhor!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 58.378.381/0001-27
 
-<p class="dou-paragraph">164381 - A HISTÓRIA DA CAPOEIRA, nas férias sim senhor!</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 58.378.381/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+163561 - Acervos (II) - Memorial da Segurança no Transporte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 75.214.718/0001-80
 
-<p class="dou-paragraph">163561 - Acervos (II) - Memorial da Segurança no Transporte</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 75.214.718/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170052 - Atividades do Museu - Manutenção do Espaço do Conhecimento UFMG 2017
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUNDACAO DE DESENVOLVIMENTO DA PESQUISA
 
-<p class="dou-paragraph">170052 - Atividades do Museu - Manutenção do Espaço do Conhecimento UFMG 2017</p>
+CNPJ/CPF: 18.720.938/0001-41
 
-<p class="dou-paragraph">FUNDACAO DE DESENVOLVIMENTO DA PESQUISA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.720.938/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+163809 - Bibliotheca Pública Pelotense - Aquisição de Equipamento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BEATRIZ HELENA MIRANDA ARAUJO-ME
 
-<p class="dou-paragraph">163809 - Bibliotheca Pública Pelotense - Aquisição de Equipamento</p>
+CNPJ/CPF: 02.579.785/0001-24
 
-<p class="dou-paragraph">BEATRIZ HELENA MIRANDA ARAUJO-ME</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.579.785/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+142256 - Capela Bom Pastor - Restauração e Oficinas de Artesãos (Etapa 1)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.890.904/0001-90
 
-<p class="dou-paragraph">142256 - Capela Bom Pastor - Restauração e Oficinas de Artesãos (Etapa 1)</p>
+Cidade: Cachoeira do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.890.904/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cachoeira do Sul - RS;</p>
+185461 - CAPOEIRA SOCIOEDUCATIVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 56.720.774/0001-41
 
-<p class="dou-paragraph">185461 - CAPOEIRA SOCIOEDUCATIVA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 56.720.774/0001-41</p>
+Prazo de Captação: 01/01/2019 à 14/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164866 - CENTRO CULTURAL CAPOEIRA CIDADÃ - PLANO ANUAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/12/2019</p>
+CNPJ/CPF: 07.289.638/0001-33
 
-<p class="dou-paragraph">164866 - CENTRO CULTURAL CAPOEIRA CIDADÃ - PLANO ANUAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.289.638/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+151135 - Centro Cultural Casa das Águas - Instalação de equipamento cultural e exposições
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO NOVOS TALENTOS DO ESPORTE E DA CULTURA PARA O DESENVOLVIMENTO SOCIAL COM ATUACAO EM TODO T
 
-<p class="dou-paragraph">151135 - Centro Cultural Casa das Águas - Instalação de equipamento cultural e exposições</p>
+CNPJ/CPF: 11.916.445/0001-32
 
-<p class="dou-paragraph">INSTITUTO NOVOS TALENTOS DO ESPORTE E DA CULTURA PARA O DESENVOLVIMENTO SOCIAL COM ATUACAO EM TODO T</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.916.445/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+150327 - Centro Cultural Convento Franciscano São Boaventura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARMEN LANGARO & CIA LTDA - ME
 
-<p class="dou-paragraph">150327 - Centro Cultural Convento Franciscano São Boaventura</p>
+CNPJ/CPF: 92.513.654/0001-37
 
-<p class="dou-paragraph">CARMEN LANGARO &amp; CIA LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.513.654/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+129081 - Centro Cultural de Araxá - Elaboração de projetos e plantas arquitetônicas e execução das obras básicas de construção e de acabamento (complementares)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.806.696/0001-40
 
-<p class="dou-paragraph">129081 - Centro Cultural de Araxá - Elaboração de projetos e plantas arquitetônicas e execução das obras básicas de construção e de acabamento (complementares)</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.806.696/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+140462 - Centro de Cultura de Minaçu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.309.164/0001-00
 
-<p class="dou-paragraph">140462 - Centro de Cultura de Minaçu</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.309.164/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+1510905 - CIRCUITO CRIATIVO DE ARTE, CULTURA E PATRIMÔNIO - OURO PRETO / MARIANA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUNDACAO EDUCATIVA DE RADIO E TELEVISAO OURO PRETO
 
-<p class="dou-paragraph">1510905 - CIRCUITO CRIATIVO DE ARTE, CULTURA E PATRIMÔNIO - OURO PRETO / MARIANA</p>
+CNPJ/CPF: 00.306.770/0001-67
 
-<p class="dou-paragraph">FUNDACAO EDUCATIVA DE RADIO E TELEVISAO OURO PRETO</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.306.770/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+184948 - Circuito de Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 12.758.282/0001-70
 
-<p class="dou-paragraph">184948 - Circuito de Cultura</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.758.282/0001-70</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+185354 - Circular Campina Cidade Velha 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+ASSOCIACAO AMIGOS DE BELEM
 
-<p class="dou-paragraph">185354 - Circular Campina Cidade Velha 2019</p>
+CNPJ/CPF: 19.791.569/0001-40
 
-<p class="dou-paragraph">ASSOCIACAO AMIGOS DE BELEM</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.791.569/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+170072 - Complexo Cultural Antiga Estação Férrea/Restauro - 1ª Etapa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAMARA DE DIRIGENTES LOJISTAS DE FARROUPILHA
 
-<p class="dou-paragraph">170072 - Complexo Cultural Antiga Estação Férrea/Restauro - 1ª Etapa</p>
+CNPJ/CPF: 87.834.891/0001-60
 
-<p class="dou-paragraph">CAMARA DE DIRIGENTES LOJISTAS DE FARROUPILHA</p>
+Cidade: Farroupilha - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 87.834.891/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Farroupilha - RS;</p>
+160383 - Construção da Sede do Centro de Memória do Oeste de Santa Catarina - CEOM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.804.642/0001-08
 
-<p class="dou-paragraph">160383 - Construção da Sede do Centro de Memória do Oeste de Santa Catarina - CEOM</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.804.642/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+147163 - Criação e implantação do "Museu Boulieu - Caminhos da Fé/Ouro Preto/MG" .
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Pedra
 
-<p class="dou-paragraph">147163 - Criação e implantação do "Museu Boulieu - Caminhos da Fé/Ouro Preto/MG" .</p>
+CNPJ/CPF: 17.643.364/0001-92
 
-<p class="dou-paragraph">Instituto Pedra</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.643.364/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164983 - De Hotel a Casa de Todas as Culturas - 2ª Etapa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 90.366.725/0001-90
 
-<p class="dou-paragraph">164983 - De Hotel a Casa de Todas as Culturas - 2ª Etapa</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.366.725/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163748 - Desenvolvimento do Espaço Cultural Fazenda Capão Alto
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.215.404/0001-16
 
-<p class="dou-paragraph">163748 - Desenvolvimento do Espaço Cultural Fazenda Capão Alto</p>
+Cidade: Castro - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.215.404/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Castro - PR;</p>
+141953 - Digitalização da única coleção completa da revista Chácaras e Quintaes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.017.610/0001-63
 
-<p class="dou-paragraph">141953 - Digitalização da única coleção completa da revista Chácaras e Quintaes</p>
+Cidade: Itu - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.017.610/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Itu - SP;</p>
+149022 - Edificio Palacio do Comercio: Patrimonio do Centro Historico de Porto Alegre/RS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Patulus
 
-<p class="dou-paragraph">149022 - Edificio Palacio do Comercio: Patrimonio do Centro Historico de Porto Alegre/RS</p>
+CNPJ/CPF: 04.887.745/0001-75
 
-<p class="dou-paragraph">Instituto Patulus</p>
+Cidade: Caxias do Sul - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.887.745/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caxias do Sul - RS;</p>
+131087 - Espaço Cultural - Parque Multifuncional
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Cenibra
 
-<p class="dou-paragraph">131087 - Espaço Cultural - Parque Multifuncional</p>
+CNPJ/CPF: 05.522.474/0001-17
 
-<p class="dou-paragraph">Instituto Cenibra</p>
+Cidade: Belo Oriente - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.522.474/0001-17</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Oriente - MG;</p>
+150375 - Estruturação do Museu Farmaco Hospitalar do Imperial Hospital de Caridade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.558.111/0001-80
 
-<p class="dou-paragraph">150375 - Estruturação do Museu Farmaco Hospitalar do Imperial Hospital de Caridade</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.558.111/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185370 - GINGA DE PEITO ABERTO ANO III
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+DE PEITO ABERTO INCENTIVO AO ESPORTE, CULTURA E LAZER
 
-<p class="dou-paragraph">185370 - GINGA DE PEITO ABERTO ANO III</p>
+CNPJ/CPF: 07.952.460/0001-69
 
-<p class="dou-paragraph">DE PEITO ABERTO INCENTIVO AO ESPORTE, CULTURA E LAZER</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.952.460/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1510999 - Igreja Matriz de Santo Antônio - restauração dos elementos artísticos e revisão telhamento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG
 
-<p class="dou-paragraph">1510999 - Igreja Matriz de Santo Antônio - restauração dos elementos artísticos e revisão telhamento</p>
+CNPJ/CPF: 02.930.235/0001-08
 
-<p class="dou-paragraph">INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.930.235/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+152514 - Implantação do Espaço de Salvaguarda e Pesquisa do Museu Hering
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 82.639.147/0001-90
 
-<p class="dou-paragraph">152514 - Implantação do Espaço de Salvaguarda e Pesquisa do Museu Hering</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 82.639.147/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+186220 - Manutenção e adequação dos sistemas eletromecânicos do carrilhão da Catedral da Sé
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 24.996.978/0001-13
 
-<p class="dou-paragraph">186220 - Manutenção e adequação dos sistemas eletromecânicos do carrilhão da Catedral da Sé</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.996.978/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163535 - Memorial da Escrita Mauricio Rosa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.351.733/0001-57
 
-<p class="dou-paragraph">163535 - Memorial da Escrita Mauricio Rosa</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.351.733/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+150193 - Memorial da Luta Pela Justiça - Advogados Brasileiros contra a Ditadura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 43.419.613/0001-70
 
-<p class="dou-paragraph">150193 - Memorial da Luta Pela Justiça - Advogados Brasileiros contra a Ditadura</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 43.419.613/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+152602 - MEMORIAL HERMÍNIO BITTENCOURTAmpliação, Integração e Evolução
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 92.797.901/0001-74
 
-<p class="dou-paragraph">152602 - MEMORIAL HERMÍNIO BITTENCOURTAmpliação, Integração e Evolução</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 92.797.901/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+129325 - Museu da Família - Digitalização de acervo e equipagem de Banco de Dados
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Museu Memoria e Vida Rural de Jussara
 
-<p class="dou-paragraph">129325 - Museu da Família - Digitalização de acervo e equipagem de Banco de Dados</p>
+CNPJ/CPF: 10.629.952/0001-22
 
-<p class="dou-paragraph">Instituto Museu Memoria e Vida Rural de Jussara</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.629.952/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+129325 - Museu da Família - Digitalização de acervo e equipagem de Banco de Dados
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Museu Memoria e Vida Rural de Jussara
 
-<p class="dou-paragraph">129325 - Museu da Família - Digitalização de acervo e equipagem de Banco de Dados</p>
+CNPJ/CPF: 10.629.952/0001-22
 
-<p class="dou-paragraph">Instituto Museu Memoria e Vida Rural de Jussara</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.629.952/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+162550 - Museu da Língua Portuguesa - Desenvolvimento e implantação de museografia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 29.527.413/0001-00
 
-<p class="dou-paragraph">162550 - Museu da Língua Portuguesa - Desenvolvimento e implantação de museografia</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.527.413/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1311196 - Museu da Música e Teatro da Orquestra Sinfônica Porto Alegre - Fase 4 ? Projetos Museológicos e Museográficos Executivos, Preservação do Acervo Cultural, Aquisição de Poltronas para Auditório-Teatro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.333.516/0001-34
 
-<p class="dou-paragraph">1311196 - Museu da Música e Teatro da Orquestra Sinfônica Porto Alegre - Fase 4 ? Projetos Museológicos e Museográficos Executivos, Preservação do Acervo Cultural, Aquisição de Poltronas para Auditório-Teatro</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.333.516/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+160146 - MUSEU DO AUTOMÓVEL DE CURITIBA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO
 
-<p class="dou-paragraph">160146 - MUSEU DO AUTOMÓVEL DE CURITIBA</p>
+CNPJ/CPF: 18.017.215/0001-80
 
-<p class="dou-paragraph">EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.017.215/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+150022 - MUSEU DOS BALSEIROS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.640.231/0001-58
 
-<p class="dou-paragraph">150022 - MUSEU DOS BALSEIROS</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.640.231/0001-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170378 - MUSEU NACIONAL - ampliação e modernização da área expositiva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 30.024.681/0001-99
 
-<p class="dou-paragraph">170378 - MUSEU NACIONAL - ampliação e modernização da área expositiva</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.024.681/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+160400 - MUSEU NACIONAL - restauração do telhado do Torreão Sul e das Salas Históricas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 30.024.681/0001-99
 
-<p class="dou-paragraph">160400 - MUSEU NACIONAL - restauração do telhado do Torreão Sul e das Salas Históricas</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.024.681/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+147349 - Museu Planeta Água
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO
 
-<p class="dou-paragraph">147349 - Museu Planeta Água</p>
+CNPJ/CPF: 18.017.215/0001-80
 
-<p class="dou-paragraph">EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.017.215/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+147349 - Museu Planeta Água
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO
 
-<p class="dou-paragraph">147349 - Museu Planeta Água</p>
+CNPJ/CPF: 18.017.215/0001-80
 
-<p class="dou-paragraph">EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.017.215/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170058 - NESSAS ÁGUAS TEM HISTÓRIA: PESQUISA, EDUCAÇÃO PATRIMONIAL E PRESERVAÇÃO DO PATRIMONIO CULTURAL DE AGUAS FRIAS, SC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernanda Ben
 
-<p class="dou-paragraph">170058 - NESSAS ÁGUAS TEM HISTÓRIA: PESQUISA, EDUCAÇÃO PATRIMONIAL E PRESERVAÇÃO DO PATRIMONIO CULTURAL DE AGUAS FRIAS, SC</p>
+CNPJ/CPF: 031.675.219-37
 
-<p class="dou-paragraph">Fernanda Ben</p>
+Cidade: Pinhalzinho - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 031.675.219-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pinhalzinho - SC;</p>
+161113 - NUCLEO ARQUITETONICO HISTORICO DE MANGUINHOS - NAHM - CAVALARIÇA - FASE I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ
 
-<p class="dou-paragraph">161113 - NUCLEO ARQUITETONICO HISTORICO DE MANGUINHOS - NAHM - CAVALARIÇA - FASE I</p>
+CNPJ/CPF: 31.157.860/0001-67
 
-<p class="dou-paragraph">SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.157.860/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163997 - NUCLEO ARQUITETONICO HISTORICO DE MANGUINHOS - NAHM - POMBAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ
 
-<p class="dou-paragraph">163997 - NUCLEO ARQUITETONICO HISTORICO DE MANGUINHOS - NAHM - POMBAL</p>
+CNPJ/CPF: 31.157.860/0001-67
 
-<p class="dou-paragraph">SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.157.860/0001-67</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1113296 - Obras do telhado do Convento Nossa Senhora do Carmo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental
 
-<p class="dou-paragraph">1113296 - Obras do telhado do Convento Nossa Senhora do Carmo</p>
+CNPJ/CPF: 08.636.850/0001-92
 
-<p class="dou-paragraph">Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.636.850/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+164938 - Patrimônio Histórico e Cultural da UFRGS - Rádio da UFRGS - Acessibilidade Universal ao Edifício
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 74.704.008/0001-75
 
-<p class="dou-paragraph">164938 - Patrimônio Histórico e Cultural da UFRGS - Rádio da UFRGS - Acessibilidade Universal ao Edifício</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 74.704.008/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+179400 - Pesquisa, preservação e educação patrimonial em Riqueza e municípios circunvizinhos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CULTURAL FRIEDRICH HASS
 
-<p class="dou-paragraph">179400 - Pesquisa, preservação e educação patrimonial em Riqueza e municípios circunvizinhos</p>
+CNPJ/CPF: 11.265.877/0001-20
 
-<p class="dou-paragraph">ASSOCIACAO CULTURAL FRIEDRICH HASS</p>
+Cidade: Riqueza - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.265.877/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Riqueza - SC;</p>
+164794 - Plano Anual das atividades culturais da Catedral Metropolitana de Vitoria
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental
 
-<p class="dou-paragraph">164794 - Plano Anual das atividades culturais da Catedral Metropolitana de Vitoria</p>
+CNPJ/CPF: 08.636.850/0001-92
 
-<p class="dou-paragraph">Instituto Modus Vivendi de Desenvolvimento Social, Cultural e Ambiental</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.636.850/0001-92</p>
+Prazo de Captação: 01/01/2019 à 16/07/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+164741 - Plano Anual de Atividades 2017 - Instituto Histórico e Geografico de Minas Gerais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/07/2019</p>
+INSTITUTO HISTORICO E GEOGRAFICO DE MINAS GERAIS
 
-<p class="dou-paragraph">164741 - Plano Anual de Atividades 2017 - Instituto Histórico e Geografico de Minas Gerais</p>
+CNPJ/CPF: 17.505.769/0001-64
 
-<p class="dou-paragraph">INSTITUTO HISTORICO E GEOGRAFICO DE MINAS GERAIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.505.769/0001-64</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+137762 - Preservação e Ampliação do Espaço Cultural Bunkyo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 08.584.707/0001-02
 
-<p class="dou-paragraph">137762 - Preservação e Ampliação do Espaço Cultural Bunkyo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.584.707/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+134866 - Preservação, Restauro e Conservação Integrada do Seminário de Olinda PE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Arquidiocese de Olinda e Recife
 
-<p class="dou-paragraph">134866 - Preservação, Restauro e Conservação Integrada do Seminário de Olinda PE</p>
+CNPJ/CPF: 09.756.859/0001-08
 
-<p class="dou-paragraph">Arquidiocese de Olinda e Recife</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.756.859/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+162479 - Projeto da Revitalização da Catedral Imperial de Petrópolis e Implantação da Galeria de Arte Auto-Expositiva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 30.205.454/0001-60
 
-<p class="dou-paragraph">162479 - Projeto da Revitalização da Catedral Imperial de Petrópolis e Implantação da Galeria de Arte Auto-Expositiva</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.205.454/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161407 - PROJETO DE ACESSIBILIDADE E PPCI DO THEATRO SÃO PEDRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 90.367.400/0001-22
 
-<p class="dou-paragraph">161407 - PROJETO DE ACESSIBILIDADE E PPCI DO THEATRO SÃO PEDRO</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.367.400/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+1413921 - Projeto de Manutenção e qualificação da ação de Revitalização do Acervo da Casa de Cultura de Venâncio Aires e Implantação de Plano Museológico.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 91.342.279/0001-47
 
-<p class="dou-paragraph">1413921 - Projeto de Manutenção e qualificação da ação de Revitalização do Acervo da Casa de Cultura de Venâncio Aires e Implantação de Plano Museológico.</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 91.342.279/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+132877 - Projeto de Restauração Arquitetônica da Matriz de São José das Três Ilhas, Belmiro Braga - MG
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.404.948/0001-05
 
-<p class="dou-paragraph">132877 - Projeto de Restauração Arquitetônica da Matriz de São José das Três Ilhas, Belmiro Braga - MG</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.404.948/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1012696 - Projeto de Restauração da Igreja Nossa Senhora de Lourdes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Leonardo Almeida Pereira
 
-<p class="dou-paragraph">1012696 - Projeto de Restauração da Igreja Nossa Senhora de Lourdes</p>
+CNPJ/CPF: 003.934.266-29
 
-<p class="dou-paragraph">Leonardo Almeida Pereira</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 003.934.266-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164805 - PROJETO DE RESTAURAÇÃO DO CINE TEATRO LEON
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUNDACAO MUNICIPAL DE CULTURA, LAZER E TURISMO - FUMCULT
 
-<p class="dou-paragraph">164805 - PROJETO DE RESTAURAÇÃO DO CINE TEATRO LEON</p>
+CNPJ/CPF: 19.141.308/0001-85
 
-<p class="dou-paragraph">FUNDACAO MUNICIPAL DE CULTURA, LAZER E TURISMO - FUMCULT</p>
+Cidade: Congonhas - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.141.308/0001-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Congonhas - MG;</p>
+186113 - Projeto Expressão Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE CAPOEIRA EXPRESSAO CULTURAL
 
-<p class="dou-paragraph">186113 - Projeto Expressão Cultural</p>
+CNPJ/CPF: 31.951.091/0001-74
 
-<p class="dou-paragraph">ASSOCIACAO DE CAPOEIRA EXPRESSAO CULTURAL</p>
+Cidade: Assis Chateaubriand - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.951.091/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Assis Chateaubriand - PR;</p>
+186252 - Quintais: Arqueologia e História
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG
 
-<p class="dou-paragraph">186252 - Quintais: Arqueologia e História</p>
+CNPJ/CPF: 02.930.235/0001-08
 
-<p class="dou-paragraph">INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.930.235/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+148866 - Reabilitação da Antiga Cozinha e Refeitório do Complexo Arquitetônico Parque Vicentina Aranha.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO PARA O FOMENTO DA ARTE E DA CULTURA
 
-<p class="dou-paragraph">148866 - Reabilitação da Antiga Cozinha e Refeitório do Complexo Arquitetônico Parque Vicentina Aranha.</p>
+CNPJ/CPF: 09.203.173/0001-81
 
-<p class="dou-paragraph">ASSOCIACAO PARA O FOMENTO DA ARTE E DA CULTURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.203.173/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510965 - Recife do Frevo e do Passo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.091.798/0001-90
 
-<p class="dou-paragraph">1510965 - Recife do Frevo e do Passo</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.091.798/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+150155 - Restauração da Antiga Escola Alemã de Florianópolis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.857.179/0001-11
 
-<p class="dou-paragraph">150155 - Restauração da Antiga Escola Alemã de Florianópolis</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.857.179/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164981 - Restauração da Antiga Intendência de São José do Norte - Fase 1 Cobertura e Reforço Estrutural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SURYA PROJETOS LTDA - ME
 
-<p class="dou-paragraph">164981 - Restauração da Antiga Intendência de São José do Norte - Fase 1 Cobertura e Reforço Estrutural</p>
+CNPJ/CPF: 12.091.943/0001-56
 
-<p class="dou-paragraph">SURYA PROJETOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.091.943/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+1414424 - Restauração da Casa Haco de Blumenau
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 83.637.199/0001-90
 
-<p class="dou-paragraph">1414424 - Restauração da Casa Haco de Blumenau</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.637.199/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+150315 - Restauração da Igreja da Paz
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 84.696.434/0001-68
 
-<p class="dou-paragraph">150315 - Restauração da Igreja da Paz</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 84.696.434/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+160538 - Restauração da Igreja Matriz de São José em Itapanhoacanga - MG
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG
 
-<p class="dou-paragraph">160538 - Restauração da Igreja Matriz de São José em Itapanhoacanga - MG</p>
+CNPJ/CPF: 02.930.235/0001-08
 
-<p class="dou-paragraph">INSTITUTO CULTURAL FLAVIO GUTIERREZ - ICFG</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.930.235/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+1310741 - Restauração da Vila Itororó
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Pedra
 
-<p class="dou-paragraph">1310741 - Restauração da Vila Itororó</p>
+CNPJ/CPF: 17.643.364/0001-92
 
-<p class="dou-paragraph">Instituto Pedra</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.643.364/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+1111441 - Restauração de Pinturas Sacras.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 216.683.888-04
 
-<p class="dou-paragraph">1111441 - Restauração de Pinturas Sacras.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 216.683.888-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186104 - Restauração do Antigo Prédio da Estação Ferroviária de Caeté
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.155.528/0001-00
 
-<p class="dou-paragraph">186104 - Restauração do Antigo Prédio da Estação Ferroviária de Caeté</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.155.528/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+160599 - Restauração do Casarão da Praça Ana Angelica
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.223.102/0001-46
 
-<p class="dou-paragraph">160599 - Restauração do Casarão da Praça Ana Angelica</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.223.102/0001-46</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+161299 - Restauração do Palacete Schlemm
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 84.697.259/0001-23
 
-<p class="dou-paragraph">161299 - Restauração do Palacete Schlemm</p>
+Cidade: Joinville - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 84.697.259/0001-23</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Joinville - SC;</p>
+161927 - Restauração do Retábulo Mor do Santuário de Santa Luzia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.199.888/0001-39
 
-<p class="dou-paragraph">161927 - Restauração do Retábulo Mor do Santuário de Santa Luzia</p>
+Cidade: Santa Luzia - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.199.888/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Luzia - MG;</p>
+131493 - Restauração dos elementos artísticos móveis e integrados da Igreja de Santana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.408.975/0001-68
 
-<p class="dou-paragraph">131493 - Restauração dos elementos artísticos móveis e integrados da Igreja de Santana</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.408.975/0001-68</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+131941 - RESTAURAÇÃO E ACESSIBILIDADE DA SANTA CASA DE MISERICÓRDIA DE GOYANNA.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 07.587.172/0001-52
 
-<p class="dou-paragraph">131941 - RESTAURAÇÃO E ACESSIBILIDADE DA SANTA CASA DE MISERICÓRDIA DE GOYANNA.</p>
+Cidade: Goiana - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.587.172/0001-52</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Goiana - PE;</p>
+159540 - Restauração e Acessibilidade do Altar Monumento do Santuário Basílica Medianeira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.962.281/0001-66
 
-<p class="dou-paragraph">159540 - Restauração e Acessibilidade do Altar Monumento do Santuário Basílica Medianeira</p>
+Cidade: Santa Maria - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.962.281/0001-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Maria - RS;</p>
+129093 - Restauração e adaptação arquitetônica do antigo Palácio Arquiepiscopal de Salvador para a implantação de um espaço de referência da história da Igreja Católica no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto para o Desenvolvimento Humano - IDH
 
-<p class="dou-paragraph">129093 - Restauração e adaptação arquitetônica do antigo Palácio Arquiepiscopal de Salvador para a implantação de um espaço de referência da história da Igreja Católica no Brasil</p>
+CNPJ/CPF: 05.629.161/0001-62
 
-<p class="dou-paragraph">Instituto para o Desenvolvimento Humano - IDH</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.629.161/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+142003 - Restauração e Adaptação do Pavilhão das Culturas ? Parque Ibirapuera
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Instituto Pedra
 
-<p class="dou-paragraph">142003 - Restauração e Adaptação do Pavilhão das Culturas ? Parque Ibirapuera</p>
+CNPJ/CPF: 17.643.364/0001-92
 
-<p class="dou-paragraph">Instituto Pedra</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.643.364/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185369 - Restauração e Requalificação da Casa Pacheco Leão do Jardim Botânico do Rio de Janeiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO DE AMIGOS DO JARDIM BOTANICO DO RIO DE JANEIRO
 
-<p class="dou-paragraph">185369 - Restauração e Requalificação da Casa Pacheco Leão do Jardim Botânico do Rio de Janeiro</p>
+CNPJ/CPF: 30.114.011/0001-63
 
-<p class="dou-paragraph">ASSOCIACAO DE AMIGOS DO JARDIM BOTANICO DO RIO DE JANEIRO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.114.011/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+161275 - Restauração e Revitalização do Casarão do Ipaba
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Conselho Escolar da Escola Municipal Maria Ivone Damasceno
 
-<p class="dou-paragraph">161275 - Restauração e Revitalização do Casarão do Ipaba</p>
+CNPJ/CPF: 03.900.658/0001-48
 
-<p class="dou-paragraph">Conselho Escolar da Escola Municipal Maria Ivone Damasceno</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.900.658/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185151 - Restauração, Conservação e Modernização - Edifício e Acervo do MASP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 60.664.745/0001-87
 
-<p class="dou-paragraph">185151 - Restauração, Conservação e Modernização - Edifício e Acervo do MASP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 60.664.745/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164120 - Restauração/preservação de trens antigos e museu histórico - cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 49.731.466/0001-56
 
-<p class="dou-paragraph">164120 - Restauração/preservação de trens antigos e museu histórico - cultura</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 49.731.466/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+162979 - Restauro da Cobertura da Casa do Imigrante
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 96.760.418/0001-76
 
-<p class="dou-paragraph">162979 - Restauro da Cobertura da Casa do Imigrante</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 96.760.418/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185747 - Restauro da Estação Ferroviária de Barra do Piraí
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HOLOS - CONSULTORES ASSOCIADOS LTDA
 
-<p class="dou-paragraph">185747 - Restauro da Estação Ferroviária de Barra do Piraí</p>
+CNPJ/CPF: 68.573.765/0001-54
 
-<p class="dou-paragraph">HOLOS - CONSULTORES ASSOCIADOS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 68.573.765/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+150860 - RESTAURO DO ANTIGO CASSINO DA URCA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ISTITUTO EUROPEO DI DESIGN-BRASIL
 
-<p class="dou-paragraph">150860 - RESTAURO DO ANTIGO CASSINO DA URCA</p>
+CNPJ/CPF: 08.639.029/0001-20
 
-<p class="dou-paragraph">ISTITUTO EUROPEO DI DESIGN-BRASIL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.639.029/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+147590 - Restauro do Campus da Fundação Gilberto Freyre
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.869.674/0001-43
 
-<p class="dou-paragraph">147590 - Restauro do Campus da Fundação Gilberto Freyre</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.869.674/0001-43</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+163974 - Restauro do Órgão de Tubos da Igreja Anglicana da Paróquia de São João Batista de Nova Lima, Minas Gerais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.453.899/0001-26
 
-<p class="dou-paragraph">163974 - Restauro do Órgão de Tubos da Igreja Anglicana da Paróquia de São João Batista de Nova Lima, Minas Gerais</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.453.899/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+102605 - Restauro dos Antigos Imóveis da CIA FORD na Amazônia em Belterra - Pará
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.056.498/0001-90
 
-<p class="dou-paragraph">102605 - Restauro dos Antigos Imóveis da CIA FORD na Amazônia em Belterra - Pará</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.056.498/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161353 - Restauro e ambientação de mural de Di Cavalcanti
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.393.960/0001-73
 
-<p class="dou-paragraph">161353 - Restauro e ambientação de mural de Di Cavalcanti</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.393.960/0001-73</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185775 - RESTAURO E GUARDA DE PATRIMÔNIO HISTÓRICO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+naja calaza
 
-<p class="dou-paragraph">185775 - RESTAURO E GUARDA DE PATRIMÔNIO HISTÓRICO</p>
+CNPJ/CPF: 075.412.077-56
 
-<p class="dou-paragraph">naja calaza</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 075.412.077-56</p>
+Prazo de Captação: 01/01/2019 à 09/08/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185371 - Restauro e Modernização da Biblioteca Altino Arantes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 09/08/2019</p>
+FUNDACAO EDUCANDARIO CEL. QUITO JUNQUEIRA
 
-<p class="dou-paragraph">185371 - Restauro e Modernização da Biblioteca Altino Arantes</p>
+CNPJ/CPF: 55.998.546/0001-75
 
-<p class="dou-paragraph">FUNDACAO EDUCANDARIO CEL. QUITO JUNQUEIRA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 55.998.546/0001-75</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186353 - Revitalização da Iluminação do Monumento às Bandeiras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Victor Brecheret
 
-<p class="dou-paragraph">186353 - Revitalização da Iluminação do Monumento às Bandeiras</p>
+CNPJ/CPF: 03.729.509/0001-68
 
-<p class="dou-paragraph">Instituto Victor Brecheret</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.729.509/0001-68</p>
+Prazo de Captação: 01/01/2019 à 01/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510719 - Revitalização do Parque do Queimado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/09/2019</p>
+CNPJ/CPF: 10.490.525/0001-06
 
-<p class="dou-paragraph">1510719 - Revitalização do Parque do Queimado</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.490.525/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162017 - SUBSTITUIÇÃO DA CENTRAL TÉRMICA DO THEATRO SÃO PEDRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 90.367.400/0001-22
 
-<p class="dou-paragraph">162017 - SUBSTITUIÇÃO DA CENTRAL TÉRMICA DO THEATRO SÃO PEDRO</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.367.400/0001-22</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185814 - TEAR
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FABRICIA DE GOIS PEREIRA
 
-<p class="dou-paragraph">185814 - TEAR</p>
+CNPJ/CPF: 025.231.063-29
 
-<p class="dou-paragraph">FABRICIA DE GOIS PEREIRA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 025.231.063-29</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+170341 - Theatro São João, patrimônio cultural do Vale do Taquari
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 97.840.573/0001-65
 
-<p class="dou-paragraph">170341 - Theatro São João, patrimônio cultural do Vale do Taquari</p>
+Cidade: Taquari - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 97.840.573/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Taquari - RS;</p>
+ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+185176 - TROPEIROS
 
-<p class="dou-paragraph">ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )</p>
+OLIVIA SILVA FRAGA
 
-<p class="dou-paragraph">185176 - TROPEIROS</p>
+CNPJ/CPF: 275.419.478-90
 
-<p class="dou-paragraph">OLIVIA SILVA FRAGA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 275.419.478-90</p>
+Prazo de Captação: 01/01/2019 à 02/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185258 - #Jogo Limpo - Etapa Capacitação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/12/2019</p>
+ASSOCIACAO AWAKEN LOVE
 
-<p class="dou-paragraph">185258 - #Jogo Limpo - Etapa Capacitação</p>
+CNPJ/CPF: 22.872.349/0001-56
 
-<p class="dou-paragraph">ASSOCIACAO AWAKEN LOVE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.872.349/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160702 - "Amor vagabundo e outras crônicas"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Blima Gomes Bracher
 
-<p class="dou-paragraph">160702 - "Amor vagabundo e outras crônicas"</p>
+CNPJ/CPF: 030.905.446-01
 
-<p class="dou-paragraph">Blima Gomes Bracher</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 030.905.446-01</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+1511177 - "Salvador, imagens e versos" - Vol I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 01.566.241/0001-65
 
-<p class="dou-paragraph">1511177 - "Salvador, imagens e versos" - Vol I</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.566.241/0001-65</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185235 - "Folhas em Movimento - Cartas de Burle Marx" (Título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+LUSTE PROJETOS EDITORIAIS E CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">185235 - "Folhas em Movimento - Cartas de Burle Marx" (Título provisório)</p>
+CNPJ/CPF: 09.143.368/0001-83
 
-<p class="dou-paragraph">LUSTE PROJETOS EDITORIAIS E CULTURAIS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.143.368/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185979 - 2 Seminário Catarinense de Acessibilidade Cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ezequias Salla
 
-<p class="dou-paragraph">185979 - 2 Seminário Catarinense de Acessibilidade Cultural</p>
+CNPJ/CPF: 084.215.069-27
 
-<p class="dou-paragraph">Ezequias Salla</p>
+Cidade: Rio do Sul - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 084.215.069-27</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio do Sul - SC;</p>
+160845 - 260 anos da morte de Sepé Tiaraju: Um registro histórico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Apoena Produtos e projetos Culturais Ltda
 
-<p class="dou-paragraph">160845 - 260 anos da morte de Sepé Tiaraju: Um registro histórico</p>
+CNPJ/CPF: 09.370.219/0001-57
 
-<p class="dou-paragraph">Apoena Produtos e projetos Culturais Ltda</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.370.219/0001-57</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+170240 - 2º Ocupação Literária Clube Tamboril
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+ASSOCIACAO CLUBE LITERARIO TAMBORIL
 
-<p class="dou-paragraph">170240 - 2º Ocupação Literária Clube Tamboril</p>
+CNPJ/CPF: 23.171.985/0001-13
 
-<p class="dou-paragraph">ASSOCIACAO CLUBE LITERARIO TAMBORIL</p>
+Cidade: Pirapora - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.171.985/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pirapora - MG;</p>
+184970 - 61º Prêmio Jabuti
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAMARA BRASILEIRA DO LIVRO
 
-<p class="dou-paragraph">184970 - 61º Prêmio Jabuti</p>
+CNPJ/CPF: 60.792.942/0001-81
 
-<p class="dou-paragraph">CAMARA BRASILEIRA DO LIVRO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 60.792.942/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186232 - 6ª FLID - FESTA LITERÁRIA DE DIVINÓPOLIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Grupo Educacao, Etica e Cidadania
 
-<p class="dou-paragraph">186232 - 6ª FLID - FESTA LITERÁRIA DE DIVINÓPOLIS</p>
+CNPJ/CPF: 05.543.739/0001-63
 
-<p class="dou-paragraph">Grupo Educacao, Etica e Cidadania</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.543.739/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170032 - A CERÂMICA NO BRASIL I I - SISTEMATIZAÇÃO BIBLIOGRÁFICA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 07.655.288/0001-81
 
-<p class="dou-paragraph">170032 - A CERÂMICA NO BRASIL I I - SISTEMATIZAÇÃO BIBLIOGRÁFICA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.655.288/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185023 - A Arte de Márcia Bittencourt
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ilex Editora e Produtora de Audiovisuas Ltda
 
-<p class="dou-paragraph">185023 - A Arte de Márcia Bittencourt</p>
+CNPJ/CPF: 11.136.622/0001-68
 
-<p class="dou-paragraph">Ilex Editora e Produtora de Audiovisuas Ltda</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.136.622/0001-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170469 - A casa do embaixador
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARIANA LUCENA DE QUEIROZ
 
-<p class="dou-paragraph">170469 - A casa do embaixador</p>
+CNPJ/CPF: 341.425.538-36
 
-<p class="dou-paragraph">MARIANA LUCENA DE QUEIROZ</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 341.425.538-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+161506 - A fotografia no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carlos Leal
 
-<p class="dou-paragraph">161506 - A fotografia no Brasil</p>
+CNPJ/CPF: 544.786.697-91
 
-<p class="dou-paragraph">Carlos Leal</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 544.786.697-91</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+178313 - A Grande Orquestra dos Bichos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+MECENAS - EDITORA E PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">178313 - A Grande Orquestra dos Bichos</p>
+CNPJ/CPF: 04.017.371/0001-37
 
-<p class="dou-paragraph">MECENAS - EDITORA E PROJETOS CULTURAIS LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.371/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161799 - A História das Cavalgadas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.633.987/0001-96
 
-<p class="dou-paragraph">161799 - A História das Cavalgadas</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.633.987/0001-96</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+161942 - A IGREJA DA SANTA CRUZ DOS MILITARES - na Rua Direita
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ROBERTO F. PADILLA EIRELI - ME
 
-<p class="dou-paragraph">161942 - A IGREJA DA SANTA CRUZ DOS MILITARES - na Rua Direita</p>
+CNPJ/CPF: 31.559.693/0001-80
 
-<p class="dou-paragraph">ROBERTO F. PADILLA EIRELI - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.559.693/0001-80</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185384 - A Mulher no Século das Luzes: Os Primórdios da Revolução Feminina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+REGINA HELENA SARPA SCHOPKE
 
-<p class="dou-paragraph">185384 - A Mulher no Século das Luzes: Os Primórdios da Revolução Feminina</p>
+CNPJ/CPF: 828.516.037-87
 
-<p class="dou-paragraph">REGINA HELENA SARPA SCHOPKE</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 828.516.037-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170564 - A OBRA DE ARMINDA LOPES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.636.026/0001-44
 
-<p class="dou-paragraph">170564 - A OBRA DE ARMINDA LOPES</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.636.026/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185626 - A SEMENTE DE CABOCO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GUSTAVO MARTINI MALUCELLI
 
-<p class="dou-paragraph">185626 - A SEMENTE DE CABOCO</p>
+CNPJ/CPF: 073.213.639-37
 
-<p class="dou-paragraph">GUSTAVO MARTINI MALUCELLI</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 073.213.639-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+161859 - A Verdade dos Infinitos: Um mergulho na Essência dos Vôos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 634.288.304-15
 
-<p class="dou-paragraph">161859 - A Verdade dos Infinitos: Um mergulho na Essência dos Vôos</p>
+Cidade: Petrolina - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 634.288.304-15</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Petrolina - PE;</p>
+185992 - Academia Paulista de Letras - 110 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Denise Crispim de Souza
 
-<p class="dou-paragraph">185992 - Academia Paulista de Letras - 110 anos</p>
+CNPJ/CPF: 199.897.488-02
 
-<p class="dou-paragraph">Denise Crispim de Souza</p>
+Cidade: Osasco - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 199.897.488-02</p>
+Prazo de Captação: 01/01/2019 à 14/06/2019
 
-<p class="dou-paragraph">Cidade: Osasco - SP;</p>
+163642 - ACISAP 86 ANOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/06/2019</p>
+ASSOCIACAO COMERCIAL, INDUSTRIAL, SERVICOS E AGROPECUARIA DE SANTA ROSA
 
-<p class="dou-paragraph">163642 - ACISAP 86 ANOS</p>
+CNPJ/CPF: 95.820.593/0001-49
 
-<p class="dou-paragraph">ASSOCIACAO COMERCIAL, INDUSTRIAL, SERVICOS E AGROPECUARIA DE SANTA ROSA</p>
+Cidade: Santa Rosa - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 95.820.593/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santa Rosa - RS;</p>
+170088 - Alemães em festa: memória do Centro Histórico de Curitiba
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Juliana Cristina Reinhardt
 
-<p class="dou-paragraph">170088 - Alemães em festa: memória do Centro Histórico de Curitiba</p>
+CNPJ/CPF: 963.402.239-15
 
-<p class="dou-paragraph">Juliana Cristina Reinhardt</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 963.402.239-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+170200 - Alexandre Segrégio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Alexandre Luiz de Almeida Segregio
 
-<p class="dou-paragraph">170200 - Alexandre Segrégio</p>
+CNPJ/CPF: 323.963.686-72
 
-<p class="dou-paragraph">Alexandre Luiz de Almeida Segregio</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 323.963.686-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170442 - Amador Perez: Gioventù
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.826.678/0001-90
 
-<p class="dou-paragraph">170442 - Amador Perez: Gioventù</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.826.678/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164766 - AMANTIKIR- a velha senhora do tempo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fotografia e Editora Kongo Ltda.-ME
 
-<p class="dou-paragraph">164766 - AMANTIKIR- a velha senhora do tempo</p>
+CNPJ/CPF: 09.479.235/0001-82
 
-<p class="dou-paragraph">Fotografia e Editora Kongo Ltda.-ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.479.235/0001-82</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186150 - Amazonas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME
 
-<p class="dou-paragraph">186150 - Amazonas</p>
+CNPJ/CPF: 59.951.848/0001-49
 
-<p class="dou-paragraph">MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.951.848/0001-49</p>
+Prazo de Captação: 01/01/2019 à 25/09/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+163536 - Antologia 300 anos de Cultura nas Vertentes das Minas Gerais novos rumos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 25/09/2019</p>
+CNPJ/CPF: 331.272.126-15
 
-<p class="dou-paragraph">163536 - Antologia 300 anos de Cultura nas Vertentes das Minas Gerais novos rumos</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 331.272.126-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+160678 - ANTOLOGIA NEGRA DE ILDÁSIO TAVARES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+VIRA MUNDO PRODUCOES ARTISTICAS LTDA EPP
 
-<p class="dou-paragraph">160678 - ANTOLOGIA NEGRA DE ILDÁSIO TAVARES</p>
+CNPJ/CPF: 01.088.041/0001-44
 
-<p class="dou-paragraph">VIRA MUNDO PRODUCOES ARTISTICAS LTDA EPP</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.088.041/0001-44</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+161102 - ANTONIO MALTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+EDITORA DE LIVROS COBOGO LTDA. - ME
 
-<p class="dou-paragraph">161102 - ANTONIO MALTA</p>
+CNPJ/CPF: 08.929.767/0001-01
 
-<p class="dou-paragraph">EDITORA DE LIVROS COBOGO LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.929.767/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185780 - Araucarilândia - 90 anos de uma obra fundamental
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 010.153.039-00
 
-<p class="dou-paragraph">185780 - Araucarilândia - 90 anos de uma obra fundamental</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 010.153.039-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185489 - ARTE AFRICANA - MÁSCARAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">185489 - ARTE AFRICANA - MÁSCARAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162357 - Arte e Arquitetura na Zona da Mata
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 06.143.941/0001-60
 
-<p class="dou-paragraph">162357 - Arte e Arquitetura na Zona da Mata</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.143.941/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+162646 - Arte e cidadania: produtos da cooperação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Lucca Cultura e Tecnologia LTDA ME
 
-<p class="dou-paragraph">162646 - Arte e cidadania: produtos da cooperação</p>
+CNPJ/CPF: 04.486.030/0001-00
 
-<p class="dou-paragraph">Lucca Cultura e Tecnologia LTDA ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.486.030/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+154049 - Artes do Rio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 12.157.993/0001-99
 
-<p class="dou-paragraph">154049 - Artes do Rio</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.157.993/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186158 - Assim Fala a Poesia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 10.144.873/0001-21
 
-<p class="dou-paragraph">186158 - Assim Fala a Poesia</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.144.873/0001-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185146 - ATÉ O FIM DO MUNDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCIANO PIRES DE TOLEDO ZAMBELO 32199604802
 
-<p class="dou-paragraph">185146 - ATÉ O FIM DO MUNDO</p>
+CNPJ/CPF: 29.698.866/0001-08
 
-<p class="dou-paragraph">LUCIANO PIRES DE TOLEDO ZAMBELO 32199604802</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.698.866/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185819 - AUDITÓRIO ARAÚJO VIANNA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PLUF FOTOGRAFIAS LTDA
 
-<p class="dou-paragraph">185819 - AUDITÓRIO ARAÚJO VIANNA</p>
+CNPJ/CPF: 07.698.989/0001-06
 
-<p class="dou-paragraph">PLUF FOTOGRAFIAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.698.989/0001-06</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185922 - BAGAGEM CULTURAL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PE NO CHAO PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">185922 - BAGAGEM CULTURAL</p>
+CNPJ/CPF: 11.406.094/0001-10
 
-<p class="dou-paragraph">PE NO CHAO PRODUCOES ARTISTICAS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.406.094/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185049 - Bailarinos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Arthur Wolkovier
 
-<p class="dou-paragraph">185049 - Bailarinos</p>
+CNPJ/CPF: 063.213.308-25
 
-<p class="dou-paragraph">Arthur Wolkovier</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 063.213.308-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184937 - Baú das Artes VI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FBF Cultural Ltda
 
-<p class="dou-paragraph">184937 - Baú das Artes VI</p>
+CNPJ/CPF: 02.632.558/0001-15
 
-<p class="dou-paragraph">FBF Cultural Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.632.558/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186160 - BAÚ DAS LETRAS - Programa de Incentivo a Leitura e Artes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DOMINUS DE ARTES, OFICIOS E CIDADANIA
 
-<p class="dou-paragraph">186160 - BAÚ DAS LETRAS - Programa de Incentivo a Leitura e Artes</p>
+CNPJ/CPF: 09.229.254/0001-50
 
-<p class="dou-paragraph">INSTITUTO DOMINUS DE ARTES, OFICIOS E CIDADANIA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.229.254/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186283 - Bebê Feliz - Hora do Sono
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOYCE REICHERT CARNASSALE VITAL
 
-<p class="dou-paragraph">186283 - Bebê Feliz - Hora do Sono</p>
+CNPJ/CPF: 317.791.718-38
 
-<p class="dou-paragraph">JOYCE REICHERT CARNASSALE VITAL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 317.791.718-38</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185653 - BiblioHack LAB
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 09.169.589/0001-20
 
-<p class="dou-paragraph">185653 - BiblioHack LAB</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.169.589/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170559 - Biblioteca CEDE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 73.321.218/0001-11
 
-<p class="dou-paragraph">170559 - Biblioteca CEDE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 73.321.218/0001-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161316 - Biblioteca Comunitária "SIFRIAH BEIT MENACHEM - CHABAD BRASÍLIA"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 21.541.514/0001-24
 
-<p class="dou-paragraph">161316 - Biblioteca Comunitária "SIFRIAH BEIT MENACHEM - CHABAD BRASÍLIA"</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.541.514/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+170087 - BIBLIOTECA E MEMÓRIA FDC
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.268.267/0001-92
 
-<p class="dou-paragraph">170087 - BIBLIOTECA E MEMÓRIA FDC</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.268.267/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160350 - Biblioteca Itinerante da Memória Caipira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO MEMORIA CAIPIRA PRODUCOES ARTISTICAS LTDA - ME
 
-<p class="dou-paragraph">160350 - Biblioteca Itinerante da Memória Caipira</p>
+CNPJ/CPF: 02.273.884/0001-83
 
-<p class="dou-paragraph">INSTITUTO MEMORIA CAIPIRA PRODUCOES ARTISTICAS LTDA - ME</p>
+Cidade: Londrina - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.273.884/0001-83</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Londrina - PR;</p>
+170461 - Biblioteca Virtual Cebrap - Fase 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 62.579.164/0001-72
 
-<p class="dou-paragraph">170461 - Biblioteca Virtual Cebrap - Fase 2</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 62.579.164/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186167 - BIOGRAFIA - VICTOR HUGO COSTA TRAVASSOS DA ROSA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDITORA CULTURA VIVA - EIRELI - EPP
 
-<p class="dou-paragraph">186167 - BIOGRAFIA - VICTOR HUGO COSTA TRAVASSOS DA ROSA</p>
+CNPJ/CPF: 21.314.808/0001-13
 
-<p class="dou-paragraph">EDITORA CULTURA VIVA - EIRELI - EPP</p>
+Cidade: Cotia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.314.808/0001-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Cotia - SP;</p>
+162086 - BIOGRAFIA DO CANTOR E COMPOSITOR RAIMUNDO FAGNER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 03.855.021/0001-87
 
-<p class="dou-paragraph">162086 - BIOGRAFIA DO CANTOR E COMPOSITOR RAIMUNDO FAGNER</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.855.021/0001-87</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+162086 - BIOGRAFIA DO CANTOR E COMPOSITOR RAIMUNDO FAGNER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 03.855.021/0001-87
 
-<p class="dou-paragraph">162086 - BIOGRAFIA DO CANTOR E COMPOSITOR RAIMUNDO FAGNER</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.855.021/0001-87</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+161542 - Brasil ‐ A Arte Brasileira em Paredes ‐ Livro.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME
 
-<p class="dou-paragraph">161542 - Brasil ‐ A Arte Brasileira em Paredes ‐ Livro.</p>
+CNPJ/CPF: 23.093.604/0001-25
 
-<p class="dou-paragraph">SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.093.604/0001-25</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164717 - Brasil Compositor
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Lira Cultura Ltda - ME
 
-<p class="dou-paragraph">164717 - Brasil Compositor</p>
+CNPJ/CPF: 18.730.497/0001-69
 
-<p class="dou-paragraph">Lira Cultura Ltda - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.730.497/0001-69</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184971 - Brasil cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+I3 PRODUCOES CULTURAIS LTDA
 
-<p class="dou-paragraph">184971 - Brasil cultural</p>
+CNPJ/CPF: 31.632.498/0001-39
 
-<p class="dou-paragraph">I3 PRODUCOES CULTURAIS LTDA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.632.498/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+162457 - Brasil Diversidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carla Camp Ltda Epp
 
-<p class="dou-paragraph">162457 - Brasil Diversidade</p>
+CNPJ/CPF: 07.101.190/0001-82
 
-<p class="dou-paragraph">Carla Camp Ltda Epp</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.101.190/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160703 - Brasil e Espanha: suas relações
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Produtora Brasileira de Arte e Cultura Ltda.
 
-<p class="dou-paragraph">160703 - Brasil e Espanha: suas relações</p>
+CNPJ/CPF: 13.483.286/0001-55
 
-<p class="dou-paragraph">Produtora Brasileira de Arte e Cultura Ltda.</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.483.286/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+161924 - Brasil e Portugal: do descobrimento até os dias atuais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Produtora Canarinho de Arte e Cultura Ltda
 
-<p class="dou-paragraph">161924 - Brasil e Portugal: do descobrimento até os dias atuais</p>
+CNPJ/CPF: 23.322.064/0001-04
 
-<p class="dou-paragraph">Produtora Canarinho de Arte e Cultura Ltda</p>
+Cidade: Petrolina - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.322.064/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Petrolina - PE;</p>
+1511079 - Brasil Exemplar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Brasil Exemplar
 
-<p class="dou-paragraph">1511079 - Brasil Exemplar</p>
+CNPJ/CPF: 21.864.425/0001-19
 
-<p class="dou-paragraph">Instituto Brasil Exemplar</p>
+Cidade: Aracaju - SE;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.864.425/0001-19</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Aracaju - SE;</p>
+162504 - Brasil: Cultura e Natureza - o Homem e as Aves ícones do Pantanal e Cerrado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Marco Antonio de Almeida Lemos
 
-<p class="dou-paragraph">162504 - Brasil: Cultura e Natureza - o Homem e as Aves ícones do Pantanal e Cerrado</p>
+CNPJ/CPF: 360.883.829-53
 
-<p class="dou-paragraph">Marco Antonio de Almeida Lemos</p>
+Cidade: Campo Grande - MS;
 
-<p class="dou-paragraph">CNPJ/CPF: 360.883.829-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campo Grande - MS;</p>
+164191 - Brasil: Paisagem Catarinense
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Miguel Von Behr
 
-<p class="dou-paragraph">164191 - Brasil: Paisagem Catarinense</p>
+CNPJ/CPF: 972.908.078-04
 
-<p class="dou-paragraph">Miguel Von Behr</p>
+Cidade: Imbituba - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 972.908.078-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Imbituba - SC;</p>
+185743 - Brasil: uma história do amanhã
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &#x2013; EPP
 
-<p class="dou-paragraph">185743 - Brasil: uma história do amanhã</p>
+CNPJ/CPF: 04.295.246/0001-99
 
-<p class="dou-paragraph">ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &amp;#x2013; EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.295.246/0001-99</p>
+Prazo de Captação: 01/01/2019 à 04/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162447 - Brasileiros
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/11/2019</p>
+Produtora Rio de Arte e Cultura Ltda
 
-<p class="dou-paragraph">162447 - Brasileiros</p>
+CNPJ/CPF: 24.121.437/0001-41
 
-<p class="dou-paragraph">Produtora Rio de Arte e Cultura Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.121.437/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510958 - Brasília
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Produtora Canarinho de Arte e Cultura Ltda
 
-<p class="dou-paragraph">1510958 - Brasília</p>
+CNPJ/CPF: 23.322.064/0001-04
 
-<p class="dou-paragraph">Produtora Canarinho de Arte e Cultura Ltda</p>
+Cidade: Petrolina - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.322.064/0001-04</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Petrolina - PE;</p>
+170048 - BRASIS - PAISAGENS NATURAIS: Publicação de livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+ANTONIO JOSE MAIA GUIMARAES
 
-<p class="dou-paragraph">170048 - BRASIS - PAISAGENS NATURAIS: Publicação de livro</p>
+CNPJ/CPF: 709.609.176-91
 
-<p class="dou-paragraph">ANTONIO JOSE MAIA GUIMARAES</p>
+Cidade: Araguari - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 709.609.176-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Araguari - MG;</p>
+186276 - Brincadelê - Circuito de Festivais de Brincadeiras e Literatura Infantil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.039.355/0001-00
 
-<p class="dou-paragraph">186276 - Brincadelê - Circuito de Festivais de Brincadeiras e Literatura Infantil</p>
+Cidade: Coronel Fabriciano - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.039.355/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Coronel Fabriciano - MG;</p>
+160289 - BUZIOS NOIR -Festival Literário
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 00.067.617/0001-24
 
-<p class="dou-paragraph">160289 - BUZIOS NOIR -Festival Literário</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.067.617/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185110 - CAÇADORES, PESCADORES E OUTROS MENTIROSOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+JOAO CARLOS VIEIRA GERVASIO
 
-<p class="dou-paragraph">185110 - CAÇADORES, PESCADORES E OUTROS MENTIROSOS</p>
+CNPJ/CPF: 798.219.877-53
 
-<p class="dou-paragraph">JOAO CARLOS VIEIRA GERVASIO</p>
+Cidade: Vila Velha - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 798.219.877-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vila Velha - ES;</p>
+185993 - Café no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME
 
-<p class="dou-paragraph">185993 - Café no Brasil</p>
+CNPJ/CPF: 59.951.848/0001-49
 
-<p class="dou-paragraph">MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.951.848/0001-49</p>
+Prazo de Captação: 01/01/2019 à 15/09/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+185770 - Caminhos de Hortolândia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 15/09/2019</p>
+BIT SOCIAL
 
-<p class="dou-paragraph">185770 - Caminhos de Hortolândia</p>
+CNPJ/CPF: 10.355.613/0001-03
 
-<p class="dou-paragraph">BIT SOCIAL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.355.613/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163942 - Campos do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Produtora Rio de Arte e Cultura Ltda
 
-<p class="dou-paragraph">163942 - Campos do Brasil</p>
+CNPJ/CPF: 24.121.437/0001-41
 
-<p class="dou-paragraph">Produtora Rio de Arte e Cultura Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.121.437/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184956 - CARLOS ABC: O artista construtor e preservador da cultura interiorana!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCOS TADEU DO AMARAL - ME
 
-<p class="dou-paragraph">184956 - CARLOS ABC: O artista construtor e preservador da cultura interiorana!</p>
+CNPJ/CPF: 11.738.471/0001-18
 
-<p class="dou-paragraph">MARCOS TADEU DO AMARAL - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.738.471/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185490 - CARTA DE CACHAÇAS DE MINAS GERAIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 143.985.326-68
 
-<p class="dou-paragraph">185490 - CARTA DE CACHAÇAS DE MINAS GERAIS</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 143.985.326-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+164976 - Casas do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Companhia Brasileira de Arte, Cultura e Esportes Ltda
 
-<p class="dou-paragraph">164976 - Casas do Brasil</p>
+CNPJ/CPF: 19.521.112/0001-16
 
-<p class="dou-paragraph">Companhia Brasileira de Arte, Cultura e Esportes Ltda</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.521.112/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+170130 - Catalogação e Livro Gustavo Rosa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Gustavo Rosa Pinturas Especiais Ltda
 
-<p class="dou-paragraph">170130 - Catalogação e Livro Gustavo Rosa</p>
+CNPJ/CPF: 07.409.586/0001-91
 
-<p class="dou-paragraph">Gustavo Rosa Pinturas Especiais Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.409.586/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185768 - CATÁLOGO DAS OBRAS DE AMILCAR DE CASTRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.123.752/0001-99
 
-<p class="dou-paragraph">185768 - CATÁLOGO DAS OBRAS DE AMILCAR DE CASTRO</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.123.752/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+163917 - Catálogo Raisonné Antonio Henrique Amaral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BASE SETE PROJETOS CULTURAIS LTDA.
 
-<p class="dou-paragraph">163917 - Catálogo Raisonné Antonio Henrique Amaral</p>
+CNPJ/CPF: 05.155.740/0001-10
 
-<p class="dou-paragraph">BASE SETE PROJETOS CULTURAIS LTDA.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.155.740/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185937 - Catálogo Raisonné Arthur Bispo do Rosário
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAPIVARA EDITORA LTDA
 
-<p class="dou-paragraph">185937 - Catálogo Raisonné Arthur Bispo do Rosário</p>
+CNPJ/CPF: 04.803.073/0001-72
 
-<p class="dou-paragraph">CAPIVARA EDITORA LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.803.073/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185920 - Catálogo Raisonné Tarsila do Amaral - Revisão e Ampliação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAPIVARA EDITORA LTDA
 
-<p class="dou-paragraph">185920 - Catálogo Raisonné Tarsila do Amaral - Revisão e Ampliação</p>
+CNPJ/CPF: 04.803.073/0001-72
 
-<p class="dou-paragraph">CAPIVARA EDITORA LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.803.073/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185810 - Ceará à Mesa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA
 
-<p class="dou-paragraph">185810 - Ceará à Mesa</p>
+CNPJ/CPF: 63.375.505/0001-50
 
-<p class="dou-paragraph">INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 63.375.505/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+185067 - Centenário Rádio Clube - História e Pioneirismo do rádio brasileiro.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AZEVEDO PRODUCOES CINEMATOGRAFICAS EIRELI
 
-<p class="dou-paragraph">185067 - Centenário Rádio Clube - História e Pioneirismo do rádio brasileiro.</p>
+CNPJ/CPF: 04.367.994/0001-30
 
-<p class="dou-paragraph">AZEVEDO PRODUCOES CINEMATOGRAFICAS EIRELI</p>
+Cidade: Gameleira - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.367.994/0001-30</p>
+Prazo de Captação: 01/01/2019 à 02/04/2019
 
-<p class="dou-paragraph">Cidade: Gameleira - PE;</p>
+185777 - Chauá e o Paraíso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/04/2019</p>
+LUZIMARA FERNANDES SILVA BRANDT
 
-<p class="dou-paragraph">185777 - Chauá e o Paraíso</p>
+CNPJ/CPF: 611.693.906-68
 
-<p class="dou-paragraph">LUZIMARA FERNANDES SILVA BRANDT</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 611.693.906-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185468 - Cidades Criativas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUCAS HUNGRIA MACHADO DA SILVEIRA - ME
 
-<p class="dou-paragraph">185468 - Cidades Criativas</p>
+CNPJ/CPF: 18.736.515/0001-10
 
-<p class="dou-paragraph">LUCAS HUNGRIA MACHADO DA SILVEIRA - ME</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.736.515/0001-10</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+186323 - Cidades Históricas Mineiras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RAPHAEL ANTONIO BARBOSA SIMOES 05564635604
 
-<p class="dou-paragraph">186323 - Cidades Históricas Mineiras</p>
+CNPJ/CPF: 29.176.248/0001-90
 
-<p class="dou-paragraph">RAPHAEL ANTONIO BARBOSA SIMOES 05564635604</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.176.248/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+186357 - Cirandando Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AU MARKETING CULTURAL E SOCIAL EIRELI
 
-<p class="dou-paragraph">186357 - Cirandando Brasil</p>
+CNPJ/CPF: 15.277.804/0001-00
 
-<p class="dou-paragraph">AU MARKETING CULTURAL E SOCIAL EIRELI</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.277.804/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+186300 - Círculos de Leitura: Ler o Texto, Ler o Mundo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Fernand Braudel de Economia Mundial
 
-<p class="dou-paragraph">186300 - Círculos de Leitura: Ler o Texto, Ler o Mundo</p>
+CNPJ/CPF: 58.396.029/0001-14
 
-<p class="dou-paragraph">Instituto Fernand Braudel de Economia Mundial</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 58.396.029/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163624 - City Visions
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Alice Publishing Editora Ltda - ME
 
-<p class="dou-paragraph">163624 - City Visions</p>
+CNPJ/CPF: 05.805.404/0001-76
 
-<p class="dou-paragraph">Alice Publishing Editora Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.805.404/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185212 - Cobra Mansa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.526.698/0001-49
 
-<p class="dou-paragraph">185212 - Cobra Mansa</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.526.698/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185529 - Coleção das Crianças Daqui - Jornada 2
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ESTUDIO CRIADEIRA LTDA - ME
 
-<p class="dou-paragraph">185529 - Coleção das Crianças Daqui - Jornada 2</p>
+CNPJ/CPF: 04.521.975/0001-16
 
-<p class="dou-paragraph">ESTUDIO CRIADEIRA LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.521.975/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163752 - Coleção Os Minúsculos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.474.150/0001-86
 
-<p class="dou-paragraph">163752 - Coleção Os Minúsculos</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.474.150/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185615 - Coleção: Livros Musicais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernanda de Oliveira Rodrigues da Cunha
 
-<p class="dou-paragraph">185615 - Coleção: Livros Musicais</p>
+CNPJ/CPF: 056.149.566-11
 
-<p class="dou-paragraph">Fernanda de Oliveira Rodrigues da Cunha</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 056.149.566-11</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+164155 - Colônia Alemã Blumenau no Sul do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Clube do Cinema Nossa Senhora do Desterro
 
-<p class="dou-paragraph">164155 - Colônia Alemã Blumenau no Sul do Brasil</p>
+CNPJ/CPF: 83.470.385/0001-88
 
-<p class="dou-paragraph">Clube do Cinema Nossa Senhora do Desterro</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 83.470.385/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161612 - Comida de Casa - Memória e História.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.704.318/0001-00
 
-<p class="dou-paragraph">161612 - Comida de Casa - Memória e História.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.704.318/0001-00</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186096 - Confraria do Vinho Bento Gonçalves - 20 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CONFRARIA DO VINHO DE BENTO GONCALVES
 
-<p class="dou-paragraph">186096 - Confraria do Vinho Bento Gonçalves - 20 anos</p>
+CNPJ/CPF: 02.508.970/0001-28
 
-<p class="dou-paragraph">CONFRARIA DO VINHO DE BENTO GONCALVES</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.508.970/0001-28</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+185218 - CONSELHO DE UM ANJO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CHRISTIAN AUGUSTO REICHOW SANTOS
 
-<p class="dou-paragraph">185218 - CONSELHO DE UM ANJO</p>
+CNPJ/CPF: 701.923.169-15
 
-<p class="dou-paragraph">CHRISTIAN AUGUSTO REICHOW SANTOS</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 701.923.169-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+161669 - CONTAGEM 300 ANOS DE HISTÓRIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.453.899/0001-26
 
-<p class="dou-paragraph">161669 - CONTAGEM 300 ANOS DE HISTÓRIA</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.453.899/0001-26</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+186099 - Contos - Dos Tupis aos Guajajaras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Douglas Alfred Pereira de Assis Lima
 
-<p class="dou-paragraph">186099 - Contos - Dos Tupis aos Guajajaras</p>
+CNPJ/CPF: 027.440.895-32
 
-<p class="dou-paragraph">Douglas Alfred Pereira de Assis Lima</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 027.440.895-32</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162556 - Cultura chinesa no Brasil: Influências e memórias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+Produtora Rio de Arte e Cultura Ltda
 
-<p class="dou-paragraph">162556 - Cultura chinesa no Brasil: Influências e memórias</p>
+CNPJ/CPF: 24.121.437/0001-41
 
-<p class="dou-paragraph">Produtora Rio de Arte e Cultura Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.121.437/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511088 - Cultura e Natureza - Áreas Protegidas do Estado de São Paulo: RPPNs
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Editora Tuim Ltda
 
-<p class="dou-paragraph">1511088 - Cultura e Natureza - Áreas Protegidas do Estado de São Paulo: RPPNs</p>
+CNPJ/CPF: 00.395.255/0001-09
 
-<p class="dou-paragraph">Editora Tuim Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.395.255/0001-09</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161955 - Cultura Oral
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 22.092.685/0001-86
 
-<p class="dou-paragraph">161955 - Cultura Oral</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.092.685/0001-86</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185664 - Dança Vital - Expressão criativa, vitalidade e Meditação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Silvia Lemos Mota
 
-<p class="dou-paragraph">185664 - Dança Vital - Expressão criativa, vitalidade e Meditação</p>
+CNPJ/CPF: 758.298.356-49
 
-<p class="dou-paragraph">Silvia Lemos Mota</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 758.298.356-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+1511274 - DE PAI PARA FILHO NA MIGRAÇÃO GAÚCHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LISBOA & ROCHA CONSULTORIA LTDA - ME
 
-<p class="dou-paragraph">1511274 - DE PAI PARA FILHO NA MIGRAÇÃO GAÚCHA</p>
+CNPJ/CPF: 07.420.116/0001-29
 
-<p class="dou-paragraph">LISBOA &amp; ROCHA CONSULTORIA LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.420.116/0001-29</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+186254 - DELES E DELAS / O TESTA VERDE - Literatura e musica na obra de Geraldo Vilar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+GERALDO VILAR GUIMARAES
 
-<p class="dou-paragraph">186254 - DELES E DELAS / O TESTA VERDE - Literatura e musica na obra de Geraldo Vilar</p>
+CNPJ/CPF: 207.159.196-87
 
-<p class="dou-paragraph">GERALDO VILAR GUIMARAES</p>
+Cidade: Governador Valadares - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 207.159.196-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Governador Valadares - MG;</p>
+170183 - Derby: Memória Social, Cidade e os clássicos do futebol no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.673.651/0001-04
 
-<p class="dou-paragraph">170183 - Derby: Memória Social, Cidade e os clássicos do futebol no Brasil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.673.651/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186145 - Desafios do Brasil: Promovendo a Cultura Política e a Liderança
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Fernand Braudel de Economia Mundial
 
-<p class="dou-paragraph">186145 - Desafios do Brasil: Promovendo a Cultura Política e a Liderança</p>
+CNPJ/CPF: 58.396.029/0001-14
 
-<p class="dou-paragraph">Instituto Fernand Braudel de Economia Mundial</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 58.396.029/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170493 - Desenhador de Palavras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 791.379.628-68
 
-<p class="dou-paragraph">170493 - Desenhador de Palavras</p>
+Cidade: Toledo - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 791.379.628-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Toledo - PR;</p>
+162193 - Design Aerodinâmico -Streamlined
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+WEIMAR EMPREENDIMENTOS ARTISTICOS LTDA - ME
 
-<p class="dou-paragraph">162193 - Design Aerodinâmico -Streamlined</p>
+CNPJ/CPF: 04.270.541/0001-90
 
-<p class="dou-paragraph">WEIMAR EMPREENDIMENTOS ARTISTICOS LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.270.541/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185189 - Design e Antropologia: a diversidade cultural brasileira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Camilo de Lelis Belchior
 
-<p class="dou-paragraph">185189 - Design e Antropologia: a diversidade cultural brasileira</p>
+CNPJ/CPF: 475.226.316-53
 
-<p class="dou-paragraph">Camilo de Lelis Belchior</p>
+Cidade: Contagem - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 475.226.316-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Contagem - MG;</p>
+186165 - Detalhes Urbanos - Tipos paulistanos (Título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">186165 - Detalhes Urbanos - Tipos paulistanos (Título provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185418 - Diáfano: A Arte de Carlos Fajardo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">185418 - Diáfano: A Arte de Carlos Fajardo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186318 - Diamantina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME
 
-<p class="dou-paragraph">186318 - Diamantina</p>
+CNPJ/CPF: 59.951.848/0001-49
 
-<p class="dou-paragraph">MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.951.848/0001-49</p>
+Prazo de Captação: 01/01/2019 à 01/10/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+186245 - Diário de uma angústia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/10/2019</p>
+PONTO DE PRODUCAO LTDA - ME
 
-<p class="dou-paragraph">186245 - Diário de uma angústia</p>
+CNPJ/CPF: 04.992.156/0001-57
 
-<p class="dou-paragraph">PONTO DE PRODUCAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.992.156/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160335 - Dicionário Histórico Morelli
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Suzana Morelli Belotti
 
-<p class="dou-paragraph">160335 - Dicionário Histórico Morelli</p>
+CNPJ/CPF: 046.429.658-74
 
-<p class="dou-paragraph">Suzana Morelli Belotti</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 046.429.658-74</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185041 - DICIONÁRIO LUIZ CORONEL - Um domingo ensolarado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+MECENAS - EDITORA E PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185041 - DICIONÁRIO LUIZ CORONEL - Um domingo ensolarado</p>
+CNPJ/CPF: 04.017.371/0001-37
 
-<p class="dou-paragraph">MECENAS - EDITORA E PROJETOS CULTURAIS LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.371/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+184914 - Ditadura Mundial - Obra literária
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+WILLIAM KOGA
 
-<p class="dou-paragraph">184914 - Ditadura Mundial - Obra literária</p>
+CNPJ/CPF: 062.599.729-89
 
-<p class="dou-paragraph">WILLIAM KOGA</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 062.599.729-89</p>
+Prazo de Captação: 01/01/2019 à 01/03/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+170333 - Ditos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/03/2019</p>
+FRANCISCO CARLOS DE SOUSA
 
-<p class="dou-paragraph">170333 - Ditos</p>
+CNPJ/CPF: 033.305.649-38
 
-<p class="dou-paragraph">FRANCISCO CARLOS DE SOUSA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 033.305.649-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+163581 - DIVINA LUZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+REGINA BALLMANN
 
-<p class="dou-paragraph">163581 - DIVINA LUZ</p>
+CNPJ/CPF: 670.347.489-34
 
-<p class="dou-paragraph">REGINA BALLMANN</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 670.347.489-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185936 - Do fundo do poço escuro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JEFFERSON SARMENTO PEREIRA
 
-<p class="dou-paragraph">185936 - Do fundo do poço escuro</p>
+CNPJ/CPF: 021.261.447-98
 
-<p class="dou-paragraph">JEFFERSON SARMENTO PEREIRA</p>
+Cidade: Barra Mansa - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 021.261.447-98</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Barra Mansa - RJ;</p>
+170272 - Do Reino da BOÊMIA à REPÚBLICA TCHECA: Pegadas em Solo Gaúcho
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 16.841.045/0001-29
 
-<p class="dou-paragraph">170272 - Do Reino da BOÊMIA à REPÚBLICA TCHECA: Pegadas em Solo Gaúcho</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.841.045/0001-29</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+186324 - DO RIO AO XINGU - Relatos de viagem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INTERLUDIO EVENTOS E SERVICOS ARTISTICOS E CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">186324 - DO RIO AO XINGU - Relatos de viagem</p>
+CNPJ/CPF: 02.942.976/0001-09
 
-<p class="dou-paragraph">INTERLUDIO EVENTOS E SERVICOS ARTISTICOS E CULTURAIS LTDA - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.942.976/0001-09</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170120 - Dorival no mar de Caymmi
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.691.469/0001-40
 
-<p class="dou-paragraph">170120 - Dorival no mar de Caymmi</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.691.469/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161203 - Ecos do Contestado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 200.353.659-00
 
-<p class="dou-paragraph">161203 - Ecos do Contestado</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 200.353.659-00</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164211 - EDIÇÃO DE LIVRO FOTOGRÁFICO: RETRATOS DO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+JANDYR JOAO DO NASCIMENTO
 
-<p class="dou-paragraph">164211 - EDIÇÃO DE LIVRO FOTOGRÁFICO: RETRATOS DO BRASIL</p>
+CNPJ/CPF: 437.217.299-00
 
-<p class="dou-paragraph">JANDYR JOAO DO NASCIMENTO</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 437.217.299-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185987 - Edição do Livro -Diário dos meus 100 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+G. H. SILVA - ME
 
-<p class="dou-paragraph">185987 - Edição do Livro -Diário dos meus 100 anos</p>
+CNPJ/CPF: 16.992.921/0001-18
 
-<p class="dou-paragraph">G. H. SILVA - ME</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">CNPJ/CPF: 16.992.921/0001-18</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+163583 - EDIÇÃO DO LIVRO LITERATURA DO PARQUE DAS NEBLINAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO ECOFUTURO - FUTURO PARA O DESENVOLVIMENTO SUSTENTV
 
-<p class="dou-paragraph">163583 - EDIÇÃO DO LIVRO LITERATURA DO PARQUE DAS NEBLINAS</p>
+CNPJ/CPF: 03.881.866/0001-47
 
-<p class="dou-paragraph">INSTITUTO ECOFUTURO - FUTURO PARA O DESENVOLVIMENTO SUSTENTV</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.881.866/0001-47</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162304 - Edição do livro Marcados para sempre - Lições de um colégio sem igual
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Renato Cesar Vanucci de Moraes
 
-<p class="dou-paragraph">162304 - Edição do livro Marcados para sempre - Lições de um colégio sem igual</p>
+CNPJ/CPF: 618.291.618-49
 
-<p class="dou-paragraph">Renato Cesar Vanucci de Moraes</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 618.291.618-49</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+184929 - Edição e distribuição de uma serie de 3 livros infantis
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+ALTAIR DE SOUSA MAIA
 
-<p class="dou-paragraph">184929 - Edição e distribuição de uma serie de 3 livros infantis</p>
+CNPJ/CPF: 157.341.456-53
 
-<p class="dou-paragraph">ALTAIR DE SOUSA MAIA</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 157.341.456-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+163981 - Edição e Publicação de Livro sobre Darcy Brasiliano dos Santos: vida e protagonismo cultural
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RMC ASSESSORIA EMPRESARIAL LTDA - ME
 
-<p class="dou-paragraph">163981 - Edição e Publicação de Livro sobre Darcy Brasiliano dos Santos: vida e protagonismo cultural</p>
+CNPJ/CPF: 17.082.502/0001-01
 
-<p class="dou-paragraph">RMC ASSESSORIA EMPRESARIAL LTDA - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.082.502/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+163907 - Editoração e distribuição do Livro Documental e de Arte sobre a História da Arquidiocese de São Salvador da Bahia - SEDE PRIMACIAL DO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CENTRO DE TREINAMENTO DE LIDERES DE SALVADOR
 
-<p class="dou-paragraph">163907 - Editoração e distribuição do Livro Documental e de Arte sobre a História da Arquidiocese de São Salvador da Bahia - SEDE PRIMACIAL DO BRASIL</p>
+CNPJ/CPF: 96.739.701/0001-16
 
-<p class="dou-paragraph">CENTRO DE TREINAMENTO DE LIDERES DE SALVADOR</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 96.739.701/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185622 - EDUARDO IGLESIAS - REFERÊNCIAS E MEMÓRIAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO OLGA KOS DE INCLUSAO CULTURAL
 
-<p class="dou-paragraph">185622 - EDUARDO IGLESIAS - REFERÊNCIAS E MEMÓRIAS</p>
+CNPJ/CPF: 08.745.680/0001-84
 
-<p class="dou-paragraph">INSTITUTO OLGA KOS DE INCLUSAO CULTURAL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.745.680/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186251 - ELOGIOS AO SILÊNCIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ATELIE LUIZ MARTINS ARTE E DESIGN LTDA ME
 
-<p class="dou-paragraph">186251 - ELOGIOS AO SILÊNCIO</p>
+CNPJ/CPF: 08.603.935/0001-74
 
-<p class="dou-paragraph">ATELIE LUIZ MARTINS ARTE E DESIGN LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.603.935/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164493 - EM BUSCA DA HISTÓRIA - REGIÃO DE FRANCA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Apta Projetos e Eventos Culturais Ltda
 
-<p class="dou-paragraph">164493 - EM BUSCA DA HISTÓRIA - REGIÃO DE FRANCA</p>
+CNPJ/CPF: 09.432.813/0001-25
 
-<p class="dou-paragraph">Apta Projetos e Eventos Culturais Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.432.813/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170166 - Em crônica...
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANTONIO PERES DE OLIVEIRA
 
-<p class="dou-paragraph">170166 - Em crônica...</p>
+CNPJ/CPF: 483.875.097-87
 
-<p class="dou-paragraph">ANTONIO PERES DE OLIVEIRA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 483.875.097-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185010 - Embarcando no mundo encantado da leitura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO DR. CICERO COSTA
 
-<p class="dou-paragraph">185010 - Embarcando no mundo encantado da leitura</p>
+CNPJ/CPF: 28.647.814/0001-31
 
-<p class="dou-paragraph">INSTITUTO DR. CICERO COSTA</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.647.814/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+186151 - Encantos do Rio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME
 
-<p class="dou-paragraph">186151 - Encantos do Rio</p>
+CNPJ/CPF: 59.951.848/0001-49
 
-<p class="dou-paragraph">MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.951.848/0001-49</p>
+Prazo de Captação: 01/01/2019 à 01/09/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+184982 - Enciclopédia Kamadhenu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/09/2019</p>
+MUSEU DO ZEBU EDILSON LAMARTINE MENDES
 
-<p class="dou-paragraph">184982 - Enciclopédia Kamadhenu</p>
+CNPJ/CPF: 26.036.293/0001-50
 
-<p class="dou-paragraph">MUSEU DO ZEBU EDILSON LAMARTINE MENDES</p>
+Cidade: Uberaba - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.036.293/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Uberaba - MG;</p>
+185428 - Enciclopédia Nelson Rodrigues
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MECENAS - EDITORA E PROJETOS CULTURAIS LTDA
 
-<p class="dou-paragraph">185428 - Enciclopédia Nelson Rodrigues</p>
+CNPJ/CPF: 04.017.371/0001-37
 
-<p class="dou-paragraph">MECENAS - EDITORA E PROJETOS CULTURAIS LTDA</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.017.371/0001-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185403 - ENCICLOPÉDIA VICENTINA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BAMBU EDITORA E ARTES GRAFICAS LTDA
 
-<p class="dou-paragraph">185403 - ENCICLOPÉDIA VICENTINA</p>
+CNPJ/CPF: 05.407.938/0001-44
 
-<p class="dou-paragraph">BAMBU EDITORA E ARTES GRAFICAS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.407.938/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186137 - Entre Duas Eternidades
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NILTON GEILKE
 
-<p class="dou-paragraph">186137 - Entre Duas Eternidades</p>
+CNPJ/CPF: 300.535.106-82
 
-<p class="dou-paragraph">NILTON GEILKE</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 300.535.106-82</p>
+Prazo de Captação: 01/01/2019 à 01/08/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161953 - Espírito Santo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/08/2019</p>
+CNPJ/CPF: 36.300.499/0001-08
 
-<p class="dou-paragraph">161953 - Espírito Santo</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 36.300.499/0001-08</p>
+Prazo de Captação: 13/09/2018 à 31/12/2018
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+161953 - Espírito Santo
 
-<p class="dou-paragraph">Prazo de Captação: 13/09/2018 à 31/12/2018</p>
+CNPJ/CPF: 36.300.499/0001-08
 
-<p class="dou-paragraph">161953 - Espírito Santo</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 36.300.499/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+163621 - Esteio - a cidade se revela
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 21.639.633/0001-14
 
-<p class="dou-paragraph">163621 - Esteio - a cidade se revela</p>
+Cidade: Esteio - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.639.633/0001-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Esteio - RS;</p>
+185415 - Eu Faço Minha Própria Flecha - o livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.827.841/0001-89
 
-<p class="dou-paragraph">185415 - Eu Faço Minha Própria Flecha - o livro</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.827.841/0001-89</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185752 - Eu Interior
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+PAULA MESQUITA LAGE 11602757690
 
-<p class="dou-paragraph">185752 - Eu Interior</p>
+CNPJ/CPF: 28.805.423/0001-06
 
-<p class="dou-paragraph">PAULA MESQUITA LAGE 11602757690</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.805.423/0001-06</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186112 - Expandindo as Margens
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+FELIPE LIMA BERNARDINO 39228175800
 
-<p class="dou-paragraph">186112 - Expandindo as Margens</p>
+CNPJ/CPF: 21.519.951/0001-41
 
-<p class="dou-paragraph">FELIPE LIMA BERNARDINO 39228175800</p>
+Cidade: Suzano - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.519.951/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Suzano - SP;</p>
+160786 - FATOS E FOTOS, CULTURA E TRADIÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LEILA DENISE WARTHA NONES
 
-<p class="dou-paragraph">160786 - FATOS E FOTOS, CULTURA E TRADIÇÃO</p>
+CNPJ/CPF: 810.833.869-72
 
-<p class="dou-paragraph">LEILA DENISE WARTHA NONES</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 810.833.869-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+160693 - Fazendas Históricas Paulistas - Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 027.107.608-94
 
-<p class="dou-paragraph">160693 - Fazendas Históricas Paulistas - Brasil</p>
+Cidade: Itu - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 027.107.608-94</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Itu - SP;</p>
+170248 - FEIRA DO LIVRO DE POMERODE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+Neida da Costa Rocha
 
-<p class="dou-paragraph">170248 - FEIRA DO LIVRO DE POMERODE</p>
+CNPJ/CPF: 198.127.010-87
 
-<p class="dou-paragraph">Neida da Costa Rocha</p>
+Cidade: Pomerode - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 198.127.010-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Pomerode - SC;</p>
+161426 - FENELIVRO ? Feira Nordestina do Livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.062.929/0001-08
 
-<p class="dou-paragraph">161426 - FENELIVRO ? Feira Nordestina do Livro</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.062.929/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+186361 - Fernando Para Pessoas - Poesia Musicada
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Antonio Marcos Moreira Pinto
 
-<p class="dou-paragraph">186361 - Fernando Para Pessoas - Poesia Musicada</p>
+CNPJ/CPF: 008.557.689-16
 
-<p class="dou-paragraph">Antonio Marcos Moreira Pinto</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 008.557.689-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+164625 - Festa Literária Internacional de Lusofonias - FLILUSOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BARBARA CORTESE CALDAS PRODUCOES - ME
 
-<p class="dou-paragraph">164625 - Festa Literária Internacional de Lusofonias - FLILUSOS</p>
+CNPJ/CPF: 19.030.906/0001-87
 
-<p class="dou-paragraph">BARBARA CORTESE CALDAS PRODUCOES - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.030.906/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1511272 - FESTIVAL CULTURAL RENDEIRAS DO SERTÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Instituto Martha Medeiros
 
-<p class="dou-paragraph">1511272 - FESTIVAL CULTURAL RENDEIRAS DO SERTÃO</p>
+CNPJ/CPF: 22.852.742/0001-88
 
-<p class="dou-paragraph">Instituto Martha Medeiros</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.852.742/0001-88</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184976 - Festival Literário de Autores Brasileiros Contemporâneos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 098.861.237-29
 
-<p class="dou-paragraph">184976 - Festival Literário de Autores Brasileiros Contemporâneos</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 098.861.237-29</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185660 - Festival Literario de Taió (Flit)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Ezequias Salla
 
-<p class="dou-paragraph">185660 - Festival Literario de Taió (Flit)</p>
+CNPJ/CPF: 084.215.069-27
 
-<p class="dou-paragraph">Ezequias Salla</p>
+Cidade: Rio do Sul - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 084.215.069-27</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Rio do Sul - SC;</p>
+185497 - Flamengo Sempre eu Hei de Ler
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+Flavia Pinto Moretti
 
-<p class="dou-paragraph">185497 - Flamengo Sempre eu Hei de Ler</p>
+CNPJ/CPF: 099.608.897-00
 
-<p class="dou-paragraph">Flavia Pinto Moretti</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 099.608.897-00</p>
+Prazo de Captação: 01/01/2019 à 02/07/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186306 - FLi - Festival Literário
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/07/2019</p>
+POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA
 
-<p class="dou-paragraph">186306 - FLi - Festival Literário</p>
+CNPJ/CPF: 00.894.851/0001-25
 
-<p class="dou-paragraph">POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.894.851/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161746 - FliJeri | I Feira Internacional do LIvro de Jericoacoara | Um Mar de Letras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Brazilbizz MPA Ltda ME
 
-<p class="dou-paragraph">161746 - FliJeri | I Feira Internacional do LIvro de Jericoacoara | Um Mar de Letras</p>
+CNPJ/CPF: 05.382.018/0001-19
 
-<p class="dou-paragraph">Brazilbizz MPA Ltda ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.382.018/0001-19</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185448 - FLIM - Festa Literomusical do Parque Vicentina Aranha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+ASSOCIACAO PARA O FOMENTO DA ARTE E DA CULTURA
 
-<p class="dou-paragraph">185448 - FLIM - Festa Literomusical do Parque Vicentina Aranha</p>
+CNPJ/CPF: 09.203.173/0001-81
 
-<p class="dou-paragraph">ASSOCIACAO PARA O FOMENTO DA ARTE E DA CULTURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.203.173/0001-81</p>
+Prazo de Captação: 01/01/2019 à 17/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160101 - FLIPO 2016 - IV FESTA LITERÁRIA INTERNACIONAL DO IPOJUCA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 17/10/2019</p>
+ALEXANDRE JOSE F DOS SANTOS - EPP
 
-<p class="dou-paragraph">160101 - FLIPO 2016 - IV FESTA LITERÁRIA INTERNACIONAL DO IPOJUCA</p>
+CNPJ/CPF: 22.586.612/0001-40
 
-<p class="dou-paragraph">ALEXANDRE JOSE F DOS SANTOS - EPP</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.586.612/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+162067 - Flora do Norte de Minas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Giselle Christine Fagundes
 
-<p class="dou-paragraph">162067 - Flora do Norte de Minas</p>
+CNPJ/CPF: 564.554.296-72
 
-<p class="dou-paragraph">Giselle Christine Fagundes</p>
+Cidade: Montes Claros - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 564.554.296-72</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Montes Claros - MG;</p>
+185012 - Formação de agentes de leitura digital - Edição 01
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+PROSA NOVA EDITORA DE LIVROS LTDA - ME
 
-<p class="dou-paragraph">185012 - Formação de agentes de leitura digital - Edição 01</p>
+CNPJ/CPF: 21.340.067/0001-45
 
-<p class="dou-paragraph">PROSA NOVA EDITORA DE LIVROS LTDA - ME</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.340.067/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185250 - Formando Leitores, Mudando Histórias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FERNANDA MARSICO CORREIA DA SILVA
 
-<p class="dou-paragraph">185250 - Formando Leitores, Mudando Histórias</p>
+CNPJ/CPF: 086.952.987-01
 
-<p class="dou-paragraph">FERNANDA MARSICO CORREIA DA SILVA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 086.952.987-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+161254 - Formula Vee - Escola de Campeões - Livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME
 
-<p class="dou-paragraph">161254 - Formula Vee - Escola de Campeões - Livro</p>
+CNPJ/CPF: 23.093.604/0001-25
 
-<p class="dou-paragraph">SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.093.604/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185327 - Fotobiografia de JOÃO CABRAL DE MELO NETO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+VERSO BRASIL EDITORA LTDA
 
-<p class="dou-paragraph">185327 - Fotobiografia de JOÃO CABRAL DE MELO NETO</p>
+CNPJ/CPF: 03.814.756/0001-62
 
-<p class="dou-paragraph">VERSO BRASIL EDITORA LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.814.756/0001-62</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186139 - Fotopromessa - Viagem a Canindé (Livro)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 00.993.636/0001-81
 
-<p class="dou-paragraph">186139 - Fotopromessa - Viagem a Canindé (Livro)</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.993.636/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+185178 - Fubá com Sagu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FLAVIA WULF ISRAEL 26858364897
 
-<p class="dou-paragraph">185178 - Fubá com Sagu</p>
+CNPJ/CPF: 27.554.089/0001-94
 
-<p class="dou-paragraph">FLAVIA WULF ISRAEL 26858364897</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.554.089/0001-94</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186319 - Gente do mar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MESTER FOTOGRAFIA E COMUNICACAO LTDA - ME
 
-<p class="dou-paragraph">186319 - Gente do mar</p>
+CNPJ/CPF: 02.483.996/0001-69
 
-<p class="dou-paragraph">MESTER FOTOGRAFIA E COMUNICACAO LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.483.996/0001-69</p>
+Prazo de Captação: 01/01/2019 à 01/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185754 - Governador Valadares - Capital dos Vales
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/09/2019</p>
+JOSE CARLOS DE SOUZA
 
-<p class="dou-paragraph">185754 - Governador Valadares - Capital dos Vales</p>
+CNPJ/CPF: 559.431.957-34
 
-<p class="dou-paragraph">JOSE CARLOS DE SOUZA</p>
+Cidade: Governador Valadares - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 559.431.957-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Governador Valadares - MG;</p>
+162215 - Grafite e a ocupação do espaço urbano
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 67.987.024/0001-57
 
-<p class="dou-paragraph">162215 - Grafite e a ocupação do espaço urbano</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 67.987.024/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170114 - Guardiões do Sabor
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 10.723.398/0001-48
 
-<p class="dou-paragraph">170114 - Guardiões do Sabor</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.723.398/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185547 - Guia de Acessibilidade Cultural de Salvador
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 015.217.935-65
 
-<p class="dou-paragraph">185547 - Guia de Acessibilidade Cultural de Salvador</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 015.217.935-65</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+185821 - GUIOMAR MATOS - UM TESTEMUNHO DE FÉ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+GUIOMAR DOS SANTOS DE MATOS
 
-<p class="dou-paragraph">185821 - GUIOMAR MATOS - UM TESTEMUNHO DE FÉ</p>
+CNPJ/CPF: 563.199.241-87
 
-<p class="dou-paragraph">GUIOMAR DOS SANTOS DE MATOS</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 563.199.241-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185776 - HENRIQUE PINTO: UMA VIDA DEDICADA AO ENSINO DO VIOLÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO CULTURAL MUSICALIZANDO
 
-<p class="dou-paragraph">185776 - HENRIQUE PINTO: UMA VIDA DEDICADA AO ENSINO DO VIOLÃO</p>
+CNPJ/CPF: 17.153.083/0001-51
 
-<p class="dou-paragraph">ASSOCIACAO CULTURAL MUSICALIZANDO</p>
+Cidade: Campo Grande - MS;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.153.083/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campo Grande - MS;</p>
+184952 - História do Marketing Rural no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FGF AGRICULTURA & NEGOCIOS LTDA - EPP
 
-<p class="dou-paragraph">184952 - História do Marketing Rural no Brasil</p>
+CNPJ/CPF: 07.139.671/0001-87
 
-<p class="dou-paragraph">FGF AGRICULTURA &amp; NEGOCIOS LTDA - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.139.671/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185762 - História em Quadrinhos - Uberaba 200 Anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+BELA VISTA CULTURAL LTDA. - ME
 
-<p class="dou-paragraph">185762 - História em Quadrinhos - Uberaba 200 Anos</p>
+CNPJ/CPF: 25.331.742/0001-20
 
-<p class="dou-paragraph">BELA VISTA CULTURAL LTDA. - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 25.331.742/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161627 - História Ilustrada do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+EDITORA BRASILEIRA DE ARTE E CULTURA LTDA.
 
-<p class="dou-paragraph">161627 - História Ilustrada do Brasil</p>
+CNPJ/CPF: 08.219.513/0001-08
 
-<p class="dou-paragraph">EDITORA BRASILEIRA DE ARTE E CULTURA LTDA.</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.219.513/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+186233 - Histórias da cozinha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Sopa Editora e Produtora Ltda - ME
 
-<p class="dou-paragraph">186233 - Histórias da cozinha</p>
+CNPJ/CPF: 08.277.593/0001-40
 
-<p class="dou-paragraph">Sopa Editora e Produtora Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.277.593/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185746 - Histórias do Brasil na boca do povo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+HAROLDO COSTA
 
-<p class="dou-paragraph">185746 - Histórias do Brasil na boca do povo</p>
+CNPJ/CPF: 039.237.207-00
 
-<p class="dou-paragraph">HAROLDO COSTA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 039.237.207-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184947 - Histórias do Mato Grosso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SAPOTI PROJETOS CULTURAIS S/S LTDA - ME
 
-<p class="dou-paragraph">184947 - Histórias do Mato Grosso</p>
+CNPJ/CPF: 05.039.840/0001-81
 
-<p class="dou-paragraph">SAPOTI PROJETOS CULTURAIS S/S LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.039.840/0001-81</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186141 - Histórias que Encantam
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 59.013.433/0001-24
 
-<p class="dou-paragraph">186141 - Histórias que Encantam</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.013.433/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+185391 - HORA DA LEITURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO OLDEMBURG DE DESENVOLVIMENTO
 
-<p class="dou-paragraph">185391 - HORA DA LEITURA</p>
+CNPJ/CPF: 05.755.307/0001-16
 
-<p class="dou-paragraph">INSTITUTO OLDEMBURG DE DESENVOLVIMENTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.755.307/0001-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164492 - Iguape
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Mariana Marquez Carneiro
 
-<p class="dou-paragraph">164492 - Iguape</p>
+CNPJ/CPF: 11.871.461/0001-56
 
-<p class="dou-paragraph">Mariana Marquez Carneiro</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.871.461/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185938 - III FLI Serrana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+A TENDA LITERARIA EVENTOS CULTURAIS E PARTICIPACOES EIRELI
 
-<p class="dou-paragraph">185938 - III FLI Serrana</p>
+CNPJ/CPF: 22.144.276/0001-86
 
-<p class="dou-paragraph">A TENDA LITERARIA EVENTOS CULTURAIS E PARTICIPACOES EIRELI</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 22.144.276/0001-86</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185761 - Ilumine seu dia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+Paula Vidal Poleto
 
-<p class="dou-paragraph">185761 - Ilumine seu dia</p>
+CNPJ/CPF: 226.176.788-90
 
-<p class="dou-paragraph">Paula Vidal Poleto</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 226.176.788-90</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185491 - Impressao e distribuiçao do livro GRIOTS - Sons & Cores de África, no Brasil e na Africa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+ALTAIR DE SOUSA MAIA
 
-<p class="dou-paragraph">185491 - Impressao e distribuiçao do livro GRIOTS - Sons &amp; Cores de África, no Brasil e na Africa</p>
+CNPJ/CPF: 157.341.456-53
 
-<p class="dou-paragraph">ALTAIR DE SOUSA MAIA</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 157.341.456-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+186095 - INSTITUTO JOÃO XXIII: 20 anos doando amor e cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.991.566/0001-49
 
-<p class="dou-paragraph">186095 - INSTITUTO JOÃO XXIII: 20 anos doando amor e cultura</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.991.566/0001-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+161197 - IRATI, artistas de nossa terra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Joao Vitor Sviech
 
-<p class="dou-paragraph">161197 - IRATI, artistas de nossa terra</p>
+CNPJ/CPF: 053.965.759-05
 
-<p class="dou-paragraph">Joao Vitor Sviech</p>
+Cidade: Irati - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 053.965.759-05</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Irati - PR;</p>
+1511275 - JAPONESES EM SÃO JOAQUIM: HISTÓRIA E MEMÓRIA, CULTURA E ARTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+RMC ASSESSORIA EMPRESARIAL LTDA - ME
 
-<p class="dou-paragraph">1511275 - JAPONESES EM SÃO JOAQUIM: HISTÓRIA E MEMÓRIA, CULTURA E ARTE</p>
+CNPJ/CPF: 17.082.502/0001-01
 
-<p class="dou-paragraph">RMC ASSESSORIA EMPRESARIAL LTDA - ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.082.502/0001-01</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+170416 - João Artacho Jurado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Silvana Romano Santos
 
-<p class="dou-paragraph">170416 - João Artacho Jurado</p>
+CNPJ/CPF: 044.397.608-21
 
-<p class="dou-paragraph">Silvana Romano Santos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 044.397.608-21</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185177 - Leblon 100 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &#x2013; EPP
 
-<p class="dou-paragraph">185177 - Leblon 100 anos</p>
+CNPJ/CPF: 04.295.246/0001-99
 
-<p class="dou-paragraph">ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &amp;#x2013; EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.295.246/0001-99</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185785 - LEDA CATUNDA (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+EDITORA DE LIVROS COBOGO LTDA. - ME
 
-<p class="dou-paragraph">185785 - LEDA CATUNDA (título provisório)</p>
+CNPJ/CPF: 08.929.767/0001-01
 
-<p class="dou-paragraph">EDITORA DE LIVROS COBOGO LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.929.767/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164378 - Lendas do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Produtora Brasileira de Arte e Cultura Ltda.
 
-<p class="dou-paragraph">164378 - Lendas do Brasil</p>
+CNPJ/CPF: 13.483.286/0001-55
 
-<p class="dou-paragraph">Produtora Brasileira de Arte e Cultura Ltda.</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.483.286/0001-55</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+161496 - Leopoldo Martins- MUSAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Leopoldo Martins da Costa Duarte
 
-<p class="dou-paragraph">161496 - Leopoldo Martins- MUSAS</p>
+CNPJ/CPF: 600.067.496-15
 
-<p class="dou-paragraph">Leopoldo Martins da Costa Duarte</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 600.067.496-15</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160814 - LER - O Salão Carioca do Livro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 08.947.037/0001-33
 
-<p class="dou-paragraph">160814 - LER - O Salão Carioca do Livro</p>
+Cidade: Rio Bonito - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.947.037/0001-33</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio Bonito - RJ;</p>
+170364 - LER É VIVER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+INSTITUTO GIL NOGUEIRA
 
-<p class="dou-paragraph">170364 - LER É VIVER</p>
+CNPJ/CPF: 08.218.215/0001-95
 
-<p class="dou-paragraph">INSTITUTO GIL NOGUEIRA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.218.215/0001-95</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185245 - Ler faz bem (nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+EFEXIS MARKETING E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">185245 - Ler faz bem (nome provisório)</p>
+CNPJ/CPF: 05.075.277/0001-05
 
-<p class="dou-paragraph">EFEXIS MARKETING E EVENTOS LTDA - ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.075.277/0001-05</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185052 - livro 01 - EXPEDIÇÕES DE SABOR- BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FERNANDO MANSUR DE AGUIAR
 
-<p class="dou-paragraph">185052 - livro 01 - EXPEDIÇÕES DE SABOR- BRASIL</p>
+CNPJ/CPF: 403.291.947-04
 
-<p class="dou-paragraph">FERNANDO MANSUR DE AGUIAR</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 403.291.947-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186103 - LIVRO - FRAGMENTOS DA VIDA DE UM IMIGRANTE ITALIANO EM RIO DOS CEDROS (1875-1919)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NORBERTO DALLABRIDA
 
-<p class="dou-paragraph">186103 - LIVRO - FRAGMENTOS DA VIDA DE UM IMIGRANTE ITALIANO EM RIO DOS CEDROS (1875-1919)</p>
+CNPJ/CPF: 432.578.959-68
 
-<p class="dou-paragraph">NORBERTO DALLABRIDA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 432.578.959-68</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186269 - LIVRO - MARCELO LAGO ESCULTURAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LEONARDO CERQUEIRA DE OLIVEIRA
 
-<p class="dou-paragraph">186269 - LIVRO - MARCELO LAGO ESCULTURAS</p>
+CNPJ/CPF: 044.665.957-63
 
-<p class="dou-paragraph">LEONARDO CERQUEIRA DE OLIVEIRA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 044.665.957-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185663 - Livro - Tunga [título provisório]
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cosac & Naify Edicoes Ltda
 
-<p class="dou-paragraph">185663 - Livro - Tunga [título provisório]</p>
+CNPJ/CPF: 01.451.416/0001-99
 
-<p class="dou-paragraph">Cosac &amp; Naify Edicoes Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.451.416/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162053 - Livro A Arte do Carnaval de Rua
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Ampliativo Eventos SA
 
-<p class="dou-paragraph">162053 - Livro A Arte do Carnaval de Rua</p>
+CNPJ/CPF: 14.272.821/0001-91
 
-<p class="dou-paragraph">Ampliativo Eventos SA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.272.821/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185543 - Livro Abraham Palatnik
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 13.601.763/0001-30
 
-<p class="dou-paragraph">185543 - Livro Abraham Palatnik</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.601.763/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185625 - Livro Caneta Branca
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 913.319.191-34
 
-<p class="dou-paragraph">185625 - Livro Caneta Branca</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 913.319.191-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185532 - Livro Catedral da Sé: uma história em imagens e textos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CASSOLI PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">185532 - Livro Catedral da Sé: uma história em imagens e textos</p>
+CNPJ/CPF: 12.455.079/0001-24
 
-<p class="dou-paragraph">CASSOLI PRODUCOES LTDA - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 12.455.079/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+1510998 - Livro da Casa de Cultura Mário Quintana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 90.366.725/0001-90
 
-<p class="dou-paragraph">1510998 - Livro da Casa de Cultura Mário Quintana</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 90.366.725/0001-90</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164086 - LIVRO DE AQUARELAS "FLORIPA, SUA LINDA!"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+MARIA GABRIELA CHEREM LUFT 02451571900
 
-<p class="dou-paragraph">164086 - LIVRO DE AQUARELAS "FLORIPA, SUA LINDA!"</p>
+CNPJ/CPF: 19.928.515/0001-84
 
-<p class="dou-paragraph">MARIA GABRIELA CHEREM LUFT 02451571900</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.928.515/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+161908 - Livro de Crônicas (prosa poética ) de Luís Bogo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Luis Sergio Bogo
 
-<p class="dou-paragraph">161908 - Livro de Crônicas (prosa poética ) de Luís Bogo</p>
+CNPJ/CPF: 063.245.808-90
 
-<p class="dou-paragraph">Luis Sergio Bogo</p>
+Cidade: Pomerode - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 063.245.808-90</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Pomerode - SC;</p>
+164512 - Livro de fotografias CACHOEIRAS DO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 08.911.053/0001-76
 
-<p class="dou-paragraph">164512 - Livro de fotografias CACHOEIRAS DO BRASIL</p>
+Cidade: Apucarana - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.911.053/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Apucarana - PR;</p>
+170433 - Livro do Museu do Festival de Cinema de Gramado
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+UM GESTAO E PROJETOS CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">170433 - Livro do Museu do Festival de Cinema de Gramado</p>
+CNPJ/CPF: 08.876.642/0001-60
 
-<p class="dou-paragraph">UM GESTAO E PROJETOS CULTURAIS LTDA - EPP</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.876.642/0001-60</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+160474 - Livro Iconografia do Carvão Mineral do Estado de Santa Catarina
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 14.126.321/0001-41
 
-<p class="dou-paragraph">160474 - Livro Iconografia do Carvão Mineral do Estado de Santa Catarina</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.126.321/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+1510313 - Livro Ler e Pensar
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 04.955.882/0001-08
 
-<p class="dou-paragraph">1510313 - Livro Ler e Pensar</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.955.882/0001-08</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+164713 - Livro Maternidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+isabel cristina reichert
 
-<p class="dou-paragraph">164713 - Livro Maternidade</p>
+CNPJ/CPF: 514.084.490-72
 
-<p class="dou-paragraph">isabel cristina reichert</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 514.084.490-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+160931 - Livro Palhaço Patrimônio Imaterial
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Engenheiros da Comedia Producoes - Eireli - Epp
 
-<p class="dou-paragraph">160931 - Livro Palhaço Patrimônio Imaterial</p>
+CNPJ/CPF: 17.680.368/0001-40
 
-<p class="dou-paragraph">Engenheiros da Comedia Producoes - Eireli - Epp</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.680.368/0001-40</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185210 - Livro Paracatu - História Viva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Flavio Enninger EPP - Usina Projetos Culturais
 
-<p class="dou-paragraph">185210 - Livro Paracatu - História Viva</p>
+CNPJ/CPF: 18.981.045/0001-50
 
-<p class="dou-paragraph">Flavio Enninger EPP - Usina Projetos Culturais</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.981.045/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185925 - Livro Patrimônios da Humanidade no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.926.717/0001-82
 
-<p class="dou-paragraph">185925 - Livro Patrimônios da Humanidade no Brasil</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.926.717/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185317 - LIVRO POEMAS AMILCAR DE CASTRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.123.752/0001-99
 
-<p class="dou-paragraph">185317 - LIVRO POEMAS AMILCAR DE CASTRO</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.123.752/0001-99</p>
+Prazo de Captação: 01/01/2019 à 26/07/2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+185196 - LIVRO: A HISTÓRIA DO AZEITE NO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 26/07/2019</p>
+ANA PAULA BELOTO
 
-<p class="dou-paragraph">185196 - LIVRO: A HISTÓRIA DO AZEITE NO BRASIL</p>
+CNPJ/CPF: 050.931.436-85
 
-<p class="dou-paragraph">ANA PAULA BELOTO</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 050.931.436-85</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186259 - LIVRO: ROTA DO CAFÉ - FAZENDAS DE MINAS GERAIS II
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 049.569.968-37
 
-<p class="dou-paragraph">186259 - LIVRO: ROTA DO CAFÉ - FAZENDAS DE MINAS GERAIS II</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 049.569.968-37</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+162173 - Luzes das cidades ( nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.082.876/0002-29
 
-<p class="dou-paragraph">162173 - Luzes das cidades ( nome provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.082.876/0002-29</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185607 - Manutenção Biblioteca Judaica de Pesquisa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 03.997.922/0001-03
 
-<p class="dou-paragraph">185607 - Manutenção Biblioteca Judaica de Pesquisa</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.997.922/0001-03</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+165073 - Máquina - Memória (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA
 
-<p class="dou-paragraph">165073 - Máquina - Memória (título provisório)</p>
+CNPJ/CPF: 63.375.505/0001-50
 
-<p class="dou-paragraph">INSTITUTO AMBIENTAL, CULTURAL E DESPORTIVO DE ESTUDOS E ASSESSORIA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 63.375.505/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+1510981 - MARANHÃO PROFUNDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.332.199/0001-09
 
-<p class="dou-paragraph">1510981 - MARANHÃO PROFUNDO</p>
+Cidade: Mafra - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.332.199/0001-09</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Mafra - SC;</p>
+185157 - MARES DA BAHIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+BAMBU EDITORA E ARTES GRAFICAS LTDA
 
-<p class="dou-paragraph">185157 - MARES DA BAHIA</p>
+CNPJ/CPF: 05.407.938/0001-44
 
-<p class="dou-paragraph">BAMBU EDITORA E ARTES GRAFICAS LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.407.938/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162340 - MATOPIBA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rui Rezende Barreto
 
-<p class="dou-paragraph">162340 - MATOPIBA</p>
+CNPJ/CPF: 914.876.685-20
 
-<p class="dou-paragraph">Rui Rezende Barreto</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 914.876.685-20</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+164630 - Melhor Tempo: Fotografias de Miguel Costa Júnior
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+OFICINA 259 EDITORA E COMUNICACAO EIRELI
 
-<p class="dou-paragraph">164630 - Melhor Tempo: Fotografias de Miguel Costa Júnior</p>
+CNPJ/CPF: 23.664.554/0001-99
 
-<p class="dou-paragraph">OFICINA 259 EDITORA E COMUNICACAO EIRELI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.664.554/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164059 - Memória e História da Moda em Belo Horizonte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Teresa Cristina de Paula Mota
 
-<p class="dou-paragraph">164059 - Memória e História da Moda em Belo Horizonte</p>
+CNPJ/CPF: 229.236.916-87
 
-<p class="dou-paragraph">Teresa Cristina de Paula Mota</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 229.236.916-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185991 - Memória Viva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.342.548/0001-15
 
-<p class="dou-paragraph">185991 - Memória Viva</p>
+Cidade: Novo Hamburgo - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.342.548/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Novo Hamburgo - RS;</p>
+185473 - Memórias afetivas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Alessandra Perrinchelli Bucholdz
 
-<p class="dou-paragraph">185473 - Memórias afetivas</p>
+CNPJ/CPF: 014.556.399-58
 
-<p class="dou-paragraph">Alessandra Perrinchelli Bucholdz</p>
+Cidade: Ponta Grossa - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 014.556.399-58</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ponta Grossa - PR;</p>
+186275 - MEMÓRIAS DO JORNALISMO GAÚCHO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NUBIA SALETTE MARQUES SILVEIRA ME
 
-<p class="dou-paragraph">186275 - MEMÓRIAS DO JORNALISMO GAÚCHO</p>
+CNPJ/CPF: 03.279.847/0001-45
 
-<p class="dou-paragraph">NUBIA SALETTE MARQUES SILVEIRA ME</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.279.847/0001-45</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+162502 - Memórias Refletidas de BH
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 596.604.657-34
 
-<p class="dou-paragraph">162502 - Memórias Refletidas de BH</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 596.604.657-34</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185629 - Memórias Sangradas - vida e morte nos tempos do cangaço
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+QUASE OITO EDITORA E LIVRARIA LTDA
 
-<p class="dou-paragraph">185629 - Memórias Sangradas - vida e morte nos tempos do cangaço</p>
+CNPJ/CPF: 31.345.319/0001-82
 
-<p class="dou-paragraph">QUASE OITO EDITORA E LIVRARIA LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.345.319/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185997 - Mercado Central - 90 anos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+INSTITUTO CULTURAL SERGIO MAGNANI
 
-<p class="dou-paragraph">185997 - Mercado Central - 90 anos</p>
+CNPJ/CPF: 06.922.630/0001-08
 
-<p class="dou-paragraph">INSTITUTO CULTURAL SERGIO MAGNANI</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 06.922.630/0001-08</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+161608 - Mestiço
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+Orlando Manuel Monteiro de Azevedo
 
-<p class="dou-paragraph">161608 - Mestiço</p>
+CNPJ/CPF: 084.728.589-87
 
-<p class="dou-paragraph">Orlando Manuel Monteiro de Azevedo</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 084.728.589-87</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+160290 - MEU BRASIL AFRICANO - Produção de Material
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+PRETO NO BRANCO PRODUCOES EIRELI - EPP
 
-<p class="dou-paragraph">160290 - MEU BRASIL AFRICANO - Produção de Material</p>
+CNPJ/CPF: 21.463.801/0001-63
 
-<p class="dou-paragraph">PRETO NO BRANCO PRODUCOES EIRELI - EPP</p>
+Cidade: Rio Claro - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.463.801/0001-63</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio Claro - SP;</p>
+185234 - Minas - território das águas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Lucca Cultura e Tecnologia LTDA ME
 
-<p class="dou-paragraph">185234 - Minas - território das águas</p>
+CNPJ/CPF: 04.486.030/0001-00
 
-<p class="dou-paragraph">Lucca Cultura e Tecnologia LTDA ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.486.030/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+162568 - Minas Território da Arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+C/ ARTE PROJETOS CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">162568 - Minas Território da Arte</p>
+CNPJ/CPF: 42.773.754/0001-24
 
-<p class="dou-paragraph">C/ ARTE PROJETOS CULTURAIS LTDA - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 42.773.754/0001-24</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160014 - MOBILIART urbana
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 30.120.265/0001-94
 
-<p class="dou-paragraph">160014 - MOBILIART urbana</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.120.265/0001-94</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162227 - Moda no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+EDITORA BRASILEIRA DE ARTE E CULTURA LTDA.
 
-<p class="dou-paragraph">162227 - Moda no Brasil</p>
+CNPJ/CPF: 08.219.513/0001-08
 
-<p class="dou-paragraph">EDITORA BRASILEIRA DE ARTE E CULTURA LTDA.</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.219.513/0001-08</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+186304 - MODERNIZAÇÃO DA BIBLIOTECA DONATILA BORBA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 00.074.312/0001-40
 
-<p class="dou-paragraph">186304 - MODERNIZAÇÃO DA BIBLIOTECA DONATILA BORBA</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.074.312/0001-40</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+160541 - Múcio Teixeira: um estudo de sua obra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Celso Augusto Uequed Pitol
 
-<p class="dou-paragraph">160541 - Múcio Teixeira: um estudo de sua obra</p>
+CNPJ/CPF: 003.069.770-01
 
-<p class="dou-paragraph">Celso Augusto Uequed Pitol</p>
+Cidade: Canoas - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 003.069.770-01</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Canoas - RS;</p>
+186153 - Mulheres de Tribos - África e Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 11.197.055/0001-50
 
-<p class="dou-paragraph">186153 - Mulheres de Tribos - África e Brasil</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.197.055/0001-50</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163519 - Mundo da Leitura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+FBF Cultural Ltda
 
-<p class="dou-paragraph">163519 - Mundo da Leitura</p>
+CNPJ/CPF: 02.632.558/0001-15
 
-<p class="dou-paragraph">FBF Cultural Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.632.558/0001-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185478 - Muralismo em São Paulo nos Anos 50 e 60 (Título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">185478 - Muralismo em São Paulo nos Anos 50 e 60 (Título provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186135 - Museu do Zebu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MUSEU DO ZEBU EDILSON LAMARTINE MENDES
 
-<p class="dou-paragraph">186135 - Museu do Zebu</p>
+CNPJ/CPF: 26.036.293/0001-50
 
-<p class="dou-paragraph">MUSEU DO ZEBU EDILSON LAMARTINE MENDES</p>
+Cidade: Uberaba - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 26.036.293/0001-50</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Uberaba - MG;</p>
+164936 - Museus do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PROPONO CONSULTORIA EXECUTIVA
 
-<p class="dou-paragraph">164936 - Museus do Brasil</p>
+CNPJ/CPF: 13.309.246/0001-91
 
-<p class="dou-paragraph">PROPONO CONSULTORIA EXECUTIVA</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 13.309.246/0001-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+160697 - Na Prática do Bem
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.983.640/0001-70
 
-<p class="dou-paragraph">160697 - Na Prática do Bem</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.983.640/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+182514 - Nau dos Mestres - 3° edição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+FERNANDO MONTEIRO DA CUNHA - ME
 
-<p class="dou-paragraph">182514 - Nau dos Mestres - 3° edição</p>
+CNPJ/CPF: 14.363.140/0001-39
 
-<p class="dou-paragraph">FERNANDO MONTEIRO DA CUNHA - ME</p>
+Cidade: Adamantina - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 14.363.140/0001-39</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Adamantina - SP;</p>
+185460 - Noite Transfigurada - Do Sexteto ao Piano a Quatro Mãos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Amilcar Zani Netto
 
-<p class="dou-paragraph">185460 - Noite Transfigurada - Do Sexteto ao Piano a Quatro Mãos</p>
+CNPJ/CPF: 392.394.118-87
 
-<p class="dou-paragraph">Amilcar Zani Netto</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 392.394.118-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185545 - Nomes Diferentes Para a Mesma Coisa (Different Names for the Same Thing)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIA VALENTE ARRUDA DE FREITAS
 
-<p class="dou-paragraph">185545 - Nomes Diferentes Para a Mesma Coisa (Different Names for the Same Thing)</p>
+CNPJ/CPF: 043.887.841-84
 
-<p class="dou-paragraph">JULIA VALENTE ARRUDA DE FREITAS</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 043.887.841-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+152585 - Nosso patrimônio, nossa história: Kits quebra-cabeça das casas tombadas do Patrimônio Histórico e Artístico Nacional de Antônio Prado?RS.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Fernando Roveda
 
-<p class="dou-paragraph">152585 - Nosso patrimônio, nossa história: Kits quebra-cabeça das casas tombadas do Patrimônio Histórico e Artístico Nacional de Antônio Prado?RS.</p>
+CNPJ/CPF: 444.594.400-91
 
-<p class="dou-paragraph">Fernando Roveda</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 444.594.400-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+170091 - Novos Títulos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 79.151.312/0001-56
 
-<p class="dou-paragraph">170091 - Novos Títulos</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 79.151.312/0001-56</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+163973 - Núcleo de Memória da Fundação Casal Edvaldo Brito
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+FUNDACAO CASAL EDVALDO BRITO
 
-<p class="dou-paragraph">163973 - Núcleo de Memória da Fundação Casal Edvaldo Brito</p>
+CNPJ/CPF: 20.789.120/0001-27
 
-<p class="dou-paragraph">FUNDACAO CASAL EDVALDO BRITO</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.789.120/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+163973 - Núcleo de Memória da Fundação Casal Edvaldo Brito
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+FUNDACAO CASAL EDVALDO BRITO
 
-<p class="dou-paragraph">163973 - Núcleo de Memória da Fundação Casal Edvaldo Brito</p>
+CNPJ/CPF: 20.789.120/0001-27
 
-<p class="dou-paragraph">FUNDACAO CASAL EDVALDO BRITO</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">CNPJ/CPF: 20.789.120/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+162397 - O BRASIL NA ROTA DA CHINA - pesquisa e edição do livro de arte
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+RPLR PRODUCOES LTDA - ME
 
-<p class="dou-paragraph">162397 - O BRASIL NA ROTA DA CHINA - pesquisa e edição do livro de arte</p>
+CNPJ/CPF: 21.209.146/0001-11
 
-<p class="dou-paragraph">RPLR PRODUCOES LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.209.146/0001-11</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185923 - O FANTÁSTICO MUNDO DA ORQUESTRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+GALERIA DAS LETRAS EDITORA COMERCIO DE LIVROS E MATERIAL DIDATICO LTDA ME
 
-<p class="dou-paragraph">185923 - O FANTÁSTICO MUNDO DA ORQUESTRA</p>
+CNPJ/CPF: 10.301.617/0001-09
 
-<p class="dou-paragraph">GALERIA DAS LETRAS EDITORA COMERCIO DE LIVROS E MATERIAL DIDATICO LTDA ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.301.617/0001-09</p>
+Prazo de Captação: 01/01/2019 à 01/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160331 - O Folclore e os Pequenos Ambientalistas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/07/2019</p>
+SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME
 
-<p class="dou-paragraph">160331 - O Folclore e os Pequenos Ambientalistas</p>
+CNPJ/CPF: 23.093.604/0001-25
 
-<p class="dou-paragraph">SENHA MARKETING ESPORTIVO E CULTURAL EIRELI ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.093.604/0001-25</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185400 - O GRANDE AMAZONAS - LIVRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Paula Saldanha
 
-<p class="dou-paragraph">185400 - O GRANDE AMAZONAS - LIVRO</p>
+CNPJ/CPF: 239.544.697-15
 
-<p class="dou-paragraph">Paula Saldanha</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 239.544.697-15</p>
+Prazo de Captação: 01/01/2019 à 18/09/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164040 - O HOMEM E AS ABELHAS (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 18/09/2019</p>
+AVIS BRASILIS COMERCIO DE ARTIGOS ECOLOGICOS, CULTURAIS E EDITORA LTDA ME
 
-<p class="dou-paragraph">164040 - O HOMEM E AS ABELHAS (título provisório)</p>
+CNPJ/CPF: 05.828.467/0001-48
 
-<p class="dou-paragraph">AVIS BRASILIS COMERCIO DE ARTIGOS ECOLOGICOS, CULTURAIS E EDITORA LTDA ME</p>
+Cidade: Vinhedo - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.828.467/0001-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Vinhedo - SP;</p>
+186338 - O Menino e o Infinito
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 634.288.304-15
 
-<p class="dou-paragraph">186338 - O Menino e o Infinito</p>
+Cidade: Petrolina - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 634.288.304-15</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Petrolina - PE;</p>
+161429 - O Pantanal, único no Mundo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Magma Cultural e Editora Ltda.
 
-<p class="dou-paragraph">161429 - O Pantanal, único no Mundo</p>
+CNPJ/CPF: 05.683.158/0001-27
 
-<p class="dou-paragraph">Magma Cultural e Editora Ltda.</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.683.158/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163297 - O PIAUÍ QUE O BRASIL QUER VER: HISTÓRIA, ARTE E CULTURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 07.501.328/0001-30
 
-<p class="dou-paragraph">163297 - O PIAUÍ QUE O BRASIL QUER VER: HISTÓRIA, ARTE E CULTURA</p>
+Cidade: Teresina - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.501.328/0001-30</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Teresina - PI;</p>
+161264 - O Porto, a Pequena África e o Espírito da Cidade do Rio de Janeiro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NOVAS DIRECOES EMPREENDIMENTOS CULTURAIS LTDA - EPP
 
-<p class="dou-paragraph">161264 - O Porto, a Pequena África e o Espírito da Cidade do Rio de Janeiro</p>
+CNPJ/CPF: 28.939.445/0001-50
 
-<p class="dou-paragraph">NOVAS DIRECOES EMPREENDIMENTOS CULTURAIS LTDA - EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.939.445/0001-50</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+170115 - O Povo do Cativeiro e a Senhora do Rosário: Reinados e Congados em Minas Gerais
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+PATRICIA DE ARAUJO BRANDAO COUTO
 
-<p class="dou-paragraph">170115 - O Povo do Cativeiro e a Senhora do Rosário: Reinados e Congados em Minas Gerais</p>
+CNPJ/CPF: 729.666.377-49
 
-<p class="dou-paragraph">PATRICIA DE ARAUJO BRANDAO COUTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 729.666.377-49</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186147 - O que e de quem se fala - Adelmar Tavares: o poeta jurista da Academia Brasileira de Letras
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CRISTIANE AUGUSTA DO NASCIMENTO
 
-<p class="dou-paragraph">186147 - O que e de quem se fala - Adelmar Tavares: o poeta jurista da Academia Brasileira de Letras</p>
+CNPJ/CPF: 070.570.577-33
 
-<p class="dou-paragraph">CRISTIANE AUGUSTA DO NASCIMENTO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 070.570.577-33</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186311 - O Sabor das Mesas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ERNEST BOOKS EDITORA LTDA
 
-<p class="dou-paragraph">186311 - O Sabor das Mesas</p>
+CNPJ/CPF: 30.734.150/0001-90
 
-<p class="dou-paragraph">ERNEST BOOKS EDITORA LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 30.734.150/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160753 - O SAPO JOCA E O CAMINHO DAS ÁGUAS (titulo provisorio)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+AVIS BRASILIS COMERCIO DE ARTIGOS ECOLOGICOS, CULTURAIS E EDITORA LTDA ME
 
-<p class="dou-paragraph">160753 - O SAPO JOCA E O CAMINHO DAS ÁGUAS (titulo provisorio)</p>
+CNPJ/CPF: 05.828.467/0001-48
 
-<p class="dou-paragraph">AVIS BRASILIS COMERCIO DE ARTIGOS ECOLOGICOS, CULTURAIS E EDITORA LTDA ME</p>
+Cidade: Vinhedo - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.828.467/0001-48</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Vinhedo - SP;</p>
+160259 - O tradicional casamento judaico
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Juliana Cristina Reinhardt
 
-<p class="dou-paragraph">160259 - O tradicional casamento judaico</p>
+CNPJ/CPF: 963.402.239-15
 
-<p class="dou-paragraph">Juliana Cristina Reinhardt</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 963.402.239-15</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+162386 - O universo de Emanoel Araújo - Vida e Obra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+Capella Editorial Ltda - ME
 
-<p class="dou-paragraph">162386 - O universo de Emanoel Araújo - Vida e Obra</p>
+CNPJ/CPF: 15.023.511/0001-04
 
-<p class="dou-paragraph">Capella Editorial Ltda - ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.023.511/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185117 - Oásis (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+MURAKAMI ESTUDIO FOTOGRAFICO LTDA
 
-<p class="dou-paragraph">185117 - Oásis (título provisório)</p>
+CNPJ/CPF: 28.596.221/0001-93
 
-<p class="dou-paragraph">MURAKAMI ESTUDIO FOTOGRAFICO LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.596.221/0001-93</p>
+Prazo de Captação: 01/01/2019 à 10/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185632 - Ocupa Beauvoir >> Escreva como um garota
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 10/12/2019</p>
+LEILA DIAS ANTONIO
 
-<p class="dou-paragraph">185632 - Ocupa Beauvoir &gt;&gt; Escreva como um garota</p>
+CNPJ/CPF: 939.563.711-00
 
-<p class="dou-paragraph">LEILA DIAS ANTONIO</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 939.563.711-00</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+170497 - Os Brasileiros de origem Italiana: uma história de integração, criatividade e sucesso
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+Interaction Cine TV Audiovisual Ltda.
 
-<p class="dou-paragraph">170497 - Os Brasileiros de origem Italiana: uma história de integração, criatividade e sucesso</p>
+CNPJ/CPF: 73.652.299/0001-32
 
-<p class="dou-paragraph">Interaction Cine TV Audiovisual Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 73.652.299/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+162044 - Os Fantoni: Italia, Belo Horizonte e o Palestra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Gustavo Nolasco Barcelos
 
-<p class="dou-paragraph">162044 - Os Fantoni: Italia, Belo Horizonte e o Palestra</p>
+CNPJ/CPF: 031.844.356-28
 
-<p class="dou-paragraph">Gustavo Nolasco Barcelos</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 031.844.356-28</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186322 - OS GÊMEOS (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+EDITORA DE LIVROS COBOGO LTDA. - ME
 
-<p class="dou-paragraph">186322 - OS GÊMEOS (título provisório)</p>
+CNPJ/CPF: 08.929.767/0001-01
 
-<p class="dou-paragraph">EDITORA DE LIVROS COBOGO LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.929.767/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185759 - OS VERSOS DE HARDY GUEDES PARA CRIANÇAS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JANICE JANET PERSUHN ALCOFORADO
 
-<p class="dou-paragraph">185759 - OS VERSOS DE HARDY GUEDES PARA CRIANÇAS</p>
+CNPJ/CPF: 170.306.179-91
 
-<p class="dou-paragraph">JANICE JANET PERSUHN ALCOFORADO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 170.306.179-91</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186163 - OURO PRETO - Pablo de La Riestra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">186163 - OURO PRETO - Pablo de La Riestra</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186317 - Paisagens do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME
 
-<p class="dou-paragraph">186317 - Paisagens do Brasil</p>
+CNPJ/CPF: 59.951.848/0001-49
 
-<p class="dou-paragraph">MARCOS PIFFER FOTOGRAFIA E EDITORA LTDA - ME</p>
+Cidade: Santos - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 59.951.848/0001-49</p>
+Prazo de Captação: 01/01/2019 à 20/09/2019
 
-<p class="dou-paragraph">Cidade: Santos - SP;</p>
+162632 - Pajador e Decimista
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/09/2019</p>
+SARAGUASSU PINTO NERI
 
-<p class="dou-paragraph">162632 - Pajador e Decimista</p>
+CNPJ/CPF: 956.756.630-53
 
-<p class="dou-paragraph">SARAGUASSU PINTO NERI</p>
+Cidade: Taquara - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 956.756.630-53</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Taquara - RS;</p>
+164152 - Pampa 70 Anos - Um voo pelas Coxilhas da História
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 05.636.026/0001-44
 
-<p class="dou-paragraph">164152 - Pampa 70 Anos - Um voo pelas Coxilhas da História</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.636.026/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163790 - Pantaneiro - O Homem das Águas (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.271.062/0001-51
 
-<p class="dou-paragraph">163790 - Pantaneiro - O Homem das Águas (título provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.271.062/0001-51</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+162493 - Paradisus - Publicação de Livro e Exposição
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 220.959.423-53
 
-<p class="dou-paragraph">162493 - Paradisus - Publicação de Livro e Exposição</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 220.959.423-53</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+162307 - PARALIMPÍADAS BRASIL 2016 - GARRA, UNIÃO E SUPERAÇÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Instituto de Artes do Brasil
 
-<p class="dou-paragraph">162307 - PARALIMPÍADAS BRASIL 2016 - GARRA, UNIÃO E SUPERAÇÃO</p>
+CNPJ/CPF: 02.890.088/0001-90
 
-<p class="dou-paragraph">Instituto de Artes do Brasil</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.890.088/0001-90</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185247 - Parque Estadual do Pico do Itambé: natureza & cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Bruno Campos Guilarducci - ME
 
-<p class="dou-paragraph">185247 - Parque Estadual do Pico do Itambé: natureza &amp; cultura</p>
+CNPJ/CPF: 17.759.066/0001-62
 
-<p class="dou-paragraph">Bruno Campos Guilarducci - ME</p>
+Cidade: Santos Dumont - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.759.066/0001-62</p>
+Prazo de Captação: 01/01/2019 à 03/06/2019
 
-<p class="dou-paragraph">Cidade: Santos Dumont - MG;</p>
+1510532 - Parques Nacionais Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 03/06/2019</p>
+Stock Adventure Imagens e Editorial Ltda
 
-<p class="dou-paragraph">1510532 - Parques Nacionais Brasil</p>
+CNPJ/CPF: 15.708.983/0001-92
 
-<p class="dou-paragraph">Stock Adventure Imagens e Editorial Ltda</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.708.983/0001-92</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+159470 - Pelos Caminhos de Lapinha da Serra
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 057.155.526-80
 
-<p class="dou-paragraph">159470 - Pelos Caminhos de Lapinha da Serra</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 057.155.526-80</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+185312 - Personagens Ilustres
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+Edilson Luiz da Silva
 
-<p class="dou-paragraph">185312 - Personagens Ilustres</p>
+CNPJ/CPF: 994.041.334-34
 
-<p class="dou-paragraph">Edilson Luiz da Silva</p>
+Cidade: - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 994.041.334-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PE;</p>
+185781 - Petrópolis - Uma cidade musical
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+5FIVE COMUNICACAO & CULTURA LTDA
 
-<p class="dou-paragraph">185781 - Petrópolis - Uma cidade musical</p>
+CNPJ/CPF: 18.527.858/0001-74
 
-<p class="dou-paragraph">5FIVE COMUNICACAO &amp; CULTURA LTDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.527.858/0001-74</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+170558 - Pintando a Liberdade: A revolução atrás das grades que deu certo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 19.315.056/0001-63
 
-<p class="dou-paragraph">170558 - Pintando a Liberdade: A revolução atrás das grades que deu certo</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.315.056/0001-63</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+163606 - Plantando Vida II
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS H.MADIA PRODUCOES -ME
 
-<p class="dou-paragraph">163606 - Plantando Vida II</p>
+CNPJ/CPF: 09.522.225/0001-82
 
-<p class="dou-paragraph">CARLOS H.MADIA PRODUCOES -ME</p>
+Cidade: Sorocaba - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.522.225/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Sorocaba - SP;</p>
+164463 - Plataforma digital do livro Aos Trancos e Barrancos, como o Brasil deu no que deu
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.611.780/0001-79
 
-<p class="dou-paragraph">164463 - Plataforma digital do livro Aos Trancos e Barrancos, como o Brasil deu no que deu</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.611.780/0001-79</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+1510927 - POESIA INCRÍVEL - Prêmio Literário
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Lucas Maroca de Castro
 
-<p class="dou-paragraph">1510927 - POESIA INCRÍVEL - Prêmio Literário</p>
+CNPJ/CPF: 065.473.226-45
 
-<p class="dou-paragraph">Lucas Maroca de Castro</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 065.473.226-45</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+160183 - POR ONDE ANDEI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+EDITORA CULTURA VIVA - EIRELI - EPP
 
-<p class="dou-paragraph">160183 - POR ONDE ANDEI</p>
+CNPJ/CPF: 21.314.808/0001-13
 
-<p class="dou-paragraph">EDITORA CULTURA VIVA - EIRELI - EPP</p>
+Cidade: Cotia - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 21.314.808/0001-13</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Cotia - SP;</p>
+185544 - Portal FWA - Centro de Memória e Biblioteca
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 07.260.706/0001-31
 
-<p class="dou-paragraph">185544 - Portal FWA - Centro de Memória e Biblioteca</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.260.706/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+184928 - Porto Novo: Memórias e Trajetórias de Pioneiros
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Leandro Mayer
 
-<p class="dou-paragraph">184928 - Porto Novo: Memórias e Trajetórias de Pioneiros</p>
+CNPJ/CPF: 004.558.610-13
 
-<p class="dou-paragraph">Leandro Mayer</p>
+Cidade: Itapiranga - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 004.558.610-13</p>
+Prazo de Captação: 01/01/2019 à 27/12/2019
 
-<p class="dou-paragraph">Cidade: Itapiranga - SC;</p>
+163362 - POTREIRO DE GUAXOS-
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 27/12/2019</p>
+SFERARP - Editora de Artes Ltda.
 
-<p class="dou-paragraph">163362 - POTREIRO DE GUAXOS-</p>
+CNPJ/CPF: 07.900.823/0001-12
 
-<p class="dou-paragraph">SFERARP - Editora de Artes Ltda.</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.900.823/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185989 - Projeto Chama Maré
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Joema Carvalho
 
-<p class="dou-paragraph">185989 - Projeto Chama Maré</p>
+CNPJ/CPF: 017.333.609-48
 
-<p class="dou-paragraph">Joema Carvalho</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 017.333.609-48</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+186267 - PROJETO CULTURAL PAIXÃO PELA LITERATURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOAO RICARDO PEREIRA RUDNISKI
 
-<p class="dou-paragraph">186267 - PROJETO CULTURAL PAIXÃO PELA LITERATURA</p>
+CNPJ/CPF: 070.146.479-89
 
-<p class="dou-paragraph">JOAO RICARDO PEREIRA RUDNISKI</p>
+Cidade: Arapongas - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 070.146.479-89</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Arapongas - PR;</p>
+164988 - PROJETO DE DIGITALIZAÇÃO DO ACERVO DE VINICIUS DE MORAES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.161.515/0001-97
 
-<p class="dou-paragraph">164988 - PROJETO DE DIGITALIZAÇÃO DO ACERVO DE VINICIUS DE MORAES</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.161.515/0001-97</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+151981 - Projeto Levels
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 69.127.793/0001-00
 
-<p class="dou-paragraph">151981 - Projeto Levels</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 69.127.793/0001-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161432 - Projeto O Aço e o Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.658.211/0001-32
 
-<p class="dou-paragraph">161432 - Projeto O Aço e o Brasil</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.658.211/0001-32</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+185763 - Projeto Retratos da Vida no Alto Tietê 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+INSTITUTO THADEU JOSE DE MORAES
 
-<p class="dou-paragraph">185763 - Projeto Retratos da Vida no Alto Tietê 2019</p>
+CNPJ/CPF: 10.558.261/0001-85
 
-<p class="dou-paragraph">INSTITUTO THADEU JOSE DE MORAES</p>
+Cidade: Suzano - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.558.261/0001-85</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">Cidade: Suzano - SP;</p>
+162474 - PROJETO TODO LIVRO É UMA VIAGEM
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+INSTITUTO BECEI
 
-<p class="dou-paragraph">162474 - PROJETO TODO LIVRO É UMA VIAGEM</p>
+CNPJ/CPF: 19.631.320/0001-78
 
-<p class="dou-paragraph">INSTITUTO BECEI</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.631.320/0001-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164878 - Publicação da obra Estilo e Redação
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Elysium Sociedade Cultural
 
-<p class="dou-paragraph">164878 - Publicação da obra Estilo e Redação</p>
+CNPJ/CPF: 81.907.552/0001-80
 
-<p class="dou-paragraph">Elysium Sociedade Cultural</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">CNPJ/CPF: 81.907.552/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+185108 - Publicação de Livro Infantojuvenil com o nome: Jone Barter
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+RONDINELLE DA SILVA FERREIRA
 
-<p class="dou-paragraph">185108 - Publicação de Livro Infantojuvenil com o nome: Jone Barter</p>
+CNPJ/CPF: 080.391.376-16
 
-<p class="dou-paragraph">RONDINELLE DA SILVA FERREIRA</p>
+Cidade: Caratinga - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 080.391.376-16</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Caratinga - MG;</p>
+162224 - Publicação do livro Apucarana em Fotos e Versos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Identidade Marketing Cultural e Responsabilidade Social Eireli
 
-<p class="dou-paragraph">162224 - Publicação do livro Apucarana em Fotos e Versos</p>
+CNPJ/CPF: 15.191.246/0001-65
 
-<p class="dou-paragraph">Identidade Marketing Cultural e Responsabilidade Social Eireli</p>
+Cidade: Apucarana - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.191.246/0001-65</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">Cidade: Apucarana - PR;</p>
+165058 - Publicação do livros com o diagnóstico cultural dos 19 Municípios da AMUNOP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+CNPJ/CPF: 08.911.053/0001-76
 
-<p class="dou-paragraph">165058 - Publicação do livros com o diagnóstico cultural dos 19 Municípios da AMUNOP</p>
+Cidade: Apucarana - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.911.053/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Apucarana - PR;</p>
+185550 - Quebrando Algemas para Libertar a Mente
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ALEX DE SOUZA MAGALHAES
 
-<p class="dou-paragraph">185550 - Quebrando Algemas para Libertar a Mente</p>
+CNPJ/CPF: 259.401.318-83
 
-<p class="dou-paragraph">ALEX DE SOUZA MAGALHAES</p>
+Cidade: Porto Ferreira - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 259.401.318-83</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Ferreira - SP;</p>
+164361 - Queijo da Canastra: seus mestres e histórias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+NITRO IMAGENS LTDA - ME
 
-<p class="dou-paragraph">164361 - Queijo da Canastra: seus mestres e histórias</p>
+CNPJ/CPF: 07.308.879/0001-82
 
-<p class="dou-paragraph">NITRO IMAGENS LTDA - ME</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.308.879/0001-82</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186162 - Quem te conhece? Ó Minas Gerais!
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+RAPHAEL ANTONIO BARBOSA SIMOES 05564635604
 
-<p class="dou-paragraph">186162 - Quem te conhece? Ó Minas Gerais!</p>
+CNPJ/CPF: 29.176.248/0001-90
 
-<p class="dou-paragraph">RAPHAEL ANTONIO BARBOSA SIMOES 05564635604</p>
+Cidade: Ouro Preto - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 29.176.248/0001-90</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Ouro Preto - MG;</p>
+163858 - RAFAEL CABEDA - Simbolo do Federalismo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SFERARP - Editora de Artes Ltda.
 
-<p class="dou-paragraph">163858 - RAFAEL CABEDA - Simbolo do Federalismo</p>
+CNPJ/CPF: 07.900.823/0001-12
 
-<p class="dou-paragraph">SFERARP - Editora de Artes Ltda.</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 07.900.823/0001-12</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+164295 - Realização da Primeira Festa Literária da Serra do Cipó - FLICIPÓ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Clarice de Araujo Sousa Fonseca
 
-<p class="dou-paragraph">164295 - Realização da Primeira Festa Literária da Serra do Cipó - FLICIPÓ</p>
+CNPJ/CPF: 030.659.296-78
 
-<p class="dou-paragraph">Clarice de Araujo Sousa Fonseca</p>
+Cidade: Jaboticatubas - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 030.659.296-78</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Jaboticatubas - MG;</p>
+161824 - Recicladinho Uma viagem Pelas Lendas Negrinho do Pastoreio
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+David Lucas Morais dos Reis
 
-<p class="dou-paragraph">161824 - Recicladinho Uma viagem Pelas Lendas Negrinho do Pastoreio</p>
+CNPJ/CPF: 449.093.358-46
 
-<p class="dou-paragraph">David Lucas Morais dos Reis</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 449.093.358-46</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186169 - Relíquias - Patrimônio Arquitetônico de Portugal e Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+JAIME FERNANDO CHIRIBOGA VITERI
 
-<p class="dou-paragraph">186169 - Relíquias - Patrimônio Arquitetônico de Portugal e Brasil</p>
+CNPJ/CPF: 929.088.537-87
 
-<p class="dou-paragraph">JAIME FERNANDO CHIRIBOGA VITERI</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">CNPJ/CPF: 929.088.537-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+185980 - Retratos - Caminhos da luz - por Bob Sousa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Roberto Bezzerra de Souza
 
-<p class="dou-paragraph">185980 - Retratos - Caminhos da luz - por Bob Sousa</p>
+CNPJ/CPF: 02.610.203/0001-25
 
-<p class="dou-paragraph">Roberto Bezzerra de Souza</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.610.203/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+161239 - RIO DE JANEIRO | IMAGENS DO CONTEMPORÂNEO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 33.641.663/0001-44
 
-<p class="dou-paragraph">161239 - RIO DE JANEIRO | IMAGENS DO CONTEMPORÂNEO</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 33.641.663/0001-44</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+184946 - Rio esportivo por natureza-águas
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &#x2013; EPP
 
-<p class="dou-paragraph">184946 - Rio esportivo por natureza-águas</p>
+CNPJ/CPF: 04.295.246/0001-99
 
-<p class="dou-paragraph">ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &amp;#x2013; EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.295.246/0001-99</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+164637 - Rio Visto de Cima
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+Produtora Rio de Arte e Cultura Ltda
 
-<p class="dou-paragraph">164637 - Rio Visto de Cima</p>
+CNPJ/CPF: 24.121.437/0001-41
 
-<p class="dou-paragraph">Produtora Rio de Arte e Cultura Ltda</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 24.121.437/0001-41</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185213 - Robert Scheidt
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Rafael Moraes De Marco
 
-<p class="dou-paragraph">185213 - Robert Scheidt</p>
+CNPJ/CPF: 154.976.648-14
 
-<p class="dou-paragraph">Rafael Moraes De Marco</p>
+Cidade: Campinas - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 154.976.648-14</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campinas - SP;</p>
+165035 - Saberes Antigos em Tempos Modernos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 760.773.578-04
 
-<p class="dou-paragraph">165035 - Saberes Antigos em Tempos Modernos</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 760.773.578-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+160555 - Sabores do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Produtora Canarinho de Arte e Cultura Ltda
 
-<p class="dou-paragraph">160555 - Sabores do Brasil</p>
+CNPJ/CPF: 23.322.064/0001-04
 
-<p class="dou-paragraph">Produtora Canarinho de Arte e Cultura Ltda</p>
+Cidade: Petrolina - PE;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.322.064/0001-04</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">Cidade: Petrolina - PE;</p>
+186138 - SAI DA BEIRA DA ESTRADA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 024.213.287-13
 
-<p class="dou-paragraph">186138 - SAI DA BEIRA DA ESTRADA</p>
+Cidade: Manaus - AM;
 
-<p class="dou-paragraph">CNPJ/CPF: 024.213.287-13</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Manaus - AM;</p>
+152118 - Samba: uma viagem além do quintal
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Sambar Cultura Arte & Publicidade
 
-<p class="dou-paragraph">152118 - Samba: uma viagem além do quintal</p>
+CNPJ/CPF: 19.432.843/0001-95
 
-<p class="dou-paragraph">Sambar Cultura Arte &amp; Publicidade</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 19.432.843/0001-95</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+185771 - Santa Catarina, berço da colonização italiana no Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+CNPJ/CPF: 81.600.231/0001-38
 
-<p class="dou-paragraph">185771 - Santa Catarina, berço da colonização italiana no Brasil</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 81.600.231/0001-38</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185627 - São Paulo Antes e Depois (nome provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MARIA MARCONDES DUPRAT CARDOSO ME
 
-<p class="dou-paragraph">185627 - São Paulo Antes e Depois (nome provisório)</p>
+CNPJ/CPF: 05.432.736/0001-52
 
-<p class="dou-paragraph">MARIA MARCONDES DUPRAT CARDOSO ME</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.432.736/0001-52</p>
+Prazo de Captação: 01/01/2019 à 04/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163381 - Serra da Bodoquena - História, Cultura e Natureza
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/12/2019</p>
+CNPJ/CPF: 37.224.458/0001-34
 
-<p class="dou-paragraph">163381 - Serra da Bodoquena - História, Cultura e Natureza</p>
+Cidade: Campo Grande - MS;
 
-<p class="dou-paragraph">CNPJ/CPF: 37.224.458/0001-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Campo Grande - MS;</p>
+162157 - Sertão Norte - Gastronomia e Cultura
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+LUMIAR PRODUCAO DE EVENTOS LTDA - ME
 
-<p class="dou-paragraph">162157 - Sertão Norte - Gastronomia e Cultura</p>
+CNPJ/CPF: 15.674.814/0001-89
 
-<p class="dou-paragraph">LUMIAR PRODUCAO DE EVENTOS LTDA - ME</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 15.674.814/0001-89</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+185617 - SONS E IMAGENS DA TERRA - CANTOS DE TRABALHO NO BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 01.764.496/0001-32
 
-<p class="dou-paragraph">185617 - SONS E IMAGENS DA TERRA - CANTOS DE TRABALHO NO BRASIL</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.764.496/0001-32</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+164885 - Sons e Sabores do Brasil
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Carlos Hamilton Martins Feltrin
 
-<p class="dou-paragraph">164885 - Sons e Sabores do Brasil</p>
+CNPJ/CPF: 01.472.044/0001-87
 
-<p class="dou-paragraph">Carlos Hamilton Martins Feltrin</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.472.044/0001-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+184935 - Tarso Marques - O Designer da Velocidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ONZE CULTURAL E EDITORA EIRELI - EPP
 
-<p class="dou-paragraph">184935 - Tarso Marques - O Designer da Velocidade</p>
+CNPJ/CPF: 23.502.907/0001-54
 
-<p class="dou-paragraph">ONZE CULTURAL E EDITORA EIRELI - EPP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.502.907/0001-54</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+163952 - Technology For Good Lab
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+COOPERATIVA DOS PRODUTORES CULTURAIS DO ESTADO DE SAO PAULO - COOPCESP
 
-<p class="dou-paragraph">163952 - Technology For Good Lab</p>
+CNPJ/CPF: 18.659.166/0001-80
 
-<p class="dou-paragraph">COOPERATIVA DOS PRODUTORES CULTURAIS DO ESTADO DE SAO PAULO - COOPCESP</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 18.659.166/0001-80</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185141 - Três arquitetos e uma cidade
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &#x2013; EPP
 
-<p class="dou-paragraph">185141 - Três arquitetos e uma cidade</p>
+CNPJ/CPF: 04.295.246/0001-99
 
-<p class="dou-paragraph">ANDREA JAKOBSSON ESTUDIO EDITORIAL LTDA &amp;#x2013; EPP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.295.246/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185350 - TRILHAS DA LEITURA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SYLVIO ALMEIDA ANDRADE
 
-<p class="dou-paragraph">185350 - TRILHAS DA LEITURA</p>
+CNPJ/CPF: 188.745.168-43
 
-<p class="dou-paragraph">SYLVIO ALMEIDA ANDRADE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 188.745.168-43</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+177518 - Um Dia no MUSEU NACIONAL ? 200 Anos de História
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+VILMA DE FATIMA NOGUEIRA
 
-<p class="dou-paragraph">177518 - Um Dia no MUSEU NACIONAL ? 200 Anos de História</p>
+CNPJ/CPF: 319.598.229-34
 
-<p class="dou-paragraph">VILMA DE FATIMA NOGUEIRA</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 319.598.229-34</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+165059 - UM VOO SOBRE AS CAPITAIS BRASILEIRAS (livros)
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.303.114/0001-36
 
-<p class="dou-paragraph">165059 - UM VOO SOBRE AS CAPITAIS BRASILEIRAS (livros)</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.303.114/0001-36</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163312 - Uma História Nota 10
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Francisco Roberto de Freitas
 
-<p class="dou-paragraph">163312 - Uma História Nota 10</p>
+CNPJ/CPF: 474.363.523-34
 
-<p class="dou-paragraph">Francisco Roberto de Freitas</p>
+Cidade: Teresina - PI;
 
-<p class="dou-paragraph">CNPJ/CPF: 474.363.523-34</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Teresina - PI;</p>
+164516 - UMA NOVA VISÃO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+ASSOCIACAO SAL & LUZ
 
-<p class="dou-paragraph">164516 - UMA NOVA VISÃO</p>
+CNPJ/CPF: 23.835.202/0001-59
 
-<p class="dou-paragraph">ASSOCIACAO SAL &amp; LUZ</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 23.835.202/0001-59</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+163962 - Vale do Itajaí - História, Cultura e Paisagens a beira do Rio Itajaí-Açú
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ERALDO SCHNAIDER
 
-<p class="dou-paragraph">163962 - Vale do Itajaí - História, Cultura e Paisagens a beira do Rio Itajaí-Açú</p>
+CNPJ/CPF: 624.526.069-87
 
-<p class="dou-paragraph">ERALDO SCHNAIDER</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 624.526.069-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+185511 - Vale do Tijucas & Costa Esmeralda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+PAIVA FOTOGRAFIAS LTDA ME
 
-<p class="dou-paragraph">185511 - Vale do Tijucas &amp; Costa Esmeralda</p>
+CNPJ/CPF: 81.553.182/0001-20
 
-<p class="dou-paragraph">PAIVA FOTOGRAFIAS LTDA ME</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 81.553.182/0001-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+185921 - Vales Imaginários: projetos para o Vale do Anhangabaú
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Pericles Varella Gomes
 
-<p class="dou-paragraph">185921 - Vales Imaginários: projetos para o Vale do Anhangabaú</p>
+CNPJ/CPF: 359.868.169-00
 
-<p class="dou-paragraph">Pericles Varella Gomes</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 359.868.169-00</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+161341 - Vasco da Gama Centro de Memória
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Pancultural Eventos e Projetos Culturais Ltda.
 
-<p class="dou-paragraph">161341 - Vasco da Gama Centro de Memória</p>
+CNPJ/CPF: 10.511.402/0001-04
 
-<p class="dou-paragraph">Pancultural Eventos e Projetos Culturais Ltda.</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 10.511.402/0001-04</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185377 - Vem Pra Orla
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+TRINDADE MARKETING ESPORTIVO E CULTURAL LTDA - ME
 
-<p class="dou-paragraph">185377 - Vem Pra Orla</p>
+CNPJ/CPF: 17.679.058/0001-06
 
-<p class="dou-paragraph">TRINDADE MARKETING ESPORTIVO E CULTURAL LTDA - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 17.679.058/0001-06</p>
+Prazo de Captação: 01/01/2019 à 18/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186270 - VIAGEM AO BRASIL DE POHL, SCHOTT E MIKAN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 18/10/2019</p>
+LEONARDO CERQUEIRA DE OLIVEIRA
 
-<p class="dou-paragraph">186270 - VIAGEM AO BRASIL DE POHL, SCHOTT E MIKAN</p>
+CNPJ/CPF: 044.665.957-63
 
-<p class="dou-paragraph">LEONARDO CERQUEIRA DE OLIVEIRA</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 044.665.957-63</p>
+Prazo de Captação: 01/12/2018 à 31/12/2018
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+185765 - VIK MUNIZ - HANDMADE (título provisório)
 
-<p class="dou-paragraph">Prazo de Captação: 01/12/2018 à 31/12/2018</p>
+EDITORA DE LIVROS COBOGO LTDA. - ME
 
-<p class="dou-paragraph">185765 - VIK MUNIZ - HANDMADE (título provisório)</p>
+CNPJ/CPF: 08.929.767/0001-01
 
-<p class="dou-paragraph">EDITORA DE LIVROS COBOGO LTDA. - ME</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.929.767/0001-01</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185659 - Vinhas, Paixões e Crimes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Apoena Produtos e projetos Culturais Ltda
 
-<p class="dou-paragraph">185659 - Vinhas, Paixões e Crimes</p>
+CNPJ/CPF: 09.370.219/0001-57
 
-<p class="dou-paragraph">Apoena Produtos e projetos Culturais Ltda</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.370.219/0001-57</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+163622 - Viventes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Marian Wolff Starosta
 
-<p class="dou-paragraph">163622 - Viventes</p>
+CNPJ/CPF: 401.707.050-72
 
-<p class="dou-paragraph">Marian Wolff Starosta</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 401.707.050-72</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185040 - XIII Bienal Internacional do Livro do Estado do Ceará - "As cidades e os livros"
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+INSTITUTO DRAGAO DO MAR
 
-<p class="dou-paragraph">185040 - XIII Bienal Internacional do Livro do Estado do Ceará - "As cidades e os livros"</p>
+CNPJ/CPF: 02.455.125/0001-31
 
-<p class="dou-paragraph">INSTITUTO DRAGAO DO MAR</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.455.125/0001-31</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+ÁREA: 9 MUSEUS E MEMÓRIA (Artigo 18 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+186236 - ACERVO DIGITAL DE PARTITURAS BRASILEIRAS
 
-<p class="dou-paragraph">ÁREA: 9 MUSEUS E MEMÓRIA (Artigo 18 , § 1º )</p>
+Instituto Musica Brasilis
 
-<p class="dou-paragraph">186236 - ACERVO DIGITAL DE PARTITURAS BRASILEIRAS</p>
+CNPJ/CPF: 11.024.672/0001-53
 
-<p class="dou-paragraph">Instituto Musica Brasilis</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 11.024.672/0001-53</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185827 - Acervo e Memória do Colégio Estadual do Paraná
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SERVICO SOCIAL AUTONOMO PARANAEDUCACAO
 
-<p class="dou-paragraph">185827 - Acervo e Memória do Colégio Estadual do Paraná</p>
+CNPJ/CPF: 02.392.034/0001-02
 
-<p class="dou-paragraph">SERVICO SOCIAL AUTONOMO PARANAEDUCACAO</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 02.392.034/0001-02</p>
+Prazo de Captação: 01/01/2019 à 30/08/2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+185613 - AGROMUSEU
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/08/2019</p>
+SOCIEDADE RURAL DE MARINGA
 
-<p class="dou-paragraph">185613 - AGROMUSEU</p>
+CNPJ/CPF: 77.935.567/0001-84
 
-<p class="dou-paragraph">SOCIEDADE RURAL DE MARINGA</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">CNPJ/CPF: 77.935.567/0001-84</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+185262 - Aquisição e doação de acervo para o Museu de Arte Moderna da Bahia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CAPIVARA EDITORA LTDA
 
-<p class="dou-paragraph">185262 - Aquisição e doação de acervo para o Museu de Arte Moderna da Bahia</p>
+CNPJ/CPF: 04.803.073/0001-72
 
-<p class="dou-paragraph">CAPIVARA EDITORA LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 04.803.073/0001-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+186284 - Cadastro Único de Barracões
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 846.732.067-20
 
-<p class="dou-paragraph">186284 - Cadastro Único de Barracões</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 846.732.067-20</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+186354 - Elaboração de projeto executivo e instalação de sistema de detecção, prevenção e combate a incêndio e pânico nas instalações do CNFCP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 01.059.983/0001-02
 
-<p class="dou-paragraph">186354 - Elaboração de projeto executivo e instalação de sistema de detecção, prevenção e combate a incêndio e pânico nas instalações do CNFCP</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 01.059.983/0001-02</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185347 - Exposição Fla Memória - ANO I
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+MUDE BRASIL ADMINISTRACAO DE MUSEUS ESPORTIVOS LTDA
 
-<p class="dou-paragraph">185347 - Exposição Fla Memória - ANO I</p>
+CNPJ/CPF: 31.814.133/0001-25
 
-<p class="dou-paragraph">MUDE BRASIL ADMINISTRACAO DE MUSEUS ESPORTIVOS LTDA</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 31.814.133/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185633 - Flic - História e Memória
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.806.043/0001-70
 
-<p class="dou-paragraph">185633 - Flic - História e Memória</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 08.806.043/0001-70</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+186273 - Museu Aeroespacial: exposição Santos Dumont
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.431.360/0001-61
 
-<p class="dou-paragraph">186273 - Museu Aeroespacial: exposição Santos Dumont</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 05.431.360/0001-61</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185375 - MUSEU DO IPIRANGA EM FESTA 2019
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 68.314.830/0001-27
 
-<p class="dou-paragraph">185375 - MUSEU DO IPIRANGA EM FESTA 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 68.314.830/0001-27</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185453 - Museu Visconde Vivo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 96.760.418/0001-76
 
-<p class="dou-paragraph">185453 - Museu Visconde Vivo</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">CNPJ/CPF: 96.760.418/0001-76</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+186171 - Novos imigrantes: a cultura latino-americana na cidade de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JULIA ANDRADE RANTIGUERI
 
-<p class="dou-paragraph">186171 - Novos imigrantes: a cultura latino-americana na cidade de São Paulo</p>
+CNPJ/CPF: 439.224.298-66
 
-<p class="dou-paragraph">JULIA ANDRADE RANTIGUERI</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">CNPJ/CPF: 439.224.298-66</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+185433 - Plano Anual do Museu de Polícia Militar de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+ASSOCIACAO MUSEU DE POLICIA MILITAR DE SAO PAULO
 
-<p class="dou-paragraph">185433 - Plano Anual do Museu de Polícia Militar de São Paulo</p>
+CNPJ/CPF: 28.739.899/0001-88
 
-<p class="dou-paragraph">ASSOCIACAO MUSEU DE POLICIA MILITAR DE SAO PAULO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 28.739.899/0001-88</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186339 - PRESERVAÇÃO E DIFUSÃO DO PATRIMÔNIO FERROVIÁRIO DE SANTA BÁRBARA D´OESTE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 56.720.774/0001-41
 
-<p class="dou-paragraph">186339 - PRESERVAÇÃO E DIFUSÃO DO PATRIMÔNIO FERROVIÁRIO DE SANTA BÁRBARA D´OESTE</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 56.720.774/0001-41</p>
+Prazo de Captação: 01/01/2019 à 06/09/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+185173 - Rede de Museus-Casas Literários de São Paulo
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 06/09/2019</p>
+POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA
 
-<p class="dou-paragraph">185173 - Rede de Museus-Casas Literários de São Paulo</p>
+CNPJ/CPF: 00.894.851/0001-25
 
-<p class="dou-paragraph">POIESIS - INSTITUTO DE APOIO A CULTURA, A LINGUA E A LITERATURA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CNPJ/CPF: 00.894.851/0001-25</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+186308 - Seminário Internacional Cultura e Educação: Parceria que faz História
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+SERVICO SOCIAL DA INDUSTRIA, DEPARTAMENTO REGIONAL DE MINAS GERAIS (SESI / DRMG)
 
-<p class="dou-paragraph">186308 - Seminário Internacional Cultura e Educação: Parceria que faz História</p>
+CNPJ/CPF: 03.773.834/0124-87
 
-<p class="dou-paragraph">SERVICO SOCIAL DA INDUSTRIA, DEPARTAMENTO REGIONAL DE MINAS GERAIS (SESI / DRMG)</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 03.773.834/0124-87</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+185272 - Social Futebol Clube: pesquisa, levantamento de informação, organização e formação de acervo e documentação museológica.
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+JOSE FERNANDO DE CARVALHO PIRES
 
-<p class="dou-paragraph">185272 - Social Futebol Clube: pesquisa, levantamento de informação, organização e formação de acervo e documentação museológica.</p>
+CNPJ/CPF: 374.404.706-72
 
-<p class="dou-paragraph">JOSE FERNANDO DE CARVALHO PIRES</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">CNPJ/CPF: 374.404.706-72</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+186241 - Space Adventure, 50 anos do Homem na Lua
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+2 SHARE PRODUCOES E REPRESENTACOES EIRELI
 
-<p class="dou-paragraph">186241 - Space Adventure, 50 anos do Homem na Lua</p>
+CNPJ/CPF: 27.736.004/0001-99
 
-<p class="dou-paragraph">2 SHARE PRODUCOES E REPRESENTACOES EIRELI</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">CNPJ/CPF: 27.736.004/0001-99</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+184934 - Viola dos Campos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.047.330/0001-07
 
-<p class="dou-paragraph">184934 - Viola dos Campos</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">CNPJ/CPF: 09.047.330/0001-07</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+## ANEXO II — ÁREA: 3 MÚSICA (Artigo 26 , § 1º )
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+185798 - 100 Anos do Grupo Terno de Reis Família Dias
 
-<p class="dou-paragraph">ANEXO II</p>
+CNPJ/CPF: 066.230.699-68
 
-<p class="dou-paragraph">ÁREA: 3 MÚSICA (Artigo 26 , § 1º )</p>
+Cidade: Blumenau - SC;
 
-<p class="dou-paragraph">185798 - 100 Anos do Grupo Terno de Reis Família Dias</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 066.230.699-68</p>
+185799 - CURTA CANOA CULTURAL CARNAVAL 2019
 
-<p class="dou-paragraph">Cidade: Blumenau - SC;</p>
+CNPJ/CPF: 07.895.292/0001-17
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">185799 - CURTA CANOA CULTURAL CARNAVAL 2019</p>
+Prazo de Captação: 01/01/2019 à 06/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 07.895.292/0001-17</p>
+185945 - PRODUÇÃO DE CD E VIDEOCLIPE - BANDA VEMARES
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+MARCUS VINICIUS LOPES PIMENTEL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 06/06/2019</p>
+CNPJ/CPF: 048.914.201-03
 
-<p class="dou-paragraph">185945 - PRODUÇÃO DE CD E VIDEOCLIPE - BANDA VEMARES</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">MARCUS VINICIUS LOPES PIMENTEL</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 048.914.201-03</p>
+185500 - Tributo a Belchior
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+JOSE JACSON MARTINS MOREIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 252.516.356-72
 
-<p class="dou-paragraph">185500 - Tributo a Belchior</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">JOSE JACSON MARTINS MOREIRA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 252.516.356-72</p>
+185063 - 100 ANOS RÁDIO CLUBE
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+AZEVEDO PRODUCOES CINEMATOGRAFICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.367.994/0001-30
 
-<p class="dou-paragraph">185063 - 100 ANOS RÁDIO CLUBE</p>
+Cidade: Gameleira - PE;
 
-<p class="dou-paragraph">AZEVEDO PRODUCOES CINEMATOGRAFICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 01/05/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.367.994/0001-30</p>
+160643 - 12º ENCONTRO DE MULHERES PAGUE MENOS
 
-<p class="dou-paragraph">Cidade: Gameleira - PE;</p>
+CNPJ/CPF: 01.525.817/0001-46
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/05/2019</p>
+Cidade: Fortaleza - CE;
 
-<p class="dou-paragraph">160643 - 12º ENCONTRO DE MULHERES PAGUE MENOS</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 01.525.817/0001-46</p>
+185244 - 15º Festival Gastronômico de Pomerode - SC
 
-<p class="dou-paragraph">Cidade: Fortaleza - CE;</p>
+ASSOCIACAO VISITE POMERODE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.078.907/0001-90
 
-<p class="dou-paragraph">185244 - 15º Festival Gastronômico de Pomerode - SC</p>
+Cidade: Pomerode - SC;
 
-<p class="dou-paragraph">ASSOCIACAO VISITE POMERODE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 11.078.907/0001-90</p>
+161249 - 80 Bençãos Baden Powell
 
-<p class="dou-paragraph">Cidade: Pomerode - SC;</p>
+VFC/RIO MARKETING CULTURAL LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.297.469/0001-95
 
-<p class="dou-paragraph">161249 - 80 Bençãos Baden Powell</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">VFC/RIO MARKETING CULTURAL LTDA</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.297.469/0001-95</p>
+165089 - A Cidade Conversa
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 086.227.966-63
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">165089 - A Cidade Conversa</p>
+Prazo de Captação: 01/01/2019 à 29/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 086.227.966-63</p>
+160840 - A RODA - Festival de ideias para um mundo melhor
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+CNPJ/CPF: 16.978.209/0001-64
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/12/2019</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">160840 - A RODA - Festival de ideias para um mundo melhor</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 16.978.209/0001-64</p>
+186347 - ACDC In Concert
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+MORGANA DENISE SCHVETLER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 075.655.339-39
 
-<p class="dou-paragraph">186347 - ACDC In Concert</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">MORGANA DENISE SCHVETLER</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 075.655.339-39</p>
+185256 - Acústico no Araguaia
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+ANTONIO ALVES DE OLIVEIRA FILHO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 304.052.111-04
 
-<p class="dou-paragraph">185256 - Acústico no Araguaia</p>
+Cidade: Itiquira - MT;
 
-<p class="dou-paragraph">ANTONIO ALVES DE OLIVEIRA FILHO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 304.052.111-04</p>
+164368 - Anelis Assumpção - Glândulas à Doré (titulo temporário)
 
-<p class="dou-paragraph">Cidade: Itiquira - MT;</p>
+CNPJ/CPF: 14.362.936/0001-77
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">164368 - Anelis Assumpção - Glândulas à Doré (titulo temporário)</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 14.362.936/0001-77</p>
+1310856 - APRESENTAÇÃO CULTURAL SAMUEL E GREICE
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 14.658.142/0001-55
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Luzerna - SC;
 
-<p class="dou-paragraph">1310856 - APRESENTAÇÃO CULTURAL SAMUEL E GREICE</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 14.658.142/0001-55</p>
+170475 - Arrasta Lata
 
-<p class="dou-paragraph">Cidade: Luzerna - SC;</p>
+CNPJ/CPF: 43.082.197/0001-68
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">170475 - Arrasta Lata</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 43.082.197/0001-68</p>
+162282 - AS PETITAS
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+DANIELA ERNESTO PEREIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 183.211.158-02
 
-<p class="dou-paragraph">162282 - AS PETITAS</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">DANIELA ERNESTO PEREIRA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 183.211.158-02</p>
+185828 - Augusto & Rafael
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+AUGUSTO KNOB
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 033.939.850-78
 
-<p class="dou-paragraph">185828 - Augusto &amp; Rafael</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">AUGUSTO KNOB</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 033.939.850-78</p>
+186346 - Babi Souza & Planeta Banana
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+CELIO DOS SANTOS MERELES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 019.795.627-09
 
-<p class="dou-paragraph">186346 - Babi Souza &amp; Planeta Banana</p>
+Cidade: - ES;
 
-<p class="dou-paragraph">CELIO DOS SANTOS MERELES</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 019.795.627-09</p>
+163280 - Bloco Djalma de Todas as Tribos/ I Desfile do Trio Eletrico Carnatal 2016
 
-<p class="dou-paragraph">Cidade: - ES;</p>
+CNPJ/CPF: 13.141.854/0001-30
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Natal - RN;
 
-<p class="dou-paragraph">163280 - Bloco Djalma de Todas as Tribos/ I Desfile do Trio Eletrico Carnatal 2016</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 13.141.854/0001-30</p>
+186349 - Bloco do Amor
 
-<p class="dou-paragraph">Cidade: Natal - RN;</p>
+CNPJ/CPF: 00.756.404/0001-00
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">186349 - Bloco do Amor</p>
+Prazo de Captação: 01/01/2019 à 14/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 00.756.404/0001-00</p>
+160603 - Brasileira Seis e Meia - O Caminho da Música 2ª edição
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+PERIANDRO CORDEIRO NOGUEIRA - EPP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 14/07/2019</p>
+CNPJ/CPF: 96.660.428/0001-30
 
-<p class="dou-paragraph">160603 - Brasileira Seis e Meia - O Caminho da Música 2ª edição</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">PERIANDRO CORDEIRO NOGUEIRA - EPP</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 96.660.428/0001-30</p>
+162018 - CANDYALL E TAL - 2º Festival de Arte Urbana
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 03.464.002/0001-20
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">162018 - CANDYALL E TAL - 2º Festival de Arte Urbana</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 03.464.002/0001-20</p>
+185332 - Cantor Júnior Baruc
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+Lucas Cavalcante Silva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 407.917.128-50
 
-<p class="dou-paragraph">185332 - Cantor Júnior Baruc</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">Lucas Cavalcante Silva</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 407.917.128-50</p>
+177533 - CARNAVAL 2018 - SANTA MARIA DA VITÓRIA-BAHIA
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+ALDEIR MORAES MENDES - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 34.367.235/0001-38
 
-<p class="dou-paragraph">177533 - CARNAVAL 2018 - SANTA MARIA DA VITÓRIA-BAHIA</p>
+Cidade: - BA;
 
-<p class="dou-paragraph">ALDEIR MORAES MENDES - ME</p>
+Prazo de Captação: 01/01/2019 à 31/01/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 34.367.235/0001-38</p>
+161465 - Casa de Fado em São Paulo - Festival de Fado e MPB
 
-<p class="dou-paragraph">Cidade: - BA;</p>
+CNPJ/CPF: 15.295.077/0001-03
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p>
+Cidade: Caieiras - SP;
 
-<p class="dou-paragraph">161465 - Casa de Fado em São Paulo - Festival de Fado e MPB</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 15.295.077/0001-03</p>
+164655 - CD E TURNE BANDA DIDÁTICOS
 
-<p class="dou-paragraph">Cidade: Caieiras - SP;</p>
+Hilquias de Carvalho Passos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 089.968.236-78
 
-<p class="dou-paragraph">164655 - CD E TURNE BANDA DIDÁTICOS</p>
+Cidade: Betim - MG;
 
-<p class="dou-paragraph">Hilquias de Carvalho Passos</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 089.968.236-78</p>
+186328 - CHICO AMADO E XODÓ - DVD DUAS VOZES E UMA SÓ EMOÇÃO
 
-<p class="dou-paragraph">Cidade: Betim - MG;</p>
+GRAVOMIX PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.969.002/0001-07
 
-<p class="dou-paragraph">186328 - CHICO AMADO E XODÓ - DVD DUAS VOZES E UMA SÓ EMOÇÃO</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">GRAVOMIX PRODUCOES ARTISTICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 16/09/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.969.002/0001-07</p>
+161866 - CINCO BUARQUES
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+CNPJ/CPF: 11.721.746/0001-00
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 16/09/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">161866 - CINCO BUARQUES</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 11.721.746/0001-00</p>
+185788 - Circuito 4 Estações
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+WAGNER QUEIROZ DA CRUZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 042.665.096-42
 
-<p class="dou-paragraph">185788 - Circuito 4 Estações</p>
+Cidade: Sarzedo - MG;
 
-<p class="dou-paragraph">WAGNER QUEIROZ DA CRUZ</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 042.665.096-42</p>
+1511266 - Circuito Cultural nas Escolas: Canções e Histórias do Brasil Profundo
 
-<p class="dou-paragraph">Cidade: Sarzedo - MG;</p>
+Carlos Augusto de Farias
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 253.410.816-68
 
-<p class="dou-paragraph">1511266 - Circuito Cultural nas Escolas: Canções e Histórias do Brasil Profundo</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">Carlos Augusto de Farias</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 253.410.816-68</p>
+185820 - Concertos Didáticos
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+EDER JORGE OLIVEIRA DOS SANTOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 057.126.507-38
 
-<p class="dou-paragraph">185820 - Concertos Didáticos</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">EDER JORGE OLIVEIRA DOS SANTOS</p>
+Prazo de Captação: 01/01/2019 à 30/01/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 057.126.507-38</p>
+185670 - CriaAtiva Colônia de Férias Musical
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+NO AR COMUNICACAO MARKETING E PROMOCOES LTDA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/01/2019</p>
+CNPJ/CPF: 08.155.131/0001-50
 
-<p class="dou-paragraph">185670 - CriaAtiva Colônia de Férias Musical</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">NO AR COMUNICACAO MARKETING E PROMOCOES LTDA - ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 08.155.131/0001-50</p>
+185947 - Desfile do Bloco Lua Vai 2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+PARDIEIRO CULTURAL - ARTISTICO E AUDIOVISUAL LTDA. - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 09.100.032/0001-33
 
-<p class="dou-paragraph">185947 - Desfile do Bloco Lua Vai 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">PARDIEIRO CULTURAL - ARTISTICO E AUDIOVISUAL LTDA. - ME</p>
+Prazo de Captação: 01/01/2019 à 04/03/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 09.100.032/0001-33</p>
+185062 - Disco Mariana Aydar - Veia Nordestina
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+LFMAISC PRODUCOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/03/2019</p>
+CNPJ/CPF: 08.303.856/0001-48
 
-<p class="dou-paragraph">185062 - Disco Mariana Aydar - Veia Nordestina</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">LFMAISC PRODUCOES ARTISTICAS LTDA</p>
+Prazo de Captação: 01/01/2019 à 20/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 08.303.856/0001-48</p>
+160828 - Doze Quadros Musicais
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 28.317.949/0001-39
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 20/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">160828 - Doze Quadros Musicais</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 28.317.949/0001-39</p>
+164613 - DvD Banda Bicho Solto
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 24.557.008/0001-11
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">164613 - DvD Banda Bicho Solto</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 24.557.008/0001-11</p>
+185498 - DVD DELMIR E DELMON
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+GRAVOMIX PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.969.002/0001-07
 
-<p class="dou-paragraph">185498 - DVD DELMIR E DELMON</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">GRAVOMIX PRODUCOES ARTISTICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.969.002/0001-07</p>
+186287 - DVD e Turnê Jéssica Rodrigues
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+GRAVOMIX PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.969.002/0001-07
 
-<p class="dou-paragraph">186287 - DVD e Turnê Jéssica Rodrigues</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">GRAVOMIX PRODUCOES ARTISTICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 12/09/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.969.002/0001-07</p>
+185055 - DVD TAMYRES DE ANDRADE
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+NEIDE BERGMANN DE ANDRADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 12/09/2019</p>
+CNPJ/CPF: 052.053.829-37
 
-<p class="dou-paragraph">185055 - DVD TAMYRES DE ANDRADE</p>
+Cidade: Indaial - SC;
 
-<p class="dou-paragraph">NEIDE BERGMANN DE ANDRADE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 052.053.829-37</p>
+186350 - DVD Victor & Diogo 2019
 
-<p class="dou-paragraph">Cidade: Indaial - SC;</p>
+V E D SHOW BUSINESS - PRODUCAO MUSICAL LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 29.455.704/0001-30
 
-<p class="dou-paragraph">186350 - DVD Victor &amp; Diogo 2019</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">V E D SHOW BUSINESS - PRODUCAO MUSICAL LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 29.455.704/0001-30</p>
+185552 - ECE Som Itália
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+ELIZABETH SALAORNI SAPIENZA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 103.814.408-69
 
-<p class="dou-paragraph">185552 - ECE Som Itália</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">ELIZABETH SALAORNI SAPIENZA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 103.814.408-69</p>
+170051 - EDNARDO - Circulação de Shows
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 27.914.290/0001-35
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">170051 - EDNARDO - Circulação de Shows</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 27.914.290/0001-35</p>
+185817 - Elaboração de Material Artístico na Modalidade Musical
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+MATEUS HENRIQUE BATISTA DE REZENDE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 112.469.336-08
 
-<p class="dou-paragraph">185817 - Elaboração de Material Artístico na Modalidade Musical</p>
+Cidade: Ouro Branco - MG;
 
-<p class="dou-paragraph">MATEUS HENRIQUE BATISTA DE REZENDE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 112.469.336-08</p>
+185946 - ENCONTRO MINAS NA MPB - XII EDIÇÃO
 
-<p class="dou-paragraph">Cidade: Ouro Branco - MG;</p>
+CNPJ/CPF: 451.802.296-34
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">185946 - ENCONTRO MINAS NA MPB - XII EDIÇÃO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 451.802.296-34</p>
+161444 - Espelho de Maria
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+CNPJ/CPF: 28.317.949/0001-39
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">161444 - Espelho de Maria</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 28.317.949/0001-39</p>
+185353 - Eu Vivo Música - São Luís
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+MAXLOW CARVALHO FURTADO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 452.858.023-34
 
-<p class="dou-paragraph">185353 - Eu Vivo Música - São Luís</p>
+Cidade: - MA;
 
-<p class="dou-paragraph">MAXLOW CARVALHO FURTADO</p>
+Prazo de Captação: 01/01/2019 à 30/01/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 452.858.023-34</p>
+186292 - EXTRAVIOS
 
-<p class="dou-paragraph">Cidade: - MA;</p>
+CNPJ/CPF: 07.228.339/0001-99
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/01/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">186292 - EXTRAVIOS</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 07.228.339/0001-99</p>
+185787 - Fernando Rios
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+SANTA NUNES DE LIMA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 139.139.168-30
 
-<p class="dou-paragraph">185787 - Fernando Rios</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">SANTA NUNES DE LIMA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 139.139.168-30</p>
+185331 - Festival Arraiá Galinho - 30 anos
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 18.526.698/0001-49
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">185331 - Festival Arraiá Galinho - 30 anos</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.526.698/0001-49</p>
+154053 - FESTIVAL DE MÚSICA MPB DE SAPUCAIA DO SUL
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 723.009.060-15
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Sapucaia do Sul - RS;
 
-<p class="dou-paragraph">154053 - FESTIVAL DE MÚSICA MPB DE SAPUCAIA DO SUL</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 723.009.060-15</p>
+1510212 - Festival Interativo da Canção Latino Americana- Interfest
 
-<p class="dou-paragraph">Cidade: Sapucaia do Sul - RS;</p>
+CNPJ/CPF: 15.141.247/0001-03
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">1510212 - Festival Interativo da Canção Latino Americana- Interfest</p>
+Prazo de Captação: 01/01/2019 à 30/09/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 15.141.247/0001-03</p>
+185804 - FESTIVAL NOVAS BANDAS 2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 05.592.215/0001-62
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/09/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">185804 - FESTIVAL NOVAS BANDAS 2019</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.592.215/0001-62</p>
+165030 - FESTIVAL PALAVRA CANTADA DE MÚSICA INFANTIL
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 71.959.159/0001-86
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">165030 - FESTIVAL PALAVRA CANTADA DE MÚSICA INFANTIL</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 71.959.159/0001-86</p>
+185795 - Festival Tião Carreiro
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+RAFAEL KIIFFNER DOS SANTOS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 343.029.838-50
 
-<p class="dou-paragraph">185795 - Festival Tião Carreiro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">RAFAEL KIIFFNER DOS SANTOS</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 343.029.838-50</p>
+185351 - Fredson Louvor Pelo Brasil
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+FREDSON SOUZA DE ANDRADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 686.423.425-87
 
-<p class="dou-paragraph">185351 - Fredson Louvor Pelo Brasil</p>
+Cidade: Feira de Santana - BA;
 
-<p class="dou-paragraph">FREDSON SOUZA DE ANDRADE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 686.423.425-87</p>
+165066 - FREVARTE- FREVO É ARTE FREVO É VIDA
 
-<p class="dou-paragraph">Cidade: Feira de Santana - BA;</p>
+jose simao da silva
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 285.352.278-49
 
-<p class="dou-paragraph">165066 - FREVARTE- FREVO É ARTE FREVO É VIDA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">jose simao da silva</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 285.352.278-49</p>
+186345 - FUN MUSIC 2019 - FESTIVAL UNIVERSITÁRIO DE MÚSICA
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 10.396.119/0001-89
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">186345 - FUN MUSIC 2019 - FESTIVAL UNIVERSITÁRIO DE MÚSICA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 10.396.119/0001-89</p>
+170490 - Gauchesco e Brasileiro - Os Fagundes
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+Engenho da Arte Empreendimentos Culturais LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.672.116/0001-90
 
-<p class="dou-paragraph">170490 - Gauchesco e Brasileiro - Os Fagundes</p>
+Cidade: Cachoeirinha - RS;
 
-<p class="dou-paragraph">Engenho da Arte Empreendimentos Culturais LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.672.116/0001-90</p>
+158716 - George Arrunategui e Nova Dixie Band - Shows
 
-<p class="dou-paragraph">Cidade: Cachoeirinha - RS;</p>
+CNPJ/CPF: 531.600.886-34
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">158716 - George Arrunategui e Nova Dixie Band - Shows</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 531.600.886-34</p>
+186329 - Gidevaldo Vieira
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+GILDEVALDO VIEIRA COSTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 909.490.055-68
 
-<p class="dou-paragraph">186329 - Gidevaldo Vieira</p>
+Cidade: Camamu - BA;
 
-<p class="dou-paragraph">GILDEVALDO VIEIRA COSTA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 909.490.055-68</p>
+185792 - Gratidão
 
-<p class="dou-paragraph">Cidade: Camamu - BA;</p>
+MARCELO DOS SANTOS FERNANDES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 038.796.646-33
 
-<p class="dou-paragraph">185792 - Gratidão</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">MARCELO DOS SANTOS FERNANDES</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 038.796.646-33</p>
+153906 - Gravação de CD
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+John Kennedy de Jesus Pereira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 004.921.961-84
 
-<p class="dou-paragraph">153906 - Gravação de CD</p>
+Cidade: Formosa - GO;
 
-<p class="dou-paragraph">John Kennedy de Jesus Pereira</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 004.921.961-84</p>
+170585 - Gravação de CD/DVD e Tournée para Divulgação da Cantora Bete Borges
 
-<p class="dou-paragraph">Cidade: Formosa - GO;</p>
+ELCISEBETI BORGES CREMA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 979.035.746-04
 
-<p class="dou-paragraph">170585 - Gravação de CD/DVD e Tournée para Divulgação da Cantora Bete Borges</p>
+Cidade: Sacramento - MG;
 
-<p class="dou-paragraph">ELCISEBETI BORGES CREMA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 979.035.746-04</p>
+186285 - Gravação DVD - Jonn
 
-<p class="dou-paragraph">Cidade: Sacramento - MG;</p>
+Alan Humberto Fernandes
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 305.113.738-30
 
-<p class="dou-paragraph">186285 - Gravação DVD - Jonn</p>
+Cidade: Diadema - SP;
 
-<p class="dou-paragraph">Alan Humberto Fernandes</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 305.113.738-30</p>
+170143 - Gravação DVD da dupla Nathan Henrique e Gean
 
-<p class="dou-paragraph">Cidade: Diadema - SP;</p>
+CNPJ/CPF: 07.103.984/0001-85
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">170143 - Gravação DVD da dupla Nathan Henrique e Gean</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 07.103.984/0001-85</p>
+185328 - Gravação e Lançamento de Álbum Musical da Banda Área Rock
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+MARCELO DA SILVA SUZEGAN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 298.822.118-95
 
-<p class="dou-paragraph">185328 - Gravação e Lançamento de Álbum Musical da Banda Área Rock</p>
+Cidade: Americana - SP;
 
-<p class="dou-paragraph">MARCELO DA SILVA SUZEGAN</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 298.822.118-95</p>
+186293 - Gravação e Lançamento DVD Gláfira
 
-<p class="dou-paragraph">Cidade: Americana - SP;</p>
+CNPJ/CPF: 652.392.022-49
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">186293 - Gravação e Lançamento DVD Gláfira</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 652.392.022-49</p>
+185344 - HOLOGRAM - WHITNEY HOUSTON IN CONCERT
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+CNPJ/CPF: 13.172.646/0001-06
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">185344 - HOLOGRAM - WHITNEY HOUSTON IN CONCERT</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 13.172.646/0001-06</p>
+170431 - Idealização/Produção/Gravação/Divulgação do CD Nilo Ricar
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+JR7 GESTAO, PRODUCAO E EDITORA ARTISTICA MUSICAL EIRELI - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.569.934/0001-04
 
-<p class="dou-paragraph">170431 - Idealização/Produção/Gravação/Divulgação do CD Nilo Ricar</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">JR7 GESTAO, PRODUCAO E EDITORA ARTISTICA MUSICAL EIRELI - ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.569.934/0001-04</p>
+185056 - II Festival SOLAR - Cultura, Arte, Música
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+FELIPE MARCOS SILVERIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 075.742.256-05
 
-<p class="dou-paragraph">185056 - II Festival SOLAR - Cultura, Arte, Música</p>
+Cidade: Campestre - MG;
 
-<p class="dou-paragraph">FELIPE MARCOS SILVERIO</p>
+Prazo de Captação: 01/01/2019 à 04/04/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 075.742.256-05</p>
+186001 - INCENTIVO ID2 - LANÇAMENTOS 2019
 
-<p class="dou-paragraph">Cidade: Campestre - MG;</p>
+ANDERSON MIMOSO MODESTO QUINTANILHA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 04/04/2019</p>
+CNPJ/CPF: 274.256.788-70
 
-<p class="dou-paragraph">186001 - INCENTIVO ID2 - LANÇAMENTOS 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">ANDERSON MIMOSO MODESTO QUINTANILHA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 274.256.788-70</p>
+185054 - Innconstança Pereirx
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+Caroline Voigt
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 045.386.089-39
 
-<p class="dou-paragraph">185054 - Innconstança Pereirx</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">Caroline Voigt</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 045.386.089-39</p>
+170488 - Invasão Sertaneja
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+Tema Eventos Culturais Ltda
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 97.453.393/0001-20
 
-<p class="dou-paragraph">170488 - Invasão Sertaneja</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">Tema Eventos Culturais Ltda</p>
+Prazo de Captação: 01/01/2019 à 30/01/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 97.453.393/0001-20</p>
+185333 - Ipiabas Rock in Cover
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+Srgio Lus Nbrega de Oliveira
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/01/2019</p>
+CNPJ/CPF: 007.365.747-60
 
-<p class="dou-paragraph">185333 - Ipiabas Rock in Cover</p>
+Cidade: - RJ;
 
-<p class="dou-paragraph">Srgio Lus Nbrega de Oliveira</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 007.365.747-60</p>
+185551 - Jad Moreno
 
-<p class="dou-paragraph">Cidade: - RJ;</p>
+KATIA REGINA EUFRAZIO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 011.634.478-46
 
-<p class="dou-paragraph">185551 - Jad Moreno</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">KATIA REGINA EUFRAZIO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 011.634.478-46</p>
+160215 - Lázaro do Piauí, de Pai pra Filho.
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 066.798.893-91
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Teresina - PI;
 
-<p class="dou-paragraph">160215 - Lázaro do Piauí, de Pai pra Filho.</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 066.798.893-91</p>
+186291 - Literatura dá samba
 
-<p class="dou-paragraph">Cidade: Teresina - PI;</p>
+Felipe Lima Bernardino
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 392.281.758-00
 
-<p class="dou-paragraph">186291 - Literatura dá samba</p>
+Cidade: Suzano - SP;
 
-<p class="dou-paragraph">Felipe Lima Bernardino</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 392.281.758-00</p>
+185671 - LUCIANA MELLO - 35 ANOS DE CARREIRA
 
-<p class="dou-paragraph">Cidade: Suzano - SP;</p>
+BRANCO EVENTOS - EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 29.623.065/0001-75
 
-<p class="dou-paragraph">185671 - LUCIANA MELLO - 35 ANOS DE CARREIRA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">BRANCO EVENTOS - EIRELI</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 29.623.065/0001-75</p>
+1510919 - Madibahia
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 15.589.207/0001-10
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">1510919 - Madibahia</p>
+Prazo de Captação: 01/01/2019 à 31/05/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 15.589.207/0001-10</p>
+185669 - Marcelo Zion
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+MARCELO APARECIDO BATISTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/05/2019</p>
+CNPJ/CPF: 184.496.028-58
 
-<p class="dou-paragraph">185669 - Marcelo Zion</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">MARCELO APARECIDO BATISTA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 184.496.028-58</p>
+162569 - Marina Na Veia - espetáculos musicais e gravação de CD
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+Supersonic Producoes Artisticas LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.994.453/0001-83
 
-<p class="dou-paragraph">162569 - Marina Na Veia - espetáculos musicais e gravação de CD</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">Supersonic Producoes Artisticas LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 17.994.453/0001-83</p>
+185949 - MiniBig Festival
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+RKF RIO EMPREENDIMENTOS ARTISTICOS LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 23.033.777/0001-58
 
-<p class="dou-paragraph">185949 - MiniBig Festival</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">RKF RIO EMPREENDIMENTOS ARTISTICOS LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 23.033.777/0001-58</p>
+185794 - MORENA LIZ
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+ROSINEIA FERREIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 063.951.269-03
 
-<p class="dou-paragraph">185794 - MORENA LIZ</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">ROSINEIA FERREIRA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 063.951.269-03</p>
+164132 - MPB EVA
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+CNPJ/CPF: 40.390.429/0001-57
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">164132 - MPB EVA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 40.390.429/0001-57</p>
+160313 - Música Acessivel
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 03.823.768/0001-53
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">160313 - Música Acessivel</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 03.823.768/0001-53</p>
+185994 - Música com Letra
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+GLAUCIA MARIA DE ALMEIDA MOREIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 31.454.776/0001-05
 
-<p class="dou-paragraph">185994 - Música com Letra</p>
+Cidade: Santa Cruz do Sul - RS;
 
-<p class="dou-paragraph">GLAUCIA MARIA DE ALMEIDA MOREIRA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 31.454.776/0001-05</p>
+185668 - Musical Rayane Diniz e Luana
 
-<p class="dou-paragraph">Cidade: Santa Cruz do Sul - RS;</p>
+LUANA GABRIELA CANDIDO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 088.455.289-60
 
-<p class="dou-paragraph">185668 - Musical Rayane Diniz e Luana</p>
+Cidade: - PR;
 
-<p class="dou-paragraph">LUANA GABRIELA CANDIDO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 088.455.289-60</p>
+163324 - NALATA - Festival Internacional de Percussão
 
-<p class="dou-paragraph">Cidade: - PR;</p>
+CNPJ/CPF: 03.464.002/0001-20
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">163324 - NALATA - Festival Internacional de Percussão</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 03.464.002/0001-20</p>
+185801 - Nelson Goncalves - 100 anos de boemia com Márcio Gomes - Título Provisório
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+CNPJ/CPF: 12.078.777/0001-58
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">185801 - Nelson Goncalves - 100 anos de boemia com Márcio Gomes - Título Provisório</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 12.078.777/0001-58</p>
+153734 - NORDESTE IN NATURA
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 02.481.663/0001-09
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">153734 - NORDESTE IN NATURA</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 02.481.663/0001-09</p>
+185553 - O Soar do shophar
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+REGINA STELA LONTRA FONSECA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 759.970.967-34
 
-<p class="dou-paragraph">185553 - O Soar do shophar</p>
+Cidade: Campos dos Goytacazes - RJ;
 
-<p class="dou-paragraph">REGINA STELA LONTRA FONSECA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 759.970.967-34</p>
+186351 - O TEMPO
 
-<p class="dou-paragraph">Cidade: Campos dos Goytacazes - RJ;</p>
+STENIO MOURA DE ARAUJO NETO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 338.562.178-00
 
-<p class="dou-paragraph">186351 - O TEMPO</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">STENIO MOURA DE ARAUJO NETO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 338.562.178-00</p>
+185352 - Outra Chance
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+ALCIDES ULLER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 582.741.209-06
 
-<p class="dou-paragraph">185352 - Outra Chance</p>
+Cidade: Guaramirim - SC;
 
-<p class="dou-paragraph">ALCIDES ULLER</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 582.741.209-06</p>
+162565 - Palco Cultural
 
-<p class="dou-paragraph">Cidade: Guaramirim - SC;</p>
+CNPJ/CPF: 95.154.050/0001-30
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">162565 - Palco Cultural</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 95.154.050/0001-30</p>
+185330 - PÉ NA ESTRADA RONAN E RONEY
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+EDGAR JOELSON DE PAULA COSTA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 071.080.886-06
 
-<p class="dou-paragraph">185330 - PÉ NA ESTRADA RONAN E RONEY</p>
+Cidade: Pocrane - MG;
 
-<p class="dou-paragraph">EDGAR JOELSON DE PAULA COSTA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 071.080.886-06</p>
+161689 - PELOURINHO CULTURAL
 
-<p class="dou-paragraph">Cidade: Pocrane - MG;</p>
+NAVE ENTRETENIMENTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 17.742.787/0001-60
 
-<p class="dou-paragraph">161689 - PELOURINHO CULTURAL</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">NAVE ENTRETENIMENTO</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 17.742.787/0001-60</p>
+186343 - PIPOCA FESTIVAL
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+MOSTARDA PRODUCOES E EVENTOS LTDA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 18.381.709/0001-40
 
-<p class="dou-paragraph">186343 - PIPOCA FESTIVAL</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">MOSTARDA PRODUCOES E EVENTOS LTDA - ME</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.381.709/0001-40</p>
+185666 - Ponto de Encontro
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+RAVI GOMES ENGELHARDT BRASILEIRO 07912398961
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 18.392.991/0001-60
 
-<p class="dou-paragraph">185666 - Ponto de Encontro</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">RAVI GOMES ENGELHARDT BRASILEIRO 07912398961</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.392.991/0001-60</p>
+160407 - Por Amor
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+Eagle Eyes Eventos Culturais LTDA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.991.505/0001-19
 
-<p class="dou-paragraph">160407 - Por Amor</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">Eagle Eyes Eventos Culturais LTDA - ME</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 10.991.505/0001-19</p>
+185495 - POR ISSO EU VIM - Maíra Lemos
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+HAJALUME PRODUCOES LTDA. - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 21.348.122/0001-43
 
-<p class="dou-paragraph">185495 - POR ISSO EU VIM - Maíra Lemos</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">HAJALUME PRODUCOES LTDA. - ME</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 21.348.122/0001-43</p>
+186175 - PRODUÇÃO DE CD E DVD LOOK TO ME e FESTIVAL DE MÚSICA SOLIDÁRIA
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+RODRIGO BATISTA PINTO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+CNPJ/CPF: 375.666.308-65
 
-<p class="dou-paragraph">186175 - PRODUÇÃO DE CD E DVD LOOK TO ME e FESTIVAL DE MÚSICA SOLIDÁRIA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">RODRIGO BATISTA PINTO</p>
+Prazo de Captação: 01/01/2019 à 23/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 375.666.308-65</p>
+160035 - Produção do CD/DVD Washington - O Show Não Pode Parar
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+Washington Gomes de Sousa
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 23/07/2019</p>
+CNPJ/CPF: 028.478.941-01
 
-<p class="dou-paragraph">160035 - Produção do CD/DVD Washington - O Show Não Pode Parar</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">Washington Gomes de Sousa</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 028.478.941-01</p>
+185499 - Produção do CD/DVD/ Wal Neto & Lorenzi - Ao vivo
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+WALDINEI DE SOUZA RUIZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+CNPJ/CPF: 006.993.081-35
 
-<p class="dou-paragraph">185499 - Produção do CD/DVD/ Wal Neto &amp; Lorenzi - Ao vivo</p>
+Cidade: - MS;
 
-<p class="dou-paragraph">WALDINEI DE SOUZA RUIZ</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 006.993.081-35</p>
+186310 - Projeto Águas de Prata
 
-<p class="dou-paragraph">Cidade: - MS;</p>
+ESTUDIO E GRAVADORA ''FLAUTIN 55'' LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 04.341.963/0001-00
 
-<p class="dou-paragraph">186310 - Projeto Águas de Prata</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">ESTUDIO E GRAVADORA ''FLAUTIN 55'' LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.341.963/0001-00</p>
+185220 - PROJETO AUGUSTO E GUSTAVO
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+RAUL RIBEIRO DE ANDRADE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 392.804.528-86
 
-<p class="dou-paragraph">185220 - PROJETO AUGUSTO E GUSTAVO</p>
+Cidade: Tanabi - SP;
 
-<p class="dou-paragraph">RAUL RIBEIRO DE ANDRADE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 392.804.528-86</p>
+185494 - Projeto Cantora Nanda Lynn
 
-<p class="dou-paragraph">Cidade: Tanabi - SP;</p>
+FERNANDA XAVIER MIRANDA 08244754451
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 26.257.582/0001-80
 
-<p class="dou-paragraph">185494 - Projeto Cantora Nanda Lynn</p>
+Cidade: Parnamirim - RN;
 
-<p class="dou-paragraph">FERNANDA XAVIER MIRANDA 08244754451</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 26.257.582/0001-80</p>
+161215 - Projeto de Gravação e Divulgação do CD Musical do Cantor Bruno Vasconcelos
 
-<p class="dou-paragraph">Cidade: Parnamirim - RN;</p>
+Bruno Eduardo Sousa de Vasconcelos
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 038.409.254-36
 
-<p class="dou-paragraph">161215 - Projeto de Gravação e Divulgação do CD Musical do Cantor Bruno Vasconcelos</p>
+Cidade: Campina Grande - PB;
 
-<p class="dou-paragraph">Bruno Eduardo Sousa de Vasconcelos</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 038.409.254-36</p>
+164950 - Projeto EMERALD
 
-<p class="dou-paragraph">Cidade: Campina Grande - PB;</p>
+CNPJ/CPF: 19.453.899/0001-26
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">164950 - Projeto EMERALD</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 19.453.899/0001-26</p>
+186330 - Projeto Seis e Meia na Paraíba - Ano 2019
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+CNPJ/CPF: 139.391.814-04
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - PB;
 
-<p class="dou-paragraph">186330 - Projeto Seis e Meia na Paraíba - Ano 2019</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 139.391.814-04</p>
+185797 - Projeto: Joan Alessandro, O Show
 
-<p class="dou-paragraph">Cidade: - PB;</p>
+ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.947.381/0001-28
 
-<p class="dou-paragraph">185797 - Projeto: Joan Alessandro, O Show</p>
+Cidade: - TO;
 
-<p class="dou-paragraph">ISCA - INSTITUTO SOCIAL E CULTURAL ARAGUAIA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 20.947.381/0001-28</p>
+185948 - Reggae na Praça 2019
 
-<p class="dou-paragraph">Cidade: - TO;</p>
+SAMUEL MACHADO 01408854120
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 31.932.634/0001-06
 
-<p class="dou-paragraph">185948 - Reggae na Praça 2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">SAMUEL MACHADO 01408854120</p>
+Prazo de Captação: 01/01/2019 à 30/04/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 31.932.634/0001-06</p>
+185554 - Reinaldo e Raphael - Turnê 2019
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+REINALDO LUIS MOREIRA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/04/2019</p>
+CNPJ/CPF: 277.368.598-92
 
-<p class="dou-paragraph">185554 - Reinaldo e Raphael - Turnê 2019</p>
+Cidade: Cerquilho - SP;
 
-<p class="dou-paragraph">REINALDO LUIS MOREIRA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 277.368.598-92</p>
+185940 - Renascendo
 
-<p class="dou-paragraph">Cidade: Cerquilho - SP;</p>
+ARNALDO FERNANDES DOS REIS
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 897.438.576-72
 
-<p class="dou-paragraph">185940 - Renascendo</p>
+Cidade: Paracatu - MG;
 
-<p class="dou-paragraph">ARNALDO FERNANDES DOS REIS</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 897.438.576-72</p>
+186110 - Resgatando o Carnaval de Itaúna: Vai que Cola
 
-<p class="dou-paragraph">Cidade: Paracatu - MG;</p>
+WILSON ASSIS RIBEIRO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 066.549.376-27
 
-<p class="dou-paragraph">186110 - Resgatando o Carnaval de Itaúna: Vai que Cola</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">WILSON ASSIS RIBEIRO</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 066.549.376-27</p>
+185856 - REVEILLON DO RIO 2019
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+CNPJ/CPF: 31.887.847/0001-63
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">185856 - REVEILLON DO RIO 2019</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 31.887.847/0001-63</p>
+185802 - Reveillon na Paulista 2019
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+PLAYTIME APRESENTACOES ARTISTICAS LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 20.994.434/0001-61
 
-<p class="dou-paragraph">185802 - Reveillon na Paulista 2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">PLAYTIME APRESENTACOES ARTISTICAS LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 20.994.434/0001-61</p>
+186288 - Ritual
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+Roberto Padula Ribeiro De Castro
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 773.006.532-00
 
-<p class="dou-paragraph">186288 - Ritual</p>
+Cidade: Rio Branco - AC;
 
-<p class="dou-paragraph">Roberto Padula Ribeiro De Castro</p>
+Prazo de Captação: 01/01/2019 à 07/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 773.006.532-00</p>
+186344 - Rockin1000
 
-<p class="dou-paragraph">Cidade: Rio Branco - AC;</p>
+RAQUEL CRISTINA BENATTI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 07/06/2019</p>
+CNPJ/CPF: 703.571.969-53
 
-<p class="dou-paragraph">186344 - Rockin1000</p>
+Cidade: - GO;
 
-<p class="dou-paragraph">RAQUEL CRISTINA BENATTI</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 703.571.969-53</p>
+186176 - Samara Trajano
 
-<p class="dou-paragraph">Cidade: - GO;</p>
+SAMARA MARTINS TRAJANO
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 105.533.346-03
 
-<p class="dou-paragraph">186176 - Samara Trajano</p>
+Cidade: Primavera do Leste - MT;
 
-<p class="dou-paragraph">SAMARA MARTINS TRAJANO</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 105.533.346-03</p>
+185995 - São João Musical de Caruaru - Palcos
 
-<p class="dou-paragraph">Cidade: Primavera do Leste - MT;</p>
+FUNDACAO DE CULTURA DE CARUARU
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.474.400/0001-55
 
-<p class="dou-paragraph">185995 - São João Musical de Caruaru - Palcos</p>
+Cidade: Caruaru - PE;
 
-<p class="dou-paragraph">FUNDACAO DE CULTURA DE CARUARU</p>
+Prazo de Captação: 01/01/2019 à 30/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 11.474.400/0001-55</p>
+186108 - Segundo DVD e CD de Dona Jandira - O Poder da Criação
 
-<p class="dou-paragraph">Cidade: Caruaru - PE;</p>
+CNPJ/CPF: 401.321.966-20
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/06/2019</p>
+Cidade: Nova Lima - MG;
 
-<p class="dou-paragraph">186108 - Segundo DVD e CD de Dona Jandira - O Poder da Criação</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 401.321.966-20</p>
+186286 - Show Musical Clareza
 
-<p class="dou-paragraph">Cidade: Nova Lima - MG;</p>
+LEANDRO BERTOLO KANSCH
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 410.222.460-20
 
-<p class="dou-paragraph">186286 - Show Musical Clareza</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">LEANDRO BERTOLO KANSCH</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 410.222.460-20</p>
+185493 - Shows Nacionais em Não-Me-Toque VII
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+JULIO CESAR GLENZEL ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 03.958.438/0001-75
 
-<p class="dou-paragraph">185493 - Shows Nacionais em Não-Me-Toque VII</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">JULIO CESAR GLENZEL ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 03.958.438/0001-75</p>
+170387 - Sing Brazil - Canta Brasil.
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+CNPJ/CPF: 09.721.146/0001-09
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Cariacica - ES;
 
-<p class="dou-paragraph">170387 - Sing Brazil - Canta Brasil.</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 09.721.146/0001-09</p>
+185944 - SINVAL MOREIRA CANTA COM GERALDO LAPINHA
 
-<p class="dou-paragraph">Cidade: Cariacica - ES;</p>
+GRAVOMIX PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+CNPJ/CPF: 05.969.002/0001-07
 
-<p class="dou-paragraph">185944 - SINVAL MOREIRA CANTA COM GERALDO LAPINHA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">GRAVOMIX PRODUCOES ARTISTICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 02/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.969.002/0001-07</p>
+186174 - Sollo Santanna - Você está em tudo
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+GILSON FERREIRA DA SILVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 02/12/2019</p>
+CNPJ/CPF: 967.993.741-00
 
-<p class="dou-paragraph">186174 - Sollo Santanna - Você está em tudo</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">GILSON FERREIRA DA SILVA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 967.993.741-00</p>
+185343 - Território do Incomum
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 05.944.183/0001-17
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">185343 - Território do Incomum</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.944.183/0001-17</p>
+185950 - Thaís Gulin - Tour Brasil 2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+RITMO JOVEM PRODUÇÕES ARTÍSTICAS LTDA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 18.701.270/0001-95
 
-<p class="dou-paragraph">185950 - Thaís Gulin - Tour Brasil 2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">RITMO JOVEM PRODUÇÕES ARTÍSTICAS LTDA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.701.270/0001-95</p>
+185064 - Töebe - Céu de Brigadeiro
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+VIVIAN ELIANE TOEBE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 979.036.391-53
 
-<p class="dou-paragraph">185064 - Töebe - Céu de Brigadeiro</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">VIVIAN ELIANE TOEBE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 979.036.391-53</p>
+164447 - TONHO E TONHA - O UNIVERSO DE LUDUGERO E LUIZ.
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+MONICA VALERIA DE HOLANDA CAVALCANTI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 296.334.784-72
 
-<p class="dou-paragraph">164447 - TONHO E TONHA - O UNIVERSO DE LUDUGERO E LUIZ.</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">MONICA VALERIA DE HOLANDA CAVALCANTI</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 296.334.784-72</p>
+186290 - Tony Nogueira - Sementes
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+LGM ASSESSORIA E EVENTOS LTDA ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 05.375.588/0001-81
 
-<p class="dou-paragraph">186290 - Tony Nogueira - Sementes</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">LGM ASSESSORIA E EVENTOS LTDA ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.375.588/0001-81</p>
+162246 - Trio Independente
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 04.099.264/0001-03
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">162246 - Trio Independente</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.099.264/0001-03</p>
+186332 - Troféu Gonzagão
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+INBRA - INSTITUTO INTERCULTURAL BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 22.624.149/0001-84
 
-<p class="dou-paragraph">186332 - Troféu Gonzagão</p>
+Cidade: Campina Grande - PB;
 
-<p class="dou-paragraph">INBRA - INSTITUTO INTERCULTURAL BRASIL</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 22.624.149/0001-84</p>
+186172 - TURNE BEHORT SHOW DE DIVULGAÇÃO DO CD OITO CANTOS .
 
-<p class="dou-paragraph">Cidade: Campina Grande - PB;</p>
+LUIS ADOLFO GUTSTEIN
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 514.614.049-91
 
-<p class="dou-paragraph">186172 - TURNE BEHORT SHOW DE DIVULGAÇÃO DO CD OITO CANTOS .</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">LUIS ADOLFO GUTSTEIN</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 514.614.049-91</p>
+185941 - TURNÊ BETO E BRENO - VOLTA MARIA
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+GRAVOMIX PRODUCOES ARTISTICAS EIRELI
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 05.969.002/0001-07
 
-<p class="dou-paragraph">185941 - TURNÊ BETO E BRENO - VOLTA MARIA</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">GRAVOMIX PRODUCOES ARTISTICAS EIRELI</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.969.002/0001-07</p>
+185796 - TURNÊ CHAPADA INDOOR
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+VAGNER MACEDO NEVES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 036.566.345-05
 
-<p class="dou-paragraph">185796 - TURNÊ CHAPADA INDOOR</p>
+Cidade: Boninal - BA;
 
-<p class="dou-paragraph">VAGNER MACEDO NEVES</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 036.566.345-05</p>
+164922 - Turnê e DVD Alyson e Gustavo
 
-<p class="dou-paragraph">Cidade: Boninal - BA;</p>
+Ederson Valdecir Rozendo do Nascimento
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 913.068.259-20
 
-<p class="dou-paragraph">164922 - Turnê e DVD Alyson e Gustavo</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">Ederson Valdecir Rozendo do Nascimento</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 913.068.259-20</p>
+185221 - Turnê e DVD Théo Mello
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+David Vianey de Oliveira Cunha
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 105.324.726-59
 
-<p class="dou-paragraph">185221 - Turnê e DVD Théo Mello</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">David Vianey de Oliveira Cunha</p>
+Prazo de Captação: 01/01/2019 à 01/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 105.324.726-59</p>
+185648 - Turnê Mineiridade
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+RONILDSON MORENO SILVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 01/12/2019</p>
+CNPJ/CPF: 075.940.457-77
 
-<p class="dou-paragraph">185648 - Turnê Mineiridade</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">RONILDSON MORENO SILVA</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 075.940.457-77</p>
+170302 - Turnê Nacional do Show de 20 anos de carreira de Elias Wagner, com gravação de DVD Ao Vivo e gravação de novo CD autoral.
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+ELIAS WAGNER
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 020.207.477-31
 
-<p class="dou-paragraph">170302 - Turnê Nacional do Show de 20 anos de carreira de Elias Wagner, com gravação de DVD Ao Vivo e gravação de novo CD autoral.</p>
+Cidade: Linhares - ES;
 
-<p class="dou-paragraph">ELIAS WAGNER</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 020.207.477-31</p>
+164977 - Turnê Show - Uma Noite com Juscelino
 
-<p class="dou-paragraph">Cidade: Linhares - ES;</p>
+VERSA SERVICOS ARTISTICOS E CULTURAIS LTDA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 15.394.472/0001-43
 
-<p class="dou-paragraph">164977 - Turnê Show - Uma Noite com Juscelino</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">VERSA SERVICOS ARTISTICOS E CULTURAIS LTDA - ME</p>
+Prazo de Captação: 01/01/2019 à 31/08/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 15.394.472/0001-43</p>
+185251 - Vinho de Catas Altas - Herança de um Monsenhor
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+APROVART
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/08/2019</p>
+CNPJ/CPF: 05.694.017/0001-00
 
-<p class="dou-paragraph">185251 - Vinho de Catas Altas - Herança de um Monsenhor</p>
+Cidade: Catas Altas - MG;
 
-<p class="dou-paragraph">APROVART</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.694.017/0001-00</p>
+186289 - Voz do Futuro
 
-<p class="dou-paragraph">Cidade: Catas Altas - MG;</p>
+CILVANA APARECIDA MESSIAS 10147288860
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 18.378.237/0001-76
 
-<p class="dou-paragraph">186289 - Voz do Futuro</p>
+Cidade: Osasco - SP;
 
-<p class="dou-paragraph">CILVANA APARECIDA MESSIAS 10147288860</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 18.378.237/0001-76</p>
+ÁREA: 4 ARTES VISUAIS (Artigo 26 , § 1º )
 
-<p class="dou-paragraph">Cidade: Osasco - SP;</p>
+161588 - Alquimia
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CARLOS HENRIQUE DELICIO - ME
 
-<p class="dou-paragraph">ÁREA: 4 ARTES VISUAIS (Artigo 26 , § 1º )</p>
+CNPJ/CPF: 04.566.973/0001-43
 
-<p class="dou-paragraph">161588 - Alquimia</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CARLOS HENRIQUE DELICIO - ME</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.566.973/0001-43</p>
+1511162 - Exposições Itinerantes Televisando
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 04.955.882/0001-08
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">1511162 - Exposições Itinerantes Televisando</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.955.882/0001-08</p>
+170400 - FESTIVAL DE ARTESANATO ALGODÃO DOCE
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+TEC ART TECNOLOGIA E INFORMACAO LTDA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.364.742/0001-50
 
-<p class="dou-paragraph">170400 - FESTIVAL DE ARTESANATO ALGODÃO DOCE</p>
+Cidade: - SC;
 
-<p class="dou-paragraph">TEC ART TECNOLOGIA E INFORMACAO LTDA - ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 10.364.742/0001-50</p>
+161350 - Foto Innovation
 
-<p class="dou-paragraph">Cidade: - SC;</p>
+CNPJ/CPF: 394.055.759-53
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">161350 - Foto Innovation</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 394.055.759-53</p>
+185329 - MONUMENTO AOS GAITEIROS SERRANOS - 2019
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+PAOLA MARQUES DA FONSECA - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 10.439.609/0001-15
 
-<p class="dou-paragraph">185329 - MONUMENTO AOS GAITEIROS SERRANOS - 2019</p>
+Cidade: - RS;
 
-<p class="dou-paragraph">PAOLA MARQUES DA FONSECA - ME</p>
+Prazo de Captação: 01/01/2019 à 13/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 10.439.609/0001-15</p>
+170380 - Oficina de Desenho ( nome provisório)
 
-<p class="dou-paragraph">Cidade: - RS;</p>
+MARIA MARCONDES DUPRAT CARDOSO ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 13/07/2019</p>
+CNPJ/CPF: 05.432.736/0001-52
 
-<p class="dou-paragraph">170380 - Oficina de Desenho ( nome provisório)</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">MARIA MARCONDES DUPRAT CARDOSO ME</p>
+Prazo de Captação: 01/01/2019 à 30/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 05.432.736/0001-52</p>
+164431 - REMODELANDO VIDAS - MAKER PLACE MODA
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+REDE DE ECONOMIA CRIATIVA - BRASIL
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/12/2019</p>
+CNPJ/CPF: 21.927.981/0001-97
 
-<p class="dou-paragraph">164431 - REMODELANDO VIDAS - MAKER PLACE MODA</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">REDE DE ECONOMIA CRIATIVA - BRASIL</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 21.927.981/0001-97</p>
+185422 - Restauração e Valorização das Obras de Xico Stockinger
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+BEATRIZ HELENA MIRANDA ARAUJO-ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 02.579.785/0001-24
 
-<p class="dou-paragraph">185422 - Restauração e Valorização das Obras de Xico Stockinger</p>
+Cidade: Pelotas - RS;
 
-<p class="dou-paragraph">BEATRIZ HELENA MIRANDA ARAUJO-ME</p>
+Prazo de Captação: 01/01/2019 à 29/11/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 02.579.785/0001-24</p>
+ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 26 , § 1º )
 
-<p class="dou-paragraph">Cidade: Pelotas - RS;</p>
+185655 - Acessibilidade - Centro Cultural 25 de Julho de Porto Alegre
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 29/11/2019</p>
+CENTRO CULTURAL 25 DE JULHO DE PORTO ALEGRE
 
-<p class="dou-paragraph">ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 26 , § 1º )</p>
+CNPJ/CPF: 92.911.270/0001-72
 
-<p class="dou-paragraph">185655 - Acessibilidade - Centro Cultural 25 de Julho de Porto Alegre</p>
+Cidade: Porto Alegre - RS;
 
-<p class="dou-paragraph">CENTRO CULTURAL 25 DE JULHO DE PORTO ALEGRE</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 92.911.270/0001-72</p>
+185492 - BEBA DO QUADRADO - FEIRA DE CERVEJAS ARTESANAIS DO DF / TEMPORADA 2019
 
-<p class="dou-paragraph">Cidade: Porto Alegre - RS;</p>
+GUILHERME SETTE CAMARA MAGALHAES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 060.458.666-30
 
-<p class="dou-paragraph">185492 - BEBA DO QUADRADO - FEIRA DE CERVEJAS ARTESANAIS DO DF / TEMPORADA 2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">GUILHERME SETTE CAMARA MAGALHAES</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 060.458.666-30</p>
+184953 - CULTURART
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+M C A MARKETING COMUNICACAO E ADMINISTRACAO PUBLICITARIA LTDA - EPP
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 78.835.352/0001-54
 
-<p class="dou-paragraph">184953 - CULTURART</p>
+Cidade: Lages - SC;
 
-<p class="dou-paragraph">M C A MARKETING COMUNICACAO E ADMINISTRACAO PUBLICITARIA LTDA - EPP</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 78.835.352/0001-54</p>
+185943 - FESTIVAL DE CULTURA ITALO- MINEIRA
 
-<p class="dou-paragraph">Cidade: Lages - SC;</p>
+ASSOCIACAO COLONIA VIVA
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 29.794.200/0001-45
 
-<p class="dou-paragraph">185943 - FESTIVAL DE CULTURA ITALO- MINEIRA</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">ASSOCIACAO COLONIA VIVA</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 29.794.200/0001-45</p>
+186109 - Na rota do queijo
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+HUEMARA RODRIGUES DE SOUZA NEVES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+CNPJ/CPF: 054.179.306-36
 
-<p class="dou-paragraph">186109 - Na rota do queijo</p>
+Cidade: - MG;
 
-<p class="dou-paragraph">HUEMARA RODRIGUES DE SOUZA NEVES</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 054.179.306-36</p>
+170158 - Projeto Completo de Arquitetura de Adaptação e Ampliação da casa\_museu Ema Klabin (nome provisório)
 
-<p class="dou-paragraph">Cidade: - MG;</p>
+CNPJ/CPF: 51.204.196/0001-77
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">170158 - Projeto Completo de Arquitetura de Adaptação e Ampliação da casa_museu Ema Klabin (nome provisório)</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 51.204.196/0001-77</p>
+160172 - Reforma do prédio da Biblioteca do Horto Botânico
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 30.024.681/0001-99
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">160172 - Reforma do prédio da Biblioteca do Horto Botânico</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 30.024.681/0001-99</p>
+186298 - REFORMA E AMPLIAÇÃO DA SEDE CULTURAL CORPORAÇÃO MUSICAL SANTÍSSIMA TRINDADE
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+CNPJ/CPF: 21.087.721/0001-50
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Ponte Nova - MG;
 
-<p class="dou-paragraph">186298 - REFORMA E AMPLIAÇÃO DA SEDE CULTURAL CORPORAÇÃO MUSICAL SANTÍSSIMA TRINDADE</p>
+Prazo de Captação: 01/01/2019 à 30/11/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 21.087.721/0001-50</p>
+185811 - Requalificação e modernização da rede de espaços culturais Bahia. Etapa 1 Itabuna
 
-<p class="dou-paragraph">Cidade: Ponte Nova - MG;</p>
+CNPJ/CPF: 13.266.325/0001-62
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 30/11/2019</p>
+Cidade: Salvador - BA;
 
-<p class="dou-paragraph">185811 - Requalificação e modernização da rede de espaços culturais Bahia. Etapa 1 Itabuna</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 13.266.325/0001-62</p>
+ÁREA: 6 HUMANIDADES (Artigo 26 , § 1º )
 
-<p class="dou-paragraph">Cidade: Salvador - BA;</p>
+158432 - A influência multicultural na formação do povo nordestino
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 11.869.674/0001-43
 
-<p class="dou-paragraph">ÁREA: 6 HUMANIDADES (Artigo 26 , § 1º )</p>
+Cidade: Recife - PE;
 
-<p class="dou-paragraph">158432 - A influência multicultural na formação do povo nordestino</p>
+Prazo de Captação: 01/01/2019 à 28/02/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 11.869.674/0001-43</p>
+161448 - Aprendizarte
 
-<p class="dou-paragraph">Cidade: Recife - PE;</p>
+CARLOS HENRIQUE DELICIO - ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/02/2019</p>
+CNPJ/CPF: 04.566.973/0001-43
 
-<p class="dou-paragraph">161448 - Aprendizarte</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">CARLOS HENRIQUE DELICIO - ME</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 04.566.973/0001-43</p>
+186360 - Brazil Music Conference
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 08.411.200/0001-49
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">186360 - Brazil Music Conference</p>
+Prazo de Captação: 01/01/2019 à 28/06/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 08.411.200/0001-49</p>
+172224 - CURSO DE CULTURA HERÁLDICA PÚBLICA MUNICIPAL
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+JAMES MILTON KERNE
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 28/06/2019</p>
+CNPJ/CPF: 519.722.049-04
 
-<p class="dou-paragraph">172224 - CURSO DE CULTURA HERÁLDICA PÚBLICA MUNICIPAL</p>
+Cidade: Curitiba - PR;
 
-<p class="dou-paragraph">JAMES MILTON KERNE</p>
+Prazo de Captação: 01/01/2019 à 31/07/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 519.722.049-04</p>
+185265 - DADO Arte 2ª edição
 
-<p class="dou-paragraph">Cidade: Curitiba - PR;</p>
+CNPJ/CPF: 12.687.206/0001-10
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/07/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">185265 - DADO Arte 2ª edição</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 12.687.206/0001-10</p>
+163270 - Eu sou o escritor
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 069.657.458-60
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: Presidente Venceslau - SP;
 
-<p class="dou-paragraph">163270 - Eu sou o escritor</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 069.657.458-60</p>
+186294 - Meu mundo em quadrinhos
 
-<p class="dou-paragraph">Cidade: Presidente Venceslau - SP;</p>
+AMANDA QUARESMA FELIX 01581512244
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+CNPJ/CPF: 30.072.163/0001-40
 
-<p class="dou-paragraph">186294 - Meu mundo em quadrinhos</p>
+Cidade: - PA;
 
-<p class="dou-paragraph">AMANDA QUARESMA FELIX 01581512244</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 30.072.163/0001-40</p>
+185496 - Notícias Certas Braudel
 
-<p class="dou-paragraph">Cidade: - PA;</p>
+Instituto Fernand Braudel de Economia Mundial
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 58.396.029/0001-14
 
-<p class="dou-paragraph">185496 - Notícias Certas Braudel</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">Instituto Fernand Braudel de Economia Mundial</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 58.396.029/0001-14</p>
+163283 - Revista A[l]berto 2017
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 11.416.041/0001-80
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+Cidade: - SP;
 
-<p class="dou-paragraph">163283 - Revista A[l]berto 2017</p>
+Prazo de Captação: 01/01/2019 à 31/10/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 11.416.041/0001-80</p>
+185942 - Revista Estação Brasil
 
-<p class="dou-paragraph">Cidade: - SP;</p>
+CNPJ/CPF: 913.319.191-34
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/10/2019</p>
+Cidade: - DF;
 
-<p class="dou-paragraph">185942 - Revista Estação Brasil</p>
+Prazo de Captação: 01/01/2019 à 31/03/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 913.319.191-34</p>
+185829 - Revista Guaja.
 
-<p class="dou-paragraph">Cidade: - DF;</p>
+LUCAS AUGUSTO BARBOSA DURAES
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/03/2019</p>
+CNPJ/CPF: 087.725.916-09
 
-<p class="dou-paragraph">185829 - Revista Guaja.</p>
+Cidade: Belo Horizonte - MG;
 
-<p class="dou-paragraph">LUCAS AUGUSTO BARBOSA DURAES</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 087.725.916-09</p>
+184966 - Segundo Evento Inovação e Cultura Digital
 
-<p class="dou-paragraph">Cidade: Belo Horizonte - MG;</p>
+SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 31.157.860/0001-67
 
-<p class="dou-paragraph">184966 - Segundo Evento Inovação e Cultura Digital</p>
+Cidade: Rio de Janeiro - RJ;
 
-<p class="dou-paragraph">SOCIEDADE DE PROMOCAO DA CASA DE OSWALDO CRUZ</p>
+Prazo de Captação: 01/01/2019 à 31/12/2019
 
-<p class="dou-paragraph">CNPJ/CPF: 31.157.860/0001-67</p>
+159286 - Tiradentes Livro
 
-<p class="dou-paragraph">Cidade: Rio de Janeiro - RJ;</p>
+SERGIO FALEIRO FARNESE &#x2013; ME
 
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/12/2019</p>
+CNPJ/CPF: 08.203.731/0001-46
 
-<p class="dou-paragraph">159286 - Tiradentes Livro</p>
+Cidade: Tiradentes - MG;
 
-<p class="dou-paragraph">SERGIO FALEIRO FARNESE &amp;#x2013; ME</p>
-
-<p class="dou-paragraph">CNPJ/CPF: 08.203.731/0001-46</p>
-
-<p class="dou-paragraph">Cidade: Tiradentes - MG;</p>
-
-<p class="dou-paragraph">Prazo de Captação: 01/01/2019 à 31/01/2019</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
-
-&#32;&#32;&#32;&#32;&#32;&#32;
+Prazo de Captação: 01/01/2019 à 31/01/2019

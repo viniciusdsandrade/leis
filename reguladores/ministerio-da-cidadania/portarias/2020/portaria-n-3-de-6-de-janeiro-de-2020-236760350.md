@@ -12,12 +12,549 @@ edicao: "4"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-3-de-6-de-janeiro-de-2020-236760350"
 sha256_html_fonte: 865b809fae0265c87df6430f279eb55a70b5f91fe92cb637c9efb92f201ceb8c
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 3, DE 6 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="dou-paragraph" ></p><p class="identifica">PORTARIA Nº 3, DE 6 DE JANEIRO DE 2020</p><p class="dou-paragraph" >O SECRETÁRIO DE FOMENTO E INCENTIVO À CULTURA, no uso das atribuições legais, que lhe confere a Portaria nº 2.367, de 27 de novembro de 2019 e o art. 4º da Portaria nº 120, de 30 de março de 2010, resolve:</p><p class="dou-paragraph" >Art. 1.º - Homologar a prorrogação do prazo de captação de recursos do(s) projeto(s) cultural(is), relacionado(s) no(s) anexo(s) desta Portaria, para o(s) qual(is) o(s) proponente(s) fica(m) autorizado(s) a captar recursos, mediante doações ou patrocínios, na forma prevista no § 1º do Artigo 18 e no Artigo 26 da Lei n.º 8.313, de 23 de dezembro de 1991, alterada pela Lei nº 9.874, de 23 de novembro de 1999.</p><p class="dou-paragraph" >Art. 2.º - Esta portaria entra em vigor na data de sua publicação.</p><p class="assina">CAMILO CALANDRELI</p><p class="dou-paragraph" >VANEXO I</p><p class="dou-paragraph" >ÁREA: 1 ARTES CÊNICAS (Artigo 18 , § 1º )</p><p class="dou-paragraph" >171550 - Espetáculo Musical Conto Amoroso e Ciumento</p><p class="dou-paragraph" >CAMALEAO PRODUCOES CULTURAIS - ME</p><p class="dou-paragraph" >CNPJ/CPF: 11.661.520/0001-61</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185163 - Maior Aula Cultural do Planeta</p><p class="dou-paragraph" >RHIZOMA TECNOLOGIA DA INFORMACAO LTDA</p><p class="dou-paragraph" >CNPJ/CPF: 20.444.387/0001-82</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185216 - 1º Circuito Cultural de Danças Germânicas</p><p class="dou-paragraph" >CLAUDETE MORIM PEREIRA</p><p class="dou-paragraph" >CNPJ/CPF: 31.010.379/0001-44</p><p class="dou-paragraph" >Cidade: São Sepé - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185242 - 50 Ninguém Aguenta</p><p class="dou-paragraph" >RUMO EMPREENDIMENTOS CULTURAIS LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 75.069.179/0001-32</p><p class="dou-paragraph" >Cidade: Curitiba - PR;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185285 - A Dama e o Vagabundo em Musical</p><p class="dou-paragraph" >KARINA MATHIAS EVENTOS LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 13.808.818/0001-87</p><p class="dou-paragraph" >Cidade: Atibaia - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185301 - A MAGIA DO MOVIMENTO</p><p class="dou-paragraph" >RGKR8 PROMOCOES E EVENTOS LTDA.</p><p class="dou-paragraph" >CNPJ/CPF: 21.573.129/0001-69</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185314 - Oficinas de Danças Gaúchas</p><p class="dou-paragraph" >CHILI PRODUCOES CULTURAIS LTDA. - ME</p><p class="dou-paragraph" >CNPJ/CPF: 09.110.918/0001-68</p><p class="dou-paragraph" >Cidade: Santa Maria - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185523 - Caixa de Surpresas - Teatro de Bonecos e Meio Ambiente</p><p class="dou-paragraph" >BRUNO MORAES REGENTHAL 31805903861</p><p class="dou-paragraph" >CNPJ/CPF: 20.004.575/0001-90</p><p class="dou-paragraph" >Cidade: Ouro Preto - MG;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185584 - As Irmãs Siamesas</p><p class="dou-paragraph" >AB &amp; Baldi Serviços de Digitação Ltda.</p><p class="dou-paragraph" >CNPJ/CPF: 05.907.913/0001-00</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185598 - Disney in Concert - Frozen</p><p class="dou-paragraph" >ATUAL CONSULTORIA LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 04.320.351/0001-30</p><p class="dou-paragraph" >Cidade: Brasília - DF;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185729 - FESTANÇA JUNINA</p><p class="dou-paragraph" >CELEIRO PRODUÇÕES</p><p class="dou-paragraph" >CNPJ/CPF: 26.593.545/0001-42</p><p class="dou-paragraph" >Cidade: São Luís - MA;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185891 - Ser Tão Caipira</p><p class="dou-paragraph" >Wanderley Francisco Pinto</p><p class="dou-paragraph" >CNPJ/CPF: 851.029.628-68</p><p class="dou-paragraph" >Cidade: Campinas - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185914 - EU TE AMO, MEU BRASIL - TEMPORADA E APRESENTAÇÕES GRATUITAS</p><p class="dou-paragraph" >Átilio José Bari</p><p class="dou-paragraph" >CNPJ/CPF: 327.162.658-87</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186057 - Circulação Teatro Playback</p><p class="dou-paragraph" >DIONISOS TEATRO LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 01.941.157/0001-84</p><p class="dou-paragraph" >Cidade: Joinville - SC;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186068 - As Palavras e O Tempo</p><p class="dou-paragraph" >INSTITUTO ENSAIO ABERTO</p><p class="dou-paragraph" >CNPJ/CPF: 10.289.112/0001-68</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186250 - Movimento Teatro pela Educação</p><p class="dou-paragraph" >MILENA RIBEIRO TEIXEIRA GOMES</p><p class="dou-paragraph" >CNPJ/CPF: 032.261.685-92</p><p class="dou-paragraph" >Cidade: Salvador - BA;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190067 - MARIA MINHOCA</p><p class="dou-paragraph" >INSTITUTO ENSAIO ABERTO</p><p class="dou-paragraph" >CNPJ/CPF: 10.289.112/0001-68</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190069 - ALETHEA DREAMS- temporada RJ</p><p class="dou-paragraph" >FANTASIA PRODUCOES CULTURAIS LTDA</p><p class="dou-paragraph" >CNPJ/CPF: 18.343.864/0001-71</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190164 - Causos do Nonno Bepe</p><p class="dou-paragraph" >Cleucir Sulenta</p><p class="dou-paragraph" >CNPJ/CPF: 627.089.379-87</p><p class="dou-paragraph" >Cidade: Concórdia - SC;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190302 - Se Paris me contasse...</p><p class="dou-paragraph" >Apoena Produtos e projetos Culturais Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 09.370.219/0001-57</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190318 - Brincando de Bufão.</p><p class="dou-paragraph" >Complementar Produções Artísticas Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 14.393.960/0001-73</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190559 - A[R]MAR em Belo Horizonte</p><p class="dou-paragraph" >FULANOS PRODUCOES ARTISTICAS LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 18.764.771/0001-10</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190710 - VAMOS COMPRAR UM POETA</p><p class="dou-paragraph" >CAMALEAO PRODUCOES CULTURAIS - ME</p><p class="dou-paragraph" >CNPJ/CPF: 11.661.520/0001-61</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >191294 - Carnaval de SP - Escolas de Samba do Grupo de Acesso 01</p><p class="dou-paragraph" >Liga Independente das Escolas de Samba de São Paulo</p><p class="dou-paragraph" >CNPJ/CPF: 56.089.030/0001-70</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >193014 - 14º NATAL ILUMINADO DA QUARTA COLÔNIA</p><p class="dou-paragraph" >GRUPO PREGANDO PEÇA</p><p class="dou-paragraph" >CNPJ/CPF: 91.097.634/0001-60</p><p class="dou-paragraph" >Cidade: Santa Maria - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/01/2020</p><p class="dou-paragraph" >193476 - SHOW GRUPO DE DANÇA FOLCLÓRICA ISRAELI KADIMA E DANÇAS MACHOL MISGAV DE ISRAEL</p><p class="dou-paragraph" >Fundação Israelita Brasileira de Arte e Cultura Kadima</p><p class="dou-paragraph" >CNPJ/CPF: 97.264.972/0001-25</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 30/04/2020</p><p class="dou-paragraph" >ÁREA: 3 MÚSICA (Artigo 18 , § 1º )</p><p class="dou-paragraph" >185322 - Camerata Ecofonia nas Igrejas</p><p class="dou-paragraph" >C.M.A DE FIGUEIREDO &amp;#x2013; ME</p><p class="dou-paragraph" >CNPJ/CPF: 10.292.875/0001-68</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186278 - GAITAÇO - Oficina de Gaiteiros</p><p class="dou-paragraph" >CHILI PRODUCOES CULTURAIS LTDA. - ME</p><p class="dou-paragraph" >CNPJ/CPF: 09.110.918/0001-68</p><p class="dou-paragraph" >Cidade: Santa Maria - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190134 - PITOMBA CULTURAL</p><p class="dou-paragraph" >AC PRIME PRODUCOES E EVENTOS EIRELI</p><p class="dou-paragraph" >CNPJ/CPF: 22.276.054/0001-17</p><p class="dou-paragraph" >Cidade: Recife - PE;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190343 - Gravaêh!! Talentos</p><p class="dou-paragraph" >ART PRODUCOES</p><p class="dou-paragraph" >CNPJ/CPF: 28.364.043/0001-75</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190350 - greenk palco</p><p class="dou-paragraph" >CRIANDO CONSULTORIA LTDA</p><p class="dou-paragraph" >CNPJ/CPF: 67.649.830/0001-15</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >193765 - ALGAZARRA CORAL - Ensino de música para crianças, jovens e adultos 2020</p><p class="dou-paragraph" >Instituto Todos os Cantos</p><p class="dou-paragraph" >CNPJ/CPF: 11.510.597/0001-30</p><p class="dou-paragraph" >Cidade: Vitória - ES;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )</p><p class="dou-paragraph" >190042 - Levante das Ruas São Francisco e Riachuelo</p><p class="dou-paragraph" >Giusy De Luca</p><p class="dou-paragraph" >CNPJ/CPF: 009.059.529-79</p><p class="dou-paragraph" >Cidade: Curitiba - PR;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190299 - FESTIVAL AMAZÔNIA MAPPING</p><p class="dou-paragraph" >AILA PRODUCÕES ARTÍSTICAS EIRELI ME</p><p class="dou-paragraph" >CNPJ/CPF: 20.772.780/0001-03</p><p class="dou-paragraph" >Cidade: Belém - PA;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190316 - Iluminarte - Festival de Projeções Mapeadas.</p><p class="dou-paragraph" >SAGRE Consultoria Empresarial Ltda.</p><p class="dou-paragraph" >CNPJ/CPF: 07.902.231/0001-30</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190624 - Festa das Luzes da Mata Atlântica</p><p class="dou-paragraph" >INSTITUTO ETE</p><p class="dou-paragraph" >CNPJ/CPF: 06.293.692/0001-90</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )</p><p class="dou-paragraph" >184050 - As águas</p><p class="dou-paragraph" >Apoena Produtos e projetos Culturais Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 09.370.219/0001-57</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185234 - Minas - território das águas</p><p class="dou-paragraph" >Lucca Cultura e Tecnologia LTDA ME</p><p class="dou-paragraph" >CNPJ/CPF: 04.486.030/0001-00</p><p class="dou-paragraph" >Cidade: Belo Horizonte - MG;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185659 - Vinhas, Paixões e Crimes</p><p class="dou-paragraph" >Apoena Produtos e projetos Culturais Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 09.370.219/0001-57</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185923 - O FANTÁSTICO MUNDO DA ORQUESTRA</p><p class="dou-paragraph" >GALERIA DAS LETRAS EDITORA COMERCIO DE LIVROS E MATERIAL DIDATICO LTDA ME</p><p class="dou-paragraph" >CNPJ/CPF: 10.301.617/0001-09</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186137 - Entre Duas Eternidades</p><p class="dou-paragraph" >NILTON GEILKE</p><p class="dou-paragraph" >CNPJ/CPF: 300.535.106-82</p><p class="dou-paragraph" >Cidade: Belo Horizonte - MG;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186319 - Gente do mar</p><p class="dou-paragraph" >MESTER FOTOGRAFIA E COMUNICACAO LTDA - ME</p><p class="dou-paragraph" >CNPJ/CPF: 02.483.996/0001-69</p><p class="dou-paragraph" >Cidade: São Paulo - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190056 - Espelhos da alma</p><p class="dou-paragraph" >Apoena Produtos e projetos Culturais Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 09.370.219/0001-57</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190131 - PUBLICAÇÃO DE LIVRO COM A MEMÓRIA CIENTÍFICA DOS ANAIS DO III SEMINÁRIO INTERNACIONAL Â- EXPANDINDO UMA EDUCAÇÃO SUPERIOR DE QUALIDADE E A REVISTA CIENTIFICA COM ARTIGOS DE MESTRANDOS E DOUTORANDOS SOBRE EDUCAÇÃO E CULTURA.</p><p class="dou-paragraph" >INSTITUTO BRASILEIRO DE EDUCACAO E DESENVOLVIMENTO HUMANO LTDA</p><p class="dou-paragraph" >CNPJ/CPF: 04.334.698/0001-32</p><p class="dou-paragraph" >Cidade: Salvador - BA;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190233 - Viagem ao norte do mundo</p><p class="dou-paragraph" >Apoena Produtos e projetos Culturais Ltda</p><p class="dou-paragraph" >CNPJ/CPF: 09.370.219/0001-57</p><p class="dou-paragraph" >Cidade: Porto Alegre - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >190784 - Feira Literária de Camaquã</p><p class="dou-paragraph" >Mariana Menezes Ribeiro</p><p class="dou-paragraph" >CNPJ/CPF: 013.493.780-54</p><p class="dou-paragraph" >Cidade: Camaquã - RS;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >191275 - Livro Linda</p><p class="dou-paragraph" >LAURA DA ROCHA FISCHER DE BIASE</p><p class="dou-paragraph" >CNPJ/CPF: 037.066.709-33</p><p class="dou-paragraph" >Cidade: Itapema - SC;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >ANEXO II</p><p class="dou-paragraph" >ÁREA: 3 MÚSICA (Artigo 26)</p><p class="dou-paragraph" >185495 - POR ISSO EU VIM - Maíra Lemos</p><p class="dou-paragraph" >HAJALUME PRODUCOES LTDA. - ME</p><p class="dou-paragraph" >CNPJ/CPF: 21.348.122/0001-43</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >185804 - FESTIVAL NOVAS BANDAS 2019</p><p class="dou-paragraph" >KOMBO COMUNICAÇÃO LTDA.</p><p class="dou-paragraph" >CNPJ/CPF: 05.592.215/0001-62</p><p class="dou-paragraph" >Cidade: Rio de Janeiro - RJ;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >186110 - Resgatando o Carnaval de Itaúna: Vai que Cola</p><p class="dou-paragraph" >WILSON ASSIS RIBEIRO</p><p class="dou-paragraph" >CNPJ/CPF: 066.549.376-27</p><p class="dou-paragraph" >Cidade: Itaúna - MG;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >191221 - Festival de Artes Pela Paz</p><p class="dou-paragraph" >Carmen Ajala</p><p class="dou-paragraph" >CNPJ/CPF: 090.983.938-70</p><p class="dou-paragraph" >Cidade: Indaiatuba - SP;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p><p class="dou-paragraph" >ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 26)</p><p class="dou-paragraph" >185492 - BEBA DO QUADRADO - FEIRA DE CERVEJAS ARTESANAIS DO DF / TEMPORADA 2019</p><p class="dou-paragraph" >GUILHERME SETTE CAMARA MAGALHAES</p><p class="dou-paragraph" >CNPJ/CPF: 060.458.666-30</p><p class="dou-paragraph" >Cidade: Brasília - DF;</p><p class="dou-paragraph" >Prazo de Captação: 01/01/2020 à 31/12/2020</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+PORTARIA Nº 3, DE 6 DE JANEIRO DE 2020
 
+O SECRETÁRIO DE FOMENTO E INCENTIVO À CULTURA, no uso das atribuições legais, que lhe confere a Portaria nº 2.367, de 27 de novembro de 2019 e o art. 4º da Portaria nº 120, de 30 de março de 2010, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1.º** - Homologar a prorrogação do prazo de captação de recursos do(s) projeto(s) cultural(is), relacionado(s) no(s) anexo(s) desta Portaria, para o(s) qual(is) o(s) proponente(s) fica(m) autorizado(s) a captar recursos, mediante doações ou patrocínios, na forma prevista no § 1º do Artigo 18 e no Artigo 26 da Lei n.º 8.313, de 23 de dezembro de 1991, alterada pela Lei nº 9.874, de 23 de novembro de 1999.
+
+**Art. 2.º** - Esta portaria entra em vigor na data de sua publicação.
+
+CAMILO CALANDRELI
+
+VANEXO I
+
+ÁREA: 1 ARTES CÊNICAS (Artigo 18 , § 1º )
+
+171550 - Espetáculo Musical Conto Amoroso e Ciumento
+
+CAMALEAO PRODUCOES CULTURAIS - ME
+
+CNPJ/CPF: 11.661.520/0001-61
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185163 - Maior Aula Cultural do Planeta
+
+RHIZOMA TECNOLOGIA DA INFORMACAO LTDA
+
+CNPJ/CPF: 20.444.387/0001-82
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185216 - 1º Circuito Cultural de Danças Germânicas
+
+CLAUDETE MORIM PEREIRA
+
+CNPJ/CPF: 31.010.379/0001-44
+
+Cidade: São Sepé - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185242 - 50 Ninguém Aguenta
+
+RUMO EMPREENDIMENTOS CULTURAIS LTDA - ME
+
+CNPJ/CPF: 75.069.179/0001-32
+
+Cidade: Curitiba - PR;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185285 - A Dama e o Vagabundo em Musical
+
+KARINA MATHIAS EVENTOS LTDA - ME
+
+CNPJ/CPF: 13.808.818/0001-87
+
+Cidade: Atibaia - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185301 - A MAGIA DO MOVIMENTO
+
+RGKR8 PROMOCOES E EVENTOS LTDA.
+
+CNPJ/CPF: 21.573.129/0001-69
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185314 - Oficinas de Danças Gaúchas
+
+CHILI PRODUCOES CULTURAIS LTDA. - ME
+
+CNPJ/CPF: 09.110.918/0001-68
+
+Cidade: Santa Maria - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185523 - Caixa de Surpresas - Teatro de Bonecos e Meio Ambiente
+
+BRUNO MORAES REGENTHAL 31805903861
+
+CNPJ/CPF: 20.004.575/0001-90
+
+Cidade: Ouro Preto - MG;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185584 - As Irmãs Siamesas
+
+AB & Baldi Serviços de Digitação Ltda.
+
+CNPJ/CPF: 05.907.913/0001-00
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185598 - Disney in Concert - Frozen
+
+ATUAL CONSULTORIA LTDA - ME
+
+CNPJ/CPF: 04.320.351/0001-30
+
+Cidade: Brasília - DF;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185729 - FESTANÇA JUNINA
+
+CELEIRO PRODUÇÕES
+
+CNPJ/CPF: 26.593.545/0001-42
+
+Cidade: São Luís - MA;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185891 - Ser Tão Caipira
+
+Wanderley Francisco Pinto
+
+CNPJ/CPF: 851.029.628-68
+
+Cidade: Campinas - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185914 - EU TE AMO, MEU BRASIL - TEMPORADA E APRESENTAÇÕES GRATUITAS
+
+Átilio José Bari
+
+CNPJ/CPF: 327.162.658-87
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186057 - Circulação Teatro Playback
+
+DIONISOS TEATRO LTDA - ME
+
+CNPJ/CPF: 01.941.157/0001-84
+
+Cidade: Joinville - SC;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186068 - As Palavras e O Tempo
+
+INSTITUTO ENSAIO ABERTO
+
+CNPJ/CPF: 10.289.112/0001-68
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186250 - Movimento Teatro pela Educação
+
+MILENA RIBEIRO TEIXEIRA GOMES
+
+CNPJ/CPF: 032.261.685-92
+
+Cidade: Salvador - BA;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190067 - MARIA MINHOCA
+
+INSTITUTO ENSAIO ABERTO
+
+CNPJ/CPF: 10.289.112/0001-68
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190069 - ALETHEA DREAMS- temporada RJ
+
+FANTASIA PRODUCOES CULTURAIS LTDA
+
+CNPJ/CPF: 18.343.864/0001-71
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190164 - Causos do Nonno Bepe
+
+Cleucir Sulenta
+
+CNPJ/CPF: 627.089.379-87
+
+Cidade: Concórdia - SC;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190302 - Se Paris me contasse...
+
+Apoena Produtos e projetos Culturais Ltda
+
+CNPJ/CPF: 09.370.219/0001-57
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190318 - Brincando de Bufão.
+
+Complementar Produções Artísticas Ltda
+
+CNPJ/CPF: 14.393.960/0001-73
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190559 - A[R]MAR em Belo Horizonte
+
+FULANOS PRODUCOES ARTISTICAS LTDA - ME
+
+CNPJ/CPF: 18.764.771/0001-10
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190710 - VAMOS COMPRAR UM POETA
+
+CAMALEAO PRODUCOES CULTURAIS - ME
+
+CNPJ/CPF: 11.661.520/0001-61
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+191294 - Carnaval de SP - Escolas de Samba do Grupo de Acesso 01
+
+Liga Independente das Escolas de Samba de São Paulo
+
+CNPJ/CPF: 56.089.030/0001-70
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+193014 - 14º NATAL ILUMINADO DA QUARTA COLÔNIA
+
+GRUPO PREGANDO PEÇA
+
+CNPJ/CPF: 91.097.634/0001-60
+
+Cidade: Santa Maria - RS;
+
+Prazo de Captação: 01/01/2020 à 31/01/2020
+
+193476 - SHOW GRUPO DE DANÇA FOLCLÓRICA ISRAELI KADIMA E DANÇAS MACHOL MISGAV DE ISRAEL
+
+Fundação Israelita Brasileira de Arte e Cultura Kadima
+
+CNPJ/CPF: 97.264.972/0001-25
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 30/04/2020
+
+ÁREA: 3 MÚSICA (Artigo 18 , § 1º )
+
+185322 - Camerata Ecofonia nas Igrejas
+
+C.M.A DE FIGUEIREDO &#x2013; ME
+
+CNPJ/CPF: 10.292.875/0001-68
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186278 - GAITAÇO - Oficina de Gaiteiros
+
+CHILI PRODUCOES CULTURAIS LTDA. - ME
+
+CNPJ/CPF: 09.110.918/0001-68
+
+Cidade: Santa Maria - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190134 - PITOMBA CULTURAL
+
+AC PRIME PRODUCOES E EVENTOS EIRELI
+
+CNPJ/CPF: 22.276.054/0001-17
+
+Cidade: Recife - PE;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190343 - Gravaêh!! Talentos
+
+ART PRODUCOES
+
+CNPJ/CPF: 28.364.043/0001-75
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190350 - greenk palco
+
+CRIANDO CONSULTORIA LTDA
+
+CNPJ/CPF: 67.649.830/0001-15
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+193765 - ALGAZARRA CORAL - Ensino de música para crianças, jovens e adultos 2020
+
+Instituto Todos os Cantos
+
+CNPJ/CPF: 11.510.597/0001-30
+
+Cidade: Vitória - ES;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+ÁREA: 4 ARTES VISUAIS (Artigo 18 , § 1º )
+
+190042 - Levante das Ruas São Francisco e Riachuelo
+
+Giusy De Luca
+
+CNPJ/CPF: 009.059.529-79
+
+Cidade: Curitiba - PR;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190299 - FESTIVAL AMAZÔNIA MAPPING
+
+AILA PRODUCÕES ARTÍSTICAS EIRELI ME
+
+CNPJ/CPF: 20.772.780/0001-03
+
+Cidade: Belém - PA;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190316 - Iluminarte - Festival de Projeções Mapeadas.
+
+SAGRE Consultoria Empresarial Ltda.
+
+CNPJ/CPF: 07.902.231/0001-30
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190624 - Festa das Luzes da Mata Atlântica
+
+INSTITUTO ETE
+
+CNPJ/CPF: 06.293.692/0001-90
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+ÁREA: 6 HUMANIDADES (Artigo 18 , § 1º )
+
+184050 - As águas
+
+Apoena Produtos e projetos Culturais Ltda
+
+CNPJ/CPF: 09.370.219/0001-57
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185234 - Minas - território das águas
+
+Lucca Cultura e Tecnologia LTDA ME
+
+CNPJ/CPF: 04.486.030/0001-00
+
+Cidade: Belo Horizonte - MG;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185659 - Vinhas, Paixões e Crimes
+
+Apoena Produtos e projetos Culturais Ltda
+
+CNPJ/CPF: 09.370.219/0001-57
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185923 - O FANTÁSTICO MUNDO DA ORQUESTRA
+
+GALERIA DAS LETRAS EDITORA COMERCIO DE LIVROS E MATERIAL DIDATICO LTDA ME
+
+CNPJ/CPF: 10.301.617/0001-09
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186137 - Entre Duas Eternidades
+
+NILTON GEILKE
+
+CNPJ/CPF: 300.535.106-82
+
+Cidade: Belo Horizonte - MG;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186319 - Gente do mar
+
+MESTER FOTOGRAFIA E COMUNICACAO LTDA - ME
+
+CNPJ/CPF: 02.483.996/0001-69
+
+Cidade: São Paulo - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190056 - Espelhos da alma
+
+Apoena Produtos e projetos Culturais Ltda
+
+CNPJ/CPF: 09.370.219/0001-57
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190131 - PUBLICAÇÃO DE LIVRO COM A MEMÓRIA CIENTÍFICA DOS ANAIS DO III SEMINÁRIO INTERNACIONAL Â- EXPANDINDO UMA EDUCAÇÃO SUPERIOR DE QUALIDADE E A REVISTA CIENTIFICA COM ARTIGOS DE MESTRANDOS E DOUTORANDOS SOBRE EDUCAÇÃO E CULTURA.
+
+INSTITUTO BRASILEIRO DE EDUCACAO E DESENVOLVIMENTO HUMANO LTDA
+
+CNPJ/CPF: 04.334.698/0001-32
+
+Cidade: Salvador - BA;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190233 - Viagem ao norte do mundo
+
+Apoena Produtos e projetos Culturais Ltda
+
+CNPJ/CPF: 09.370.219/0001-57
+
+Cidade: Porto Alegre - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+190784 - Feira Literária de Camaquã
+
+Mariana Menezes Ribeiro
+
+CNPJ/CPF: 013.493.780-54
+
+Cidade: Camaquã - RS;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+191275 - Livro Linda
+
+LAURA DA ROCHA FISCHER DE BIASE
+
+CNPJ/CPF: 037.066.709-33
+
+Cidade: Itapema - SC;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+## ANEXO II — ÁREA: 3 MÚSICA (Artigo 26)
+
+185495 - POR ISSO EU VIM - Maíra Lemos
+
+HAJALUME PRODUCOES LTDA. - ME
+
+CNPJ/CPF: 21.348.122/0001-43
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+185804 - FESTIVAL NOVAS BANDAS 2019
+
+KOMBO COMUNICAÇÃO LTDA.
+
+CNPJ/CPF: 05.592.215/0001-62
+
+Cidade: Rio de Janeiro - RJ;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+186110 - Resgatando o Carnaval de Itaúna: Vai que Cola
+
+WILSON ASSIS RIBEIRO
+
+CNPJ/CPF: 066.549.376-27
+
+Cidade: Itaúna - MG;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+191221 - Festival de Artes Pela Paz
+
+Carmen Ajala
+
+CNPJ/CPF: 090.983.938-70
+
+Cidade: Indaiatuba - SP;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020
+
+ÁREA: 5 PATRIMÔNIO CULTURAL (Artigo 26)
+
+185492 - BEBA DO QUADRADO - FEIRA DE CERVEJAS ARTESANAIS DO DF / TEMPORADA 2019
+
+GUILHERME SETTE CAMARA MAGALHAES
+
+CNPJ/CPF: 060.458.666-30
+
+Cidade: Brasília - DF;
+
+Prazo de Captação: 01/01/2020 à 31/12/2020

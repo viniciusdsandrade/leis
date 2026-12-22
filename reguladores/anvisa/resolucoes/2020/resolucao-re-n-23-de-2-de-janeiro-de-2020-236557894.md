@@ -12,12 +12,121 @@ edicao: "3"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-23-de-2-de-janeiro-de-2020-236557894"
 sha256_html_fonte: 783438264340f091c214aed8d00b1892703b366175e63745d06ee835e77375e2
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 23, DE 2 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="dou-paragraph" ></p><p class="identifica">RESOLUÇÃO-RE Nº 23, DE 2 DE JANEIRO DE 2020</p><p class="dou-paragraph" >A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Alterar Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">PATRICIA AZEVEDO CHAGAS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: SHIRE FARMACÊUTICA BRASIL LTDA.</p><p class="dou-paragraph" >ENDEREÇO: AV DAS NAÇÕES UNIDAS, 14171, 5º ANDAR, CONJ 501 E 504, E 8º ANDAR, CONJ 801 A 804</p><p class="dou-paragraph" >BAIRRO: VILA GERTRUDES CEP: 04794000 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 07.898.671/0001-60</p><p class="dou-paragraph" >PROCESSO: 25351.009609/2010-12 AUTORIZ/MS: 1.22611.7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >IMPORTAR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: atual hospitalar ltda</p><p class="dou-paragraph" >ENDEREÇO: R JAMIL DE MIRANDA GEDEON Nº 421</p><p class="dou-paragraph" >BAIRRO: PARQUE PIAUI CEP: 65631140 - TIMON/MA</p><p class="dou-paragraph" >CNPJ: 11.251.828/0001-39</p><p class="dou-paragraph" >PROCESSO: 25351.719495/2015-27 AUTORIZ/MS: 1.14876.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMASHOPPING DISTRIBUIDORA DE COSMETICOS E MEDICAMENTOS EIRELI - ME</p><p class="dou-paragraph" >ENDEREÇO: R 6, SN QUADRA 05 LOTE 4E</p><p class="dou-paragraph" >BAIRRO: CARDOSO CONTINUACAO CEP: 74934040 - APARECIDA DE GOIÂNIA/GO</p><p class="dou-paragraph" >CNPJ: 21.879.362/0001-74</p><p class="dou-paragraph" >PROCESSO: 25351.017005/2018-50 AUTORIZ/MS: 1.17376.1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: BS DISTRIBUIDORA HOSPITALAR EIRELI</p><p class="dou-paragraph" >ENDEREÇO: RUA DEPUTADO MATOS TELES, 501, LOJA 01</p><p class="dou-paragraph" >BAIRRO: LUZIA CEP: 49048070 - ARACAJU/SE</p><p class="dou-paragraph" >CNPJ: 32.910.616/0001-96</p><p class="dou-paragraph" >PROCESSO: 25351.533060/2019-73 AUTORIZ/MS: 1.19418.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: W &amp; D TRANSPORTES RODOVIÁRIOS LTDA - ME</p><p class="dou-paragraph" >ENDEREÇO: AV ANTONIO CARLOS COMITRE, 510 SALA 25</p><p class="dou-paragraph" >BAIRRO: PARQUE CAMPOLIM CEP: 18047620 - SOROCABA/SP</p><p class="dou-paragraph" >CNPJ: 07.442.020/0001-61</p><p class="dou-paragraph" >PROCESSO: 25351.240579/2015-75 AUTORIZ/MS: 1.13949.5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >TRANSPORTAR: INSUMOS FARMACÊUTICOS/MEDICAMENTO</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas: 5</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 23, DE 2 DE JANEIRO DE 2020
 
+A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Alterar Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRICIA AZEVEDO CHAGAS
+
+## ANEXO
+
+EMPRESA: SHIRE FARMACÊUTICA BRASIL LTDA.
+
+ENDEREÇO: AV DAS NAÇÕES UNIDAS, 14171, 5º ANDAR, CONJ 501 E 504, E 8º ANDAR, CONJ 801 A 804
+
+BAIRRO: VILA GERTRUDES CEP: 04794000 - SÃO PAULO/SP
+
+CNPJ: 07.898.671/0001-60
+
+PROCESSO: 25351.009609/2010-12 AUTORIZ/MS: 1.22611.7
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+IMPORTAR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: atual hospitalar ltda
+
+ENDEREÇO: R JAMIL DE MIRANDA GEDEON Nº 421
+
+BAIRRO: PARQUE PIAUI CEP: 65631140 - TIMON/MA
+
+CNPJ: 11.251.828/0001-39
+
+PROCESSO: 25351.719495/2015-27 AUTORIZ/MS: 1.14876.9
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: FARMASHOPPING DISTRIBUIDORA DE COSMETICOS E MEDICAMENTOS EIRELI - ME
+
+ENDEREÇO: R 6, SN QUADRA 05 LOTE 4E
+
+BAIRRO: CARDOSO CONTINUACAO CEP: 74934040 - APARECIDA DE GOIÂNIA/GO
+
+CNPJ: 21.879.362/0001-74
+
+PROCESSO: 25351.017005/2018-50 AUTORIZ/MS: 1.17376.1
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: BS DISTRIBUIDORA HOSPITALAR EIRELI
+
+ENDEREÇO: RUA DEPUTADO MATOS TELES, 501, LOJA 01
+
+BAIRRO: LUZIA CEP: 49048070 - ARACAJU/SE
+
+CNPJ: 32.910.616/0001-96
+
+PROCESSO: 25351.533060/2019-73 AUTORIZ/MS: 1.19418.9
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: W & D TRANSPORTES RODOVIÁRIOS LTDA - ME
+
+ENDEREÇO: AV ANTONIO CARLOS COMITRE, 510 SALA 25
+
+BAIRRO: PARQUE CAMPOLIM CEP: 18047620 - SOROCABA/SP
+
+CNPJ: 07.442.020/0001-61
+
+PROCESSO: 25351.240579/2015-75 AUTORIZ/MS: 1.13949.5
+
+ATIVIDADE/CLASSE
+
+TRANSPORTAR: INSUMOS FARMACÊUTICOS/MEDICAMENTO
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas: 5

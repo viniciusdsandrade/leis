@@ -12,41 +12,55 @@ edicao: "53"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-n-1.039-de-14-de-marco-de-2024-548724029"
 sha256_html_fonte: 62fc1abecf38c2ab2a34624d05e5528a2982f10beeba6163b667721a52804ce8
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO Nº 1.039, DE 14 DE MARÇO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO Nº 1.039, DE 14 DE MARÇO DE 2024</p>
-  <p class="dou-paragraph" >A GERENTE-GERAL DE TOXICOLOGIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA no uso das atribuições que lhe confere o art.114, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de alteração de formulação e reclassificação de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">CÁSSIA DE FÁTIMA RANGEL FERNANDES</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >EMPRESA - CNPJ</p>
-  <p class="dou-paragraph" >MARCA COMERCIAL</p>
-  <p class="dou-paragraph" >PROCESSO</p>
-  <p class="dou-paragraph" >CÓDIGO DE ASSUNTO, EXPEDIENTE</p>
-  <p class="dou-paragraph" >NOVA CATEGORIA TOXICOLÓGICA</p>
-  <p class="dou-paragraph" >-----------------------------</p>
-  <p class="dou-paragraph" >IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30</p>
-  <p class="dou-paragraph" >FALCON</p>
-  <p class="dou-paragraph" >25351.681651/2015-11</p>
-  <p class="dou-paragraph" >5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430907/23-1</p>
-  <p class="dou-paragraph" >CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p>
-  <p class="dou-paragraph" >MIMIC 240 SC</p>
-  <p class="dou-paragraph" >25351.019862/0011</p>
-  <p class="dou-paragraph" >5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430247/23-1</p>
-  <p class="dou-paragraph" >CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p>
-  <p class="dou-paragraph" >YAMATO SC</p>
-  <p class="dou-paragraph" >25351.681649/2015-12</p>
-  <p class="dou-paragraph" >5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430482/23-1</p>
-  <p class="dou-paragraph" >CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO Nº 1.039, DE 14 DE MARÇO DE 2024
 
+A GERENTE-GERAL DE TOXICOLOGIA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA no uso das atribuições que lhe confere o art.114, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de alteração de formulação e reclassificação de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+CÁSSIA DE FÁTIMA RANGEL FERNANDES
+
+## ANEXO
+
+EMPRESA - CNPJ
+
+MARCA COMERCIAL
+
+PROCESSO
+
+CÓDIGO DE ASSUNTO, EXPEDIENTE
+
+NOVA CATEGORIA TOXICOLÓGICA
+
+-----------------------------
+
+IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30
+
+FALCON
+
+25351.681651/2015-11
+
+5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430907/23-1
+
+CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+MIMIC 240 SC
+
+25351.019862/0011
+
+5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430247/23-1
+
+CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+YAMATO SC
+
+25351.681649/2015-12
+
+5008 - ALTERAÇÃO DE FORMULAÇÃO, 1430482/23-1
+
+CATEGORIA 5- PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO

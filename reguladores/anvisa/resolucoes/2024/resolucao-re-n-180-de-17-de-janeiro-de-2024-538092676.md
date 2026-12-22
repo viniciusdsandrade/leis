@@ -12,272 +12,517 @@ edicao: "13"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-180-de-17-de-janeiro-de-2024-538092676"
 sha256_html_fonte: 30c35e00c91d9133882f4b6ba6148d9598097c037b350cf9106a80d8d77370e9
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 180, DE 17 DE JANEIRO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 180, DE 17 DE JANEIRO DE 2024</p>
-  <p class="dou-paragraph" >A COORDENADORA SUBSTITUTA DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">TACIANE PIMENTEL DA SILVA</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >IMPLANTARTIS IMPORTACAO E EXPORTACAO LTDA / 28.717.945/0001-48</p>
-  <p class="dou-paragraph" >25351.107188/2018-02 / 8164771</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >IMPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 0051729245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HOSPINOVA DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA / 12.499.494/0001-80</p>
-  <p class="dou-paragraph" >25351.665228/2013-03 / 1098806</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 0004946243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NOBEL DO BRASIL LTDA / 01.202.633/0001-45</p>
-  <p class="dou-paragraph" >25351.772668/2023-06 / 4063789</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPORTAR: COSMÉTICOS</p>
-  <p class="dou-paragraph" >FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >IMPORTAR: COSMÉTICOS</p>
-  <p class="dou-paragraph" >REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >751 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ENDEREÇO MATRIZ / 0005337241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EXPRESSO FIEL LTDA - EPP / 13.762.882/0001-74</p>
-  <p class="dou-paragraph" >25351.453051/2016-07 / 8143755</p>
-  <p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480178233</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30</p>
-  <p class="dou-paragraph" >25351.636482/2019-08 / 1196300</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 0004671244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PHB CARGAS BRASIL LTDA / 07.249.531/0001-61</p>
-  <p class="dou-paragraph" >25351.581472/2019-10 / 1236681</p>
-  <p class="dou-paragraph" >TRANSPORTAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 0051647249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JULIANA ALVES ROSARIO / 21.831.149/0001-92</p>
-  <p class="dou-paragraph" >25351.452766/2015-10 / 7405109</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0051689243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >3 MED COMERCIO DE MEDICAMENTOS LTDA - ME / 04.650.643/0001-31</p>
-  <p class="dou-paragraph" >25351.250414/2015-11 / 8120392</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480343234</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >J.A COMERCIO DE MATERIAIS CIRURGICOS LTDA / 11.201.854/0001-52</p>
-  <p class="dou-paragraph" >25351.026165/2011-11 / 8072552</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >IMPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006252249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COUPLING COMÉRCIO E REPRESENTAÇÃO DE MATERIAL HOSPITALAR LTDA. / 05.565.200/0001-05</p>
-  <p class="dou-paragraph" >25351.673686/2019-11 / 8192340</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0004101243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NIPRO MEDICAL CORPORATION PRODUTOS MÉDICOS LTDA / 13.333.090/0001-84</p>
-  <p class="dou-paragraph" >25351.486587/2011-11 / 8078862</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >IMPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480138231</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SEIVA FLORA FABRICACAO E MANIPULACAO DE MEDICAMENTOS E COMPLEMENTOS ALIMENTARES LTDA / 05.091.893/0001-41</p>
-  <p class="dou-paragraph" >25351.193377/2002-14 / 0095270</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052061248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GENERAL PHARMA LTDA / 47.053.605/0001-04</p>
-  <p class="dou-paragraph" >25351.162664/2023-15 / 7974690</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053252241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30</p>
-  <p class="dou-paragraph" >25351.636466/2019-15 / 3090613</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 0006255248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DOCTOR LINE LTDA / 42.927.778/0001-90</p>
-  <p class="dou-paragraph" >25351.166831/2022-16 / 8251671</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 0052783243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >G CORREIA GOMES ME / 17.071.462/0001-00</p>
-  <p class="dou-paragraph" >25351.763463/2023-21 / 5046348</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 0029904242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >F. S. LEAL / 06.880.912/0001-81</p>
-  <p class="dou-paragraph" >25351.598025/2009-25 / 8057682</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1479906239</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA UHLIG E VEIGA LTDA - ME / 24.587.366/0001-77</p>
-  <p class="dou-paragraph" >25351.038686/2016-28 / 7453786</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 0030226244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >3 MED COMERCIO DE MEDICAMENTOS LTDA - ME / 04.650.643/0001-31</p>
-  <p class="dou-paragraph" >25351.250509/2015-32 / 1139681</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 1479768235</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SD IMPLANT DISTRIBUIDORA DE PRODUTOS MEDICOS E HOSPITALARES LTDA / 23.600.897/0001-90</p>
-  <p class="dou-paragraph" >25351.960102/2016-38 / 8136204</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >IMPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0005521246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IMPLANTARE SURGICAL COMERCIO DE PRODUTOS HOSPITALARES LTDA / 34.025.388/0001-05</p>
-  <p class="dou-paragraph" >25351.208394/2020-45 / 8198143</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480045233</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CHARLETE FERREIRA HILÁRIO / 02.806.212/0001-96</p>
-  <p class="dou-paragraph" >25351.969681/2016-49 / 7446496</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 0030247241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HENRIQUE E CUNHA LTDA / 44.683.230/0001-78</p>
-  <p class="dou-paragraph" >25351.511257/2022-57 / 7899658</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052028241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COELHO E DIAS DROGARIA LTDA / 17.442.532/0001-81</p>
-  <p class="dou-paragraph" >25351.110045/2013-65 / 0897586</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052046249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CHOICE TRANSPORTES LTDA / 25.079.232/0001-08</p>
-  <p class="dou-paragraph" >25351.853538/2023-65 / 1304567</p>
-  <p class="dou-paragraph" >ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 0004942248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HOSPINOVA DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA / 12.499.494/0001-80</p>
-  <p class="dou-paragraph" >25351.280069/2022-71 / 8246490</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006260241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MOREIRA DRUGSTORE LTDA / 01.231.721/0001-75</p>
-  <p class="dou-paragraph" >25351.756772/2013-73 / 7076664</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053711246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA NATIVA TRANCOSO LTDA / 33.469.938/0001-04</p>
-  <p class="dou-paragraph" >25351.303051/2021-74 / 7850377</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053408241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COUPLING COMÉRCIO E REPRESENTAÇÃO DE MATERIAL HOSPITALAR LTDA. / 05.565.200/0001-05</p>
-  <p class="dou-paragraph" >25351.673690/2019-80 / 3090965</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 0006253245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SIGNAZ PRODUTOS E NEGOCIOS LTDA / 09.028.635/0001-71</p>
-  <p class="dou-paragraph" >25351.769398/2021-86 / 8228666</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >IMPORTAR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480149233</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30</p>
-  <p class="dou-paragraph" >25351.636479/2019-86 / 8191236</p>
-  <p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p>
-  <p class="dou-paragraph" >EXPEDIR: CORRELATOS</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006256244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NIPRO MEDICAL CORPORATION PRODUTOS MÉDICOS LTDA / 13.333.090/0001-84</p>
-  <p class="dou-paragraph" >25351.371139/2016-88 / 3070885</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPORTAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >IMPORTAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >TRANSPORTAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >716 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480370231</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGAMIX POPULAR LTDA / 40.057.951/0001-11</p>
-  <p class="dou-paragraph" >25351.717555/2020-97 / 7775474</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 0030116244</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 180, DE 17 DE JANEIRO DE 2024
 
+A COORDENADORA SUBSTITUTA DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+TACIANE PIMENTEL DA SILVA
+
+## ANEXO
+
+IMPLANTARTIS IMPORTACAO E EXPORTACAO LTDA / 28.717.945/0001-48
+
+25351.107188/2018-02 / 8164771
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 0051729245
+
+--------------------------------------
+
+HOSPINOVA DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA / 12.499.494/0001-80
+
+25351.665228/2013-03 / 1098806
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 0004946243
+
+--------------------------------------
+
+NOBEL DO BRASIL LTDA / 01.202.633/0001-45
+
+25351.772668/2023-06 / 4063789
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPORTAR: COSMÉTICOS
+
+FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+IMPORTAR: COSMÉTICOS
+
+REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+751 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ENDEREÇO MATRIZ / 0005337241
+
+--------------------------------------
+
+EXPRESSO FIEL LTDA - EPP / 13.762.882/0001-74
+
+25351.453051/2016-07 / 8143755
+
+TRANSPORTAR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480178233
+
+--------------------------------------
+
+ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30
+
+25351.636482/2019-08 / 1196300
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 0004671244
+
+--------------------------------------
+
+PHB CARGAS BRASIL LTDA / 07.249.531/0001-61
+
+25351.581472/2019-10 / 1236681
+
+TRANSPORTAR: INSUMOS FARMACÊUTICOS
+
+70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 0051647249
+
+--------------------------------------
+
+JULIANA ALVES ROSARIO / 21.831.149/0001-92
+
+25351.452766/2015-10 / 7405109
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0051689243
+
+--------------------------------------
+
+3 MED COMERCIO DE MEDICAMENTOS LTDA - ME / 04.650.643/0001-31
+
+25351.250414/2015-11 / 8120392
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480343234
+
+--------------------------------------
+
+J.A COMERCIO DE MATERIAIS CIRURGICOS LTDA / 11.201.854/0001-52
+
+25351.026165/2011-11 / 8072552
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006252249
+
+--------------------------------------
+
+COUPLING COMÉRCIO E REPRESENTAÇÃO DE MATERIAL HOSPITALAR LTDA. / 05.565.200/0001-05
+
+25351.673686/2019-11 / 8192340
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0004101243
+
+--------------------------------------
+
+NIPRO MEDICAL CORPORATION PRODUTOS MÉDICOS LTDA / 13.333.090/0001-84
+
+25351.486587/2011-11 / 8078862
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+EXPORTAR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480138231
+
+--------------------------------------
+
+SEIVA FLORA FABRICACAO E MANIPULACAO DE MEDICAMENTOS E COMPLEMENTOS ALIMENTARES LTDA / 05.091.893/0001-41
+
+25351.193377/2002-14 / 0095270
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052061248
+
+--------------------------------------
+
+GENERAL PHARMA LTDA / 47.053.605/0001-04
+
+25351.162664/2023-15 / 7974690
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053252241
+
+--------------------------------------
+
+ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30
+
+25351.636466/2019-15 / 3090613
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 0006255248
+
+--------------------------------------
+
+DOCTOR LINE LTDA / 42.927.778/0001-90
+
+25351.166831/2022-16 / 8251671
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 0052783243
+
+--------------------------------------
+
+G CORREIA GOMES ME / 17.071.462/0001-00
+
+25351.763463/2023-21 / 5046348
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 0029904242
+
+--------------------------------------
+
+F. S. LEAL / 06.880.912/0001-81
+
+25351.598025/2009-25 / 8057682
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1479906239
+
+--------------------------------------
+
+DROGARIA UHLIG E VEIGA LTDA - ME / 24.587.366/0001-77
+
+25351.038686/2016-28 / 7453786
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 0030226244
+
+--------------------------------------
+
+3 MED COMERCIO DE MEDICAMENTOS LTDA - ME / 04.650.643/0001-31
+
+25351.250509/2015-32 / 1139681
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 1479768235
+
+--------------------------------------
+
+SD IMPLANT DISTRIBUIDORA DE PRODUTOS MEDICOS E HOSPITALARES LTDA / 23.600.897/0001-90
+
+25351.960102/2016-38 / 8136204
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+EXPORTAR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0005521246
+
+--------------------------------------
+
+IMPLANTARE SURGICAL COMERCIO DE PRODUTOS HOSPITALARES LTDA / 34.025.388/0001-05
+
+25351.208394/2020-45 / 8198143
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480045233
+
+--------------------------------------
+
+CHARLETE FERREIRA HILÁRIO / 02.806.212/0001-96
+
+25351.969681/2016-49 / 7446496
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 0030247241
+
+--------------------------------------
+
+HENRIQUE E CUNHA LTDA / 44.683.230/0001-78
+
+25351.511257/2022-57 / 7899658
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052028241
+
+--------------------------------------
+
+COELHO E DIAS DROGARIA LTDA / 17.442.532/0001-81
+
+25351.110045/2013-65 / 0897586
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0052046249
+
+--------------------------------------
+
+CHOICE TRANSPORTES LTDA / 25.079.232/0001-08
+
+25351.853538/2023-65 / 1304567
+
+ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+TRANSPORTAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 0004942248
+
+--------------------------------------
+
+HOSPINOVA DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA / 12.499.494/0001-80
+
+25351.280069/2022-71 / 8246490
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006260241
+
+--------------------------------------
+
+MOREIRA DRUGSTORE LTDA / 01.231.721/0001-75
+
+25351.756772/2013-73 / 7076664
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053711246
+
+--------------------------------------
+
+FARMACIA NATIVA TRANCOSO LTDA / 33.469.938/0001-04
+
+25351.303051/2021-74 / 7850377
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0053408241
+
+--------------------------------------
+
+COUPLING COMÉRCIO E REPRESENTAÇÃO DE MATERIAL HOSPITALAR LTDA. / 05.565.200/0001-05
+
+25351.673690/2019-80 / 3090965
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 0006253245
+
+--------------------------------------
+
+SIGNAZ PRODUTOS E NEGOCIOS LTDA / 09.028.635/0001-71
+
+25351.769398/2021-86 / 8228666
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1480149233
+
+--------------------------------------
+
+ESTRELA COMERCIO ATACADISTA DE PRODUTOS PARA SAUDE LTDA / 33.744.332/0001-30
+
+25351.636479/2019-86 / 8191236
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 0006256244
+
+--------------------------------------
+
+NIPRO MEDICAL CORPORATION PRODUTOS MÉDICOS LTDA / 13.333.090/0001-84
+
+25351.371139/2016-88 / 3070885
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+EXPORTAR: SANEANTE DOMIS.
+
+IMPORTAR: SANEANTE DOMIS.
+
+TRANSPORTAR: SANEANTE DOMIS.
+
+716 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1480370231
+
+--------------------------------------
+
+DROGAMIX POPULAR LTDA / 40.057.951/0001-11
+
+25351.717555/2020-97 / 7775474
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / CORRELATOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 0030116244

@@ -12,126 +12,225 @@ edicao: "164"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.312-de-27-de-agosto-de-2021-341363386"
 sha256_html_fonte: a45b8d58cf325f9e48568a8cfd926ea0ff4ee3a96d15196b513f925bff33ceb6
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 3.312, DE 27 DE Agosto DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 3.312, DE 27 DE Agosto DE 2021</p>
-  <p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º&nbsp;Publicar a aprovação condicional das petições secundárias de medicamentos similares, genéricos e novos, sob os números de expediente constantes no anexo desta Resolução, nos termos dos art. 17-A § 3º e 4º da Lei nº 6.360, de 23 de setembro de 1976, alterada pelo art. 2º da Lei 13.411, e art. 4º da Lei 13.411, de 28 de dezembro de 2016; e arts. 4º,&nbsp;7º e 16 da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.</p>
-  <p class="dou-paragraph" >Art. 2º Este ato administrativo decorre do atendimento integral pelas empresas detentoras dos registros, ao disposto no art. 7º&nbsp;e seus incisos, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.</p>
-  <p class="dou-paragraph" >Art. 3º&nbsp;A aprovação condicional das petições secundárias objeto desta Resolução é restrita ao assunto protocolado, não resultando em manifestação diversa da peticionada, e considera &nbsp;estritamente a condição já registrada, não aprovando nenhuma alteração da condição registrada que possa estar informada nos documentos que instruem a petição secundária.</p>
-  <p class="dou-paragraph" >Art. 4º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">GUSTAVO MENDES LIMA SANTOS</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA</p>
-  <p class="dou-paragraph" >NOME DO MEDICAMENTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NÚMERO DO PROCESSO</p>
-  <p class="dou-paragraph" >EXPEDIENTE PETIÇÃO 2ª&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ASSUNTO DA PETIÇÃO 2ª</p>
-  <p class="dou-paragraph" >EXPEDIENTE PETIÇÃO CLONE&nbsp;&nbsp;&nbsp;&nbsp; ASSUNTO PETIÇÃO CLONE</p>
-  <p class="dou-paragraph" >(ASSUNTO PETIÇÃO MATRIZ - EXPEDIENTE MATRIZ - PROCESSO MATRIZ)</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >BAYER S.A.</p>
-  <p class="dou-paragraph" >MIRANOVA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351092617200850</p>
-  <p class="dou-paragraph" >0352106211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOVO - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >VITRAKVI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351566346201854</p>
-  <p class="dou-paragraph" >0416726211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOVO - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >CIFARMA CIENTÍFICA FARMACÊUTICA LTDA</p>
-  <p class="dou-paragraph" >EUPEPT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351141566201138</p>
-  <p class="dou-paragraph" >1231086217&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Inclusão maior de local de fabricação de medicamento de liberação modificada</p>
-  <p class="dou-paragraph" >OMEPRAZOL&nbsp;&nbsp;&nbsp;&nbsp; 25351662339201459</p>
-  <p class="dou-paragraph" >1494023210&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA.</p>
-  <p class="dou-paragraph" >PAMIDROM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351169148200289</p>
-  <p class="dou-paragraph" >0334801216&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Alteração maior do processo de produção do medicamento</p>
-  <p class="dou-paragraph" >0334773217&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Substituição de local de fabricação de medicamento estéril</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >EUROFARMA LABORATÓRIOS S.A.</p>
-  <p class="dou-paragraph" >CEFADROXILA&nbsp;&nbsp; 25351172979200238</p>
-  <p class="dou-paragraph" >0076512211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >GEOLAB INDÚSTRIA FARMACÊUTICA S/A</p>
-  <p class="dou-paragraph" >OMEPRAZOL&nbsp;&nbsp;&nbsp;&nbsp; 25351682719202058</p>
-  <p class="dou-paragraph" >1658768215&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >GUERBET PRODUTOS RADIOLÓGICOS LTDA</p>
-  <p class="dou-paragraph" >DOTAREM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 253510236810081</p>
-  <p class="dou-paragraph" >3027497214&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Inclusão de novo fabricante do IFA</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >MABRA FARMACEUTICA LTDA</p>
-  <p class="dou-paragraph" >PEPTRAT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351179324201513</p>
-  <p class="dou-paragraph" >1494034215&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >NOVARTIS BIOCIENCIAS S.A</p>
-  <p class="dou-paragraph" >GALVUS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351140327200668</p>
-  <p class="dou-paragraph" >0322702212&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOVO - Inclusão de novo fabricante do IFA</p>
-  <p class="dou-paragraph" >RITALINA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2599200126855</p>
-  <p class="dou-paragraph" >0918491211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOVO - Inclusão de novo fabricante do IFA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >PHARLAB INDÚSTRIA FARMACÊUTICA S.A.</p>
-  <p class="dou-paragraph" >TRICORTID&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351208319200201</p>
-  <p class="dou-paragraph" >0833038217&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Substituição de fabricante do IFA</p>
-  <p class="dou-paragraph" >0833126210&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Inclusão de novo fabricante do IFA</p>
-  <p class="dou-paragraph" >0833150212&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudança menor de excipientes para formas farmacêuticas semissólidas</p>
-  <p class="dou-paragraph" >0833143210&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Exclusão não crítica de testes ou métodos</p>
-  <p class="dou-paragraph" >0833141213&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Inclusão crítica de testes ou métodos</p>
-  <p class="dou-paragraph" >0833135219&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças intermediárias de métodos analíticos</p>
-  <p class="dou-paragraph" >0833049212&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >0833162216&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças nos limites de especificação fora de limites aprovados anteriormente</p>
-  <p class="dou-paragraph" >CETOCONAZOL + BETAMETASONA + SULFATO DE NEOMICINA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351594288201514</p>
-  <p class="dou-paragraph" >0967261213&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Substituição de fabricante do IFA - 0833038217 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967128215&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão de novo fabricante do IFA - 0833126210 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967229210&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudança menor de excipientes para formas farmacêuticas semissólidas - 0833150212 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967132213&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Exclusão não crítica de testes ou métodos - 0833143210 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967139211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão crítica de testes ou métodos - 0833141213 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967236212&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças intermediárias de métodos analíticos - 0833135219 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967245211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças maiores de métodos analíticos - 0833049212 - 25351208319200201)</p>
-  <p class="dou-paragraph" >0967249214&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças nos limites de especificação fora de limites aprovados anteriormente - 0833162216 - 25351208319200201)</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA</p>
-  <p class="dou-paragraph" >VILDAGLIPTINA &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351101204201764</p>
-  <p class="dou-paragraph" >0477410218&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Inclusão de novo fabricante do IFA - 0322702212 - 25351140327200668)</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >SANTISA LABORATÓRIO FARMACÊUTICO S/A</p>
-  <p class="dou-paragraph" >FUROSANTISA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2500101039678</p>
-  <p class="dou-paragraph" >0066311215&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >0066320214&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >0066327211&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SIMILAR - Mudanças nos limites de especificação fora de limites aprovados anteriormente</p>
-  <p class="dou-paragraph" >FUROSEMIDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351682249201484</p>
-  <p class="dou-paragraph" >0177391217 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças maiores de métodos analíticos - 0066311215 - 2500101039678)</p>
-  <p class="dou-paragraph" >0177395210 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças maiores de métodos analíticos - 0066320214 - 2500101039678)</p>
-  <p class="dou-paragraph" >0177489211 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GENÉRICO - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças nos limites de especificação fora de limites aprovados anteriormente - 0066327211 - 2500101039678)</p>
-  <p class="dou-paragraph" >&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA.</p>
-  <p class="dou-paragraph" >CITRATO DE SILDENAFILA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25351697141201482</p>
-  <p class="dou-paragraph" >1215389213&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GENÉRICO - Mudanças maiores de métodos analíticos</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;-------------------------------------------------</p>
-  <p class="dou-paragraph" >SUPERA FARMA LABORATÓRIOS S.A</p>
-  <p class="dou-paragraph" >DACEFA &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25351619029201414</p>
-  <p class="dou-paragraph" >0252827214 &nbsp;&nbsp;&nbsp;&nbsp;SIMILAR - Modificação Pós-Registro - CLONE</p>
-  <p class="dou-paragraph" >(Mudanças maiores de métodos analíticos - 0076512211 - 25351172979200238)</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 3.312, DE 27 DE Agosto DE 2021
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Publicar a aprovação condicional das petições secundárias de medicamentos similares, genéricos e novos, sob os números de expediente constantes no anexo desta Resolução, nos termos dos art. 17-A § 3º e 4º da Lei nº 6.360, de 23 de setembro de 1976, alterada pelo art. 2º da Lei 13.411, e art. 4º da Lei 13.411, de 28 de dezembro de 2016; e arts. 4º, 7º e 16 da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.
+
+**Art. 2º** Este ato administrativo decorre do atendimento integral pelas empresas detentoras dos registros, ao disposto no art. 7º e seus incisos, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.
+
+**Art. 3º** A aprovação condicional das petições secundárias objeto desta Resolução é restrita ao assunto protocolado, não resultando em manifestação diversa da peticionada, e considera estritamente a condição já registrada, não aprovando nenhuma alteração da condição registrada que possa estar informada nos documentos que instruem a petição secundária.
+
+**Art. 4º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA
+
+NOME DO MEDICAMENTO NÚMERO DO PROCESSO
+
+EXPEDIENTE PETIÇÃO 2ª ASSUNTO DA PETIÇÃO 2ª
+
+EXPEDIENTE PETIÇÃO CLONE ASSUNTO PETIÇÃO CLONE
+
+(ASSUNTO PETIÇÃO MATRIZ - EXPEDIENTE MATRIZ - PROCESSO MATRIZ)
+
+-------------------------------------------------
+
+BAYER S.A.
+
+MIRANOVA 25351092617200850
+
+0352106211 NOVO - Mudanças maiores de métodos analíticos
+
+VITRAKVI 25351566346201854
+
+0416726211 NOVO - Mudanças maiores de métodos analíticos
+
+-------------------------------------------------
+
+CIFARMA CIENTÍFICA FARMACÊUTICA LTDA
+
+EUPEPT 25351141566201138
+
+1231086217 SIMILAR - Inclusão maior de local de fabricação de medicamento de liberação modificada
+
+OMEPRAZOL 25351662339201459
+
+1494023210 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)
+
+-------------------------------------------------
+
+CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA.
+
+PAMIDROM 25351169148200289
+
+0334801216 SIMILAR - Alteração maior do processo de produção do medicamento
+
+0334773217 SIMILAR - Substituição de local de fabricação de medicamento estéril
+
+-------------------------------------------------
+
+EUROFARMA LABORATÓRIOS S.A.
+
+CEFADROXILA 25351172979200238
+
+0076512211 GENÉRICO - Mudanças maiores de métodos analíticos
+
+-------------------------------------------------
+
+GEOLAB INDÚSTRIA FARMACÊUTICA S/A
+
+OMEPRAZOL 25351682719202058
+
+1658768215 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)
+
+-------------------------------------------------
+
+GUERBET PRODUTOS RADIOLÓGICOS LTDA
+
+DOTAREM 253510236810081
+
+3027497214 SIMILAR - Inclusão de novo fabricante do IFA
+
+-------------------------------------------------
+
+MABRA FARMACEUTICA LTDA
+
+PEPTRAT 25351179324201513
+
+1494034215 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Inclusão maior de local de fabricação de medicamento de liberação modificada - 1231086217 - 25351141566201138)
+
+-------------------------------------------------
+
+NOVARTIS BIOCIENCIAS S.A
+
+GALVUS 25351140327200668
+
+0322702212 NOVO - Inclusão de novo fabricante do IFA
+
+RITALINA 2599200126855
+
+0918491211 NOVO - Inclusão de novo fabricante do IFA
+
+-------------------------------------------------
+
+PHARLAB INDÚSTRIA FARMACÊUTICA S.A.
+
+TRICORTID 25351208319200201
+
+0833038217 SIMILAR - Substituição de fabricante do IFA
+
+0833126210 SIMILAR - Inclusão de novo fabricante do IFA
+
+0833150212 SIMILAR - Mudança menor de excipientes para formas farmacêuticas semissólidas
+
+0833143210 SIMILAR - Exclusão não crítica de testes ou métodos
+
+0833141213 SIMILAR - Inclusão crítica de testes ou métodos
+
+0833135219 SIMILAR - Mudanças intermediárias de métodos analíticos
+
+0833049212 SIMILAR - Mudanças maiores de métodos analíticos
+
+0833162216 SIMILAR - Mudanças nos limites de especificação fora de limites aprovados anteriormente
+
+CETOCONAZOL + BETAMETASONA + SULFATO DE NEOMICINA 25351594288201514
+
+0967261213 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Substituição de fabricante do IFA - 0833038217 - 25351208319200201)
+
+0967128215 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Inclusão de novo fabricante do IFA - 0833126210 - 25351208319200201)
+
+0967229210 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudança menor de excipientes para formas farmacêuticas semissólidas - 0833150212 - 25351208319200201)
+
+0967132213 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Exclusão não crítica de testes ou métodos - 0833143210 - 25351208319200201)
+
+0967139211 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Inclusão crítica de testes ou métodos - 0833141213 - 25351208319200201)
+
+0967236212 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças intermediárias de métodos analíticos - 0833135219 - 25351208319200201)
+
+0967245211 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças maiores de métodos analíticos - 0833049212 - 25351208319200201)
+
+0967249214 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças nos limites de especificação fora de limites aprovados anteriormente - 0833162216 - 25351208319200201)
+
+-------------------------------------------------
+
+SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTDA
+
+VILDAGLIPTINA 25351101204201764
+
+0477410218 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Inclusão de novo fabricante do IFA - 0322702212 - 25351140327200668)
+
+-------------------------------------------------
+
+SANTISA LABORATÓRIO FARMACÊUTICO S/A
+
+FUROSANTISA 2500101039678
+
+0066311215 SIMILAR - Mudanças maiores de métodos analíticos
+
+0066320214 SIMILAR - Mudanças maiores de métodos analíticos
+
+0066327211 SIMILAR - Mudanças nos limites de especificação fora de limites aprovados anteriormente
+
+FUROSEMIDA 25351682249201484
+
+0177391217 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças maiores de métodos analíticos - 0066311215 - 2500101039678)
+
+0177395210 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças maiores de métodos analíticos - 0066320214 - 2500101039678)
+
+0177489211 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Mudanças nos limites de especificação fora de limites aprovados anteriormente - 0066327211 - 2500101039678)
+
+-------------------------------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA.
+
+CITRATO DE SILDENAFILA 25351697141201482
+
+1215389213 GENÉRICO - Mudanças maiores de métodos analíticos
+
+-------------------------------------------------
+
+SUPERA FARMA LABORATÓRIOS S.A
+
+DACEFA 25351619029201414
+
+0252827214 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Mudanças maiores de métodos analíticos - 0076512211 - 25351172979200238)

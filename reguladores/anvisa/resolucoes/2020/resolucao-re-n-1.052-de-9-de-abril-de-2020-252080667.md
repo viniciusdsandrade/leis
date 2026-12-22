@@ -12,12 +12,147 @@ edicao: "70"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.052-de-9-de-abril-de-2020-252080667"
 sha256_html_fonte: b990dac4a9c64b8d69cc6ae5907822a507053e4bd9cc430dfe8d0a05308a28c6
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.052, de 9 de abril de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.052, de 9 de abril de 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Prorrogar por até 20 dias do prazo original, no caso de petições prioritárias, e por até 60 dias do prazo original no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de pós-registro listadas no ANEXO:</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NUMERO DE EXPEDIENTE DATA DO PROTOCOLO</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ASTRAZENECA DO BRASIL LTDA 60318797000100</p><p class="dou-paragraph" >3211182197 20/11/2019</p><p class="dou-paragraph" >3211189194 20/11/2019</p><p class="dou-paragraph" >3211194191 20/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA 56998982000107</p><p class="dou-paragraph" >3298382194 28/11/2019</p><p class="dou-paragraph" >3394947196 06/12/2019</p><p class="dou-paragraph" >3394941197 06/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198</p><p class="dou-paragraph" >3246833194 22/11/2019</p><p class="dou-paragraph" >3246827190 22/11/2019</p><p class="dou-paragraph" >3284430191 27/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EMS S/A 57507378000365</p><p class="dou-paragraph" >3323049198 29/11/2019</p><p class="dou-paragraph" >3323507194 29/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >GLAXOSMITHKLINE BRASIL LTDA 33247743000110</p><p class="dou-paragraph" >3261919197 25/11/2019</p><p class="dou-paragraph" >3262012198 25/11/2019</p><p class="dou-paragraph" >3262456195 25/11/2019</p><p class="dou-paragraph" >3262460193 25/11/2019</p><p class="dou-paragraph" >3261975198 25/11/2019</p><p class="dou-paragraph" >3322740193 29/11/2019</p><p class="dou-paragraph" >3322053191 29/11/2019</p><p class="dou-paragraph" >3322433191 29/11/2019</p><p class="dou-paragraph" >3322417190 29/11/2019</p><p class="dou-paragraph" >3322561193 29/11/2019</p><p class="dou-paragraph" >3322184197 29/11/2019</p><p class="dou-paragraph" >3322619199 29/11/2019</p><p class="dou-paragraph" >3322281199 29/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >Instituto de Tecnologia do Paraná 77964393000188</p><p class="dou-paragraph" >3373499192 05/12/2019</p><p class="dou-paragraph" >3373542195 05/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >JOHNSON &amp; JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA 54516661000101</p><p class="dou-paragraph" >3298084191 28/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MYLAN LABORATORIOS LTDA 11643096000122</p><p class="dou-paragraph" >3322941194 29/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA 82277955000155</p><p class="dou-paragraph" >3396155197 06/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092</p><p class="dou-paragraph" >2664947191 26/11/2019</p><p class="dou-paragraph" >3394872191 06/12/2019</p><p class="dou-paragraph" >3394815191 06/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SHIRE FARMACÊUTICA BRASIL LTDA. 07898671000160</p><p class="dou-paragraph" >3445693197 12/12/2019</p><p class="dou-paragraph" >3445842195 12/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >UCB BIOPHARMA LTDA. 64711500000114</p><p class="dou-paragraph" >3271933197 26/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >WYETH INDÚSTRIA FARMACÊUTICA LTDA 61072393000133</p><p class="dou-paragraph" >3323839191 29/11/2019</p><p class="dou-paragraph" >3325570199 29/11/2019</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.052, de 9 de abril de 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Prorrogar por até 20 dias do prazo original, no caso de petições prioritárias, e por até 60 dias do prazo original no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de pós-registro listadas no ANEXO:
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+NUMERO DE EXPEDIENTE DATA DO PROTOCOLO
+
+----------------------------
+
+ASTRAZENECA DO BRASIL LTDA 60318797000100
+
+3211182197 20/11/2019
+
+3211189194 20/11/2019
+
+3211194191 20/11/2019
+
+----------------------------
+
+BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA 56998982000107
+
+3298382194 28/11/2019
+
+3394947196 06/12/2019
+
+3394941197 06/12/2019
+
+----------------------------
+
+CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198
+
+3246833194 22/11/2019
+
+3246827190 22/11/2019
+
+3284430191 27/11/2019
+
+----------------------------
+
+EMS S/A 57507378000365
+
+3323049198 29/11/2019
+
+3323507194 29/11/2019
+
+----------------------------
+
+GLAXOSMITHKLINE BRASIL LTDA 33247743000110
+
+3261919197 25/11/2019
+
+3262012198 25/11/2019
+
+3262456195 25/11/2019
+
+3262460193 25/11/2019
+
+3261975198 25/11/2019
+
+3322740193 29/11/2019
+
+3322053191 29/11/2019
+
+3322433191 29/11/2019
+
+3322417190 29/11/2019
+
+3322561193 29/11/2019
+
+3322184197 29/11/2019
+
+3322619199 29/11/2019
+
+3322281199 29/11/2019
+
+----------------------------
+
+Instituto de Tecnologia do Paraná 77964393000188
+
+3373499192 05/12/2019
+
+3373542195 05/12/2019
+
+----------------------------
+
+JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA 54516661000101
+
+3298084191 28/11/2019
+
+----------------------------
+
+MYLAN LABORATORIOS LTDA 11643096000122
+
+3322941194 29/11/2019
+
+----------------------------
+
+NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA 82277955000155
+
+3396155197 06/12/2019
+
+----------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092
+
+2664947191 26/11/2019
+
+3394872191 06/12/2019
+
+3394815191 06/12/2019
+
+----------------------------
+
+SHIRE FARMACÊUTICA BRASIL LTDA. 07898671000160
+
+3445693197 12/12/2019
+
+3445842195 12/12/2019
+
+----------------------------
+
+UCB BIOPHARMA LTDA. 64711500000114
+
+3271933197 26/11/2019
+
+----------------------------
+
+WYETH INDÚSTRIA FARMACÊUTICA LTDA 61072393000133
+
+3323839191 29/11/2019
+
+3325570199 29/11/2019

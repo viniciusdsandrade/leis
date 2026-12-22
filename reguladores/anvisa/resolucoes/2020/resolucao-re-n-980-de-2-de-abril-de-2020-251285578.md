@@ -12,12 +12,1581 @@ edicao: "66"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-980-de-2-de-abril-de-2020-251285578"
 sha256_html_fonte: d16c586766ab4363eba470556a63c0b063483af2a549aaf8ceb07322e0529666
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 980, de 2 de abril de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 980, de 2 de abril de 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: DROGARIA FB LTDA</p><p class="dou-paragraph" >ENDEREÇO: QUADRA 36, SN, LOTE 02, SALA 01 A</p><p class="dou-paragraph" >BAIRRO: VALPARAISO I - ETAPA B CEP: 72876132 - VALPARAÍSO DE GOIÁS/GO</p><p class="dou-paragraph" >CNPJ: 36.342.861/0001-03</p><p class="dou-paragraph" >PROCESSO: 25351.224339/2020-01</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71614-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A ALVES DE PAULA AMARAL EIRELI</p><p class="dou-paragraph" >ENDEREÇO: AV TRANSAMAZONICA S/N</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 68485000 - PACAJÁ/PA</p><p class="dou-paragraph" >CNPJ: 36.354.191/0001-37</p><p class="dou-paragraph" >PROCESSO: 25351.215771/2020-01</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71587-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RAUL ADIL ALVES MIRANDA-ME</p><p class="dou-paragraph" >ENDEREÇO: rua dr gabriel ribeiro dos santos 170</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 18320000 - APIAÍ/SP</p><p class="dou-paragraph" >CNPJ: 05.257.188/0001-71</p><p class="dou-paragraph" >PROCESSO: 25351.135743/2020-01</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71569-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FAHEI DROGARIA LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: RUA ABEL SIQUEIRA, N 35 - LOJA B</p><p class="dou-paragraph" >BAIRRO: RECANTO CEP: 28890630 - RIO DAS OSTRAS/RJ</p><p class="dou-paragraph" >CNPJ: 11.539.948/0002-17</p><p class="dou-paragraph" >PROCESSO: 25351.749083/2019-06</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71602-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMACIA CARIOCA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA PREFEITO JOSÉ JUVENAL MAFRA 1319 sala 2</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 88370332 - NAVEGANTES/SC</p><p class="dou-paragraph" >CNPJ: 29.580.460/0001-18</p><p class="dou-paragraph" >PROCESSO: 25351.662494/2018-07</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71632-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS</p><p class="dou-paragraph" >ENDEREÇO: ROD ADMAR GONZAGA, 1029</p><p class="dou-paragraph" >BAIRRO: ITACORUBI CEP: 88034000 - FLORIANÓPOLIS/SC</p><p class="dou-paragraph" >CNPJ: 84.683.481/0627-92</p><p class="dou-paragraph" >PROCESSO: 25351.219021/2020-08</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71596-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMACIAS BRAVA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV IGUACU, 793</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 85540000 - MANGUEIRINHA/PR</p><p class="dou-paragraph" >CNPJ: 09.597.446/0017-87</p><p class="dou-paragraph" >PROCESSO: 25351.224337/2020-11</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71612-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA REAL PHARMA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA COMENDADOR JOAO CARNEIRO, 99 - LETRA A</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 37476000 - CRISTINA/MG</p><p class="dou-paragraph" >CNPJ: 36.672.721/0001-95</p><p class="dou-paragraph" >PROCESSO: 25351.219028/2020-11</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71599-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: r. de s. lima</p><p class="dou-paragraph" >ENDEREÇO: avenida dos imigrantes, 3339</p><p class="dou-paragraph" >BAIRRO: costa e silva CEP: 76803611 - PORTO VELHO/RO</p><p class="dou-paragraph" >CNPJ: 33.443.270/0001-26</p><p class="dou-paragraph" >PROCESSO: 25351.224030/2020-11</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71609-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIAS RAMOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA SANTA MARIA, 432, LOJA 2</p><p class="dou-paragraph" >BAIRRO: JARDIM PANORAMA CEP: 39401874 - MONTES CLAROS/MG</p><p class="dou-paragraph" >CNPJ: 36.667.222/0001-00</p><p class="dou-paragraph" >PROCESSO: 25351.218948/2020-12</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71600-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: LUCIANA IRINEU DA SILVA ME</p><p class="dou-paragraph" >ENDEREÇO: RUA GUILHERME ASSUNÇÃO 894 LOJA A</p><p class="dou-paragraph" >BAIRRO: BARROSO CEP: 60862670 - FORTALEZA/CE</p><p class="dou-paragraph" >CNPJ: 26.619.202/0002-90</p><p class="dou-paragraph" >PROCESSO: 25351.224344/2020-13</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71619-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: JOAONEQUES M. SALES EIRELI</p><p class="dou-paragraph" >ENDEREÇO: AV BETOMARCO, 1330, LOTE 01 SALA 1 QUADRA 69</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 78655000 - PORTO ALEGRE DO NORTE/MT</p><p class="dou-paragraph" >CNPJ: 21.190.075/0001-52</p><p class="dou-paragraph" >PROCESSO: 25351.215778/2020-14</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71593-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A.V. DA SILVA PORTELA</p><p class="dou-paragraph" >ENDEREÇO: RUA MATIAS ANTONIO NONATO, BOX 12</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 64245000 - SÃO JOSÉ DO DIVINO/PI</p><p class="dou-paragraph" >CNPJ: 35.803.094/0001-11</p><p class="dou-paragraph" >PROCESSO: 25351.224335/2020-14</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71610-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Sena produtos farmacêuticos ltda</p><p class="dou-paragraph" >ENDEREÇO: Rua Almirante Vasconcelos s/n</p><p class="dou-paragraph" >BAIRRO: centro CEP: 48120000 - POJUCA/BA</p><p class="dou-paragraph" >CNPJ: 16.369.845/0001-99</p><p class="dou-paragraph" >PROCESSO: 25351.611390/2019-15</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71634-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA BARBOSA &amp; ALVES LTDA</p><p class="dou-paragraph" >ENDEREÇO: Q QNM 19 CONJUNTO C LOTE 48</p><p class="dou-paragraph" >BAIRRO: CEILANDIA SUL CEP: 72215193 - BRASÍLIA/DF</p><p class="dou-paragraph" >CNPJ: 36.313.602/0001-46</p><p class="dou-paragraph" >PROCESSO: 25351.224342/2020-16</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71617-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZAÇÃO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV GENERAL OLIMPIO DA SILVEIRA, 15 - LJ 23</p><p class="dou-paragraph" >BAIRRO: SANTA CECILIA CEP: 01150001 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0034-23</p><p class="dou-paragraph" >PROCESSO: 25351.063106/2020-17</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71636-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: simone maria de araujo carvalho soares</p><p class="dou-paragraph" >ENDEREÇO: av presidente vargas 379</p><p class="dou-paragraph" >BAIRRO: centro CEP: 64430000 - SÃO PEDRO DO PIAUÍ/PI</p><p class="dou-paragraph" >CNPJ: 24.908.851/0001-03</p><p class="dou-paragraph" >PROCESSO: 25351.196993/2020-17</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71623-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA KIZAEMON TAKEUTI, 2556, LOJA 02</p><p class="dou-paragraph" >BAIRRO: JARDIM CLEMENTINO CEP: 06775001 - TABOÃO DA SERRA/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0041-52</p><p class="dou-paragraph" >PROCESSO: 25351.063098/2020-17</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71641-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CONCEICAO MARIA SILVA MURICY</p><p class="dou-paragraph" >ENDEREÇO: PC DOUTOR JOSE GONCALVES, 76</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 48970000 - SENHOR DO BONFIM/BA</p><p class="dou-paragraph" >CNPJ: 34.887.035/0001-06</p><p class="dou-paragraph" >PROCESSO: 25351.735035/2019-22</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71631-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: M JOSE FERREIRA DE ALMEIDA MEDICAMENTOS</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA CLETO CAMPELO,2683</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 54800000 - MORENO/PE</p><p class="dou-paragraph" >CNPJ: 34.478.573/0001-47</p><p class="dou-paragraph" >PROCESSO: 25351.219026/2020-22</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71605-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: tamara cristina de oliveira silva me</p><p class="dou-paragraph" >ENDEREÇO: rod tancredo neves km 8</p><p class="dou-paragraph" >BAIRRO: feital CEP: 18150000 - IBIÚNA/SP</p><p class="dou-paragraph" >CNPJ: 31.795.314/0001-51</p><p class="dou-paragraph" >PROCESSO: 25351.570901/2019-23</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71672-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GUSTAVO SILVA SANTOS &amp; CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. JK, Nº1264</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 78810000 - JUSCIMEIRA/MT</p><p class="dou-paragraph" >CNPJ: 32.954.055/0001-27</p><p class="dou-paragraph" >PROCESSO: 25351.219033/2020-24</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71604-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMACIA SANTO REMEDIO LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA JOSE DIAS DE LIMA, 46</p><p class="dou-paragraph" >BAIRRO: SAO JOSE CEP: 58950000 - MONTE HOREBE/PB</p><p class="dou-paragraph" >CNPJ: 36.063.038/0001-50</p><p class="dou-paragraph" >PROCESSO: 25351.215776/2020-25</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71590-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ISRAEL FARMACIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA FELIPE SCHMIDT, 998</p><p class="dou-paragraph" >BAIRRO: INSS CEP: 88750000 - BRAÇO DO NORTE/SC</p><p class="dou-paragraph" >CNPJ: 36.181.365/0001-07</p><p class="dou-paragraph" >PROCESSO: 25351.097344/2020-26</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71673-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: PATRICIA BATISTA PEIXOTO TOLEDO DROGARIA</p><p class="dou-paragraph" >ENDEREÇO: RUA JOSÉ GOMES BUSTAMANTE 17, LOJA 1</p><p class="dou-paragraph" >BAIRRO: MORRO CHIC CEP: 37500098 - ITAJUBÁ/MG</p><p class="dou-paragraph" >CNPJ: 36.655.849/0001-40</p><p class="dou-paragraph" >PROCESSO: 25351.224340/2020-27</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71615-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DO CAMPO LIMPO, 4425</p><p class="dou-paragraph" >BAIRRO: PIRAJUSSARA CEP: 05787000 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0039-38</p><p class="dou-paragraph" >PROCESSO: 25351.063104/2020-28</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71640-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: chaves meneses ltda</p><p class="dou-paragraph" >ENDEREÇO: AV PIO XII, 912</p><p class="dou-paragraph" >BAIRRO: SANTOS DUMONT CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 15.308.700/0004-68</p><p class="dou-paragraph" >PROCESSO: 25351.219024/2020-33</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71608-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: fórmula bela comércio de produtos farmacêuticos ltda me</p><p class="dou-paragraph" >ENDEREÇO: avenida deputado josé mendonça bezerra, 307</p><p class="dou-paragraph" >BAIRRO: centro CEP: 55150005 - BELO JARDIM/PE</p><p class="dou-paragraph" >CNPJ: 30.680.208/0001-60</p><p class="dou-paragraph" >PROCESSO: 25351.735040/2019-35</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71629-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS:</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA IDEAL FARMA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA SERRA DO CONTORNO, 226, LOJA B</p><p class="dou-paragraph" >BAIRRO: SERRA DOURADA CEP: 33200000 - VESPASIANO/MG</p><p class="dou-paragraph" >CNPJ: 33.706.168/0001-76</p><p class="dou-paragraph" >PROCESSO: 25351.219031/2020-35</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71598-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: WENDY EPIFANIO SARMENTO FERNANDES</p><p class="dou-paragraph" >ENDEREÇO: RUA JOAO ANDRE DE MORAIS, 423</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 59945000 - MAJOR SALES/RN</p><p class="dou-paragraph" >CNPJ: 34.908.002/0001-03</p><p class="dou-paragraph" >PROCESSO: 25351.725916/2019-35</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71630-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: JACKSON SANTOS DE OLIVEIRA</p><p class="dou-paragraph" >ENDEREÇO: AV BRASIL, 256</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 65995000 - FEIRA NOVA DO MARANHÃO/MA</p><p class="dou-paragraph" >CNPJ: 30.201.513/0001-21</p><p class="dou-paragraph" >PROCESSO: 25351.215774/2020-36</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71592-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DO CAMPO LIMPO, 3971</p><p class="dou-paragraph" >BAIRRO: PIRAJUSSARA CEP: 05787000 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0037-76</p><p class="dou-paragraph" >PROCESSO: 25351.063100/2020-40</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71637-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS</p><p class="dou-paragraph" >ENDEREÇO: AV ANTONIO JOAQUIM DE MOURA ANDRADE, 1310</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 79750000 - NOVA ANDRADINA/MS</p><p class="dou-paragraph" >CNPJ: 84.683.481/0639-26</p><p class="dou-paragraph" >PROCESSO: 25351.219022/2020-44</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71597-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: J &amp; G MEDICAMENTOS E PERFUMARIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA ATILIO PONTELO, 41</p><p class="dou-paragraph" >BAIRRO: BARREIRO CEP: 35701516 - SETE LAGOAS/MG</p><p class="dou-paragraph" >CNPJ: 01.416.103/0001-08</p><p class="dou-paragraph" >PROCESSO: 25351.731677/2019-52</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71633-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: COSTA DINIZ COMERCIO DE PRODUTOS FARMACEUTICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV TOQUIO, Nº 1437, QD 51 LT 05</p><p class="dou-paragraph" >BAIRRO: RES GOIANIA VIVA CEP: 74484426 - GOIÂNIA/GO</p><p class="dou-paragraph" >CNPJ: 34.238.831/0001-18</p><p class="dou-paragraph" >PROCESSO: 25351.606020/2019-58</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71628-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A. V. DA SILVA SANTOS</p><p class="dou-paragraph" >ENDEREÇO: PC CLARICIO VALENCA NEVES N°20</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 57860000 - SÃO JOSÉ DA LAJE/AL</p><p class="dou-paragraph" >CNPJ: 10.409.252/0001-22</p><p class="dou-paragraph" >PROCESSO: 25351.224338/2020-58</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71613-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DE ITAPECERICA, 4100</p><p class="dou-paragraph" >BAIRRO: VILA PREL CEP: 05835004 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0036-95</p><p class="dou-paragraph" >PROCESSO: 25351.063107/2020-61</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71643-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: P. C. A. ARAUJO</p><p class="dou-paragraph" >ENDEREÇO: RUA BOA ESPERANÇA S/N</p><p class="dou-paragraph" >BAIRRO: SANTA LUZIA CEP: 65276000 - TURILÂNDIA/MA</p><p class="dou-paragraph" >CNPJ: 29.316.413/0001-61</p><p class="dou-paragraph" >PROCESSO: 25351.224343/2020-61</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71618-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA NOSSA SENHORA DO BOM CONSELHO, 299</p><p class="dou-paragraph" >BAIRRO: CHAC NOSSA SRA DO BOM CONSELHO CEP: 05763470 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0038-57</p><p class="dou-paragraph" >PROCESSO: 25351.063097/2020-64</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71638-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CARMELINA DE OLIVEIRA PASSOS SAMPAIO</p><p class="dou-paragraph" >ENDEREÇO: RUA FRANCISCO AZEVEDO Nº 455</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 62170000 - MUCAMBO/CE</p><p class="dou-paragraph" >CNPJ: 31.897.592/0002-09</p><p class="dou-paragraph" >PROCESSO: 25351.219029/2020-66</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71594-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FONSECA &amp; ROMANO COMERCIO DE PRODUTOS FARMACEUTICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA ROCHA MIRANDA, 477</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 18245000 - CAMPINA DO MONTE ALEGRE/SP</p><p class="dou-paragraph" >CNPJ: 24.021.209/0002-80</p><p class="dou-paragraph" >PROCESSO: 25351.224336/2020-69</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71611-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ERIC LUIS DOS SANTOS FREITAS</p><p class="dou-paragraph" >ENDEREÇO: RUA MACHADO DE ASSIS Nº 05</p><p class="dou-paragraph" >BAIRRO: JACINTINHO CEP: 57041690 - MACEIÓ/AL</p><p class="dou-paragraph" >CNPJ: 33.508.173/0001-74</p><p class="dou-paragraph" >PROCESSO: 25351.215777/2020-70</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71589-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA VIDA &amp; FARMA LTDA - ME ( FILIAL)</p><p class="dou-paragraph" >ENDEREÇO: AV BENJAMIN CONSTANT, Nº 3350</p><p class="dou-paragraph" >BAIRRO: MONTANHA CEP: 95905080 - LAJEADO/RS</p><p class="dou-paragraph" >CNPJ: 18.061.086/0003-90</p><p class="dou-paragraph" >PROCESSO: 25351.224341/2020-71</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71616-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: LUSTOZA COMERCIO DE PRODUTOS FARMACEUTICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV PARANA 257-N</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 78300000 - TANGARÁ DA SERRA/MT</p><p class="dou-paragraph" >CNPJ: 35.720.208/0001-60</p><p class="dou-paragraph" >PROCESSO: 25351.063095/2020-75</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71635-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FPB AURENY COMERCIO DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA I, QUADRA 119, LOTE 14</p><p class="dou-paragraph" >BAIRRO: JARDIM AURENY III CEP: 77062020 - PALMAS/TO</p><p class="dou-paragraph" >CNPJ: 36.022.643/0001-83</p><p class="dou-paragraph" >PROCESSO: 25351.219034/2020-79</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71601-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: G. ALMEIDA DE SOUSA</p><p class="dou-paragraph" >ENDEREÇO: RUA 03, 100 LETRA A</p><p class="dou-paragraph" >BAIRRO: VILA NOVA CEP: 65964000 - FERNANDO FALCÃO/MA</p><p class="dou-paragraph" >CNPJ: 34.928.957/0001-14</p><p class="dou-paragraph" >PROCESSO: 25351.215775/2020-81</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71591-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: REIS COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI</p><p class="dou-paragraph" >ENDEREÇO: AV BARAO DO RIO BRANCO</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 68743050 - CASTANHAL/PA</p><p class="dou-paragraph" >CNPJ: 20.128.389/0004-05</p><p class="dou-paragraph" >PROCESSO: 25351.219025/2020-88</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71607-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FURNAS FARMA LTDA</p><p class="dou-paragraph" >ENDEREÇO: R DONA CAROLINA, 86</p><p class="dou-paragraph" >BAIRRO: PONTEVILA CEP: 35579700 - FORMIGA/MG</p><p class="dou-paragraph" >CNPJ: 35.547.917/0001-95</p><p class="dou-paragraph" >PROCESSO: 25351.219030/2020-91</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71603-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Drogaria Doutor Eustáquio Ltda</p><p class="dou-paragraph" >ENDEREÇO: Praça Santa Efigênia, 12</p><p class="dou-paragraph" >BAIRRO: Centro CEP: 39725000 - SANTA EFIGÊNIA DE MINAS/MG</p><p class="dou-paragraph" >CNPJ: 36.612.864/0001-01</p><p class="dou-paragraph" >PROCESSO: 25351.215773/2020-91</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71588-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: PC NICOLA VIVILECHIO, 103</p><p class="dou-paragraph" >BAIRRO: JD BONTEMPO CEP: 06763490 - TABOÃO DA SERRA/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0042-33</p><p class="dou-paragraph" >PROCESSO: 25351.063101/2020-94</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71642-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DE ITAPECERICA, 8892</p><p class="dou-paragraph" >BAIRRO: PARQUE FERNANDA CEP: 05858002 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 03.123.210/0040-71</p><p class="dou-paragraph" >PROCESSO: 25351.063084/2020-95</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71639-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Wilton Sergio da Silva Produtos Farmacêuticos</p><p class="dou-paragraph" >ENDEREÇO: Rua Padre Lemos, nº 244</p><p class="dou-paragraph" >BAIRRO: Casa Amarela CEP: 52070200 - RECIFE/PE</p><p class="dou-paragraph" >CNPJ: 34.784.259/0001-92</p><p class="dou-paragraph" >PROCESSO: 25351.691078/2019-99</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71671-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RAISA S. CARVALHO</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA MINAS GERAIS Nº 2764</p><p class="dou-paragraph" >BAIRRO: FRANCILANDIA CEP: 68440000 - ABAETETUBA/PA</p><p class="dou-paragraph" >CNPJ: 34.442.221/0001-31</p><p class="dou-paragraph" >PROCESSO: 25351.219023/2020-99</p><p class="dou-paragraph" >AUTORIZ/MS: 7.71606-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p><p class="dou-paragraph" >SITE DISPENSAÇÃO: AVENIDA MINAS GERAIS</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 980, de 2 de abril de 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: DROGARIA FB LTDA
+
+ENDEREÇO: QUADRA 36, SN, LOTE 02, SALA 01 A
+
+BAIRRO: VALPARAISO I - ETAPA B CEP: 72876132 - VALPARAÍSO DE GOIÁS/GO
+
+CNPJ: 36.342.861/0001-03
+
+PROCESSO: 25351.224339/2020-01
+
+AUTORIZ/MS: 7.71614-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: A ALVES DE PAULA AMARAL EIRELI
+
+ENDEREÇO: AV TRANSAMAZONICA S/N
+
+BAIRRO: CENTRO CEP: 68485000 - PACAJÁ/PA
+
+CNPJ: 36.354.191/0001-37
+
+PROCESSO: 25351.215771/2020-01
+
+AUTORIZ/MS: 7.71587-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: RAUL ADIL ALVES MIRANDA-ME
+
+ENDEREÇO: rua dr gabriel ribeiro dos santos 170
+
+BAIRRO: CENTRO CEP: 18320000 - APIAÍ/SP
+
+CNPJ: 05.257.188/0001-71
+
+PROCESSO: 25351.135743/2020-01
+
+AUTORIZ/MS: 7.71569-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: FAHEI DROGARIA LTDA ME
+
+ENDEREÇO: RUA ABEL SIQUEIRA, N 35 - LOJA B
+
+BAIRRO: RECANTO CEP: 28890630 - RIO DAS OSTRAS/RJ
+
+CNPJ: 11.539.948/0002-17
+
+PROCESSO: 25351.749083/2019-06
+
+AUTORIZ/MS: 7.71602-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+----------------------------------------------------
+
+EMPRESA: FARMACIA CARIOCA LTDA
+
+ENDEREÇO: AVENIDA PREFEITO JOSÉ JUVENAL MAFRA 1319 sala 2
+
+BAIRRO: CENTRO CEP: 88370332 - NAVEGANTES/SC
+
+CNPJ: 29.580.460/0001-18
+
+PROCESSO: 25351.662494/2018-07
+
+AUTORIZ/MS: 7.71632-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS
+
+ENDEREÇO: ROD ADMAR GONZAGA, 1029
+
+BAIRRO: ITACORUBI CEP: 88034000 - FLORIANÓPOLIS/SC
+
+CNPJ: 84.683.481/0627-92
+
+PROCESSO: 25351.219021/2020-08
+
+AUTORIZ/MS: 7.71596-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+----------------------------------------------------
+
+EMPRESA: FARMACIAS BRAVA LTDA
+
+ENDEREÇO: AV IGUACU, 793
+
+BAIRRO: CENTRO CEP: 85540000 - MANGUEIRINHA/PR
+
+CNPJ: 09.597.446/0017-87
+
+PROCESSO: 25351.224337/2020-11
+
+AUTORIZ/MS: 7.71612-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA REAL PHARMA LTDA
+
+ENDEREÇO: RUA COMENDADOR JOAO CARNEIRO, 99 - LETRA A
+
+BAIRRO: CENTRO CEP: 37476000 - CRISTINA/MG
+
+CNPJ: 36.672.721/0001-95
+
+PROCESSO: 25351.219028/2020-11
+
+AUTORIZ/MS: 7.71599-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: r. de s. lima
+
+ENDEREÇO: avenida dos imigrantes, 3339
+
+BAIRRO: costa e silva CEP: 76803611 - PORTO VELHO/RO
+
+CNPJ: 33.443.270/0001-26
+
+PROCESSO: 25351.224030/2020-11
+
+AUTORIZ/MS: 7.71609-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIAS RAMOS LTDA
+
+ENDEREÇO: RUA SANTA MARIA, 432, LOJA 2
+
+BAIRRO: JARDIM PANORAMA CEP: 39401874 - MONTES CLAROS/MG
+
+CNPJ: 36.667.222/0001-00
+
+PROCESSO: 25351.218948/2020-12
+
+AUTORIZ/MS: 7.71600-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: LUCIANA IRINEU DA SILVA ME
+
+ENDEREÇO: RUA GUILHERME ASSUNÇÃO 894 LOJA A
+
+BAIRRO: BARROSO CEP: 60862670 - FORTALEZA/CE
+
+CNPJ: 26.619.202/0002-90
+
+PROCESSO: 25351.224344/2020-13
+
+AUTORIZ/MS: 7.71619-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: JOAONEQUES M. SALES EIRELI
+
+ENDEREÇO: AV BETOMARCO, 1330, LOTE 01 SALA 1 QUADRA 69
+
+BAIRRO: CENTRO CEP: 78655000 - PORTO ALEGRE DO NORTE/MT
+
+CNPJ: 21.190.075/0001-52
+
+PROCESSO: 25351.215778/2020-14
+
+AUTORIZ/MS: 7.71593-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: A.V. DA SILVA PORTELA
+
+ENDEREÇO: RUA MATIAS ANTONIO NONATO, BOX 12
+
+BAIRRO: CENTRO CEP: 64245000 - SÃO JOSÉ DO DIVINO/PI
+
+CNPJ: 35.803.094/0001-11
+
+PROCESSO: 25351.224335/2020-14
+
+AUTORIZ/MS: 7.71610-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: Sena produtos farmacêuticos ltda
+
+ENDEREÇO: Rua Almirante Vasconcelos s/n
+
+BAIRRO: centro CEP: 48120000 - POJUCA/BA
+
+CNPJ: 16.369.845/0001-99
+
+PROCESSO: 25351.611390/2019-15
+
+AUTORIZ/MS: 7.71634-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA BARBOSA & ALVES LTDA
+
+ENDEREÇO: Q QNM 19 CONJUNTO C LOTE 48
+
+BAIRRO: CEILANDIA SUL CEP: 72215193 - BRASÍLIA/DF
+
+CNPJ: 36.313.602/0001-46
+
+PROCESSO: 25351.224342/2020-16
+
+AUTORIZ/MS: 7.71617-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZAÇÃO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: AV GENERAL OLIMPIO DA SILVEIRA, 15 - LJ 23
+
+BAIRRO: SANTA CECILIA CEP: 01150001 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0034-23
+
+PROCESSO: 25351.063106/2020-17
+
+AUTORIZ/MS: 7.71636-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: simone maria de araujo carvalho soares
+
+ENDEREÇO: av presidente vargas 379
+
+BAIRRO: centro CEP: 64430000 - SÃO PEDRO DO PIAUÍ/PI
+
+CNPJ: 24.908.851/0001-03
+
+PROCESSO: 25351.196993/2020-17
+
+AUTORIZ/MS: 7.71623-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: ESTRADA KIZAEMON TAKEUTI, 2556, LOJA 02
+
+BAIRRO: JARDIM CLEMENTINO CEP: 06775001 - TABOÃO DA SERRA/SP
+
+CNPJ: 03.123.210/0041-52
+
+PROCESSO: 25351.063098/2020-17
+
+AUTORIZ/MS: 7.71641-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: CONCEICAO MARIA SILVA MURICY
+
+ENDEREÇO: PC DOUTOR JOSE GONCALVES, 76
+
+BAIRRO: CENTRO CEP: 48970000 - SENHOR DO BONFIM/BA
+
+CNPJ: 34.887.035/0001-06
+
+PROCESSO: 25351.735035/2019-22
+
+AUTORIZ/MS: 7.71631-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: M JOSE FERREIRA DE ALMEIDA MEDICAMENTOS
+
+ENDEREÇO: AVENIDA CLETO CAMPELO,2683
+
+BAIRRO: CENTRO CEP: 54800000 - MORENO/PE
+
+CNPJ: 34.478.573/0001-47
+
+PROCESSO: 25351.219026/2020-22
+
+AUTORIZ/MS: 7.71605-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: tamara cristina de oliveira silva me
+
+ENDEREÇO: rod tancredo neves km 8
+
+BAIRRO: feital CEP: 18150000 - IBIÚNA/SP
+
+CNPJ: 31.795.314/0001-51
+
+PROCESSO: 25351.570901/2019-23
+
+AUTORIZ/MS: 7.71672-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: GUSTAVO SILVA SANTOS & CIA LTDA
+
+ENDEREÇO: AV. JK, Nº1264
+
+BAIRRO: CENTRO CEP: 78810000 - JUSCIMEIRA/MT
+
+CNPJ: 32.954.055/0001-27
+
+PROCESSO: 25351.219033/2020-24
+
+AUTORIZ/MS: 7.71604-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: FARMACIA SANTO REMEDIO LTDA
+
+ENDEREÇO: RUA JOSE DIAS DE LIMA, 46
+
+BAIRRO: SAO JOSE CEP: 58950000 - MONTE HOREBE/PB
+
+CNPJ: 36.063.038/0001-50
+
+PROCESSO: 25351.215776/2020-25
+
+AUTORIZ/MS: 7.71590-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ISRAEL FARMACIA LTDA
+
+ENDEREÇO: AVENIDA FELIPE SCHMIDT, 998
+
+BAIRRO: INSS CEP: 88750000 - BRAÇO DO NORTE/SC
+
+CNPJ: 36.181.365/0001-07
+
+PROCESSO: 25351.097344/2020-26
+
+AUTORIZ/MS: 7.71673-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: PATRICIA BATISTA PEIXOTO TOLEDO DROGARIA
+
+ENDEREÇO: RUA JOSÉ GOMES BUSTAMANTE 17, LOJA 1
+
+BAIRRO: MORRO CHIC CEP: 37500098 - ITAJUBÁ/MG
+
+CNPJ: 36.655.849/0001-40
+
+PROCESSO: 25351.224340/2020-27
+
+AUTORIZ/MS: 7.71615-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: ESTRADA DO CAMPO LIMPO, 4425
+
+BAIRRO: PIRAJUSSARA CEP: 05787000 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0039-38
+
+PROCESSO: 25351.063104/2020-28
+
+AUTORIZ/MS: 7.71640-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: chaves meneses ltda
+
+ENDEREÇO: AV PIO XII, 912
+
+BAIRRO: SANTOS DUMONT CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 15.308.700/0004-68
+
+PROCESSO: 25351.219024/2020-33
+
+AUTORIZ/MS: 7.71608-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: fórmula bela comércio de produtos farmacêuticos ltda me
+
+ENDEREÇO: avenida deputado josé mendonça bezerra, 307
+
+BAIRRO: centro CEP: 55150005 - BELO JARDIM/PE
+
+CNPJ: 30.680.208/0001-60
+
+PROCESSO: 25351.735040/2019-35
+
+AUTORIZ/MS: 7.71629-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS:
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA IDEAL FARMA LTDA
+
+ENDEREÇO: AVENIDA SERRA DO CONTORNO, 226, LOJA B
+
+BAIRRO: SERRA DOURADA CEP: 33200000 - VESPASIANO/MG
+
+CNPJ: 33.706.168/0001-76
+
+PROCESSO: 25351.219031/2020-35
+
+AUTORIZ/MS: 7.71598-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: WENDY EPIFANIO SARMENTO FERNANDES
+
+ENDEREÇO: RUA JOAO ANDRE DE MORAIS, 423
+
+BAIRRO: CENTRO CEP: 59945000 - MAJOR SALES/RN
+
+CNPJ: 34.908.002/0001-03
+
+PROCESSO: 25351.725916/2019-35
+
+AUTORIZ/MS: 7.71630-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: JACKSON SANTOS DE OLIVEIRA
+
+ENDEREÇO: AV BRASIL, 256
+
+BAIRRO: CENTRO CEP: 65995000 - FEIRA NOVA DO MARANHÃO/MA
+
+CNPJ: 30.201.513/0001-21
+
+PROCESSO: 25351.215774/2020-36
+
+AUTORIZ/MS: 7.71592-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: ESTRADA DO CAMPO LIMPO, 3971
+
+BAIRRO: PIRAJUSSARA CEP: 05787000 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0037-76
+
+PROCESSO: 25351.063100/2020-40
+
+AUTORIZ/MS: 7.71637-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS
+
+ENDEREÇO: AV ANTONIO JOAQUIM DE MOURA ANDRADE, 1310
+
+BAIRRO: CENTRO CEP: 79750000 - NOVA ANDRADINA/MS
+
+CNPJ: 84.683.481/0639-26
+
+PROCESSO: 25351.219022/2020-44
+
+AUTORIZ/MS: 7.71597-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+----------------------------------------------------
+
+EMPRESA: J & G MEDICAMENTOS E PERFUMARIA LTDA
+
+ENDEREÇO: RUA ATILIO PONTELO, 41
+
+BAIRRO: BARREIRO CEP: 35701516 - SETE LAGOAS/MG
+
+CNPJ: 01.416.103/0001-08
+
+PROCESSO: 25351.731677/2019-52
+
+AUTORIZ/MS: 7.71633-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: COSTA DINIZ COMERCIO DE PRODUTOS FARMACEUTICOS LTDA
+
+ENDEREÇO: AV TOQUIO, Nº 1437, QD 51 LT 05
+
+BAIRRO: RES GOIANIA VIVA CEP: 74484426 - GOIÂNIA/GO
+
+CNPJ: 34.238.831/0001-18
+
+PROCESSO: 25351.606020/2019-58
+
+AUTORIZ/MS: 7.71628-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: A. V. DA SILVA SANTOS
+
+ENDEREÇO: PC CLARICIO VALENCA NEVES N°20
+
+BAIRRO: CENTRO CEP: 57860000 - SÃO JOSÉ DA LAJE/AL
+
+CNPJ: 10.409.252/0001-22
+
+PROCESSO: 25351.224338/2020-58
+
+AUTORIZ/MS: 7.71613-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: ESTRADA DE ITAPECERICA, 4100
+
+BAIRRO: VILA PREL CEP: 05835004 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0036-95
+
+PROCESSO: 25351.063107/2020-61
+
+AUTORIZ/MS: 7.71643-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: P. C. A. ARAUJO
+
+ENDEREÇO: RUA BOA ESPERANÇA S/N
+
+BAIRRO: SANTA LUZIA CEP: 65276000 - TURILÂNDIA/MA
+
+CNPJ: 29.316.413/0001-61
+
+PROCESSO: 25351.224343/2020-61
+
+AUTORIZ/MS: 7.71618-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: RUA NOSSA SENHORA DO BOM CONSELHO, 299
+
+BAIRRO: CHAC NOSSA SRA DO BOM CONSELHO CEP: 05763470 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0038-57
+
+PROCESSO: 25351.063097/2020-64
+
+AUTORIZ/MS: 7.71638-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: CARMELINA DE OLIVEIRA PASSOS SAMPAIO
+
+ENDEREÇO: RUA FRANCISCO AZEVEDO Nº 455
+
+BAIRRO: CENTRO CEP: 62170000 - MUCAMBO/CE
+
+CNPJ: 31.897.592/0002-09
+
+PROCESSO: 25351.219029/2020-66
+
+AUTORIZ/MS: 7.71594-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+----------------------------------------------------
+
+EMPRESA: FONSECA & ROMANO COMERCIO DE PRODUTOS FARMACEUTICOS LTDA
+
+ENDEREÇO: RUA ROCHA MIRANDA, 477
+
+BAIRRO: CENTRO CEP: 18245000 - CAMPINA DO MONTE ALEGRE/SP
+
+CNPJ: 24.021.209/0002-80
+
+PROCESSO: 25351.224336/2020-69
+
+AUTORIZ/MS: 7.71611-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: ERIC LUIS DOS SANTOS FREITAS
+
+ENDEREÇO: RUA MACHADO DE ASSIS Nº 05
+
+BAIRRO: JACINTINHO CEP: 57041690 - MACEIÓ/AL
+
+CNPJ: 33.508.173/0001-74
+
+PROCESSO: 25351.215777/2020-70
+
+AUTORIZ/MS: 7.71589-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA VIDA & FARMA LTDA - ME ( FILIAL)
+
+ENDEREÇO: AV BENJAMIN CONSTANT, Nº 3350
+
+BAIRRO: MONTANHA CEP: 95905080 - LAJEADO/RS
+
+CNPJ: 18.061.086/0003-90
+
+PROCESSO: 25351.224341/2020-71
+
+AUTORIZ/MS: 7.71616-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: LUSTOZA COMERCIO DE PRODUTOS FARMACEUTICOS LTDA
+
+ENDEREÇO: AV PARANA 257-N
+
+BAIRRO: CENTRO CEP: 78300000 - TANGARÁ DA SERRA/MT
+
+CNPJ: 35.720.208/0001-60
+
+PROCESSO: 25351.063095/2020-75
+
+AUTORIZ/MS: 7.71635-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: FPB AURENY COMERCIO DE MEDICAMENTOS LTDA
+
+ENDEREÇO: AVENIDA I, QUADRA 119, LOTE 14
+
+BAIRRO: JARDIM AURENY III CEP: 77062020 - PALMAS/TO
+
+CNPJ: 36.022.643/0001-83
+
+PROCESSO: 25351.219034/2020-79
+
+AUTORIZ/MS: 7.71601-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: G. ALMEIDA DE SOUSA
+
+ENDEREÇO: RUA 03, 100 LETRA A
+
+BAIRRO: VILA NOVA CEP: 65964000 - FERNANDO FALCÃO/MA
+
+CNPJ: 34.928.957/0001-14
+
+PROCESSO: 25351.215775/2020-81
+
+AUTORIZ/MS: 7.71591-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+----------------------------------------------------
+
+EMPRESA: REIS COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI
+
+ENDEREÇO: AV BARAO DO RIO BRANCO
+
+BAIRRO: CENTRO CEP: 68743050 - CASTANHAL/PA
+
+CNPJ: 20.128.389/0004-05
+
+PROCESSO: 25351.219025/2020-88
+
+AUTORIZ/MS: 7.71607-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: FURNAS FARMA LTDA
+
+ENDEREÇO: R DONA CAROLINA, 86
+
+BAIRRO: PONTEVILA CEP: 35579700 - FORMIGA/MG
+
+CNPJ: 35.547.917/0001-95
+
+PROCESSO: 25351.219030/2020-91
+
+AUTORIZ/MS: 7.71603-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: Drogaria Doutor Eustáquio Ltda
+
+ENDEREÇO: Praça Santa Efigênia, 12
+
+BAIRRO: Centro CEP: 39725000 - SANTA EFIGÊNIA DE MINAS/MG
+
+CNPJ: 36.612.864/0001-01
+
+PROCESSO: 25351.215773/2020-91
+
+AUTORIZ/MS: 7.71588-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: PC NICOLA VIVILECHIO, 103
+
+BAIRRO: JD BONTEMPO CEP: 06763490 - TABOÃO DA SERRA/SP
+
+CNPJ: 03.123.210/0042-33
+
+PROCESSO: 25351.063101/2020-94
+
+AUTORIZ/MS: 7.71642-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: ORGANIZACAO FARMACEUTICA NAKANO LTDA
+
+ENDEREÇO: ESTRADA DE ITAPECERICA, 8892
+
+BAIRRO: PARQUE FERNANDA CEP: 05858002 - SÃO PAULO/SP
+
+CNPJ: 03.123.210/0040-71
+
+PROCESSO: 25351.063084/2020-95
+
+AUTORIZ/MS: 7.71639-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS:
+
+----------------------------------------------------
+
+EMPRESA: Wilton Sergio da Silva Produtos Farmacêuticos
+
+ENDEREÇO: Rua Padre Lemos, nº 244
+
+BAIRRO: Casa Amarela CEP: 52070200 - RECIFE/PE
+
+CNPJ: 34.784.259/0001-92
+
+PROCESSO: 25351.691078/2019-99
+
+AUTORIZ/MS: 7.71671-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+----------------------------------------------------
+
+EMPRESA: RAISA S. CARVALHO
+
+ENDEREÇO: AVENIDA MINAS GERAIS Nº 2764
+
+BAIRRO: FRANCILANDIA CEP: 68440000 - ABAETETUBA/PA
+
+CNPJ: 34.442.221/0001-31
+
+PROCESSO: 25351.219023/2020-99
+
+AUTORIZ/MS: 7.71606-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+SITE DISPENSAÇÃO: AVENIDA MINAS GERAIS

@@ -12,643 +12,1259 @@ edicao: "117"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.022-de-22-de-junho-de-2022-409710950"
 sha256_html_fonte: c99e4c2abf506cd8ca13845df4713168e127228e7b0627fe2c28ac5e8cb5579d
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.022, DE 22 DE JUNHO DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 2.022, DE 22 DE JUNHO DE 2022</p>
-  <p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º. Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >DROGARIA RODRIGUES SJC LTDA / 04.272.593/0001-04</p>
-  <p class="dou-paragraph" >25351.199002/2014-00 / 7158461</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220248225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SILVEIRA LIMA &amp; RODRIGUES LTDA -EPP / 03.479.564/0001-47</p>
-  <p class="dou-paragraph" >25351.174451/2002-01 / 0003803</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253322228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria centralizada 99 perfumaria ltda me / 09.312.820/0001-93</p>
-  <p class="dou-paragraph" >25351.099384/2013-02 / 0894073</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059404229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >E I DE S DANTAS - ME / 11.382.800/0001-30</p>
-  <p class="dou-paragraph" >25351.444943/2014-03 / 7252098</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277688221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20</p>
-  <p class="dou-paragraph" >25351.050267/2009-04 / 2049521</p>
-  <p class="dou-paragraph" >7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213422224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LIFEMED PRODUTOS MEDICOS HOSPITALAR EIRELI / 17.762.203/0001-18</p>
-  <p class="dou-paragraph" >25351.504260/2016-04 / 8144551</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212780224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA BETEL LTDA / 09.101.803/0001-07</p>
-  <p class="dou-paragraph" >25351.540692/2013-06 / 0985248</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248092222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MANAS HOMEOPATIA E PRODUTOS NATURAIS LTDA - epp / 03.346.075/0001-17</p>
-  <p class="dou-paragraph" >25351.180748/2002-06 / 0013278</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248114227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIA LATINO AMERICANA DE MEDICAMENTOS / 84.683.481/0626-01</p>
-  <p class="dou-paragraph" >25351.631678/2019-06 / 7690151</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248127229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >G.R.A MEDICAMENTOS E COSMETICOS LTDA / 32.061.727/0001-75</p>
-  <p class="dou-paragraph" >25351.552257/2019-10 / 7681957</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4259241221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA FARMA POPULAR LTDA / 45.388.185/0001-91</p>
-  <p class="dou-paragraph" >25351.523985/2022-10 / 7903000</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265817229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FREITAS E RODRIGUES MEDICAMENTOS LTDA - ME / 01.121.155/0001-49</p>
-  <p class="dou-paragraph" >25351.187646/2002-11 / 0318172</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248125222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LUIZ FERNANDO SANCHES ME / 06.074.390/0001-20</p>
-  <p class="dou-paragraph" >25351.256899/2017-11 / 7517840</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265844226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >STUTZ FARMA FARMÁCIA LTDA / 07.928.884/0001-98</p>
-  <p class="dou-paragraph" >25351.586362/2015-11 / 7417171</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265819225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BIOFARMA IPANEMA LTDA / 01.411.680/0001-07</p>
-  <p class="dou-paragraph" >25351.359788/2014-12 / 7215037</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4308084227</p>
-  <p class="dou-paragraph" >25351.359788/2014-12 / 7215037</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259460220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >X MEDICAL &amp; CLEAN LTDA / 13.737.194/0001-54</p>
-  <p class="dou-paragraph" >25351.963129/2021-12 / 3101164</p>
-  <p class="dou-paragraph" >732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 4241108229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PARDIS - PARDINI DISTRIBUIDORA LTDA / 28.990.075/0001-86</p>
-  <p class="dou-paragraph" >25351.575290/2022-13 / 8250051</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212760223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >L.R.S COMERCIO DE PRODUTOS FARMACEUTICOS LTDA - ME / 13.610.161/0001-49</p>
-  <p class="dou-paragraph" >25351.598836/2013-13 / 7039470</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248123226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FERREIRA &amp; OLIVEIRA LTDA / 18.145.692/0001-21</p>
-  <p class="dou-paragraph" >25351.653969/2015-13 / 7421357</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3246738229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >H G A COSTA COMERCIO DE ARTIGOS ODONTO-MEDICO-HOSPITALAR / 40.069.394/0001-59</p>
-  <p class="dou-paragraph" >25351.012013/2021-13 / 7784032</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4259491220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NUNAVUT DROGARIA LTDA / 22.188.662/0001-70</p>
-  <p class="dou-paragraph" >25351.408069/2015-13 / 7408275</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 2149986221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PARDIS - PARDINI DISTRIBUIDORA LTDA / 28.990.075/0001-86</p>
-  <p class="dou-paragraph" >25351.575290/2022-13 / 8250051</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212866226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >H G A COSTA COMERCIO DE ARTIGOS ODONTO-MEDICO-HOSPITALAR / 40.069.394/0001-59</p>
-  <p class="dou-paragraph" >25351.012013/2021-13 / 7784032</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259462226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BIOFARMA POPULAR LTDA / 21.936.088/0001-28</p>
-  <p class="dou-paragraph" >25351.545273/2015-14 / 7416145</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248145227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ELIMAR DO VALQUEIRE LTDA EPP / 11.055.492/0001-39</p>
-  <p class="dou-paragraph" >25351.052009/2010-14 / 0647290</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248143221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BRAGA &amp; JORGE FARMACIA LTDA / 11.181.254/0001-70</p>
-  <p class="dou-paragraph" >25351.756759/2013-14 / 7077261</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214101220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BIOFARMA POPULAR LTDA / 21.936.088/0001-28</p>
-  <p class="dou-paragraph" >25351.545273/2015-14 / 7416145</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248119228</p>
-  <p class="dou-paragraph" >25351.545273/2015-14 / 7416145</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248103221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ELIMAR DO VALQUEIRE LTDA EPP / 11.055.492/0001-39</p>
-  <p class="dou-paragraph" >25351.052009/2010-14 / 0647290</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248112221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMILLY CHRISTINNY LIMA MACHADO / 30.203.334/0001-23</p>
-  <p class="dou-paragraph" >25351.705171/2018-15 / 7616443</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253328227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >THIAGO T DA SILVA / 23.350.774/0008-14</p>
-  <p class="dou-paragraph" >25351.090848/2020-15 / 7707896</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4220329225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA G3 COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 27.042.036/0001-94</p>
-  <p class="dou-paragraph" >25351.457638/2017-16 / 7537319</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259473221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS ECONOMIZE LOJA 13 LTDA / 11.312.293/0001-69</p>
-  <p class="dou-paragraph" >25351.531457/2014-16 / 7284374</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4214142227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >j a farias / 42.165.683/0001-87</p>
-  <p class="dou-paragraph" >25351.793115/2021-17 / 7827090</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4267457223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COOPERATIVA LANGUIRU LTDA / 89.774.160/0080-03</p>
-  <p class="dou-paragraph" >25351.330341/2020-18 / 7720029</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259469223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >UNITHER INDUSTRIA FARMACEUTICA LTDA. / 04.656.253/0001-79</p>
-  <p class="dou-paragraph" >25351.257983/2005-18 / 1062410</p>
-  <p class="dou-paragraph" >70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4212613221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA. / 56.998.701/0034-84</p>
-  <p class="dou-paragraph" >25351.011866/2022-19 / 8249249</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4239059224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BOTICA ARTESANAL PHARMACIA DE MANIPULAÇÃO E DROGARIA LTDA / 44.694.460/0001-32</p>
-  <p class="dou-paragraph" >25351.491973/2022-19 / 7897489</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253316223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA LFP LTDA / 15.365.037/0001-90</p>
-  <p class="dou-paragraph" >25351.105546/2014-19 / 7131321</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248129225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MENDONCA &amp; CIA LTDA / 21.435.577/0001-04</p>
-  <p class="dou-paragraph" >25351.157152/2015-19 / 7374449</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253318220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMA SOUZA LTDA - ME / 07.638.948/0001-16</p>
-  <p class="dou-paragraph" >25351.467456/2013-20 / 7236248</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259419227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >F T A DA SILVA LIMA / 40.595.992/0001-61</p>
-  <p class="dou-paragraph" >25351.087927/2021-20 / 7786996</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248108222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >J. SANTOS SOARES &amp; CIA. LTDA - ME / 07.190.797/0001-86</p>
-  <p class="dou-paragraph" >25351.397016/2017-21 / 7531745</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253334221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PALINOS DE NATIVIDADE LTDA / 42.746.317/0001-11</p>
-  <p class="dou-paragraph" >25351.414264/2021-21 / 7849231</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253332225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ALEXANDRE JOSÉ DA SILVA / 31.067.866/0001-43</p>
-  <p class="dou-paragraph" >25351.459545/2020-21 / 7766351</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248106226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >C.A.S. COMERCIO DE MEDICAMENTOS LTDA / 05.465.757/0001-74</p>
-  <p class="dou-paragraph" >25351.495956/2006-22 / 0482626</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219695227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DOS SANTOS EIRELI / 35.416.971/0001-00</p>
-  <p class="dou-paragraph" >25351.496164/2020-23 / 7726590</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265829222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUPRI ARTIGOS MEDICO-HOSPITALARES LTDA - EPP / 07.260.050/0002-38</p>
-  <p class="dou-paragraph" >25351.571728/2014-23 / 8119931</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1359574221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LOURES, PIEKARZEWICZ, RIBEIRO LTDA / 45.360.739/0001-42</p>
-  <p class="dou-paragraph" >25351.527048/2022-25 / 7903226</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248116223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >THIAGO LUIZ FERREIRA NOGUEIRA - ME / 28.280.962/0001-60</p>
-  <p class="dou-paragraph" >25351.038488/2018-26 / 7564495</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4258788223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MC PRODUTOS FAMACEUTICOS LTDA / 09.344.150/0001-97</p>
-  <p class="dou-paragraph" >25351.230050/2008-26 / 0541545</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214180220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA / 56.998.701/0033-01</p>
-  <p class="dou-paragraph" >25351.079645/2015-28 / 8117116</p>
-  <p class="dou-paragraph" >7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4240112222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA REP LTDA ME / 18.913.259/0001-99</p>
-  <p class="dou-paragraph" >25351.344190/2014-29 / 7202676</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4264866221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/0386-39</p>
-  <p class="dou-paragraph" >25351.079806/2014-31 / 7128674</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248110224</p>
-  <p class="dou-paragraph" >25351.079806/2014-31 / 7128674</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248131227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BAHIA MAX LTDA EPP / 21.685.582/0001-67</p>
-  <p class="dou-paragraph" >25351.481184/2015-32 / 7408321</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4257671227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDSALUS INDUSTRIA E COMERCIO DE PRODUTOS DE USO UNICO LTDA / 31.061.888/0001-04</p>
-  <p class="dou-paragraph" >25351.000505/2019-33 / 8176886</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1519463227</p>
-  <p class="dou-paragraph" >25351.000505/2019-33 / 8176886</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1519336225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMERENCIANO &amp; PEREIRA, COMERCIO E IMPORTACAO DE COSMETICOS LTDA / 37.043.446/0001-03</p>
-  <p class="dou-paragraph" >25351.035837/2022-34 / 4042487</p>
-  <p class="dou-paragraph" >7056 - AFE/AE - Recurso Administrativo - DEMAIS EMPRESAS (exceto farmácia e drogaria) / 1424552222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ID TRANSPORTES DO BRASIL LTDA / 25.209.002/0001-16</p>
-  <p class="dou-paragraph" >25351.724388/2017-35 / 3078021</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 4212523221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JW MEDICAL IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 43.363.451/0001-04</p>
-  <p class="dou-paragraph" >25351.176316/2022-36 / 1272091</p>
-  <p class="dou-paragraph" >70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 4239061229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >REBOUÇAS &amp; LACERDA LTDA / 02.692.812/0001-70</p>
-  <p class="dou-paragraph" >25351.285242/2013-37 / 0937281</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259464222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMÁCIA SANTO ANTONIO EIRELI / 06.047.763/0001-74</p>
-  <p class="dou-paragraph" >25351.401259/2005-38 / 0458620</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248135220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SÃO MIGUEL LTDA / 11.279.014/0001-02</p>
-  <p class="dou-paragraph" >25351.208973/2014-40 / 7312422</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220302223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Intuitive Surgical Brasil Importação e Comércio de Equipamentos Cirúrgicos Ltda / 12.506.008/0001-03</p>
-  <p class="dou-paragraph" >25351.057673/2015-41 / 8116692</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4239093228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DO PEDRO DE ITUMBIARA LTDA / 40.329.370/0001-91</p>
-  <p class="dou-paragraph" >25351.155134/2021-41 / 7790236</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4256608228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RF - CARGO EXPRESS TRANSPORTADORA EIRELI / 19.651.096/0001-86</p>
-  <p class="dou-paragraph" >25351.635494/2020-41 / 8204051</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4249920224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DORALINA ALVES DE AMORIM NETA / 11.428.392/0001-00</p>
-  <p class="dou-paragraph" >25351.736742/2013-41 / 7069850</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253324224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IRIS ARRUDA BRITO E CIA LTDA / 04.921.700/0001-70</p>
-  <p class="dou-paragraph" >25351.210400/2002-42 / 0093451</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4251678221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULAÇÃO LTDA / 71.605.265/0020-24</p>
-  <p class="dou-paragraph" >25351.668715/2018-42 / 7612961</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213766227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A2 MANIPULAÇÃO LIMITADA ME / 29.527.559/0001-56</p>
-  <p class="dou-paragraph" >25351.103674/2018-43 / 7571663</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248141224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA NARCISO RESENDE E SOUSA LTDA / 23.317.038/0001-98</p>
-  <p class="dou-paragraph" >25351.078496/2016-43 / 7456703</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220264227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TAIKO DROGARIA E PERFUMARIA LTDA. EPP / 28.298.002/0001-28</p>
-  <p class="dou-paragraph" >25351.587380/2019-43 / 7685595</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213701222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RIBAS &amp; CHIARENTIN MEDICAMENTOS E PERFUMARIA LTDA / 13.036.650/0001-39</p>
-  <p class="dou-paragraph" >25351.566575/2014-45 / 7306232</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259458228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PALMEIRA &amp; RIBEIRO DROGARIA LTDA - ME / 20.420.962/0001-07</p>
-  <p class="dou-paragraph" >25351.435343/2014-46 / 7246673</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265836225</p>
-  <p class="dou-paragraph" >25351.435343/2014-46 / 7246673</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4265781224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LOGMED ARMAZENAGEM E LOGISTICA LTDA / 09.303.268/0001-77</p>
-  <p class="dou-paragraph" >25351.704174/2009-46 / 2052607</p>
-  <p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4213057224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DOS AMIGOS LTDA / 40.088.073/0001-00</p>
-  <p class="dou-paragraph" >25351.211252/2021-46 / 7793519</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248094229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >jbe comercio de produtos farmaceutico e perfumaria ltda / 28.456.806/0001-08</p>
-  <p class="dou-paragraph" >25351.733673/2017-47 / 7561835</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 3268438220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DAYANA BORSARI RAMOS &amp; CIA LTDA / 02.961.743/0001-53</p>
-  <p class="dou-paragraph" >25351.393033/2014-47 / 7241202</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265831224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >dent serv com. e serv. correlatos de saude ltda me / 18.088.289/0001-08</p>
-  <p class="dou-paragraph" >25351.450807/2013-47 / 8099658</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4212639220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >X MEDICAL &amp; CLEAN LTDA / 13.737.194/0001-54</p>
-  <p class="dou-paragraph" >25351.962583/2021-48 / 8216729</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 4241106226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA FARMALIS LTDA / 17.423.669/0001-99</p>
-  <p class="dou-paragraph" >25351.171237/2013-48 / 0906316</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214112225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA JP SANTOS LTDA / 06.093.374/0001-85</p>
-  <p class="dou-paragraph" >25351.371369/2006-49 / 0475280</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219773222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RGR COMÉRCIO, IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO DE MEDICAMENTOS LTDA - EPP / 16.926.811/0001-58</p>
-  <p class="dou-paragraph" >25351.122857/2015-49 / 8118125</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1263866221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SERRA SAUDE COMERCIO DE EQUIPAMENTOS MEDICOS LTDA / 23.597.822/0001-05</p>
-  <p class="dou-paragraph" >25351.191789/2016-49 / 8138802</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4288008221</p>
-  <p class="dou-paragraph" >25351.191789/2016-49 / 8138802</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1359354221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >J J SOUZA COMERCIO DE PRODUTOS MEDICOS HOSPITALARES EIRELI / 33.673.687/0001-85</p>
-  <p class="dou-paragraph" >25351.479842/2019-50 / 8187172</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4252153221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria cipriano de santa rosa ltda / 07.781.007/0012-90</p>
-  <p class="dou-paragraph" >25351.384139/2014-50 / 7224925</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259481222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PORTO - EIRELI / 29.776.784/0001-26</p>
-  <p class="dou-paragraph" >25351.782909/2018-50 / 7623474</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1578214220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PAIVA &amp; PINHEIRO LTDA / 18.967.594/0008-46</p>
-  <p class="dou-paragraph" >25351.011095/2022-51 / 7873072</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213927229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20</p>
-  <p class="dou-paragraph" >25023.150254/2010-52 / 8074186</p>
-  <p class="dou-paragraph" >7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213490220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DIMED S/A DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0111-01</p>
-  <p class="dou-paragraph" >25351.349853/2013-52 / 0955801</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248121220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SELP MED COMERCIAL HOSPITALAR LTDA-ME / 03.260.845/0001-04</p>
-  <p class="dou-paragraph" >25351.267439/2010-53 / 8065384</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 2665489228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MSM GONCALVES COMERCIO DE MEDICAMENTOS / 21.976.521/0001-59</p>
-  <p class="dou-paragraph" >25351.226852/2016-53 / 8139458</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1376395223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >R. S. DA SILVA DROGARIA / 35.554.129/0001-26</p>
-  <p class="dou-paragraph" >25351.022570/2020-53 / 7702729</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219949222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >X MEDICAL &amp; CLEAN LTDA / 13.737.194/0001-54</p>
-  <p class="dou-paragraph" >25351.963070/2021-54 / 1250131</p>
-  <p class="dou-paragraph" >70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4241109225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SDV COMERCIO DE MEDICAMENTOS LTDA / 37.551.717/0001-31</p>
-  <p class="dou-paragraph" >25351.833840/2020-54 / 7742421</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219845223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BASE ORTOPÉDICA LTDA EPP / 04.154.660/0001-88</p>
-  <p class="dou-paragraph" >25351.342100/2006-55 / 8032820</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4212836220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Jéssika Ventura Ferreira / 39.148.331/0001-09</p>
-  <p class="dou-paragraph" >25351.732822/2020-56 / 7776145</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4245182225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >C. G. DA SILVA SA DROGARIA - ME / 17.378.611/0001-70</p>
-  <p class="dou-paragraph" >25351.113312/2013-56 / 0898533</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213630220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >D&amp;M COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 14.843.519/0003-08</p>
-  <p class="dou-paragraph" >25351.608606/2019-57 / 7687733</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213944229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A. GABRIELA ZENI DA SILVA E CIA LTDA ME / 18.399.879/0001-51</p>
-  <p class="dou-paragraph" >25351.136063/2014-58 / 7122793</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214071224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MIKATOS INDUSTRIA, COMERCIO, SERVICOS E IMPORTACAO - EIRELI - EPP / 05.030.501/0001-34</p>
-  <p class="dou-paragraph" >25351.203087/2004-58 / 8021893</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 2413957227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FPB PONTO ALTO LTDA / 03.688.195/0001-00</p>
-  <p class="dou-paragraph" >25351.159899/2004-59 / 0415680</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248096225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >farmacia do trabalhador universal ltda me / 17.713.839/0001-70</p>
-  <p class="dou-paragraph" >25351.208725/2016-61 / 7466744</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219997222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA PRECO BOM LTDA / 44.642.299/0001-53</p>
-  <p class="dou-paragraph" >25351.055031/2022-62 / 7892880</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 3268440221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JULIA LORENA JACOMEL / 35.448.839/0001-71</p>
-  <p class="dou-paragraph" >25351.057942/2020-62 / 7706137</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265840223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COMERCIO DE MEDICAMENTOS BRAIR LTDA / 88.212.113/1029-56</p>
-  <p class="dou-paragraph" >25351.465252/2021-64 / 7851494</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4211130227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LC PLUS INTERNACIONAL LOGISTICS LTDA / 41.570.354/0001-59</p>
-  <p class="dou-paragraph" >25351.111216/2022-64 / 8250553</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4287869222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >W P MEDICAMENTOS LTDA / 00.950.484/0001-30</p>
-  <p class="dou-paragraph" >25351.725260/2013-65 / 7068197</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220112228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA WILLIAM TANURE LTDA / 07.100.248/0001-73</p>
-  <p class="dou-paragraph" >25351.666293/2013-66 / 7248626</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265827226</p>
-  <p class="dou-paragraph" >25351.666293/2013-66 / 7248626</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265821227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA BEM PRUDENTE LTDA / 14.444.433/0002-21</p>
-  <p class="dou-paragraph" >25351.541977/2021-66 / 7811073</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259483229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COMERCIAL FARMACEUTICA NOSSA SENHORA DA CONCEICAO / 43.841.886/0001-09</p>
-  <p class="dou-paragraph" >25351.060194/2022-67 / 7880163</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259471225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MORESCHI FARMA LTDA / 31.885.929/0001-79</p>
-  <p class="dou-paragraph" >25351.028796/2020-68 / 7718026</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3268457226</p>
-  <p class="dou-paragraph" >25351.028796/2020-68 / 7718026</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268424220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M.L.S. MUNHOZ &amp; M.V.C. CONSANI LTDA / 21.687.642/0001-80</p>
-  <p class="dou-paragraph" >25351.366327/2016-68 / 7479660</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220250227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >J J SOUZA COMERCIO DE PRODUTOS MEDICOS HOSPITALARES EIRELI / 33.673.687/0001-85</p>
-  <p class="dou-paragraph" >25351.479833/2019-69 / 3088806</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 4251926226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MM COM DE MEDICAMENTOS LTDA / 33.789.205/0001-57</p>
-  <p class="dou-paragraph" >25351.576446/2019-70 / 7684663</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4219652223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TUCUMANTEL E TUCUMANTEL LTDA / 07.095.372/0003-50</p>
-  <p class="dou-paragraph" >25351.317366/2014-70 / 7280568</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248137226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA DO CAMPINHO GRANJARIA LTDA / 07.855.259/0001-63</p>
-  <p class="dou-paragraph" >25351.630745/2013-71 / 7030163</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268433229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA 7 BARONESA LTDA / 14.419.339/0001-31</p>
-  <p class="dou-paragraph" >25351.749394/2013-71 / 7074143</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4257728224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >denise fermiano scheffer &amp;c cia ltda me / 09.586.577/0001-00</p>
-  <p class="dou-paragraph" >25351.219444/2014-71 / 7203685</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4244326221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA TUDO FARMA LTDA / 30.223.688/0001-30</p>
-  <p class="dou-paragraph" >25351.552829/2018-71 / 7601683</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248101225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA POPFARMA LTDA / 01.524.964/0003-63</p>
-  <p class="dou-paragraph" >25351.159621/2013-72 / 0912156</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277692229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BARATO DE FATO DE JARDIM ANHANGA LTDA / 37.365.513/0001-06</p>
-  <p class="dou-paragraph" >25351.862091/2020-72 / 7744068</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253338224</p>
-  <p class="dou-paragraph" >25351.862091/2020-72 / 7744068</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4253283223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TONCHE &amp; CREPALDI LTDA ME / 20.595.610/0001-92</p>
-  <p class="dou-paragraph" >25351.235390/2015-72 / 7383896</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253336228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >4 bio medicamentos ltda / 07.015.691/0002-27</p>
-  <p class="dou-paragraph" >25351.613274/2011-75 / 0804565</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214240227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TRAJANO &amp; CIA LTDA - FL 17 / 77.884.559/0018-02</p>
-  <p class="dou-paragraph" >25351.279414/2008-76 / 0545837</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4232781224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Drogaria ACN LTDA / 27.379.035/0001-30</p>
-  <p class="dou-paragraph" >25351.727370/2018-76 / 7618137</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214026229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RADH MEDICAL LTDA / 43.868.018/0001-12</p>
-  <p class="dou-paragraph" >25351.117262/2022-77 / 8250493</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4318298221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GERALDO HENRIQUE COSTA E SILVA LTDA / 21.521.758/0001-45</p>
-  <p class="dou-paragraph" >25351.260341/2015-78 / 7387472</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4263714227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LUCCAS PHARMA LTDA / 23.439.481/0001-31</p>
-  <p class="dou-paragraph" >25351.475896/2020-80 / 7766732</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248098221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ALL MEDIC COMERCIO DE MATERIAIS HOSPITALARES EIRELI / 18.009.171/0001-47</p>
-  <p class="dou-paragraph" >25351.520407/2014-80 / 8110013</p>
-  <p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 4212599228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMIRIAM C ALVES / 31.367.577/0001-60</p>
-  <p class="dou-paragraph" >25351.796233/2018-81 / 7624787</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265846222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JEISIANE CARBONI &amp; CIA LTDA / 10.809.920/0001-09</p>
-  <p class="dou-paragraph" >25351.721103/2013-81 / 7063675</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219716223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA MINI PRECO LTDA / 28.442.425/0001-70</p>
-  <p class="dou-paragraph" >25351.166707/2020-81 / 7713280</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059410223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA REDE MAIS / 07.298.956/0001-60</p>
-  <p class="dou-paragraph" >25351.221609/2005-84 / 0435634</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219920224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JOSE MARCELO DA SILVA LTDA / 24.701.141/0001-08</p>
-  <p class="dou-paragraph" >25351.602469/2017-85 / 7550990</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277686224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PLATINUM DROGARIA LTDA / 68.978.071/0001-05</p>
-  <p class="dou-paragraph" >25351.731729/2014-86 / 7343549</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277690222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >droga premium ltda me / 24.028.400/0001-73</p>
-  <p class="dou-paragraph" >25351.216765/2016-86 / 7467432</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059406225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ZOLI COMERCIO DE PRODUTOS HOSPITALARES LTDA / 45.437.594/0001-30</p>
-  <p class="dou-paragraph" >25351.513900/2022-87 / 8247785</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212756226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VITAL FARMA LTDA / 45.319.367/0001-00</p>
-  <p class="dou-paragraph" >25351.507999/2022-88 / 7898956</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253320221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BRAVO MEDICAL COMERCIO DE MATERIAIS CIRURGICOS LTDA / 27.411.376/0001-45</p>
-  <p class="dou-paragraph" >25351.593229/2020-88 / 8213753</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4251933222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IGO F REBOUCAS / 32.638.183/0001-61</p>
-  <p class="dou-paragraph" >25351.708735/2020-88 / 7775122</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 2709115225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PRATA II LTDA EPP / 60.978.301/0001-16</p>
-  <p class="dou-paragraph" >25351.450863/2014-89 / 7251777</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4272363229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SANTOS E MIRANDA ATACADISTA LTDA / 21.946.691/0001-90</p>
-  <p class="dou-paragraph" >25351.570412/2018-91 / 7603775</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059412220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ZOLI COMERCIO DE PRODUTOS HOSPITALARES LTDA / 45.437.594/0001-30</p>
-  <p class="dou-paragraph" >25351.513899/2022-91 / 1274183</p>
-  <p class="dou-paragraph" >70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 4212757222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CARAJASPARA COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI / 12.933.950/0001-58</p>
-  <p class="dou-paragraph" >25351.657571/2013-94 / 7015808</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268426226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >D.T.A COMERCIO DE MEDICAMENTOS E PERFUMARIA LTDA / 42.172.713/0001-82</p>
-  <p class="dou-paragraph" >25351.736255/2021-98 / 7823403</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268428222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >farmácia e drogarias nissei S.A / 79.430.682/0084-50</p>
-  <p class="dou-paragraph" >25351.237888/2014-99 / 7170226</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265833221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA RIBEIRO LTDA / 02.088.650/0001-66</p>
-  <p class="dou-paragraph" >25351.514781/2013-99 / 0991134</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259467227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BOTICARIO PRODUTOS DE BELEZA LTDA / 11.137.051/0001-86</p>
-  <p class="dou-paragraph" >25351.026358/2011-99 / 3047121</p>
-  <p class="dou-paragraph" >732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 4239105226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TENDMED COMERCIO DE PRODUTOS MEDICOS LTDA - ME / 28.270.828/0001-89</p>
-  <p class="dou-paragraph" >25351.314010/2019-99 / 8182906</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4248678225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RICHARDS DO BRASIL PRODUTOS CIRURGICOS LTDA / 48.767.628/0001-43</p>
-  <p class="dou-paragraph" >25000.011132/90-18 / 1017355</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4209224227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HOMEOPATIA WALDEMIRO PEREIRA LABORATORIO INDUSTRIAL FARMACEUTICO LTDA / 76.440.528/0001-43</p>
-  <p class="dou-paragraph" >25991.007508/77 / 1002473</p>
-  <p class="dou-paragraph" >70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4213159221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20</p>
-  <p class="dou-paragraph" >25023.150247/00-01 / 1051941</p>
-  <p class="dou-paragraph" >7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213446221</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.022, DE 22 DE JUNHO DE 2022
 
+O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+DROGARIA RODRIGUES SJC LTDA / 04.272.593/0001-04
+
+25351.199002/2014-00 / 7158461
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220248225
+
+--------------------------------------
+
+SILVEIRA LIMA & RODRIGUES LTDA -EPP / 03.479.564/0001-47
+
+25351.174451/2002-01 / 0003803
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253322228
+
+--------------------------------------
+
+drogaria centralizada 99 perfumaria ltda me / 09.312.820/0001-93
+
+25351.099384/2013-02 / 0894073
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059404229
+
+--------------------------------------
+
+E I DE S DANTAS - ME / 11.382.800/0001-30
+
+25351.444943/2014-03 / 7252098
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277688221
+
+--------------------------------------
+
+SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20
+
+25351.050267/2009-04 / 2049521
+
+7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213422224
+
+--------------------------------------
+
+LIFEMED PRODUTOS MEDICOS HOSPITALAR EIRELI / 17.762.203/0001-18
+
+25351.504260/2016-04 / 8144551
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212780224
+
+--------------------------------------
+
+DROGA BETEL LTDA / 09.101.803/0001-07
+
+25351.540692/2013-06 / 0985248
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248092222
+
+--------------------------------------
+
+MANAS HOMEOPATIA E PRODUTOS NATURAIS LTDA - epp / 03.346.075/0001-17
+
+25351.180748/2002-06 / 0013278
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248114227
+
+--------------------------------------
+
+CIA LATINO AMERICANA DE MEDICAMENTOS / 84.683.481/0626-01
+
+25351.631678/2019-06 / 7690151
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248127229
+
+--------------------------------------
+
+G.R.A MEDICAMENTOS E COSMETICOS LTDA / 32.061.727/0001-75
+
+25351.552257/2019-10 / 7681957
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4259241221
+
+--------------------------------------
+
+DROGARIA FARMA POPULAR LTDA / 45.388.185/0001-91
+
+25351.523985/2022-10 / 7903000
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265817229
+
+--------------------------------------
+
+FREITAS E RODRIGUES MEDICAMENTOS LTDA - ME / 01.121.155/0001-49
+
+25351.187646/2002-11 / 0318172
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248125222
+
+--------------------------------------
+
+LUIZ FERNANDO SANCHES ME / 06.074.390/0001-20
+
+25351.256899/2017-11 / 7517840
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265844226
+
+--------------------------------------
+
+STUTZ FARMA FARMÁCIA LTDA / 07.928.884/0001-98
+
+25351.586362/2015-11 / 7417171
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265819225
+
+--------------------------------------
+
+DROGARIA BIOFARMA IPANEMA LTDA / 01.411.680/0001-07
+
+25351.359788/2014-12 / 7215037
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4308084227
+
+25351.359788/2014-12 / 7215037
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259460220
+
+--------------------------------------
+
+X MEDICAL & CLEAN LTDA / 13.737.194/0001-54
+
+25351.963129/2021-12 / 3101164
+
+732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 4241108229
+
+--------------------------------------
+
+PARDIS - PARDINI DISTRIBUIDORA LTDA / 28.990.075/0001-86
+
+25351.575290/2022-13 / 8250051
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212760223
+
+--------------------------------------
+
+L.R.S COMERCIO DE PRODUTOS FARMACEUTICOS LTDA - ME / 13.610.161/0001-49
+
+25351.598836/2013-13 / 7039470
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248123226
+
+--------------------------------------
+
+FERREIRA & OLIVEIRA LTDA / 18.145.692/0001-21
+
+25351.653969/2015-13 / 7421357
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3246738229
+
+--------------------------------------
+
+H G A COSTA COMERCIO DE ARTIGOS ODONTO-MEDICO-HOSPITALAR / 40.069.394/0001-59
+
+25351.012013/2021-13 / 7784032
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4259491220
+
+--------------------------------------
+
+NUNAVUT DROGARIA LTDA / 22.188.662/0001-70
+
+25351.408069/2015-13 / 7408275
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 2149986221
+
+--------------------------------------
+
+PARDIS - PARDINI DISTRIBUIDORA LTDA / 28.990.075/0001-86
+
+25351.575290/2022-13 / 8250051
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212866226
+
+--------------------------------------
+
+H G A COSTA COMERCIO DE ARTIGOS ODONTO-MEDICO-HOSPITALAR / 40.069.394/0001-59
+
+25351.012013/2021-13 / 7784032
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259462226
+
+--------------------------------------
+
+DROGARIA BIOFARMA POPULAR LTDA / 21.936.088/0001-28
+
+25351.545273/2015-14 / 7416145
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248145227
+
+--------------------------------------
+
+DROGARIA ELIMAR DO VALQUEIRE LTDA EPP / 11.055.492/0001-39
+
+25351.052009/2010-14 / 0647290
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248143221
+
+--------------------------------------
+
+BRAGA & JORGE FARMACIA LTDA / 11.181.254/0001-70
+
+25351.756759/2013-14 / 7077261
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214101220
+
+--------------------------------------
+
+DROGARIA BIOFARMA POPULAR LTDA / 21.936.088/0001-28
+
+25351.545273/2015-14 / 7416145
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248119228
+
+25351.545273/2015-14 / 7416145
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248103221
+
+--------------------------------------
+
+DROGARIA ELIMAR DO VALQUEIRE LTDA EPP / 11.055.492/0001-39
+
+25351.052009/2010-14 / 0647290
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248112221
+
+--------------------------------------
+
+EMILLY CHRISTINNY LIMA MACHADO / 30.203.334/0001-23
+
+25351.705171/2018-15 / 7616443
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253328227
+
+--------------------------------------
+
+THIAGO T DA SILVA / 23.350.774/0008-14
+
+25351.090848/2020-15 / 7707896
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4220329225
+
+--------------------------------------
+
+FARMACIA G3 COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 27.042.036/0001-94
+
+25351.457638/2017-16 / 7537319
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259473221
+
+--------------------------------------
+
+DROGARIAS ECONOMIZE LOJA 13 LTDA / 11.312.293/0001-69
+
+25351.531457/2014-16 / 7284374
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4214142227
+
+--------------------------------------
+
+j a farias / 42.165.683/0001-87
+
+25351.793115/2021-17 / 7827090
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4267457223
+
+--------------------------------------
+
+COOPERATIVA LANGUIRU LTDA / 89.774.160/0080-03
+
+25351.330341/2020-18 / 7720029
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259469223
+
+--------------------------------------
+
+UNITHER INDUSTRIA FARMACEUTICA LTDA. / 04.656.253/0001-79
+
+25351.257983/2005-18 / 1062410
+
+70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4212613221
+
+--------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA. / 56.998.701/0034-84
+
+25351.011866/2022-19 / 8249249
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4239059224
+
+--------------------------------------
+
+BOTICA ARTESANAL PHARMACIA DE MANIPULAÇÃO E DROGARIA LTDA / 44.694.460/0001-32
+
+25351.491973/2022-19 / 7897489
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253316223
+
+--------------------------------------
+
+FARMACIA LFP LTDA / 15.365.037/0001-90
+
+25351.105546/2014-19 / 7131321
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248129225
+
+--------------------------------------
+
+MENDONCA & CIA LTDA / 21.435.577/0001-04
+
+25351.157152/2015-19 / 7374449
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253318220
+
+--------------------------------------
+
+FARMA SOUZA LTDA - ME / 07.638.948/0001-16
+
+25351.467456/2013-20 / 7236248
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259419227
+
+--------------------------------------
+
+F T A DA SILVA LIMA / 40.595.992/0001-61
+
+25351.087927/2021-20 / 7786996
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248108222
+
+--------------------------------------
+
+J. SANTOS SOARES & CIA. LTDA - ME / 07.190.797/0001-86
+
+25351.397016/2017-21 / 7531745
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253334221
+
+--------------------------------------
+
+DROGARIA PALINOS DE NATIVIDADE LTDA / 42.746.317/0001-11
+
+25351.414264/2021-21 / 7849231
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253332225
+
+--------------------------------------
+
+ALEXANDRE JOSÉ DA SILVA / 31.067.866/0001-43
+
+25351.459545/2020-21 / 7766351
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248106226
+
+--------------------------------------
+
+C.A.S. COMERCIO DE MEDICAMENTOS LTDA / 05.465.757/0001-74
+
+25351.495956/2006-22 / 0482626
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219695227
+
+--------------------------------------
+
+FARMACIA DOS SANTOS EIRELI / 35.416.971/0001-00
+
+25351.496164/2020-23 / 7726590
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265829222
+
+--------------------------------------
+
+SUPRI ARTIGOS MEDICO-HOSPITALARES LTDA - EPP / 07.260.050/0002-38
+
+25351.571728/2014-23 / 8119931
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1359574221
+
+--------------------------------------
+
+LOURES, PIEKARZEWICZ, RIBEIRO LTDA / 45.360.739/0001-42
+
+25351.527048/2022-25 / 7903226
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248116223
+
+--------------------------------------
+
+THIAGO LUIZ FERREIRA NOGUEIRA - ME / 28.280.962/0001-60
+
+25351.038488/2018-26 / 7564495
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4258788223
+
+--------------------------------------
+
+MC PRODUTOS FAMACEUTICOS LTDA / 09.344.150/0001-97
+
+25351.230050/2008-26 / 0541545
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214180220
+
+--------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA / 56.998.701/0033-01
+
+25351.079645/2015-28 / 8117116
+
+7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4240112222
+
+--------------------------------------
+
+DROGARIA REP LTDA ME / 18.913.259/0001-99
+
+25351.344190/2014-29 / 7202676
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4264866221
+
+--------------------------------------
+
+EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/0386-39
+
+25351.079806/2014-31 / 7128674
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248110224
+
+25351.079806/2014-31 / 7128674
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248131227
+
+--------------------------------------
+
+DROGARIA BAHIA MAX LTDA EPP / 21.685.582/0001-67
+
+25351.481184/2015-32 / 7408321
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4257671227
+
+--------------------------------------
+
+MEDSALUS INDUSTRIA E COMERCIO DE PRODUTOS DE USO UNICO LTDA / 31.061.888/0001-04
+
+25351.000505/2019-33 / 8176886
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1519463227
+
+25351.000505/2019-33 / 8176886
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1519336225
+
+--------------------------------------
+
+EMERENCIANO & PEREIRA, COMERCIO E IMPORTACAO DE COSMETICOS LTDA / 37.043.446/0001-03
+
+25351.035837/2022-34 / 4042487
+
+7056 - AFE/AE - Recurso Administrativo - DEMAIS EMPRESAS (exceto farmácia e drogaria) / 1424552222
+
+--------------------------------------
+
+ID TRANSPORTES DO BRASIL LTDA / 25.209.002/0001-16
+
+25351.724388/2017-35 / 3078021
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 4212523221
+
+--------------------------------------
+
+JW MEDICAL IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 43.363.451/0001-04
+
+25351.176316/2022-36 / 1272091
+
+70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 4239061229
+
+--------------------------------------
+
+REBOUÇAS & LACERDA LTDA / 02.692.812/0001-70
+
+25351.285242/2013-37 / 0937281
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259464222
+
+--------------------------------------
+
+FARMÁCIA SANTO ANTONIO EIRELI / 06.047.763/0001-74
+
+25351.401259/2005-38 / 0458620
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248135220
+
+--------------------------------------
+
+DROGARIA SÃO MIGUEL LTDA / 11.279.014/0001-02
+
+25351.208973/2014-40 / 7312422
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220302223
+
+--------------------------------------
+
+Intuitive Surgical Brasil Importação e Comércio de Equipamentos Cirúrgicos Ltda / 12.506.008/0001-03
+
+25351.057673/2015-41 / 8116692
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4239093228
+
+--------------------------------------
+
+FARMACIA DO PEDRO DE ITUMBIARA LTDA / 40.329.370/0001-91
+
+25351.155134/2021-41 / 7790236
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4256608228
+
+--------------------------------------
+
+RF - CARGO EXPRESS TRANSPORTADORA EIRELI / 19.651.096/0001-86
+
+25351.635494/2020-41 / 8204051
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4249920224
+
+--------------------------------------
+
+DORALINA ALVES DE AMORIM NETA / 11.428.392/0001-00
+
+25351.736742/2013-41 / 7069850
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253324224
+
+--------------------------------------
+
+IRIS ARRUDA BRITO E CIA LTDA / 04.921.700/0001-70
+
+25351.210400/2002-42 / 0093451
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4251678221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULAÇÃO LTDA / 71.605.265/0020-24
+
+25351.668715/2018-42 / 7612961
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213766227
+
+--------------------------------------
+
+A2 MANIPULAÇÃO LIMITADA ME / 29.527.559/0001-56
+
+25351.103674/2018-43 / 7571663
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248141224
+
+--------------------------------------
+
+DROGARIA NARCISO RESENDE E SOUSA LTDA / 23.317.038/0001-98
+
+25351.078496/2016-43 / 7456703
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220264227
+
+--------------------------------------
+
+TAIKO DROGARIA E PERFUMARIA LTDA. EPP / 28.298.002/0001-28
+
+25351.587380/2019-43 / 7685595
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213701222
+
+--------------------------------------
+
+RIBAS & CHIARENTIN MEDICAMENTOS E PERFUMARIA LTDA / 13.036.650/0001-39
+
+25351.566575/2014-45 / 7306232
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259458228
+
+--------------------------------------
+
+PALMEIRA & RIBEIRO DROGARIA LTDA - ME / 20.420.962/0001-07
+
+25351.435343/2014-46 / 7246673
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265836225
+
+25351.435343/2014-46 / 7246673
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4265781224
+
+--------------------------------------
+
+LOGMED ARMAZENAGEM E LOGISTICA LTDA / 09.303.268/0001-77
+
+25351.704174/2009-46 / 2052607
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4213057224
+
+--------------------------------------
+
+FARMACIA DOS AMIGOS LTDA / 40.088.073/0001-00
+
+25351.211252/2021-46 / 7793519
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248094229
+
+--------------------------------------
+
+jbe comercio de produtos farmaceutico e perfumaria ltda / 28.456.806/0001-08
+
+25351.733673/2017-47 / 7561835
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 3268438220
+
+--------------------------------------
+
+DAYANA BORSARI RAMOS & CIA LTDA / 02.961.743/0001-53
+
+25351.393033/2014-47 / 7241202
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265831224
+
+--------------------------------------
+
+dent serv com. e serv. correlatos de saude ltda me / 18.088.289/0001-08
+
+25351.450807/2013-47 / 8099658
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4212639220
+
+--------------------------------------
+
+X MEDICAL & CLEAN LTDA / 13.737.194/0001-54
+
+25351.962583/2021-48 / 8216729
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 4241106226
+
+--------------------------------------
+
+DROGARIA FARMALIS LTDA / 17.423.669/0001-99
+
+25351.171237/2013-48 / 0906316
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214112225
+
+--------------------------------------
+
+DROGARIA JP SANTOS LTDA / 06.093.374/0001-85
+
+25351.371369/2006-49 / 0475280
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219773222
+
+--------------------------------------
+
+RGR COMÉRCIO, IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO DE MEDICAMENTOS LTDA - EPP / 16.926.811/0001-58
+
+25351.122857/2015-49 / 8118125
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1263866221
+
+--------------------------------------
+
+SERRA SAUDE COMERCIO DE EQUIPAMENTOS MEDICOS LTDA / 23.597.822/0001-05
+
+25351.191789/2016-49 / 8138802
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4288008221
+
+25351.191789/2016-49 / 8138802
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1359354221
+
+--------------------------------------
+
+J J SOUZA COMERCIO DE PRODUTOS MEDICOS HOSPITALARES EIRELI / 33.673.687/0001-85
+
+25351.479842/2019-50 / 8187172
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4252153221
+
+--------------------------------------
+
+drogaria cipriano de santa rosa ltda / 07.781.007/0012-90
+
+25351.384139/2014-50 / 7224925
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259481222
+
+--------------------------------------
+
+DROGARIA PORTO - EIRELI / 29.776.784/0001-26
+
+25351.782909/2018-50 / 7623474
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1578214220
+
+--------------------------------------
+
+DROGARIA PAIVA & PINHEIRO LTDA / 18.967.594/0008-46
+
+25351.011095/2022-51 / 7873072
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213927229
+
+--------------------------------------
+
+SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20
+
+25023.150254/2010-52 / 8074186
+
+7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213490220
+
+--------------------------------------
+
+DIMED S/A DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0111-01
+
+25351.349853/2013-52 / 0955801
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4248121220
+
+--------------------------------------
+
+SELP MED COMERCIAL HOSPITALAR LTDA-ME / 03.260.845/0001-04
+
+25351.267439/2010-53 / 8065384
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 2665489228
+
+--------------------------------------
+
+MSM GONCALVES COMERCIO DE MEDICAMENTOS / 21.976.521/0001-59
+
+25351.226852/2016-53 / 8139458
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1376395223
+
+--------------------------------------
+
+R. S. DA SILVA DROGARIA / 35.554.129/0001-26
+
+25351.022570/2020-53 / 7702729
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219949222
+
+--------------------------------------
+
+X MEDICAL & CLEAN LTDA / 13.737.194/0001-54
+
+25351.963070/2021-54 / 1250131
+
+70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4241109225
+
+--------------------------------------
+
+SDV COMERCIO DE MEDICAMENTOS LTDA / 37.551.717/0001-31
+
+25351.833840/2020-54 / 7742421
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4219845223
+
+--------------------------------------
+
+BASE ORTOPÉDICA LTDA EPP / 04.154.660/0001-88
+
+25351.342100/2006-55 / 8032820
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4212836220
+
+--------------------------------------
+
+Jéssika Ventura Ferreira / 39.148.331/0001-09
+
+25351.732822/2020-56 / 7776145
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4245182225
+
+--------------------------------------
+
+C. G. DA SILVA SA DROGARIA - ME / 17.378.611/0001-70
+
+25351.113312/2013-56 / 0898533
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213630220
+
+--------------------------------------
+
+D&M COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 14.843.519/0003-08
+
+25351.608606/2019-57 / 7687733
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4213944229
+
+--------------------------------------
+
+A. GABRIELA ZENI DA SILVA E CIA LTDA ME / 18.399.879/0001-51
+
+25351.136063/2014-58 / 7122793
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214071224
+
+--------------------------------------
+
+MIKATOS INDUSTRIA, COMERCIO, SERVICOS E IMPORTACAO - EIRELI - EPP / 05.030.501/0001-34
+
+25351.203087/2004-58 / 8021893
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 2413957227
+
+--------------------------------------
+
+FPB PONTO ALTO LTDA / 03.688.195/0001-00
+
+25351.159899/2004-59 / 0415680
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248096225
+
+--------------------------------------
+
+farmacia do trabalhador universal ltda me / 17.713.839/0001-70
+
+25351.208725/2016-61 / 7466744
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219997222
+
+--------------------------------------
+
+FARMACIA PRECO BOM LTDA / 44.642.299/0001-53
+
+25351.055031/2022-62 / 7892880
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 3268440221
+
+--------------------------------------
+
+JULIA LORENA JACOMEL / 35.448.839/0001-71
+
+25351.057942/2020-62 / 7706137
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265840223
+
+--------------------------------------
+
+COMERCIO DE MEDICAMENTOS BRAIR LTDA / 88.212.113/1029-56
+
+25351.465252/2021-64 / 7851494
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4211130227
+
+--------------------------------------
+
+LC PLUS INTERNACIONAL LOGISTICS LTDA / 41.570.354/0001-59
+
+25351.111216/2022-64 / 8250553
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4287869222
+
+--------------------------------------
+
+W P MEDICAMENTOS LTDA / 00.950.484/0001-30
+
+25351.725260/2013-65 / 7068197
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220112228
+
+--------------------------------------
+
+DROGARIA WILLIAM TANURE LTDA / 07.100.248/0001-73
+
+25351.666293/2013-66 / 7248626
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265827226
+
+25351.666293/2013-66 / 7248626
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4265821227
+
+--------------------------------------
+
+DROGA BEM PRUDENTE LTDA / 14.444.433/0002-21
+
+25351.541977/2021-66 / 7811073
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259483229
+
+--------------------------------------
+
+COMERCIAL FARMACEUTICA NOSSA SENHORA DA CONCEICAO / 43.841.886/0001-09
+
+25351.060194/2022-67 / 7880163
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4259471225
+
+--------------------------------------
+
+MORESCHI FARMA LTDA / 31.885.929/0001-79
+
+25351.028796/2020-68 / 7718026
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3268457226
+
+25351.028796/2020-68 / 7718026
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268424220
+
+--------------------------------------
+
+M.L.S. MUNHOZ & M.V.C. CONSANI LTDA / 21.687.642/0001-80
+
+25351.366327/2016-68 / 7479660
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4220250227
+
+--------------------------------------
+
+J J SOUZA COMERCIO DE PRODUTOS MEDICOS HOSPITALARES EIRELI / 33.673.687/0001-85
+
+25351.479833/2019-69 / 3088806
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 4251926226
+
+--------------------------------------
+
+MM COM DE MEDICAMENTOS LTDA / 33.789.205/0001-57
+
+25351.576446/2019-70 / 7684663
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4219652223
+
+--------------------------------------
+
+TUCUMANTEL E TUCUMANTEL LTDA / 07.095.372/0003-50
+
+25351.317366/2014-70 / 7280568
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4248137226
+
+--------------------------------------
+
+DROGARIA DO CAMPINHO GRANJARIA LTDA / 07.855.259/0001-63
+
+25351.630745/2013-71 / 7030163
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268433229
+
+--------------------------------------
+
+DROGA 7 BARONESA LTDA / 14.419.339/0001-31
+
+25351.749394/2013-71 / 7074143
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4257728224
+
+--------------------------------------
+
+denise fermiano scheffer &c cia ltda me / 09.586.577/0001-00
+
+25351.219444/2014-71 / 7203685
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4244326221
+
+--------------------------------------
+
+DROGARIA TUDO FARMA LTDA / 30.223.688/0001-30
+
+25351.552829/2018-71 / 7601683
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248101225
+
+--------------------------------------
+
+DROGARIA POPFARMA LTDA / 01.524.964/0003-63
+
+25351.159621/2013-72 / 0912156
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277692229
+
+--------------------------------------
+
+DROGARIA BARATO DE FATO DE JARDIM ANHANGA LTDA / 37.365.513/0001-06
+
+25351.862091/2020-72 / 7744068
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253338224
+
+25351.862091/2020-72 / 7744068
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4253283223
+
+--------------------------------------
+
+TONCHE & CREPALDI LTDA ME / 20.595.610/0001-92
+
+25351.235390/2015-72 / 7383896
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4253336228
+
+--------------------------------------
+
+4 bio medicamentos ltda / 07.015.691/0002-27
+
+25351.613274/2011-75 / 0804565
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214240227
+
+--------------------------------------
+
+TRAJANO & CIA LTDA - FL 17 / 77.884.559/0018-02
+
+25351.279414/2008-76 / 0545837
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4232781224
+
+--------------------------------------
+
+Drogaria ACN LTDA / 27.379.035/0001-30
+
+25351.727370/2018-76 / 7618137
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4214026229
+
+--------------------------------------
+
+RADH MEDICAL LTDA / 43.868.018/0001-12
+
+25351.117262/2022-77 / 8250493
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4318298221
+
+--------------------------------------
+
+GERALDO HENRIQUE COSTA E SILVA LTDA / 21.521.758/0001-45
+
+25351.260341/2015-78 / 7387472
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4263714227
+
+--------------------------------------
+
+LUCCAS PHARMA LTDA / 23.439.481/0001-31
+
+25351.475896/2020-80 / 7766732
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4248098221
+
+--------------------------------------
+
+ALL MEDIC COMERCIO DE MATERIAIS HOSPITALARES EIRELI / 18.009.171/0001-47
+
+25351.520407/2014-80 / 8110013
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 4212599228
+
+--------------------------------------
+
+EMIRIAM C ALVES / 31.367.577/0001-60
+
+25351.796233/2018-81 / 7624787
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265846222
+
+--------------------------------------
+
+JEISIANE CARBONI & CIA LTDA / 10.809.920/0001-09
+
+25351.721103/2013-81 / 7063675
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219716223
+
+--------------------------------------
+
+DROGARIA MINI PRECO LTDA / 28.442.425/0001-70
+
+25351.166707/2020-81 / 7713280
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059410223
+
+--------------------------------------
+
+DROGARIA REDE MAIS / 07.298.956/0001-60
+
+25351.221609/2005-84 / 0435634
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4219920224
+
+--------------------------------------
+
+JOSE MARCELO DA SILVA LTDA / 24.701.141/0001-08
+
+25351.602469/2017-85 / 7550990
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277686224
+
+--------------------------------------
+
+PLATINUM DROGARIA LTDA / 68.978.071/0001-05
+
+25351.731729/2014-86 / 7343549
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4277690222
+
+--------------------------------------
+
+droga premium ltda me / 24.028.400/0001-73
+
+25351.216765/2016-86 / 7467432
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059406225
+
+--------------------------------------
+
+ZOLI COMERCIO DE PRODUTOS HOSPITALARES LTDA / 45.437.594/0001-30
+
+25351.513900/2022-87 / 8247785
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 4212756226
+
+--------------------------------------
+
+VITAL FARMA LTDA / 45.319.367/0001-00
+
+25351.507999/2022-88 / 7898956
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 4253320221
+
+--------------------------------------
+
+BRAVO MEDICAL COMERCIO DE MATERIAIS CIRURGICOS LTDA / 27.411.376/0001-45
+
+25351.593229/2020-88 / 8213753
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4251933222
+
+--------------------------------------
+
+IGO F REBOUCAS / 32.638.183/0001-61
+
+25351.708735/2020-88 / 7775122
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 2709115225
+
+--------------------------------------
+
+DROGARIA PRATA II LTDA EPP / 60.978.301/0001-16
+
+25351.450863/2014-89 / 7251777
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4272363229
+
+--------------------------------------
+
+SANTOS E MIRANDA ATACADISTA LTDA / 21.946.691/0001-90
+
+25351.570412/2018-91 / 7603775
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 3059412220
+
+--------------------------------------
+
+ZOLI COMERCIO DE PRODUTOS HOSPITALARES LTDA / 45.437.594/0001-30
+
+25351.513899/2022-91 / 1274183
+
+70792 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - AMPLIAÇÃO DE ATIVIDADES / 4212757222
+
+--------------------------------------
+
+CARAJASPARA COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI / 12.933.950/0001-58
+
+25351.657571/2013-94 / 7015808
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268426226
+
+--------------------------------------
+
+D.T.A COMERCIO DE MEDICAMENTOS E PERFUMARIA LTDA / 42.172.713/0001-82
+
+25351.736255/2021-98 / 7823403
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 3268428222
+
+--------------------------------------
+
+farmácia e drogarias nissei S.A / 79.430.682/0084-50
+
+25351.237888/2014-99 / 7170226
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 4265833221
+
+--------------------------------------
+
+FARMACIA RIBEIRO LTDA / 02.088.650/0001-66
+
+25351.514781/2013-99 / 0991134
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 4259467227
+
+--------------------------------------
+
+BOTICARIO PRODUTOS DE BELEZA LTDA / 11.137.051/0001-86
+
+25351.026358/2011-99 / 3047121
+
+732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 4239105226
+
+--------------------------------------
+
+TENDMED COMERCIO DE PRODUTOS MEDICOS LTDA - ME / 28.270.828/0001-89
+
+25351.314010/2019-99 / 8182906
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4248678225
+
+--------------------------------------
+
+RICHARDS DO BRASIL PRODUTOS CIRURGICOS LTDA / 48.767.628/0001-43
+
+25000.011132/90-18 / 1017355
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4209224227
+
+--------------------------------------
+
+HOMEOPATIA WALDEMIRO PEREIRA LABORATORIO INDUSTRIAL FARMACEUTICO LTDA / 76.440.528/0001-43
+
+25991.007508/77 / 1002473
+
+70800 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - RAZÃO SOCIAL / 4213159221
+
+--------------------------------------
+
+SOLABIA BIOTECNOLÓGICA LTDA / 03.402.014/0001-20
+
+25023.150247/00-01 / 1051941
+
+7427 - AFE/AE - ALTERAÇÃO - ENDEREÇO, POR ATO PÚBLICO / 4213446221

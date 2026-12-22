@@ -12,79 +12,131 @@ edicao: "72"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.533-de-14-de-abril-de-2021-314677405"
 sha256_html_fonte: bf09d0586fd5c776418cafbca00e900c6d485d8d1da1201fa286465e1e8d55c4
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 1.533, DE 14 DE Abril DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 1.533, DE 14 DE Abril DE 2021</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018;</p>
-  <p class="dou-paragraph" >considerando o cumprimento dos requisitos dispostos no art. 8º, da Resolução da Diretoria Colegiada -&nbsp; RDC nº 183, de 17 de outubro de 2017,&nbsp;resolve:&nbsp;</p>
-  <p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 3º Esta Resolução entrará em vigor na data de sua publicação.&nbsp;</p>
-  <p class="assina">ANA CAROLINA MOREIRA MARINO ARAUJO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Fabricante: Becton Dickinson and Company</p>
-  <p class="dou-paragraph" >Endereço: 2153, 12th Avenue, Columbus, NE, 68601 - Estados Unidos da América</p>
-  <p class="dou-paragraph" >Solicitante: Becton Dickinson Indústrias Cirúrgicas LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 21.551.379/0001-06</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 100334-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3260079/20-3</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe IV.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Bioland Technology Ltd</p>
-  <p class="dou-paragraph" >Endereço: Shangrong Industrial Zone, No. 5 Baolong Rd., Baolong Community, Longgang District, Guang Dong, Shenzhen, 518116 - China</p>
-  <p class="dou-paragraph" >Solicitante: Controller Comércio e Serviços Ltda&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 78515210/0001-00</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 1041013&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 2187879/16-0</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Produtos para diagnóstico de uso in vitro da classe III.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Conforma NV</p>
-  <p class="dou-paragraph" >Endereço: Zenderstraat 10, Destelbergen, 9070 - Bélgica</p>
-  <p class="dou-paragraph" >Solicitante: TR Farma Medicamentos Ltda - ME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 15914568/0001-95</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8170671&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3878501/20-0</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe III.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Jetema Co., Ltd.</p>
-  <p class="dou-paragraph" >Endereço: 16-25, Dongbaekjungang-ro 16beon-gil, Giheung-gu, Yongin-si, Gyeonggi-do, 17015 - Coreia do Sul</p>
-  <p class="dou-paragraph" >Solicitante: Emergo Brazil Import Importação e Distribuição de Produtos Médicos Hospitalares Ltda&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 04.967.408/0001-98</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8.01.175-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3230725/20-4</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe IV.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Medikomp GmbH</p>
-  <p class="dou-paragraph" >Endereço: Kehler Strasse 31, Rastatt, Baden-Württemberg, D-76437&nbsp; - Alemanha</p>
-  <p class="dou-paragraph" >Solicitante: Getinge do Brasil Equipamentos Médicos Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 06.028.137/0001-30</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8025911&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 1019512/21-1</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Equipamentos de uso médico da classe III.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Ortek AG</p>
-  <p class="dou-paragraph" >Endereço: Industrie Nord 5, Merenschwand, Aargau, 5634 - Suíça</p>
-  <p class="dou-paragraph" >Solicitante: Johnson &amp;Johnson do Brasil Indústria e Comércio de Produtos Para Saúde Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 54.516.661/0001-01</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8014590&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 2144810/19-8</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe III.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Penlon Limited</p>
-  <p class="dou-paragraph" >Endereço: Abingdon Science Park - Barton Lane, Abingdon OX14 3NB, Reino Unido</p>
-  <p class="dou-paragraph" >Solicitante: VR Medical Importadora e Distribuidora de Produtos Médicos Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 04.718.143/0001-94</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8.01.025-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3364509/20-4</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Equipamentos de uso médico da classe III.</p>
-  <p class="dou-paragraph" >------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Sophysa</p>
-  <p class="dou-paragraph" >Endereço: Rue Sophie Germain - Technopole Temis, 2500 - Besancon, 25000 - França</p>
-  <p class="dou-paragraph" >Solicitante: Canada Central de Negócios do Brasil&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 01.911.022/0001-76</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8000389&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3685394/20-7</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico das classes III e IV e Equipamentos de uso médico da classe III.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 1.533, DE 14 DE Abril DE 2021
 
+A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018;
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+considerando o cumprimento dos requisitos dispostos no art. 8º, da Resolução da Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:
+
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entrará em vigor na data de sua publicação.
+
+ANA CAROLINA MOREIRA MARINO ARAUJO
+
+## ANEXO
+
+Fabricante: Becton Dickinson and Company
+
+Endereço: 2153, 12th Avenue, Columbus, NE, 68601 - Estados Unidos da América
+
+Solicitante: Becton Dickinson Indústrias Cirúrgicas LTDA CNPJ: 21.551.379/0001-06
+
+Autorização de Funcionamento: 100334-3 Expediente: 3260079/20-3
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe IV.
+
+------------------------------------------------------------------------------
+
+Fabricante: Bioland Technology Ltd
+
+Endereço: Shangrong Industrial Zone, No. 5 Baolong Rd., Baolong Community, Longgang District, Guang Dong, Shenzhen, 518116 - China
+
+Solicitante: Controller Comércio e Serviços Ltda CNPJ: 78515210/0001-00
+
+Autorização de Funcionamento: 1041013 Expediente: 2187879/16-0
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Produtos para diagnóstico de uso in vitro da classe III.
+
+------------------------------------------------------------------------------
+
+Fabricante: Conforma NV
+
+Endereço: Zenderstraat 10, Destelbergen, 9070 - Bélgica
+
+Solicitante: TR Farma Medicamentos Ltda - ME CNPJ: 15914568/0001-95
+
+Autorização de Funcionamento: 8170671 Expediente: 3878501/20-0
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe III.
+
+------------------------------------------------------------------------------
+
+Fabricante: Jetema Co., Ltd.
+
+Endereço: 16-25, Dongbaekjungang-ro 16beon-gil, Giheung-gu, Yongin-si, Gyeonggi-do, 17015 - Coreia do Sul
+
+Solicitante: Emergo Brazil Import Importação e Distribuição de Produtos Médicos Hospitalares Ltda CNPJ: 04.967.408/0001-98
+
+Autorização de Funcionamento: 8.01.175-8 Expediente: 3230725/20-4
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe IV.
+
+------------------------------------------------------------------------------
+
+Fabricante: Medikomp GmbH
+
+Endereço: Kehler Strasse 31, Rastatt, Baden-Württemberg, D-76437 - Alemanha
+
+Solicitante: Getinge do Brasil Equipamentos Médicos Ltda. CNPJ: 06.028.137/0001-30
+
+Autorização de Funcionamento: 8025911 Expediente: 1019512/21-1
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Equipamentos de uso médico da classe III.
+
+------------------------------------------------------------------------------
+
+Fabricante: Ortek AG
+
+Endereço: Industrie Nord 5, Merenschwand, Aargau, 5634 - Suíça
+
+Solicitante: Johnson &Johnson do Brasil Indústria e Comércio de Produtos Para Saúde Ltda. CNPJ: 54.516.661/0001-01
+
+Autorização de Funcionamento: 8014590 Expediente: 2144810/19-8
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe III.
+
+------------------------------------------------------------------------------
+
+Fabricante: Penlon Limited
+
+Endereço: Abingdon Science Park - Barton Lane, Abingdon OX14 3NB, Reino Unido
+
+Solicitante: VR Medical Importadora e Distribuidora de Produtos Médicos Ltda. CNPJ: 04.718.143/0001-94
+
+Autorização de Funcionamento: 8.01.025-1 Expediente: 3364509/20-4
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Equipamentos de uso médico da classe III.
+
+------------------------------------------------------------------------------
+
+Fabricante: Sophysa
+
+Endereço: Rue Sophie Germain - Technopole Temis, 2500 - Besancon, 25000 - França
+
+Solicitante: Canada Central de Negócios do Brasil CNPJ: 01.911.022/0001-76
+
+Autorização de Funcionamento: 8000389 Expediente: 3685394/20-7
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico das classes III e IV e Equipamentos de uso médico da classe III.

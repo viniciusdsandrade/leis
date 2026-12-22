@@ -12,12 +12,185 @@ edicao: "126"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-97-de-2-de-julho-de-2019-187160852"
 sha256_html_fonte: 65d277b92cc6fea1f993554eec9644f59df1e68711947120a8a4c21133c3af7a
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 97, DE 2 DE JULHO DE 2019
 
-<div class="texto-dou"><p class="dou-paragraph" ></p><p class="identifica">PORTARIA Nº 97, DE 2 DE JULHO DE 2019</p><p class="dou-paragraph" >A Coordenadora de Classificação Indicativa, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:</p><p class="dou-paragraph" >Show Musical: STUDIO BAR - BRUNO &amp; MARRONE (Brasil - 2019)</p><p class="dou-paragraph" >Produtor(es): Worldshow Promoções e Eventos/Universal Music International</p><p class="dou-paragraph" >Diretor(es): Alex A1</p><p class="dou-paragraph" >Distribuidor(es): Universal Music Internacional Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Musical</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Drogas Lícitas e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08000.023271/2019-63</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p><p class="dou-paragraph" >Show Musical: ALEXANDRE PIRES - O BAILE DO NEGO VÉIO AO VIVO EM JURERÊ (Brasil - 2019)</p><p class="dou-paragraph" >Produtor(es): Globo Comunicação e Participações S.A.</p><p class="dou-paragraph" >Diretor(es): Alexandre Pires/Unic Film (Fernando Trevisan ``Catatau``)</p><p class="dou-paragraph" >Distribuidor(es): SOM LIVRE</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Gênero: Musical</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08000.023444/2019-43</p><p class="dou-paragraph" >Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p><p class="dou-paragraph" >Show Musical: THE ROLLING STONES ROCK AND ROLL CIRCUS (Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Abkco Films, Inc</p><p class="dou-paragraph" >Diretor(es): Michael Lindsay-Hogg</p><p class="dou-paragraph" >Distribuidor(es): Universal Music Internacional Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Musical</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Drogas Lícitas e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08000.023852/2019-03</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: MEDO PROFUNDO - O SEGUNDO ATAQUE (47 METERS DOWN - UNCAGED, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): James Harris/ Mark Lane/Robert Jones</p><p class="dou-paragraph" >Diretor(es): Johannes Roberts</p><p class="dou-paragraph" >Distribuidor(es): SM Distribuidora de Filmes Ltda</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Ação/Terror</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Medo</p><p class="dou-paragraph" >Processo: 08000.026647/2019-91</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: TED BUNDY - A IRRESISTÍVEL FACE DO MAL (EXTREMELY WICKED, SHOCKINGLY, EVIL AND VILE, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Joe Berlinger/Nicolas Chartier/Michael Costingan</p><p class="dou-paragraph" >Diretor(es): Joe Berlinger</p><p class="dou-paragraph" >Distribuidor(es): SM Distribuidora de Filmes Ltda</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Suspense/Terror</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Violência</p><p class="dou-paragraph" >Processo: 08000.026651/2019-50</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Filme: ALMA CLANDESTINA (Brasil - 2018)</p><p class="dou-paragraph" >Produtor(es): Carolina Dias</p><p class="dou-paragraph" >Diretor(es): José Barahona</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Gênero: Documentário</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p><p class="dou-paragraph" >Recomenda-se sua exibição a partir das vinte e uma horas.</p><p class="dou-paragraph" >Contém: Violência , Drogas Lícitas e Temas Sensíveis</p><p class="dou-paragraph" >Processo: 08017.000650/2019-04</p><p class="dou-paragraph" >Requerente: REFINARIA PRODUÇÕES LTDA.</p><p class="dou-paragraph" >Série: OS OVOS DA RAPOSA (Brasil - 2016)</p><p class="dou-paragraph" >Episódio(s): 1 a 10</p><p class="dou-paragraph" >Produtor(es): Hamilton Costa FIlho</p><p class="dou-paragraph" >Diretor(es): Valdir Oliveira</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Gênero: Comédia</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Recomenda-se sua exibição a partir das vinte horas.</p><p class="dou-paragraph" >Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08017.000671/2019-11</p><p class="dou-paragraph" >Requerente: CABRA QUENTE FILMES</p><p class="dou-paragraph" >Filme: BAILE (2019)</p><p class="dou-paragraph" >Diretor(es): Cíntia Domit Bittar</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Contém: Nudez</p><p class="dou-paragraph" >Processo: 08017.000711/2019-25</p><p class="dou-paragraph" >Requerente: NOVELO FILMES PRODUÇÕES AUDIOVISUAIS</p><p class="dou-paragraph" >Trailer: OS BRINQUEDOS MÁGICOS (TEA PETS, China - 2017)</p><p class="dou-paragraph" >Diretor(es): Gary Wang</p><p class="dou-paragraph" >Distribuidor(es): Playarte Pictures</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Animação/Aventura</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Processo: 08017.000726/2019-93</p><p class="dou-paragraph" >Requerente: PLAYARTE PICTURES ENTRETENIMENTO LTDA.</p><p class="assina">PATRÍCIA GRASSI OSÓRIO</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+PORTARIA Nº 97, DE 2 DE JULHO DE 2019
 
+A Coordenadora de Classificação Indicativa, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+Show Musical: STUDIO BAR - BRUNO & MARRONE (Brasil - 2019)
+
+Produtor(es): Worldshow Promoções e Eventos/Universal Music International
+
+Diretor(es): Alex A1
+
+Distribuidor(es): Universal Music Internacional Ltda.
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08000.023271/2019-63
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
+
+Show Musical: ALEXANDRE PIRES - O BAILE DO NEGO VÉIO AO VIVO EM JURERÊ (Brasil - 2019)
+
+Produtor(es): Globo Comunicação e Participações S.A.
+
+Diretor(es): Alexandre Pires/Unic Film (Fernando Trevisan ``Catatau``)
+
+Distribuidor(es): SOM LIVRE
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Musical
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas
+
+Processo: 08000.023444/2019-43
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Show Musical: THE ROLLING STONES ROCK AND ROLL CIRCUS (Estados Unidos da América - 2019)
+
+Produtor(es): Abkco Films, Inc
+
+Diretor(es): Michael Lindsay-Hogg
+
+Distribuidor(es): Universal Music Internacional Ltda.
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08000.023852/2019-03
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: MEDO PROFUNDO - O SEGUNDO ATAQUE (47 METERS DOWN - UNCAGED, Estados Unidos da América - 2019)
+
+Produtor(es): James Harris/ Mark Lane/Robert Jones
+
+Diretor(es): Johannes Roberts
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Ação/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Medo
+
+Processo: 08000.026647/2019-91
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: TED BUNDY - A IRRESISTÍVEL FACE DO MAL (EXTREMELY WICKED, SHOCKINGLY, EVIL AND VILE, Estados Unidos da América - 2019)
+
+Produtor(es): Joe Berlinger/Nicolas Chartier/Michael Costingan
+
+Diretor(es): Joe Berlinger
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08000.026651/2019-50
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: ALMA CLANDESTINA (Brasil - 2018)
+
+Produtor(es): Carolina Dias
+
+Diretor(es): José Barahona
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das vinte e uma horas.
+
+Contém: Violência , Drogas Lícitas e Temas Sensíveis
+
+Processo: 08017.000650/2019-04
+
+Requerente: REFINARIA PRODUÇÕES LTDA.
+
+Série: OS OVOS DA RAPOSA (Brasil - 2016)
+
+Episódio(s): 1 a 10
+
+Produtor(es): Hamilton Costa FIlho
+
+Diretor(es): Valdir Oliveira
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Comédia
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das vinte horas.
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000671/2019-11
+
+Requerente: CABRA QUENTE FILMES
+
+Filme: BAILE (2019)
+
+Diretor(es): Cíntia Domit Bittar
+
+Classificação Pretendida: livre
+
+Gênero: Drama
+
+Classificação Atribuída: livre
+
+Contém: Nudez
+
+Processo: 08017.000711/2019-25
+
+Requerente: NOVELO FILMES PRODUÇÕES AUDIOVISUAIS
+
+Trailer: OS BRINQUEDOS MÁGICOS (TEA PETS, China - 2017)
+
+Diretor(es): Gary Wang
+
+Distribuidor(es): Playarte Pictures
+
+Classificação Pretendida: livre
+
+Gênero: Animação/Aventura
+
+Classificação Atribuída: livre
+
+Processo: 08017.000726/2019-93
+
+Requerente: PLAYARTE PICTURES ENTRETENIMENTO LTDA.
+
+PATRÍCIA GRASSI OSÓRIO

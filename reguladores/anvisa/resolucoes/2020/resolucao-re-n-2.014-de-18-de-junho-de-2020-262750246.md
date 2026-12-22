@@ -12,12 +12,565 @@ edicao: "117"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.014-de-18-de-junho-de-2020-262750246"
 sha256_html_fonte: fdb95565fca412209d35690cecb1dbe4adba20faef8f6b2d451382c9d55ba718
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.014, DE 18 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.014, DE 18 DE JUNHO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 371620</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >------------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.001-6</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.003-2</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.005-9</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.006-7</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.007-5</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.008-3</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.009-1</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.010-5</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >ELASTOMERICA 24 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.011-3</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.012-1</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.013-1</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.014-8</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.015-6</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.016-4</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.017-2</p><p class="dou-paragraph" >ELASTOMERICA 24 Dias</p><p class="dou-paragraph" >METALICA 24 Dias</p><p class="dou-paragraph" >PLASTICA 24 Dias</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.018-0</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.001-4</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.003-0</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.004-9</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.005-7</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.006-5</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 8 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.007-3</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.008-1</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.009-1</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS - MG</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.010-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.011-1</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.012-1</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.013-8</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.014-6</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.015-4</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.016-2</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.017-0</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.018-9</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.019-7</p><p class="dou-paragraph" >PLASTICA 16 Meses</p><p class="dou-paragraph" >CELULOSICA 16 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.014, DE 18 DE JUNHO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 371620
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+------------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA
+
+25351.525315/2009-01 6.6577.0022.001-6
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA
+
+25351.525315/2009-01 6.6577.0022.003-2
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.525315/2009-01 6.6577.0022.005-9
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - HOLANDA
+
+25351.525315/2009-01 6.6577.0022.006-7
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - INDONESIA
+
+25351.525315/2009-01 6.6577.0022.007-5
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA
+
+25351.525315/2009-01 6.6577.0022.008-3
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - MALASIA
+
+25351.525315/2009-01 6.6577.0022.009-1
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - FRANÇA
+
+25351.525315/2009-01 6.6577.0022.010-5
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.525315/2009-01 6.6577.0022.011-3
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - HOLANDA
+
+25351.525315/2009-01 6.6577.0022.012-1
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - INDONESIA
+
+25351.525315/2009-01 6.6577.0022.013-1
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELANDIA
+
+25351.525315/2009-01 6.6577.0022.014-8
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - MALASIA
+
+25351.525315/2009-01 6.6577.0022.015-6
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - FRANÇA
+
+25351.525315/2009-01 6.6577.0022.016-4
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG
+
+25351.525315/2009-01 6.6577.0022.017-2
+
+ELASTOMERICA 24 Dias
+
+METALICA 24 Dias
+
+PLASTICA 24 Dias
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS - MG
+
+25351.525315/2009-01 6.6577.0022.018-0
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)
+
+25351.525524/2009-13 6.6577.0040.001-4
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA
+
+25351.525524/2009-13 6.6577.0040.003-0
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA
+
+25351.525524/2009-13 6.6577.0040.004-9
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONESIA
+
+25351.525524/2009-13 6.6577.0040.005-7
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA
+
+25351.525524/2009-13 6.6577.0040.006-5
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 8 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALASIA
+
+25351.525524/2009-13 6.6577.0040.007-3
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA
+
+25351.525524/2009-13 6.6577.0040.008-1
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)
+
+25351.525524/2009-13 6.6577.0040.009-1
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS - MG
+
+25351.525524/2009-13 6.6577.0040.010-3
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)
+
+25351.525524/2009-13 6.6577.0040.011-1
+
+CELULOSICA 16 Meses
+
+PLASTICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA
+
+25351.525524/2009-13 6.6577.0040.012-1
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA
+
+25351.525524/2009-13 6.6577.0040.013-8
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONESIA
+
+25351.525524/2009-13 6.6577.0040.014-6
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA
+
+25351.525524/2009-13 6.6577.0040.015-4
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALASIA
+
+25351.525524/2009-13 6.6577.0040.016-2
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA
+
+25351.525524/2009-13 6.6577.0040.017-0
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)
+
+25351.525524/2009-13 6.6577.0040.018-9
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS/MG
+
+25351.525524/2009-13 6.6577.0040.019-7
+
+PLASTICA 16 Meses
+
+CELULOSICA 16 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+456 Alteração de Rotulagem

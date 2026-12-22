@@ -12,12 +12,1141 @@ edicao: "132"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.389-de-9-de-julho-de-2020-266353075"
 sha256_html_fonte: d6d06571fa85957ad4dd87ca1446ca61e5ba95d19473004adf61c1c94102860c
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.389, DE 9 DE JULHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.389, DE 9 DE JULHO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei n° 9.279, de 14 de maio de 1996, e na Resolução de Diretoria Colegiada - RDC n° 168, de 8 de agosto de 2017, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.</p><p class="dou-paragraph" >Art. 2° Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >ENQUADRAMENTO: art. 4º, §1º da Resolução de Diretoria Colegiada - RDC nº 168, de 2017</p><p class="dou-paragraph" >PROCESSO</p><p class="dou-paragraph" >DEPOSITANTE</p><p class="dou-paragraph" >PROCURADOR</p><p class="dou-paragraph" >PARECER</p><p class="dou-paragraph" >BR 102013007896-4</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE VIÇOSA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO</p><p class="dou-paragraph" >DE MINAS GERAIS</p><p class="dou-paragraph" >AFONSO SÉRGIO CORRÊA DE FARIA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102013011801-0</p><p class="dou-paragraph" >MIKA PHARMA GESELLSCHAFT FÜR DIE ENTWICKLUNG UND VERMARKTUNG</p><p class="dou-paragraph" >PHARMAZEUTISCHER PRODUKTE MBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102013022567-3</p><p class="dou-paragraph" >UNIÃO BRASILEIRA DE EDUCACÃO E ASSISTÊNCIA</p><p class="dou-paragraph" >REMER VILLAÇA &amp; NOGUEIRA ASSESSORIA E CONSULTORIA EM PROPRIEDADE</p><p class="dou-paragraph" >INTELECTUAL LTDA.</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102013023902-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE OURO PRETO</p><p class="dou-paragraph" >RODRIGO FERNANDO BIANCHI</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102013031739-0</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MARINGÁ</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MARINGÁ</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015016427-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DA PARAÍBA /</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DA PARAÍBA / UNIVERSIDADE DE PERNAMBUCO /</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE CAMPINAS</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015018285-6</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO</p><p class="dou-paragraph" >FABÍOLA DE MORAES SPIANDORELLO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015022024-3</p><p class="dou-paragraph" >CENTRO BRASILEIRO DE PESQUISAS FÍSICAS</p><p class="dou-paragraph" >AMANDA CRISTINA GOMES LYRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015023450-3</p><p class="dou-paragraph" >GILEAD SCIENCES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015024093-7</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DE SÃO CARLOS / UNIVERSIDADE ESTADUAL DE</p><p class="dou-paragraph" >CAMPINAS</p><p class="dou-paragraph" >MARCELO FERRO GARZON</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015024408-8</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DO CENTRO-OESTE</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015024749-4</p><p class="dou-paragraph" >ACHÉ LABORATÓRIOS FARMACÊUTICOS S/A</p><p class="dou-paragraph" >GAIARSA, FERREIRA &amp; MEYER</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015025184-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE / UNIVERSIDADE DO ESTADO DO</p><p class="dou-paragraph" >RIO GRANDE DO NORTE</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015027449-1</p><p class="dou-paragraph" >FUNDAÇÃO OSWALDO CRUZ</p><p class="dou-paragraph" >BHERING ALMEIDA &amp; ASSOCIADOS S/C LTDA.</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015028438-1</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015028943-0</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015028944-8</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015030291-6</p><p class="dou-paragraph" >APIS FLORA INDUSTRIAL E COMERCIAL LTDA</p><p class="dou-paragraph" >VILAGE MARCAS E PATENTES LTDA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015031673-9</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE ITAJUBÁ</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE ITAJUBÁ</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015031929-0</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE LONDRINA</p><p class="dou-paragraph" >MARINETE VIOLIN</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015032109-0</p><p class="dou-paragraph" >GILEAD SCIENCES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015032361-1</p><p class="dou-paragraph" >GILEAD SCIENCES, INC. / INSTITUTE OF ORGANIC CHEMISTRY AND BIOCHEMISTRY OF</p><p class="dou-paragraph" >THE AS CR, V.V.I.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015032488-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE OURO PRETO</p><p class="dou-paragraph" >/ FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015032685-8</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL / LABORATÓRIO NACIONAL DE</p><p class="dou-paragraph" >COMPUTAÇÃO CIENTÍFICA</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102015032954-7</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SANTA CATARINA</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016003352-7</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO</p><p class="dou-paragraph" >FABÍOLA DE MORAES SPIANDORELLO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016003910-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE ALFENAS /</p><p class="dou-paragraph" >FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016005144-4</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO DE JANEIRO</p><p class="dou-paragraph" >REMER VILLAÇA &amp; NOGUEIRA ASSESSORIA E CONSULTORIA DE PI</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016005951-8</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SANTA MARIA</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016008761-9</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO DE JANEIRO / UNIVERSIDADE FEDERAL FLUMINENSE</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO DE JANEIRO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016010672-9</p><p class="dou-paragraph" >ECADIL INDUSTRIA QUIMICA AS</p><p class="dou-paragraph" >MANOEL PEREIRA LOPES</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016012331-3</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016012989-3</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI / UNIVERSIDADE</p><p class="dou-paragraph" >FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016013990-2</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE JUIZ DE FORA / FUNDAÇÃO DE AMPARO À PESQUISA DO</p><p class="dou-paragraph" >ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE JUIZ DE FORA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016015183-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE SERGIPE</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016015211-9</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE SERGIPE</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016016452-4</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016017243-8</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO / UNIVERSIDADE</p><p class="dou-paragraph" >ESTADUAL DE CAMPINAS</p><p class="dou-paragraph" >FABÍOLA DE MORAES SPIANDORELLO BUENO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016018123-2</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE PELOTAS</p><p class="dou-paragraph" >GLÊNIO DO COUTO PINTO JUNIOR</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016018199-2</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE PELOTAS</p><p class="dou-paragraph" >GLÊNIO DO COUTO PINTO JUNIOR</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016020905-6</p><p class="dou-paragraph" >BOEHRINGER INGELHEIM INTERNATIONAL GMBH</p><p class="dou-paragraph" >FLÁVIA SALIM LOPES</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016021058-5</p><p class="dou-paragraph" >ALLTECH INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016021317-7</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE CAMPINAS / UNIVERSIDADE ESTADUAL PAULISTA JÚLIO</p><p class="dou-paragraph" >DE MESQUITA FILHO</p><p class="dou-paragraph" >FERNANDA LAVRAS COSTALLAT SILVADO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016021672-9</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE OURO PRETO / UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL</p><p class="dou-paragraph" >REI / UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO EZEQUIEL DIAS</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016022392-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016023750-5</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016024242-8</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016026256-9</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE CAMPINAS / UNIVERSIDADE FEDERAL DE ALFENAS</p><p class="dou-paragraph" >FERNANDA LAVRAS COSTALLAT SILVADO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016028096-6</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE CAMPINAS / FUNDAÇÃO VALEPARAIBANA DE ENSINO /</p><p class="dou-paragraph" >UNIVERSIDADE DO VALE DO PARAÍBA</p><p class="dou-paragraph" >CIRO DE LA CERDA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102016029610-2</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE PERNAMBUCO</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017002582-9</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA / FUNDAÇÃO DE AMPARO À PESQUISA DO</p><p class="dou-paragraph" >ESTADO DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017005967-7</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DE</p><p class="dou-paragraph" >ALAGOAS</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017006725-4</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI / UNIVERSIDADE ESTADUAL DE</p><p class="dou-paragraph" >LONDRINA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017006793-9</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE CAMPINAS</p><p class="dou-paragraph" >FERNANDA LAVRAS COSTALLAT SILVADO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017007015-8</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017007175-8</p><p class="dou-paragraph" >FUNDAÇÃO UNIVERSIDADE DO AMAZONAS / UNIVERSIDADE FEDERAL FLUMINENSE</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017007303-3</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SANTA CATARINA</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017009057-4</p><p class="dou-paragraph" >LYCHNOFLORA PESQUISA E DESENVOLVIMENTO EM PRODUTOS NATURAIS LTDA /</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017010017-0</p><p class="dou-paragraph" >BOEHRINGER INGELHEIM INTERNATIONAL GMBH</p><p class="dou-paragraph" >FLÁVIA SALIM LOPES</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017010378-1</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017011629-8</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017011859-2</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE OURO PRETO</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017011954-8</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI / FUNDAÇÃO DE AMPARO À PESQUISA</p><p class="dou-paragraph" >DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017012319-7</p><p class="dou-paragraph" >GILEAD SCIENCES, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017013693-0</p><p class="dou-paragraph" >PAULO DE PAULA GARZIONI / RIVALDO CAMPOS GUIMARÃES / JUCELIA LOPES CARDONA</p><p class="dou-paragraph" >DE AGUIAR GUIMARÃES</p><p class="dou-paragraph" >ROCHA MARCAS E PATENTES S/C LTDA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017013698-1</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE ITAJUBÁ</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017015966-3</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017018011-5</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017020161-9</p><p class="dou-paragraph" >MARIO VIRGILIO DE CARVALHO JUNIOR</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017021294-7</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017023661-7</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017023794-0</p><p class="dou-paragraph" >UNIVERSIDADE DO ESTADO DO PARÁ</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017024564-0</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102017024576-4</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 102018000642-8</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012000763-7</p><p class="dou-paragraph" >IDORSIA PHARMACEUTICALS LTD</p><p class="dou-paragraph" >JOÃO LUIS DOREY FACCO VIANNA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012011943-5</p><p class="dou-paragraph" >NEKTAR THERAPEUTICS</p><p class="dou-paragraph" >FLÁVIA SALIM LOPES</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012014721-8</p><p class="dou-paragraph" >ASCENDIS PHARMA ENDOCRINOLOGY DIVISION A/S</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012016201-2</p><p class="dou-paragraph" >SUVEN LIFE SCIENCES LIMITED</p><p class="dou-paragraph" >MARTINEZ &amp; ASSOCIADOS S/S LTDA.</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012018345-1</p><p class="dou-paragraph" >CELGENE CAR LLC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012019765-7</p><p class="dou-paragraph" >RCK SHARP &amp; DOHME B.V.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012019887-4</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012021198-6</p><p class="dou-paragraph" >MITSUBISHI TANABE PHARMA CORPORATION</p><p class="dou-paragraph" >ORLANDO DE SOUSA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012024114-1</p><p class="dou-paragraph" >IDORSIA PHARMACEUTICALS LTD</p><p class="dou-paragraph" >MONTAURY P. MACHADO &amp; VIERA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012026255-6</p><p class="dou-paragraph" >VERTEX PHARMACEUTICALS INCORPORATED</p><p class="dou-paragraph" >DI BLASI, PARENTE &amp; ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012026257-2</p><p class="dou-paragraph" >VERTEX PHARMACEUTICALS INCORPORATED</p><p class="dou-paragraph" >DI BLASI, PARENTE &amp; ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012026724-8</p><p class="dou-paragraph" >KTB TUMORFORSCHUNGSGESELLSCHAFT MBH</p><p class="dou-paragraph" >MONTAURY P. MACHADO &amp; VIEIRA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112012033738-6</p><p class="dou-paragraph" >SK BIOPHARMACEUTICALS CO., LTD</p><p class="dou-paragraph" >DI BLASI, PARENTE &amp; ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112013004662-7</p><p class="dou-paragraph" >BIONURE FARMA, S.L. / CONSEJO SUPERIOR DE INVESTIGACIONES CIENTÍFICAS /</p><p class="dou-paragraph" >INSTITUT D'INVESTIGACIONS BIOMÈDIQUES AUGUSTPII SUNYER</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDÔNIO</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112013005202-3</p><p class="dou-paragraph" >THE SCRIPPS RESEARCH INSTITUTE</p><p class="dou-paragraph" >ORLANDO DE SOUSA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112013014301-0</p><p class="dou-paragraph" >IDORSIA PHARMACEUTICALS LTD</p><p class="dou-paragraph" >DENNEMEYER &amp; ASSOCIATES PROPRIEDADE INTELECTUAL LTDA</p><p class="dou-paragraph" >281/20</p><p class="dou-paragraph" >BR 112014003556-3</p><p class="dou-paragraph" >GLAXOSMITHKLINE LLC (US)</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >279/20</p><p class="dou-paragraph" >BR 112016027024-0</p><p class="dou-paragraph" >PIERIS PHARMACEUTICALS GMBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027209-9</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027232-3</p><p class="dou-paragraph" >RQX PHARMACEUTICALS, INC / GENENTECH, INC</p><p class="dou-paragraph" >FLÁVIA SALIM LOPES</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027366-4</p><p class="dou-paragraph" >ABBVIE INC.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027585-3</p><p class="dou-paragraph" >UCB BIOPHARMA SPRL</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027671-0</p><p class="dou-paragraph" >GENEURO SA</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDONIO</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027722-8</p><p class="dou-paragraph" >LEGOCHEM BIOSCIENCES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027805-4</p><p class="dou-paragraph" >THE UNITED STATES OF AMERICA, AS REPRESENTED BY THE SECRETARY, DEPT. OF</p><p class="dou-paragraph" >HEALTH AND HUMAN SERVICES</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027845-3</p><p class="dou-paragraph" >MEDIMMUNE, LLC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027888-7</p><p class="dou-paragraph" >ZYMEWORKS INC.</p><p class="dou-paragraph" >IB2015054107</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027893-3</p><p class="dou-paragraph" >MACROGENICS, INC.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027897-6</p><p class="dou-paragraph" >ALBERT EINSTEIN COLLEGE OF MEDICINE, INC.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016027912-3</p><p class="dou-paragraph" >MACROGENICS, INC.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016028182-9</p><p class="dou-paragraph" >LABORATOIRE FRANÇAIS DU FRACTIONNEMENT ET DES BIOTECHNOLOGIES</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016028211-6</p><p class="dou-paragraph" >CHILDREN'S MEDICAL CENTER CORPORATION</p><p class="dou-paragraph" >LEONOR MAGALHÃES PERES GALVÃO DE BOTTON</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016028446-1</p><p class="dou-paragraph" >VOLUTION IMMUNO PHARMACEUTICALS AS</p><p class="dou-paragraph" >LEONOR MAGALHÃES PERES GALVÃO DE BOTTON</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016028755-0</p><p class="dou-paragraph" >OSE IMMUNOTHERAPEUTICS</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016028996-0</p><p class="dou-paragraph" >POLYBIOCEPT AB</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029334-7</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDONIO</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029372-0</p><p class="dou-paragraph" >MERSANA THERAPEUTICS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029460-2</p><p class="dou-paragraph" >FIVE PRIME THERAPEUTICS, INC.</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDONIO</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029579-0</p><p class="dou-paragraph" >JANSSEN VACCINES &amp; PREVENTION B.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029588-9</p><p class="dou-paragraph" >ABGENOMICS INTERNATIONAL INC. / BIOALLIANCE C.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016029860-8</p><p class="dou-paragraph" >BIOALLIANCE C.V. / ABGENOMICS INTERNATIONAL INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030183-8</p><p class="dou-paragraph" >JANSSEN VACCINES &amp; PREVENTION B.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030202-8</p><p class="dou-paragraph" >JANSSEN BIOTECH, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030375-0</p><p class="dou-paragraph" >NORTHWESTERN UNIVERSITY / NAUREX, INC.</p><p class="dou-paragraph" >TRENCH, ROSSI E WATANABE ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030422-5</p><p class="dou-paragraph" >HEIDELBERG IMMUNOTHERAPEUTICS GMBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030424-1</p><p class="dou-paragraph" >UCB BIOPHARMA SPRL</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030447-0</p><p class="dou-paragraph" >MACROGENICS, INC.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030462-4</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDONIO</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030670-8</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >ANA PAULA SANTOS CELIDONIO</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030686-4</p><p class="dou-paragraph" >C2N DIAGNOSTICS LLC</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030728-3</p><p class="dou-paragraph" >MURDOCH CHILDRENS RESEARCH INSTITUTE</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030740-2</p><p class="dou-paragraph" >PFIZER INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030774-7</p><p class="dou-paragraph" >BIOARCTIC NEUROSCIENCE AB / EISAI R&amp;D MANAGEMENT CO., LTD.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030853-0</p><p class="dou-paragraph" >RAQUALIA PHARMA INC.</p><p class="dou-paragraph" >BHERING ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030908-1</p><p class="dou-paragraph" >UCB BIOPHARMA SPRL</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030947-2</p><p class="dou-paragraph" >NOVO NORDISK A/S</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030950-2</p><p class="dou-paragraph" >CSL LIMITED</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >280/20</p><p class="dou-paragraph" >BR 112016030976-6</p><p class="dou-paragraph" >AMPHIVENA THERAPEUTICS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >280/20</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.389, DE 9 DE JULHO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei n° 9.279, de 14 de maio de 1996, e na Resolução de Diretoria Colegiada - RDC n° 168, de 8 de agosto de 2017, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.
+
+**Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+ENQUADRAMENTO: art. 4º, §1º da Resolução de Diretoria Colegiada - RDC nº 168, de 2017
+
+PROCESSO
+
+DEPOSITANTE
+
+PROCURADOR
+
+PARECER
+
+BR 102013007896-4
+
+UNIVERSIDADE FEDERAL DE VIÇOSA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO
+
+DE MINAS GERAIS
+
+AFONSO SÉRGIO CORRÊA DE FARIA
+
+281/20
+
+BR 102013011801-0
+
+MIKA PHARMA GESELLSCHAFT FÜR DIE ENTWICKLUNG UND VERMARKTUNG
+
+PHARMAZEUTISCHER PRODUKTE MBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 102013022567-3
+
+UNIÃO BRASILEIRA DE EDUCACÃO E ASSISTÊNCIA
+
+REMER VILLAÇA & NOGUEIRA ASSESSORIA E CONSULTORIA EM PROPRIEDADE
+
+INTELECTUAL LTDA.
+
+281/20
+
+BR 102013023902-0
+
+UNIVERSIDADE FEDERAL DE OURO PRETO
+
+RODRIGO FERNANDO BIANCHI
+
+281/20
+
+BR 102013031739-0
+
+FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MARINGÁ
+
+FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MARINGÁ
+
+281/20
+
+BR 102015016427-0
+
+UNIVERSIDADE FEDERAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DA PARAÍBA /
+
+UNIVERSIDADE ESTADUAL DA PARAÍBA / UNIVERSIDADE DE PERNAMBUCO /
+
+UNIVERSIDADE ESTADUAL DE CAMPINAS
+
+-
+
+281/20
+
+BR 102015018285-6
+
+UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO
+
+FABÍOLA DE MORAES SPIANDORELLO
+
+281/20
+
+BR 102015022024-3
+
+CENTRO BRASILEIRO DE PESQUISAS FÍSICAS
+
+AMANDA CRISTINA GOMES LYRA
+
+281/20
+
+BR 102015023450-3
+
+GILEAD SCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 102015024093-7
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE SÃO CARLOS / UNIVERSIDADE ESTADUAL DE
+
+CAMPINAS
+
+MARCELO FERRO GARZON
+
+281/20
+
+BR 102015024408-8
+
+UNIVERSIDADE ESTADUAL DO CENTRO-OESTE
+
+-
+
+281/20
+
+BR 102015024749-4
+
+ACHÉ LABORATÓRIOS FARMACÊUTICOS S/A
+
+GAIARSA, FERREIRA & MEYER
+
+281/20
+
+BR 102015025184-0
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE / UNIVERSIDADE DO ESTADO DO
+
+RIO GRANDE DO NORTE
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE
+
+281/20
+
+BR 102015027449-1
+
+FUNDAÇÃO OSWALDO CRUZ
+
+BHERING ALMEIDA & ASSOCIADOS S/C LTDA.
+
+281/20
+
+BR 102015028438-1
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL
+
+-
+
+281/20
+
+BR 102015028943-0
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC
+
+281/20
+
+BR 102015028944-8
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC
+
+FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC
+
+281/20
+
+BR 102015030291-6
+
+APIS FLORA INDUSTRIAL E COMERCIAL LTDA
+
+VILAGE MARCAS E PATENTES LTDA
+
+281/20
+
+BR 102015031673-9
+
+UNIVERSIDADE FEDERAL DE ITAJUBÁ
+
+UNIVERSIDADE FEDERAL DE ITAJUBÁ
+
+281/20
+
+BR 102015031929-0
+
+UNIVERSIDADE ESTADUAL DE LONDRINA
+
+MARINETE VIOLIN
+
+281/20
+
+BR 102015032109-0
+
+GILEAD SCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 102015032361-1
+
+GILEAD SCIENCES, INC. / INSTITUTE OF ORGANIC CHEMISTRY AND BIOCHEMISTRY OF
+
+THE AS CR, V.V.I.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 102015032488-0
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE OURO PRETO
+
+/ FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+281/20
+
+BR 102015032685-8
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL / LABORATÓRIO NACIONAL DE
+
+COMPUTAÇÃO CIENTÍFICA
+
+-
+
+281/20
+
+BR 102015032954-7
+
+UNIVERSIDADE FEDERAL DE SANTA CATARINA
+
+-
+
+281/20
+
+BR 102016003352-7
+
+UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO
+
+FABÍOLA DE MORAES SPIANDORELLO
+
+281/20
+
+BR 102016003910-0
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE ALFENAS /
+
+FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+281/20
+
+BR 102016005144-4
+
+UNIVERSIDADE FEDERAL DO RIO DE JANEIRO
+
+REMER VILLAÇA & NOGUEIRA ASSESSORIA E CONSULTORIA DE PI
+
+281/20
+
+BR 102016005951-8
+
+UNIVERSIDADE FEDERAL DE SANTA MARIA
+
+-
+
+281/20
+
+BR 102016008761-9
+
+UNIVERSIDADE FEDERAL DO RIO DE JANEIRO / UNIVERSIDADE FEDERAL FLUMINENSE
+
+UNIVERSIDADE FEDERAL DO RIO DE JANEIRO
+
+281/20
+
+BR 102016010672-9
+
+ECADIL INDUSTRIA QUIMICA AS
+
+MANOEL PEREIRA LOPES
+
+281/20
+
+BR 102016012331-3
+
+UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO
+
+-
+
+281/20
+
+BR 102016012989-3
+
+UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI / UNIVERSIDADE
+
+FEDERAL DE MINAS GERAIS
+
+-
+
+281/20
+
+BR 102016013990-2
+
+UNIVERSIDADE FEDERAL DE JUIZ DE FORA / FUNDAÇÃO DE AMPARO À PESQUISA DO
+
+ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE JUIZ DE FORA
+
+281/20
+
+BR 102016015183-0
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE SERGIPE
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+281/20
+
+BR 102016015211-9
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE SERGIPE
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+281/20
+
+BR 102016016452-4
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL
+
+281/20
+
+BR 102016017243-8
+
+UNIVERSIDADE ESTADUAL PAULISTA JÚLIO DE MESQUITA FILHO / UNIVERSIDADE
+
+ESTADUAL DE CAMPINAS
+
+FABÍOLA DE MORAES SPIANDORELLO BUENO
+
+281/20
+
+BR 102016018123-2
+
+UNIVERSIDADE FEDERAL DE PELOTAS
+
+GLÊNIO DO COUTO PINTO JUNIOR
+
+281/20
+
+BR 102016018199-2
+
+UNIVERSIDADE FEDERAL DE PELOTAS
+
+GLÊNIO DO COUTO PINTO JUNIOR
+
+281/20
+
+BR 102016020905-6
+
+BOEHRINGER INGELHEIM INTERNATIONAL GMBH
+
+FLÁVIA SALIM LOPES
+
+281/20
+
+BR 102016021058-5
+
+ALLTECH INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 102016021317-7
+
+UNIVERSIDADE ESTADUAL DE CAMPINAS / UNIVERSIDADE ESTADUAL PAULISTA JÚLIO
+
+DE MESQUITA FILHO
+
+FERNANDA LAVRAS COSTALLAT SILVADO
+
+281/20
+
+BR 102016021672-9
+
+UNIVERSIDADE FEDERAL DE OURO PRETO / UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL
+
+REI / UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO EZEQUIEL DIAS
+
+-
+
+281/20
+
+BR 102016022392-0
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE
+
+-
+
+281/20
+
+BR 102016023750-5
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102016024242-8
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102016026256-9
+
+UNIVERSIDADE ESTADUAL DE CAMPINAS / UNIVERSIDADE FEDERAL DE ALFENAS
+
+FERNANDA LAVRAS COSTALLAT SILVADO
+
+281/20
+
+BR 102016028096-6
+
+UNIVERSIDADE ESTADUAL DE CAMPINAS / FUNDAÇÃO VALEPARAIBANA DE ENSINO /
+
+UNIVERSIDADE DO VALE DO PARAÍBA
+
+CIRO DE LA CERDA
+
+281/20
+
+BR 102016029610-2
+
+UNIVERSIDADE FEDERAL DE PERNAMBUCO
+
+-
+
+281/20
+
+BR 102017002582-9
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA / FUNDAÇÃO DE AMPARO À PESQUISA DO
+
+ESTADO DE MINAS GERAIS / UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA
+
+281/20
+
+BR 102017005967-7
+
+UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DE
+
+ALAGOAS
+
+-
+
+281/20
+
+BR 102017006725-4
+
+UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI / UNIVERSIDADE ESTADUAL DE
+
+LONDRINA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI
+
+281/20
+
+BR 102017006793-9
+
+UNIVERSIDADE ESTADUAL DE CAMPINAS
+
+FERNANDA LAVRAS COSTALLAT SILVADO
+
+281/20
+
+BR 102017007015-8
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017007175-8
+
+FUNDAÇÃO UNIVERSIDADE DO AMAZONAS / UNIVERSIDADE FEDERAL FLUMINENSE
+
+-
+
+281/20
+
+BR 102017007303-3
+
+UNIVERSIDADE FEDERAL DE SANTA CATARINA
+
+-
+
+281/20
+
+BR 102017009057-4
+
+LYCHNOFLORA PESQUISA E DESENVOLVIMENTO EM PRODUTOS NATURAIS LTDA /
+
+UNIVERSIDADE DE SÃO PAULO
+
+MARIA APARECIDA DE SOUZA
+
+281/20
+
+BR 102017010017-0
+
+BOEHRINGER INGELHEIM INTERNATIONAL GMBH
+
+FLÁVIA SALIM LOPES
+
+281/20
+
+BR 102017010378-1
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017011629-8
+
+UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI
+
+-
+
+281/20
+
+BR 102017011859-2
+
+UNIVERSIDADE FEDERAL DE OURO PRETO
+
+-
+
+281/20
+
+BR 102017011954-8
+
+UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI / FUNDAÇÃO DE AMPARO À PESQUISA
+
+DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI
+
+281/20
+
+BR 102017012319-7
+
+GILEAD SCIENCES, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+281/20
+
+BR 102017013693-0
+
+PAULO DE PAULA GARZIONI / RIVALDO CAMPOS GUIMARÃES / JUCELIA LOPES CARDONA
+
+DE AGUIAR GUIMARÃES
+
+ROCHA MARCAS E PATENTES S/C LTDA
+
+281/20
+
+BR 102017013698-1
+
+UNIVERSIDADE FEDERAL DE ITAJUBÁ
+
+-
+
+281/20
+
+BR 102017015966-3
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017018011-5
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017020161-9
+
+MARIO VIRGILIO DE CARVALHO JUNIOR
+
+-
+
+281/20
+
+BR 102017021294-7
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017023661-7
+
+UNIVERSIDADE DE SÃO PAULO
+
+MARIA APARECIDA DE SOUZA
+
+281/20
+
+BR 102017023794-0
+
+UNIVERSIDADE DO ESTADO DO PARÁ
+
+-
+
+281/20
+
+BR 102017024564-0
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102017024576-4
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 102018000642-8
+
+UNIVERSIDADE DE SÃO PAULO
+
+UNIVERSIDADE DE SÃO PAULO
+
+281/20
+
+BR 112012000763-7
+
+IDORSIA PHARMACEUTICALS LTD
+
+JOÃO LUIS DOREY FACCO VIANNA
+
+281/20
+
+BR 112012011943-5
+
+NEKTAR THERAPEUTICS
+
+FLÁVIA SALIM LOPES
+
+281/20
+
+BR 112012014721-8
+
+ASCENDIS PHARMA ENDOCRINOLOGY DIVISION A/S
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 112012016201-2
+
+SUVEN LIFE SCIENCES LIMITED
+
+MARTINEZ & ASSOCIADOS S/S LTDA.
+
+281/20
+
+BR 112012018345-1
+
+CELGENE CAR LLC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 112012019765-7
+
+RCK SHARP & DOHME B.V.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+281/20
+
+BR 112012019887-4
+
+REGENERON PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+281/20
+
+BR 112012021198-6
+
+MITSUBISHI TANABE PHARMA CORPORATION
+
+ORLANDO DE SOUSA
+
+281/20
+
+BR 112012024114-1
+
+IDORSIA PHARMACEUTICALS LTD
+
+MONTAURY P. MACHADO & VIERA DE MELLO ADVOGADOS
+
+281/20
+
+BR 112012026255-6
+
+VERTEX PHARMACEUTICALS INCORPORATED
+
+DI BLASI, PARENTE & ADVOGADOS ASSOCIADOS
+
+281/20
+
+BR 112012026257-2
+
+VERTEX PHARMACEUTICALS INCORPORATED
+
+DI BLASI, PARENTE & ADVOGADOS ASSOCIADOS
+
+281/20
+
+BR 112012026724-8
+
+KTB TUMORFORSCHUNGSGESELLSCHAFT MBH
+
+MONTAURY P. MACHADO & VIEIRA DE MELLO ADVOGADOS
+
+281/20
+
+BR 112012033738-6
+
+SK BIOPHARMACEUTICALS CO., LTD
+
+DI BLASI, PARENTE & ADVOGADOS ASSOCIADOS
+
+281/20
+
+BR 112013004662-7
+
+BIONURE FARMA, S.L. / CONSEJO SUPERIOR DE INVESTIGACIONES CIENTÍFICAS /
+
+INSTITUT D'INVESTIGACIONS BIOMÈDIQUES AUGUSTPII SUNYER
+
+ANA PAULA SANTOS CELIDÔNIO
+
+281/20
+
+BR 112013005202-3
+
+THE SCRIPPS RESEARCH INSTITUTE
+
+ORLANDO DE SOUSA
+
+281/20
+
+BR 112013014301-0
+
+IDORSIA PHARMACEUTICALS LTD
+
+DENNEMEYER & ASSOCIATES PROPRIEDADE INTELECTUAL LTDA
+
+281/20
+
+BR 112014003556-3
+
+GLAXOSMITHKLINE LLC (US)
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+279/20
+
+BR 112016027024-0
+
+PIERIS PHARMACEUTICALS GMBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016027209-9
+
+F. HOFFMANN - LA ROCHE AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016027232-3
+
+RQX PHARMACEUTICALS, INC / GENENTECH, INC
+
+FLÁVIA SALIM LOPES
+
+280/20
+
+BR 112016027366-4
+
+ABBVIE INC.
+
+DANIEL ADVOGADOS
+
+280/20
+
+BR 112016027585-3
+
+UCB BIOPHARMA SPRL
+
+LUIZ LEONARDOS & ADVOGADOS
+
+280/20
+
+BR 112016027671-0
+
+GENEURO SA
+
+ANA PAULA SANTOS CELIDONIO
+
+280/20
+
+BR 112016027722-8
+
+LEGOCHEM BIOSCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016027805-4
+
+THE UNITED STATES OF AMERICA, AS REPRESENTED BY THE SECRETARY, DEPT. OF
+
+HEALTH AND HUMAN SERVICES
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016027845-3
+
+MEDIMMUNE, LLC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016027888-7
+
+ZYMEWORKS INC.
+
+IB2015054107
+
+280/20
+
+BR 112016027893-3
+
+MACROGENICS, INC.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016027897-6
+
+ALBERT EINSTEIN COLLEGE OF MEDICINE, INC.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016027912-3
+
+MACROGENICS, INC.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016028182-9
+
+LABORATOIRE FRANÇAIS DU FRACTIONNEMENT ET DES BIOTECHNOLOGIES
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+280/20
+
+BR 112016028211-6
+
+CHILDREN'S MEDICAL CENTER CORPORATION
+
+LEONOR MAGALHÃES PERES GALVÃO DE BOTTON
+
+280/20
+
+BR 112016028446-1
+
+VOLUTION IMMUNO PHARMACEUTICALS AS
+
+LEONOR MAGALHÃES PERES GALVÃO DE BOTTON
+
+280/20
+
+BR 112016028755-0
+
+OSE IMMUNOTHERAPEUTICS
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+280/20
+
+BR 112016028996-0
+
+POLYBIOCEPT AB
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016029334-7
+
+F. HOFFMANN - LA ROCHE AG
+
+ANA PAULA SANTOS CELIDONIO
+
+280/20
+
+BR 112016029372-0
+
+MERSANA THERAPEUTICS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+280/20
+
+BR 112016029460-2
+
+FIVE PRIME THERAPEUTICS, INC.
+
+ANA PAULA SANTOS CELIDONIO
+
+280/20
+
+BR 112016029579-0
+
+JANSSEN VACCINES & PREVENTION B.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016029588-9
+
+ABGENOMICS INTERNATIONAL INC. / BIOALLIANCE C.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016029860-8
+
+BIOALLIANCE C.V. / ABGENOMICS INTERNATIONAL INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030183-8
+
+JANSSEN VACCINES & PREVENTION B.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030202-8
+
+JANSSEN BIOTECH, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030375-0
+
+NORTHWESTERN UNIVERSITY / NAUREX, INC.
+
+TRENCH, ROSSI E WATANABE ADVOGADOS
+
+280/20
+
+BR 112016030422-5
+
+HEIDELBERG IMMUNOTHERAPEUTICS GMBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030424-1
+
+UCB BIOPHARMA SPRL
+
+LUIZ LEONARDOS & ADVOGADOS
+
+280/20
+
+BR 112016030447-0
+
+MACROGENICS, INC.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016030462-4
+
+F. HOFFMANN - LA ROCHE AG
+
+ANA PAULA SANTOS CELIDONIO
+
+280/20
+
+BR 112016030670-8
+
+F. HOFFMANN - LA ROCHE AG
+
+ANA PAULA SANTOS CELIDONIO
+
+280/20
+
+BR 112016030686-4
+
+C2N DIAGNOSTICS LLC
+
+DANIEL ADVOGADOS
+
+280/20
+
+BR 112016030728-3
+
+MURDOCH CHILDRENS RESEARCH INSTITUTE
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+280/20
+
+BR 112016030740-2
+
+PFIZER INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030774-7
+
+BIOARCTIC NEUROSCIENCE AB / EISAI R&D MANAGEMENT CO., LTD.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+280/20
+
+BR 112016030853-0
+
+RAQUALIA PHARMA INC.
+
+BHERING ADVOGADOS
+
+280/20
+
+BR 112016030908-1
+
+UCB BIOPHARMA SPRL
+
+LUIZ LEONARDOS & ADVOGADOS
+
+280/20
+
+BR 112016030947-2
+
+NOVO NORDISK A/S
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20
+
+BR 112016030950-2
+
+CSL LIMITED
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+280/20
+
+BR 112016030976-6
+
+AMPHIVENA THERAPEUTICS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+280/20

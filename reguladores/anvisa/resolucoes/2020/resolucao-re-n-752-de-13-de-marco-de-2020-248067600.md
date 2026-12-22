@@ -12,12 +12,55 @@ edicao: "51"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-752-de-13-de-marco-de-2020-248067600"
 sha256_html_fonte: d3727130a4ace7f8fdec824404816cebea22a02854b26312ac879ae6038a5ae5
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 752, DE 13 DE MARÇO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 752, DE 13 DE MARÇO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, Substituta, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Indeferir as petições de avaliação relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ÂNGELA KARINNE FAGUNDES DE CASTRO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RELATÓRIO DE CONFERÊNCIA DE ALIMENTOS PUBLICAÇÃO 164120</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO</p><p class="dou-paragraph" >NUMERO DO PROCESSO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >------------------------------------------------------</p><p class="dou-paragraph" >GALENA QUÍMICA E FARMACÊUTICA LTDA 57.442.774/0001-90</p><p class="dou-paragraph" >CONCENTRADO DE MELÃO EM PO</p><p class="dou-paragraph" >25351.077339/2018-82</p><p class="dou-paragraph" >NOVOS ALIMENTOS E NOVOS INGREDIENTES</p><p class="dou-paragraph" >4109 AVALIAÇÃO DE SEGURANÇA E EFICÁCIA DE PROPRIEDADES FUNCIONAL OU DE SAÚDE DE NOVOS ALIMENTOS E NOVOS INGREDIENTES, EXCETO PROBIÓTICOS E ENZIMAS</p><p class="dou-paragraph" >------------------------------------------------------</p><p class="dou-paragraph" >IVONE FAVARO CANTONI 30.653.639/0001-37</p><p class="dou-paragraph" >EXTRATO DE CURCUMINA OBTIDO DE CURCUMA LONGA L.</p><p class="dou-paragraph" >25351.634472/2018-49</p><p class="dou-paragraph" >NOVOS ALIMENTOS E NOVOS INGREDIENTES</p><p class="dou-paragraph" >4109 AVALIAÇÃO DE SEGURANÇA E EFICÁCIA DE PROPRIEDADES FUNCIONAL OU DE SAÚDE DE NOVOS Alimentos e Novos Ingredientes, exceto probióticos e enzimas</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 752, DE 13 DE MARÇO DE 2020
 
+A Gerente-Geral de Alimentos, Substituta, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Indeferir as petições de avaliação relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+ÂNGELA KARINNE FAGUNDES DE CASTRO
+
+## ANEXO
+
+RELATÓRIO DE CONFERÊNCIA DE ALIMENTOS PUBLICAÇÃO 164120
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO
+
+NUMERO DO PROCESSO
+
+CLASS/CAT DESCRIÇÃO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+------------------------------------------------------
+
+GALENA QUÍMICA E FARMACÊUTICA LTDA 57.442.774/0001-90
+
+CONCENTRADO DE MELÃO EM PO
+
+25351.077339/2018-82
+
+NOVOS ALIMENTOS E NOVOS INGREDIENTES
+
+4109 AVALIAÇÃO DE SEGURANÇA E EFICÁCIA DE PROPRIEDADES FUNCIONAL OU DE SAÚDE DE NOVOS ALIMENTOS E NOVOS INGREDIENTES, EXCETO PROBIÓTICOS E ENZIMAS
+
+------------------------------------------------------
+
+IVONE FAVARO CANTONI 30.653.639/0001-37
+
+EXTRATO DE CURCUMINA OBTIDO DE CURCUMA LONGA L.
+
+25351.634472/2018-49
+
+NOVOS ALIMENTOS E NOVOS INGREDIENTES
+
+4109 AVALIAÇÃO DE SEGURANÇA E EFICÁCIA DE PROPRIEDADES FUNCIONAL OU DE SAÚDE DE NOVOS Alimentos e Novos Ingredientes, exceto probióticos e enzimas

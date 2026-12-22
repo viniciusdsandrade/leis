@@ -12,12 +12,71 @@ edicao: "28"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-363-de-6-de-fevereiro-de-2020-242335474"
 sha256_html_fonte: f918e2a3bf501e6c4dda8057b737e9c96c41f1245cf7f8501088757ac85a3056
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 363, de 6 de FEVEREIRO de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 363, de 6 de FEVEREIRO de 2020</p><p class="dou-paragraph" >A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Indeferir o Pedido de Concessão de Autorização Especial para Empresas de Medicamentos e Insumos Farmacêuticos, constantes no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">PATRICIA AZEVEDO CHAGAS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: MARS PRODUTOS FARMACEUTICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: Esperança, 1263 - Sala 105</p><p class="dou-paragraph" >BAIRRO: CEP: - JOÃO PESSOA/PB</p><p class="dou-paragraph" >CNPJ: 26.465.076/0001-86</p><p class="dou-paragraph" >PROCESSO: 25351.049346/2020-17</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e o Art. 3° da Resolução da RDC nº 25/2011, considerando que o certificado apresentado não foi emitido pela autoridade competente, nos termos da Portaria nº 344/98, artigo 2º, §2º.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: BELZ &amp; MALTA FARMÁCIA DE MANIPULAÇÃO VETERINÁRIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: rua barão de cotegipe 428</p><p class="dou-paragraph" >BAIRRO: centro CEP: 96200290 - RIO GRANDE/RS</p><p class="dou-paragraph" >CNPJ: 32.158.573/0001-34</p><p class="dou-paragraph" >PROCESSO: 25351.746055/2019-29</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO: Não cumprimento da exigência formulada sob o número de notificação 0042330/20-1, contrariando os artigos 6º e 11 da RDC nº 204/2005. A empresa encaminhou relatório com endereço que diverge daquele cadastrado no formulário de petição, nos sistemas da agência e na Receita Federal. Adicionalmente, o documento não esclarece que se trata de manipulação de insumos veterinários.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Farmácia Farmatech LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: Rua Coronel Federssen Nº 2746</p><p class="dou-paragraph" >BAIRRO: Vila Mariana CEP: 89190000 - TAIÓ/SC</p><p class="dou-paragraph" >CNPJ: 14.408.158/0001-00</p><p class="dou-paragraph" >PROCESSO: 25351.060274/2020-51</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da Resolução RDC n° 25/2011.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: SERAFIM COMERCIO DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA TOBIAS BARRETO, 259, LETRA C</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 56304210 - PETROLINA/PE</p><p class="dou-paragraph" >CNPJ: 33.027.404/0001-28</p><p class="dou-paragraph" >PROCESSO: 25351.049347/2020-53</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da Resolução RDC n° 25/2011. A licença encaminhada não autoriza expressamente a atividade solicitada.</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 363, de 6 de FEVEREIRO de 2020
 
+A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Indeferir o Pedido de Concessão de Autorização Especial para Empresas de Medicamentos e Insumos Farmacêuticos, constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRICIA AZEVEDO CHAGAS
+
+## ANEXO
+
+EMPRESA: MARS PRODUTOS FARMACEUTICOS LTDA
+
+ENDEREÇO: Esperança, 1263 - Sala 105
+
+BAIRRO: CEP: - JOÃO PESSOA/PB
+
+CNPJ: 26.465.076/0001-86
+
+PROCESSO: 25351.049346/2020-17
+
+MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e o Art. 3° da Resolução da RDC nº 25/2011, considerando que o certificado apresentado não foi emitido pela autoridade competente, nos termos da Portaria nº 344/98, artigo 2º, §2º.
+
+----------------------------------------------------
+
+EMPRESA: BELZ & MALTA FARMÁCIA DE MANIPULAÇÃO VETERINÁRIA LTDA
+
+ENDEREÇO: rua barão de cotegipe 428
+
+BAIRRO: centro CEP: 96200290 - RIO GRANDE/RS
+
+CNPJ: 32.158.573/0001-34
+
+PROCESSO: 25351.746055/2019-29
+
+MOTIVO DO INDEFERIMENTO: Não cumprimento da exigência formulada sob o número de notificação 0042330/20-1, contrariando os artigos 6º e 11 da RDC nº 204/2005. A empresa encaminhou relatório com endereço que diverge daquele cadastrado no formulário de petição, nos sistemas da agência e na Receita Federal. Adicionalmente, o documento não esclarece que se trata de manipulação de insumos veterinários.
+
+----------------------------------------------------
+
+EMPRESA: Farmácia Farmatech LTDA ME
+
+ENDEREÇO: Rua Coronel Federssen Nº 2746
+
+BAIRRO: Vila Mariana CEP: 89190000 - TAIÓ/SC
+
+CNPJ: 14.408.158/0001-00
+
+PROCESSO: 25351.060274/2020-51
+
+MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da Resolução RDC n° 25/2011.
+
+----------------------------------------------------
+
+EMPRESA: SERAFIM COMERCIO DE MEDICAMENTOS LTDA
+
+ENDEREÇO: RUA TOBIAS BARRETO, 259, LETRA C
+
+BAIRRO: CENTRO CEP: 56304210 - PETROLINA/PE
+
+CNPJ: 33.027.404/0001-28
+
+PROCESSO: 25351.049347/2020-53
+
+MOTIVO DO INDEFERIMENTO: Não apresentação do Documento de Instrução, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da Resolução RDC n° 25/2011. A licença encaminhada não autoriza expressamente a atividade solicitada.

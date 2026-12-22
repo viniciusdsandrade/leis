@@ -12,12 +12,89 @@ edicao: "103"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.699-de-28-de-maio-de-2020-259487967"
 sha256_html_fonte: 2d459ade16b8cf600d14e1725366472ab2bdfafadb9a79d672b57e02e9c17868
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.699, DE 28 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.699, DE 28 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018;</p><p class="dou-paragraph" >considerando o cumprimento dos requisitos dispostos no art. 8°, da Resolução da Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.</p><p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entrará em vigor na data de sua publicação.</p><p class="assina">RONALDO LUCIO PONCIANO GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Fabricante: AMO Groningen B.V.</p><p class="dou-paragraph" >Endereço: Van Swietenlaan 5, Groningen, 9728 NX, Holanda</p><p class="dou-paragraph" >Solicitante: JJSV Produtos Óticos Ltda. CNPJ: 58.652.728/0001-88</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.01.470-6 Expediente: 3044061/19-9</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso Médico da classe III.</p><p class="dou-paragraph" >------------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: C.R. Bard, Inc.</p><p class="dou-paragraph" >Endereço: 289 Bay Road, Queensbury, Nova Iorque, 12804, Estados Unidos da América</p><p class="dou-paragraph" >Solicitante: Bard Brasil Indústria e Comércio de Produtos Para Saúde Ltda. CNPJ: 10.818.693/0001-88</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.06.890-9 Expediente: 3060424/19-5</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso Médico da classe III e IV.</p><p class="dou-paragraph" >------------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Cupid Limited</p><p class="dou-paragraph" >Endereço: A-68, M.I.D.C (Malegaon), Sinnar, Nashik, Maharashtra, 422-113, Índia</p><p class="dou-paragraph" >Solicitante: Emergo Brazil Import Importação e Exportação de Produtos Médicos Hospitalares Ltda. CNPJ: 04.967.408/0001-98</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.01.175-8 Expediente: 0637052/17-7</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso Médico da classe III.</p><p class="dou-paragraph" >------------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Rafimed Ltd.</p><p class="dou-paragraph" >Endereço: Yarmuch 1, Yavne - 8122005, Israel</p><p class="dou-paragraph" >Empresa Solicitante: Set Free Soluções Comerciais EIRELI CNPJ: 20.035.120/0001-31</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.18.888-3 Expediente: 0276690/20-6</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico das classes III e IV.</p><p class="dou-paragraph" >------------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: SFERIC SAS</p><p class="dou-paragraph" >Endereço: ZA Rue du Courtois Prolongée, Menars - 41500, França</p><p class="dou-paragraph" >Empresa Solicitante: LDR Brasil Comércio, Importação e Exportação de Produtos Médicos Ltda. CNPJ: 08.954.683/0001-28</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.04.448-1 Expediente: 3321477/19-0</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Materiais de uso médico da classe III.</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.699, DE 28 DE MAIO DE 2020
 
+O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018;
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+considerando o cumprimento dos requisitos dispostos no art. 8°, da Resolução da Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:
+
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entrará em vigor na data de sua publicação.
+
+RONALDO LUCIO PONCIANO GOMES
+
+## ANEXO
+
+Fabricante: AMO Groningen B.V.
+
+Endereço: Van Swietenlaan 5, Groningen, 9728 NX, Holanda
+
+Solicitante: JJSV Produtos Óticos Ltda. CNPJ: 58.652.728/0001-88
+
+Autorização de Funcionamento: 8.01.470-6 Expediente: 3044061/19-9
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso Médico da classe III.
+
+------------------------------------------------------------------------------------------
+
+Fabricante: C.R. Bard, Inc.
+
+Endereço: 289 Bay Road, Queensbury, Nova Iorque, 12804, Estados Unidos da América
+
+Solicitante: Bard Brasil Indústria e Comércio de Produtos Para Saúde Ltda. CNPJ: 10.818.693/0001-88
+
+Autorização de Funcionamento: 8.06.890-9 Expediente: 3060424/19-5
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso Médico da classe III e IV.
+
+------------------------------------------------------------------------------------------
+
+Fabricante: Cupid Limited
+
+Endereço: A-68, M.I.D.C (Malegaon), Sinnar, Nashik, Maharashtra, 422-113, Índia
+
+Solicitante: Emergo Brazil Import Importação e Exportação de Produtos Médicos Hospitalares Ltda. CNPJ: 04.967.408/0001-98
+
+Autorização de Funcionamento: 8.01.175-8 Expediente: 0637052/17-7
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso Médico da classe III.
+
+------------------------------------------------------------------------------------------
+
+Fabricante: Rafimed Ltd.
+
+Endereço: Yarmuch 1, Yavne - 8122005, Israel
+
+Empresa Solicitante: Set Free Soluções Comerciais EIRELI CNPJ: 20.035.120/0001-31
+
+Autorização de Funcionamento: 8.18.888-3 Expediente: 0276690/20-6
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico das classes III e IV.
+
+------------------------------------------------------------------------------------------
+
+Fabricante: SFERIC SAS
+
+Endereço: ZA Rue du Courtois Prolongée, Menars - 41500, França
+
+Empresa Solicitante: LDR Brasil Comércio, Importação e Exportação de Produtos Médicos Ltda. CNPJ: 08.954.683/0001-28
+
+Autorização de Funcionamento: 8.04.448-1 Expediente: 3321477/19-0
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Materiais de uso médico da classe III.

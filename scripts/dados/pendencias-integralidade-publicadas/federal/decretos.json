@@ -140607,7 +140607,7 @@
     },
     {
       "path": "federal/decretos/1943/dec-13744-1943-10-26.md",
-      "sha256_md": "80609afbb133452de54398a97039d81679efa037875e5d77a6879c74229845a6",
+      "sha256_md": "1ac29abe1289bf9f8ef19a3820595df172942ca23c48fcba2c61baa5232d28fd",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "Tabela ou relação própria determinada pelo decreto, representada somente pelo ponteiro bibliográfico; zero tabelas HTML/objetos visuais não substitui leitura do conteúdo inline.",
       "evidencia": {

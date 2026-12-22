@@ -12,12 +12,147 @@ edicao: "70"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.075-de-9-de-abril-de-2020-252083871"
 sha256_html_fonte: ecd3a33bc694b59382d702300fdeaf87d87668328322b6b1622f042d6fab19ee
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.075, DE 9 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.075, DE 9 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Cancelar, a pedido, a atividade/classe da Autorização Especial das Empresas, constante no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: DROGARIA MODERNA PALMEIRAS LTDA - ME</p><p class="dou-paragraph" >ENDEREÇO: RUA SANTA ANGELA, Nº 311</p><p class="dou-paragraph" >BAIRRO: VILA PALMEIRAS CEP: 02727000 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 60.410.719/0001-22</p><p class="dou-paragraph" >PROCESSO: 25351.387960/2007-07</p><p class="dou-paragraph" >AUTORIZ/MS: 1.38398-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: TECNOPHARMA FARMÁCIA DE MANIPULAÇÃO LTDA.</p><p class="dou-paragraph" >ENDEREÇO: RUA MARQUÊS DE SÃO VICENTE 52</p><p class="dou-paragraph" >BAIRRO: GÁVEA CEP: 22451040 - RIO DE JANEIRO/RJ</p><p class="dou-paragraph" >CNPJ: 31.575.186/0007-26</p><p class="dou-paragraph" >PROCESSO: 25351.564462/2013-24</p><p class="dou-paragraph" >AUTORIZ/MS: 1.40169-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Dom Drogaria e Manipulacao Ltda ME</p><p class="dou-paragraph" >ENDEREÇO: avenida doutor lamartine pinto de avelar,611</p><p class="dou-paragraph" >BAIRRO: vila chaud CEP: 75704020 - CATALÃO/GO</p><p class="dou-paragraph" >CNPJ: 18.628.028/0001-33</p><p class="dou-paragraph" >PROCESSO: 25351.382283/2014-51</p><p class="dou-paragraph" >AUTORIZ/MS: 1.10815-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMACIA RIVOIRO &amp; TREVELIN LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: RUA QUINZE DE NOVEMBRO, 1062</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 13560240 - SÃO CARLOS/SP</p><p class="dou-paragraph" >CNPJ: 00.843.444/0003-50</p><p class="dou-paragraph" >PROCESSO: 25351.036139/2019-51</p><p class="dou-paragraph" >AUTORIZ/MS: 1.18554-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A PHARMACÊUTICA FARMÁCIA DE MANIPULAÇÃO LTDA-ME</p><p class="dou-paragraph" >ENDEREÇO: AV FEIRA DE SANTANA, 1017, QUADRA 160, LOTE 09</p><p class="dou-paragraph" >BAIRRO: PARQUE AMAZONIA CEP: 74840010 - GOIÂNIA/GO</p><p class="dou-paragraph" >CNPJ: 05.935.873/0001-00</p><p class="dou-paragraph" >PROCESSO: 25351.410734/2014-58</p><p class="dou-paragraph" >AUTORIZ/MS: 1.11059-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊU</p><p class="dou-paragraph" >TICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: AROMÁTICA FARMÁCIA DE MANIPULAÇÃO LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA BRASIL 3889 SALA 03</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 88330065 - BALNEÁRIO CAMBORIÚ/SC</p><p class="dou-paragraph" >CNPJ: 06.056.495/0001-57</p><p class="dou-paragraph" >PROCESSO: 25024.001946/2005-69</p><p class="dou-paragraph" >AUTORIZ/MS: 1.37194-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E MANIPULACAO MARTINS LTDA - EPP</p><p class="dou-paragraph" >ENDEREÇO: R DR. VALDIR COTRIN, Nº 126 - SALAS 1 e 2</p><p class="dou-paragraph" >BAIRRO: centro CEP: 88880000 - LAURO MULLER/SC</p><p class="dou-paragraph" >CNPJ: 05.476.388/0001-15</p><p class="dou-paragraph" >PROCESSO: 25351.116515/2014-85</p><p class="dou-paragraph" >AUTORIZ/MS: 1.10072-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas: 7</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.075, DE 9 DE ABRIL DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Cancelar, a pedido, a atividade/classe da Autorização Especial das Empresas, constante no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: DROGARIA MODERNA PALMEIRAS LTDA - ME
+
+ENDEREÇO: RUA SANTA ANGELA, Nº 311
+
+BAIRRO: VILA PALMEIRAS CEP: 02727000 - SÃO PAULO/SP
+
+CNPJ: 60.410.719/0001-22
+
+PROCESSO: 25351.387960/2007-07
+
+AUTORIZ/MS: 1.38398-8
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: TECNOPHARMA FARMÁCIA DE MANIPULAÇÃO LTDA.
+
+ENDEREÇO: RUA MARQUÊS DE SÃO VICENTE 52
+
+BAIRRO: GÁVEA CEP: 22451040 - RIO DE JANEIRO/RJ
+
+CNPJ: 31.575.186/0007-26
+
+PROCESSO: 25351.564462/2013-24
+
+AUTORIZ/MS: 1.40169-3
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: Dom Drogaria e Manipulacao Ltda ME
+
+ENDEREÇO: avenida doutor lamartine pinto de avelar,611
+
+BAIRRO: vila chaud CEP: 75704020 - CATALÃO/GO
+
+CNPJ: 18.628.028/0001-33
+
+PROCESSO: 25351.382283/2014-51
+
+AUTORIZ/MS: 1.10815-2
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: FARMACIA RIVOIRO & TREVELIN LTDA ME
+
+ENDEREÇO: RUA QUINZE DE NOVEMBRO, 1062
+
+BAIRRO: CENTRO CEP: 13560240 - SÃO CARLOS/SP
+
+CNPJ: 00.843.444/0003-50
+
+PROCESSO: 25351.036139/2019-51
+
+AUTORIZ/MS: 1.18554-1
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: A PHARMACÊUTICA FARMÁCIA DE MANIPULAÇÃO LTDA-ME
+
+ENDEREÇO: AV FEIRA DE SANTANA, 1017, QUADRA 160, LOTE 09
+
+BAIRRO: PARQUE AMAZONIA CEP: 74840010 - GOIÂNIA/GO
+
+CNPJ: 05.935.873/0001-00
+
+PROCESSO: 25351.410734/2014-58
+
+AUTORIZ/MS: 1.11059-8
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊU
+
+TICOS
+
+----------------------------------------------------
+
+EMPRESA: AROMÁTICA FARMÁCIA DE MANIPULAÇÃO LTDA ME
+
+ENDEREÇO: AVENIDA BRASIL 3889 SALA 03
+
+BAIRRO: CENTRO CEP: 88330065 - BALNEÁRIO CAMBORIÚ/SC
+
+CNPJ: 06.056.495/0001-57
+
+PROCESSO: 25024.001946/2005-69
+
+AUTORIZ/MS: 1.37194-6
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E MANIPULACAO MARTINS LTDA - EPP
+
+ENDEREÇO: R DR. VALDIR COTRIN, Nº 126 - SALAS 1 e 2
+
+BAIRRO: centro CEP: 88880000 - LAURO MULLER/SC
+
+CNPJ: 05.476.388/0001-15
+
+PROCESSO: 25351.116515/2014-85
+
+AUTORIZ/MS: 1.10072-5
+
+ATIVIDADE/CLASSE:
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas: 7

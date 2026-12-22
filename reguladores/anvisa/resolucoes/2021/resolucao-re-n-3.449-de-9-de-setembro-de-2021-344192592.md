@@ -12,605 +12,1183 @@ edicao: "173"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.449-de-9-de-setembro-de-2021-344192592"
 sha256_html_fonte: 00800fa7283441393b79b619a91dc04f28775f5a2e5de5246059340efe1d834b
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 3.449, DE 9 DE Setembro DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 3.449, DE 9 DE Setembro DE 2021</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p>
-  <p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">THALITA ANTONY DE SOUZA LIMA</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 687021</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CNPJ</p>
-  <p class="dou-paragraph" >&nbsp;NOME DO PRODUTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; UF</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;NUMERO DO PROCESSO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NUMERO DE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;EMBALAGEM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CLASS/CAT DESCRIÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCA DO PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ASSUNTO PETIÇÃO</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;56.998.701/0001-16</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - ESTADOS UNIDOS</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.110142/2010-57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.7432.0333.001-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - CASTRO/PR</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.110142/2010-57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.7432.0333.002-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - HOLANDA&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.110142/2010-57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.7432.0333.003-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >DANONE LTDA.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23.643.315/0115-10</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.001-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.002-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.003-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONÉSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.004-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.005-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.006-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - MALÁSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.007-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELÂNDIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.008-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POLÔNIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.009-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.010-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.011-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.012-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045421/2021-43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0172.013-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - ARGENTINA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.001-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - ALEMANHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.002-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - FRANÇA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.003-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - INDONÉSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.004-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - IRLANDA (WE)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.005-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - IRLANDA (MA)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.006-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - MALÁSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.007-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - NOVA ZELÂNDIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.008-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - POLÔNIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.009-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - ARGENTINA (ER)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.010-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - POÇOS DE CALDAS/MG</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.011-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - HOLANDA (BV)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.012-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA LACTANTES - HOLANDA (NU)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045453/2021-49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0174.013-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.001-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.002-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.003-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONÉSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.004-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - IRLANDA (MA)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.005-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - IRLANDA (WE)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.006-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALÁSIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.007-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELÂNDIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.008-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POLÔNIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.009-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.010-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS/MG</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.011-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA (BV)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.012-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA (NU)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.045478/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0175.013-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - HOLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.001-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - INDONESIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.002-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - IRLANDA (MA)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.003-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - IRLANDA (WE)</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.004-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - MALASIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.005-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - NOVA ZELÂNDIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.006-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - POLÔNIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.007-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - ALEMANHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.008-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - ARGENTINA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.009-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - FRANÇA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.010-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;VIDRO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - CUIJK/HOLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.011-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - POÇOS DE CALDAS/MG</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.502856/2015-61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6577.0149.012-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;07/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4094&nbsp;Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >FITOACTIVE SUPLEMENTOS ALIMENTARES LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.870.537/0001-66</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.616311/2015-87&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6979.0003.001-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49.324.221/0001-04</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - SABOR BAUNILHA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120111/2006-26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2047.9948.001-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - SABOR MORANGO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120111/2006-26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2047.9948.003-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120751/00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2047.0005.001-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095&nbsp;Revalidação de registro de fórmulas padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >MEAD JOHNSON DO BRASIL COMÉRCIO E IMPORTAÇÃO DE PRODUTOS DE NUTRIÇÃO LTDA 10.351.637/0001-86</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MEXICO - EMBALAGEM 1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.001-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA - EMBALAGEM 1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.002-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MEXICO - EMBALAGEM 2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.003-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA - EMBALAGEM 2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.004-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA - EMBALAGEM 1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.005-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA - EMBALAGEM 2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.000026/2011-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.6609.0008.006-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4093&nbsp;Revalidação de registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >NESTLE BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60.409.075/0001-52</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA DE NUTRIENTES PARA RECÉM NASCIDOS DE ALTO RISCO - HOLANDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.003920/99&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.0076.1807.001-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2023</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;442&nbsp;Alteração do Prazo de Validade do Produto</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA DE NUTRIENTES PARA RECÉM NASCIDOS DE ALTO RISCO - SUÍÇA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.003920/99&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.0076.1807.003-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2023</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;442&nbsp;Alteração do Prazo de Validade do Produto</p>
-  <p class="dou-paragraph" >&nbsp;CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ - SÃO JOSÉ DO RIO PARDO/SP</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.536321/2021-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0145.001-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NESTLÉ / MUCILON</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >&nbsp;CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ - FEIRA DE SANTANA/BA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.536321/2021-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0145.002-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NESTLÉ / MUCILON</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >&nbsp;CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ E AVEIA - SÃO JOSÉ DO RIO PARDO/SP</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.536345/2021-81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0146.001-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NESTLÉ / MUCILON</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >&nbsp;CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ E AVEIA - FEIRA DE SANTANA/BA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.536345/2021-81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0146.002-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NESTLÉ / MUCILON</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >NUTERAL INDÚSTRIA DE FORMULAÇÕES NUTRICIONAIS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;69.363.174/0001-15</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE PROTEÍNA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.001502/95&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7418.0001.001-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;08/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >PAPA PRA BEBE ALIMENTOS PREPARADOS EIRELI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24.818.849/0001-35</p>
-  <p class="dou-paragraph" >&nbsp;SOPINHA CREMOSA CONGELADA DE JERIMUM DE LEITE COM CARNE MOÍDA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.300411/2021-86&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7526.0013.001-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PAPÁ COMIDA DE CRIANÇA - SERTANEJINHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 3.449, DE 9 DE Setembro DE 2021
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 687021
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+-------------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - ESTADOS UNIDOS
+
+25004.110142/2010-57 4.7432.0333.001-3
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - CASTRO/PR
+
+25004.110142/2010-57 4.7432.0333.002-1
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - HOLANDA
+
+25004.110142/2010-57 4.7432.0333.003-1
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+-------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA
+
+25351.045421/2021-43 6.6577.0172.001-2
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA
+
+25351.045421/2021-43 6.6577.0172.002-0
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA
+
+25351.045421/2021-43 6.6577.0172.003-9
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONÉSIA
+
+25351.045421/2021-43 6.6577.0172.004-7
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA
+
+25351.045421/2021-43 6.6577.0172.005-5
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA
+
+25351.045421/2021-43 6.6577.0172.006-3
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - MALÁSIA
+
+25351.045421/2021-43 6.6577.0172.007-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELÂNDIA
+
+25351.045421/2021-43 6.6577.0172.008-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POLÔNIA
+
+25351.045421/2021-43 6.6577.0172.009-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA
+
+25351.045421/2021-43 6.6577.0172.010-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG
+
+25351.045421/2021-43 6.6577.0172.011-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.045421/2021-43 6.6577.0172.012-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.045421/2021-43 6.6577.0172.013-6
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTANUTRI / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILIFE / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTANUTRI 3 2-FL/ APTANUTRI PROFUTURA 3 2-FL / APTANUTRI 3 2-FL PROFUTURA / APTANUTRI 3 PROFUTURA 2-FL / 2-FL / APTANUTRI 3 MG2-FL / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOMIX / OLIGOPRO / APTANUTRI 3 NUTRI BIOTIK / APTANUTRI NUTRI-BIOTIK 3/ NUTRI-BIOTIK / APTANUTRI 3 HMO / APTANUTRI 3 / APTANUTRI PROFUTURA 3/ APTANUTRI 3 PROFUTURA / 3 / NUTRAFUTURA 3/ APTANUTRI 3 NUTRAFUTURA / APTANUTRI NUTRAFUTURA 3 /NUTRAFUTURA BY APTANUTRI 3/ / APTANUTRI 3 PROFUTURA HMO PROFUTURA 3/ APTANUTRI HMO 3/ APTANUTRI 3 H-MO/ APTANUTRI H-MO 3/ APTANUTRI 3 / APTANUTRI HM-O 3
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - ARGENTINA
+
+25351.045453/2021-49 6.6577.0174.001-3
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - ALEMANHA
+
+25351.045453/2021-49 6.6577.0174.002-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - FRANÇA
+
+25351.045453/2021-49 6.6577.0174.003-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - INDONÉSIA
+
+25351.045453/2021-49 6.6577.0174.004-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - IRLANDA (WE)
+
+25351.045453/2021-49 6.6577.0174.005-6
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - IRLANDA (MA)
+
+25351.045453/2021-49 6.6577.0174.006-4
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - MALÁSIA
+
+25351.045453/2021-49 6.6577.0174.007-2
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - NOVA ZELÂNDIA
+
+25351.045453/2021-49 6.6577.0174.008-0
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - POLÔNIA
+
+25351.045453/2021-49 6.6577.0174.009-9
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - ARGENTINA (ER)
+
+25351.045453/2021-49 6.6577.0174.010-2
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - POÇOS DE CALDAS/MG
+
+25351.045453/2021-49 6.6577.0174.011-0
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - HOLANDA (BV)
+
+25351.045453/2021-49 6.6577.0174.012-9
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTANTES - HOLANDA (NU)
+
+25351.045453/2021-49 6.6577.0174.013-7
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 1 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 1 / NUTRILIFE / 1 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 1/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL PROFUTURA HMO/ APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2-FL/ PROFUTURA 1 2- FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL/ 2-FL/ APTAMIL PROFUTURA HMO / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK / APTAMIL NUTRI-BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (BA)
+
+25351.045478/2021-42 6.6577.0175.001-9
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA
+
+25351.045478/2021-42 6.6577.0175.002-7
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - FRANÇA
+
+25351.045478/2021-42 6.6577.0175.003-5
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - INDONÉSIA
+
+25351.045478/2021-42 6.6577.0175.004-3
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - IRLANDA (MA)
+
+25351.045478/2021-42 6.6577.0175.005-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - IRLANDA (WE)
+
+25351.045478/2021-42 6.6577.0175.006-1
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MALÁSIA
+
+25351.045478/2021-42 6.6577.0175.007-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - NOVA ZELÂNDIA
+
+25351.045478/2021-42 6.6577.0175.008-6
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POLÔNIA
+
+25351.045478/2021-42 6.6577.0175.009-4
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA (ER)
+
+25351.045478/2021-42 6.6577.0175.010-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - POÇOS DE CALDAS/MG
+
+25351.045478/2021-42 6.6577.0175.011-6
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA (BV)
+
+25351.045478/2021-42 6.6577.0175.012-4
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA (NU)
+
+25351.045478/2021-42 6.6577.0175.013-2
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+MARCAS APROVADAS: APTAMIL / APTAMIL 2 / EVOLUTION / FUTURA / GOLD / GOLD + / NUTRILAC 2 / NUTRILIFE / 2 / PLATINUM/ PLUS / PREMIUM / PREMIUM + / PRO / PROEVOLUTION / PROEXPERT / PROEXPERT PLATINUM / PROFUTURA / PROFUTURA 2/ PROFUTURA PLATINUM / PRONUTRA + / SCIENCE / ENP / APTAMIL NUTRAFUTURA / NUTRAFUTURA BY APTAMIL/ APTAMIL 2 PROFUTURA HMO / APTAMIL PROFUTURA HMO / APTAMIL HMO / APTAMIL H-MO / APTAMIL HM-O / PRONUTRA HMO / PRONUTRA H-MO / PRONUTRA HM-O / HMO / H-MO / HM-O / PROFUTURA H-MO / PROFUTURA HM-O
+
+MARCAS NÃO APROVADAS: APTAMIL 2-FL/ APTAMIL PROFUTURA 2- FL/ PROFUTURA 2 2-FL/ PROFUTURA 2-FL/ APTAMIL MG2-FL / 2-FL / OLIGOMIX / OLIGOPRO / OLIGOBIOTICS / OLIGOBIOTICOS / OLIGO BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / APTAMIL NUTRI BIOTIK
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - HOLANDA
+
+25351.502856/2015-61 6.6577.0149.001-7
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+VIDRO 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - INDONESIA
+
+25351.502856/2015-61 6.6577.0149.002-5
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - IRLANDA (MA)
+
+25351.502856/2015-61 6.6577.0149.003-3
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - IRLANDA (WE)
+
+25351.502856/2015-61 6.6577.0149.004-1
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - MALASIA
+
+25351.502856/2015-61 6.6577.0149.005-1
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - NOVA ZELÂNDIA
+
+25351.502856/2015-61 6.6577.0149.006-8
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - POLÔNIA
+
+25351.502856/2015-61 6.6577.0149.007-6
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - ALEMANHA
+
+25351.502856/2015-61 6.6577.0149.008-4
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - ARGENTINA
+
+25351.502856/2015-61 6.6577.0149.009-2
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - FRANÇA
+
+25351.502856/2015-61 6.6577.0149.010-6
+
+VIDRO 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - CUIJK/HOLANDA
+
+25351.502856/2015-61 6.6577.0149.011-4
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+FÓRMULA INFANTIL PARA RECÉM-NASCIDOS PRÉ-TERMO E/OU DE ALTO RISCO - POÇOS DE CALDAS/MG
+
+25351.502856/2015-61 6.6577.0149.012-2
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 07/2026
+
+4094 Revalidação de registro de fórmulas infantis destinadas a necessidades dietoterápicas específicas
+
+-------------------------------------------
+
+FITOACTIVE SUPLEMENTOS ALIMENTARES LTDA 10.870.537/0001-66
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.616311/2015-87 6.6979.0003.001-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-------------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - SABOR BAUNILHA
+
+25004.120111/2006-26 6.2047.9948.001-9
+
+CELULOSICA 15 Meses
+
+METALICA 15 Meses
+
+PLASTICO 15 Meses
+
+ELASTOMERICA 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 03/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL - SABOR MORANGO
+
+25004.120111/2006-26 6.2047.9948.003-5
+
+METALICA 15 Meses
+
+PLASTICO 15 Meses
+
+ELASTOMERICA 15 Meses
+
+CELULOSICA 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 03/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL
+
+25004.120751/00 6.2047.0005.001-7
+
+PLASTICO 15 Meses
+
+CELULOSICA 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2026
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral
+
+-------------------------------------------
+
+MEAD JOHNSON DO BRASIL COMÉRCIO E IMPORTAÇÃO DE PRODUTOS DE NUTRIÇÃO LTDA 10.351.637/0001-86
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MEXICO - EMBALAGEM 1
+
+25004.000026/2011-17 6.6609.0008.001-3
+
+ELASTOMERICA 24 Meses
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA - EMBALAGEM 1
+
+25004.000026/2011-17 6.6609.0008.002-1
+
+ELASTOMERICA 24 Meses
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MEXICO - EMBALAGEM 2
+
+25004.000026/2011-17 6.6609.0008.003-1
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - HOLANDA - EMBALAGEM 2
+
+25004.000026/2011-17 6.6609.0008.004-8
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA - EMBALAGEM 1
+
+25004.000026/2011-17 6.6609.0008.005-6
+
+ELASTOMERICA 24 Meses
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARGENTINA - EMBALAGEM 2
+
+25004.000026/2011-17 6.6609.0008.006-4
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 08/2026
+
+4093 Revalidação de registro de fórmulas infantis
+
+-------------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+FÓRMULA DE NUTRIENTES PARA RECÉM NASCIDOS DE ALTO RISCO - HOLANDA
+
+25004.003920/99 4.0076.1807.001-9
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+442 Alteração do Prazo de Validade do Produto
+
+FÓRMULA DE NUTRIENTES PARA RECÉM NASCIDOS DE ALTO RISCO - SUÍÇA
+
+25004.003920/99 4.0076.1807.003-5
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+442 Alteração do Prazo de Validade do Produto
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ - SÃO JOSÉ DO RIO PARDO/SP
+
+25351.536321/2021-21 6.5965.0145.001-6
+
+METALICA 09 Meses
+
+PLASTICA 09 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+NESTLÉ / MUCILON
+
+4068 Registro único de cereais para alimentação infantil
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ - FEIRA DE SANTANA/BA
+
+25351.536321/2021-21 6.5965.0145.002-4
+
+PLASTICA 09 Meses
+
+METALICA 09 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+NESTLÉ / MUCILON
+
+4068 Registro único de cereais para alimentação infantil
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ E AVEIA - SÃO JOSÉ DO RIO PARDO/SP
+
+25351.536345/2021-81 6.5965.0146.001-1
+
+METALICA 09 Meses
+
+PLASTICA 09 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+NESTLÉ / MUCILON
+
+4068 Registro único de cereais para alimentação infantil
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL - ARROZ E AVEIA - FEIRA DE SANTANA/BA
+
+25351.536345/2021-81 6.5965.0146.002-1
+
+METALICA 09 Meses
+
+PLASTICA 09 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+NESTLÉ / MUCILON
+
+4068 Registro único de cereais para alimentação infantil
+
+-------------------------------------------
+
+NUTERAL INDÚSTRIA DE FORMULAÇÕES NUTRICIONAIS LTDA 69.363.174/0001-15
+
+MÓDULO DE PROTEÍNA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25016.001502/95 5.7418.0001.001-8
+
+METALICA 18 Meses
+
+PLASTICO 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 08/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+-------------------------------------------
+
+PAPA PRA BEBE ALIMENTOS PREPARADOS EIRELI 24.818.849/0001-35
+
+SOPINHA CREMOSA CONGELADA DE JERIMUM DE LEITE COM CARNE MOÍDA
+
+25351.300411/2021-86 6.7526.0013.001-0
+
+PLASTICA 06 Meses
+
+ALIMENTOS INFANTIS 09/2026
+
+PAPÁ COMIDA DE CRIANÇA - SERTANEJINHA
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância

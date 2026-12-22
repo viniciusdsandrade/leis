@@ -12,12 +12,271 @@ edicao: "41"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-599-de-28-de-fevereiro-de-2020-245476014"
 sha256_html_fonte: 7763a99261ae305a49bc203d88701bbbaeac3e945924ae5f5b18d0293471368d
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 599, de 28 de FEVEREIRO de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 599, de 28 de FEVEREIRO de 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela da Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Indeferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 134320</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.001-6</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.002-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.003-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ALEMANHA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.004-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - FRANÇA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.005-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.006-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - INDONÉSIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.007-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (MA)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.008-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (WE)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.009-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - MALÁSIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.010-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - NOVA ZELÂNDIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.011-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POLÔNIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.012-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA 2</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.013-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR</p><p class="dou-paragraph" >457 Inclusão de Marca</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 599, de 28 de FEVEREIRO de 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela da Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Indeferir as petições relacionadas à Gerência-Geral de Alimentos conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 134320
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+--------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (BA)
+
+25351.468628/2017-14 6.6577.0158.001-6
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (ER)
+
+25351.468628/2017-14 6.6577.0158.002-4
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POÇOS DE CALDAS/MG
+
+25351.468628/2017-14 6.6577.0158.003-2
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ALEMANHA
+
+25351.468628/2017-14 6.6577.0158.004-0
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - FRANÇA
+
+25351.468628/2017-14 6.6577.0158.005-9
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA
+
+25351.468628/2017-14 6.6577.0158.006-7
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - INDONÉSIA
+
+25351.468628/2017-14 6.6577.0158.007-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (MA)
+
+25351.468628/2017-14 6.6577.0158.008-3
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (WE)
+
+25351.468628/2017-14 6.6577.0158.009-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - MALÁSIA
+
+25351.468628/2017-14 6.6577.0158.010-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - NOVA ZELÂNDIA
+
+25351.468628/2017-14 6.6577.0158.011-3
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POLÔNIA
+
+25351.468628/2017-14 6.6577.0158.012-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA 2
+
+25351.468628/2017-14 6.6577.0158.013-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS
+
+MARCAS NÃO APROVADAS: APTAMIL AR / NUTRILAC AR
+
+457 Inclusão de Marca

@@ -12,12 +12,499 @@ edicao: "88"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.423-de-7-de-maio-de-2020-256092646"
 sha256_html_fonte: 8f03eaeaed9b0d411f2b90bfbff36e81c34b5dcb21ace4c292c4d9226f906fcb
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.423, DE 7 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.423, DE 7 DE MAIO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 279320</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.001333/99 4.7432.0106.001-9</p><p class="dou-paragraph" >PLASTICO 15 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020</p><p class="dou-paragraph" >438 Cancelamento de Registro de Produto</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.001333/99 4.7432.0106.002-7</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020</p><p class="dou-paragraph" >438 Cancelamento de Registro de Produto</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.001333/99 4.7432.0106.003-5</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020</p><p class="dou-paragraph" >438 Cancelamento de Registro de Produto</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >ALLBRANDS INDÚSTRIA DE ALIMENTOS LTDA 03.973.903/0001-47</p><p class="dou-paragraph" >TRIGO, MILHO, ARROZ, AVEIA E CEVADA COM VITAMINAS E MINERAIS PARA ALIMENTAÇÃO INFANTIL - COLOMBO/PR</p><p class="dou-paragraph" >25023.022092/20-12 6.2372.0010.001-1</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2023</p><p class="dou-paragraph" >437 Revalidação de Registro</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44</p><p class="dou-paragraph" >PAPINHA DE MAÇÃ E AMEIXA</p><p class="dou-paragraph" >25351.265780/2020-34 6.7485.0005.001-7</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >PAPAPÁ</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.001-9</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.002-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.003-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.004-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.005-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - INDONÉSIA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.006-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA(MAC)</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.007-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - IRLANDA(WEX)</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.008-6</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - MALÁSIA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.009-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELÂNDIA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.010-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POLÔNIA</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.011-6</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.296913/2014-23 6.6577.0131.012-4</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - MORANGO</p><p class="dou-paragraph" >25351.525499/2009-61 6.6577.0025.001-2</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - LARANJA</p><p class="dou-paragraph" >25351.525499/2009-61 6.6577.0025.002-0</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - FRUTAS TROPICAIS</p><p class="dou-paragraph" >25351.525499/2009-61 6.6577.0025.003-9</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25351.527847/2009-56 6.6577.0004.001-8</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL - SABOR BAUNILHA</p><p class="dou-paragraph" >25351.527847/2009-56 6.6577.0004.002-6</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >NESTLE BRASIL LTDA 60.409.075/0001-52</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO</p><p class="dou-paragraph" >25004.200037/2005-40 4.0076.1822.001-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO</p><p class="dou-paragraph" >25004.200037/2005-40 4.0076.1822.002-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO</p><p class="dou-paragraph" >25004.200039/2005-39 4.0076.1821.001-5</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO</p><p class="dou-paragraph" >25004.200039/2005-39 4.0076.1821.002-3</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ - SÃO JOSÉ DO RIO PARDO/SP</p><p class="dou-paragraph" >25004.330116/2008-14 4.0076.1898.001-5</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >442 Alteração do Prazo de Validade do Produto</p><p class="dou-paragraph" >451 Alteração do Nome / Designação do Produto</p><p class="dou-paragraph" >454 Alteração de Fórmula do Produto</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL - TRIGO, AVEIA E LEITE</p><p class="dou-paragraph" >25351.224120/2020-01 6.5965.0122.001-0</p><p class="dou-paragraph" >PLASTICA 09 Meses</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >NESTLÉ / MUCILON / MUCILON PREMIUM / SPECIALTIES / MUCILON SPECIALTY / MUCILON BEM ESTAR / CULTIVE / ESPECIALIDADES / FARMERS SELECTION / MUCILON CULTIVE / MUCILON ESPECIAL / MUCILON ESPECIALIDADES / MUCILON FARMERS SELECTION / MUCILON GOLD / MUCILON NATURE SELECTION / MUCILON NATURNES / MUCILON PLUS / MUCILON SELECTION / MUCILON SELEÇÃO / MUCILON SELEÇÃO DA NATUREZA / MUCILON SPECIAL / MUCILON SPECIALTIES / NATURE SELECTION / NATURNES / NESTLÉ NATURNES / SELECTION / SELEÇÃO/ SELEÇÃO DA NATUREZA</p><p class="dou-paragraph" >4067 Registro de cereais para alimentação infantil</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >NUTRIMED INDUSTRIAL LTDA 72.563.158/0001-80</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.001-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.002-8</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.003-6</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.004-4</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.005-2</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.006-0</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.007-9</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA</p><p class="dou-paragraph" >25016.000939/99 5.7419.0012.008-7</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >SIRIUS INDUSTRIA E COMERCIO DE ALIMENTOS S/A 10.843.139/0001-50</p><p class="dou-paragraph" >CEREAL A BASE DE ARROZ PARA ALIMENTAÇÃO INFANTIL</p><p class="dou-paragraph" >25351.039807/2011-11 6.6835.0001.001-7</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-----------------------------------------------</p><p class="dou-paragraph" >SUPPORT PRODUTOS NUTRICIONAIS LTDA 01.107.391/0001-00</p><p class="dou-paragraph" >ALIMENTO PARA SITUAÇÕES METABÓLICAS ESPECIAIS PARA NUTRIÇÃO ENTERAL/ ORAL FORMULADO PARA PORTADORES DE ALERGIA ÀS PROTEÍNAS DO LEITE DE VACA</p><p class="dou-paragraph" >25351.355047/2013-61 6.5930.0002.001-4</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.423, DE 7 DE MAIO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 279320
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+-----------------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.001333/99 4.7432.0106.001-9
+
+PLASTICO 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020
+
+438 Cancelamento de Registro de Produto
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.001333/99 4.7432.0106.002-7
+
+METALICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020
+
+438 Cancelamento de Registro de Produto
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.001333/99 4.7432.0106.003-5
+
+METALICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2020
+
+438 Cancelamento de Registro de Produto
+
+-----------------------------------------------
+
+ALLBRANDS INDÚSTRIA DE ALIMENTOS LTDA 03.973.903/0001-47
+
+TRIGO, MILHO, ARROZ, AVEIA E CEVADA COM VITAMINAS E MINERAIS PARA ALIMENTAÇÃO INFANTIL - COLOMBO/PR
+
+25023.022092/20-12 6.2372.0010.001-1
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2023
+
+437 Revalidação de Registro
+
+-----------------------------------------------
+
+BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44
+
+PAPINHA DE MAÇÃ E AMEIXA
+
+25351.265780/2020-34 6.7485.0005.001-7
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+PAPAPÁ
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+-----------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL PARA LACTENTES - ALEMANHA
+
+25351.296913/2014-23 6.6577.0131.001-9
+
+CELULOSICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA (BA)
+
+25351.296913/2014-23 6.6577.0131.002-7
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - ARGENTINA (ER)
+
+25351.296913/2014-23 6.6577.0131.003-5
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - FRANÇA
+
+25351.296913/2014-23 6.6577.0131.004-3
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - HOLANDA
+
+25351.296913/2014-23 6.6577.0131.005-1
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - INDONÉSIA
+
+25351.296913/2014-23 6.6577.0131.006-1
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA(MAC)
+
+25351.296913/2014-23 6.6577.0131.007-8
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - IRLANDA(WEX)
+
+25351.296913/2014-23 6.6577.0131.008-6
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - MALÁSIA
+
+25351.296913/2014-23 6.6577.0131.009-4
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - NOVA ZELÂNDIA
+
+25351.296913/2014-23 6.6577.0131.010-8
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - POLÔNIA
+
+25351.296913/2014-23 6.6577.0131.011-6
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES - POÇOS DE CALDAS/MG
+
+25351.296913/2014-23 6.6577.0131.012-4
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4093 Revalidação de registro de fórmulas infantis
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - MORANGO
+
+25351.525499/2009-61 6.6577.0025.001-2
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - LARANJA
+
+25351.525499/2009-61 6.6577.0025.002-0
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR - FRUTAS TROPICAIS
+
+25351.525499/2009-61 6.6577.0025.003-9
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL
+
+25351.527847/2009-56 6.6577.0004.001-8
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL - SABOR BAUNILHA
+
+25351.527847/2009-56 6.6577.0004.002-6
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-----------------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO
+
+25004.200037/2005-40 4.0076.1822.001-0
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO
+
+25004.200037/2005-40 4.0076.1822.002-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO
+
+25004.200039/2005-39 4.0076.1821.001-5
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM LEITE, PRONTO PARA CONSUMO - ARROZ E TRIGO
+
+25004.200039/2005-39 4.0076.1821.002-3
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ - SÃO JOSÉ DO RIO PARDO/SP
+
+25004.330116/2008-14 4.0076.1898.001-5
+
+METALICA 09 Meses
+
+PLASTICO 09 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+442 Alteração do Prazo de Validade do Produto
+
+451 Alteração do Nome / Designação do Produto
+
+454 Alteração de Fórmula do Produto
+
+456 Alteração de Rotulagem
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL - TRIGO, AVEIA E LEITE
+
+25351.224120/2020-01 6.5965.0122.001-0
+
+PLASTICA 09 Meses
+
+METALICA 09 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+NESTLÉ / MUCILON / MUCILON PREMIUM / SPECIALTIES / MUCILON SPECIALTY / MUCILON BEM ESTAR / CULTIVE / ESPECIALIDADES / FARMERS SELECTION / MUCILON CULTIVE / MUCILON ESPECIAL / MUCILON ESPECIALIDADES / MUCILON FARMERS SELECTION / MUCILON GOLD / MUCILON NATURE SELECTION / MUCILON NATURNES / MUCILON PLUS / MUCILON SELECTION / MUCILON SELEÇÃO / MUCILON SELEÇÃO DA NATUREZA / MUCILON SPECIAL / MUCILON SPECIALTIES / NATURE SELECTION / NATURNES / NESTLÉ NATURNES / SELECTION / SELEÇÃO/ SELEÇÃO DA NATUREZA
+
+4067 Registro de cereais para alimentação infantil
+
+-----------------------------------------------
+
+NUTRIMED INDUSTRIAL LTDA 72.563.158/0001-80
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.001-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.002-8
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.003-6
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.004-4
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.005-2
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.006-0
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.007-9
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+ALIM P SIT METAB ESPEC P NUTR ENT OU ORAL FORM P PACIENTES C FUNÇÃO HEPÁTICA COMPROMETIDA QUE APRESENTEM ENCEFALOPATIA HEPÁTICA OU CIRROSE AVANÇADA
+
+25016.000939/99 5.7419.0012.008-7
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-----------------------------------------------
+
+SIRIUS INDUSTRIA E COMERCIO DE ALIMENTOS S/A 10.843.139/0001-50
+
+CEREAL A BASE DE ARROZ PARA ALIMENTAÇÃO INFANTIL
+
+25351.039807/2011-11 6.6835.0001.001-7
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-----------------------------------------------
+
+SUPPORT PRODUTOS NUTRICIONAIS LTDA 01.107.391/0001-00
+
+ALIMENTO PARA SITUAÇÕES METABÓLICAS ESPECIAIS PARA NUTRIÇÃO ENTERAL/ ORAL FORMULADO PARA PORTADORES DE ALERGIA ÀS PROTEÍNAS DO LEITE DE VACA
+
+25351.355047/2013-61 6.5930.0002.001-4
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa

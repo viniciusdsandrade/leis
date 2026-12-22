@@ -12,12 +12,367 @@ edicao: "98"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.596-de-21-de-maio-de-2020-258257574"
 sha256_html_fonte: 9816592f212e6454fd2fe972b841902d8ed78976fe27b0780468c3b04d61e759
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.596, DE 21 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.596, DE 21 DE MAIO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 307020</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >ALLBRANDS INDÚSTRIA DE ALIMENTOS LTDA 03.973.903/0001-47</p><p class="dou-paragraph" >CEREAL À BASE DE AVEIA PARA ALIMENTAÇÃO INFANTIL COLOMBO/PR</p><p class="dou-paragraph" >25023.020385/2010-99 6.2372.0009.001-6</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2021</p><p class="dou-paragraph" >4078 Alteração de fórmula de cereais para alimentação infantil</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAL À BASE DE ARROZ E AVEIA PARA ALIMENTAÇÃO INFANTIL COLOMBO/PR</p><p class="dou-paragraph" >25351.130463/2018-83 6.2372.0011.001-7</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 08/2023</p><p class="dou-paragraph" >4078 Alteração de fórmula de cereais para alimentação infantil</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44</p><p class="dou-paragraph" >PAPINHA DE PERA, ESPINAFRE E ABOBRINHA</p><p class="dou-paragraph" >25351.376051/2020-11 6.7485.0006.001-2</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >PAPAPÁ</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.001-3</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.002-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.003-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.004-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.005-6</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONÉSIA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.006-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA(MAC)</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.007-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALÁSIA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.008-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA(WEX)</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.009-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELÂNDIA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.010-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLÔNIA</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.011-0</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.296872/2014-07 6.6577.0130.012-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >ALIM P/ SIT MET ESP P/ NUT ENT OU ORAL FORM P/ INSUFICIENCIA RENAL CRONICA EM TRATAMENTO CONSERVADOR SB ART DE BAUNILHA COL ART - ARGENTINA</p><p class="dou-paragraph" >25351.527867/2009-90 6.6577.0042.001-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >MEAD JOHNSON DO BRASIL COMÉRCIO E IMPORTAÇÃO DE PRODUTOS DE NUTRIÇÃO LTDA 10.351.637/0001-86</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECIAIS COMPOSTA POR PROTEÍNA PARCIALMENTE HIDROLISADA E 1,8 G/100KCAL DE LACTOSE - EMBALAGEM 01</p><p class="dou-paragraph" >25004.110001/2010-46 6.6609.0001.001-5</p><p class="dou-paragraph" >ELASTOMERICA 21 Meses</p><p class="dou-paragraph" >METALICA 21 Meses</p><p class="dou-paragraph" >PLASTICA 21 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: ENFAPRO/ PREBIO /PROT / GOS / PI / FI / PDX / VIT / PRO / LIPIL+ / PLUS / LIPIL / ENFANUTRI / ENFA NUTRI / ENFA-NUTRI / M-COMPLEX / MCOMPLEX / M COMPLEX / VITANUTRI / MAXNUTRI / MAX NUTRI / MAX-NUTRI / MAXNUTRITION / MAX-NUTRITION / GOLDNUTRI / GOLD COMPLEX / GOLD-COMPLEX / GOLDCOMPLEX / GOLDEN-COMPLEX / GOLDEN COMPLEX / GOLDENCOMPLEX / NUTRA COMPLEX / FORMULA PREMIUM / SPECIAL / ADVANCE / ADVANCED / PROA+ / A+PRO / ACELA / MENTIVA / MENTIVO / PROEVOLUT / PRO EVOLUT / PRO-EVOLUT / PROEVOLUTION / PRO EVOLUTION / PROEVOLUTION / NUTRICOMPLEX / NUTRI-COMPLEX / NUTRI COMPLEX / ENFAMIL / PREMIUM / GENTLEASE/ MYNDPRO / PROMYND</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECIAIS COMPOSTA POR PROTEÍNA PARCIALMENTE HIDROLISADA E 1,8 G/100KCAL DE LACTOSE - EMBALAGEM 02</p><p class="dou-paragraph" >25004.110001/2010-46 6.6609.0001.002-3</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: ENFAPRO/ PREBIO /PROT / GOS / PI / FI / PDX / VIT / PRO / LIPIL+ / PLUS / LIPIL / ENFANUTRI / ENFA NUTRI / ENFA-NUTRI / M-COMPLEX / MCOMPLEX / M COMPLEX / VITANUTRI / MAXNUTRI / MAX NUTRI / MAX-NUTRI / MAXNUTRITION / MAX-NUTRITION / GOLDNUTRI / GOLD COMPLEX / GOLD-COMPLEX / GOLDCOMPLEX / GOLDEN-COMPLEX / GOLDEN COMPLEX / GOLDENCOMPLEX / NUTRA COMPLEX / FORMULA PREMIUM / SPECIAL / ADVANCE / ADVANCED / PROA+ / A+PRO / ACELA / MENTIVA / MENTIVO / PROEVOLUT / PRO EVOLUT / PRO-EVOLUT / PROEVOLUTION / PRO EVOLUTION / PROEVOLUTION / NUTRICOMPLEX / NUTRI-COMPLEX / NUTRI COMPLEX / ENFAMIL / PREMIUM / GENTLEASE/ MYNDPRO / PROMYND</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >NESTLE BRASIL LTDA 60.409.075/0001-52</p><p class="dou-paragraph" >PURÊ DE MAÇÃ E AMEIXA</p><p class="dou-paragraph" >25351.034855/2020-37 6.5965.0114.001-7</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.596, DE 21 DE MAIO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 307020
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+----------------------------------------------
+
+ALLBRANDS INDÚSTRIA DE ALIMENTOS LTDA 03.973.903/0001-47
+
+CEREAL À BASE DE AVEIA PARA ALIMENTAÇÃO INFANTIL COLOMBO/PR
+
+25023.020385/2010-99 6.2372.0009.001-6
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2021
+
+4078 Alteração de fórmula de cereais para alimentação infantil
+
+456 Alteração de Rotulagem
+
+CEREAL À BASE DE ARROZ E AVEIA PARA ALIMENTAÇÃO INFANTIL COLOMBO/PR
+
+25351.130463/2018-83 6.2372.0011.001-7
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS INFANTIS 08/2023
+
+4078 Alteração de fórmula de cereais para alimentação infantil
+
+456 Alteração de Rotulagem
+
+----------------------------------------------
+
+BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44
+
+PAPINHA DE PERA, ESPINAFRE E ABOBRINHA
+
+25351.376051/2020-11 6.7485.0006.001-2
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+PAPAPÁ
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+----------------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA
+
+25351.296872/2014-07 6.6577.0130.001-3
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (BA)
+
+25351.296872/2014-07 6.6577.0130.002-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (ER)
+
+25351.296872/2014-07 6.6577.0130.003-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA
+
+25351.296872/2014-07 6.6577.0130.004-8
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.296872/2014-07 6.6577.0130.005-6
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONÉSIA
+
+25351.296872/2014-07 6.6577.0130.006-4
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA(MAC)
+
+25351.296872/2014-07 6.6577.0130.007-2
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - MALÁSIA
+
+25351.296872/2014-07 6.6577.0130.008-0
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA(WEX)
+
+25351.296872/2014-07 6.6577.0130.009-9
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELÂNDIA
+
+25351.296872/2014-07 6.6577.0130.010-2
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POLÔNIA
+
+25351.296872/2014-07 6.6577.0130.011-0
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG
+
+25351.296872/2014-07 6.6577.0130.012-9
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4080 Alteração de fórmula de fórmulas infantis
+
+456 Alteração de Rotulagem
+
+ALIM P/ SIT MET ESP P/ NUT ENT OU ORAL FORM P/ INSUFICIENCIA RENAL CRONICA EM TRATAMENTO CONSERVADOR SB ART DE BAUNILHA COL ART - ARGENTINA
+
+25351.527867/2009-90 6.6577.0042.001-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------------
+
+MEAD JOHNSON DO BRASIL COMÉRCIO E IMPORTAÇÃO DE PRODUTOS DE NUTRIÇÃO LTDA 10.351.637/0001-86
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECIAIS COMPOSTA POR PROTEÍNA PARCIALMENTE HIDROLISADA E 1,8 G/100KCAL DE LACTOSE - EMBALAGEM 01
+
+25004.110001/2010-46 6.6609.0001.001-5
+
+ELASTOMERICA 21 Meses
+
+METALICA 21 Meses
+
+PLASTICA 21 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+MARCAS INCLUÍDAS: ENFAPRO/ PREBIO /PROT / GOS / PI / FI / PDX / VIT / PRO / LIPIL+ / PLUS / LIPIL / ENFANUTRI / ENFA NUTRI / ENFA-NUTRI / M-COMPLEX / MCOMPLEX / M COMPLEX / VITANUTRI / MAXNUTRI / MAX NUTRI / MAX-NUTRI / MAXNUTRITION / MAX-NUTRITION / GOLDNUTRI / GOLD COMPLEX / GOLD-COMPLEX / GOLDCOMPLEX / GOLDEN-COMPLEX / GOLDEN COMPLEX / GOLDENCOMPLEX / NUTRA COMPLEX / FORMULA PREMIUM / SPECIAL / ADVANCE / ADVANCED / PROA+ / A+PRO / ACELA / MENTIVA / MENTIVO / PROEVOLUT / PRO EVOLUT / PRO-EVOLUT / PROEVOLUTION / PRO EVOLUTION / PROEVOLUTION / NUTRICOMPLEX / NUTRI-COMPLEX / NUTRI COMPLEX / ENFAMIL / PREMIUM / GENTLEASE/ MYNDPRO / PROMYND
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECIAIS COMPOSTA POR PROTEÍNA PARCIALMENTE HIDROLISADA E 1,8 G/100KCAL DE LACTOSE - EMBALAGEM 02
+
+25004.110001/2010-46 6.6609.0001.002-3
+
+CELULOSICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+MARCAS INCLUÍDAS: ENFAPRO/ PREBIO /PROT / GOS / PI / FI / PDX / VIT / PRO / LIPIL+ / PLUS / LIPIL / ENFANUTRI / ENFA NUTRI / ENFA-NUTRI / M-COMPLEX / MCOMPLEX / M COMPLEX / VITANUTRI / MAXNUTRI / MAX NUTRI / MAX-NUTRI / MAXNUTRITION / MAX-NUTRITION / GOLDNUTRI / GOLD COMPLEX / GOLD-COMPLEX / GOLDCOMPLEX / GOLDEN-COMPLEX / GOLDEN COMPLEX / GOLDENCOMPLEX / NUTRA COMPLEX / FORMULA PREMIUM / SPECIAL / ADVANCE / ADVANCED / PROA+ / A+PRO / ACELA / MENTIVA / MENTIVO / PROEVOLUT / PRO EVOLUT / PRO-EVOLUT / PROEVOLUTION / PRO EVOLUTION / PROEVOLUTION / NUTRICOMPLEX / NUTRI-COMPLEX / NUTRI COMPLEX / ENFAMIL / PREMIUM / GENTLEASE/ MYNDPRO / PROMYND
+
+457 Inclusão de Marca
+
+----------------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+PURÊ DE MAÇÃ E AMEIXA
+
+25351.034855/2020-37 6.5965.0114.001-7
+
+PLASTICA 15 Meses
+
+VIDRO 15 Meses
+
+METALICA 15 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+456 Alteração de Rotulagem

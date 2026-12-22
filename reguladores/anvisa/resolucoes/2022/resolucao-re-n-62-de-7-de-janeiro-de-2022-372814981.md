@@ -12,29 +12,31 @@ edicao: "6"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-62-de-7-de-janeiro-de-2022-372814981"
 sha256_html_fonte: f20527b3eff08532076edf7d624d6123b8f6b30654fe2c42dac7c27ee807c9e2
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 62, DE 7 DE JANEIRO DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 62, DE 7 DE JANEIRO DE 2022</p>
-  <p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º. Cancelar, a pedido, a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >FARMACIA MELHOR PREÇO LTDA / 34.534.664/0001-52</p>
-  <p class="dou-paragraph" >25351.135703/2020-51 / 7711304</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 3449414216</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JOSE PEDRO DE MORAIS CARVALHO / 40.809.657/0001-19</p>
-  <p class="dou-paragraph" >25351.305879/2021-67 / 8222391</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 3971278213</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 62, DE 7 DE JANEIRO DE 2022
 
+O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Cancelar, a pedido, a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+FARMACIA MELHOR PREÇO LTDA / 34.534.664/0001-52
+
+25351.135703/2020-51 / 7711304
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 3449414216
+
+--------------------------------------
+
+JOSE PEDRO DE MORAIS CARVALHO / 40.809.657/0001-19
+
+25351.305879/2021-67 / 8222391
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 3971278213

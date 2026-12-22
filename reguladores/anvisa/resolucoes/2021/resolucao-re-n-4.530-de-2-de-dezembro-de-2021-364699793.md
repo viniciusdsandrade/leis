@@ -12,33 +12,39 @@ edicao: "228"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.530-de-2-de-dezembro-de-2021-364699793"
 sha256_html_fonte: 7a7100af91b4a4790bd8e1764f4a33504e1a3ea2ed1b98908c2023b7048221fa
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 4.530, DE 2 DE Dezembro DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 4.530, DE 2 DE Dezembro DE 2021</p>
-  <p class="dou-paragraph" >O Gerente-Geral de Toxicologia, no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de alteração de formulação&nbsp;de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">CARLOS ALEXANDRE OLIVEIRA GOMES</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >EMPRESA / CNPJ</p>
-  <p class="dou-paragraph" >MARCA COMERCIAL</p>
-  <p class="dou-paragraph" >PROCESSO</p>
-  <p class="dou-paragraph" >EXPEDIENTE</p>
-  <p class="dou-paragraph" >NOVA CATEGORIA TOXICOLÓGICA</p>
-  <p class="dou-paragraph" >-----------------------------</p>
-  <p class="dou-paragraph" >IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30</p>
-  <p class="dou-paragraph" >SPIRIT SC</p>
-  <p class="dou-paragraph" >25351.469247/2015-89</p>
-  <p class="dou-paragraph" >5008 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FORMULAÇÃO , 4644032/21-2</p>
-  <p class="dou-paragraph" >CATEGORIA 5 - IMPROVÁVEL DE CAUSAR DANO AGUDO</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 4.530, DE 2 DE Dezembro DE 2021
 
+O Gerente-Geral de Toxicologia, no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de alteração de formulação de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+CARLOS ALEXANDRE OLIVEIRA GOMES
+
+## ANEXO
+
+EMPRESA / CNPJ
+
+MARCA COMERCIAL
+
+PROCESSO
+
+EXPEDIENTE
+
+NOVA CATEGORIA TOXICOLÓGICA
+
+-----------------------------
+
+IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30
+
+SPIRIT SC
+
+25351.469247/2015-89
+
+5008 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FORMULAÇÃO , 4644032/21-2
+
+CATEGORIA 5 - IMPROVÁVEL DE CAUSAR DANO AGUDO

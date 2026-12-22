@@ -12,12 +12,181 @@ edicao: "98"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.648-de-21-de-maio-de-2020-258257674"
 sha256_html_fonte: e8f95eecf8ac34d7103f274db378a44ba23ba76f7ed38f9d49ee979a573283dd
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.648, DE 21 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.648, DE 21 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p><p class="dou-paragraph" >Art. 2º A publicação do extrato desta avaliação de resíduos não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">CARLOS ALEXANDRE OLIVEIRA GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RAZÃO SOCIAL/CNPJ</p><p class="dou-paragraph" >MARCA COMERCIAL</p><p class="dou-paragraph" >NÚMERO DO PROCESSO</p><p class="dou-paragraph" >PETIÇÃO(ÕES)/EXPEDIENTE(S)</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ADAMA BRASIL S/A / 02.290.510/0001-76</p><p class="dou-paragraph" >HOROS</p><p class="dou-paragraph" >25351.444086/2010-17</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3044073/19-7</p><p class="dou-paragraph" >ACETAMIPRID TÉCNICO MILENIA</p><p class="dou-paragraph" >25351.198580/2009-12</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 1072934/18-1</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >AMERIBRAS INDUSTRIA E COMERCIO LTDA / 51.833.994/0001-68</p><p class="dou-paragraph" >DIURON TÉCNICO FERSOL 980</p><p class="dou-paragraph" >25000.004046/98-15</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 1067771/18-2</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >CCAB AGRO S.A. / 08.938.255/0001-01</p><p class="dou-paragraph" >TRICLOPIR CCAB 480 EC</p><p class="dou-paragraph" >25351.514901/2013-15</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276692/20-9</p><p class="dou-paragraph" >FLUAZINAM CCAB 500 SC</p><p class="dou-paragraph" >25351.277793/2015-34</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276694/20-1</p><p class="dou-paragraph" >TEBUCONAZOLE CCAB 200 EC</p><p class="dou-paragraph" >25351.141650/2009-11</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276696/20-4</p><p class="dou-paragraph" >CLETODIM CCAB 240 EC</p><p class="dou-paragraph" >25351.635556/2013-65</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276698/20-7</p><p class="dou-paragraph" >CLASSE RESÍDUOS</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >CONSAGRO AGROQUIMICA LTDA / 07.273.677/0001-42</p><p class="dou-paragraph" >ACEFATO TÉCNICO CN</p><p class="dou-paragraph" >25351.629994/2010-37</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0207765/19-6</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >FMC QUÍMICA DO BRASIL LTDA. / 04.136.367/0001-98</p><p class="dou-paragraph" >AURORA 400 EC</p><p class="dou-paragraph" >25351.006515/00-65</p><p class="dou-paragraph" >5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 239474/20-0</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >NICHINO DO BRASIL AGROQUÍMICOS LTDA - 20.664.619/0001-08</p><p class="dou-paragraph" >APPLAUD TÉCNICO 980</p><p class="dou-paragraph" >25000.011307/91-41</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA FIM DE INCLUSÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0967094/18-7</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >NORTOX S/A / 75.263.400/0001-99</p><p class="dou-paragraph" >AZOXISTROBIN TÉCNICO NORTOX IV</p><p class="dou-paragraph" >25351.263945/2018-01</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0469786/19-3</p><p class="dou-paragraph" >IMIDACLOPRID TÉCNICO NORTOX</p><p class="dou-paragraph" >25351.881269/2008-91</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0446055/19-4</p><p class="dou-paragraph" >ACETAMIPRID NORTOX 200 SP</p><p class="dou-paragraph" >25351.526569/2015-15</p><p class="dou-paragraph" >5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 0190481/20-0</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >PRENTISS QUÍMICA LTDA / 00.729.422/0001-00</p><p class="dou-paragraph" >HEXAZIONA TÉCNICO PRENTISS</p><p class="dou-paragraph" >25351.164529/2009-84</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0009788/19-8</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >RED SURCOS DO BRASIL COMÉRCIO AGROPECUÁRIO / 12.795.710/0001-34</p><p class="dou-paragraph" >SURCOZOLE TECNICO</p><p class="dou-paragraph" >25351.303849/2006-87</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0913294/17-5</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >SINON DO BRASIL LTDA. / 03.417.347/0001-22</p><p class="dou-paragraph" >ACEFATO TÉCNICO SINON</p><p class="dou-paragraph" >25351.070404/2003-62</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0534501/19-1</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90</p><p class="dou-paragraph" >THIAMETHOXAM TÉCNICO</p><p class="dou-paragraph" >25000.032546/98-56</p><p class="dou-paragraph" >5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0991265/18-7</p><p class="dou-paragraph" >REGLONE</p><p class="dou-paragraph" >25000.029848/96-85</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0264324/20-0</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.648, DE 21 DE MAIO DE 2020
 
+O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** A publicação do extrato desta avaliação de resíduos não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+CARLOS ALEXANDRE OLIVEIRA GOMES
+
+## ANEXO
+
+RAZÃO SOCIAL/CNPJ
+
+MARCA COMERCIAL
+
+NÚMERO DO PROCESSO
+
+PETIÇÃO(ÕES)/EXPEDIENTE(S)
+
+-----------------------------
+
+ADAMA BRASIL S/A / 02.290.510/0001-76
+
+HOROS
+
+25351.444086/2010-17
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3044073/19-7
+
+ACETAMIPRID TÉCNICO MILENIA
+
+25351.198580/2009-12
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 1072934/18-1
+
+-----------------------------
+
+AMERIBRAS INDUSTRIA E COMERCIO LTDA / 51.833.994/0001-68
+
+DIURON TÉCNICO FERSOL 980
+
+25000.004046/98-15
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 1067771/18-2
+
+-----------------------------
+
+CCAB AGRO S.A. / 08.938.255/0001-01
+
+TRICLOPIR CCAB 480 EC
+
+25351.514901/2013-15
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276692/20-9
+
+FLUAZINAM CCAB 500 SC
+
+25351.277793/2015-34
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276694/20-1
+
+TEBUCONAZOLE CCAB 200 EC
+
+25351.141650/2009-11
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276696/20-4
+
+CLETODIM CCAB 240 EC
+
+25351.635556/2013-65
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0276698/20-7
+
+CLASSE RESÍDUOS
+
+-----------------------------
+
+CONSAGRO AGROQUIMICA LTDA / 07.273.677/0001-42
+
+ACEFATO TÉCNICO CN
+
+25351.629994/2010-37
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0207765/19-6
+
+-----------------------------
+
+FMC QUÍMICA DO BRASIL LTDA. / 04.136.367/0001-98
+
+AURORA 400 EC
+
+25351.006515/00-65
+
+5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 239474/20-0
+
+-----------------------------
+
+NICHINO DO BRASIL AGROQUÍMICOS LTDA - 20.664.619/0001-08
+
+APPLAUD TÉCNICO 980
+
+25000.011307/91-41
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA FIM DE INCLUSÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0967094/18-7
+
+-----------------------------
+
+NORTOX S/A / 75.263.400/0001-99
+
+AZOXISTROBIN TÉCNICO NORTOX IV
+
+25351.263945/2018-01
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0469786/19-3
+
+IMIDACLOPRID TÉCNICO NORTOX
+
+25351.881269/2008-91
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0446055/19-4
+
+ACETAMIPRID NORTOX 200 SP
+
+25351.526569/2015-15
+
+5078 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CSFI (CULTURAS COM SUPORTE FITOSSANITÁRIO INSUFICIENTE) - MINOR CROPS, 0190481/20-0
+
+-----------------------------
+
+PRENTISS QUÍMICA LTDA / 00.729.422/0001-00
+
+HEXAZIONA TÉCNICO PRENTISS
+
+25351.164529/2009-84
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0009788/19-8
+
+-----------------------------
+
+RED SURCOS DO BRASIL COMÉRCIO AGROPECUÁRIO / 12.795.710/0001-34
+
+SURCOZOLE TECNICO
+
+25351.303849/2006-87
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0913294/17-5
+
+-----------------------------
+
+SINON DO BRASIL LTDA. / 03.417.347/0001-22
+
+ACEFATO TÉCNICO SINON
+
+25351.070404/2003-62
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0534501/19-1
+
+-----------------------------
+
+SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90
+
+THIAMETHOXAM TÉCNICO
+
+25000.032546/98-56
+
+5049 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO TÉCNICO, 0991265/18-7
+
+REGLONE
+
+25000.029848/96-85
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0264324/20-0
