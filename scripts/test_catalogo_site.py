@@ -971,6 +971,19 @@ class FiltroDaBusca(unittest.TestCase):
 
 
 @com_o_site
+class QuemCita(unittest.TestCase):
+    def test_a_consulta_e_o_lugar(self):
+        casos = [({"numero": "8078", "data": "1990-09-11", "tipo": "Lei"}, "federal/leis-ordinarias/1990"),
+                 ({"numero": "5.872", "data": "1991-03-14", "tipo": "Lei ordinária"}, "municipais/MG/belo-horizonte/leis-ordinarias/1991"),
+                 ({"numero": "12", "data": "1991-03-14", "tipo": "Decreto"}, "estaduais/SP/decretos/1991"),
+                 ({"numero": "", "data": "1991-03-14", "tipo": "Decreto"}, "estaduais/SP/decretos/1991"),
+                 ({"numero": "231", "data": "1999-10-13", "tipo": "Súmula"}, "jurisprudencia/stj/sumulas")]
+        achado = no_site(["termos", "quem cita"], "console.log(JSON.stringify(entrada.map(function (x) { return buscaDeCitacoes(x[0], x[1]); })));", casos)
+        self.assertEqual(achado, [{"q": "8.078/1990", "em": ""}, {"q": "lei 5.872", "em": "municipais/MG/belo-horizonte"},
+                                  {"q": "decreto 12/1991", "em": "estaduais/SP"}, None, None])
+
+
+@com_o_site
 class ParidadeComOSite(unittest.TestCase):
     def test_a_consulta_vira_os_mesmos_termos_que_o_indice(self):
         """O site normaliza a consulta com o trecho "termos" do app.js; tem de dar os termos do índice."""

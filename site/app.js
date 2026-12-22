@@ -1641,12 +1641,15 @@
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
 
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : null;
+    var citacoes = buscaDeCitacoes(c, ctx.pasta);
     var acoes = el('div', { class: 'acoes' },
       fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
       el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaTela(), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
       el('button', { class: 'botao', type: 'button', onclick: function (ev) {
         copiarComAviso(referencia(c, ctx.caminho, titulo, ementa), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
       } }, icone('citar'), 'Copiar referência'),
+      citacoes ? el('a', { class: 'botao', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
+        title: 'Busca o número desta norma no título e na ementa das outras' }, icone('lupa'), 'Buscar quem cita') : null,
       el('button', { class: 'botao', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'));
 
     var principais = [], tecnicos = [];
@@ -3746,6 +3749,21 @@
   }
 
   function contarEm(r, no) { return limiteInferior(r.ids, no.i + no.t) - limiteInferior(r.ids, no.i); }
+
+  // ---------------------------------------------------------------- quem cita
+
+  // A busca que acha, pela ementa, as normas que citam esta: {q, em}, ou null. O ato federal é citado no acervo todo, com o número e o ano.
+  // O do estado, do município e do órgão, quase sempre dentro da própria pasta e sem o ano: "altera a Lei nº 5.872". O número baixo sem o
+  // ano acharia de tudo, e leva o ano também.
+  function buscaDeCitacoes(c, pasta) {
+    var p = pasta.split('/'), numero = String(c.numero || '').replace(/\./g, ''), ano = (/^\d{4}/.exec(c.data || '') || [''])[0];
+    var niveis = { federal: 0, estaduais: 2, municipais: 3, reguladores: 2 }[p[0]];
+    if (niveis === undefined || !/^\d+$/.test(numero) || !Number(numero) || !ano) return null;
+    var ato = semAcento(String(c.tipo || p[p.length - 2] || '').toLowerCase()).split(/[^a-z]+/)[0].replace(/^(lei|decreto)s$/, '$1');
+    numero = numeroBR(Number(numero));
+    if (!niveis) return { q: numero + '/' + ano, em: '' };
+    return { q: (ato + ' ' + numero).trim() + (numero.length < 4 ? '/' + ano : ''), em: p.slice(0, niveis).join('/') };
+  }
 
   // ---------------------------------------------------------------- filtro da busca
 
