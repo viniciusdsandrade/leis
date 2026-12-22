@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5bf2c77813fd09f260d628b50840968300c449f649838c23ee64a7b50f11d416"
 sha256_texto: "a272ae663d3495408f21860a9fcdaae3ba189c62fe66f08b5bfef1fb0f255dae"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.104, de 14 de julho de 1972

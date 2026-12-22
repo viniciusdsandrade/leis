@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f938d97a5196a8f53d3510315b11e537eb7f27de9156abf3544b9d9caff350ca"
 sha256_texto: "8b780759a2efa36bfedda9b7b71bc8d60d0c9a7ced7c4535d3d2f07ac4e6d761"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/1996 (art. 117, X)"
+revogada: true
 ---
 
 # Lei nº 5.125, de 25 de maio de 1988

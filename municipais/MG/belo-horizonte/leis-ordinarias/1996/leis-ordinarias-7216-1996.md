@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5c3b8bb0046ed38d8ed022780eacc3dacf899c3582292849081c93672165c4ea"
 sha256_texto: "5b4fbbf389390a653e84427ef46040c0dd4a9bae2028a9f7856098f095d3fded"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCC, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.216, de 16 de dezembro de 1996

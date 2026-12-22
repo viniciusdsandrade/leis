@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f08dabfb4d5f324ee33a53e9d25617397b39c5f2ffe021789ed464f0a4046985"
 sha256_texto: "2c9c36c62b7ce58eed89a9844a31f4b63d68367e787963e5c19ca16c51cb13b9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.004, de 4/5/2026, a partir de 1º/6/2026 (art. 39 c/c art. 41)"
+revogada: true
 ---
 
 # Lei nº 8.793, de 2 de abril de 2004

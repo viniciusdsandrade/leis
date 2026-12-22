@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8c946bf5583314890d2ae939ba47d47c4c9b9363cb45eab2a0a219898dc7dd75"
 sha256_texto: "4886130f865c479cd8b5ed143e3e9fead7a661011fafe8ab6d4e5c2e74d8399c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXIII)"
+revogada: true
 ---
 
 # Lei nº 5.651, de 17 de janeiro de 1990

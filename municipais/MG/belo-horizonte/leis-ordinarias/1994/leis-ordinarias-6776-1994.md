@@ -15,7 +15,8 @@ sha256_texto: "f7e122ff732abac39b475e85da1a50db5a8be8ff03247e3453d6577d1cabc96f"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1995-03-08"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 8.107, de 27/10/2000 (art. 3º, I)"
+revogada: true
 ---
 
 # Lei nº 6.776, de 13 de dezembro de 1994

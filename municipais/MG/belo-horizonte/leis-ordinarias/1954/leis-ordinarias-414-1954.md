@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "112f2655784e4b08dd0e2e50fc4e6bf6dbbf0634d2fafded975354d404e18366"
 sha256_texto: "845a5c0888632e3fa6201bd1b9afeb85e34ef136622ecd3abc00bb64e5a28974"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, VIII)"
+revogada: true
 ---
 
 # Lei nº 414, de 25 de novembro de 1954

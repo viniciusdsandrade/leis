@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "de1150f2ece94531566fedaba312d620dcfbcc9cb795a38b3234d847a1ed1c51"
 sha256_texto: "735097398d75c565434187cedde647bf644ff029ce4a2ed87032cc439c95407d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.384, de 11 de dezembro de 1974

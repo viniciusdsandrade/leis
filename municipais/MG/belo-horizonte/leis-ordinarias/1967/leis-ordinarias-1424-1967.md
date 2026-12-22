@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6f5e2c00327af76cde30fb6651aa054fccef72fce4fccbd2daf158219a3c3ba1"
 sha256_texto: "d17daadf098e8d364eaa157d81821592bcc879f7c0b2163e779891e6bd94dcd3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.895, de 02/12/1987 (art. 20)"
+revogada: true
 ---
 
 # Lei nº 1.424, de 30 de novembro de 1967

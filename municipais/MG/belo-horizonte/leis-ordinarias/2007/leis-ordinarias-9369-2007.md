@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a8bdbcaf983023c9c38f1270742e79804e6247505a09ef12aae768efda74d0bf"
 sha256_texto: "3ec23f358250e04eb948461264086e9e6e0a4d008710bf3bdad2507cb2855006"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 9.369, de 15 de junho de 2007

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "afeb861e89d70ae15b6744492402e57eeda9961d751e8a06950af3d2cf9d1db3"
 sha256_texto: "bc98a9e03a4853768c64db1b6ca844449006dc7f2d239a6dad0a6aa48adae0ef"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LVIII)"
+revogada: true
 ---
 
 # Lei nº 1.369, de 22 de junho de 1967

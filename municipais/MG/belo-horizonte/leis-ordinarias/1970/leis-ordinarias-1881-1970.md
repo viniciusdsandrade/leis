@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "19c25726fe8ef8f8d4f80ccf903e5a5262ad99f9831ebdbd77349651ad489d05"
 sha256_texto: "5b86814878479f26039de080164c30c4e9d52a93a9b6042e2c7fc0a55eb16bf9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/08/1995 (inciso VIII, art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.881, de 14 de outubro de 1970

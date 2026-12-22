@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9900f40e082d60dd8558b2a5bf23363d35f9246b2b41d5044d0361bbd44b102d"
 sha256_texto: "ed2aa4839edff8c0fada133ea3cf5a4be7914506204c762bf3674b11887273a6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 849, de 15 de dezembro de 1960

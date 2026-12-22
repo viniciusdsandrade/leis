@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7a662d73cae43f160be8f7925f86f2ada3e7a630374d6f85bb7a31c67ee210a"
 sha256_texto: "8bd20664886bd8e94419638f60fbe34a6d0041614b3026b9d2001f8a42b460c1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, IV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.837, de 10 de junho de 1970

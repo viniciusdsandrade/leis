@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76e930790c01e2592136e9f6e9dd82d94e63bbd405328f8d7cb77157d9eb5311"
 sha256_texto: "ec99ccde385304714426a93c8dac753ad2b32a70c597954572e7baac3fb98f16"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,VIII)"
+revogada: true
 ---
 
 # Lei nº 1.737, de 14 de novembro de 1969

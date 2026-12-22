@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "40fba64e80efd097c411e1164c6c37af55674ae750d5b33eae7798881c108bc7"
 sha256_texto: "2cc5503caf69d44c366a14bfadf18b1ceaa4144f3e956d5a670b27f3196cfb46"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.340, de 12/9/1997 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.035, de 5 de dezembro de 1991

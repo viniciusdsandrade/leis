@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d4d23de98f9f04e85d700dd7912df591de6756b1835337532888595be092643a"
 sha256_texto: "8680a83f6066edc603298e65d78f8db8fb5f4ad6821830c6e7cb6dca77669755"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XIII)"
+revogada: true
 ---
 
 # Lei nº 6.509, de 13 de janeiro de 1994

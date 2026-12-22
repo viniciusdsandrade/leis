@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "97fb8f44cbfb42ce5c7f4e35c6f3921dac11a8cc16e72756205a7fa8686716bf"
 sha256_texto: "8c85478ee8cb0f3967f74f6b4608360728bbb2e9a7b09d635a6e707f8ef7305b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 686, de 26 de dezembro de 1957

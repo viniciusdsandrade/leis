@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98136dcfbac75d07aa993e9692961f5b50b39fc043bf8cccc93ef4225c312ecc"
 sha256_texto: "fc93b9db57e4d2f9e3c82ccbbc47610f8ecfb4474e850161ddfe88044f2f029a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 381, de 10 de abril de 1954

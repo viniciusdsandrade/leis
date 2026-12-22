@@ -15,6 +15,7 @@ sha256_texto: "4401b869a6d50aed091d628735513f201583759f505e4691de882dfc477770e8"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2010-10-14"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
+situacao: "Parcialmente revogada pela Lei nº 11.181 de 8/8/2019, exceto os capítulos III e IV do título II das disposições transitórias; o título III das disposições transitórias; e os anexos XXVII a XXIX, XXXI e XXXII (art. 408, XV)"
 revogada: null
 ---
 

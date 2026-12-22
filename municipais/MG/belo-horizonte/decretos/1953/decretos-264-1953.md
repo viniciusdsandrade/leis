@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a3637127697aa455dd25c8801f7d6069e57fd0a63c6b078ffe28044452373216"
 sha256_texto: "d99bc03232e0c2048996740becb5a6c41456819b9ba08be2a4ab9671a56c1a86"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 265, de 2/10/1953 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 264, de 2 de outubro de 1953

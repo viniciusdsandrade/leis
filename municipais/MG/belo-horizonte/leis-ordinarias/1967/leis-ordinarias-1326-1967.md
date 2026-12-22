@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e88bfcae4ca65574d2c0996b0cb92a8ba67376260d63d3ac03d1962cd034d807"
 sha256_texto: "06971485610fa8b1b5d2500ba1cb91b839c60a1ac3e8f9766287ed3743134d34"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.326, de 30 de janeiro de 1967

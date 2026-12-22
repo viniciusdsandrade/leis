@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6e111757c7395af4a8204caffa115e3d68536f1c5907c31e2d5c9d04666fe2c3"
 sha256_texto: "c440a75d5db2897fc780ed0ea7b8e8a3219e765bc94ff37a4ce993a482d26d33"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 883, de 9/2/1961 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 687, de 19 de junho de 1958

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "62b326670a63cc7b98fec44aac730c086e7336975256d46d7185663f7e6bfb5d"
 sha256_texto: "1ae21420da195a99ef8bf6217017539276ea8c107b51aaaaa6c930dd66740e76"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 655)"
+revogada: true
 ---
 
 # Lei nº 318, de 15 de dezembro de 1952

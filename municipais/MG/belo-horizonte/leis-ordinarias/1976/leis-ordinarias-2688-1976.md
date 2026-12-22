@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "915dd6179f192f51d0bef5ddfa1c40b051632fd90e1e5544ef3fd31143b2fb09"
 sha256_texto: "3c2a3cf79a3245dda3d4a007380946dc855dc861c3f456981ace830ed09ebe32"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.688, de 14 de dezembro de 1976

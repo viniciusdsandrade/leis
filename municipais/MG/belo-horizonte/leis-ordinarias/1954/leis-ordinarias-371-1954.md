@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f4b57b154cc18fed7cddee93a15861f2714e2da25a2f1747d8b09d307c5f7dd6"
 sha256_texto: "921ae46841afacccfce68ff57c21fed3cd364ba5a89d38584db4e9fd37c15204"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, V c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 371, de 1 de fevereiro de 1954

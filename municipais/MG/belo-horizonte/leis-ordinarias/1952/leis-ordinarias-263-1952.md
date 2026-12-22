@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0d531fabcbc8132658648cf81fff18f4007a99f37ed2e603adc0d913ea4e0a6d"
 sha256_texto: "c6d52c337ad0536b87115223f6f13dc153398784256367604ed08874fc2c14a9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 601)"
+revogada: true
 ---
 
 # Lei nº 263, de 3 de janeiro de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "02027f230afbf488444b0ac9aa603023a20fa17063ef6bcf4fa8dda67374efd3"
 sha256_texto: "4482a78ebad3a82fe80a836579274d97cfdd190a582e9e98e35de6b53c759f29"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.305, de 28 de dezembro de 1966

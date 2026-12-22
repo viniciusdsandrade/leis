@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d3c49bc3a7f3268cc5979a9881fd664421af0f5c0a16dfd98e0fa755e4fb6bcd"
 sha256_texto: "57e501001fb5e80d5b8f90b0042d6a8c52aeff3ef7724ea39e0b9e301610c426"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XL)"
+revogada: true
 ---
 
 # Lei nº 6.799, de 22 de dezembro de 1994

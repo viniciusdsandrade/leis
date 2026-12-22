@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5d6cf3cbac407ffd2f3c3890a1cf006f12b4f2e6edb3877e792d8dde0fede569"
 sha256_texto: "8732f36191b420ec5f8dc2f261601fbcbef37d5259003f5a3886e33c459e9061"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, IX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 389, de 24 de junho de 1954

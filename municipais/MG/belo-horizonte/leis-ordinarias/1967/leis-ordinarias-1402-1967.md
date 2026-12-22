@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c0037b9b0e2fc40f00503c62154e2b4b932df3471093cbc2844ed2d6d5e48843"
 sha256_texto: "91fe99ab50dbc185cfe082f89fb37240a663f1e1ed08da86d8aaa71fdac8ee3d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.072, de 19/05/1972 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.402, de 27 de setembro de 1967

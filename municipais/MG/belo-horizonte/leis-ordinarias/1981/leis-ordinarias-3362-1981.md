@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7243bd66bdc485b5de65d51f8530055a0653db76fe1f3465a34a0b9a85c5edc9"
 sha256_texto: "33f40db3209154df9f5ee90dc6e91c1550d39a9447877cce56e70d30382dd38e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 3.362, de 14 de setembro de 1981

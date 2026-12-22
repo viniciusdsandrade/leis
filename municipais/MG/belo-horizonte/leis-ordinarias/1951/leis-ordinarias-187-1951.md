@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "56ea729ff3e64b887f896b71c6914dc4c6374a0a668a50c734fe0ba9cb479ab4"
 sha256_texto: "0b227c666a8f833962f5be4e806b27ffdcdb31ccac08decf07d72ac4234ec48a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 527)"
+revogada: true
 ---
 
 # Lei nº 187, de 15 de fevereiro de 1951

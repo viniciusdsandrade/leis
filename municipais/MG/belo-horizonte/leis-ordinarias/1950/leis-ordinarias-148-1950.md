@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "94c2aa8537025cadda4c6f02dbe1576ec651dbeb740fcf90859d81629778e79d"
 sha256_texto: "aac47139cd019768a7d8fd98c9c7b8ffcc4acec020afbb1c820ea0f3d2bbd170"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 490)"
+revogada: true
 ---
 
 # Lei nº 148, de 5 de julho de 1950

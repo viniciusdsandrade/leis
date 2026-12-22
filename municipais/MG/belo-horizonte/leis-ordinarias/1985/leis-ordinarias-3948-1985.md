@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d78914216df8b88f63bd95e50dd421b401c7817821dfe901d2bf05fb22cdf783"
 sha256_texto: "8ee9c759e7cf5f299412a3282ee216374542caeb4e0598b0037d2b6dffc5fe8c"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.948, de 4 de janeiro de 1985

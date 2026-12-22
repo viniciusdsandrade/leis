@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "19fb8801a377843edc26614437c5afb65f022f77c00e6ca5987a9f24390637f3"
 sha256_texto: "cbabb21a5257f5fe98fcf59a780d5c509bca6d9d967fcfa8370823399d897049"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.506, de 12 de janeiro de 1994

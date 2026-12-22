@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c320e642ada423b0cfcb3d4bb14527ed24969f07a2b80315edea527fb406ee8e"
 sha256_texto: "2b4d8c19f55dfbee2b6ca4003f150e19b85f2853d637b660e1cd572f8da9f35a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.149, de 10/11/1964 (item 3 do art. 22)"
+revogada: true
 ---
 
 # Lei nº 955, de 29 de novembro de 1962

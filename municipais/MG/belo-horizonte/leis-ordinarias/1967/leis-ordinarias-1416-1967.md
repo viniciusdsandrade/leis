@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d0716bd0dd66279092c52b004c98491f7ec4fdf3e3d04e56ee2e1915284599b7"
 sha256_texto: "4167bf96b3c1b6947d4014c3b80ec97ac5dc5de28cfada2ec4aef47234b29cb9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.416, de 21 de novembro de 1967

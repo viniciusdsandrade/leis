@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "746ce06717239ca61d7bc7336ccb757bbf7d13497e4368755738d7ddfc938c4c"
 sha256_texto: "9966834c291037befc1264d41110d916f84f3807be8f485924e34e0e46eefc0c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCI)"
+revogada: true
 ---
 
 # Lei nº 5.908, de 18 de junho de 1991

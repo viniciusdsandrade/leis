@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2ea4d58fd275cb09b2cc74722f85582f3af437f342ec2c5856c7adf7695d10f3"
 sha256_texto: "9bfd517adce5752a38b48f651eee4d642f672e8af55410466e20bd80b229686f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.360, de 8 de maio de 1967

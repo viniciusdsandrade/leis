@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "24eafd2133e32866ad4c3791611631d8bc5f70f5da371ee59583cee15a9bd2ab"
 sha256_texto: "82767684fa6fed616433f5e35245c5fce6665146a0cf79493b78de6e178f9f41"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XXII)"
+revogada: true
 ---
 
 # Lei nº 8.574, de 23 de maio de 2003

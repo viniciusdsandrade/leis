@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "646c78ff672e2f542b22ec23fd7689dead0b22f0f09e84c91c6e771935354563"
 sha256_texto: "eb454225595c3f33e4982277da236cd33a8589b48e0b2201d108e01551111a9c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 385, de 5 de maio de 1954

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5f443eedbaa3e4fa75268c3209240b4d0d9096448ce155efae2ddc2a33a4030f"
 sha256_texto: "6c570e983dd904b90aa46d9d98cb21a45875c83a3ce9744a7ff4dfdcb6f39e59"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLXIX)"
+revogada: true
 ---
 
 # Lei nº 2.270, de 2 de janeiro de 1974

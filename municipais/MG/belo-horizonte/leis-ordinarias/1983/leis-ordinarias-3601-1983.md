@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1241c0084736bcbb763182f3219a7e9e4642f983d94c0d990509bab720283a39"
 sha256_texto: "d8be2eca1cd4fc44e864196b32698be4e9520b88d5c484cf71600bda2e7dbac5"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DXC)"
+revogada: true
 ---
 
 # Lei nº 3.601, de 23 de setembro de 1983

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7954bc1659b23f5a2f313d2d32276192e5c106a1f4ad56c25c7543d4b34828a7"
 sha256_texto: "0a56dbd9f943797d04e6c5bb826b9c0e6c4dbbc8d197918df259267cad9a3549"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/06/1995 (inciso IV, art. 30)"
+revogada: true
 ---
 
 # Lei nº 1.011, de 19 de fevereiro de 1963

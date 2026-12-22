@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "382e0171373aae3533ba8bf5dda4c2b7300b5e40921ef38333c4c3ae1e8e7c30"
 sha256_texto: "13470f7487cf237eda0b3e57b8d4128aa34b0eaf2d4517f4ad8bec67f1307523"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, IV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 367, de 15 de dezembro de 1953

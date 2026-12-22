@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74282a7fd7fac84fa6e53ae8be80754170fc41fbf6f8c7919c53c74ac71971e0"
 sha256_texto: "a0b5b806cdc3e1aa9ed905c10547b5a841cb77c5e06724c2ecb4e96541153c4e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.311, de 12/1/2007 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 7.646, de 22 de fevereiro de 1999

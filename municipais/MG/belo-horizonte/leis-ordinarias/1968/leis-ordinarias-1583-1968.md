@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "191ae393d5a68aa6d446f2d4faf739e221ec7639769702c7def740cad39db5cc"
 sha256_texto: "be005e6392bfb6de40406f89ea0f3ed9af65da46714510afb74d9cfece043697"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.086, de 21/06/1972 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.583, de 26 de novembro de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b0ea378a87cbb9243e5cf5b0dff94979a88248d2a7286aea377b24a86151e5e3"
 sha256_texto: "95dc02d4ec17fce0ec5ea4f428c7ccdf0afd817268494d627ad0e2935f4fc072"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.567, de 5 de março de 1976

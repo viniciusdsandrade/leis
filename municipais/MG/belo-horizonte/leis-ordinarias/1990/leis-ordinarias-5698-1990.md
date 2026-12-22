@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8d9b49ac27d09c020d8f5104b7407ab501514dd3867c021a8a3e5cfbbac6ce1a"
 sha256_texto: "a97e5f3522668136a92f07c4d6054b8617e083fefcfe7873c1d0cec528d7cdb0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, VIII)"
+revogada: true
 ---
 
 # Lei nº 5.698, de 26 de março de 1990

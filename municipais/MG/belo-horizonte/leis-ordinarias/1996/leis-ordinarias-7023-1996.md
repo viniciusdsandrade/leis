@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "72ef21717bd8383cc9e4dfdea60cc1aeca3cb8a6d81d231f6f9aaf03f786148f"
 sha256_texto: "f0ec2936e68b4dc7d8ec1243b36a05a6f9cfe05048fa70109a26a6c2d3e3c71c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.330, de 29/1/2007 (art. 26)"
+revogada: true
 ---
 
 # Lei nº 7.023, de 3 de janeiro de 1996

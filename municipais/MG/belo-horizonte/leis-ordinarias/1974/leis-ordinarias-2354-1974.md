@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "311d554ce046af0268ed9d77e6c1fc4568ca7b052e355521bbaa46519408ac49"
 sha256_texto: "cbd1b9cff5fed8e0e3d0549d440da6d6fb76a3beefa8b3397cb42679643efdbe"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XLVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.354, de 13 de agosto de 1974

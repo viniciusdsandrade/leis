@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0335dadc930cde18f743bca030658c34098af5ca1805da0c1964edcb8a5dec62"
 sha256_texto: "711960d672183aa90ef2f4c071aedd1d32807fedb9faa8cb58fd4aa0c78221be"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.836, de 29/7/2015 (art. 43)"
+revogada: true
 ---
 
 # Lei nº 7.099, de 27 de maio de 1996

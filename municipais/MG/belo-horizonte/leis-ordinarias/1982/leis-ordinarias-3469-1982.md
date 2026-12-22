@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "392c0dc71d8ebdc492219c4cf5c6ea86e9495607afd2d0193dc3c19708e929d9"
 sha256_texto: "4cc4e1396aec153015b31b5ee51d539feee0f863512e4c679906275f1611ff3c"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DL)"
+revogada: true
 ---
 
 # Lei nº 3.469, de 20 de julho de 1982

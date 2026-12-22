@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "41b41668e4e8b5bcb2b31ae10de360ed0659096e12bbbda9a1fca84f1a2a21ad"
 sha256_texto: "1f3ffa35fe3a03614a8022d3dab47b00f1caab669a6b904306739d2c861a4df3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, III c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 337, de 15 de julho de 1953

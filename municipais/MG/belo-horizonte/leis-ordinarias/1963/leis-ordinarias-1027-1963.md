@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ac13b2cbbdfd6d9a82257ae04f175d662e44f37f4eb24b41e951c49e2c56080e"
 sha256_texto: "fd379c10703bdaf55c5288be66b3a53dbc31cd0dcf9db0dc4909bcb1ae73bc14"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.027, de 3 de julho de 1963

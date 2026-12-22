@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d5c81f300494faa0db161ccdcfc91a4ff0238536898747b1f161313f901e6ff"
 sha256_texto: "50322e7d1cf382c570161f4fdbc2e8540f420971e0edcf64f2294d9b75075bf5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCV)"
+revogada: true
 ---
 
 # Lei nº 2.387, de 11 de dezembro de 1974

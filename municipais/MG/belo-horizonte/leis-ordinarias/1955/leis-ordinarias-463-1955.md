@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "377c5a1b7a47d59841bb80e33c5803a4658affd830bad9412149e375b382a80f"
 sha256_texto: "71aaa204dd0817b0b5dca7435e00d980c986e1e1c85de57b12f4db4fcffb9889"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 463, de 29 de janeiro de 1955

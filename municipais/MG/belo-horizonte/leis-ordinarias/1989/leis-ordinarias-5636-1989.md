@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "479376cbcabdd129b65bf2c97bdcd7e3bafb2fe706537826b5d4e558d77f43ab"
 sha256_texto: "265b436ad1cd448dbd4148f2d4886bc245420d5b38f9fd831b48759cb75f76ef"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.686, de 14/11/2003 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 5.636, de 15 de dezembro de 1989

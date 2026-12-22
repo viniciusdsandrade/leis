@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6c3f9fc717c578f899a617db763afebe3d9e27b6f65b95ba4b325ef4250bd4a"
 sha256_texto: "088a05d19e792e3a2e77035d71d86174cca60be1cf176d5f1217e2c25d107755"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXXXIX)"
+revogada: true
 ---
 
 # Lei nº 6.107, de 21 de fevereiro de 1992

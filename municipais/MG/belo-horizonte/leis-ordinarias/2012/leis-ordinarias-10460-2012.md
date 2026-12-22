@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fe9b00d9331b8f1f366135c950c2b9ed3688541846f3aef9ec8d3a53cf418a23"
 sha256_texto: "8d142f59c57b6cd96c26b64502468e491c2dfbbb0af304eeda77cc75825c53b0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CCI)"
+revogada: true
 ---
 
 # Lei nº 10.460, de 25 de abril de 2012

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3e8b16e2665c01426769bc726b832c1687451ef92a8d7ae183db8f8426b3bf94"
 sha256_texto: "7df197f0622dc9e281b048bc928bc79621d2b6da8e756914f4bf4a60865d6266"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.980, de 14/10/1991 (art. 33)"
+revogada: true
 ---
 
 # Lei nº 879, de 8 de julho de 1961

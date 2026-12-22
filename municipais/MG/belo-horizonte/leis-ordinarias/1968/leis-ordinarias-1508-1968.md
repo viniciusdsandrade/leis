@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74d424656ef05490ebf800cbc6f072657f7537773efd9af6b39202ee88e92532"
 sha256_texto: "375de1e88afebcf7b95a169f01a5cb84f29db91569107bb95dc1b04bc7442708"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.914, de 30/10/2025 (art. 123, II, combinado com vigência no art. 124)"
+revogada: true
 ---
 
 # Lei nº 1.508, de 22 de julho de 1968

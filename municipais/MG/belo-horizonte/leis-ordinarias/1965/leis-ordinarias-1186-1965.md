@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7fa3cf9bbdbb4ae00234d8fb7b4ffc2bbb9c5c8889a0f26503776d4273958773"
 sha256_texto: "af20e6afab6c45ecdd46c00cb4018f67ae905f2cc51cc42a3ecc0dafcffe3ba2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXVI)"
+revogada: true
 ---
 
 # Lei nº 1.186, de 7 de julho de 1965

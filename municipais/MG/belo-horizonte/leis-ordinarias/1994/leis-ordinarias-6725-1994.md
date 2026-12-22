@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d5c91a1253ba4302bf414ade45ba2cde28355254cd4284251c4c6a011bde181a"
 sha256_texto: "5999005ce1fc1d2564b0b1a5a720fa63dd6a8079390366fe73ced785945b47ef"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 6.725, de 29 de agosto de 1994

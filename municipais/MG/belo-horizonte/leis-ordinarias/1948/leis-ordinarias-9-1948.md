@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a76d8ae0950da382f3134ee9725a76d3d825811b431278c91c0edc278bcca81"
 sha256_texto: "741c9bd55e7c45648a9dd26ac5d2af6101dbb8f5585a3ddfc9718fcf419dd4a9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 365)"
+revogada: true
 ---
 
 # Lei nº 9, de 8 de março de 1948

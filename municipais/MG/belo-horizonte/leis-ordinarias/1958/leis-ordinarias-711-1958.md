@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9da32f077114deda8b7b6411d6e2ae4ac8dfb74a3f1dd29e524faedb2a887abb"
 sha256_texto: "57e3ef5ee9a19f51e5b4ce905dc67966d421220fd3b831be56be9164075a6be4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.980, de 14/10/1991 (art. 33)"
+revogada: true
 ---
 
 # Lei nº 711, de 26 de maio de 1958

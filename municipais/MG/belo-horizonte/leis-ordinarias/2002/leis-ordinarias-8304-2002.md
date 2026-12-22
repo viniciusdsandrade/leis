@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2fab24ccdceb236808e67d28c031aabad80c431cbcafcd6c1e57572debaaeaec"
 sha256_texto: "abf798a10113d0c466423ae2fa585751da112f99c7cd6529fe44b97b93942829"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 16/1/2004 (art. 7º)"
+revogada: true
 ---
 
 # Lei nº 8.304, de 17 de janeiro de 2002

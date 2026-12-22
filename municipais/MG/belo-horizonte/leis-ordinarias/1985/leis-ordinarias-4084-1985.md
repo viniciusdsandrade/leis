@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5167b152402b443aaa6de924793d3cbf4eb10d17c660c7499f6248e51a0efe91"
 sha256_texto: "0b3d4edf727f40be7bdcd86d83c861b6d060404299850f4204775a17572be347"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.084, de 23 de maio de 1985

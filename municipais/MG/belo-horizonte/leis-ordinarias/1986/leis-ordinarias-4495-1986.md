@@ -15,7 +15,8 @@ sha256_fonte: "ce7bf23674c5444547102761ae80aa7d3e82a1a5e6a396374480a45834a5d7cd"
 sha256_texto: "287a985bb54cd0f4bea3678d71643cd3c2768a9009b6951bde5d83e76c478d93"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o desenho do modelo a que se refere o art. 2º"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.495, de 9 de junho de 1986

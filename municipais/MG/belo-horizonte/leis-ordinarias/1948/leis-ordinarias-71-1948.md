@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a7b0aa7bd86967b7a73d3e19b5a4480e6e07147eb2814cf92e34d80a3231a296"
 sha256_texto: "46662676bf2dc23fadc83a89551af1786ddb2ed6514a185ee58d12b1bda1c401"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.341, de 22/2/2007 (art. 25, I)"
+revogada: true
 ---
 
 # Lei nº 71, de 28 de dezembro de 1948

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5a066b45e995197429333f9b3b2240f20ded3a3dee3dca8e072b21def9ba3de4"
 sha256_texto: "930e553ef6b3e24eacaa474a8a5239baf7d906232b02ab0ea740b87f94c62653"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.884, de 12 de novembro de 1987

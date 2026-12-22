@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8ca22258346ab9633e3685c89de373266719e35c574dcfb86f380eda0611723d"
 sha256_texto: "a9bde0ad60dd6da9bafceb77afc6143b86248f8b057842937a3d5d7e0270fe06"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, IV c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 830, de 3 de junho de 1960

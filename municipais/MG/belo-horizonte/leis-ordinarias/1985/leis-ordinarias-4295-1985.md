@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "395fe996ed583549199fae74a1d12cc0f2890692322e431cf8e2ae890c0c325c"
 sha256_texto: "a45f15d3f2b78fe8bf57524a95c258b08cb5c1b16a4f08197640145645cd19ea"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXVIII)"
+revogada: true
 ---
 
 # Lei nº 4.295, de 16 de dezembro de 1985

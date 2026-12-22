@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a62bc0a3efb1e03d894fa3fe792b4f83e4a9ea1a942ac92578efb5443abf73ab"
 sha256_texto: "27e4e5589f6efef4e678df82ba69e1fb5ab395348bb53e94f852066b5468963e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 387, de 8 de junho de 1954

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d152b18b74e524f95aee286b3f874e7c82a5647265d7bba815d31db3b50bd0d8"
 sha256_texto: "68328eea6e67db328b8c658de925d0721a65c7eb1201c0dacd996a50e2211920"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.425, de 15 de dezembro de 1997

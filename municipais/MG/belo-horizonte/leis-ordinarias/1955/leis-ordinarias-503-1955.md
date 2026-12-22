@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a2af8a02a42f8b28374dfc7098a5834972fa91a7ab736e49c8e2ed53b5e7447b"
 sha256_texto: "33aa81a1b9b02424c20c9972316582913ddf8cd6d125fc62298cf583380d6ddd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.978, de 16/11/1995 (inciso I, art. 9º)"
+revogada: true
 ---
 
 # Lei nº 503, de 28 de outubro de 1955

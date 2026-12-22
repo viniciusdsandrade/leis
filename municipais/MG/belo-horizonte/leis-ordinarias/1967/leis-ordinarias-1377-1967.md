@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "641589adbd9874e2d90a32f043dcf138486059524e8e300f27b82cc19b82bc59"
 sha256_texto: "eec399104d8014d6c9d5292886cf99cd0bcf5fa6afdf8b121c5ddbc556cafff8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso IX do art. 333)"
+revogada: true
 ---
 
 # Lei nº 1.377, de 4 de julho de 1967

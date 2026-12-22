@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "178cf5600e02d463fd74bc64dc67b2f7b42572fde5eeffd824ed86cf9f89b5b1"
 sha256_texto: "fd9e52091531fcedeaeb66abfd96926fa81b8ea028b70ff9a041a0749a8b72a3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução 18, de 26/11/1954 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 3, de 5 de janeiro de 1948

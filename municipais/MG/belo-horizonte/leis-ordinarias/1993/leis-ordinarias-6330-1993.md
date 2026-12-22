@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f95a8a7230ba9afcb2ed9ad633afe7eab091940086951e4a8d31df66874cb3d0"
 sha256_texto: "94552af856f287e9bc0b72c9cc7568207248cb83aa02708a41a3649ddc1d1384"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.119, de 26/8/2026 (art. 6º, I)"
+revogada: true
 ---
 
 # Lei nº 6.330, de 25 de março de 1993

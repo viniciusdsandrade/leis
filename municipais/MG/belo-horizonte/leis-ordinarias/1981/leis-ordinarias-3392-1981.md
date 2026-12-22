@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3de342f9a7d8691ec4358d7e70bf8b711bfc3156da1429c6e6cd6b02d85aab99"
 sha256_texto: "830c517ad63fd9b6660fc37f0c4e81c82c3fe5947c3fb41b9057e52fdaad3348"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.392, de 23 de novembro de 1981

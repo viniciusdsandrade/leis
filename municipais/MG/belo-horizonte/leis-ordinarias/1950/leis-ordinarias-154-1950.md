@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f7e6c858f9fc39cee1609836f0a1d642861a0df02c2922e39f8d014e85ec108e"
 sha256_texto: "adb7c5965beff517e3533dc6f87b7d435d3e5d294b618b84765311a32d30c560"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 495)"
+revogada: true
 ---
 
 # Lei nº 154, de 17 de julho de 1950

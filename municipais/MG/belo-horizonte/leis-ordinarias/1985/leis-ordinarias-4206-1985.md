@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "594a09192a296c178dc08b7a33735fd40332518bdfbe89bc3f72f622b8f330d1"
 sha256_texto: "c9d812debb3adb39fb10a19f4f062694e03cbc5fe24ae1d1f86a96df7a1ddc40"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XIV c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 4.206, de 14 de outubro de 1985

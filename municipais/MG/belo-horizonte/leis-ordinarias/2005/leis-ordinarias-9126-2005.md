@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7012c249db987fd495f5e1bb43ef6b93680f958232467a9055bd21eaf812c84b"
 sha256_texto: "96356b82a453c2961d986f2559adc2d1c21df992a70c49e25161a95d54d4e7f5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art.106, CXXXIV)"
+revogada: true
 ---
 
 # Lei nº 9.126, de 28 de dezembro de 2005

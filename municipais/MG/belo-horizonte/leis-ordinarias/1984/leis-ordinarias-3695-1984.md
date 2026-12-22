@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "34c9bf805324802a552d3f07ca2fabd24fffd4a5e4397fddb86ffdef4dadc7a0"
 sha256_texto: "eec0a1c226b5fd9bc001d9bf65d97998cd0d873ad6e05257cb1e2047274e4eb0"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCVIII)"
+revogada: true
 ---
 
 # Lei nº 3.695, de 16 de janeiro de 1984

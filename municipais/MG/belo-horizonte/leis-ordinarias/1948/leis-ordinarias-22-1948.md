@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c24901af1d3049af1e333f9caa46fc27097c9aea578e51d9078c664ea689a597"
 sha256_texto: "5fca77ffb48fcc52f4810fb9c5574d4e857a3dfe5903e515295eab20f04e5a1d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 377)"
+revogada: true
 ---
 
 # Lei nº 22, de 4 de junho de 1948

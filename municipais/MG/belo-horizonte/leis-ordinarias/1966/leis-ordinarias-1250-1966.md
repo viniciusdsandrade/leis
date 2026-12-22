@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b28cf49f7500eb8d2474137c92747143507e43b664b203b8cb71d1bf1f9903b0"
 sha256_texto: "24327889d3f2c75c1ce0c07211ae5995224f4990632df5e1786ccc3ebf61b866"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.250, de 21 de junho de 1966

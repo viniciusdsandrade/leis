@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a48f4776f7185c26ad61874505ff102dfbeccefe96fe7c436b9c6d373bc2456d"
 sha256_texto: "979e794451c6147aa99dc0fbfd4338e4523fd896fcf2f23c7dee9d0036d0ae5d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXVIII)"
+revogada: true
 ---
 
 # Lei nº 1.415, de 17 de novembro de 1967

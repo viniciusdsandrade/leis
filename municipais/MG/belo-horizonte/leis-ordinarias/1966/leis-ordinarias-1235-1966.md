@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1267321ae6a44c01e651c61cf928376f1d2846f2f0e2df1aecc06e5fe37e8061"
 sha256_texto: "5be145800f45f2fa23b0e6c040cf4741cb0bbe4926718feaeee56a823553ebb2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.235, de 22 de março de 1966

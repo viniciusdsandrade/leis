@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8f13963329a1186bd6538057ee41f8afb97ccd0f9fd6820fb5a017227f0567f1"
 sha256_texto: "09c16fdf3f9cf97df9a858ac857110a652f3547e18190b12f731ba6574a6fd90"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCX)"
+revogada: true
 ---
 
 # Lei nº 5.958, de 9 de setembro de 1991

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d53df202df741d7b311e12d9d0c26aef67dfbccdb881c01d79b94d669c8ae219"
 sha256_texto: "d45b79baf1ab3424d5204fcff5ab4533b24efbe3e6d04ba7fd8613e56ebc2c32"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XCIII)"
+revogada: true
 ---
 
 # Lei nº 8.401, de 28 de junho de 2002

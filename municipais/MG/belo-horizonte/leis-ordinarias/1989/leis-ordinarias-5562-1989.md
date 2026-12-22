@@ -15,7 +15,8 @@ sha256_texto: "9f341499d33b1aa22e2e9c19c2e7db3a2933801daca85256e18c9b3e8da7b6e1"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1989-09-01"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, III)"
+revogada: true
 ---
 
 # Lei nº 5.562, de 31 de maio de 1989

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8353a55f34436abb2a3ca2878ece841603e06eecffde1aefaecbd62d34b402a7"
 sha256_texto: "7bb3adbbd1d0cfd707b56c1c9977f565a2226799b499e7072e9525c273a22c5a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, III c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 772, de 4 de abril de 1959

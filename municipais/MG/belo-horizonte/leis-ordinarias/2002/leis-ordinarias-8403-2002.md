@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ddf5e8922b2f4e55a1731ba225b138099fdf267be635f64d97955833d0075cf6"
 sha256_texto: "a772f75e7add4790740b1c1fbe9a8a2e81eeed4d20e50e9f02c45ce02a42acf0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, CIV)"
+revogada: true
 ---
 
 # Lei nº 8.403, de 3 de julho de 2002

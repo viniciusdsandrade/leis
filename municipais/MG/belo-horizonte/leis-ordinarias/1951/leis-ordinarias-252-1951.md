@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "345ea800bfcf238983826a4e8b2f95630d81807c2c0b06bfb46876148797c49f"
 sha256_texto: "5e0971005a981a6f30140cf6dba9d385c912a8ab0a9657ad1594a39b33d09bc9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 18, de 27/11/1954 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 252, de 19 de novembro de 1951

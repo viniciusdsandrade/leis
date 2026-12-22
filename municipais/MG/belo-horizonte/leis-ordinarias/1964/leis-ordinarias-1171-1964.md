@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1246875eca3d0241c18313a4c124ca69e6dc39ea7c59e61f2d59eefc9983f156"
 sha256_texto: "27fb52be96970012f351b61ee2c3a777cdccc1ed8cff005e06f51c676031bf14"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XCI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.171, de 28 de dezembro de 1964

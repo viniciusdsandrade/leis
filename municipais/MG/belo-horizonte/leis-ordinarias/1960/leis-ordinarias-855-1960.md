@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e86a4be6e26b61b3507c32a03e540bc0a1ea3988bdbfa526644deba4c23c4045"
 sha256_texto: "80f4ad14e97adf2018b3d3aa1dcb4cead997963e54f9e922ac20bb8c94d462b6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 855, de 23 de dezembro de 1960

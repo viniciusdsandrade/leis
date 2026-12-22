@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e9bb1a1c72cfa3626acda325dc1a92730e05b3cc9e75dce40dabb509ecca5d6f"
 sha256_texto: "939bcbf551fab339913ce9dca52a07905862f8b7552c4711b4b40bbe58589973"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXII)"
+revogada: true
 ---
 
 # Lei nº 1.682, de 27 de junho de 1969

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bfa80f94fafaf5c4f8f2561bb34032aea774e181854910f004bc931e8fac1ae5"
 sha256_texto: "7b34a9e08bb93eaee30025caf8a06aa3859e9ea6b8d31cf5f4491fe2ccad8667"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXXXV)"
+revogada: true
 ---
 
 # Lei nº 5.145, de 20 de junho de 1988

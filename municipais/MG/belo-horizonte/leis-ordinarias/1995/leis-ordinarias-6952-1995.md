@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f62ad4e6c7977c6e3aed6a08705c3d0fa34af34b4ec975f81927760019a4023"
 sha256_texto: "ed423ed1bf5468705cac20488a3a215b3ca0e91ac9441fa754d5ae7d16d97a7a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.107, de 27/10/2000 (art. 3º, II)"
+revogada: true
 ---
 
 # Lei nº 6.952, de 6 de outubro de 1995

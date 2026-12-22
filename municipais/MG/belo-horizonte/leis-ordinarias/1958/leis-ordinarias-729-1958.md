@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7624c36654b2277a090ca2897ad73452cd6074885e743d9cd42b61db9b14f4d3"
 sha256_texto: "c14e0b42f63c6ac1baf5d6a82059926fb09b4d2d39fff5c832647a0cac0310a5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.851, de 17/04/1995 (inciso I, art. 8º)"
+revogada: true
 ---
 
 # Lei nº 729, de 30 de junho de 1958

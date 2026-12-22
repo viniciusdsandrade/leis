@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3d5de67fb5779ddb2cdaf896d6e73374647ae115be0dc10de4fc9578a23ec2fc"
 sha256_texto: "dafc0fff600c71f9369f1cdfbf76b2f621391be35d8cbac52f6ffa4d9b710f87"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CVIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.448, de 1 de fevereiro de 1968

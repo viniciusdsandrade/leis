@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad7101099c17c0f012e7c5dd4343aa3eabe09d8f371b6ca7c109014e27ec866e"
 sha256_texto: "80e2e434493d005f591c4c30a9654665f5e6c1675e878e7c893994306fda5ef6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.783, de 6/12/2024 (art. 24)"
+revogada: true
 ---
 
 # Lei nº 9.326, de 24 de janeiro de 2007

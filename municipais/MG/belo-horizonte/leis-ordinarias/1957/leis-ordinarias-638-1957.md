@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "11b9c0fed17e53cc5df0d581b6a101ed25c4aec91fdd1824ae439e820dcc6ba6"
 sha256_texto: "4f31e48a5724bd9bc265079229ce06df0ef9f68cd22641e149d4ed72b15983a9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 638, de 30 de setembro de 1957

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c82f3367474ac7888a40fe53eda1d7a08832efa26406702e2fc2c05a8cadecf0"
 sha256_texto: "b26878729b43ad2c8ae673f49868938563bc35938801db051391edd7cb1c929d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXII)"
+revogada: true
 ---
 
 # Lei nº 3.111, de 11 de outubro de 1979

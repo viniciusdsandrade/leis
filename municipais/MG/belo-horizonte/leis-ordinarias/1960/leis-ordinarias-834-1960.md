@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a26e781c974cd0bbd4a51268cff76d3e679b60e326da54c3e7b50827f2e947e"
 sha256_texto: "566fef5f28ab907678553eb7c770b7a4247481a9ddfce41e75fd2b61ffa4796b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 834, de 27 de julho de 1960

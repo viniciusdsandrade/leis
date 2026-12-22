@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5fe01fffa3582ce267a5c4840b8ec7513ccb819960776faa71370ca34e1e0a99"
 sha256_texto: "87ef7a2e6d7ce5a34efbaa58d4574efc60e5cc8ab0e627264adfc418f1b621a6"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLXI)"
+revogada: true
 ---
 
 # Lei nº 3.927, de 2 de janeiro de 1985

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fa96b25caf3c23522d8e043356973b278c5b4757ee7773e114963a1e523c2f4a"
 sha256_texto: "67bd59beb1334aa7f72dded23a344a27f8e9368ec2828c9a8be3041cfb727fe6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso III do art. 333)"
+revogada: true
 ---
 
 # Lei nº 777, de 13 de maio de 1959

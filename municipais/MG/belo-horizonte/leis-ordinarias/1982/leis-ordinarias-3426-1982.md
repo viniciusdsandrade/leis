@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8d00f4c2a8e741dcdcb5040daf610aad2898a7a6f32dfdd581258c0aa3f80642"
 sha256_texto: "375c05f71bcc0565cd2e8d80178fe007b3e42ad5ee78da96da6d29fba415c4d7"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXXXVIII)"
+revogada: true
 ---
 
 # Lei nº 3.426, de 24 de março de 1982

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fd9c9ede15f12e19d45da0d6b8274a8c7b73b87beea8cf679a2e2a4d8593571a"
 sha256_texto: "9b16a74ccd2af5269b690fd25ac34bf51ae88cdbf229a6623dbbe163c9d5fe31"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 960, de 7 de dezembro de 1962

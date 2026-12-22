@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "be40e42fe84095a4c0857c8158af0dfc0049af82a0093aa3674c228ececcf645"
 sha256_texto: "8599eec8d7f8b462c0675040793357072a0b7cf648ded57824a1a02805d77f9c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXXVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.180, de 8 de maio de 1973

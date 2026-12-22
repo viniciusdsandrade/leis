@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cbbe5fc3666f079974c087a77c1482cb934345d819892f3ffa136476645513d4"
 sha256_texto: "38cf9c32de4481c292f4ecb3efca4572f94092bc37a20f52ebf628234931327c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.862, de 27 de fevereiro de 1991

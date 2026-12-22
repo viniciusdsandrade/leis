@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4374fdc4b04c2ab4faf4b97189afa546bbd0789106cbf81b350be576204f075b"
 sha256_texto: "1276dd2f8e7ad916dc7c445841faa6f1f508a78811646cdec976f987f58d6bc8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXV)"
+revogada: true
 ---
 
 # Lei nº 8.003, de 11 de maio de 2000

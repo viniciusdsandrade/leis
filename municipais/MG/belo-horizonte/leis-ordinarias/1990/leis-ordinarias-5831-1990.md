@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "419c79645cdf88345adaa0707070b71724053ff70f5fc52373cad79e775ff81c"
 sha256_texto: "128427410b6d331eaa80f0f115300af4146c0848cfe2dd8eb25ca105bfdbc2a1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XVII)"
+revogada: true
 ---
 
 # Lei nº 5.831, de 4 de dezembro de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6c257b9d55a2f7231ec3e95f6937d0f3217446ca209bee5af494c8e04be15577"
 sha256_texto: "64887aec6a817eeb82cd7fd091cb138f2502cd92a996ec28429307af66c9ad84"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXIII)"
+revogada: true
 ---
 
 # Lei nº 996, de 29 de janeiro de 1963

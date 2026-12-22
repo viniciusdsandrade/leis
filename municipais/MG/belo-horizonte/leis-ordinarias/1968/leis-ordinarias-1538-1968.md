@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1cac6eba550cdc8580fb78347f2c02c3a7ab3eb098364274b860eeb7ca1bff0c"
 sha256_texto: "07d19814e9685f1f4ccbc88c47c2d49df45e1bfe423c9367894b604ed87087f5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.675, de 30/12/2008 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.538, de 26 de setembro de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f2f4d73834ebac6d6c217574a74dff4dfbfb1c45c2fd1abca17c7348ad53c453"
 sha256_texto: "9efe65a834ec0d7dd2ce1c86a914259903fa535de744a9a613064db2a8aea0fa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, VIII)"
+revogada: true
 ---
 
 # Lei nº 888, de 29 de agosto de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3e72e84c281c3f8fe62767f720dd16c825e0a63238cd355ce7829dfbcb7c2555"
 sha256_texto: "eb23257e5ecd48a542e3a0a7889ccffceb81ae862f8b98885bee12d65abedf83"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.172, de 2/10/1996 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 4.757, de 16 de julho de 1987

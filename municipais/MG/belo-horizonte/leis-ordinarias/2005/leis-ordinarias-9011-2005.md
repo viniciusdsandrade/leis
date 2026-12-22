@@ -14,6 +14,7 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "be72ae1ff8584b54249a02355e421452c33d25a6bd14c9b2778b58a4313cd86f"
 sha256_texto: "7f7278510a99f3ff570f4cdd9c06892301aafc369f98ad430caa3508f3a106c9"
 baixado_em: "2026-12-07"
+situacao: "Parcialmente revogada pela Lei nº 11.065, de 1º/8/2017, exceto o art. 109; o caput e os §§ 1º, 2º, 5º, 6º e 7º do art. 121; o caput e os §§ 1º, 2º, 5º, 6º e 7º do art. 139; e os anexos III e IV (art. 179, IX)"
 revogada: null
 ---
 

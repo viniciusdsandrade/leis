@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b404844dea276ba08ab611f146e70b5e3008d38bfb98b34f04de1675edfc96c6"
 sha256_texto: "5b3c9b285d14984ae53c27ade3f7847ba68c1f9d71f357071b8c7d785d4c208f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 890, de 1 de setembro de 1961

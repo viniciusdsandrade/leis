@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14b80fb341783ad843bcaa59e35505ab93f26c25dfa05b177b75e983efce4360"
 sha256_texto: "84f4903f5912640453310ae75609edc76773ab568721c7ecc5f0f52414f7b106"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.219, de 12/8/1988 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 5.023, de 23 de março de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8ee1223a3c9eb7fbbb0cfdc8db12b33838156c256c558921e5c4f1d515ed974c"
 sha256_texto: "cebcf14d1773b7b50e17a01c689856497b4046099bf5472aebd37b9f1e008b35"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 436)"
+revogada: true
 ---
 
 # Lei nº 89, de 22 de junho de 1949

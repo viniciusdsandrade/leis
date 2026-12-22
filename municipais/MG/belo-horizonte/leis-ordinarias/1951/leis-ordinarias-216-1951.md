@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "343ef29f4a55dbd202f0eb3eb7a7ec7563e1cd6b9ad6d69c3165a8e46cec982e"
 sha256_texto: "f0c9a72430daa806a3722705e4d13a169e6c46319ad61ae43a725ae274a82fc5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 555)"
+revogada: true
 ---
 
 # Lei nº 216, de 20 de julho de 1951

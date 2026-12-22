@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "704c700661e861c6dab3ea7b4aa3c80466edfc38446de8c1a66a52994102ceda"
 sha256_texto: "fe2e935b021d7bf1f5f1fab2bee304b9de2e1feb4f22a7e2cceac4e7d5b6f337"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, III)"
+revogada: true
 ---
 
 # Lei nº 6.530, de 2 de fevereiro de 1994

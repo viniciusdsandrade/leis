@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a26d3608fab2437d25409c0785193a9fb2a8c6677f3fd9d73df11d169cae4a24"
 sha256_texto: "33b396930b640e6a8b7be929cbddf172973de3a01320d16e2ece31d9cff35888"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.036, de 14/1º/1972 (art. 15)"
+revogada: true
 ---
 
 # Lei nº 398, de 8 de setembro de 1954

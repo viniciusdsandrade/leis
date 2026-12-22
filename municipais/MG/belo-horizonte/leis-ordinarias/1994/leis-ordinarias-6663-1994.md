@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d2d5d46451d76e89f8d9d3a72a8f66ca117dce1f1e669fcb6a9dcf529fbd4665"
 sha256_texto: "a89513fe904e61a6aea23aeb11247ebab937bf1c2223bf414886869944ddb5f5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.663, de 21 de junho de 1994

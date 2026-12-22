@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0cff3bf01598170663b1bb3e8d6003f8403d544ce221333992df27ae11da203b"
 sha256_texto: "a3237d948a28eec934b564dabd038efac89de69152d1a8b6e4abbaea03753f93"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.590, de 30 de outubro de 1986

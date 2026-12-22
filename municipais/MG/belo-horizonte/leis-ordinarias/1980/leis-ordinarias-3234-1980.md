@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14412c1382cd0d5a5d174e3e4406d6d031cc59b2906352caf060e607d517596b"
 sha256_texto: "02fbc85ec41c61462fd35e8a7b4ad33760fce20227e1cd53bb58a72fa6fd9bb1"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXLI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.234, de 29 de julho de 1980

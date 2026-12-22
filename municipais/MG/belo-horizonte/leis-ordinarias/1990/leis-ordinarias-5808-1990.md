@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45c5d4aa76679ba69c728a39f82d8492037f4fc4bbadff4e72bff2e9e8e142b3"
 sha256_texto: "3899f655350b2fbf19b3abcfc835d442cab657f53bba7eb605b194fd415fb457"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, X)"
+revogada: true
 ---
 
 # Lei nº 5.808, de 8 de novembro de 1990

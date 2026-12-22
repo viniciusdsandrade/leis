@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "090bc952acc32867886acffce602d2eceb8cdb88e3fb143f2ea565dd64998f81"
 sha256_texto: "d53941fa262850fb803457e49c21180e0bd8063fe8af9e4dadb25c408a13756e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.254, de 8 de julho de 1966

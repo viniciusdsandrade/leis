@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8f0163a4dfa1b337fb98829d5a1926da3fd1bae1055d37768405412fa6f9e197"
 sha256_texto: "d842f00ff3c4193103f07b46142280136f851237343275ae9515ffd452b2907c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.317, de 12 de janeiro de 1993

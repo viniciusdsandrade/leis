@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b7ff86240044e3109d9a575292e0768fff5703e63f7186484a37e0b1a24d00cb"
 sha256_texto: "63f6abb262de76ef3c95bca84d9117cc10860fb7ff82aa7e343e0a5cb21449bc"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCIV)"
+revogada: true
 ---
 
 # Lei nº 4.197, de 8 de outubro de 1985

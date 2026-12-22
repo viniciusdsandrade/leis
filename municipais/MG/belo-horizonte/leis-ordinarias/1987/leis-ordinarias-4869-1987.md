@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bbfb0e72b61a38d779128b8bb72933920f6a5ba623595c99d37b7805edf22b8e"
 sha256_texto: "793d0d79654a9d4bcf8e7a74884ca23c179a910dbd7b0e0b2348ec679b256c56"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCLXIX)"
+revogada: true
 ---
 
 # Lei nº 4.869, de 4 de novembro de 1987

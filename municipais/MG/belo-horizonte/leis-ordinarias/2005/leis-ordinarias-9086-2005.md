@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6eca402fec485d7e247f288e082fb3c6160da24f3c6fa300d4c185d84ff270e9"
 sha256_texto: "63a3e68711c5e8fd832ae200abd359f502a27cb13e8c780d45332a3f6f9ca715"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.003, de 25/11/2010 (art. 17)"
+revogada: true
 ---
 
 # Lei nº 9.086, de 18 de maio de 2005

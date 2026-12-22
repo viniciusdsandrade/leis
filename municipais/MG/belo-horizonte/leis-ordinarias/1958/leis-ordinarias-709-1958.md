@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c950ac8dba5b0ac5da97f53ce0d39c18565892f0941c5f104dd50d4c1ea62fa"
 sha256_texto: "33c998dd0e4a2f3c1d45e22386a815ebc6e3f26070d2e3ab221adccdfbd6b82f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 709, de 26 de maio de 1958

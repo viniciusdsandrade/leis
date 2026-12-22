@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "955236f03874eb58b42d77bde189680fcbe7af91c046272a8fc144975e930a15"
 sha256_texto: "514d38654337cfdd955303bfda82fa1fd5dedcdcdc8f2ae20a9850e600ab4b7e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.295, de 31 de dezembro de 2001

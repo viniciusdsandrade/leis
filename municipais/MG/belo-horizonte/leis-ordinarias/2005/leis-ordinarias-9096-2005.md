@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6ed0a8391bff92fa5422fc35e00b67f4cedbeff20dd4c75efb6c2254e69e5dd4"
 sha256_texto: "362ea6a782c7980f94932a6c125bd4794a1949031e1962793c6db07a6dd021d5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.362, de 29/12/2011 (art. 162, I)"
+revogada: true
 ---
 
 # Lei nº 9.096, de 30 de setembro de 2005

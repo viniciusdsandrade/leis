@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e4b28ef9ad1bf97b0c00ecccbc0017a9d9c23363f61777ded6447e29978ca6ac"
 sha256_texto: "6e2c5268f529ec088a40ab0dd7f42b126715f5901ed4d340a831e3c9f256e800"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 892, de 10 de outubro de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "49abfd3cf7cb94dc33cb18f14b17461fc990b0812297c11bcd9b6e636c4dbbef"
 sha256_texto: "e4a4c82294da368bc09f84c77de3f08eb5d16caa63bc31a5d348bce7672f2d80"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.420, de 08/01/1975 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 493, de 19 de setembro de 1955

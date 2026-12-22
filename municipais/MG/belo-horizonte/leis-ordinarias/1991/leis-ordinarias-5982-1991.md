@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4d709482da09fcedc9095986b44012711fc43590b0899b442289c51e036bea91"
 sha256_texto: "bfac7216d40237f4586673957ba413509b1b05181eeebd53de81a0f5fe05b527"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XIX)"
+revogada: true
 ---
 
 # Lei nº 5.982, de 18 de outubro de 1991

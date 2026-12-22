@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "82ef759080f32bff18da7749b4c7379774b194e41eb0b0c0b71ee86f4cc9cfec"
 sha256_texto: "d3545e894ee201b35540f73c85523dcb076d7ef6b0ebf81bba0f80ab2ca94031"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.578, de 18/11/1968 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.283, de 14 de novembro de 1966

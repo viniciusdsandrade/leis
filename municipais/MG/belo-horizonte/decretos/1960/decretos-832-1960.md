@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0e8bb27fa1869002811c893e6de54876c174eb99f36cfb2daf18c273e53b6c36"
 sha256_texto: "3e1f4b4124dd2acfe53f7106ee315bbdbab2edabbea5e5c5df9512bc104d83b4"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 912, de 24/8/1961 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 832, de 3 de junho de 1960

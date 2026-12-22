@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ecf6dc5d11c0ac6e6302b5aa46ce9dc6cbc7c2830bcb49130af39bd9e8ea20d4"
 sha256_texto: "37fd5334a3fdfa3dd179d4cc4476c73f0c44b054d4021e968abbb843c3d2d7e3"
 baixado_em: "2026-10-28"
-revogada: null
+situacao: "Revogada pela Lei nº 12.062, de 30/6/2026 (art. 46, VIII)"
+revogada: true
 ---
 
 # Lei nº 11.747, de 17 de setembro de 2024

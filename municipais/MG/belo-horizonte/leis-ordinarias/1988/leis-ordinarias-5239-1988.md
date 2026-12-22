@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "de3e294e13649fe6672739c08135e5e4de00f3e15ab4b36651362b54d9b15840"
 sha256_texto: "7652eebb314122ac5e95381d3ae6bf9162fb47ff392519965f3666d685d400fd"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.249, de 28/9/2006 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.239, de 31 de agosto de 1988

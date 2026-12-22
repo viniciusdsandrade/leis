@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f78fb5127437ad7a8f25c028b13cd7d9fd8222b038a4c31aee78e0252977c2d0"
 sha256_texto: "18a7e356e5bbae025f217b50d44304ec5269ed08f2d1fe6e687f6049d40b3b39"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º,VIII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 1.234, de 8 de fevereiro de 1966

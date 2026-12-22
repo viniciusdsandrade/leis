@@ -16,7 +16,8 @@ sha256_texto: "4109a22e65957486cb7d017bef6a88aa6dbbc97f252efb9918bce4445af66e3f"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2007-03-25"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDLXIV)"
+revogada: true
 ---
 
 # Lei nº 8.784, de 25 de março de 2004

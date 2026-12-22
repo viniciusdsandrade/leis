@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96f9e462ba19207027acf3565596fb8d96ee31d5c80c2933b845221784945fb1"
 sha256_texto: "d09edbb6da427fb8c576522096edae5ae9a7a97d389ee6b77fba21af824c6d5b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.341, de 22/2/2007 (art. 25, III)"
+revogada: true
 ---
 
 # Lei nº 7.848, de 21 de outubro de 1999

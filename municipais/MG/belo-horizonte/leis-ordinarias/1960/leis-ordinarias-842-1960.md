@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c3eb95842f64a86525fc04c259144257f97de57f351521de1da3b81dbfc170e"
 sha256_texto: "c790618e6e543010598b39ad86b4858502b00d3a0c6369d7552be3e1a72a5a61"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 842, de 20 de outubro de 1960

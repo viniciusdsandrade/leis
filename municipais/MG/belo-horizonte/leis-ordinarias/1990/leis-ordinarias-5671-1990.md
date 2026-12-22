@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "df0ee7781f7cd34c442e35bc0d136d29d1d3e27fa7eebeeb2dce44f2ae3c18fe"
 sha256_texto: "d6fdb560d85010ec79584ba29cde170825886342eecd9449a8dfbe7805b67534"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXXIII)"
+revogada: true
 ---
 
 # Lei nº 5.671, de 15 de fevereiro de 1990

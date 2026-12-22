@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "830b98bd34f2de8b2ad1a0c885868fd3d1f54888f8ecd8757b20cdd325ce3144"
 sha256_texto: "aa0916981664f37017001d669a4ff0b971133c1b5c2878e7971d38bcbd1b4320"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XIX)"
+revogada: true
 ---
 
 # Lei nº 969, de 27 de dezembro de 1962

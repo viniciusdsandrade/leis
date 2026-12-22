@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8c1f2fcc5883b06343866adf6afca13dec5c817791bf62265154ec517ed251b5"
 sha256_texto: "988e664be3af3b7873cc88313c31d67252ef9d312b1e900cf7b5304c1fc9227f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCVIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.785, de 2 de abril de 2004

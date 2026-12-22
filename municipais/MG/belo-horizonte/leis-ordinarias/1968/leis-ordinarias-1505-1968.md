@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "af433a56668f579c3c6f127a2a97aabbc3e7d2718376ee377aff56e74baf70f0"
 sha256_texto: "494745714fda996d8917d9e8dbdb6ebf8a9f537329c994f2847c8b18a4d9f03b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.669, de 23/06/1969 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.505, de 18 de julho de 1968

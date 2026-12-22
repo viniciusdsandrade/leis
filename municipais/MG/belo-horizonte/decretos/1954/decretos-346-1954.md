@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ab5dd0a8c87de495dcc85219a93606f34f9dd2cda806f889ee7d9e784a23b3c"
 sha256_texto: "e59d672fb3d31361f99667f0fd66d69e8b67240ee303ea2db32783f3e3cfbc19"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 454, de 16/12/1955 (art. 70)"
+revogada: true
 ---
 
 # Decreto nº 346, de 23 de novembro de 1954

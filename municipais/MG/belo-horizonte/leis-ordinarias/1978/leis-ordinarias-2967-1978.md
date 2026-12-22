@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7db43f23e9d307e146a0801aa7ab2fc084a12ab38062def3f5995d97943481c5"
 sha256_texto: "8145c4d4186e236baf03b288421c2db9f0e0c7087e31818dc2a89d526eae61c9"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XIII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 2.967, de 31 de julho de 1978

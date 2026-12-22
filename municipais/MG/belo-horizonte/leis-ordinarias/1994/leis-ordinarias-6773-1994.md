@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b70da5038a61ba10eaa7a2f513b4a0ea663337bc04e101aeae492271157ff85b"
 sha256_texto: "5be6f220975d6d226e359714169f15a443a038f882576cc489527e5dd16c048c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, §único)"
+revogada: true
 ---
 
 # Lei nº 6.773, de 6 de dezembro de 1994

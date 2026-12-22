@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "87153caefa411233e328c6d710a6d653eac31783e0bb7e742cd0120a5f8443f1"
 sha256_texto: "fc8f212d6e513d1539cd4b1705c611375aac0c4b35c351993abcd2996a754a13"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 1.535, de 12/4/1967 (art. 5º)"
+revogada: true
 ---
 
 # Decreto nº 857, de 21 de outubro de 1960

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "75ecc7cfe4a9317533bb0fddbd3c93f2e23334b35b99acc2362c1bec0ee7f255"
 sha256_texto: "20b937b3fbc9ec973e6f2b64d00bfa5c532a7f412498ea16f2e612eb9ef93c4b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 538)"
+revogada: true
 ---
 
 # Lei nº 198, de 27 de abril de 1951

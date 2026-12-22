@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "10bbbb738f98e49191cbb6fff74a66eab51f58d538cb053e174c102e809efc5f"
 sha256_texto: "7b7330715205da225888823719156083cfcb2d4902312b745e1ab6d12ac27898"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XXII)"
+revogada: true
 ---
 
 # Lei nº 6.521, de 26 de janeiro de 1994

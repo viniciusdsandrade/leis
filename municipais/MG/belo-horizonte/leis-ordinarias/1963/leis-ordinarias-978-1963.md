@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1ae8120a7cfcd062808397cf41368ce87cd03dc1a1a73972ec1817b4f87db185"
 sha256_texto: "0cae7772652a15fe57874d9f7da2137f175227d223c18a5ead23cce9785f3a75"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 978, de 10 de janeiro de 1963

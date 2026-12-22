@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92182ac1e462892df518c119219d45078bccfa8b0e8e5ada1905478d854e9927"
 sha256_texto: "113612923e34dbb062c8df119a4a589b1bd2a12132c1a3cea10882f2879b307f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 994, de 29 de janeiro de 1963

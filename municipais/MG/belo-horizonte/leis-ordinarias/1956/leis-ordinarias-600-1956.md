@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2055a4ea2a2036f41ff0926e23b32a4d2a4a612303477f24e6f7b2ad13bf1d4b"
 sha256_texto: "42e9c9f3caf93b26574958b23c248a9b53a511c8b0b33f5cffce2a769ed91980"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 728, de 25/06/1958 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 600, de 22 de dezembro de 1956

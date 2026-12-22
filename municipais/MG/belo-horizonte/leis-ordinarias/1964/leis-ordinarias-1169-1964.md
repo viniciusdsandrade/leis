@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5d14ae5ba23c603e17e042f5424b5a0350514fde7fa41c7253958c90d1187dea"
 sha256_texto: "c5673770c6e7fac5b70fee54605324bd41e470e2c91c017cb5f2e8638e480b2d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.169, de 18 de dezembro de 1964

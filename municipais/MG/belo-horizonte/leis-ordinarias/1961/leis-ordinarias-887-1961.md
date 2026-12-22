@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "182e4515b951afe6c7a23f2fc9bb44506c45a7fcf1ff6795259c7e553057fc88"
 sha256_texto: "1bb775316f6189e137c3747610b83d4a2013805ba1561bab9af1f65976955240"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 887, de 23 de agosto de 1961

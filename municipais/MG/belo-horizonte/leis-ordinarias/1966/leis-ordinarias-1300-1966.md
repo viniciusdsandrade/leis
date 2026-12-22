@@ -16,7 +16,8 @@ sha256_texto: "483592b094117403c54cf3bcedd8d2678bf39e2f78cf16d2702b16a56328aa07"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1966-11-22"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/06/1995 (inciso VI, art. 30)"
+revogada: true
 ---
 
 # Lei nº 1.300, de 22 de dezembro de 1966

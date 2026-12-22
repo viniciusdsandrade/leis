@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c4bf3ae1bae62c56efa8a3d9324d99c6f28feebe022bf8abe9b196649f5fbd6"
 sha256_texto: "fa046ae66cd1e640d47d83e865f5de1134a1d14ae43993809a5adf782b7d1658"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.648, de 26/5/1994 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 6.300, de 29 de dezembro de 1992

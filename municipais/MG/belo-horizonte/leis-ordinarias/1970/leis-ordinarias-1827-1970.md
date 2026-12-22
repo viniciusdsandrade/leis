@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8c54710095d7036dc4977a52871034b95cdb5aa0fa5a9f5bfee5328b99590f46"
 sha256_texto: "d3f414703b0ba9344932ce0b23d7f10d52370c6423705e2dea132e3455fec239"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.827, de 5 de junho de 1970

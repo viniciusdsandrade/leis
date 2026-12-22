@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "37e4f7e5814da04bbd0059296ef5e659f2954cf51fba23b5a42ad0d3bbd0d2b7"
 sha256_texto: "4cddacb3d4093fe1789e059d2d825ddd50bc6a576900fa4ff36b5d7c92437b43"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.161, de 18/05/1992 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.175, de 3 de março de 1965

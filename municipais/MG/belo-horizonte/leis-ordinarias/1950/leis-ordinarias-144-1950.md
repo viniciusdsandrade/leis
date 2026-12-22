@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8de8acfdde190d8ad923c94181e896cc6719805a6804127ec00a9fbe8c0be584"
 sha256_texto: "9b156aa79dd4ba2729473af2dd2dd2875915f0d653a70485e952843e4024efb6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 486)"
+revogada: true
 ---
 
 # Lei nº 144, de 30 de junho de 1950

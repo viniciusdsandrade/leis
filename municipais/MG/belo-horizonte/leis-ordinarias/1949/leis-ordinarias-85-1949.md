@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0f7b9ed378ad5605398f6633e785c59303abbdc0324c56dbbac692e1c49ba05f"
 sha256_texto: "3d01d7c73a027e6e200071fb7644a84f4b518d40bd6edd1f2cb693c758e25a7d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.603 de 26/9/1983 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 85, de 9 de junho de 1949

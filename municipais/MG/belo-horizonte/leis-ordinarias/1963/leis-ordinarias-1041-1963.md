@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "67d958bc6f2fd3a4a6095375577c5d631a5caa672a84494883f431b4fb408d23"
 sha256_texto: "eced59e413c304afeb2859ce4753aa05e0a1dd99ad5349393fbf2f01c25c30a5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.041, de 29 de outubro de 1963

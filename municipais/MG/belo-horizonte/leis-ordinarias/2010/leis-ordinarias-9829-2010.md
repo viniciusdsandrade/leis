@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a499f488c0efb0f1575ff8f978630649662c5b74825c91039e3a6cb8b179f48"
 sha256_texto: "d2f42408f08cfc31148577dcc595c5f4b0a5a20fb409d6bff2907670b46389d4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCCLXII)"
+revogada: true
 ---
 
 # Lei nº 9.829, de 21 de janeiro de 2010

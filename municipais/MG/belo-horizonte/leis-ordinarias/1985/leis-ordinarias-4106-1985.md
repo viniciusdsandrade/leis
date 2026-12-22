@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "57623bbc1572a1a5641de5df213eadbaeed5415e5e68ef3f1a7aa945fea1fde6"
 sha256_texto: "5a0c0915e753031362401dd83c02ae4bb66df7a3b5ff8b5c8b723452148e467d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXCII)"
+revogada: true
 ---
 
 # Lei nº 4.106, de 11 de junho de 1985

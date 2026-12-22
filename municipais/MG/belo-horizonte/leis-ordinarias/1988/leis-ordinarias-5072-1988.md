@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d88ff1238e4ee62077fd3eeb0abcf0d62d3412fcc598b5cc42984252abe7e7b"
 sha256_texto: "6f7abd44e64f8331747ba7345023a3f3cabb32ac0a6f0556d83ddc5a6cd0211e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XXXLIV)"
+revogada: true
 ---
 
 # Lei nº 5.072, de 19 de abril de 1988

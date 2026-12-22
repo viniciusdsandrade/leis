@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6f7b8662085eabfe5c1a100a62ca12c0cbace3cf1cb7e159a085eb8502a43e7f"
 sha256_texto: "da18e997bbe11aacbef21bd355ab16e878b3d4839812b07049305d0cb6ff7aa5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 780, de 3 de junho de 1959

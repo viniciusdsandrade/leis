@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f976ae922c771f2901152e01ae22500b582c4c51005edcf56282abfa9ac62a72"
 sha256_texto: "bbeb730d843435a5b0add884d2735113ba1907609e6dec1849f2d5abd6a54a69"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXVII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 8.867, de 17 de junho de 2004

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7231471482900f7e47c5b196419fd99639f5aa2f0ad1f25da40b65271417478e"
 sha256_texto: "1b43aae326c0cf47890351f6676eff5e0103b33917f034048eb4f66da95f0228"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXXVII)"
+revogada: true
 ---
 
 # Lei nº 2.933, de 9 de junho de 1978

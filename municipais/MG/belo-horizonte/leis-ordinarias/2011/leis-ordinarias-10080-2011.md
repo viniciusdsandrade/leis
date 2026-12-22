@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "94d3cc43973819282489733d291be35c269a198023d29e8ca55d70c2c64033d0"
 sha256_texto: "38f12e2805389e225f3db34aaf212ef20ccfa8718a1f5544d79b383a2b6c2687"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCCCXIV)"
+revogada: true
 ---
 
 # Lei nº 10.080, de 12 de janeiro de 2011

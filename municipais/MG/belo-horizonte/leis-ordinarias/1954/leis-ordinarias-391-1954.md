@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e5278a2a5ee1659b44ffb999dc61ae0bc9ca2d6e90158ab4a038808b48e905b6"
 sha256_texto: "e061805d3219e531ad5bf64d70922b9e1417a566a1f66c21b54adc2ce88a0318"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 2º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 391, de 5 de julho de 1954

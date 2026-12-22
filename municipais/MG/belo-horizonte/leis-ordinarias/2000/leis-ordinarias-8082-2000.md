@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ce37dc906a30d84d43d20a05b0ed50f9b1817876b9826a58bde03e23ddf4787"
 sha256_texto: "265baeefdcdabb31e3f884f634a00e76f3a310afbf0252377c973669d2e0e9a0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 8.082, de 22 de setembro de 2000

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a6798a6eb590aab9c7b85526a8a39f6bd3c61abedcc4a4a24c188eb449f7c938"
 sha256_texto: "0ecbcc1ad2a1d8d433d359fa639a17c719f616862bd0f024090d6b147599f519"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.081, de 07/06/1972 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 619, de 8 de junho de 1957

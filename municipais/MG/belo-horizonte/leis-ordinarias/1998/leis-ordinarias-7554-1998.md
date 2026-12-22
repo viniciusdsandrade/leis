@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a2161a6af43072aab602b44b5fd0973455b66eb773a11a5788701656715f295e"
 sha256_texto: "25a96317450356ced47c4a0b07771674ec67bc87a051448ea5863e4d6e72f819"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.554, de 20 de agosto de 1998

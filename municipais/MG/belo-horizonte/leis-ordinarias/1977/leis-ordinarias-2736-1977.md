@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "735b1437dbcaa10fef6984c50973a267ec4757b4d4f33cfa238ec66c28a58b99"
 sha256_texto: "9b177746fa7f316e12351983c6de07b859797fd791fef2ad9cae2292b48aab67"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDIII)"
+revogada: true
 ---
 
 # Lei nº 2.736, de 24 de maio de 1977

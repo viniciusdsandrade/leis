@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "985cc35c59b4702117a7f536bf7cf495767e5151c59f09e1a59d9b61b3bef78b"
 sha256_texto: "45927981694f0e1fae4fcb63003979b919dc4f8ddead9e10fe7a93d327536df1"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXVI)"
+revogada: true
 ---
 
 # Lei nº 3.719, de 29 de fevereiro de 1984

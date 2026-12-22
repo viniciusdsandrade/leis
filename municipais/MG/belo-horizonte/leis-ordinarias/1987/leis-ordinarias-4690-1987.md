@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "39bf9d5c503d8e9a27bf17428692bb998592549ad41f38dd2b338f0060adffc4"
 sha256_texto: "24c557de9e6f1caf7b881dac5fc52c97f23ab801b0de1b6560f7cc4a802743ca"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXI)"
+revogada: true
 ---
 
 # Lei nº 4.690, de 10 de abril de 1987

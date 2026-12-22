@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "32dac7c1166ce3da408e6b64bb875733a5804acd0119499d00e17881cd8a3b1e"
 sha256_texto: "0f1e8af4dcbe48d677fba22c437a6e329af960967c20db29d1a1a45305b77d2a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 451)"
+revogada: true
 ---
 
 # Lei nº 105, de 21 de setembro de 1949

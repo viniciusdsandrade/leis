@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "91e9e77aacd093cb453f6b6ae63bd630a8d895ac1fe15834a083ed4dfbb55e45"
 sha256_texto: "273cea5101f4dbd3b089d3ec4eafa2e163f4fce31552bb140670a9178a427b68"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 907, de 29 de dezembro de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6d2130c221b048062e18b2a2ff391973d2acf999d0e0829cf8ede1b6fd21c94b"
 sha256_texto: "b4006d66b03473d4be4ab7f1d40be6f63b08865790a50f7de4f7ee12b4ec7d9d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 443, de 27 de janeiro de 1955

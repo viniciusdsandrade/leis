@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1383ef10ad1b4b3343f1fb075e0608ae2f60c199e48f36872d65354331f656af"
 sha256_texto: "989bc698a28803eb72bc024cfea3e1685d3838a1bdac2f985912991989261edf"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXVI)"
+revogada: true
 ---
 
 # Lei nº 3.623, de 25 de outubro de 1983

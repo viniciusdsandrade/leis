@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "692665c5e7896dbca6f438d72508c499c948f0669482852ed41b4a36b9b5d891"
 sha256_texto: "0fe6b5b7c5de2654afd8b9bb8c9a52d8c589c854a2464ed6df3ebcd9beba1163"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXII)"
+revogada: true
 ---
 
 # Lei nº 3.703, de 16 de fevereiro de 1984

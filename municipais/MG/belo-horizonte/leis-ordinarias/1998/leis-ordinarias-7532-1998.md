@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8f475eb5bf6c1591c747e2d5ef170f63b2ddb4951018e9088c45721555585875"
 sha256_texto: "ffbdc97a672191c80ed0d09506c6bb39f3a3478121f0462f3cd6d742db250ba2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pelas Leis nºs 8.616, de 14/7/2003 (art. 333, LXXX) e 8.459, de 4/12/2002 (art. 11, III)"
+revogada: true
 ---
 
 # Lei nº 7.532, de 8 de junho de 1998

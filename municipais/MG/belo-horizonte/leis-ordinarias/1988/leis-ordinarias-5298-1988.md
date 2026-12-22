@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "60d17ca84cdc46261e65a578c6399ec018356b304a5fc7de33cbe5e3335b0ca8"
 sha256_texto: "007941a9ff11bf1aba8cccac074cb449dcab069341be01b0fc3b9a4472c0f0f4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLV)"
+revogada: true
 ---
 
 # Lei nº 5.298, de 14 de outubro de 1988

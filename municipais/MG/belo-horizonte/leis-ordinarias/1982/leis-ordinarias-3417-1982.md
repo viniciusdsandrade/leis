@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "31b9936bca7684554296e809b7735d1fc37bce4eb8f11a37728475cdf52779b3"
 sha256_texto: "64b20da311fe981234e8b0a6f0598be06dba2aa39d065c5ad6a6d11fb02afe14"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXXXV)"
+revogada: true
 ---
 
 # Lei nº 3.417, de 11 de fevereiro de 1982

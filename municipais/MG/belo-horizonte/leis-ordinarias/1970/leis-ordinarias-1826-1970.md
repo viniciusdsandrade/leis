@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "496a70ae58f8282abd06d8dcd2201d629270c2b580fd530911277f156198b60a"
 sha256_texto: "cabfbf3a6a610474bec611a7f35f75e866500c04f384163c79579aaa2bd1b089"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.040, de 05/03/1979 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.826, de 5 de junho de 1970

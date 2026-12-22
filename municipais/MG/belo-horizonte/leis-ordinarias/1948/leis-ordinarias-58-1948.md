@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1b6365b383686b5b9e7138d61859e8be660cc2726c8375c7698628d298aa2801"
 sha256_texto: "5945eebda52329b52c45d2535623b79d0ec8705f03af5c5c67065d08015c67b7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 410)"
+revogada: true
 ---
 
 # Lei nº 58, de 30 de novembro de 1948

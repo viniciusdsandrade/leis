@@ -16,7 +16,8 @@ sha256_texto: "ccba8b17dbd4f216e2b5a1ec0079799ee8cfc4eb5e49f43703874b1039cd35cb"
 baixado_em: "2026-12-09"
 data_na_epigrafe_da_fonte: "1966-10-11"
 observacao_data: "Data do fecho do texto e da ficha do SIL; a epígrafe traz 11 de outubro de 1966."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XLVII)"
+revogada: true
 ---
 
 # Lei nº 1.278, de 6 de outubro de 1966

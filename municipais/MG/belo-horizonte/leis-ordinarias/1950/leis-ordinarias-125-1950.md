@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f180c55f7852859abf8526befef15e62f8fce4887b99429eae6f3566cbf39869"
 sha256_texto: "cf93f9db852df0739cd70cd8ff6f444b776d09aaac50840889e0954733feed46"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 469)"
+revogada: true
 ---
 
 # Lei nº 125, de 1 de março de 1950

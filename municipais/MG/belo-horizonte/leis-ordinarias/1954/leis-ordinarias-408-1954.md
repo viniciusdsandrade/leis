@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c5787d26eda84151a5093584285cadb01e9d1b5c1003ffc333bc2529edfbb536"
 sha256_texto: "1482ef8b0a217b4f989c2d2f39b2decd90cd8816d2dced78c2c7d36b82d30c81"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.090, de 06/07/1972 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 408, de 29 de outubro de 1954

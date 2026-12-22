@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4167a0fb1305483c834cbe70486b51af9f17fb7af609d17ce11299c1a425228a"
 sha256_texto: "4bfc2c1dd922ebbcefb07f375e337b6b361d5586b870c42f7326ecacd2c66139"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.036, de 14/1/1972 (art. 15)"
+revogada: true
 ---
 
 # Lei nº 41, de 4 de agosto de 1948

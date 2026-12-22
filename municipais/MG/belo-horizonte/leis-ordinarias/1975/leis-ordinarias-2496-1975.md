@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6a81b7ccd1e9603752539aa442adbb4bb11683193d71ff97b79607e0a717f363"
 sha256_texto: "6d736839748b61c72237ad728badd8efba2aafe017a2da2b1656c892322bd917"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.496, de 31 de julho de 1975

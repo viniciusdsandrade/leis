@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6867b9d4aee2ac1279ab78f8c46bab8f7953bc5605b2a8b08394b0f8a28003d"
 sha256_texto: "bda18ac6ce94eb059cbe4c8b3d2c72b30e8f5dcf42175ea407efce07924ba794"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.437, de 13 de dezembro de 1967

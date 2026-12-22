@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "54dae6593c5e938c6bcefc219a6fa8e9f8fa3f518f20f4f39ea37f0f141346e0"
 sha256_texto: "ba7492b0d54847c96d52ae59c8bd68ddd27683076d52eabf9a0d387f1ce2bc8e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCIX)"
+revogada: true
 ---
 
 # Lei nº 4.189, de 20 de setembro de 1985

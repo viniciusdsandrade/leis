@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6928b1c058150333689e6fbf0f099cdfdc02e736c21ba9c7c2b48ebacdb21025"
 sha256_texto: "4a44308e2a30c413e9c7e72ec3b9007005efb66390244f5440029603f81e038e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/07/2009 (inciso V, art. 93)"
+revogada: true
 ---
 
 # Lei nº 1.441, de 19 de dezembro de 1967

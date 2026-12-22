@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "097c2d40e9f496a5fbcfcf0851eaae3c77fda6767c99eeb722e9a4e279d0a6e1"
 sha256_texto: "828d19ce4fbcc8b3b727aa2ae6bb0ff38f53a4ebe42908b66c541c67b294c3cb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 609)"
+revogada: true
 ---
 
 # Lei nº 271, de 6 de fevereiro de 1952

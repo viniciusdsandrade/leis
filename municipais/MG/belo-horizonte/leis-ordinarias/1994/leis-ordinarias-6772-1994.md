@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1c5d050b9e5c703beaefebd5749eab4c0cf004017f452d6b89152350b929a1d7"
 sha256_texto: "08784b5134413fce5bd7d73336983327d44a026f21a818f9aa025b7bccb37647"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.772, de 6 de dezembro de 1994

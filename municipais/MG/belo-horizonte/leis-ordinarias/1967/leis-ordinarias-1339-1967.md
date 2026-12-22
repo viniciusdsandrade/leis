@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2fce0d1329134132e7497e83f7a47def10e572fd5d92b1c158a8dacb12bc7c55"
 sha256_texto: "b71eb3c696ff4ded55692c0a1ad8da69a1420c4ae3c32f426220e0505c5eb8a5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.339, de 2 de março de 1967

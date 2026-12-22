@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76aac6aff7b119ffc4a16f8a5b527a04d8a15a60e4f71c10a2c953054f44cb82"
 sha256_texto: "7da598ef36f42596cfb7e193b0e7a6107bf12d26d9b23fa31aded068101c7f68"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.941, de 28/6/2016 (art. 22)"
+revogada: true
 ---
 
 # Lei nº 10.880, de 27 de novembro de 2015

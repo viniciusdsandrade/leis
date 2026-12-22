@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cee26bc00f772aa49dfaa447bc0cca6ee636ae141b212f373d2f096ec725ee48"
 sha256_texto: "34b5d3a92d0e1533793b92a4af842bd75b6d141c15d3d12e56f4e3660959cf45"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXVI)"
+revogada: true
 ---
 
 # Lei nº 7.738, de 28 de maio de 1999

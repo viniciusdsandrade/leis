@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "af5b90d37435a4e1e029d3a2f7ec30d830befbce39c4eed0db8b472e70073680"
 sha256_texto: "a4db314cd8970de6a85352631424ddfc31537c2eecd136d2c279d0efb15112c0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.530, de 22 de fevereiro de 2008

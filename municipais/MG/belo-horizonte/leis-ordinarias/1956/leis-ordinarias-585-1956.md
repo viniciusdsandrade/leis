@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "15614926b056af69127a1a5b25becd63edff4dd988c7288620ffa7baad65b8fe"
 sha256_texto: "a2dd1a1e73d8bbd2f89704b6291f9c017ddd3d7dacb032cfe671a611e7528c53"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 585, de 23 de novembro de 1956

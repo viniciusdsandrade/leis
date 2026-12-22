@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c7b98e7a55c92553d44d99b79f76630c61ad758c9eb719d2a9c926548999b76e"
 sha256_texto: "d9705b531de18c0f512577c20c1ef51a057b28fd9d52d24fb02dbbc071253005"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.119, de 26/8/2026 (art. 6º, III)"
+revogada: true
 ---
 
 # Lei nº 9.070, de 17 de janeiro de 2005

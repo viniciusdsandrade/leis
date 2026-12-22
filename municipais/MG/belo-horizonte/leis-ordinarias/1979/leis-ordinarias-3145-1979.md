@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "16fd1b7e1773d9afa9b7966e9a1f15a0d985654d51649a9a701366e3e7f67a1c"
 sha256_texto: "c87f41ab53bf10573eed3921b3c6566fcf6a1e1edc0848ef429a5605063541a3"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXVII)"
+revogada: true
 ---
 
 # Lei nº 3.145, de 17 de dezembro de 1979

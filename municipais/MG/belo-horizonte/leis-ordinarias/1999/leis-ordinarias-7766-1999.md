@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "99af56543082bf0ecb4ebbe73608f2f1f260895317295761a2a89030b08264f9"
 sha256_texto: "189acbbc5f5aba5876d1d395a5929be658fc093ec885edde73defe1f13cdc2a0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.766, de 2 de julho de 1999

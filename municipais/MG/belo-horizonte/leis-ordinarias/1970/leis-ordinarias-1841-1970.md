@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c709940497a48b51f1b066b6c40fd0023cfabe85a1f856c48458a6a96fe6e7c1"
 sha256_texto: "5c10c2e3834d9d5617c86a03470af58298f8d08d833bc70dc20ee596e9981230"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLI)"
+revogada: true
 ---
 
 # Lei nº 1.841, de 29 de junho de 1970

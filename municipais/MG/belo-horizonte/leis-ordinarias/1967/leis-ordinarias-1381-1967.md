@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4c25ab86fe236dce9d8e0041970068ee760752bca2a457afdefb466f292e0a0e"
 sha256_texto: "715ca33bcc3208b5435915ccad1b063e3ef22bd0dcbb1daa9fd36a524442de5c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXIII)"
+revogada: true
 ---
 
 # Lei nº 1.381, de 12 de julho de 1967

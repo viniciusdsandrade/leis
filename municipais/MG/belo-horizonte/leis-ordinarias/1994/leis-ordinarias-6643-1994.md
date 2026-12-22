@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "24920e347c6b26ec849e0da77516eee9a80633853f68cbd4ebf9bf0ad7d1fc44"
 sha256_texto: "9f540c3a9dcda8d340defd3354419ed7c4d46b5f87dccf2ff42027f1e2448c6c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.826, de 10/1/1995 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 6.643, de 26 de maio de 1994

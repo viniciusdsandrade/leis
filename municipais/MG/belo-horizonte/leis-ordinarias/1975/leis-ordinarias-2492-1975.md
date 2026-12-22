@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "58106eb470090986820bd6acd36fceaefa5f02fca7dd04327d446fac1fde2432"
 sha256_texto: "750170620f3c01d874181a75efa2844c450f6124424c2e3cce77e93050f8c393"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 2.492, de 22 de julho de 1975

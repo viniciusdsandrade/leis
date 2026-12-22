@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "abffb0c49f75db23c9e8070e44289d72bc270307b1e3ea611a236bc83d7e9d1a"
 sha256_texto: "ecb2d17b5a3069513f191b05299e62a6c3cf890b9a13d6d8b0d2d6656e2f96fc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 571)"
+revogada: true
 ---
 
 # Lei nº 232, de 8 de setembro de 1951

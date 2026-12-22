@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f3235319437e82e1cc656c8a5ed0e6a9a7b58b149d27088e38ec862cad8aa239"
 sha256_texto: "9e7f742a459c66e1a8c5de95bc384a9ff57b64f0b4df647fd85de1ae193e0d22"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 1.011, de 16/10/1962 (art. 261)"
+revogada: true
 ---
 
 # Decreto nº 321, de 12 de julho de 1954

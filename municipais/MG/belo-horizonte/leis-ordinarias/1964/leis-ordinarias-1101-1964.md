@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5506df829190cf50f4dfbb3e338094201d28f7efe7f7481a7bfe8f83e13de1c7"
 sha256_texto: "adb776055464ff9f6bb093c251ca422957324de5e40d724f186a6274225e7cf2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (inciso II do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.101, de 29 de maio de 1964

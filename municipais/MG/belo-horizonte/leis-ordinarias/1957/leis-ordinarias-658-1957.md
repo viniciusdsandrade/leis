@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0c321a5fc9d220611b96ff6758d608517ac2c14d17c6ab06f31b853e8c128f3a"
 sha256_texto: "6820f85ecdcfa0525596e6ed44a89f6d0d0a244c8ac9adca88f9c3c19734bc23"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XCIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 658, de 26 de novembro de 1957

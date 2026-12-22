@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98e00d22dc7bcd1419cfd764c7b2aab9396f04464a19ea5cee5d095c762bdf69"
 sha256_texto: "4ee63f99c809cb28c7ba0fb1c68cb9294112ff9cbeeecf9e5ee719a2ec522040"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.959, de 20/7/2010 (art. 175, IV)"
+revogada: true
 ---
 
 # Lei nº 6.221, de 5 de agosto de 1992

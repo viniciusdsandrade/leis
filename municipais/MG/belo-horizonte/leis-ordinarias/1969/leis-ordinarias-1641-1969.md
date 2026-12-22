@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "930ed3292004ceb0f556eae4f2c9b648df6e0f5979e948753b9e870593a3d227"
 sha256_texto: "0f7af2c00b5f439fa578bd44ab66573fc30127439cf513005630abfab7c1e980"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.341, de 24/07/1974 (art. 7º)"
+revogada: true
 ---
 
 # Lei nº 1.641, de 15 de abril de 1969

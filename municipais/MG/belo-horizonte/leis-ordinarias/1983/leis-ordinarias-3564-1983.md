@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "34f45bd95392f78fa527a461301b1affb9a3ca2db1970a3d74f332bb8c60babc"
 sha256_texto: "680b4fd1821add1e75249aa225cf9d69113f7129b0acb3caf15b0a51eb5b6e63"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLXXVI)"
+revogada: true
 ---
 
 # Lei nº 3.564, de 12 de maio de 1983

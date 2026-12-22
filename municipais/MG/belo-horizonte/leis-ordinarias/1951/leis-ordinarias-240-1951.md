@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "665f3d89052d908076b18821402e2811066b125f357f3eddf8578cb7d6de2c87"
 sha256_texto: "b6509f3c607e24cbb83c09a548f3ad208d33bbdd7499946bd696453bccf5656b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 579)"
+revogada: true
 ---
 
 # Lei nº 240, de 23 de outubro de 1951

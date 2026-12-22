@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9bf31a56b548ce926254b132dc173cd7c35c1589f0aa0230fd68ad39d09578be"
 sha256_texto: "6072c24d57893fdb3997b50452ce23d48d21b30f9dbbf825502ebb2e0f7b991f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.380, de 19 de outubro de 1981

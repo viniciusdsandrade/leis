@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ec87ed863ed314231b47ca85b37e5cbab78c59e4ce2f92c0acf9a834240051a9"
 sha256_texto: "0e48ecff42a27d02ac6d1fb9a9660da82560c57cbc2714f7d7d3ea04d0bb6084"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 485, de 5 de julho de 1955

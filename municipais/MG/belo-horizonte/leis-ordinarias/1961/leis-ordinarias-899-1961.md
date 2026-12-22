@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c4be69f57d59f88854dc740e4934572bbab95b7db45333ba8a01191570d3475"
 sha256_texto: "70e678a817135c169c1749256311222afe561d65e4cfae8955346db9c15d7ded"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, X)"
+revogada: true
 ---
 
 # Lei nº 899, de 3 de novembro de 1961

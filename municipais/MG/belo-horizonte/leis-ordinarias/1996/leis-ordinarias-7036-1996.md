@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8bb0cba91c8a0eb1f4889304a04032b9532de698e341576f4770e800aa11899d"
 sha256_texto: "355d9367f74e265cbf1394920d61c570d14dce811769e54511f388c53efb77ad"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXCVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.036, de 7 de fevereiro de 1996

@@ -15,7 +15,8 @@ sha256_texto: "45ed24948ed6a4092bd81deb72e957c7d11b735ac3000d4a67ce76d20bac7bc0"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2004-10-29"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CXIX)"
+revogada: true
 ---
 
 # Lei nº 8.923, de 27 de julho de 2004

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6ae1a4db320d8e9da302f7066f3c069f1cf7adc9b4ce648a588c54dfdb34a0a5"
 sha256_texto: "6d9f3be25e53c75689351494e78bdfaa2733f8545aa32c08aa870b2c0ba1a77a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 975, de 7 de janeiro de 1963

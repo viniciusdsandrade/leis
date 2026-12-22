@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a9ecdd65171cb17e38413a438360f82bd69cefbd7a4949bc894c877ea1bbbd02"
 sha256_texto: "61b2c2a384c860c21f176661babe86aa374d71a17e71cb6940e437c54447fc6a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, XI)"
+revogada: true
 ---
 
 # Lei nº 9.506, de 24 de janeiro de 2008

@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "761241542371b2ebfc611b10256f33558134e3813cbd211aed80065af327cd13"
 sha256_texto: "b9b58af95a6cca1f0dde865f0570cb097d7b7f9924fe62d4ea4e3e4fc45367f2"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 97, de 25/4/1951 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 86, de 15 de janeiro de 1951

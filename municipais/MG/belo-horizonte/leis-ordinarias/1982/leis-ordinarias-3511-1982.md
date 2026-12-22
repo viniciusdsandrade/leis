@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a82e36a79ed2bc35bdc3d1a9ecec538af8d71c46b24c71b173635b51c9694d2"
 sha256_texto: "63d42c904bc5836a14088210e5acbce25be42bc77690c7587397ef8d20491774"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.511, de 7 de dezembro de 1982

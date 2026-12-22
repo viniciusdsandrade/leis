@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6823d98402cf61edec4fe3789ddbad9caea8cccb3ef8aea0ea4133f61940bb05"
 sha256_texto: "198917c9d8e7f9c6f4e78d17d6aec50d5376ea6f7524d18f0b16a51879cfd00e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 386, de 5 de maio de 1954

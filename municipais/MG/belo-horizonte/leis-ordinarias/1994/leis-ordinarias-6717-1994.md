@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9ed2eff1bc6659e093e5176dbc7370fecdd7d577e89cde5055762489010b24d1"
 sha256_texto: "5a67c3a1da9fb54d67260691c8a23dc3e65fd7bbc1fdcff891e03070b6c83d9b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCXXVIII)"
+revogada: true
 ---
 
 # Lei nº 6.717, de 10 de agosto de 1994

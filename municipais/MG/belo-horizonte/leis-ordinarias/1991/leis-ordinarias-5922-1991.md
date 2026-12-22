@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0d8052427e09296315cbc2593b512445e3a2618f64ad380e29ce74e986df0839"
 sha256_texto: "4aac73894fc9de4d74a0f80163a71976dd096b8dd169e6fce542a37005c31b88"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.861, de 23/5/1995 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 5.922, de 27 de junho de 1991

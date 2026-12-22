@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4b75ed700c204183dbad0f00070cfcac430be48bd172c9771756fe318ec8fa4b"
 sha256_texto: "488fec63c0df291138c8c3cece8e8abb37db9e7eea570a2eacd7f7978522643a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 919, de 27 de abril de 1962

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "119460b546abf66d1719dab6f6a1a653984be9550eb12643180f874b0bdb5e9c"
 sha256_texto: "a6d33de94a4af48d0afb164a0984fd092409eddc1f46c59e91ed0c89e1163079"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.062, de 30/6/2026 (art. 46, VI)"
+revogada: true
 ---
 
 # Lei nº 11.633, de 15 de dezembro de 2023

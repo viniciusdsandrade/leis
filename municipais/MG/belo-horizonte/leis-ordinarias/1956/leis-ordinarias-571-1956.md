@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76309f5f98f87be445fda0e62ae2878c71ba91af9dd46435312e98e760592c3b"
 sha256_texto: "1ba9d34bfc06c75fdc1007cd23d595b36c30366d631b919d54c64082b71022ec"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, VI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 571, de 12 de setembro de 1956

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad41b19ea7585ebdc8871273469658c8120bd5933e284bd88adf952f9af7c85a"
 sha256_texto: "2a9c6bb09e06f5c9e02aaa463234b16e26566dd616ab5363ad85ed82a035aab2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCLII)"
+revogada: true
 ---
 
 # Lei nº 6.130, de 23 de março de 1992

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "edcae3f39b493fc337ab3b0833ebb30239146298a9d65f007443099364abfa89"
 sha256_texto: "4bb4a5ec9189fff4d96bdfb1b5149d3c38d991d8120f33a988be845dfb1d573d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 636)"
+revogada: true
 ---
 
 # Lei nº 299, de 1 de setembro de 1952

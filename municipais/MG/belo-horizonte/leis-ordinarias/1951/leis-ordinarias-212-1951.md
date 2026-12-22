@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fd651a086edf2f1a175e0771254a1b96c04623092baf6e400cb6376351ea778d"
 sha256_texto: "5a10fa40c6dfefef4ca9f3b131f407a548bb2ac712f4be91f2b38a4631883744"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 552)"
+revogada: true
 ---
 
 # Lei nº 212, de 1 de junho de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0cb7593ce62fcb78743614476cdba3c4fa4f66db575ea1a0447a0481de8ec03b"
 sha256_texto: "4471889bbe7bced894f12341912c4ebe2f5ec8d5c483e823bee7590b868f53a7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, IX)"
+revogada: true
 ---
 
 # Lei nº 7.627, de 15 de dezembro de 1998

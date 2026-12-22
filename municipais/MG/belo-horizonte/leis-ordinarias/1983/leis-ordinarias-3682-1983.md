@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cc908d7bf84580292f4afd401d69fdbcf8b4406a97aac9325fb5c51ce85da8bb"
 sha256_texto: "9f43e1064e9762678ac796d1e2ec4f137dbce9890627e209b89158431bff4a71"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.682, de 28 de dezembro de 1983

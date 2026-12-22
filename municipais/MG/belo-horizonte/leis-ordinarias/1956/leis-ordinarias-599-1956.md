@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f820d2d65db5cead843e2cf7ded5cb66d13f9823b52e8e33890115c57592fb55"
 sha256_texto: "eb6524e080721c8d237285c8d5678e2060154f0eaacbc4b52b8d2484077e2969"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 599, de 19 de dezembro de 1956

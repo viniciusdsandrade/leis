@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c02a2f42acabad7c8b7be89899adf1d9d6d9361adca089af960bce47665fd0c5"
 sha256_texto: "e8b336c20c56f494aef57f05a4830e12d5df1498a8e6f45fa583ebd4e7b08436"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.065, de 10 de maio de 1972

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a7c01e983e030fa386752545bf6cce0cc5ff0f099367e352462497a9f5decff8"
 sha256_texto: "15c4659e988164e1b918e44f95be664080197067dcf7a32e58baa6f6cec1fc0a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.163, de 1º/4/2019 (art. 27, VII)"
+revogada: true
 ---
 
 # Lei nº 9.549, de 7 de abril de 2008

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "00989d33874baded1081c96f3387ca570e5999b592744fa09ff59138c78035f6"
 sha256_texto: "408908e41195329519fa4aac3df751a8dd37913a7b19a9c58eb697042fa9d355"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.355, de 20/7/1993 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 4.753, de 10 de julho de 1987

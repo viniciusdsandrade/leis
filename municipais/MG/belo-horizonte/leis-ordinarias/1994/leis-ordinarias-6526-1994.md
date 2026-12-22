@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "310bc274563b3d1e9aa3ecdc36550971a017cbb1b89ebf3ff3e102af3c088128"
 sha256_texto: "7d8e723d30446d67f43779e29810d32539bc84080be1004940af0b322e38a3ce"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLIII)"
+revogada: true
 ---
 
 # Lei nº 6.526, de 2 de fevereiro de 1994

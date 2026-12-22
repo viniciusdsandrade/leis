@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a77748481488d080d0d9071b40d607abcd03528c8584d08923d6a13aea3a04f"
 sha256_texto: "8bc10aed449288de944f61a9389e4c490fdc8033796ec724173772415a845da6"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,XVII)"
+revogada: true
 ---
 
 # Lei nº 3.651, de 17 de novembro de 1983

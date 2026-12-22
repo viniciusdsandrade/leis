@@ -15,7 +15,8 @@ sha256_texto: "9e13add92f2f56d5f114d6c31ddf6b39e80a7dea1279a4f7eb36355f19290c2d"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1957-05-22"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 588, de 27 de novembro de 1956

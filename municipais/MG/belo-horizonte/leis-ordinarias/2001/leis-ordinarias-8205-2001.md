@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2970c25195d875da78630c701a60b473ac5f6d6622311a8b0a43f5ac61e790af"
 sha256_texto: "b0b4b6b1dd4df1dcd1a3830da444b87fc1baeff60c2c6a23dc3e337840e4b254"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.705, de 27/11/2003 (art. 10)"
+revogada: true
 ---
 
 # Lei nº 8.205, de 25 de julho de 2001

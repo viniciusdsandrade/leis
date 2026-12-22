@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5b1266a6ed027bee6e4c5f5afc6c568e19b3c7ea4d1ab16d140a4674d7c08b73"
 sha256_texto: "942d7ce74d0115151768268e660eff93b44193d14edb1dcd6f87832c22fa5109"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.564, de 31/8/1998 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 7.398, de 18 de novembro de 1997

@@ -15,7 +15,8 @@ sha256_fonte: "0348996b4530f70d4048c9c6c8240a480fe2d60bb50073a6a1c773eca73f4fac"
 sha256_texto: "683d57def1ebaa01bb586de1c61b5d616c8b1fdec316c6bdb897195351a9bf1e"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: a tabela de cargos do Anexo I, escaneada"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.476, de 30 de maio de 1986

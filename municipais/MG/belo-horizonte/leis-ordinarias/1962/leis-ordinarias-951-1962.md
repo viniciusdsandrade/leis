@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a3ac8967d4144cb89ad6892489d3aa2089f99dcdba21baf407f0bb7ac4444d0"
 sha256_texto: "541c795f250875a66a2a6a628ef444438253d7f24e3d369738e929813aa37a8c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 951, de 29 de novembro de 1962

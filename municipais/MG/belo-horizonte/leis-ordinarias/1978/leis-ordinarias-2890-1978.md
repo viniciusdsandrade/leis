@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a829487c26b40ead27857a50f954e51c7a9512ef76caa666a551bfe7d1e55d8c"
 sha256_texto: "4dc53bd545e24d31789363f24027515d4088858885b95d07c9a24e9f893644e1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXXIII)"
+revogada: true
 ---
 
 # Lei nº 2.890, de 6 de março de 1978

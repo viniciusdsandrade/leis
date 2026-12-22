@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "efe95cdd64a8a96177945279be721f707c68992291f698f76f8ef32ca484c145"
 sha256_texto: "c33d104f98cd61fb3dccc616a0f8c21d2203d7210b894c36bf538f8a44c21564"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXVII)"
+revogada: true
 ---
 
 # Lei nº 1.412, de 9 de novembro de 1967

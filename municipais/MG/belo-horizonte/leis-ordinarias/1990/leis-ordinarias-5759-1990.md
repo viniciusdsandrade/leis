@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9328204722d195e26b123655017ba36f5fd022612981563393b0ff4bd83ef378"
 sha256_texto: "91462c33bc9110b0e61f3698d55a42d3e037f1cb5f0c4d742cb2b54a364e7880"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLIV)"
+revogada: true
 ---
 
 # Lei nº 5.759, de 24 de julho de 1990

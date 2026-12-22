@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "977db6c9c7d5ffe3f71abde0043d835c640475bbf3d94e58c8a673058b86cb86"
 sha256_texto: "c2f434024d8a91555889993a6bf9aa0a37484739a313e1c81faa48b2e878a0e7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXI)"
+revogada: true
 ---
 
 # Lei nº 1.376, de 4 de julho de 1967

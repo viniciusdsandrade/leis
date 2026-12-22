@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c55fa9b1903568257919f223934035f0374849f08b7a1b282520192f21a21227"
 sha256_texto: "721375809b82ae9769e150e2935d967235432e6ac7868d59cd3e739a037b0833"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.725, de 30/12/2003 (art. 44, V)"
+revogada: true
 ---
 
 # Lei nº 7.541, de 24 de junho de 1998

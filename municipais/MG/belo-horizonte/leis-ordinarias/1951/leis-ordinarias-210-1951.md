@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5c91bdb53e0abeefef490f4ca512412d0f926e3be642a4e20a3da189a9bd4ec4"
 sha256_texto: "d53d7e5282af5d7e48e3fc3e937c2dd4885dc727b4868de75d863b0bb8372480"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 1951)"
+revogada: true
 ---
 
 # Lei nº 210, de 30 de maio de 1951

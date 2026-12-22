@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "17b06d168f45b32719057f21c71b4637c14c7b83242e2e9a83868351757c5fb5"
 sha256_texto: "8fc93230b0ce58bb2d9ffcef761cd9859321a80b35f2ba551ad9b3cf087a9fbd"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, IV)"
+revogada: true
 ---
 
 # Lei nº 6.565, de 14 de março de 1994

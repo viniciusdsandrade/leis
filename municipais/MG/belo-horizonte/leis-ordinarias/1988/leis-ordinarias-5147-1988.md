@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f1af65feb64bff6d0e6293c5e2554158405ef954c311032d87bea85a6578299f"
 sha256_texto: "9c9680297ef9d50a4303f4b60e2a4bfa4bd0fa2a306f3f85f6676f16ac6c6d5c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.147, de 20 de junho de 1988

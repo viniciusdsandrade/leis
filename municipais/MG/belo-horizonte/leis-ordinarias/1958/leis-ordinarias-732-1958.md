@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c6b95bd1b1338272aaa63b7b1d0347cf0bac118867666bbd25731a3b05a622af"
 sha256_texto: "b9c9340a4e3adcbb9e9bbd419d173894fcb4b833ada3a010ad78efcb37b6e8f3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 732, de 12 de agosto de 1958

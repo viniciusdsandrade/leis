@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e0cd6be3005bff6663bc0e54fa27fb5493e8ca3e21c0543d60b4c551786ba41e"
 sha256_texto: "37bc95dac97e8a50ea4e2b69f550e0bd2b7a94b78e385f885964e6bd0e7472ee"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MI)"
+revogada: true
 ---
 
 # Lei nº 5.601, de 21 de setembro de 1989

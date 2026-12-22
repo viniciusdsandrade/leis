@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b439e3cf0106f9b03599fc2e801010ddf29bfa62144929027141be91e02e611d"
 sha256_texto: "79c3dd8fe3b5fb15850c03f7c53c67f92c0201409637d504e7aec502c9a335e0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, XVII)"
+revogada: true
 ---
 
 # Lei nº 5.946, de 18 de julho de 1991

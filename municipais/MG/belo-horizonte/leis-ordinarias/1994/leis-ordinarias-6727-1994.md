@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "133ec4da400b8ac5e1071111a71bdef17287dae6fb28f9c6e164ade6a76a6607"
 sha256_texto: "0c09f9350be2370c0c1658790d27765fe6f6a534187385feebc337712402def3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLV)"
+revogada: true
 ---
 
 # Lei nº 6.727, de 6 de setembro de 1994

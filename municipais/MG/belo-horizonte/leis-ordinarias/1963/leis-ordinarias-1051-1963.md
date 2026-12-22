@@ -15,7 +15,8 @@ sha256_texto: "b242334057afffd0abd5ee519b069920fea88c17cc742d54aa73bdb4d06686cd"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1964-01-23"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.051, de 31 de outubro de 1963

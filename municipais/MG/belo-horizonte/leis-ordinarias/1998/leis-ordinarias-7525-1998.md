@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30454977d49ad1117ab00f30b03348743555fa1f980d3883f4abcbf57b3aa9cc"
 sha256_texto: "8a634bea074108fb24e9e53b995dc803de79f96567e52427f51cb2374dfc8b9b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.655, de 24/3/1999 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 7.525, de 22 de maio de 1998

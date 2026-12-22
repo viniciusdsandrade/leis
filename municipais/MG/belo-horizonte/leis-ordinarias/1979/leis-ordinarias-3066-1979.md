@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6c02bca92ae13243450d02e046d353032b73aa948ceba325b606f30e588471f"
 sha256_texto: "74ec89c8368937e54c62dfc675bd66b123bd2dd665d08fc99670efcb4bb131b0"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXIII)"
+revogada: true
 ---
 
 # Lei nº 3.066, de 29 de maio de 1979

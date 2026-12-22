@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c2b260c956c18be12230d37d972af8c45eec1a5b37923c51e545efdc2fdd56bd"
 sha256_texto: "7604f981f234cb0ec9ff00d50f90e2cab1c159ae4ee0e42828363dda424ede4a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.459, de 19/12/1988 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.165, de 12 de dezembro de 1964

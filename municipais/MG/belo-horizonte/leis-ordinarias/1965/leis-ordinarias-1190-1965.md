@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2f91f0baa1ab920068d616768402b225d96e553c33026210f9651ee2911899c5"
 sha256_texto: "462eec296e12fbffce30b7351a814aa4afa1ab8a79115b51d794a46b1f9d0801"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XCII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.190, de 6 de agosto de 1965

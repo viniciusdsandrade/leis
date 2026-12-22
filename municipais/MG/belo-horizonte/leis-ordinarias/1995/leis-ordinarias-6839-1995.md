@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8857def0c428d7c1919967130d59168341384b633c044aa06274726e76678ed5"
 sha256_texto: "fc4dae033e7e33406962b4a64c44fbce992c827f122ede4aaee1cfc8887d26a5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.839, de 24 de fevereiro de 1995

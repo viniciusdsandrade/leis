@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a43d20d13ff615ed4fe703016aee8cf438b743bd2b3f6530ff32c1aee7a93af1"
 sha256_texto: "91bcd0b151af46e7d7cc97c6b55e8210132545820556a323a3958879814c99f9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.647, de 30 de abril de 1969

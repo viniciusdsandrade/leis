@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cb3b9415132216373be547938755a5ec824e40dfd64d502c75679806798d6157"
 sha256_texto: "4939e5217b8ddf73faaac4179261c9bf6b6e57aa97fc2436d07d7ac8837d9814"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 809, de 9 de dezembro de 1959

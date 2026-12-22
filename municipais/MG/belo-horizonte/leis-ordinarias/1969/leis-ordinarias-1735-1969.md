@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c2818f142dc4facd0211758a52108428d7e5f3cfd6ac0257ff6a1f2f76fec809"
 sha256_texto: "949f20aeb9e13a6dceae27a1ad47050a95378229f582762ff6a412c0c9b63e86"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.735, de 6 de novembro de 1969

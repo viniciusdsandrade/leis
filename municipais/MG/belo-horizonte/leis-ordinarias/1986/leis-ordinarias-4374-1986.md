@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f68987e96d2914e160b832cb96cd19f5e33e0cb57949c0bfe02da5a1cb6c00b2"
 sha256_texto: "2c88f454b9d4676c609d9891f02552036c8fde43dfebce9075ce55d8ca5d5434"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLVII)"
+revogada: true
 ---
 
 # Lei nº 4.374, de 24 de março de 1986

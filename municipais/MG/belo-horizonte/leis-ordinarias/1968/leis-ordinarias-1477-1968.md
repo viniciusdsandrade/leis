@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1556c5b3eeea5f88b4b71f3b109e94c0ddaf45c790b66b6749992e06ed8c84bf"
 sha256_texto: "f64ad5fb75ee4d842b219f65175ac6db6fd71c4900e14c92a5faf3e1b0f4093b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXVI)"
+revogada: true
 ---
 
 # Lei nº 1.477, de 15 de abril de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ab85e867bd48ff9de713564704f69ffdc273e4ef6c2e6c0dfa9a919aeeb9661b"
 sha256_texto: "797b51e67681814695d6472d3cb0b079a45c8ccc005c26e3fea698adfae1834f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.114, de 2 de julho de 1964

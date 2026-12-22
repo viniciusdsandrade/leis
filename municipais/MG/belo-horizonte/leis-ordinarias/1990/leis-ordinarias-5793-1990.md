@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65bbb8598b5201727fee92c6aa273ea19546ae32ba4db45a6725a22692b274bc"
 sha256_texto: "1bd73a50cf5383bbbf426d829ec593167782b47b95d9833c436e626b11cb00df"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXVI)"
+revogada: true
 ---
 
 # Lei nº 5.793, de 2 de outubro de 1990

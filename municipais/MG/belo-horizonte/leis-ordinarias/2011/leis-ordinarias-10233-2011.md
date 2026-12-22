@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9935b57ca8550e358c926a750e1314581490a6bcc08e631756cb01f79af812b3"
 sha256_texto: "d94cfed781fccd6c337f0722eb5214c117fbe7a12f90e9d50355d3d06ba24275"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXXI c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 10.233, de 21 de julho de 2011

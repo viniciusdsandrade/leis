@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "543359497df55d1caa751e02684d72a0cb96fe0ba46a387ae40793be4dcdb46f"
 sha256_texto: "cbce54a6e062b4badaa6b1a9708cdeefcb145d73b0b73a9f2dee650e3f2a09be"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.961, de 12 de setembro de 1991

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "83a5392a1f6c50ebf419be271fdf8569a617cc11a84e288b63043bda33a2d474"
 sha256_texto: "f3a1b093c63497d74edf49964ee7efc4e2358398b632a7e2162d43e56084169b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDXLIX)"
+revogada: true
 ---
 
 # Lei nº 9.176, de 24 de janeiro de 2006

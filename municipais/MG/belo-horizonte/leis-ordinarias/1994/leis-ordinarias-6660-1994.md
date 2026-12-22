@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "de5b26b6a37677c27a47686b20bfe3953d28f8ac469809e00b1913de8bf99d0d"
 sha256_texto: "053fe51f9626943a28d65aa89392efecb51496762cd2e3a5301fa87817025b61"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLIV)"
+revogada: true
 ---
 
 # Lei nº 6.660, de 14 de junho de 1994

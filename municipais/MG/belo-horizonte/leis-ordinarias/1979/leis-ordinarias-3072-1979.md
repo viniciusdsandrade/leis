@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7501483bf96179b7f1947fab46be7e75393466d11d9eca1556fe94dd631f6fc6"
 sha256_texto: "31f9b89968fb12a98348734800d355c36c08a5dab8d78e2084e3b3b4a50dae03"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXV)"
+revogada: true
 ---
 
 # Lei nº 3.072, de 12 de junho de 1979

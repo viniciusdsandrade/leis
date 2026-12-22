@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "af9944a088f9ff5678752bbb61a327e911f93906502f8366a913e9e0319140a2"
 sha256_texto: "340f3aeca0e41b80c98a9d7ee3af1de9164922a050cd138dba9951fe13977531"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XIII)"
+revogada: true
 ---
 
 # Lei nº 921, de 17 de maio de 1962

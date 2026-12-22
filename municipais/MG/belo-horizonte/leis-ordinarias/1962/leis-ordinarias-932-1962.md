@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "01c7a46445f637595ae8037c899dfea417e7eb7b5f8cdf391d92163929f01ab2"
 sha256_texto: "dbefeebdcd8a0c33beb99ee57901dabc88bc98ec9d49c4fcdd7606db0901ce77"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XV)"
+revogada: true
 ---
 
 # Lei nº 932, de 6 de setembro de 1962

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4bb423bfe12439ba150ed824d600ebbc471e413c0c76a91810b4b2ed9c9e41e1"
 sha256_texto: "72a1ea90ae4ca6394a091087716278feb373179e27fe2aefe3e89315f0de72c0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.074, de 13 de janeiro de 1964

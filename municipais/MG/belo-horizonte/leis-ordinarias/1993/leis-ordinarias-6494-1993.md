@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3e974a7ac3a57074e15bd183064beb17321f1055893cb9e75a36c131be49bc11"
 sha256_texto: "4b1a1e2e0cce178f59a52c15f846bd24087fb88844dfd8705bddb198c0241d1d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.725, de 30/12/2003 (art. 44, III)"
+revogada: true
 ---
 
 # Lei nº 6.494, de 29 de dezembro de 1993

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c5ce88ec0faec524e7af9816634e6ce9195922026c49a0bca7ba1a474c1a3e75"
 sha256_texto: "be3a41d2f8c46553a3a8807eacfd7f30b11171ef7c663f8efa2b27c62865ac67"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 498)"
+revogada: true
 ---
 
 # Lei nº 157, de 17 de julho de 1950

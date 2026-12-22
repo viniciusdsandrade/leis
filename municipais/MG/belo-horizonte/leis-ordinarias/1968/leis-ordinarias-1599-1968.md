@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6b6d42107b893cdc84818bf8ab7e9d6bd5e123c31fece4adee3546a551c67f9"
 sha256_texto: "9c6e745fa08687cb2ba867d14d38d4c0f1df1011366ee824574cece4cfe5fad1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.657, de 12/05/1969 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.599, de 18 de dezembro de 1968

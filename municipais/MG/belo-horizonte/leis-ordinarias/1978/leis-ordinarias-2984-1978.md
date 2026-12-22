@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fae780a6601723076aa9974f4682967eb8ca2adf830b00ecd040974bd2cef179"
 sha256_texto: "bb6a8d2281950dea0c5ceedf870f585612261e463a5480fce373c83ad34d4a7a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.984, de 13 de setembro de 1978

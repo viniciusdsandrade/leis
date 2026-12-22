@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b9e87c2ba9a8258b726305b4a118dfd0b363fbf1a3cfc88c2d866db060f38ccc"
 sha256_texto: "c3a92fc29cf40e0697bd39404270545ff48f749c4b5113e397e599c3bf778c9b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXXXIV)"
+revogada: true
 ---
 
 # Lei nº 5.841, de 11 de janeiro de 1991

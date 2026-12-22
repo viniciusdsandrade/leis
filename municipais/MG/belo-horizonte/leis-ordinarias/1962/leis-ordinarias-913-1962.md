@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c8e95217a05f6492c041ab39d8812eed89b7bd155fde9aedb4ef25c178f0e07f"
 sha256_texto: "a11047d3d6fc2efefbdbff2ec1e7845caa35dbf0a4e887dfa450f658f9cd0c87"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XI)"
+revogada: true
 ---
 
 # Lei nº 913, de 2 de fevereiro de 1962

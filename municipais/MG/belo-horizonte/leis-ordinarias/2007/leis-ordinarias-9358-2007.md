@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a2025a84f9d741eac40e88708c26b367fedb4036049457a4bd756ecf002a9b7f"
 sha256_texto: "3bd1083933c13d06b9f61c70dcdb5300307918c99f89c2b07c1a972fd09ddade"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, XVI)"
+revogada: true
 ---
 
 # Lei nº 9.358, de 26 de abril de 2007

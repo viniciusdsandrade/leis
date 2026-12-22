@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8b7cb80d5e91e2a16e4593e67114a3b6dc1e9c1e7811d2ea830a9b9709f804d3"
 sha256_texto: "622a2a2e0bef9ce12188283dd18c32017628569d22b8431e11134b6a27dcc798"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 949, de 28 de novembro de 1962

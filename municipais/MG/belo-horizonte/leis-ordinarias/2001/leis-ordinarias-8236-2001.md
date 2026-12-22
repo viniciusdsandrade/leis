@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1e11a52a41c85b89e2615261c38acc1ebd81462f2a4abcaa26439e3e1a308f98"
 sha256_texto: "32048e822d2cb532e21347cf76e343b407b7879a69757b471b809d40953b229a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.540, de 28/3/2008 (art. 7º)"
+revogada: true
 ---
 
 # Lei nº 8.236, de 15 de outubro de 2001

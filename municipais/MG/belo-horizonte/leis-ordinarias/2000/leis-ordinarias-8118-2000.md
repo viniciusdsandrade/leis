@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a55e7930c834796e4402ff22703e48ca5a6c9839c2a3778c34a1aa9b233dbef9"
 sha256_texto: "ff9578990c00aeb770a1c88a381a36387c5e302d42ff17c2cd50f6713284e70a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.118, de 13 de novembro de 2000

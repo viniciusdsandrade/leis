@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bc4a593eec6e58af588465e30f7b8f089452ea70b55832738d4af3f80928898c"
 sha256_texto: "8c8e5dfbb370157676987eab3d81c5788a8bf426558a18886f7c5e102d745602"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 905, de 26 de dezembro de 1961

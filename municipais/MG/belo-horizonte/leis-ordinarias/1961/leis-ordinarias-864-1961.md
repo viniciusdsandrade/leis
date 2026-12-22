@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a011f4f1ffe667af3eb9565d3f1891e13dcec2c475ddc43e93fbfd5db9544c6"
 sha256_texto: "e4a08a51f980b3f17964fc55d0d6f78cb31cc4850b4aa2059d39779052509ddc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 864, de 4 de março de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "51f7e179d0d1368dd4a7c11a08d9538803b61440772463f2e04b6d8de00521b2"
 sha256_texto: "720eb64777e1421f83d3d62828ca2aa0282f84335e59b03fef86e1c5c347e440"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art.106, CXXXVII)"
+revogada: true
 ---
 
 # Lei nº 9.138, de 10 de janeiro de 2006

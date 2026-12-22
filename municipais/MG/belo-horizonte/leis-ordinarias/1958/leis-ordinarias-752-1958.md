@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b9f71fa679d0ed99b0fcd45fa09fea164d1684bd738bec723607f73a3c53af84"
 sha256_texto: "9fbe67cae0f91ba55300befae183d384090e78d1d3c0905661d8fc09e3a3cd82"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 752, de 20 de dezembro de 1958

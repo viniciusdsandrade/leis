@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "434eb4b2c9a7a55d7df65fed95a2da2d28d61ccdd948c85faed454e659fef577"
 sha256_texto: "a59e7e0559df9c03e743223ee4f05f0ca7b258a080bc5e0fa5128d5c7ec3034a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXXII)"
+revogada: true
 ---
 
 # Lei nº 4.243, de 28 de novembro de 1985

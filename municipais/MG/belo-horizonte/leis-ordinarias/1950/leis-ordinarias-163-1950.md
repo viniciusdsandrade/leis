@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4096a21d8f06d3a0a478471ee15e6e7a0273696ab9b947a67dca2c6b3dd6f51d"
 sha256_texto: "6e977c15ba6264356c2c4b3130cc582020a0b832b408c9bd2f4c0dd5002ff3c7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 504)"
+revogada: true
 ---
 
 # Lei nº 163, de 17 de julho de 1950

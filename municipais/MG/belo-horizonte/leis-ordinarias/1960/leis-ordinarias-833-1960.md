@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "850f5a763255b23d5e0fee588acd230580ebed40565ca0b5557a51668eeaa0fe"
 sha256_texto: "b32094815e3c31f0a4b623f35c4446f16b76833c4bac29e118ce8de996fd45ba"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.839, de 28/12/1990 (art. 16)"
+revogada: true
 ---
 
 # Lei nº 833, de 8 de julho de 1960

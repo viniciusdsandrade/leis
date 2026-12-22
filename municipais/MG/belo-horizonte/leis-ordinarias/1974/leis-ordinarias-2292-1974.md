@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "492b4c98f4fe0917e700efdb530c76a730e3fa884110b95670c3ee7011c9cbdc"
 sha256_texto: "14934b1d665bf8e840c507a070bd79040f032a36fb909811554047218d87cb01"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.292, de 3 de abril de 1974

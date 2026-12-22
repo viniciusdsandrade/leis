@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92cbf6b49bf91d6c21cea2de5afa15b6f6d8140ea1e03638e9fc9e1ee0571be4"
 sha256_texto: "376edf0012907177be57b4ddf25f811bf6f7c1a656eba305d4f6cfc63151fcf3"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DV)"
+revogada: true
 ---
 
 # Lei nº 3.289, de 6 de janeiro de 1981

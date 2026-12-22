@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "48e7bb568b7a4e7223c6a3009d8301f01138b78e9e601de69031702965753168"
 sha256_texto: "3ef4b2aefb0aef4525b5af08ccad17a86700b2db36fd79bcf893bf1cef7c2084"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCII)"
+revogada: true
 ---
 
 # Lei nº 4.625, de 15 de dezembro de 1986

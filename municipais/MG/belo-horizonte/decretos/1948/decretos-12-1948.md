@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "488f6a2dd31b00c9ad954b12c7c87a9ed3f9a6784cd233c860c2f71248320ec0"
 sha256_texto: "63eb5939efc819e41613b6a45773b6374ecb84225696817371e0c1c5e943e111"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 7.157, de 12/1/1972 (art. 15)"
+revogada: true
 ---
 
 # Decreto nº 12, de 24 de junho de 1948

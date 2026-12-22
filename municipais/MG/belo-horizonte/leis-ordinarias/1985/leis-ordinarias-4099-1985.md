@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4fb76f8cbc4d75f38cdd51f433465e88bce583d57c7cb1119978475b31a71f06"
 sha256_texto: "ef7a6b918de2ec9589e400ca08bd4f776586bb4ac53507ba2c17d5f0972d5222"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXV)"
+revogada: true
 ---
 
 # Lei nº 4.099, de 11 de junho de 1985

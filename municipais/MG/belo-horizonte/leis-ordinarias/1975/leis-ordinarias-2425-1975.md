@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4e53c63323121ce09684cb6547467ff5c17076482c07c55580b041d5af914143"
 sha256_texto: "23becbb48972b44246960d028f346893c2efa4d46ee2da01a57b9556048d341b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXX)"
+revogada: true
 ---
 
 # Lei nº 2.425, de 5 de fevereiro de 1975

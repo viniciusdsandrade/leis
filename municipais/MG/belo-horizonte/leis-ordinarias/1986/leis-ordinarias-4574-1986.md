@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c5a9e78a9b061f90d0b08b20ca166a9a87d6ec5e884ce4203e322ddd2e7cec94"
 sha256_texto: "8022c3423ceeb686dc59274aa1cb5298894f1931790103e0832dc6ffebf28871"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XV c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 4.574, de 15 de outubro de 1986

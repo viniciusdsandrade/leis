@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f60b677c420910933189beb58c4f0b7b9e10dbf6302073ca08d623dac9c12c5b"
 sha256_texto: "ec2c54032ddee2bf93181d782df03770b7d50098e52edb39abaf40f5c6597ddc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, VII)"
+revogada: true
 ---
 
 # Lei nº 881, de 12 de julho de 1961

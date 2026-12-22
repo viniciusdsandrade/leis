@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a0040bf5c76f0b9857c81dbe14c45e70726cabb2389868077a9ab446574b50b"
 sha256_texto: "a66fcb75bea494729485650ecf096e20b3a6bf48c90de491f48a5ef3f44bfab3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 632)"
+revogada: true
 ---
 
 # Lei nº 295, de 30 de julho de 1952

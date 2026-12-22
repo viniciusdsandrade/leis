@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "928fece028ea884c8a313ffe006b84821fb265df41ab1e3e4b06f581bd1d3e66"
 sha256_texto: "4c1082c0accde76337215d313de26580bd7463b244fce86e2c8cbd34e575518b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 518, de 29 de novembro de 1955

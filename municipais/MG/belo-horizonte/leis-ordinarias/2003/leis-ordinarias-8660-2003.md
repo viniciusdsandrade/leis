@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "beda51323f939533f5674b0bacae54fd7d6d68fa5e9eaa4da0daf559bbd556fe"
 sha256_texto: "174f58a5d3605744c99a401868f7ea8edbe2a12c45550ec8e2e785df482c358e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDXXX)"
+revogada: true
 ---
 
 # Lei nº 8.660, de 16 de outubro de 2003

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a7ccb1aba7f63a8bf4b0a878067f5118c89559fc712fdab4478efacdf731cd4"
 sha256_texto: "2e30a478338841d3e71f46d9ad4ec17c665a468c040ab50f74011623cfa6757b"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLXXI)"
+revogada: true
 ---
 
 # Lei nº 4.001, de 7 de fevereiro de 1985

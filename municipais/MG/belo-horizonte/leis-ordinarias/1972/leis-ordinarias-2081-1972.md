@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "27ae7878c08a76a952378805fb7c3f14711ba8872739bcd8bde4438e4669984e"
 sha256_texto: "5c0ef4c76e50f2ed10fe356e81c5bd97039384371e1fdedef8826f2c12c650ca"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XLI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.081, de 7 de junho de 1972

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98f847738dd6265089c8bfa9e9954532965e323392cba0d17a4f1a2aa2144a68"
 sha256_texto: "b1bdb4f70c307ac6ec82825b7b02ad12af66f44587ba140d75f51261d3b7f225"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXV)"
+revogada: true
 ---
 
 # Lei nº 1.404, de 10 de outubro de 1967

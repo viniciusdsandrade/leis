@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d930d50e150ef1ee0427a2471c5a2e270691adad94d34db72793736e9aeace09"
 sha256_texto: "a4912be6a1d2b6546bbacfa0e8a13a7bd5f8d6cbd77564dfefbcc81e0fa8893e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCVI)"
+revogada: true
 ---
 
 # Lei nº 6.279, de 9 de dezembro de 1992

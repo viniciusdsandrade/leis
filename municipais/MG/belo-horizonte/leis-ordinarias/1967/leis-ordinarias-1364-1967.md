@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bf13b31880d2b0515b3d54938e3f7dd967dac2961b9ab54b5d01bcb1e80cfde9"
 sha256_texto: "1d806acd8a2f2787ea2db2361f5a918a8446479fe488786e4a10fb0d9329fb09"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LVII)"
+revogada: true
 ---
 
 # Lei nº 1.364, de 5 de junho de 1967

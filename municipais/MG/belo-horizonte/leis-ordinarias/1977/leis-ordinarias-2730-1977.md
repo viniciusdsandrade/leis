@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e3ff9431bb143a0d9822344926025fd6ad2ea8c6cc2873b1354049a91ab4b471"
 sha256_texto: "9ea20488e9ab6692eb568edcfcfbfb086c82b30abe2667b58a926a5b46d03dcc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.154, de 11/7/1985 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 2.730, de 5 de maio de 1977

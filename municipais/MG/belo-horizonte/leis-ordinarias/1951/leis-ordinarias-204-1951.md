@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96e0d89d68f8b9f2191a5c876fa05e7e724183b21492740844937c7321a48c07"
 sha256_texto: "9399e72a494af364a901f90d6f7539aa2dfef5d3aab849a5c59dbebe6384e5d7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 544)"
+revogada: true
 ---
 
 # Lei nº 204, de 22 de maio de 1951

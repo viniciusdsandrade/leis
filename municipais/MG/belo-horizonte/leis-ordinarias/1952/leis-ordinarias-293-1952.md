@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a3e8ed03c111f6a288c31277deab12233e384eb2c66801c26f587c58a457bd0b"
 sha256_texto: "a32d62bf815d7cd5154f4727e5a9a2a0d7b6c0d034ba89f0803416f3a3c129c8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 630)"
+revogada: true
 ---
 
 # Lei nº 293, de 30 de julho de 1952

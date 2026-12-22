@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e9bd678ff8d9b1917c8c502d24a086a3cf9741aa98a2a1a968e9847bed38816b"
 sha256_texto: "83d171aca0fead61ff8b6b46d8c06d01ed51fa7d6e964757ad2dd79f84c04dfc"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XVIII)"
+revogada: true
 ---
 
 # Lei nº 5.835, de 21 de dezembro de 1990

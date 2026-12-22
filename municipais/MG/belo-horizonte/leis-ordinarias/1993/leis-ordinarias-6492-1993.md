@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a84f29e30f4bf2ef57da1c36d0fc2fe09d9aaab9fd2be1739e447348308351e"
 sha256_texto: "975e844333323a7b2bab40c7c06a616ecaaef8e1e581f1422f6ad2027cf1f7ac"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XXXIX)"
+revogada: true
 ---
 
 # Lei nº 6.492, de 29 de dezembro de 1993

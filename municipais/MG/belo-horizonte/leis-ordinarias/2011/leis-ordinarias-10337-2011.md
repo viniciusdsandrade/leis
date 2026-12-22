@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6c373eae11f2c1861f0b2ecb379a840a74fd36b6afe7918aed340b6161ef5247"
 sha256_texto: "e1641c7aefbe2dcae378d4b1fc0c5f3640e1f7d2ead39eb45b2499b344800455"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/6/2023 (art. 106, CCXLIII)"
+revogada: true
 ---
 
 # Lei nº 10.337, de 15 de dezembro de 2011

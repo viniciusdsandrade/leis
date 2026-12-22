@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "79e9fd93282d3c86a2788f6143ad57f9c60e276404ec62eade08d5fb6a6a518a"
 sha256_texto: "ddd84d89e1081c0b8053dec9ebd9e0ef50672340ee72abe1d872e0dfaf84d968"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLVII)"
+revogada: true
 ---
 
 # Lei nº 7.001, de 13 de dezembro de 1995

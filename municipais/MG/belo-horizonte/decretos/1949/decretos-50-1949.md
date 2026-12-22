@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "670e7406317bff4e7b635e98e51a4d76b6a0c63b3b6f0d5d87c2d0c87bd51ccd"
 sha256_texto: "0788b036755e3f53e71f1833293c4f9d313571063fff121a6807addef1c2debf"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 64, de 8/2/1950"
+revogada: true
 ---
 
 # Decreto nº 50, de 29 de outubro de 1949

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "976dc0d3be4741bd881fdbc52cc39a060d29dfdc4cb98f93a52a27e8f74f63ff"
 sha256_texto: "a0e531c54a7564134c31ce599a652186fbf53e39dc9564b06088488da56e01e3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 652)"
+revogada: true
 ---
 
 # Lei nº 315, de 6 de dezembro de 1952

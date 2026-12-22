@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aa7e5dc98d8289d8010198717a37f4c2e6b6325489625116e5678ec38f135457"
 sha256_texto: "eeda5b138dd9986f8af043b19acf5aeab24a42485c50b3921869eb9672c5ca37"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.143, de 20 de outubro de 1964

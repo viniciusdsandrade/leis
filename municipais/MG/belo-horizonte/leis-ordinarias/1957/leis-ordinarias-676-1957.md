@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "13bc9c2b1e88e56d824155aaf0e0b8e22f22e6a11f33f7d69950715743a23f02"
 sha256_texto: "30c44201f1a87f25c6c8a76f90da441a1be97a89aeeb3374a50a4e89b47f20ca"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XCIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 676, de 23 de dezembro de 1957

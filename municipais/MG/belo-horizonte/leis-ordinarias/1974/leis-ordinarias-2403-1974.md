@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5951ce2773bc039b356d6f6c8703e28d17c67d3c9f3fdcff8e712a420d386a30"
 sha256_texto: "30e6481d6f67ac1fb8d7202b99d0498ebe00b9eb207a83c50022b800b74e1929"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXLV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.403, de 30 de dezembro de 1974

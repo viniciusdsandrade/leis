@@ -15,7 +15,8 @@ sha256_fonte: "aca07e1c4e5aaf4a52fbe4126475574d529aa25a177b0a3cd22e8ac33c8f27a2"
 sha256_texto: "4bbba98548e0d0593b00389bba4580b0ed86c2a3ac9582c1344b5ab418666463"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "2 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: os mapas dos Anexos IV e VI, da ADE da Bacia da Pampulha"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, IX)"
+revogada: true
 ---
 
 # Lei nº 9.037, de 14 de janeiro de 2005

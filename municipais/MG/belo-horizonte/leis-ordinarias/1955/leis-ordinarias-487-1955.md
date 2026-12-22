@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "951ca325521575d9c476161b7400096e890cf428758a1193eaf882ded3d7be6e"
 sha256_texto: "3a89f04048a9c2287cb41e20175a76dc5d1f4ff3f7cea1a4537feccd21c33aad"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, IV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 487, de 9 de julho de 1955

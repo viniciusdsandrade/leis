@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bfd1ad5bbfea9e44dc2c5513309a4afcce47d77ebdb21e41185a8ec3ac4f1cc5"
 sha256_texto: "6f2505ecb19a6270c8f0272fd67a97969533876bdbc356e6a2b36efbf6523fc2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 773, de 9 de abril de 1959

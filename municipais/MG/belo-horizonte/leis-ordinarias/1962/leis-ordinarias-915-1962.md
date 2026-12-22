@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1d463f42c392db10e44e468c0d863e1ab5f8c9ac40a9427d0c71a291b7df293b"
 sha256_texto: "57603dfb1521472d9e1770d001794b017f67249c90c5a81a688fa98329e19233"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XII)"
+revogada: true
 ---
 
 # Lei nº 915, de 3 de fevereiro de 1962

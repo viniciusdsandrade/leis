@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a3c80ecffddbf066dcb5f60df842a18f9b0b28b2f32c7f98a2eb860ab7377dd8"
 sha256_texto: "65d1230d60d7d49f16ddbb9da2bc4d13b9d00cc777d2dc12643f572c9fa8c53d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXC c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.153, de 23 de novembro de 1964

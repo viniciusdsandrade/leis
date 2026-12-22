@@ -15,7 +15,8 @@ sha256_texto: "9d376c2dd57739861d5d9e6ad771e1a8b63351ba3ae4918a0262e2aae7837770"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1959-01-30"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 759, de 10 de janeiro de 1959

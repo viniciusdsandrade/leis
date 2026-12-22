@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a9722f3ea852b1a801c318f70a7e1a983db416e2670ee0b1fcd9cdc8dd68c13"
 sha256_texto: "1ca746ac9cbe21b77c05b0bc6e57715276b266e52778c8a5c6e1d2e917863432"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 564)"
+revogada: true
 ---
 
 # Lei nº 225, de 1 de agosto de 1951

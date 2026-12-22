@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0c379e4475c0ee494fec1ee7348f537b8a76f44a13805a1e0b61528c9b44110b"
 sha256_texto: "c5ab23dd57ce7b48c6ac19f4c2c2940d0576d6b768ac09d6e0ff1e73bcf595a0"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.279, de 24 de dezembro de 1980

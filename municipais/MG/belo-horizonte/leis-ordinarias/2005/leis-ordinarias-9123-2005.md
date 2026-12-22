@@ -16,7 +16,8 @@ sha256_texto: "ed845edf337cbbf4d4eea68e9ca6a02912f715b2020ef4f35132974dee0d78b1"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2005-10-28"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDXXXIV)"
+revogada: true
 ---
 
 # Lei nº 9.123, de 28 de dezembro de 2005

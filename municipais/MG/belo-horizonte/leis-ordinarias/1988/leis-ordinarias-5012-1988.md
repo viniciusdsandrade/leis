@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "facb652fd4084f425194ceb7edc0ebd53ad54786d4901bd2eeab541450389db9"
 sha256_texto: "941eef7272011be45939d705e040e596db05a745eaa0bf7080c610712fa624a9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.012, de 29 de fevereiro de 1988

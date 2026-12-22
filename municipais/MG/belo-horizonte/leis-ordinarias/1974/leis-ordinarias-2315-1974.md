@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "17b92bd3543817530c7815f63dc9f39d6012a9f90af2c12e7e2ac5bb8b3d2c53"
 sha256_texto: "25ffb7dd6ad74fcc2527a981d58218fd2e10c91f1eb627bc1f883a7bffec8202"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.315, de 8 de maio de 1974

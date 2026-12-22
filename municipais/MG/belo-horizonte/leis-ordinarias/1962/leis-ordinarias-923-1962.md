@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a9f82f0cbe9750f70e835a1b5f201cbdc8437b843efa0415f54daa51ebda1d6"
 sha256_texto: "e61d5830d0b8da2bb97d25b2e22523556604a713869efc04424a809fa17f2b9a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 923, de 8 de junho de 1962

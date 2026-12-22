@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d42d086e1e5af8f6c68592f332490048d6a43dc7b56bca39e792ba9f35370c6a"
 sha256_texto: "0017364f12f81a163780c2f0d6c1e9ff9bac840928b130a6e6b4d0833e08086c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.641, de 22/12/1989 (art. 134)"
+revogada: true
 ---
 
 # Lei nº 5.124, de 25 de maio de 1988

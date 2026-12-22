@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f010d7b74da90e840e88cc4a0174144bc09b6c8957e5ed4e9840f0dc7a9c956f"
 sha256_texto: "8a84df832d976985c9c737fef38fe485b95fb42266ebbaaa9fa7613d27f76a9c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LIV)"
+revogada: true
 ---
 
 # Lei nº 7.283, de 14 de maio de 1997

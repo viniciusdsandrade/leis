@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5dca7f87701b55ef0188c00faa15637d603c6da7e02cdd7484ea37c7ed0a6f91"
 sha256_texto: "0d6428a45e68d7bff842631eba05c44fd5f510dafac031fca4d683dd10d7f7f2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.424, de 28/01/1975 (art. 21)"
+revogada: true
 ---
 
 # Lei nº 1.766, de 30 de janeiro de 1970

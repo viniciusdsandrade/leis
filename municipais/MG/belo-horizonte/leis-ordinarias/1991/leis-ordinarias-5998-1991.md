@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "741b3ab8929c1588ab8a8aa300483d76524986965749822d9ac0bb8094d1f747"
 sha256_texto: "4840ca806e1ae3c716afafcd2b347a1655bd831f01f8faec5b17e2654de0d09e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.995, de 22/11/1995 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 5.998, de 14 de novembro de 1991

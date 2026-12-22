@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2eea1d6360ff3732feecc2fbe1ee2719c5cf9ab1cf5b20f8d986a1cbddbffdda"
 sha256_texto: "d67538cade7056ea771c2d18731e0744e988d6e896e4c865d83d315ac64cb96e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLXIII)"
+revogada: true
 ---
 
 # Lei nº 3.967, de 11 de janeiro de 1985

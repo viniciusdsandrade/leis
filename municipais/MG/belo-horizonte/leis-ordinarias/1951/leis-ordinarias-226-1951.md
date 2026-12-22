@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cf9abd6aeeec96a6f16fe03ef71d52e138a39e97e22a5fa58d6f55a7db0b1c5c"
 sha256_texto: "4cbb5577dc448c66048511c053a2035297aa822e6274b6c9131d31f0f6da8b14"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 565)"
+revogada: true
 ---
 
 # Lei nº 226, de 10 de agosto de 1951

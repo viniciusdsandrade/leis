@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "46f3d841a72f9a3aea91e3ed8b3ca840f6a072930db35042a9031fe78cf22fe1"
 sha256_texto: "6412ab4b6143d967092c40fca5e6d19f4343adf863f9d501cf47b004836b76a2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.715, de 4 de maio de 1990

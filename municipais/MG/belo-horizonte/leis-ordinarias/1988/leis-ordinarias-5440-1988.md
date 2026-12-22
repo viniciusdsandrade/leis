@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bd6dcc16ccc950f1e407104eb507c3635ab0502e86a2cada0029cd77d64f7134"
 sha256_texto: "130d6659d496a07ac4a04d999014e1e7ec02624fbed39aabf43badf420202212"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLXIX)"
+revogada: true
 ---
 
 # Lei nº 5.440, de 30 de novembro de 1988

@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad7d146652697cb4b999bcec587448500314a438adadaa94be37e9a0c3fbda78"
 sha256_texto: "1179d34de692e4c008352dd7132dcb20ea4c83d57596271ffb3db5b35c46f8a8"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 1.093, de 24/5/1963 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 555, de 8 de janeiro de 1957

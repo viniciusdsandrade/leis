@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "705555e3076cc3426444a066425ce5ab0f00db35a24cb00c1baa1877bb03a050"
 sha256_texto: "018cb005ff47ffb24a0a46e7466de415b70af969a99ebbff5b77468f17274bf1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pelas Leis nºs 8.616, de 14/7/2003 (art. 333, XXXVII) e nº 7131, de 24/6/1996(art. 25, XI)"
+revogada: true
 ---
 
 # Lei nº 5.171, de 12 de julho de 1988

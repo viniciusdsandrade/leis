@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7f19d81d3426fb36a07694e513229c56e7f6c00fdbd41a134784f204e748e160"
 sha256_texto: "e514599f0fd17c73c8de93498959332038e5614373b40c76f190056cac77a756"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 536)"
+revogada: true
 ---
 
 # Lei nº 196, de 25 de abril de 1951

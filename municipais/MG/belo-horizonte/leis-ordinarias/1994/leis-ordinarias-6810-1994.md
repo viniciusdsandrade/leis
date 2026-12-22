@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "877aa73b89a20d151df38789f5091b325f94810e5ac34d7c0e092d6de288c606"
 sha256_texto: "701fca9f9af7483188451d4e8d113ce2d87a452b3e61f1013c714153c4604407"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.725, de 30/12/2003 (art. 44, IV)"
+revogada: true
 ---
 
 # Lei nº 6.810, de 29 de dezembro de 1994

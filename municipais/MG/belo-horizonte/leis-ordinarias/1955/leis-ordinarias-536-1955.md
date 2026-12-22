@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "662c086ce7f2d7f2704fbf2fbb652ba768cd24de47eb569186f75b789d6a1866"
 sha256_texto: "a0764cb38c81cdfc90fff9b0f99a6a709be8cd743b27e2a1c3a7a78292f9278f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 536, de 24 de dezembro de 1955

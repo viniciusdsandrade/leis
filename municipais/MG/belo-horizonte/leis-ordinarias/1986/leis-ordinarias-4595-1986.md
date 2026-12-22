@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "56fb7c94f81beffc9a2a65115377676f24f23b22c1f0d40d374e8d83fa1316a6"
 sha256_texto: "d6be43013346a109551125bb5729ff1ba1b61b73351d1dda5a2cb8184de7ae07"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXCIX)"
+revogada: true
 ---
 
 # Lei nº 4.595, de 30 de outubro de 1986

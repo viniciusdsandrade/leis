@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5f3c362fccd7cf13b76cde0f406c71cf70d95f33a36660c224ea22e4c08efb3a"
 sha256_texto: "76440432828f7ed14a1b2264cc7ae769a41d17c844f4bcf88767b068ad6f6469"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, IV)"
+revogada: true
 ---
 
 # Lei nº 372, de 23 de fevereiro de 1954

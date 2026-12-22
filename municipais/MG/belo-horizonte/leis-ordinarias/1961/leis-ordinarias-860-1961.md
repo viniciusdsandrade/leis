@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76a788def65d076007ed0dc02f6fb7abe08a74b323f5f10f50142fb7913a7009"
 sha256_texto: "7c312aabb8ab7b1399b50ef0227961bff1f75631684e542bf6840b711554809b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 860, de 10 de fevereiro de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3abc29334d30c0dfab9f9f146640a7c144d05e6fc5de82ea23704f49e8d20faf"
 sha256_texto: "651068d8432b28794f951a985ce9fd99b3c3e42cc8f537f64d1794671dae398a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 770, de 23 de fevereiro de 1959

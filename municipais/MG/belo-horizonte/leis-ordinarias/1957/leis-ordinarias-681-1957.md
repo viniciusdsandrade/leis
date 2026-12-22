@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "11d490e33528d2f886c361dfc7ee0ff0535df63170af2d009eab6654d9d16a0b"
 sha256_texto: "1325b5f1809d91964dd891f0dda95234743382b4ba07b99f4a42230312194d24"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.286, de 15 de março de 2021 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 681, de 23 de dezembro de 1957

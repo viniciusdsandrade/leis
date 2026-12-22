@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3708ba5589ea61fcb2c47472b4b23ee97ba7f36e1896e6f7afb4caf4d7ee8f99"
 sha256_texto: "6848af23db73bc3b9a10bafe11980da556432448fc11812f286074520c934c44"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCLXXV)"
+revogada: true
 ---
 
 # Lei nº 4.910, de 14 de dezembro de 1987

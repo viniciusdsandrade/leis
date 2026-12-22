@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "acec71501c6a91ef69df0f8140b1daaf6fb881df5a4a71bff1e4fe13ce4737cc"
 sha256_texto: "9422f76bfdfcbff409ee70756ef94dc6d6e6063b42e6784786c83d06156b88cc"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.465, de 30 de dezembro de 2002

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "75ccb1cb650d5440a8147089ba08b2b6261c9a4b71349a155b101855d7c0cde2"
 sha256_texto: "11181996eb80337268b542c8c41ddcaff62580ad0c4c74a600681961c2461fbd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 464, de 29 de janeiro de 1955

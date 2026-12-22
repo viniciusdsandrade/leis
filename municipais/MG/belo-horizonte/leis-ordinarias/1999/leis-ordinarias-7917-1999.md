@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c8e47e53cad69927c89fac336fa5bb7036de52209feae3b9b5230c056762a195"
 sha256_texto: "82a624c1333c14659580713db654b130ec65a8c7e0cafd435191f03502bb0366"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXII)"
+revogada: true
 ---
 
 # Lei nº 7.917, de 17 de dezembro de 1999

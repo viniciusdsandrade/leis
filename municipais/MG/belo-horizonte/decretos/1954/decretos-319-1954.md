@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e61921bd2b6213a8b83d18bbb06c8f6f9e393139abd8c4fb0d6b1c1644806fc7"
 sha256_texto: "3ecd71ed2ff3bf63cdd002968cfc2f789620f24cfbb4df831139c8c02bb11126"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 454, de 16/12/1955 (art. 70)"
+revogada: true
 ---
 
 # Decreto nº 319, de 28 de junho de 1954

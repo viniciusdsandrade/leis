@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "05df959b9b11fad76713ae19c296999269c2bfbfcbf0cd52a78877cc70616d7f"
 sha256_texto: "7eab3f3eea8995eba565181379e696ebbc7cd7c6c5603380c3d957dff2fe3a48"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.337, de 4 de setembro de 1997

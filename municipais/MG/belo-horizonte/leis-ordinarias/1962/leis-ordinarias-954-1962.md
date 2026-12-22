@@ -16,7 +16,8 @@ sha256_texto: "bb7ca86ef08500564132e04a5e5c578636c4fc110bca5d8dbbe84bf30ebcdb33"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1964-11-29"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 954, de 29 de novembro de 1962

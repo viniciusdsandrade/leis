@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c2858d767a79973954f8525ee7fd5221a67e37c0b7e96fb31e16841941adcca5"
 sha256_texto: "c5ab6cc4d51fe181d72dcba0aa69a9b276ba320ecd6bc59903cc45b5b14f4cdb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.753, de 24/6/1999 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.128, de 23 de março de 1992

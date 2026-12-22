@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "467cba2bad87c83df870cbe5f09f8ebc7f0cb50174b70ffa2b3bc1c0291e4dcd"
 sha256_texto: "2bf4b3e0c2fcb260c71e0a2e1afd4c9baa46642b24494b17d3cba11138f11d65"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLXXIII)"
+revogada: true
 ---
 
 # Lei nº 2.282, de 19 de fevereiro de 1974

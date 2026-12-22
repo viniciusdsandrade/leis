@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "221c6fc50b657a3625fcad0f6f75c9ca960da0a5117db6d5487d3d87589e2c97"
 sha256_texto: "1ff908ffbd34bf609d4921297fcdb0f73476dc22dea5f05556296c6670dc86a6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.557, de 19 de janeiro de 1976

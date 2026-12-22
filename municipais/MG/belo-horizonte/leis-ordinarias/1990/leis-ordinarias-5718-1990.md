@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c0cb8dac9b9b04956162e1bcb8cf6802d97b13472390000e88b7575eaf12f2da"
 sha256_texto: "30ac76fc35edb504b04f83a897d4591a8a070f805412823c60f65c30bdead793"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXLII)"
+revogada: true
 ---
 
 # Lei nº 5.718, de 15 de maio de 1990

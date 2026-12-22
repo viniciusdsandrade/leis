@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76933416c831c84b567fc9fbcf05dab49ae2720ea3d518a2ca5df378fe7ebb34"
 sha256_texto: "18159704a82cdd9a1964ece080032c7a9abaa1dc4527877795a4f88b61261f0c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.082, de 6 de março de 1964

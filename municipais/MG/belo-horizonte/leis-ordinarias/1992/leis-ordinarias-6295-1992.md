@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5b141994852da4148217932771d1ba961bb979a9437ef65745c51a16faa7397a"
 sha256_texto: "6d2398355bad404b172519617e587dab369b89879bcca8b10074f788be9f8a01"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.725, de 30/12/2003 (art. 44, II)"
+revogada: true
 ---
 
 # Lei nº 6.295, de 23 de dezembro de 1992

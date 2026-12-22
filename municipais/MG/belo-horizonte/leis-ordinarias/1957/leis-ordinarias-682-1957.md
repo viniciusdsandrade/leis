@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "199d403c1ead6e23b226fd9ee1ca99eb9be4880acf3b38b3f3941e6b1ccbc952"
 sha256_texto: "5eab0dc7cd961c0901443a247cfa3d0aaedab3f884c215a5ce91be90b15327db"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 682, de 23 de dezembro de 1957

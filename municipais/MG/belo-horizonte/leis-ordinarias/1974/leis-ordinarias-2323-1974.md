@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9e1c79dafe6db8b59aff4cc56e7c2838624d1d9cc9aa30ad3cc92dd4831326b0"
 sha256_texto: "dec6cd5d97249cb646626dfbb8f314902a95b80db4f5963d3d45e54e15e5b103"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCLXXXII)"
+revogada: true
 ---
 
 # Lei nº 2.323, de 20 de maio de 1974

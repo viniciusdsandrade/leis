@@ -15,7 +15,8 @@ sha256_fonte: "b61105f98c75bbcd5ce84bd367c1097236a14bfd75b92935981bd8cdc611fe08"
 sha256_texto: "4830f74552e6ab5f63d4d2d9164bcab4d2c42e54a0deef91602393845e91045a"
 baixado_em: "2026-12-09"
 observacao_data: "A epígrafe traz o número 300, que é o da lei de 5 de setembro de 1952; a data, o fecho e a ficha do SIL são os da 309."
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 646)"
+revogada: true
 ---
 
 # Lei nº 309, de 25 de novembro de 1952

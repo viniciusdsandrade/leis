@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c7c627a1a200b8def22c07faec702fa17f8703b96f2daaca4ebb4f23dcef37c7"
 sha256_texto: "cfaa83ad3e1286a134a722dbe28844d2cfff82402ebe35ff87a37d7d17979ab9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, VII)"
+revogada: true
 ---
 
 # Lei nº 8.137, de 21 de dezembro de 2000

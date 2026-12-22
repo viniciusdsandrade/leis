@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1ccc5a02a89041762424293d71f4fe8b03f232e7e56acc35b48c9fddbc189c31"
 sha256_texto: "d7528d6432d95fbcd5bd1c3bee85951323c53d716bf03bf5e08ee12bbbd1b6a7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, VII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 382, de 13 de abril de 1954

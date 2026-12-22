@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b9cf38639c0fa835fe6b9e23e323f5d450ac97920fa3e48afa46ef0d53754093"
 sha256_texto: "9577b54218e641289761551462e2f8b5927fc642c22142f66af2ca7ca525bb71"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso XII do art. 333)"
+revogada: true
 ---
 
 # Lei nº 1.799, de 14 de abril de 1970

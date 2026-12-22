@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "01fa667900ae1e2bf8855089fc8310da279056a6eec4017258c97dbd96db74a1"
 sha256_texto: "bb2148144fd07262a6d6f261582b1bfd45d72c2da65b0a9ee978c22776d96088"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCLXVII)"
+revogada: true
 ---
 
 # Lei nº 6.549, de 8 de fevereiro de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce56172e7681d464cf15e07c212fd09397db92677897b24b0f3d936c36000197"
 sha256_texto: "ed8157a50c822741708aacf99c0e909d9eebaa9ba587e3a239cf7888562b542a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 483)"
+revogada: true
 ---
 
 # Lei nº 140, de 30 de junho de 1950

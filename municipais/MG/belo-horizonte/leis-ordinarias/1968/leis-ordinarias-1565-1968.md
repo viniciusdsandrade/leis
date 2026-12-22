@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "64188e9ec6db830cde001bfc15d61f015d8369e31d2e579eb4e2a71a48f4b232"
 sha256_texto: "0dfe6d92db4775e981158ab4f6b6ea77d94a63de1e8c052f87a7d07a49e2d642"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.565, de 29 de outubro de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ed0fcf323eda77b6b005afc157a7dafebf64d747d9c7dd6e9fa95ce036575221"
 sha256_texto: "423c83fbf26109d40bccf2da0b60cfd23fe58c20f0e300e40306f37412a6403f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLV)"
+revogada: true
 ---
 
 # Lei nº 3.024, de 10 de janeiro de 1979

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6f2b64c71e0389ab561f6aeefa69db876f77f03b21c123f2cf6940cd01dd887c"
 sha256_texto: "ba79cc3421ed22a693ea373b6f76c6029a5251adebeb11aa788347a9f2f27eab"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLIII)"
+revogada: true
 ---
 
 # Lei nº 3.472, de 20 de julho de 1982

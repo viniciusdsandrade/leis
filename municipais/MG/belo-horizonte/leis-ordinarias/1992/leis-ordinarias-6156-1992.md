@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a040063d65cc65019ac8783e312c3beff3e389b69fc0af41d5ec39010235be05"
 sha256_texto: "6455b80c43df6178f5567d91c00d3765e5d1d09300de264b7b63e7bf33634374"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XI)"
+revogada: true
 ---
 
 # Lei nº 6.156, de 15 de maio de 1992

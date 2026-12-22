@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "699a5828a7b27cda0cc47c1b55d4638be28b8faeded1220ca3a83e6fe8b04323"
 sha256_texto: "e05644b215a1dd72ba6f5f5ba4751c72e722e11fedd5b2bad278d324fd8ffb0f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 434)"
+revogada: true
 ---
 
 # Lei nº 87, de 9 de junho de 1949

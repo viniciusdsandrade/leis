@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "03a175fbbcc82a5787b463667087a3951c79ddd0120a0c17c0cda1c7cd9db8a2"
 sha256_texto: "7a58672e2e7c30bcc395e78690c6f602f674531bbe64aa476d3c5bf8fdadc544"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.741, de 20 de junho de 1990

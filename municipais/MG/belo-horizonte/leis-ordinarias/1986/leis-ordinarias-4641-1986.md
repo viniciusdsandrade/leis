@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b3e6292f957bed43627e80bf6831b08e30ad604c3519731d652278c9a0fb876b"
 sha256_texto: "42bd755990f2efa11fe7134887625887d642fff045fe5e364e6cafbe0aecb526"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.641, de 19 de dezembro de 1986

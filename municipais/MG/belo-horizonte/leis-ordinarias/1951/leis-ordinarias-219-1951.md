@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a19abb09917d0df0f556d8c96cabea9968a2e41aa0a112688204223c2d2679d4"
 sha256_texto: "3ab988803b32cdfba3efea99a9e7608bd57025734da93b856b5439a9ae37a405"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 558)"
+revogada: true
 ---
 
 # Lei nº 219, de 23 de julho de 1951

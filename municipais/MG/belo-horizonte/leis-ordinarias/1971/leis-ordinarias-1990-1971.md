@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cfdc7af4c98ed58d08f19cc51fec66320a8121304aec58543253331b5af13000"
 sha256_texto: "16c922db2394d6d9bed90dd991402520f7945d3544090e0735d48ceb0b8735bb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLXXXIV)"
+revogada: true
 ---
 
 # Lei nº 1.990, de 14 de setembro de 1971

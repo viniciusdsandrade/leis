@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "305dbd20267bda1b829e251bbefb11fc531b899dad264d9ff0a9cc62c87272ce"
 sha256_texto: "263ae3440897a36cfbf226171807f75dd98ec6ac2ed6b290d2b6e5d619013524"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 959, de 11 de dezembro de 1962

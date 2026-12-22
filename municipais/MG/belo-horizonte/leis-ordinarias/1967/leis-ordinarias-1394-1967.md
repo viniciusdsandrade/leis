@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30078aaca0e68104fc76c19e09a2857c0db92944c8d769b1707d373a79b01b7f"
 sha256_texto: "7c1fc2d73aae6f7ef636fcad0c57dae875cf485c2dd27bc86a75d9d02d3508ff"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.411, de 21/01/1982 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.394, de 25 de agosto de 1967

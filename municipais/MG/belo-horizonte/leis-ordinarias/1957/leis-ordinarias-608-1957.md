@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e4925bf0262e313ef7f59065075da54936967b7ea259d5cabff89be99e318a92"
 sha256_texto: "37611a730e75161403ca3a5a6f0e54f8178f15aa4810cfeb0346120767b1d7e9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 608, de 26 de março de 1957

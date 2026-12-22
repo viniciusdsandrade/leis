@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b7d7b5b705083e32392656bed23b60f6d14c3c504152cd698575886131fe159a"
 sha256_texto: "46326d3ba63ff3a158c260d808fe98e71ec27a9437bf5704893457cbb8ddb060"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 545)"
+revogada: true
 ---
 
 # Lei nº 205, de 25 de maio de 1951

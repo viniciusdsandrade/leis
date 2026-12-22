@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6d0ddf973638d3344d27e48ba6dd6c06ac010bf2eebdc85ad37fe63f256e2e5"
 sha256_texto: "2508b55ab0d7574f87e6c9962916a7748afecb4b505cd60be9f2fce2e1ec39ec"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.019, de 7 de março de 1985

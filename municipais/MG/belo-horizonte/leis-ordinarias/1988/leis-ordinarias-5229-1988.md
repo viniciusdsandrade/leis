@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "676d22368f10f0740b52b2fc9e08647511130d216666b48f44101c42d8685f62"
 sha256_texto: "85c95cc4f62865d515a0d38ede931924ce871a5fb36060e558b2905b3c4210b8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.916, de 1º/8/1995 (art. 40, IV)"
+revogada: true
 ---
 
 # Lei nº 5.229, de 12 de agosto de 1988

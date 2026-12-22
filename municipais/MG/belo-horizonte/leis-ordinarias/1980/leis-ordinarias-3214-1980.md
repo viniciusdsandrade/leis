@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ae1441668c89104b79304e07740c1ae4908b863f0d99b0517a354bdc26734c9"
 sha256_texto: "bdc02536d090b90e0288070608d4ab037ceec496a52d8d72fa56b12d0b088c24"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXCII)"
+revogada: true
 ---
 
 # Lei nº 3.214, de 27 de junho de 1980

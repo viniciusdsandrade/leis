@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "026fce52c3a17e69e41ec820d65106813bad5e90843d99b2b8ff18f4ec7d6449"
 sha256_texto: "c89c70ee69b2c1cdda21fd1e86efd75d8716f874bb871441b8ae230d0d53465a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 474)"
+revogada: true
 ---
 
 # Lei nº 131, de 4 de março de 1950

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "093b48b3377707bfb1c752a511f613fa3873aa203541f50eee087799d76eb1d4"
 sha256_texto: "2d1aced61b2e719e58913228ee117d3c4f002c853f421020243fe29e3e846138"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLX)"
+revogada: true
 ---
 
 # Lei nº 2.230, de 18 de setembro de 1973

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "53cc277fa6c77527f357dedd8c09c462239f0d66fd2605dc15eaf542350b85d3"
 sha256_texto: "36e75c5bf58ba9d8d80603d21ae113b4b8a75affef67066a3eaa81893ae5ef37"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCLXXXIX)"
+revogada: true
 ---
 
 # Lei nº 2.343, de 30 de julho de 1974

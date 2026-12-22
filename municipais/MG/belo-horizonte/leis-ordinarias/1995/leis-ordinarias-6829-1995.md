@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "99660a075f8e09742e4a425dd2f2784afc2e8facdba8cd30d268ecb50879e208"
 sha256_texto: "9cf26f61f23d61ee0564df1a591325a77b34fedef095d1f3a35000ba68879d9b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.829, de 10 de janeiro de 1995

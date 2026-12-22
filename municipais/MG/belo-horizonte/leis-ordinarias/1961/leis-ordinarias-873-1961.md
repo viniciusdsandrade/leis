@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "edacdcddd40124b9318ed5318cc31871a67fd52a39c993037381233085d8fef6"
 sha256_texto: "1583c0baeabdfcf3c7eda3ce0051b7320df87d5311fc0b48d72ad9289a7a2d63"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 873, de 5 de julho de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a6d4872f873bf1e14faeee06ca4c3fd5396f19c2cf52343649aca8439988403"
 sha256_texto: "f2150e1ad273f5f47b1f82e93c2e7196ff8d2faa9056cdda1f83dc7f5b0553d1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso X do art. 333)"
+revogada: true
 ---
 
 # Lei nº 1.465, de 3 de abril de 1968

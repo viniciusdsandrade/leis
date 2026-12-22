@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6e0ee3727432395ecd4901930702be782eab4ed533957ba8ed2406632cbc972"
 sha256_texto: "9d3fdf145f355ac5d2f9b5b6458f17ce4b3e2d188383d832f642f8e86a416b5d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso IV do art. 333)"
+revogada: true
 ---
 
 # Lei nº 779, de 20 de maio de 1959

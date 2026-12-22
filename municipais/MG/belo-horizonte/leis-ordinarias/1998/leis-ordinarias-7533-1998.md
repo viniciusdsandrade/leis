@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "182954da68dd8ed5e7f49acaa1424918067cc8979f5d4eb5f6d6dfde82f8f8ff"
 sha256_texto: "245bc0e1d0c58f707b2658be7dabbb5430b58dba7e77a8ff38e6bd86fa6ea3a5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LX)"
+revogada: true
 ---
 
 # Lei nº 7.533, de 8 de junho de 1998

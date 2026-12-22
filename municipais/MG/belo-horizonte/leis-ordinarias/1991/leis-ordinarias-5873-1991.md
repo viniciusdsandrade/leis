@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4f83af448b06de5795577d55238e7f39c900d2da6d879a2fe2f312181dcbbd00"
 sha256_texto: "0b823b49187aba32700bef1722f64e775e4bf0eaa5af13c775cc070683e7d470"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.692, de 30/12/2013 (art. 28)"
+revogada: true
 ---
 
 # Lei nº 5.873, de 22 de março de 1991

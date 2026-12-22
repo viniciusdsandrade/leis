@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e146212ec418c553448e3f6b5706530d9e296b9f55c6c794c55a400e76adba61"
 sha256_texto: "e4b49fe0facb24898b8c2d6560e96e5fc856dadc84e3a9d2a6bba2d43b3ae1a0"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXLIX)"
+revogada: true
 ---
 
 # Lei nº 3.864, de 11 de setembro de 1984

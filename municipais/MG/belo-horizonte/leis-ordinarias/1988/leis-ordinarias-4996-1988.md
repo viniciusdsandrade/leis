@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9861787a4780ac28fee214ea995664ee5c14b9eb43c12357eb088a7d1725bdd0"
 sha256_texto: "12869ef28456d5c226f2457119edbb5222ed230d9ae54ea23685d9fdc15a5416"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMV)"
+revogada: true
 ---
 
 # Lei nº 4.996, de 18 de janeiro de 1988

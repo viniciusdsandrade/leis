@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "08bc3fc49dc50f045754567524b13b4389d510f73822cbfe507ac859588076bf"
 sha256_texto: "c8da06fbe79ed28f52299c3b0daa4bc159e0463f382e995ca092233b0c12d495"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.730, de 29 de outubro de 1969

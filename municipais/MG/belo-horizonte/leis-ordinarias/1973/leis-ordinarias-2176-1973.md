@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "924984da780a4207d0e5a3bfafd7cd05c5402705d80e4c31bfcdcf3abd7097ec"
 sha256_texto: "8939d46658d07a6adc826f341e120dd0cad2510e500be42b4125b3a27e66158c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXXIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.176, de 15 de fevereiro de 1973

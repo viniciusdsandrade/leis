@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5256cba4ffa1dea75366e17079d68e399ea346d378a74c0e31cd940fb5800661"
 sha256_texto: "57df23b6a1a24ac2951d1a7ce500e87fde23ad88912b39b4fb459d95e5e15891"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXLVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.541, de 9 de dezembro de 1975

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "096c222820a1fc599a63babe0519b14ef9638ed19dd768a80e43fe076c30a793"
 sha256_texto: "2ce4b5c17dd76f9967f3d6251f547792e289e4026efa30e77cc08d463bef1712"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 797, de 5 de novembro de 1959

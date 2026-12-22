@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4569d41dfcc8f0d3e62f270b74712d633ae44d97ebb2ba103da4c673b7835f8c"
 sha256_texto: "6be581b92c8c0d18fb1057c24fd1c6c2341afbfbc7afffca140e038ad97e7d66"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXII)"
+revogada: true
 ---
 
 # Lei nº 2.413, de 7 de janeiro de 1975

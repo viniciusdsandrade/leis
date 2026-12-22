@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae473c2f76195666c0db46e9f850382e96a845d372e261238491554d36a70ee4"
 sha256_texto: "7e458d0ed41da141352fcf80645fb9e239b8411a308d132eaf6df83b864884a5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 2.527, de 31 de outubro de 1975

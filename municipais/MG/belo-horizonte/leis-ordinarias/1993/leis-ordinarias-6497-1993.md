@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a9f5607f1cc2a09114a65e307d93d9d6a51a5b17bd49e35e7fa45e13891365f0"
 sha256_texto: "ec592bc0b39f0fed89d6d481264d7498894b80c2e93d2531d1c150cd0e93e5f3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 6.497, de 29 de dezembro de 1993

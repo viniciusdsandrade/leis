@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4669ec3f212616630cad3c98fccfb961d82748778cd5f960c1f8e5077ec94b43"
 sha256_texto: "daafc447de525519e7af6dcd5b6db98267f7de4318851e4cf1206b92c94eeeea"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 684, de 23 de dezembro de 1957

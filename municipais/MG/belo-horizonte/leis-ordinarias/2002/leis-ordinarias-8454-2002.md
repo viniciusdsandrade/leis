@@ -15,7 +15,8 @@ sha256_fonte: "78907d02dde52859f6bb620dda8ed57d410d5ec3185f1d14916ea050c5fe5485"
 sha256_texto: "9779b6c922a93ebaddc3633c2918265ad9b18a3f333e286ccb3f01436ea923f9"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: a tabela do anexo, escaneada"
-revogada: null
+situacao: "Revogada pela Lei nº 12.062, de 30/6/2026 (art. 46, I)"
+revogada: true
 ---
 
 # Lei nº 8.454, de 25 de novembro de 2002

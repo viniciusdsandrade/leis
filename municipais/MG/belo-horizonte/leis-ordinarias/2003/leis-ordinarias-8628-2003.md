@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aad9a6151c475eaed4d9f3bee922c4ff48e4897d5b245078ffac0810efcdf451"
 sha256_texto: "5bdd8b7d7504c6f610c4ea10244653dc79284ebb6e9bb1abb1d9dc25c7963a37"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.100, de 5/8/2026 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 8.628, de 22 de julho de 2003

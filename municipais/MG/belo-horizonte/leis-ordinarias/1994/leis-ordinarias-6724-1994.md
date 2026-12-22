@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "77512a279a2b082bd349ec85b33032930ccffa943ea14abd4eca65cf96606b5e"
 sha256_texto: "39afbc26957cd3ad64f3246168720da43efb0c750aa9adbc6d1642cdc0d8e622"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.068, de 30/8/2000 (art. 13)"
+revogada: true
 ---
 
 # Lei nº 6.724, de 25 de agosto de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "941ad5b627b63cb50766b06791056d2d553d2114f10492c2c8d5c725544a9d68"
 sha256_texto: "1da3ba511b8b8e4c02e02bbc4f7615b1e977113ff9ba6b4490be3c94331c6ceb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 539)"
+revogada: true
 ---
 
 # Lei nº 199, de 27 de abril de 1951

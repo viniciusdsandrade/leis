@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9cca6f072a4eb58c32bc2d71434cd6cdbaf37835a0a88694fac1f6b9056ff5d0"
 sha256_texto: "f3aad6302b7b6a10bf2472f26d87ddc38d7fdfe6790caa62eeae8740be99b428"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 702, de 1 de abril de 1958

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a2b662e3a92ca6a78a63e8a98a027482cce33ada5ff05b6e55ae142f33673a46"
 sha256_texto: "fa18a2db3445aa7785081c49a60d1f5d1bed0e087e781b8ee8e840276059b7b5"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.799, de 27 de junho de 1984

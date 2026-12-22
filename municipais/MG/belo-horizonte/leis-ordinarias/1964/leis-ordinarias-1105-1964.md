@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "54919737d9e7544ab42e19b3288e9c3a07c8f2d4ab588445dceca60ddfe64f23"
 sha256_texto: "04d2e84272e87b0445436bd10fe6b7866e2f8f465b115ff3d8b6cd42a7e9b7f2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.105, de 24 de junho de 1964

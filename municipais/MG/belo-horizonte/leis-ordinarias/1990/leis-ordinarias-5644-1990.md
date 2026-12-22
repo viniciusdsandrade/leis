@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aed16838ca0372f5d7a751a26ed949de3104531f826d9df5ab00fecb04ca969c"
 sha256_texto: "4b2b1db18498d5e05b364b5a92a671ca8c8ca4571733af93eac41d7d4f3879ce"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/6/1995 (art. 30, XXXIX)"
+revogada: true
 ---
 
 # Lei nº 5.644, de 2 de janeiro de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5e4c61bb644e979bf9473ed4b3856d01fb24907098867833c9a9b7ee33295253"
 sha256_texto: "739c675809dbdc7f125dd690b75e93da083f563589f9bdeb833687dbfd3ca02e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 410, de 20 de novembro de 1954

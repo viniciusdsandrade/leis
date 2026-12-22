@@ -15,7 +15,8 @@ sha256_texto: "587be0363b7a611574b0c76f871404aea344e9b95a874aa0d360051c30b953fe"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1955-01-28"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, I c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 328, de 9 de março de 1953

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8bc1a3cac623bff33dd6b28354dfd9e05f0edd511eaa7aae0d07b31f9bc08a7b"
 sha256_texto: "fd6bf7b59131f8e9ceb7fdb1411030d8acf2e0a0a3bcea8753eec784647dffd5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 595)"
+revogada: true
 ---
 
 # Lei nº 257, de 3 de dezembro de 1951

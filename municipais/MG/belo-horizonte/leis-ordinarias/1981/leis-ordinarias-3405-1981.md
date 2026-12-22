@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7b8b71ac8a985d5d464f47c4427d7060ee544fa5c60b26e0d6c07eefa42d073b"
 sha256_texto: "abb802ca840b8bd559d79590c2be226b71d5d1eb7e90aa29a53de9c889bb33f8"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXXXII)"
+revogada: true
 ---
 
 # Lei nº 3.405, de 30 de dezembro de 1981

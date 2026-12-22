@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fe4f16115af83ba164e970547eeefe5ead53a6797fb58dd8137d9cbd6687af10"
 sha256_texto: "19d49e9c006c18de458e474831dec37e9dbf982527788ef96df095e169429c74"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.363, de 2 de novembro de 1988

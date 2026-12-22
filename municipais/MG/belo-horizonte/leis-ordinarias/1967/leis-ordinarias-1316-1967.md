@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7f5329271c94ca5b1584dc207aa8821762b5ed950475f2f143f69d186e107172"
 sha256_texto: "f609b783e93046804f562038a41ba9bb97172e3aa27936388adc7fa2faa727b8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.316, de 16 de janeiro de 1967

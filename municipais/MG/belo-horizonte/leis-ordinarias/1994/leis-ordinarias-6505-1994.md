@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cd421098bb19625a1dbac296e6985f3e003cf6c2b3bbee451e1fc570916077a7"
 sha256_texto: "eaaa3601a1f5c8f8b3daa2931f07f7ebd54b0b4d10e7a2dd65de5668118bba6a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, L)"
+revogada: true
 ---
 
 # Lei nº 6.505, de 12 de janeiro de 1994

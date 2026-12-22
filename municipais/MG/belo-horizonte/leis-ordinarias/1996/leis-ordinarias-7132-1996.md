@@ -15,7 +15,8 @@ sha256_texto: "1e25ea99459b4a21b4a663c86a61548bd64a81b6b26402b5a15071e65602c878"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1996-05-10"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXX)"
+revogada: true
 ---
 
 # Lei nº 7.132, de 24 de junho de 1996

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "baa9d5fdb085b470c872e860291760ccd9714cd01f92454d523269af193e9ce8"
 sha256_texto: "115453d3344757d23e36d55226f8618a1e27133a5150b549d2e2dd0abdf2bb5c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.373, de 4/7/2022, a partir de 1º/7/2024 (art. 56, III, “b”)"
+revogada: true
 ---
 
 # Lei nº 6.977, de 14 de novembro de 1995

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "39a4f46dae500d24d606e7c58169b0e613129640d9907287ea990d11268b42dd"
 sha256_texto: "5e1eb79db664b40889eae1b9c9b55be0a1d2177ce384eae32bcac0e7e8e8f9ff"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.940, de 23 de dezembro de 1987

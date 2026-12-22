@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5137e92a18107d7eeee7e9b08f00d440546ea928772f5f5921bf5f44ebbdcfb6"
 sha256_texto: "c7c7da0189cbc19f7217327a0e80f96b0ea372606dcde557f0fcafc4920156bc"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 2.036, de 14/1/1972 (art. 15)"
+revogada: true
 ---
 
 # Decreto nº 540, de 14 de dezembro de 1956

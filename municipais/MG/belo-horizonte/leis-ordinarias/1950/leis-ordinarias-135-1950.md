@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dfba933c6b7b1681263b0b99b3c81c5ed06b3e21ceda5337e7075bde7de5f8cf"
 sha256_texto: "baf7c912c4c4c670b134820212ece021c52f1cd93ee217fbbe5655d4702af94a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 478)"
+revogada: true
 ---
 
 # Lei nº 135, de 29 de abril de 1950

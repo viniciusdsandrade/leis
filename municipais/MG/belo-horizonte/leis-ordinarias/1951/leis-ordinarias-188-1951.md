@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "88665507151231a8bf4dc4c0a29f788817989f2e56b11394f7835366eb06adb7"
 sha256_texto: "7c6dc25903a06b8020d88db9ba51acfdfb234c9936a741d76e005b94d50842ac"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 528)"
+revogada: true
 ---
 
 # Lei nº 188, de 28 de fevereiro de 1951

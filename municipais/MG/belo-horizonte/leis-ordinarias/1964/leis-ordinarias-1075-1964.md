@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7b67a15b862cf8fe0930b81e00b97b5e4ffaff56deafe95e4dec73cc87177df1"
 sha256_texto: "3df004d9e8d7967928b452d2669bc71fab40ddc82bd42f0473bd8979009d8f5b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.075, de 21 de janeiro de 1964

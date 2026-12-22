@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9a7f552a24cf648f826d492a17ea83856d9c6237606a41a80d35d83c1da0ae52"
 sha256_texto: "966c84d655a4b53333cf380ffd73a86ab1aa40b2297dc4045d09ccebfc765c0f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.839, de 28/12/1990 (art. 16)"
+revogada: true
 ---
 
 # Lei nº 5.419, de 23 de novembro de 1988

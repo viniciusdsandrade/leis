@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8ea10575c0510736892b9ddcc11d379cd914198e5bc6b06045cd4ce62b1d4c85"
 sha256_texto: "ae1cd8049489f62cd1f0534fd0925dfc9b746e701ccf8eea6783dffcee0d3f8e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.630, de 18 de dezembro de 1998

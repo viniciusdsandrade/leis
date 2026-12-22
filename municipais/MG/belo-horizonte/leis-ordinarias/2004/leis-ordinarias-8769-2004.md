@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "104e44d0115474aab443a8a257b34c6c6a0aad28c2f0b247ad555538e5669f30"
 sha256_texto: "a626d2e7678c445a77e2a106b753b3b9058e93cc43f66c41950de2d230901dd3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CXI)"
+revogada: true
 ---
 
 # Lei nº 8.769, de 9 de março de 2004

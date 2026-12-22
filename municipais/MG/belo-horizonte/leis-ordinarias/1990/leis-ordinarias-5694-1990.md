@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c614b32182c52d70af96ddc14715b34ca32f364a985d1662cefa7e573c8642a"
 sha256_texto: "cbdf266504e76eccef2baa345382e1741bd4b3fe3a6b4d0006dd56e4c64e2b94"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXXXV)"
+revogada: true
 ---
 
 # Lei nº 5.694, de 22 de março de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "caa82b1dd1a24566002bf8713e226b76898fb8243dfe14a896d3863ad71699b9"
 sha256_texto: "35e843910330dcf94cea3a13058bcae8ce72f53c2fce14f14048a351da07abe3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LIV)"
+revogada: true
 ---
 
 # Lei nº 1.352, de 28 de abril de 1967

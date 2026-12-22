@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "44f9b56b2cbf8981eb3c640150f5fd2712df9f2aa0b47ee4969097bd6057a32f"
 sha256_texto: "e39d0ee9dedc8d7b878ab30c11a66b619853ea90af97932a3a9ca814681a3029"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, M)"
+revogada: true
 ---
 
 # Lei nº 5.599, de 12 de setembro de 1989

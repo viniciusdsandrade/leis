@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f53cf467f902d8f06f0a975a65a131707cdaf29c15c7e2976153fa66b4a033cc"
 sha256_texto: "3609ce36d3c02a2c3dfc181cc75b8eeeccde294974cc0379d049f2bde4d8493b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 935, de 14 de setembro de 1962

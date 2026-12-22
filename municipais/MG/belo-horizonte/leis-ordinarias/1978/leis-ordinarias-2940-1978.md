@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e73fa4e6a6eb53a9b8c5ae74dc43bf572d64f16cc819775a79ceaccc4581aefe"
 sha256_texto: "3fffa9d122a21e1472fc2da41bde843d56d01c644835b7ab3b7367d3da632da6"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXXIX)"
+revogada: true
 ---
 
 # Lei nº 2.940, de 20 de junho de 1978

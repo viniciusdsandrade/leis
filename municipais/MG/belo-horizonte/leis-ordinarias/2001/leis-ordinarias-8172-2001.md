@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b5cde3bb2b85e8a298675b16e9c4b3b6b44dc0e7355ef0ff7579b46666804d9d"
 sha256_texto: "92f3e7e1206cba81cd72dd048a52ce47fa90a108374d4437c772fd77eb96304e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXXIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.172, de 17 de janeiro de 2001

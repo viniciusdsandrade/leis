@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6947fce29235ed6c31111ee552f58a1bebdb5164ce6a1331009216cda5b42a20"
 sha256_texto: "bfd8c4be805a105dd80a1b0efb82f88fe0f9330e3d4fea920ac6222e231d85e8"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.533, de 11 de janeiro de 1983

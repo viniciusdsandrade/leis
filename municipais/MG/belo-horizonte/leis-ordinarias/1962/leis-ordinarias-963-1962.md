@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c2ea4956d19dde0ee0b512d727ce606ede6a0d24eb108963853c71b65c9e2bce"
 sha256_texto: "c29b7231fc2ff5b5452a7684c5966b17322c1feaa9f1aa7d4c93e263242a62dc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XIII)"
+revogada: true
 ---
 
 # Lei nº 963, de 18 de dezembro de 1962

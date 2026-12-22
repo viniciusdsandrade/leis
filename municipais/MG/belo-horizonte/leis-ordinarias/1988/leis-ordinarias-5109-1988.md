@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "881d6fda9cad5ee85af067a35ad606e3407cd94bc0594639d48f408bea47af9a"
 sha256_texto: "c988f68d43729ac53cd93e7fd0828b6b0b0021d25d1cd05ad51aa3b1b47bc085"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXXIV)"
+revogada: true
 ---
 
 # Lei nº 5.109, de 19 de maio de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1a9a468016e57dcf1164ba09d86928a6d0e56276a1e9600d0908e6a8165bdad0"
 sha256_texto: "b7ce985ef9cd5defdc6c07e6bd188d41f0a71acbc1e3a2670b8d94cc29b90939"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXI)"
+revogada: true
 ---
 
 # Lei nº 3.702, de 16 de fevereiro de 1984

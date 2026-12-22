@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "83017e93f31bb32a852254652e3c99c99a5ca602ba8ab19dd2a158afc380664b"
 sha256_texto: "b096bafd39a054f836433c8774e0a1552ee800c8b77edc557fe9af3c8eddc93f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLII)"
+revogada: true
 ---
 
 # Lei nº 5.861, de 26 de fevereiro de 1991

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ba7a516bff66a80732107f602b3fb89da96932e07e1d93ad805e922337f1d1d0"
 sha256_texto: "9fd05d2fd6155002a6096d6191b6f1e9aa94547df3e4343cc010a56066c9337d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLVI)"
+revogada: true
 ---
 
 # Lei nº 3.031, de 12 de fevereiro de 1979

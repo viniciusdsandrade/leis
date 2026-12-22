@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "231ccc97b3796e18e1214f9c044afa215b3ef2c7979542830da4303911556049"
 sha256_texto: "a36c45be78a157d55e082caddccb6c93516eeec3e8e52c47795b9d828a8a11e1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 432)"
+revogada: true
 ---
 
 # Lei nº 83, de 31 de março de 1949

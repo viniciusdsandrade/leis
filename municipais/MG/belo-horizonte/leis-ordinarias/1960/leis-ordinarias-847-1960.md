@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d866d463c1f9d29ee317e4a708ba1b22133d87a6bc1e944388022e62ce24f3c2"
 sha256_texto: "9286bfaf92d448633944c4957cae3846f42e0392517ecac89a1237d4c7022d6d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.288, de 28/12/2001 (art. 41)"
+revogada: true
 ---
 
 # Lei nº 847, de 25 de novembro de 1960

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2d2b4162c56426a784385ecc0342227766601150e51707dad5e39ef9f07a9ffc"
 sha256_texto: "dfee520d8a346ed88bc822affce7acb0d5b350726c7ed726abb3b63460faa90a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 506, de 28 de outubro de 1955

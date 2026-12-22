@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a7e79be7f1247a9c3fcd922a89e8d45297bc06fa5704c9616ec6a7115afe87c8"
 sha256_texto: "15f1d6626b8d69aca2d376903c02044256814b711e1ae2c3c3b3a52a4f761328"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº6.943, de 22/08/1995 (inciso VI, art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.513, de 31 de julho de 1968

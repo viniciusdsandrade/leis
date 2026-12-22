@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d41d66c9bd57655f29dc90844a061c4844a73981f066e11e6fc272c19381f9a0"
 sha256_texto: "80200c9c3395869af8f1e06077dfbd65b254463daa6392fe8c4f6132bdd05f74"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.161, de 18/5/1992 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 5.629, de 24 de novembro de 1989

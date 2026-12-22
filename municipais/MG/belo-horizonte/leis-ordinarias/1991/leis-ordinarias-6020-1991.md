@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "47795d137c699b948c2f8b635de8775e2f2ba59354ea779c79f82a60a7a50a9a"
 sha256_texto: "76ffde09c5f6abceb9b729780a78bfe5ba124803d0645f9063d92cf36d60edad"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXXIII)"
+revogada: true
 ---
 
 # Lei nº 6.020, de 2 de dezembro de 1991

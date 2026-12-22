@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3fe1da90ed1ff1c40493b9f5993d999ee9ee866e02361d414cfde30d06532c09"
 sha256_texto: "f5bef4ab602705cea6619bc3afd12676ec474a042b9b370795dc791d3315e9d9"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXVIII)"
+revogada: true
 ---
 
 # Lei nº 3.157, de 27 de dezembro de 1979

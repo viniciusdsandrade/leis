@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e93bf79f5c99b67b86620e8084c3aa5475cd5417317cd127eea60b39eedd886f"
 sha256_texto: "267f6dbc849705b0ac6b1ca44f256149c3e7797d9df7a51aa3961ead14078f0c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 457, de 29 de janeiro de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fa7d63daba768fad653af6c8214a54159cb652934c366ebd87405fdd52dfbcba"
 sha256_texto: "420e480901e1f63b1989e8a47ecc15318e4581942964a66d2efe66ae91095d4f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XXXIII)"
+revogada: true
 ---
 
 # Lei nº 4.895, de 2 de dezembro de 1987

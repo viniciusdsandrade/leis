@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "85c33d36abaa8e793a0058ad37ab28e319afe9f86fd9b8560fbf1cfb7043cf6a"
 sha256_texto: "785577a4a7e968700c104c6951561bc5084377be2a98fcc48f0903e89c902956"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CD)"
+revogada: true
 ---
 
 # Lei nº 2.709, de 2 de fevereiro de 1977

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d0031f128b7a49f3cb1afde9e6df718ddb7833d0afb00d04c1426da31efc6e4f"
 sha256_texto: "1878b68970a0501d1df4da915bdebed0f72a95c0d40a81e8741d7044452dc64b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, IX c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 1.362, de 25 de maio de 1967

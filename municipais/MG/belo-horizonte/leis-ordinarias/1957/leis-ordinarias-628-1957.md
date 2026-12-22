@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5a94d2bda918e7f1e3da705919782a188004448e2ed3c7e7e103eb7383474236"
 sha256_texto: "31bbcae564dd95bf2572bb6b43cc756c8fec884662177e6508f48c73f8526b22"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 628, de 3 de julho de 1957

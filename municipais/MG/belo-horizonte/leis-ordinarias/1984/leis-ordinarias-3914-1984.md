@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0f348ae1b9cfa5b7fca48107ec10d69cef6e0a0fd67f63b0864859e2dc772138"
 sha256_texto: "c3f7650d226dd7c30eb979b53318daa9de11e4c23de650a6c3eba75f74995646"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLIX)"
+revogada: true
 ---
 
 # Lei nº 3.914, de 18 de dezembro de 1984

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7f5769e03f18f3e312e7b1ef3b79dcc6f87f397cd7ad513cd568acfcbd8ca359"
 sha256_texto: "1735d49604093d01776796a8eef4a99a2769c52f901048c913b6c580b203859d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXXVI)"
+revogada: true
 ---
 
 # Lei nº 2.926, de 31 de maio de 1978

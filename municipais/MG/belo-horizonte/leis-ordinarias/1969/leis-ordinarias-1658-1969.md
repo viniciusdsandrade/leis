@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c1659a931b8319ef8bd0e75cf9f50543afdad062be65d1d30a3c2ca0cd591f85"
 sha256_texto: "2e71e80a2146d86a6cbc0d8ac84773574c3eb601e3ab61984299e1d734bb9952"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.658, de 13 de maio de 1969

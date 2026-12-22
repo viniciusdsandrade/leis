@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7d2a398c1705a75d239e501fe2cd9585e07392ecf84f4ade76890cf37cbbc316"
 sha256_texto: "c09fd3a54666f58200a14f4e16b6bf5c3232038e1367d5130163699e204e4b50"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCVIII)"
+revogada: true
 ---
 
 # Lei nº 2.398, de 26 de dezembro de 1974

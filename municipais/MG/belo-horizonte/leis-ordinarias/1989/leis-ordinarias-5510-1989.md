@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c051952a87f24815e3ed993b1bc83565620090e93fb4757470805adef634382"
 sha256_texto: "4cfce17ee91dad03bffcbb19676e613f05a586aedaab5d94c959a03e1f8adfa5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLXXXII)"
+revogada: true
 ---
 
 # Lei nº 5.510, de 11 de janeiro de 1989

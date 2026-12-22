@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0f01ea1e90587d0a9d02de17bd4fadd8fb348425b061204eaec98a9e6d383bc3"
 sha256_texto: "219f9fff6a83e172da2867ee84e02420138b555565bf40407c460c1f430cfffa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.313, de 11/01/1963 (inciso IV, art. 11)"
+revogada: true
 ---
 
 # Lei nº 721, de 13 de junho de 1958

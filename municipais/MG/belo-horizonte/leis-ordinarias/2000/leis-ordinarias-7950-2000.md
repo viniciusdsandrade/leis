@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2a1ed2577e86544de4d8594cd5f91a10355129698c76ce688500c9ebe64f5580"
 sha256_texto: "a8c0385e601f190ed9fb3d9f1b4fb80d24d5081621ee2bb696ae7ffca9322c23"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, V c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.950, de 3 de março de 2000

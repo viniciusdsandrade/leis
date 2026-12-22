@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8d589d0595d430c4c64d2055275e4b529fb2a60415fe814c8aba44deb32b9657"
 sha256_texto: "f6255f33ae46a609b7b4a812cd9c1ad0a358c44e13d256f76a6a6ddc34de2dae"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDXXVII)"
+revogada: true
 ---
 
 # Lei nº 8.644, de 19 de setembro de 2003

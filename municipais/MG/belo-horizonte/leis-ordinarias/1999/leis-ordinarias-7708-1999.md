@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "069f7dec76a6c763f04c942582734cdbca7f02849ee2649f520fecb788c38ca5"
 sha256_texto: "e4a6ae8274ae2c2a157b0103ccf6b6bca1fd6e105281015b1b1f6e321eee094a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.083, de 22/9/2000 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.708, de 3 de maio de 1999

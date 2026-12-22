@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "81e7f9711c7b6edbfe73f4cfe0c41ab14d722f96e62c134f04e3fedee50c6df7"
 sha256_texto: "4f61a0f78be68135513e4feeceac79d14974bf27c45bfb1cfa12759432638023"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XCIII)"
+revogada: true
 ---
 
 # Lei nº 1.594, de 29 de novembro de 1968

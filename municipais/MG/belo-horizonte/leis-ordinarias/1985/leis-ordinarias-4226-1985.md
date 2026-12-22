@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f3298febc5acc0b58367527ba42b10f340bf25e05d5ad1de2aacb1a4bb6e4cd0"
 sha256_texto: "ed2e0edb617fee6783fe87b9f60e46586519acacf225ee328fefbecb44a078cd"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.226, de 20 de novembro de 1985

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7d1c11faba71a9c9691c15a16d9573c857cf31a6cf196d382b486290e4756b72"
 sha256_texto: "e9f1728974028d9a36ee4679a5393ac9fdc5a484ba0920101931915b31ac2f62"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXXXVI)"
+revogada: true
 ---
 
 # Lei nº 1.774, de 6 de março de 1970

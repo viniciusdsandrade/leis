@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1405db89912b94b16fb3a8616c9a5dcfc511de8fcce33355e71dc178a3003773"
 sha256_texto: "472c40c996f2f880e936851f25c6ef4a078da50ec8b91ebd0e11560552eac92c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.304, de 28 de dezembro de 1966

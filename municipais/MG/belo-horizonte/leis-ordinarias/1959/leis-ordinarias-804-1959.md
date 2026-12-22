@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b69397a65222c053421d1820e4243f73117c10a9ff6af08f1b177367739d4910"
 sha256_texto: "6f385553c12b56aa2fae2f050c1d95307b1759b7099e09a7b14e3a24f7f0472b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 804, de 25 de novembro de 1959

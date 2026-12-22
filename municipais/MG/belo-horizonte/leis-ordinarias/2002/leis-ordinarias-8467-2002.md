@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f3cb3a3f204bf2d6ed7977bd1f0ffbfec29bde623dde20d676fd31b09e3c80c8"
 sha256_texto: "9ae691125bb65b4b20f1ead9bd17562964bc8ada3636441062eb8020921ac4b2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.467, de 30 de dezembro de 2002

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f794ac7901a092d083136216ed5717b656ae137bff1d770c32ff21fe38841ab0"
 sha256_texto: "a0b0aba28747cee7c1cccb4dd7132c0be2faecfb91a8524de85e1bf963f45547"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XCIX)"
+revogada: true
 ---
 
 # Lei nº 1.624, de 12 de março de 1969

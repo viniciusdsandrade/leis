@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d16930de1b2c6cd2179111363c25b10a052db02b51fa49d9dc78d0f5d9bb79d5"
 sha256_texto: "fddedd1e073b61ee828ca6c55ddda1bd915bf1f8a583b91329f3d51a50fe6d95"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 845, de 4 de novembro de 1960

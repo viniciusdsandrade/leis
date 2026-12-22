@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3e151a7d405e79d28366890181f9785f074573fafd324092c454919195966b66"
 sha256_texto: "59831255b0067437a011348de1da0e2689b0915fb0e11973f9f5d356cdead24a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 472)"
+revogada: true
 ---
 
 # Lei nº 129, de 4 de março de 1950

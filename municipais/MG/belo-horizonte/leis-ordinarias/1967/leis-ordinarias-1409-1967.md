@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a0c7e54e7b490ac0e74c5d9434f9591473e06c6585744c2678db412aabd39d25"
 sha256_texto: "4cf5e44415b4cf5fdb88dda8d11583c42dfe33e5fa56bb92df744faa28ff826c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.409, de 9 de novembro de 1967

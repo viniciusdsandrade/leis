@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7069e22965f33eb609a06e94a553ce78ba00dcce687acf35e0fd442422329283"
 sha256_texto: "55cb6f30da606dc2ffedebb475432c9c5286a2c15bf66454dcd286a410a45f47"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,II)"
+revogada: true
 ---
 
 # Lei nº 1.024, de 16 de maio de 1963

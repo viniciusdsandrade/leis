@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8636e38d6715a3e4fad3d26adae2b33e67e015ba95730cc0c834803bc4cac048"
 sha256_texto: "42c4ff43140398cb7655efb19b413b0d8cdbb5990c5686f2e62275c165770d37"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, X c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 741, de 29 de novembro de 1958

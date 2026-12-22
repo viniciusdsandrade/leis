@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d9f7a9f963db303b07604d52107b702e78e929add9d2b121598396ede61eabae"
 sha256_texto: "543e7266c5529d3a0f3d81fac7b64a7d97715821c4253104b0bb51d01d6743e7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, VI)"
+revogada: true
 ---
 
 # Lei nº 5.704, de 5 de abril de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e4a662d2c8cbd1e190f6bbf76a1f7294aa26bbc5ac2b7cc9e888f9005dcb898b"
 sha256_texto: "33ee66c9cc0a597a777d592e61c3ede1abdb06bf67934bf89ba2022ab8c86b38"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.149, de 10/11/1064 (art. 22)"
+revogada: true
 ---
 
 # Lei nº 1.052, de 31 de outubro de 1963

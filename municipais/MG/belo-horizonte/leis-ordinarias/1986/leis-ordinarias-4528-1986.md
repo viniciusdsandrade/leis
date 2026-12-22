@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7ed2981cecfc281781ff3f3c871914898294a05e4ae93bc98329a3ce0d42053f"
 sha256_texto: "a858204d2feb2e799e7478248bc09f67655139e01751e44b6b583c501d30e9b0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.528, de 10 de julho de 1986

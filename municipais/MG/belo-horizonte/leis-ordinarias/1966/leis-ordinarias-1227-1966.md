@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "68be825678e147b039d221f1d5beb41367149b90f840af20e234501acfa64089"
 sha256_texto: "04dbb38ca629054a0a8cdd2c545019d0952810222d6dd5addb464bc6b97eeb44"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.227, de 3 de janeiro de 1966

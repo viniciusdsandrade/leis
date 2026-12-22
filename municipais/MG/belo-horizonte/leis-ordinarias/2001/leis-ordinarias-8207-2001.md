@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2f41ac0558fcad09248810a75103e5957221627ab4a2f2af02800c37ef8746d5"
 sha256_texto: "ff8d43b7059e0d756ef4b6c649573b8dcd1f2c5e98f7446ec3c5aa081d1941e0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, XII)"
+revogada: true
 ---
 
 # Lei nº 8.207, de 5 de setembro de 2001

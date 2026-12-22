@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2bf68f3bb732e9d42b7e6a9a11ea75c8852ed8888f48764be87657374bb80a1d"
 sha256_texto: "474a8ca12436a7151276797b96f6e779485e565cee56a2846b609fb059f3e184"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,IV)"
+revogada: true
 ---
 
 # Lei nº 1.053, de 6 de novembro de 1963

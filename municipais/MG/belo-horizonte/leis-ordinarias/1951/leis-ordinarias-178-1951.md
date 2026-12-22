@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bbaa795e5d7312ae629a843c44369c9804d8ceb3d18f5142778c3d3360665c38"
 sha256_texto: "57fde8b84130a4bd858773ec0fe9ae27206ddf3c98351d8931c00a3751c48193"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 519)"
+revogada: true
 ---
 
 # Lei nº 178, de 24 de janeiro de 1951

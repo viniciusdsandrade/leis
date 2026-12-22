@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ef082b4cf0cc34bfcbd41b2b977e8f0bd5c7b38a621bcb49ed6c167cc74f7ee8"
 sha256_texto: "5253234df3de5747d36411dc4627464c3f089e95dc136de35d55faec1f764b59"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLXX)"
+revogada: true
 ---
 
 # Lei nº 1.937, de 10 de fevereiro de 1971

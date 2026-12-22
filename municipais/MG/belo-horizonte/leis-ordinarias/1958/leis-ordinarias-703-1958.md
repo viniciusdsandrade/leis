@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "856df8cbd2899bb564f7cf14836a1ca7ae277986218fe9b364adccdbb87b8566"
 sha256_texto: "b44e878c1f27a2012f7167d9ce3d7cd4b9576ffe9c0ff55e8472a52abb96a107"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 703, de 27 de abril de 1958

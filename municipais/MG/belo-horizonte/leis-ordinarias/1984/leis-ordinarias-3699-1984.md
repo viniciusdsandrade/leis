@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "173ff80e537ec9cae9f620166a0ac5ec853847c24aae417dacdaece6e05ee58d"
 sha256_texto: "d65eda987f98fb4766e94d65c3719e9fc9ce374d2ad1c563f69289ae51e71b54"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.699, de 8 de fevereiro de 1984

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f19e196c53494d248cb3fd127293d97f952c3b4a9adcd5f110e91983c0e6dc12"
 sha256_texto: "4cc34db690ff59575ae3bfc04ca862d6054b2d91bcab276d5584351aefd58110"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.861, de 23/5/1995 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 6.058, de 30 de dezembro de 1991

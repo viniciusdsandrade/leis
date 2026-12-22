@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "673d058d6641e29663d0cb1ba28a85decb07f12c55f4fb32529bb5c68d525038"
 sha256_texto: "497b367a7103fdbc13cd4956b4099889cfc846d48efd7a621e164b2daf2ebc77"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XCVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 665, de 6 de dezembro de 1957

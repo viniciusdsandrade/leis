@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "53096e54a5b0d4c5cbc5cc03f8b87760acddeb6a452b0fa69255a170a95c95b5"
 sha256_texto: "15a6c40ee96f50af2644e7993174b6213ec4d9a9f2cce268f7832e3001399b94"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 6.370, de 12/8/1993 (anexo III, item 546)"
+revogada: true
 ---
 
 # Decreto nº 2, de 27 de dezembro de 1947

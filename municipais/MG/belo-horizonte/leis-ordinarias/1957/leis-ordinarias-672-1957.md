@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "46ca6e522b962bdf65fa9184c08e1bebb2f42583e510807c5b15fb923e719fac"
 sha256_texto: "4ab25e39c4a082f3b15747ee832effd839148c11afa47e2fb108ae2a8f35491c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, I c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 672, de 21 de dezembro de 1957

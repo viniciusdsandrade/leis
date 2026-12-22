@@ -15,7 +15,8 @@ sha256_fonte: "4cc0a44f9f9125bc9cd799960e17b71c50d18f9516d4ce568994d3d2c97520f7"
 sha256_texto: "0107a86202c6729c87dde601a28e15ec98d097259f0832c450c61dabb905b291"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o mapa da delimitação da ADE Cidade Jardim"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, XII)"
+revogada: true
 ---
 
 # Lei nº 9.563, de 30 de maio de 2008

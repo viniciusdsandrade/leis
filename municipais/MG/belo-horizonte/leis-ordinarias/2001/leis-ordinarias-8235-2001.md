@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "656cbec590f02d1308239f621af17979940b85b64d7fe80cd89c51883b3b3b6b"
 sha256_texto: "a196070e5e9e4959a07865848e02519388b0ae473436ad22b3c105c77a42a05c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, XIII)"
+revogada: true
 ---
 
 # Lei nº 8.235, de 15 de outubro de 2001

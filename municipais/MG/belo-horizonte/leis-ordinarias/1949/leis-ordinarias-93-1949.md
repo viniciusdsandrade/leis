@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c5fc1029059013c0ed7cd1c2a46a934970bbe81f2fda9ae05496e4f73042f8f1"
 sha256_texto: "5eac6819253396809c74b5b8a7d6cc9d08362a87a194bf5604afafb9e798c3b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 440)"
+revogada: true
 ---
 
 # Lei nº 93, de 22 de junho de 1949

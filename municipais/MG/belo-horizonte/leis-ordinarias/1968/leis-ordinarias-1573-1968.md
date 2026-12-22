@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "adc6e8564214dadd480432cf380143ec2395ed6993a1a690c99ed493dd27002c"
 sha256_texto: "d05de061cf601be6c4c1bbe0624ea2ac48c35e700cb53abcd6bc34dd6a7d5d22"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.424, de 28/01/1975 (art. 21)"
+revogada: true
 ---
 
 # Lei nº 1.573, de 12 de novembro de 1968

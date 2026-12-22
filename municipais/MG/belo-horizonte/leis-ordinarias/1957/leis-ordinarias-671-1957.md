@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fb6d855601c41112ea556d0ed9bbb5eeaed6b241ef8baa6305b79ea77ac8dcd9"
 sha256_texto: "87961f53955a384df7919ec9e16cce75350f1bcdf10f72c08e698f20debdf0fe"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso XCVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 671, de 7 de dezembro de 1957

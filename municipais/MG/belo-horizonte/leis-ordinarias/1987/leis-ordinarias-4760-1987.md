@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "80c24af29035067c98ad0257b1f95ce98f8abfd2865856282d569d2e0940b773"
 sha256_texto: "e802eb8b9b8fa85867bad83691db9e2b4b6bd1bf3ee5f78d61cd2892b4e5502a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.760, de 20 de agosto de 1987

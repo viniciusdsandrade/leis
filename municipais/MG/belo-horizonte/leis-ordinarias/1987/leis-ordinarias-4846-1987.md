@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fffd988f73156a919a8354384e3a33988a6347bd8fbef4517c6c6f8220f85fda"
 sha256_texto: "53de42f1bd9d158ff36abb4fa5e56c5aebebe23d3bdbc1861ddc039ae754db80"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.846, de 9 de outubro de 1987

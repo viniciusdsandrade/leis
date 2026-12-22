@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "97faf3f471ce414ec246d6d9204a7f5ef1f5d10807e2db216a262b4ecb1df14a"
 sha256_texto: "2e8e25aa8f6b48906a4bcf04dd254df09d90ab30f998ead87b26e5ed510cf947"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 421, de 7 de dezembro de 1954

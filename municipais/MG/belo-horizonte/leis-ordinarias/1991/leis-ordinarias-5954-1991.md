@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ec9244f528f821c11ed213cc26e474c404fdac511d9152f062ed249459b4b86"
 sha256_texto: "e8412d91943e0fa26b5465a84ee853daabf1aa8b45bb9011261ab4da56fc57ea"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.793, de 13/12/1994 (art. 4º, I)"
+revogada: true
 ---
 
 # Lei nº 5.954, de 26 de agosto de 1991

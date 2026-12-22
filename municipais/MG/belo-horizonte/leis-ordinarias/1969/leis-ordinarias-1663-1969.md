@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dc9ffbf9e66d72f86dcd1d824259305053c924adc6cdb0ded62fbee8cc6e09ff"
 sha256_texto: "90e955efc17ce50b1909b2b9d530a2b7f2515ccfdc9b60963cabf49c5a94cd72"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.663, de 9 de junho de 1969

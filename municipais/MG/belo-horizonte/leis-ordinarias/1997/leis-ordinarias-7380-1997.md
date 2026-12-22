@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fe0a9720aa13913f6bfd769241c05310bd38c53c5ba0add90542ca77d389cee1"
 sha256_texto: "31431f9a2e8d12ef1da9235d8f50559fcc53af888f343b5dd7c360f8cc4b1c87"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.719, de 11/12/1999 (art. 19)"
+revogada: true
 ---
 
 # Lei nº 7.380, de 10 de novembro de 1997

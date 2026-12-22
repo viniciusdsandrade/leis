@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "650c90d0ca5b1aa4e618ad6db6e496c86f6b8d4ead02ed93ebdae0e641645904"
 sha256_texto: "1b5fee836829f0e6a435100a880d403603d5d302537fe6f9b58fa6ba749e7f86"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.936, de 10 de fevereiro de 1971

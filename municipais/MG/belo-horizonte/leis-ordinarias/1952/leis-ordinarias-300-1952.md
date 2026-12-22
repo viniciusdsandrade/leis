@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2d8c69243f5d1e68d643a933e2a040ed90c7f1daadaddfd7f244203d70eab2cb"
 sha256_texto: "81d6e6a191109cf3b9ecd1f31ea853a203911b3064ffa343bd54c5ff469967ab"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 637)"
+revogada: true
 ---
 
 # Lei nº 300, de 5 de setembro de 1952

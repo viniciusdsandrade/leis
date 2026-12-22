@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e1dc4ac5ce984113806402ffc6520a08aecd97387208df943bddb78433459e51"
 sha256_texto: "87e1ed4d008b6dc5b052f0058dd16576641272dbf57c74aa8b9a90593ff1a912"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.003, de 10 de novembro de 1971

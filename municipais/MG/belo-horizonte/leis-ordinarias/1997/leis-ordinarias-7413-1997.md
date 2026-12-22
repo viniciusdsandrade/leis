@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "51ae6a330339a490a886fcffe582199a38c96b791210e8a01ffcfce9a8129c18"
 sha256_texto: "4088f007749742feb9298104abd52c6bf20a6d955d495ce4281ca40bbfc0102f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXVIII)"
+revogada: true
 ---
 
 # Lei nº 7.413, de 4 de dezembro de 1997

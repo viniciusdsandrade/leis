@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2b5ff552299ad7eec7ff03d5e8e5f2815dc3ea536ec907aaba0dfe8b099a5d9c"
 sha256_texto: "64dcf521a3aaeefa712db717df6910ce8720bef17a0bc6964b72063ed1ac9b60"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 621, de 28 de junho de 1957

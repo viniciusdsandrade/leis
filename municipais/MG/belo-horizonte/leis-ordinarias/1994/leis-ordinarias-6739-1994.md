@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "134b57da53220f4fd01cb3715a5f8b18a19cb8470d3f60d6e14ffa3081e71204"
 sha256_texto: "c9774892b354332c87f25a5de514311eb5392a2bce5e741ada61e6e41a2758a0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.589, de 28/12/2012 (art. 11)"
+revogada: true
 ---
 
 # Lei nº 6.739, de 17 de outubro de 1994

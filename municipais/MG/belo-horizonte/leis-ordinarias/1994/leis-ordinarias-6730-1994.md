@@ -15,7 +15,8 @@ sha256_texto: "bedb34da6541d330895a85f2d8a74541195a23d9d0880b55f30e320df52c2511"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1994-01-25"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XIV)"
+revogada: true
 ---
 
 # Lei nº 6.730, de 19 de setembro de 1994

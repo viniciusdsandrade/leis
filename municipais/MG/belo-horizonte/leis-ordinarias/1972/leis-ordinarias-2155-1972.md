@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "78d4d8ede692be191ae8ccd1ae0c188cf8c9273086f14b6e2c0291bc7f882dc6"
 sha256_texto: "6ddd943dfca57d45e2b25d10d470463d8406ccedfd19f2cb583ed409fd6cee92"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXLIV)"
+revogada: true
 ---
 
 # Lei nº 2.155, de 28 de dezembro de 1972

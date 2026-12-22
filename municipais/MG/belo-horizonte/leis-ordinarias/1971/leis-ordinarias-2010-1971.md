@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1b7f4ff6e308bceaad7473a6a47d0380c5bf20bccb57ec8bc75c96d12bf6758c"
 sha256_texto: "d90c20d579695d970b35256849ddacd1a5bde91ccdc610427e640f517a09a31f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.010, de 19 de novembro de 1971

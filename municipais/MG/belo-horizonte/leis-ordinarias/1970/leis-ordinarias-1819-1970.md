@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "836a22b2d57e295eed918b312245eb5135d520a2683889cdb27b9d7f08f13db7"
 sha256_texto: "efdc1fed9b4c8640ff73cb4f49c2ece22ed3afd74bea89663afbc62a24f8fc84"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXLV)"
+revogada: true
 ---
 
 # Lei nº 1.819, de 29 de maio de 1970

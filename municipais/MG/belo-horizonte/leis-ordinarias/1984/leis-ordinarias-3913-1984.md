@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ffe819b188b4a905d66342edbe8aed2f2fd2374300d6a9667eae2cc482b3510d"
 sha256_texto: "0b5c08fd81e2cbe45c4255a569683f410c51c4ec9fc5a2a6ff9305f89ff19b5d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLVIII)"
+revogada: true
 ---
 
 # Lei nº 3.913, de 18 de dezembro de 1984

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0468f8ca1824a1759960cf0961a49533449b9bbf1f30cd9413e3aa1edeba0e74"
 sha256_texto: "c8b0b6542a6e4ca06858e384163ff816fc08f1c4998c1bac9ea46216a93175f9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCV)"
+revogada: true
 ---
 
 # Lei nº 5.943, de 18 de julho de 1991

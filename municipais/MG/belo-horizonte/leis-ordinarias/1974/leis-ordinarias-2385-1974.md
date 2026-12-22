@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7e5e91f1d8e15408ff81ec9f09aec9d5615207044e5ed675b31922a1906ed5df"
 sha256_texto: "b9498d441ef59d04e7771c2ff7a9c89535611d4b21c72cc9d0581061fe6f0db4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XI c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 2.385, de 11 de dezembro de 1974

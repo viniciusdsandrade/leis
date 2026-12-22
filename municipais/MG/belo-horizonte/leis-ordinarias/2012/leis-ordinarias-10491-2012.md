@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "297120fb8baa3b417a426e92a82fc4f97df443f531802f63e21fe1d2c9cf97bc"
 sha256_texto: "135610121fd799e5e048b9dcd3e77a1709ec5431d8034208b4f702058d2175e6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXXV c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 10.491, de 22 de junho de 2012

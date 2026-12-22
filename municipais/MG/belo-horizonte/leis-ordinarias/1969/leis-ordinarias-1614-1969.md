@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e953865b73d47b762baf6ba68c054494ab85fcacefac969188c96fc650441f64"
 sha256_texto: "d2d83881e131233321fca198be00c3c19218e9427b5d1050af48a8e2a7010501"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.614, de 29 de janeiro de 1969

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7102018a229b562c91342db6f872c0b5c073f0fc36f52de055d6c5406be6d27f"
 sha256_texto: "bf366f6235dd84b51795237819eb5c855f90e13e73dc7bad538cd5ee8456b28c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 610, de 1 de abril de 1957

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d311167eb702453b464c96aedc65a4823c1e5bd57d370521d3d39b3d7922d068"
 sha256_texto: "6c07156614bf76d9e3a0a4bac19424e70891b645300ec2e8eb88d46ae478d831"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/06/1996 (inciso I, art. 25)"
+revogada: true
 ---
 
 # Lei nº 538, de 1 de março de 1956

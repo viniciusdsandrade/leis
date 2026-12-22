@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c846c298a943728b154af7e3c3f61676af3eaf4401993ff7597c61d83d4413e6"
 sha256_texto: "44fc9d6609b81c0340dc710c2dcf98dd0a4c0f14c9df75a60e8d5bd985f5f50a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDLXXVI)"
+revogada: true
 ---
 
 # Lei nº 8.822, de 4 de junho de 2004

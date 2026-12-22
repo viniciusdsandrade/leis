@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dea3342a31e0fb98bbd048d3bb506f74470090eaf686b42bd6d816f1c4fa6f20"
 sha256_texto: "50aa3b3c85676e849c1ba52a2ebb455ac357ba1dcd26e5bea02ebec6aa054ae8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 560)"
+revogada: true
 ---
 
 # Lei nº 221, de 24 de julho de 1951

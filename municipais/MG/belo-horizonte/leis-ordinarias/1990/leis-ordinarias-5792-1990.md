@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4e19e9c379ea9eb3f7810427c3e9d978a58bc1e6e930f25a2d5786cc7f28550b"
 sha256_texto: "3b3362d4f9ec4d0b6dada5279e2473bc10b759da1fa3137104736b08eb0e3116"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.224, de 5/8/1992 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.792, de 21 de setembro de 1990

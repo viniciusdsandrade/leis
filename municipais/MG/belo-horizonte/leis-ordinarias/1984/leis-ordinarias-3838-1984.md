@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b53624b7aa3e190990b9153913aa5eb9de92ff90904eb3c4c12244a748cf8128"
 sha256_texto: "f1e60bc1416e2852558617781c5e0b3de55b71fc0a2220cb639e8b1d632170e5"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXLV)"
+revogada: true
 ---
 
 # Lei nº 3.838, de 8 de agosto de 1984

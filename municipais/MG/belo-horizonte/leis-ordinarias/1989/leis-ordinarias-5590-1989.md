@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8c692401a0e8bfb172a57b19f9e445b5724a7832584be8580ed142c3a6ef129a"
 sha256_texto: "cde38c2c177397087552a5582e2982abc193059d0d4e8140c04a72092d49d467"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XXXVIII)"
+revogada: true
 ---
 
 # Lei nº 5.590, de 3 de agosto de 1989

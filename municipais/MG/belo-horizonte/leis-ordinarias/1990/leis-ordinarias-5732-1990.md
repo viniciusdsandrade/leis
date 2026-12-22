@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "54cc299b38bf72e1418d41b8e54a4087f5a92eb1497340e57297be8d42945797"
 sha256_texto: "eb8fac25c68c555fe2e1df8d17df143ddd37ed22bf413c37c867f74d39e61107"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XL)"
+revogada: true
 ---
 
 # Lei nº 5.732, de 28 de maio de 1990

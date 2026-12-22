@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4fda3cdbeae42ee4f1d80813ddad8a63cfcba50898de1307a34103eef1103a6e"
 sha256_texto: "c66789a831702c84a6762f8fbf459fd240d96db964a207fa9b177d56241871e7"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXLI)"
+revogada: true
 ---
 
 # Lei nº 4.310, de 7 de janeiro de 1986

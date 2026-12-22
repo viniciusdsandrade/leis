@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e63f2bbd114163e8a72f0217784d30086f7031331ab94ffb917fbfaeb21a96b3"
 sha256_texto: "2850bcf95fe4ffc6fc17a7c052fda12c64562ad559a16993033ef8dcaacd781b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXVI)"
+revogada: true
 ---
 
 # Lei nº 7.022, de 2 de janeiro de 1996

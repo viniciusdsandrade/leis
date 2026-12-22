@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f53863aae3575356ffc2b99ac2e9b7fa1360bd301ef1930e6129b2037d30c6bd"
 sha256_texto: "d0c3a2a1a298727080983889570adbb01217a5af20dbc28130dcc2d8125ecd7f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXVI)"
+revogada: true
 ---
 
 # Lei nº 2.783, de 12 de setembro de 1977

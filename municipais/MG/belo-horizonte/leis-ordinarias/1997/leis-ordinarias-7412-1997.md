@@ -16,7 +16,8 @@ sha256_texto: "c6b6fbb3bab2f0a3c0b6b325b7eff472775716124e8aa43171fe93a0d9282239"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1997-11-27"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, VIII)"
+revogada: true
 ---
 
 # Lei nº 7.412, de 28 de novembro de 1997

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c6c7c2b3a589916fc7ddd01a08e161374fdc7380af00b648e02a3e8355f2382a"
 sha256_texto: "118b0f7244b1dd074c9de9ad4a630835964fc82134b93969c12158b6ac8f5335"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, L c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 499, de 27 de setembro de 1955

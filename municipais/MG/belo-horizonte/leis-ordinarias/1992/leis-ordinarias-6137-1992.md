@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "80283bec07b0bbfeb28529495f69eb0766e86219a4df54f3a23b96a7abf86f65"
 sha256_texto: "7a0b03224a6fe239ad680ffc8906d07cf393030f755b0696a4cbcf1f9c61d01f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLVII)"
+revogada: true
 ---
 
 # Lei nº 6.137, de 27 de março de 1992

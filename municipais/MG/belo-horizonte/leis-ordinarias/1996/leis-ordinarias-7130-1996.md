@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5394c890b9730170d5643e7fe3061bd7692f6c7a9a3e0b4aeac42efd9c67cb93"
 sha256_texto: "62888c58b7d8eaf89a59e6f2fde41e6222dfe5b7d941018909852276e4354ab8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, VI)"
+revogada: true
 ---
 
 # Lei nº 7.130, de 20 de junho de 1996

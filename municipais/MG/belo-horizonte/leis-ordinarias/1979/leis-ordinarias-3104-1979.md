@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "948755ed6322511db0e35dcce4acfdd84470ba0c962e142346a7e67dac938fe0"
 sha256_texto: "26ae091155c80e06cb1948ab43fb5d46f112c29369ea72a0dc033277389b8693"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.104, de 26 de setembro de 1979

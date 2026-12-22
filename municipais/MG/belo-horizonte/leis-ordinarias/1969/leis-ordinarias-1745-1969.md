@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8966b3115ae212bf4e1648daab80a51c23cc1942f624b0de0a9743c05e6f0b02"
 sha256_texto: "8e6ce3289b0670325dfeb90e0a639c2973581cb20dde98e53886e7585eef1047"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.745, de 3 de dezembro de 1969

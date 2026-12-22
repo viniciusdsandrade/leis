@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "601009f15eec7c38c303a7a7ab4b0a0205f29c2418406ae9c2c5552c20495179"
 sha256_texto: "855a8247583bc0a8eed4faad8e9729650bfd5b1c6fd084be6f461708254457dc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLII)"
+revogada: true
 ---
 
 # Lei nº 2.196, de 25 de junho de 1973

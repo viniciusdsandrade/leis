@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "702cc96ff59466af8e52d67f07f171fe7aeb315a80d2854db6c13da88e08ed83"
 sha256_texto: "d87a701aa0a51a10343ee9912636304735beab028612893d51df1661ea575577"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.254, de 15 de setembro de 1988

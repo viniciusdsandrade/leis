@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "875f750c720904b567eef726a075df8da1c05e9ee0684c15855c4dda4e0af897"
 sha256_texto: "a75721ed0f1e956be15a674099c3762d0d9227d4606d06a1df468658bb5300a6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.163, de 16/1/2009 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.013, de 3 de janeiro de 2005

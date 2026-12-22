@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ebb95797a680f4167f8b19fe59790be70cd5806b4010e83d49a88562e070f95d"
 sha256_texto: "755480c198335b5b6b3add94771f0ee5ebf4549f8f01562c9f0f599f19dc6635"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.571, de 31 de outubro de 1968

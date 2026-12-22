@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "58896f9a166f55d56947eb3ffb39de33d6a29298208302c7fa7e87f72d46cfdd"
 sha256_texto: "582ebc31dbefeeb4d20ec566d2d8528960ce059260dc99a47eeaad2fa9271404"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXII)"
+revogada: true
 ---
 
 # Lei nº 3.947, de 4 de janeiro de 1985

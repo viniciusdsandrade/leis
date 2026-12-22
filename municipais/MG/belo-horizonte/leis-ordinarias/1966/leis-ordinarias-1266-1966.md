@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7681149d27d60e14cd1057ca629e0fe6231877779967002d2593ac2b03d64130"
 sha256_texto: "b954b0d875fa78bc796e7af346a59cf5c48522893e21fdf0606c6853c2ea63da"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.266, de 23 de agosto de 1966

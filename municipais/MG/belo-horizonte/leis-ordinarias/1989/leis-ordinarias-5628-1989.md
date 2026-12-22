@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "25526c460ac441918f4373191d1f7b873aca5adfd0acea050c15f873a65099ae"
 sha256_texto: "65674a7dd8d0102e488ac24b196005e90dce180ce206c6aebd9a20ee8a26a345"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Resolução nº 2.024, de 23/6/1997 (art. 126, II)"
+revogada: true
 ---
 
 # Lei nº 5.628, de 24 de novembro de 1989

@@ -15,7 +15,8 @@ sha256_texto: "238e87a0ee21c7784726cc63ab7a99cc1e6c896418f7fd7d924b400ed8764453"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1995-03-03"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, I)"
+revogada: true
 ---
 
 # Lei nº 6.831, de 17 de janeiro de 1995

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "85aa1a0c1d59dffc715ca7c0251fbe4e5af629d2ce267144e225be5114465b5c"
 sha256_texto: "a9220767ad3c492b46c4240efd2816059e61eda969b4ab635a9c9a2d918e9a33"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XIX)"
+revogada: true
 ---
 
 # Lei nº 7.847, de 19 de outubro de 1999

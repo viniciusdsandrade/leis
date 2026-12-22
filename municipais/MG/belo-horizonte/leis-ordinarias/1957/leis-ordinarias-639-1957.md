@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "289c9f35a4022446f3c5ac5bac35b773e9ae880231052d95fa651c5db44bf144"
 sha256_texto: "32965f7f32c0478a5862b12cbcd03ce6cf65f4d30339c367e84efddd6c3587ee"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.947, de 14/09/1995 (art. 20)"
+revogada: true
 ---
 
 # Lei nº 639, de 1 de outubro de 1957

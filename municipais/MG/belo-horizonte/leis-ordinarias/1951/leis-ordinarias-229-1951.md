@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "61802ec4a2e51d58d66cfc2278e1a607c45e7d0a9cff5238fd77d4d0b34bfdf1"
 sha256_texto: "8f079c77b069de89e99a0350ab47f21f9e4a9be537ec21764d63e0a4405cfd15"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 568)"
+revogada: true
 ---
 
 # Lei nº 229, de 28 de agosto de 1951

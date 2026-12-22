@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9fe7e415cda9d5ce71c9de40b071ac803b1ccf1479dce8e0cf7dcaf7f53b8a23"
 sha256_texto: "cac56f0e22d667d4cdfc2b2c51712c0b0ef270075937cc1717671166c25653f4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.794, de 9 de abril de 1970

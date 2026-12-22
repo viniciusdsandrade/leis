@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "588201706c8d109b79992874ec0f34dc45f2d02629fc588bade0ea9082ec6e58"
 sha256_texto: "e9ac046aaa9c7c3445b7c738e22dc0425ed158771fec97120927bd01e912f630"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCXXXVI)"
+revogada: true
 ---
 
 # Lei nº 8.179, de 8 de junho de 2001

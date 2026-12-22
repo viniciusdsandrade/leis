@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "068a6fe40c214b26aba89a518db6ac23802e5c385fe17b589c96c674fb9e4fb6"
 sha256_texto: "94330270726b5150a0e3345e364645651c14b0ddcbc4594e0fbe9ff288b0171e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLXIII)"
+revogada: true
 ---
 
 # Lei nº 3.506, de 16 de novembro de 1982

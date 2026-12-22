@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "22c4e96a1731bff9f8065406504d75d6092d3db71341a4a8ec499fc18101e696"
 sha256_texto: "dcb9a0257217a7a1a373f0d0464ff521b79def0fc599212b96c934635d74ab9c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 760, de 23 de janeiro de 1959

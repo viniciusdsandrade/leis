@@ -15,7 +15,8 @@ sha256_fonte: "6f87c890e6a7e105cd9d6fcf07b7ffb51e4617200b69295106b1770650955fb3"
 sha256_texto: "f919d9e8beaabd894cfddd9f93dcd41648eae1cf56633ae4f084c490cf0d72c2"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: a planta do trecho da Rua da Bahia"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, VI)"
+revogada: true
 ---
 
 # Lei nº 7.620, de 12 de dezembro de 1998

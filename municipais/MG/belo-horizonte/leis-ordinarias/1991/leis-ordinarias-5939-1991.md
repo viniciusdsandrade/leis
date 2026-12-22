@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d7785d11fa3ed53762b67b467fd5df8cb8dd4b2990dc64fd204764f01e01e4e"
 sha256_texto: "811154738ec447d604d55b08be25e5d484a9a96658fc7f0378e37c5d0292f3e7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.939, de 18 de julho de 1991

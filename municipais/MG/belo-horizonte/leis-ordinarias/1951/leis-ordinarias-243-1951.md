@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "671ee7bbfab6a2da312d896d0533800faf6091049c2a3f4c84701abd4e6a9ae3"
 sha256_texto: "f2271d86b515e8b8fd08162abde4366671fae8ad52f3f1521f3549b7bd6fa50e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 582)"
+revogada: true
 ---
 
 # Lei nº 243, de 27 de outubro de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9f395785b52c69ac4814e00da26e9be2ccbf9dff7f34eb2a95ccec8e4438a1b2"
 sha256_texto: "de449e3c5ddc83f63b00ea30c7e2d0607fc1380ba6ff0e9b60bad0ef8fa07474"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 662, de 30 de novembro de 1957

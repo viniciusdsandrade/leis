@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1742d0b422de8b924e28f4baafa302ee0ae7ab484dbb2e63c70c4eca11686ee4"
 sha256_texto: "714e73a22d0ff4a93be938bee2481bc4ee5d5a8640a9d6d30c43fc857ae299ad"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.258, de 10 de novembro de 1980

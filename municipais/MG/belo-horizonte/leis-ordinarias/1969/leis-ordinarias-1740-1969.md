@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "16818d68b632fd59d6b445ebe4477d012e371e9c82a008e587692c0da79642c7"
 sha256_texto: "16e05fd17f6e4cfe377085667655691218f25d5f171ccd2abfa8be8ff1eaf0b1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.740, de 28 de novembro de 1969

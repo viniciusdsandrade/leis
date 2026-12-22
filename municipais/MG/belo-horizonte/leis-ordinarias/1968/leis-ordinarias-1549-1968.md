@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "56664e05feb9329dbbc56f73b517d1acd50e724194d803f5f88618c04e8d1686"
 sha256_texto: "39353b63a84e9039c0af6e6fd62480c23ed6ffb464b5844fa3282053fc2ab702"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/06/1995 (inciso IX, art. 30)"
+revogada: true
 ---
 
 # Lei nº 1.549, de 4 de outubro de 1968

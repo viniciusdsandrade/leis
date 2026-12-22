@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "522d7d0534deb2703ccfba46e4a430e3f84a8fb8804929f588e5b932d3fcbd08"
 sha256_texto: "4490a1696637502e0ce0ef281a4561bd471178c4174156e6a73a8e04b263452b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.590, de 28/12/2012 (art. 7º)"
+revogada: true
 ---
 
 # Lei nº 8.149, de 30 de dezembro de 2000

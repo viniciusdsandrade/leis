@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4090d392ab0360a2aae989634eb4b1f468479e1d4f191f125a9bd87359b4bafe"
 sha256_texto: "8f79c76cb3c7b9b94e7e7868b266af23670ba5a696e177616d51d3c6481a71c7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 986, de 28 de janeiro de 1963

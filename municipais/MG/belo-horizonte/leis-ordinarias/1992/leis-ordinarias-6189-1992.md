@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d42c18b2b2a1b7b8b5cbf83d66f266da59e9f5e5896499147554f43acc57367"
 sha256_texto: "43a2d1e9297236ec0a06a717e57436843b8290e283caff9a8d6ed36b9f4f7b1a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.189, de 22 de junho de 1992

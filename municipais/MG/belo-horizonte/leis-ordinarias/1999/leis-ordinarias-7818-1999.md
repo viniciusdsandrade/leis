@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ef17add58c72eb6cc18976f89bd57fe2264faf889b29a13306d123dd1eb897d2"
 sha256_texto: "2c4eece47aeb90d231d68cc69fb6d0b2a03406564305990134b2939757735634"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXVIII)"
+revogada: true
 ---
 
 # Lei nº 7.818, de 24 de setembro de 1999

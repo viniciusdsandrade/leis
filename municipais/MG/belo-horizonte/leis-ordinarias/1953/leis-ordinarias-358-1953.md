@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14d56cb43c15359a00ec57b41cab91ca2aa93ac332a3a1293d9902cd8ce265d2"
 sha256_texto: "0708791ea394237169ef84929e977d3ad850bb8167e4bc62bc40aaf1dc098730"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 358, de 15 de dezembro de 1953

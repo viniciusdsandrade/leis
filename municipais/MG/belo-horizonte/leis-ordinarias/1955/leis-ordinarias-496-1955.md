@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7c2cc29d64d1856921182a78ef8061b8f5c5a5a236c0b3a2287b5bf4bb20d9de"
 sha256_texto: "1ecd9c45e617b13e0908f52397fadba0ec69d40bd880fd37562cae85baa2993f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 496, de 21 de setembro de 1955

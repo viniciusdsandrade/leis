@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a1a66dffdc9f94ba6769fe298d66c245ce54c7b91562d7688fd74f9491644bfd"
 sha256_texto: "0c13e7cdf3bd0c5801dd9a0893a8d0a4e485cd01260033ade255567fef0ff37a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 529, de 13 de dezembro de 1955

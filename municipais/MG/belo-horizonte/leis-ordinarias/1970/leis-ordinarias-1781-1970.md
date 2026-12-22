@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9db4521603edf4ede983ba95d50a47b8bfb8e34b009aee358c10620dafec1088"
 sha256_texto: "af6e0b8e8e22ba55ea5b41e00245a7d6ddb49fb7b275a5c5fe524aafb5d68cc6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXXXVIII)"
+revogada: true
 ---
 
 # Lei nº 1.781, de 10 de março de 1970

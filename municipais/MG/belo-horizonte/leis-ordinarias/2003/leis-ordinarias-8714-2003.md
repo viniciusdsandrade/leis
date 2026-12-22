@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d5d794c1226a5f3aed5dfae94a4f180dab95cb193640e8d485f273b713ff2137"
 sha256_texto: "0a2eafb31669e26e64414e8476a8af565a5c7e4d7f0f3c31ce2db0f5ab6e7425"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XLII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.714, de 27 de novembro de 2003

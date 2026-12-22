@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a69db590cc80b7b4121b600a085f46e11151ce4e906188e341df9cfb127b31e4"
 sha256_texto: "8e6ef7ea3d58177b52d66eb6d9d50eabfc87319a18c99dae9d0fb3fcbc25c84a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XVII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 5.079, de 20 de abril de 1988

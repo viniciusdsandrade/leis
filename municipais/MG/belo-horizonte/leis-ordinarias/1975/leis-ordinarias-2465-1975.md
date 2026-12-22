@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9a50227a4863b989efd218e46f987f9ba50fbcb85eb9a0242e44ae75c73d2aa5"
 sha256_texto: "691844cd322f867dad73112cbfae655782b6a7c5a8a48f6decd1bc0f2f08d582"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXLVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.465, de 16 de junho de 1975

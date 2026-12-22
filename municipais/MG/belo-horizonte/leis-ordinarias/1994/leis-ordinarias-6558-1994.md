@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ffb0c08ae31e286ae75b377e17b4327dd2e0926c1d0da2f48515e23b35abae52"
 sha256_texto: "d4905d3c0bbbcc44d3435ced1044d714cae96f5c0bbcfdbac78f73fd49b694de"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LIII)"
+revogada: true
 ---
 
 # Lei nº 6.558, de 24 de fevereiro de 1994

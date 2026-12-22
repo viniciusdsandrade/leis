@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dc443541d7b58d355a50ce52ffafdc932ab54eeda7066b5f9f85ea065c306368"
 sha256_texto: "7b10f75b75113941450d05de3504c3a4b357f11cabcf2079d28d9735ebc06b19"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.523, de 26/1/1994 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.334, de 26 de outubro de 1988

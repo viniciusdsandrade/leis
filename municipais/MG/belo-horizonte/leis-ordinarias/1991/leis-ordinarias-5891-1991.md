@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74f2e50f21ece8f3a823c64673d53a1e45e431077c6fadafeaf20617747baa20"
 sha256_texto: "f8ed5dd4ff5af7c583ceb0d79d06701a159596712524fb0c68b10e2478f15edd"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXCV)"
+revogada: true
 ---
 
 # Lei nº 5.891, de 22 de abril de 1991

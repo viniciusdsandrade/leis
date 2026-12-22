@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "909695a58b381dc49c568975860ce1af592b71eb6959b5a513cc32f20566d2e7"
 sha256_texto: "27b920b24df65cb43b13875ef2090882120623a62151210a168001a4c0d95c2e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCXVII)"
+revogada: true
 ---
 
 # Lei nº 6.346, de 1 de junho de 1993

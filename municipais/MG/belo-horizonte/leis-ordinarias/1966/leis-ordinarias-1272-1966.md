@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a20b31dcaf237bc63b57bd6ca2596de9e1d49be4f8bb94e61736d38b161e427"
 sha256_texto: "acd43fe611bf7513eb932ccf224a77f6d601881819488d7699740a74a243c383"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (inciso III do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.272, de 28 de setembro de 1966

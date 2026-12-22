@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3473467a3f0a370242ee0be35090fe837ea0749307d741a8481613788518b8a6"
 sha256_texto: "e8ecfe21e8b3aa2e7183dc940eaa156b1576957f32f3ccf9f9dbf9d4e59e6300"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LVIII)"
+revogada: true
 ---
 
 # Lei nº 7.405, de 19 de novembro de 1997

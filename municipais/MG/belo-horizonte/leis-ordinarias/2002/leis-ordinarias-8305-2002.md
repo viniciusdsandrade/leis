@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1403095a26e4d34a22bd08566845bc8e7fd20a30a629803d582f327956df7eb1"
 sha256_texto: "0f272547a13b2e8d4188134ef2e2fe6ad514bdd5f8857882fb02b4af44bc73a0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCLXIII)"
+revogada: true
 ---
 
 # Lei nº 8.305, de 17 de janeiro de 2002

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7454077f634aeddeef18f0c5a630f4a94d29c32bd5de88b458fecfb14bf18b6e"
 sha256_texto: "42b8b5c92933eac95058300b95c99b6a66bb7f080e9064fa86408b4f896d8bcf"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 401)"
+revogada: true
 ---
 
 # Lei nº 48, de 8 de outubro de 1948

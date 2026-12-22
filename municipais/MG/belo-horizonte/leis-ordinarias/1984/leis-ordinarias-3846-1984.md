@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "11d9f98a3aa733189d469a388d7eacbf575b7fcf859ecc6b7fe45e7efe923a6f"
 sha256_texto: "cd1670445b95a701fae77dcc4427a0d2fb1d06debb242f460902a7485ca66b5a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXLVII)"
+revogada: true
 ---
 
 # Lei nº 3.846, de 31 de agosto de 1984

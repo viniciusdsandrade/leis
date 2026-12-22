@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e4a9032c674fff3983c5b82993ad39895dec6c156f3863f58a4895a67da0fba5"
 sha256_texto: "920868e69d2388a83baf6bcf3845780d04ce61991cb23ab5a313d301cbc09286"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, II)"
+revogada: true
 ---
 
 # Lei nº 6.066, de 9 de janeiro de 1992

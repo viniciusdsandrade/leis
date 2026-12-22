@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "50c00a7cf469b78b5a86ecfca311bd9411000e58db75c1ab254def8306ff42f7"
 sha256_texto: "c9a3b918f7ea0cad1c3c1b4ba4f0a9720c3e54f0b74d4cd2c925efa849345689"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 633)"
+revogada: true
 ---
 
 # Lei nº 296, de 1 de agosto de 1952

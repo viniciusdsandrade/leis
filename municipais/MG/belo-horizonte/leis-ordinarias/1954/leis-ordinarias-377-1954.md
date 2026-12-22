@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92e41673b1e717f09e71dfcf44e857756c970d912c78109f59f64cf3e9a254e0"
 sha256_texto: "5d1cac2f46d32541959f09219b1da227e1afbb3d2544e41e7af56ba9fda7ebed"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 377, de 30 de março de 1954

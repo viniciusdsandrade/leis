@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d88314814d120e686452f94aa432167afbad8fcbb4447a375a730b56bd103475"
 sha256_texto: "d3bf3209f415e80b3e779531d51fed93f91f0b2a7afcffb7ef255398018a8417"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.318, de 19 de janeiro de 1967

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76fcb77a54f62d9cd03d072d20e56b9dfaeca9448462a63689b7b07f176acd3a"
 sha256_texto: "7dc8fd4ba2755a9a3e75a5fd518bdf6f6bbd4bbc9f7e12a4dc9a3a4d1613a49a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.704, de 1 de agosto de 1994

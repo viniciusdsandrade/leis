@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5e8b434c5fff09c1a6a1264e323b6f220d334e37ac58bf2e13b4c47e1788040c"
 sha256_texto: "9bc5695778d94558e0fa7abb7ff116e06eccad6a1fd188982ffae463ab298886"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 532)"
+revogada: true
 ---
 
 # Lei nº 192, de 20 de março de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7b33d990d95789ba93d7a8a2d6396a05427bb0821b1449a34acaf031b38e70ad"
 sha256_texto: "7d4017c04de19576c0980efd490e07b94b30042b4ac1f32c842020fb5f416351"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso VIII do art. 333)"
+revogada: true
 ---
 
 # Lei nº 1.137, de 17 de setembro de 1964

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "87db24dbd38b87c28c4524ca4f930722ddf7622995b44c34ef7594b2b598546b"
 sha256_texto: "d4cba426459da3031a3660db14e0086f87733937906c70e2505dba6f929cb754"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCLVI)"
+revogada: true
 ---
 
 # Lei nº 8.249, de 31 de outubro de 2001

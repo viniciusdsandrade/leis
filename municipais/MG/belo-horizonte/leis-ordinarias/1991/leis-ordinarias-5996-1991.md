@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "be051f3cddab3b4382a33357b6d0127a893317699bba07efc737018e8f4d5b0b"
 sha256_texto: "17d19e7b4e88253ec64169d16ca29963bf1f80229c322fe27bf6528dff09473a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.996, de 14 de novembro de 1991

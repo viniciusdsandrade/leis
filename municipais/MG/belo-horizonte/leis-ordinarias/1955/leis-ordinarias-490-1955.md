@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f0240fe0f88b44a5fd737aea609b92f1f4c891dca61daffa0df2d9116cc77f5b"
 sha256_texto: "f3fdd1453745c6af2d84f4006fd474dabdb868ca23b06c9907b9245045663513"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 490, de 20 de julho de 1955

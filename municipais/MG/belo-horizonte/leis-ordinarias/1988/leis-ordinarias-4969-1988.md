@@ -15,7 +15,8 @@ sha256_fonte: "4ebb2b44704132cb71d637b1992b5680137a6e01af699f807fc2c188774fc230"
 sha256_texto: "c16e793a78bab4a7271aeee5191c2ab9c2b8c6052314b7f7a0f78d9bef06f0cd"
 baixado_em: "2026-12-07"
 observacao_data: "Data do fecho do texto e da ficha do SIL; a epígrafe tem erro de digitação."
-revogada: null
+situacao: "Revogada pela Lei nº 6.947, de 14/9/1995 (art. 20)"
+revogada: true
 ---
 
 # Lei nº 4.969, de 7 de janeiro de 1988

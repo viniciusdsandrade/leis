@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6cae501a3eb6c55bb728711d6fafaccbea4fa78ddc8bd7cbf08b016670d21a02"
 sha256_texto: "65b26d0baca174a1b4f6f70a0ee86dc8951c51b51222b5648f19ab31ab5a99d0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.546, de 03/10/1968 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.461, de 29 de março de 1968

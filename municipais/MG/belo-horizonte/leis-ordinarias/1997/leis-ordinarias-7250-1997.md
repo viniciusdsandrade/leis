@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d79357d6fb11f86cc0897c1ff6bb89f64201d7038c71b2164d24b74f4d43981"
 sha256_texto: "08e03272ae5a255d884b2e203798c92993ed06df776ce764fff409512a12594e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.258, de 20/9/2011 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 7.250, de 14 de janeiro de 1997

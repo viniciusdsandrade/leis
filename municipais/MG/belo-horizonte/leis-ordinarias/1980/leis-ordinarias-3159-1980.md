@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7127f6a6416a49a98782c842b74b1b24c31c4ea94b4392d32aa2bc5f759d449"
 sha256_texto: "0660dab272d03ae6805190d89c2c8455e96017f126514c912032b86a9c2cb1b9"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.159, de 4 de janeiro de 1980

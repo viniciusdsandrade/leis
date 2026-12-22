@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9ca03bc31a96cbc4390e470a18b64776f1d08bbfdaf2ed9f34fd5882a008bba7"
 sha256_texto: "5e35d6e2294a3e2285e453aa1cf4fe05fa9a2760e6a98d53d86164d3e86762a1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 962, de 7 de dezembro de 1962

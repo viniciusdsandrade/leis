@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bc9b51f62d0613d814f0a5f02797586312e23ed38a4a725c356ff63116375bf8"
 sha256_texto: "193e9afe6766e2c7bd762ca9f9992d4a152fced5f44bb2d09c145aa497079f7e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XX)"
+revogada: true
 ---
 
 # Lei nº 6.262, de 20 de novembro de 1992

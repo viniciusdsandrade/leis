@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6428fdca75ad6a32d9e3f6f3051f2ad5659b018147f9869b94beae77519b99c0"
 sha256_texto: "e414aedda97e3d601c6959f07d1eff97d7efac2f7706e4e87765ecbcac6e8cf6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XCII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 657, de 25 de novembro de 1957

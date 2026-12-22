@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "748fb8797f06705be862f5adac0297000edec0a40c8753199a2ea1392872b9d2"
 sha256_texto: "4cf44c9266f8fa7a7ff8a6e1a14c973522014847e8e410030201464574370373"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCLI)"
+revogada: true
 ---
 
 # Lei nº 4.804, de 23 de setembro de 1987

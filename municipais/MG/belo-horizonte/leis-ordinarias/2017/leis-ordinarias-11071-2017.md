@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2e8690c72abdbce58fe4fb9c902e019f3f5775329b4e4f6c65814282b7df4c9e"
 sha256_texto: "122341439e8d3287d8585eeff04c72578f8b85f392eedaa48e2e8589480ef2bb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/6/2023 (art. 106, CCXLVI)"
+revogada: true
 ---
 
 # Lei nº 11.071, de 4 de outubro de 2017

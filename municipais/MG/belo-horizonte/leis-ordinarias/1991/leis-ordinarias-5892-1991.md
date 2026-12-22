@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0368d53d641f6e3c107d6f40d0ca2557d1e01f8f173f150666237dccec6631cb"
 sha256_texto: "fc24f1460d1ac831cb1888015a155388a754015706d2a94d61ea37d711c342ad"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/6/1996 (art. 25, XIX)"
+revogada: true
 ---
 
 # Lei nº 5.892, de 25 de abril de 1991

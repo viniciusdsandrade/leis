@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "00edd8ed7db94e0642bde54e13db7c60369bbe1385f412b78069ffba494035b7"
 sha256_texto: "ad6f014f30a47562c8dd8c0023c48dfbe62498f6945ffb37b3d37a08f5fc3ff4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 462)"
+revogada: true
 ---
 
 # Lei nº 118, de 26 de novembro de 1949

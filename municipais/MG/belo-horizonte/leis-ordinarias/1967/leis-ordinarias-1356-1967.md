@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98372b5235eeb0904cf723e5e8956165c106e1c0776aa3cc0be0a47deb2efe28"
 sha256_texto: "6d042fee81ae1372da9b9c5ff8a78c029469475254ba483aadbb76f622f0dbb5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.356, de 2 de maio de 1967

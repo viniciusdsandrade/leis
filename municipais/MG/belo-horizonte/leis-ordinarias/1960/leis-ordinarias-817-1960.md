@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "af1489c72be9926225ce1e8e3b3f0396857ff533113e0b65b34a9e83c90b4264"
 sha256_texto: "c6123e2415379d5bcc1c106938aa302192ca313509a65ae2b1d6b59644f0f11e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 817, de 9 de fevereiro de 1960

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98f909af9f752e58f808c0235997d8cecf828dfaa702e0a3d94ad3207dd27167"
 sha256_texto: "671a9e3d3ae98487d838ae489310d427f05ecb7b1f39a2a98091d295a36295af"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.839, de 28/12/1995 (art. 16)"
+revogada: true
 ---
 
 # Lei nº 850, de 17 de dezembro de 1960

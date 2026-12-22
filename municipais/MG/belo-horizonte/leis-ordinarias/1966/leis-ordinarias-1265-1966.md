@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f393d89f3ca68753945ed02865af0ebd2804ca882b572e55401edcf375f00913"
 sha256_texto: "9aedce24eb33b23190712ff221a51ab831834d61762c6d3afb90824a71af599f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XCVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.265, de 10 de agosto de 1966

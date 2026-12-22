@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c77f70705c6485322eec1a7739165456412de216572f62ecd164478904bc2270"
 sha256_texto: "44b44fc622f5e79d4d6ce664c038fc994a0e67171af2d16ea9b1364c996664dd"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXVII)"
+revogada: true
 ---
 
 # Lei nº 7.793, de 3 de setembro de 1999

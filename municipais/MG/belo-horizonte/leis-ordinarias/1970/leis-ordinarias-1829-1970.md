@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30d0992806cdc24aaad7eee73b9dd8ce760f3ea97563a49cef135ab51beb6ba7"
 sha256_texto: "61dd264c2ee0e0a5c591e3ec1c6d94afa737372defa66a9f31b66eb674f1bee7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXLIX)"
+revogada: true
 ---
 
 # Lei nº 1.829, de 5 de junho de 1970

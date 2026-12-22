@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aebb3fc8f6140d0782473be5417563713f337be55b52192074e2c4d451ab2bfa"
 sha256_texto: "903615aa82459a2e354e250d2d1dc86495c2aa24b682347bdfeb8f605ebdd61d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 641)"
+revogada: true
 ---
 
 # Lei nº 304, de 11 de outubro de 1952

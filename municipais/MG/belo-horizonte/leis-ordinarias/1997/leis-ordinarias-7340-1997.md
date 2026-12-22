@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "458e65df1afcee257515a88e090608aa5e9f65e693b78fe0b483ff6da37e4cb6"
 sha256_texto: "ae0f44ddc7b3ee24e1f1d1a87809c7f6133dcd9c91326ad85afc44c6cb74d3b2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LVI)"
+revogada: true
 ---
 
 # Lei nº 7.340, de 12 de setembro de 1997

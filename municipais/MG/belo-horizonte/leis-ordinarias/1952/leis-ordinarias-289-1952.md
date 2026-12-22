@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "37a8214be3ff68c82a94af37e8b289d007d3eb89779bc3989d9ac9837c69cd77"
 sha256_texto: "b5f5682ccde1fb0eac666522d89f50237bde5abf9a7e1dfa64f8fc876a98a73c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 626)"
+revogada: true
 ---
 
 # Lei nº 289, de 22 de julho de 1952

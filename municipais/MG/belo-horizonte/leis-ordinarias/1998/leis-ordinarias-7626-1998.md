@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f9017aae8186a1e9d4c0ee3e54ad2c6b761161382be6b02406b5be4f51087c4"
 sha256_texto: "01c50f5bd33199b00c408d92ca8058e366f97a4d3a34f55c00ddf18bc4b69be4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXV)"
+revogada: true
 ---
 
 # Lei nº 7.626, de 15 de dezembro de 1998

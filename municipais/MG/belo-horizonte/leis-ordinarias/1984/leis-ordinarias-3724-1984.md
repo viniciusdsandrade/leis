@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "120208013645e0c54db736d795112989ccb015600daf9c182e7e09f9b7f2a0cd"
 sha256_texto: "e9d1cabaa2796f1cf01e588dab2900c71f59b87d6fb34ac0c024aeb35dd56930"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXX)"
+revogada: true
 ---
 
 # Lei nº 3.724, de 13 de março de 1984

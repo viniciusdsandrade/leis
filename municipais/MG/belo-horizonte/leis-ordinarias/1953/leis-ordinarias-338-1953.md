@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eaf4b4f33d1bb73aa1962fc7c8defeb1fb05898a9f1e8382eccd37daf75e5382"
 sha256_texto: "d2a93fdebe7fb4c09c9a79cb577d9d1747538674b4603a2bd83ad08a04e17617"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, IV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 338, de 20 de julho de 1953

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3d6ab7a9dff271becd8c40a94031c70d3700a637595d5617c3ce2296295d8756"
 sha256_texto: "6c2ba48ddb173d28f201732cfab57709b12c8d75890414bba80117b69d04adc3"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, IX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.030, de 8 de fevereiro de 1979

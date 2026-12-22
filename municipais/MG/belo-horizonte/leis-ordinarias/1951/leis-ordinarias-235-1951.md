@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dca5e48559395384b9afe6675841db376b569370d0a422bdb43b65ac2d979cef"
 sha256_texto: "df9918dda1eea604055e7caaa2bdc982bf2686d727e361148c9e0426ab148239"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 574)"
+revogada: true
 ---
 
 # Lei nº 235, de 2 de outubro de 1951

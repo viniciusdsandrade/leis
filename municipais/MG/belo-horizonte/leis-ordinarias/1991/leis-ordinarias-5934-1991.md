@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "942de4f47b76655795dfeee51f221eb258d3a1b2512e0d8a0e20f5d929c0062a"
 sha256_texto: "34b4e99f0f8c487e75899c462bd06a6d8c5571b460c848d2946d4f78f5a04f9f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLIV)"
+revogada: true
 ---
 
 # Lei nº 5.934, de 18 de julho de 1991

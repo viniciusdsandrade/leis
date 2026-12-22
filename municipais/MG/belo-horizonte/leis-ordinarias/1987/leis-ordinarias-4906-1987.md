@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "05c5c08aea36cf658058e1f1141057efc6d7acdfd89fd698e38f68910a6ae3f5"
 sha256_texto: "ba526cd337b77af43144cb751999dc1d8c21a8fa6dc6003c956b31aba110e208"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XXXV)"
+revogada: true
 ---
 
 # Lei nº 4.906, de 8 de dezembro de 1987

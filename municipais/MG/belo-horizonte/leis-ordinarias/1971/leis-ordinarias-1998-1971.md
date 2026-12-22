@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9e0d15f941a3ad64e40ebb2a2328d7d947b715dbf50e84395b1c5d77a72e548c"
 sha256_texto: "2693ca80209532e7f49d601484fe513b17277240f84e6dbca0c9cb1a064af162"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCC c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.998, de 5 de outubro de 1971

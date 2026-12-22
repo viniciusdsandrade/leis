@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8d8bc4fd357ab508e6aa148f374278f28b6cb0b6cddd560c48e666651e1779e1"
 sha256_texto: "7312381b99701b596bc23de7ed6036f0d8fb7c7e947be3792ba2dbf3c9fa89b2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXVI)"
+revogada: true
 ---
 
 # Lei nº 5.568, de 12 de julho de 1989

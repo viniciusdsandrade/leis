@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aeabd71cfd3b33d45f87218048132d34ea8637b5a5e2405f000ee6677d4e523f"
 sha256_texto: "83ba19654959fcafcc3538d97bf507537864a5fb74525e0ecabac5bea15dba0c"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 372, de 29/3/1955 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 364, de 28 de janeiro de 1955

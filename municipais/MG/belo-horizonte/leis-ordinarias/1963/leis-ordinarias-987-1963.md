@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "63b1ba2048e406930c53f91f5e9df58dc4d16f0fdad90b07d3044a3ffa33d7ae"
 sha256_texto: "24e53075522b303f84cd90057e1851cb4995bb16604da0c1ff2c5101232f7711"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.339, de 2/03/1967 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 987, de 28 de janeiro de 1963

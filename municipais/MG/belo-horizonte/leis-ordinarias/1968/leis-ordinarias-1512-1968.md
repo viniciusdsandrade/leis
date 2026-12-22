@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0d5101692a5877c53a4b18cc27fb0c1282f1e6265cb238bc3cd446cb822eb7e9"
 sha256_texto: "26a133d9d2a00f73a15a607b797b5780da00e66a92d243a65ecd9b74f5aaca8e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.512, de 25 de julho de 1968

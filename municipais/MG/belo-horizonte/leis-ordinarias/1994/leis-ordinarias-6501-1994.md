@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "50ce23e235197bac20e353fe4b1b40be07b45b70e18d96e15f695f8c6fa88772"
 sha256_texto: "a1f8a7092f21d00f249d2d25e4ef0e1b1d5983a53a6baf41f2a6407d2c9c81e5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.373, de 4/7/2022, a partir de 1º/7/2024 (art. 56, III, “a”)"
+revogada: true
 ---
 
 # Lei nº 6.501, de 5 de janeiro de 1994

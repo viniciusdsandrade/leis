@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07581d140afc0a6a9309cd547e1b4410485045ee2d7d00c0bf7097d0bb25b071"
 sha256_texto: "bbad9124ff382aceac265bfde9a7bb9e6d7175647647196c1e846d69ba5aa6d4"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDL)"
+revogada: true
 ---
 
 # Lei nº 3.004, de 24 de novembro de 1978

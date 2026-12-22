@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "acd03dd54ed4dad120f19e95a5666e06b849a4dd3e310c93f40ae91093eb3009"
 sha256_texto: "ec869a532a5f23f79c07bd3df005ab46404029aa8bceae34338dd95e76158391"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 638)"
+revogada: true
 ---
 
 # Lei nº 301, de 26 de setembro de 1952

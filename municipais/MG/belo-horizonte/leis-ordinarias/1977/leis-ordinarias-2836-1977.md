@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ed143c7c9949bd240b4e07f38856ea289bca78777f7d536cbb60c80844d483e0"
 sha256_texto: "dbb2b969e54e2fe6f420f93eaaebe561a813e596e5c223576391192faaf209be"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.836, de 28 de dezembro de 1977

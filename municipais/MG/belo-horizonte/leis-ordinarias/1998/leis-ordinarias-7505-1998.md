@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2924889fba52ef6b9914f237439b2fc60f4b50559a6a86a52df641225b63f5c2"
 sha256_texto: "05e3265722c03872b204a762868fcab29aefe0d3cac2d8bbd84fa90fe2ee374d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pelas Leis nºs 8.616, de 14/7/2003 (art. 333, LXXIX) e 8.459, de 4/12/2002 (art. 11, II)"
+revogada: true
 ---
 
 # Lei nº 7.505, de 13 de maio de 1998

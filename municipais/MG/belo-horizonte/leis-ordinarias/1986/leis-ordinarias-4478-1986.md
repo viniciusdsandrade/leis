@@ -15,7 +15,8 @@ sha256_texto: "adfb15d5ca5a892edbab649a58fd3c947727eee7e4454a6e12247e5c3c9491b9"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1986-07-01"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.478, de 3 de junho de 1986

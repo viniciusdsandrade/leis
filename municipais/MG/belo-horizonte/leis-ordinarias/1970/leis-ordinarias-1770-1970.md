@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eefbda4d1732ef1749efa73167ffea28547561f941a0648b63aa99678fa58f1a"
 sha256_texto: "90c2259a1c3aa142a8aafdfb957d47e7003ed0ca2ad67522886dd8aadb2463d0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.770, de 23 de fevereiro de 1970

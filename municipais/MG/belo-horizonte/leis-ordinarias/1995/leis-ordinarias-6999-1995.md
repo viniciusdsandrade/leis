@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30748de5b8f814f53179c13819b84c0c40d8e38fb9066bd9868290c9c7061ace"
 sha256_texto: "823ae6dbfe5820d5806f8b7354ece7864bdde5a83943d88d827769fb3ae452a4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pelas Leis nºs 8.616, de 14/7/2003 (art. 333, LXV) e 9.959, de 20/7/2010 (art. 175, V)"
+revogada: true
 ---
 
 # Lei nº 6.999, de 6 de dezembro de 1995

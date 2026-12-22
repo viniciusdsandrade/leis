@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1431a83bd77a913a86bf248273a684d2f2a2b51773bc7854e6e4e5f4583dd0f1"
 sha256_texto: "740717f651f9c95bb5bfc07c934cd6c9a14727d0fcc1cb5271ebe85c3a5001b2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 489, de 9 de julho de 1955

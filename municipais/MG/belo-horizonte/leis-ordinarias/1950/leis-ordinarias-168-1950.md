@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "795d18a059a4a5bd973869066608c132c150229ba084ff9a945ecedc2e69c3bb"
 sha256_texto: "07709376d90f6f88ced456c116ede9a7e16de046d3072f8a8e4aa48abf5b8d3f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 509)"
+revogada: true
 ---
 
 # Lei nº 168, de 2 de dezembro de 1950

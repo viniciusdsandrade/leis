@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3266341c16869474ecdffcb1e8e187ea33130e96e26f2df0f4eda8948a92b8a3"
 sha256_texto: "73c23f194125c0b4fb1ad34c10c2271deb23c331361678423efcd283708d4295"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 10.544, de 10 de outubro de 2012

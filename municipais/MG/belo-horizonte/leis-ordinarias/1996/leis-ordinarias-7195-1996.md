@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "819b4cb24c6f88dc05d568e0245638ea36f12fc112d4843d09e6f6d189403bbc"
 sha256_texto: "0153d64c0e995b2a58da6bbdbfc02597e43ef2c5fc2c8ff8d4eec4233d5525c4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LIII)"
+revogada: true
 ---
 
 # Lei nº 7.195, de 16 de outubro de 1996

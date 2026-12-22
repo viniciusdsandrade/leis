@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d4072b7d649a04490f6c602ee839cbbabb8f83ec49eadfbde085a2079f30cb0"
 sha256_texto: "70cff8aad226728256824b500a865c5239ca002cb8f5ff569501bfe39d0c2125"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 603)"
+revogada: true
 ---
 
 # Lei nº 265, de 29 de janeiro de 1952

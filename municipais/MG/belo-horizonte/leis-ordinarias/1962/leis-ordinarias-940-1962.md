@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9bd11f7e787dbeb52013f10e35a0ed4256973dbc7f31484100686ee4ba714add"
 sha256_texto: "a3b7c4bd17afecfb15dc0993fb8a2025a9bc8c72bbc67da038d944c27095c288"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XVI)"
+revogada: true
 ---
 
 # Lei nº 940, de 19 de novembro de 1962

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "459f8c02db64ee224ca4c55c357c6577762e7b5fcce2871e5547569a669b951f"
 sha256_texto: "f44cf2537a299ac76f84468945eeeca8ef8888d8379d1a86e85300bd1b42fd61"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXX)"
+revogada: true
 ---
 
 # Lei nº 2.800, de 6 de outubro de 1977

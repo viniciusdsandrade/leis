@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9b155cd5495931b39a338b51e0a1f4b977b2171e7f388de347131b8b59d24f05"
 sha256_texto: "2134cf9857c1bf6092717776806d491ed7ffbfe207d34232ba749fe284a94bed"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/6/1996 (art. 25, XVI)"
+revogada: true
 ---
 
 # Lei nº 5.678, de 15 de fevereiro de 1990

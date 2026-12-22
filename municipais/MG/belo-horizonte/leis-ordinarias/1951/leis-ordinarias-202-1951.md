@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7fed3ebb28e070448b7ec79b6aadd0293eeb6f542b100c01bd92f0a0c0cf4520"
 sha256_texto: "b10290638ddb939eb819b36a51f03b54ead4ec59efcd02a3f2ebbab5e700ee2e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 542)"
+revogada: true
 ---
 
 # Lei nº 202, de 2 de maio de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "120423b6a75ad5a5409dfe88203917a5d01bc974d920878af629f2ed47eaa02e"
 sha256_texto: "63b26d67d318a1c09f3199fa1cdffa7fbdae11b32907164b1db095ec678110d7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 687, de 30 de dezembro de 1957

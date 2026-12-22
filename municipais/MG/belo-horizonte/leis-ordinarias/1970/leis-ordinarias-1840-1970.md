@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d469b716abf81d54d71c19edc66b85aa4d36a7d30252ffdc243bb853e50fcb09"
 sha256_texto: "0660468064814497f0d99cc8e83b81257095a269538c60d7b4fcf65c9eb1ece2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.840, de 29 de junho de 1970

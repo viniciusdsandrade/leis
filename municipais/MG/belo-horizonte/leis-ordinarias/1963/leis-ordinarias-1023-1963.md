@@ -16,7 +16,8 @@ sha256_texto: "44ab0fb5c5819d8999bdbd53be0f15ef40b9561a0b15a48edb56a7a335da7a16"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1963-03-16"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.023, de 16 de maio de 1963

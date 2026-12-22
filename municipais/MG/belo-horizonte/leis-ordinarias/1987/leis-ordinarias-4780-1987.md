@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "37acf105d2d633741765b995910934be24afab2cb753f398219047388c29eba6"
 sha256_texto: "51eace16baf072bd0cf83e5043fbee4b2eb66c42b5e722b1c72b3f37aceaaef7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.858, de 2/5/1996 (art. 14)"
+revogada: true
 ---
 
 # Lei nº 4.780, de 28 de agosto de 1987

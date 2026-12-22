@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d6fc30769d889e7d95f3602bbad04d4f8cca0c52140f452c0943fc5cf7e4c0fa"
 sha256_texto: "0367bfda44eec861fdf7da27ed32e90d2a3d38fa5c8387b70dbbc49839a1f3b5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLV)"
+revogada: true
 ---
 
 # Lei nº 5.955, de 26 de agosto de 1991

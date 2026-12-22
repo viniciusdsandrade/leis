@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "41e7a5474ee4ee8a5e0dc22aa9b712080f54d431a11309daf5d5a900b372a44d"
 sha256_texto: "33d9a8594bbc32228a0ef610420bd3f019771c4a665c5afbc48eb8f22a3d2d13"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 473)"
+revogada: true
 ---
 
 # Lei nº 130, de 4 de março de 1950

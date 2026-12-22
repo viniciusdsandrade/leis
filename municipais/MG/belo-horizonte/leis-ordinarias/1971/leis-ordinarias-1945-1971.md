@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "56320442887378b600c39e0c38075199789632dbd71128e870df2bcde193d9f7"
 sha256_texto: "3ca1b57db856464d57537ea4e5ceb952db743ce1adb961681098019311e2a5ed"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.945, de 6 de maio de 1971

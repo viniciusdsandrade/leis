@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f66f4040a20c7ed29edd2aec72eee93e2acbddbfcf9dfa9b79718783640a267"
 sha256_texto: "ae95edb297bdd372a97b1ec60d13bb33bc22d643975e4c2f31a2007c355f8d74"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XXXVI)"
+revogada: true
 ---
 
 # Lei nº 5.148, de 20 de junho de 1988

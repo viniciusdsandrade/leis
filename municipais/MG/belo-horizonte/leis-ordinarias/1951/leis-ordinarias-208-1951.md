@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "31cbad3cf99d21de32af53bb126ffaaef39f2c8dac1d6affe9763f95fba051cf"
 sha256_texto: "b6835a85c123c153ed9a276df250e732b0f0bb70428f29613ca72a47a530bb2a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 548)"
+revogada: true
 ---
 
 # Lei nº 208, de 29 de maio de 1951

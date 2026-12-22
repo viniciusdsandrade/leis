@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ac04fc119312a2f6d60ddfeb62651a2e3a82cc67e695d7a0ad64caf9d106e4eb"
 sha256_texto: "fe72e3462a7c0e1ff9c3eb4f24b1ec01019eba4af2018822b1c99ae4cc683c0f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CLIV)"
+revogada: true
 ---
 
 # Lei nº 9.654, de 12 de dezembro de 2008

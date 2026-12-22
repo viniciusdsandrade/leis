@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "58ad63e04c833f38f0d7304f976430af4521e0d0e907ebd22b762403bd9c5730"
 sha256_texto: "782a3bd8ff5898e45cbd90e3aa4478d6a862296224955d1140b2c49b848e7e9d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.805, de 5 de maio de 1970

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "70a04c8a1201b043f7c68f1e33eb3df06b43b7acbc8981a4d6885c45563cfb54"
 sha256_texto: "888c2b3027a4512e544154328d22363adf85c2646e4ff77b97dcb288a0205807"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 206, de 29/5/1951 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 150, de 6 de julho de 1950

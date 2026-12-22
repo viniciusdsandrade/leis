@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "05e4ff9ca9b1a2e5dabc6fb1b2d01d4b82b2571efbc35af5c4bafe78137b462f"
 sha256_texto: "e9a6beba4c25d6bb1b9fe7421db882772863ec29b376d11ed142883d0a506900"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.167, de 30/01/1980 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.793, de 9 de abril de 1970

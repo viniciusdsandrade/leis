@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4edbf7d35c776a4157577139710aa01c56707051a862b3272be4259df621ffd1"
 sha256_texto: "1527cc79675aca8e5549ff815431316a36c703814f272b2f13b72a9ee68f6d37"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXII)"
+revogada: true
 ---
 
 # Lei nº 7.162, de 21 de agosto de 1996

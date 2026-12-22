@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e622f27916a4161982cac2c45b4ac3f90026c386f4de5112f25e1eeb2de42461"
 sha256_texto: "d931245ea4d1f715f4cba69f6818a63af8911b893deb5577e61252510b6ce806"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCLXXXIV)"
+revogada: true
 ---
 
 # Lei nº 2.330, de 25 de junho de 1974

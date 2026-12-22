@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "abb371972e4693a81607e77638a2cce974d8e9d5c0e0fb919925aef4e3a13d27"
 sha256_texto: "5a7249adb92cf091e9e50092377f96556dfddf2ce8fc56229b18f86cb58dc30c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXXIV)"
+revogada: true
 ---
 
 # Lei nº 4.726, de 9 de junho de 1987

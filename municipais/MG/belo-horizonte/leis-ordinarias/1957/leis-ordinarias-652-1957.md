@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f4c284fa5ac46f63875d76fda28bf8548f86249ac89e0d2e31398e5c34c4bdb0"
 sha256_texto: "45d6a358f3a882bc3c50e7f534990843a7d7d58d5446f12588b2abcbeefb4c81"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XC c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 652, de 16 de novembro de 1957

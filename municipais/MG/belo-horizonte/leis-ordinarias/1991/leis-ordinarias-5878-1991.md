@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ec6d7eb0061c667f7696f9ef67f9abd4dcf50e9c96de6d7b6d99aed72831e33"
 sha256_texto: "5a19ef6d3a391ed5e8816e17f997fd201970ec04a4313fbab30956383a1b188b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.827, de 10/1/1995 (art. 6º)"
+revogada: true
 ---
 
 # Lei nº 5.878, de 15 de abril de 1991

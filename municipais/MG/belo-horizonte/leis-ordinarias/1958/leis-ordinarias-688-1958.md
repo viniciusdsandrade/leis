@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e0af6756a3515ce38139f29ee085fbfcbbb6592f8d6eabdd749baaf29d381b18"
 sha256_texto: "f55692fc46946f07cc63b5bfa795c695f95a3ff8796bbd163f22ef12a012443d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 688, de 3 de janeiro de 1958

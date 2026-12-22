@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4145a966f4686b3884deb80079b4b1df8f0c295a7aae3b16ddc9a5a45b81b6c8"
 sha256_texto: "33acfd7d9304d073a02929ddc729aae1b6fedb591dbebe95130fae8689d39e01"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XVIII)"
+revogada: true
 ---
 
 # Lei nº 966, de 18 de dezembro de 1962

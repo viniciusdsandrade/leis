@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "abba3e7fec101ecb2a6bdde0c06fff391d8135d31c1c88d826db6748a65dd589"
 sha256_texto: "0c1c4ca99da809c455b744e80a52cd9e4e49ec51ba021f59b1b210cf8dd9079e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 535, de 24 de dezembro de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "04f580a49f984dc94b5708ffe4f920ba4af235d283fa73e8f7308e48a0e71697"
 sha256_texto: "d77b2a4913385e8f3b006b8471dd866c1fb6123022477a8e771988d946ddbd9b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXCI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.160, de 4 de dezembro de 1964

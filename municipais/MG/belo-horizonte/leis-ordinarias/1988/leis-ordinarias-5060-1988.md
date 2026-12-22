@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3f363c197d241518fb5943b68d5b751b47d2022fc262641043a6ff2719ff50cf"
 sha256_texto: "1e63bb40fa80b70f4bd2d2a2561104244952015d5a50cccbffad7bdeba868728"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XXXVI)"
+revogada: true
 ---
 
 # Lei nº 5.060, de 25 de março de 1988

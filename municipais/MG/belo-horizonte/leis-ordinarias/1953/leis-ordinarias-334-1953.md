@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4dd269cb4ea90acab23af171f856fb54651c88b2454c49a70ac00c0a5286dd8a"
 sha256_texto: "c2f03ab049e53c12c924d77b46b518bcb43bd300eb9db36d15fc399eacb75071"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, II c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 334, de 27 de maio de 1953

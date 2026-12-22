@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b2f0f23baebd4aad72a18f3aa515dcb10ac29729680d46f4f34165a2f680edc5"
 sha256_texto: "6fb3a7afbc90b3109aa69fb84428f19121a026c64be89a937805f4bdbf1a680a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.500, de 30/12/1993 (art. 22)"
+revogada: true
 ---
 
 # Lei nº 6.404, de 26 de outubro de 1993

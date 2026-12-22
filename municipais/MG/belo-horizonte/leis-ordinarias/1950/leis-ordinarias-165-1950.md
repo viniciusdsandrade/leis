@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1d9f25a57e06fcfe92e76028a2f3637a25e7ecd035ccb0fa44c02c7aa4846c6c"
 sha256_texto: "aec8b17fa4442b4df15c5a4d736949f351af1976c5f2fc34afaf28eb7e311aad"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 506)"
+revogada: true
 ---
 
 # Lei nº 165, de 16 de agosto de 1950

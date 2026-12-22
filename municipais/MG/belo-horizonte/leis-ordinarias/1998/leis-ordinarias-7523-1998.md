@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45a080b4e82f9facd2a3fd37359c5638e5fb9b65d933b0a18d40dcca14572728"
 sha256_texto: "55ec2002ba4311ad7f78f1f94754f5db6cfe9f30908b54a3892338fb6df20247"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.175, de 25/6/2019 (art. 15, III)"
+revogada: true
 ---
 
 # Lei nº 7.523, de 20 de maio de 1998

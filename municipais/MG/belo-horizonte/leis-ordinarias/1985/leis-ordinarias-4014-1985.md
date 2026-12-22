@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "58ee5ec9ae8fca4079393db92da5a341a1134bb99454d285feddbf28312a7003"
 sha256_texto: "e0332ab1bf156220c701980b2d996bc5e1099307ec6dc5460a28d5931f06cb87"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLXXIII)"
+revogada: true
 ---
 
 # Lei nº 4.014, de 14 de fevereiro de 1985

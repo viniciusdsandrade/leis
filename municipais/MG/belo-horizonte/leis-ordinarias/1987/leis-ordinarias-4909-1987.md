@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eec61a3a4bce36fc9083a90dbc5af98f774b529bc6be5851256b60c0ced2a779"
 sha256_texto: "468c3799200393fac2591bc5e360cf56e736c4c6b082499f7d8d8d21669c6c45"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.909, de 11 de dezembro de 1987

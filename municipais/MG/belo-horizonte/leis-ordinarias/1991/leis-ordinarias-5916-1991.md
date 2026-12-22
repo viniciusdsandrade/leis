@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4eb7b14e8d2e96c344e5c90880223ffcec1cdcb06c6c37223cc7886439b43a2a"
 sha256_texto: "f1902ff7f52bdf45d84a8f18e7abc5950759cc6296b99a710d6b9e0ab658cb7b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCIII)"
+revogada: true
 ---
 
 # Lei nº 5.916, de 24 de junho de 1991

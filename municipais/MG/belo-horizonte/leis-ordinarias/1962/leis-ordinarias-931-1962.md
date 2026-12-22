@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8f195edebb942a93ed1b6ff2ff23f2a0f8ad559de22b7605f7dff3f7c3564f79"
 sha256_texto: "3f6fdc0a439c7810bf8b19f87ccf1422f83233f022fd3b6ad0c73f0660f6532a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 931, de 5 de setembro de 1962

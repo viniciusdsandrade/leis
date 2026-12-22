@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "39802af436d7857a990042e037bd17259915b7e322e8f6f0f20c2b38bf3a0334"
 sha256_texto: "a88de340f771a4b8eae5f519f44a767bf0011fae0906fe0e72faa353faddd0cc"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.263, de 20/11/1992 (art. 55)"
+revogada: true
 ---
 
 # Lei nº 5.969, de 30 de setembro de 1991

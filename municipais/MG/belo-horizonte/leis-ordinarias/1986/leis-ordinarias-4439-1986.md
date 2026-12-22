@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "565bfbad48eb29bf0de7bea14ef5c360ebb0ba93e797727b2853e285d602c2a6"
 sha256_texto: "0c96905c4e22d89714d52de3a34dd34802e0a334ca4f64cecd595407c52cc42f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLXIII)"
+revogada: true
 ---
 
 # Lei nº 4.439, de 7 de maio de 1986

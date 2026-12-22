@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a6c3faee85b8f0584016b1421917b8b0999c78b1b5f1fcc385bd1f403c0c605d"
 sha256_texto: "d77f9a3a05e61352f014c013004b85c0a550550bf57ab12ce63649e94ec1f0f8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCXII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.150, de 12 de janeiro de 2006

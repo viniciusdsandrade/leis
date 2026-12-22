@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d516d6df861b18cddc50291f5cddd707d76c931d92e7be4a2cea0e5fbc393a97"
 sha256_texto: "2e3ab681e3fcd8c03c71ace4aaaec46d52627b43d0986d64ba5d0a8e11c92139"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXXXVII)"
+revogada: true
 ---
 
 # Lei nº 5.701, de 26 de março de 1990

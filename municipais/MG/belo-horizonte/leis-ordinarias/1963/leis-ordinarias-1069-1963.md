@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f1c723ef4e08286ce9ab6d9955f4d658414cb875e2be2d82423ea2bc682b061"
 sha256_texto: "4964dd7b3228f05e34a3d07e83050dc181bbad0962de02be2600394c085c933d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.069, de 19 de dezembro de 1963

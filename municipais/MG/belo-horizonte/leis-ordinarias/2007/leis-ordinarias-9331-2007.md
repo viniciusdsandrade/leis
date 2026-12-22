@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9cd30d930078430860ab5cac22a52b363caccfbccacdd7b3c31e595c49d24384"
 sha256_texto: "6ca5483ab2047bb85bb188b9f396118fda0028f34bd4fce946d81dfa19ea78c8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.331, de 30 de janeiro de 2007

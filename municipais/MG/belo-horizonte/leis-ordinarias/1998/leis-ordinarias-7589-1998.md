@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4aa94a32d68dae7bad81f0786f6e5cb7d5a2be4a46b944bf8aa651a3acedc442"
 sha256_texto: "861461fa3c5e7a758859a20e85500e032a9a7cc57d07efc914e7123072410af9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.589, de 24 de outubro de 1998

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "17ad89fc1b312f6d080435caa06342dbb76350aaa38058d03860be3c56aeb754"
 sha256_texto: "4e8c6d8cfd8853679e3e97003b5d5531016b17a549a2c3743afb744c08e4d6f2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXXII)"
+revogada: true
 ---
 
 # Lei nº 1.504, de 18 de julho de 1968

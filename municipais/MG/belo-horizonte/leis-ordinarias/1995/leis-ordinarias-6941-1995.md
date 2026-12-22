@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5308f7d2967398c6431e772c1c28d7f9ba0ddb189402e9dc432dfe050eb608a8"
 sha256_texto: "1257fd05f49134e422e382709b89928dca9e77a15f1fdb9bc8b44c6bbafa868a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXCIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.941, de 17 de agosto de 1995

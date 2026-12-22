@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14dd607c923282727a65b175ee8b768596be50e862a8f8d36bdc8aa3a2ec45ec"
 sha256_texto: "ba0dca4af8ac1d441765cbbbe14a42a152c279307af1e83a09ff11d25d8ffa70"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 492, de 16/7/1956 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 485, de 23 de junho de 1956

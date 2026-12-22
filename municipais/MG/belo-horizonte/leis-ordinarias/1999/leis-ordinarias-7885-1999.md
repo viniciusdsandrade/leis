@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b1b6b544430903010707819e927e90ff118a94f188f02af9bdddf21c88c0ad86"
 sha256_texto: "c5015f224d7a87a1b4cbe3e23a2d293e1ddf59b1e56fdba49a23967ff5c9a5b0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXI)"
+revogada: true
 ---
 
 # Lei nº 7.885, de 24 de novembro de 1999

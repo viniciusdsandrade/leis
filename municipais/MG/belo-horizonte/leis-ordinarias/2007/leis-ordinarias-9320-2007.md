@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cdfbf0fb817f51d4a1e71aa7465e5f1b4715b3b3812d2883a32246d22478e920"
 sha256_texto: "58eadd642d5fafce9528614eb12c3fee4b034e7d1f4d2199f16724eb2ac6f258"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.158, de 13/2/2019 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.320, de 22 de janeiro de 2007

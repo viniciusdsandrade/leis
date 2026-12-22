@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7292a9c933eb6ecff3b84253ccfd933f2020e224085059f2cc263b594426e295"
 sha256_texto: "89b0737f0973ebe7eb70af5392f0fd8d40717429ccc7381028dd4d00f30d52b8"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXCIV)"
+revogada: true
 ---
 
 # Lei nº 3.225, de 15 de julho de 1980

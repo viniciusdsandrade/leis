@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "396489e22485aea6d068f0544e361d7b6dc0dc556ce4758a1e4cfb46bbd35f49"
 sha256_texto: "965cc1905095b831e261b9c94290eaaff06957a40e9e52a80b0dfbd432040b00"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.641, de 22/12/1989 (art. 134)"
+revogada: true
 ---
 
 # Lei nº 4.792, de 11 de setembro de 1987

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eccf28ad6bc86aecca8041fba5eec509c7e12db9d9fc66745bb66541c3e1a5fa"
 sha256_texto: "36157e78f637c6537e419a4aab0b52d42e5796405913afe6ffbf80a617af665b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.065, de 1º/8/2017 (art. 179, VIII)"
+revogada: true
 ---
 
 # Lei nº 8.425, de 5 de agosto de 2002

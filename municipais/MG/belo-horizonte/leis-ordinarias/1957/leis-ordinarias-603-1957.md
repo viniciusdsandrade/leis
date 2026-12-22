@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "59ffa630bbc35cc43d771c2e5b6598175f31ea4504843d400f77a0173ab1f5c0"
 sha256_texto: "3825c0c95ed789d7b006305d20f035ab6a865a35cca0bfaa2f25bbf278bed4c3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 603, de 2 de fevereiro de 1957

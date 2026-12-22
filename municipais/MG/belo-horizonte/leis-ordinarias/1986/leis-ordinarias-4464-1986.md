@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7dc9e8ad12ee2353ab28aa9c78b0465e0ccd1e143d1d80614f12b487104f6d95"
 sha256_texto: "300a89928a90422fa6743b09aabd39578b4ea64eae3a5c5f2f03c245baf2a4a5"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.464, de 27 de maio de 1986

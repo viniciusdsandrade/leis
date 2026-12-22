@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8835eef97622359b26e0da12a4facf6994313911896b110e50e947d896345f45"
 sha256_texto: "e2f3f00e6a0a914412c54bed15dca19bfa334ca73150e72cd17fa7261612ce61"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.452, de 26/11/1993 (art. 10)"
+revogada: true
 ---
 
 # Lei nº 5.001, de 9 de fevereiro de 1988

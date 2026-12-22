@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "34a8c7831adc79fe77941e1ea5cb498db568f225d0cd08eaac1a71745da5490d"
 sha256_texto: "e567c1b85de96a15b397998b5e0b72fff28a56fd6820a042fac1e8b66d1a6549"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 920, de 4 de maio de 1962

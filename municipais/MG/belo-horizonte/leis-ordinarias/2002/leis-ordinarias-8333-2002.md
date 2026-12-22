@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "20d5e0591c946aa03023fbd4457df901363edb2c6d39f94aae5dabac971fe6c1"
 sha256_texto: "b1a6f25e41ca0e76847c792776a443a07338b131f175915f4e47bca86c6d524e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 8.333, de 27 de março de 2002

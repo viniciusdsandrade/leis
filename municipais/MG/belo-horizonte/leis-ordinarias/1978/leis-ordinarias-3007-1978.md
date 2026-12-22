@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "77fd913af972d76e96984188b9a73d6eccde3f2ebdb2739b8782d338aa85d8ab"
 sha256_texto: "a8a7d99da36d4c7704db6680801dcf242223fe2bc3a67ebfa2ce1fcf6cd1a37a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLII)"
+revogada: true
 ---
 
 # Lei nº 3.007, de 4 de dezembro de 1978

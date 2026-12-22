@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3b42671d91b7978bf02bc322c1fd017d67b1909adb95d6809c9970d71f9052fc"
 sha256_texto: "63121f54b8e00875dd77b3142787abb0f9152dac85eebbf08b6c4d7b659b91c8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 610, de 1º/4/1957 (art.13)"
+revogada: true
 ---
 
 # Lei nº 47, de 8 de outubro de 1948

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0f018b97f6427e68a984dceec452f4e944c90933529f0140043123faa333a50b"
 sha256_texto: "75d409e0752e8804478ec0c6c045048e0f2b9c372803b5339eabc047d2827103"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.138, de 10 de abril de 1992

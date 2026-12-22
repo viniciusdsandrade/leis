@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0e8592e75e99904b547bf22fe16f4c55115b9826e1e9977fdcb2002b9f31a3d6"
 sha256_texto: "c2cf46a6ef50e073e8dc020935e4111a9cef9a2a132eb8c773d649d65cb354b6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.728, de 27/10/1995 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 722, de 16 de junho de 1958

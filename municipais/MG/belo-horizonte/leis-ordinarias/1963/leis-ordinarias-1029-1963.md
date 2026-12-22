@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ec157c81c6733da43be01063d69a673091e0bd8001a0d15affbe5f44379bc4df"
 sha256_texto: "ea4d7f78fee591167c68910fe67fb62cd9b389c825d9427cd1274ff0fa840a93"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.029, de 26 de julho de 1963

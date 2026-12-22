@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98092c2c464bbb07c2addf3785e9fcde6b2492661d9084cafa5ff6d9304a197f"
 sha256_texto: "9489cfc621e96540c55fa82cb626400d6f65e0b38d8f7b5ac4f2c6d3f712299c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXXIX)"
+revogada: true
 ---
 
 # Lei nº 5.685, de 20 de março de 1990

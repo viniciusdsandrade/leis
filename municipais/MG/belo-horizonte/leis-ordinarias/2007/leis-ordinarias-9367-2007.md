@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3be09c094b5daece878d047f82b894bf7080f89e510dfb1d817145647d46097c"
 sha256_texto: "919bbf295ba3f43f7a8d1d641fd1a39a125b2204937cfd138e92c3eb27263e48"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.367, de 30 de maio de 2007

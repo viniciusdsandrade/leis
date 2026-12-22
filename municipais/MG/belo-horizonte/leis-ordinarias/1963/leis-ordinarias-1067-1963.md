@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "faa0a327203da317a566e16b91fc07ed37fe3deb87eade0d41e139849f9addd6"
 sha256_texto: "13c3cdc704e87e61b8100be4aa5f47b86e37faec3b8923d986536401dba4e2e2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.067, de 14 de dezembro de 1963

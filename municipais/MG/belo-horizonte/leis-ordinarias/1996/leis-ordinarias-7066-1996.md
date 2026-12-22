@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2b7b9d4894d060b1c7051a539eab4815c657f82c65b27ac56198dcb4a10c16f0"
 sha256_texto: "0b83c7c20c82ff0d6ffd08ed1b137b2cda4996673d90f06cf01fdb5bf49f27d0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.317, de 7/7/1997 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 7.066, de 29 de março de 1996

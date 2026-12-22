@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "40fa27fe08ee16bd17a07bdc1c0f182734c6c73202ec0cc04566e00eb1fe178a"
 sha256_texto: "c5fd2cf3ec7042f140b666ff37ca0462d03743fd6c86323fef56707ccbe57b38"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.343, de 29 de março de 1967

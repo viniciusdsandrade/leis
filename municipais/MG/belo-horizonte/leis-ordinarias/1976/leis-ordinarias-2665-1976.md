@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "09d40f06d38ba4fccf566547674e9679b1f0fbd0408f1caa493c15143b88193f"
 sha256_texto: "8b09a9859af15e356664284261ef70af6201de0706e28f102f590e894ab4b18b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.226, de 17/7/1980 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 2.665, de 29 de novembro de 1976

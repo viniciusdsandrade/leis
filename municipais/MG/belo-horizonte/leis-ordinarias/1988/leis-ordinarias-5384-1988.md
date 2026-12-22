@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a9d1fd8ad72beb9c480401ba3d9c059b14937738aaa6ea22bb401cd5e714dec1"
 sha256_texto: "5d22d1acac1705338bf5f75ee904eaa2cffb8228658975cf7899fa8b6c18f56c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XII)"
+revogada: true
 ---
 
 # Lei nº 5.384, de 14 de novembro de 1988

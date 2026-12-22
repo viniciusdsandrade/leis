@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3f10fc8339f712145c4023474f5ebc2fb857df1215fddd4707200b9c5ae581ab"
 sha256_texto: "78d1dbb52fac9d8e6e35641cee41c6892f5e5decc00f025877e6b8054f3743c4"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXXV)"
+revogada: true
 ---
 
 # Lei nº 2.911, de 4 de abril de 1978

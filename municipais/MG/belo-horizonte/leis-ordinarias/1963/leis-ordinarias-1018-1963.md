@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bec8592c7a8d9ca4fad90d557fffb26df2f4e110c9249e889c48757719caf469"
 sha256_texto: "50b8c071d7842e77f22390ae2df64cd295810a082bad837aa53c135a0b4502b8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.018, de 18 de março de 1963

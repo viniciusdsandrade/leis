@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "278c801ce8c75a09e2b01d6a362135c5d367e2a8bfd81d43f8188762ae5e3817"
 sha256_texto: "b0af44252a0583d626e4e0d8db3baa94f7574d4b3306c5c1300f687d177cfbcb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.319, de 9/1/2007 (art. 237)"
+revogada: true
 ---
 
 # Lei nº 8.794, de 2 de abril de 2004

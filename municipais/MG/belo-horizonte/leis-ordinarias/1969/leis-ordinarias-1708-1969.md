@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1542d4c6f39af387a5172a158705abad009a4561c482eef94e729adefa441df0"
 sha256_texto: "2cb3df68aeb0294985a3af00efad6ef089ab0e6b99c888aa38dbf2f2482882ff"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXXVIII)"
+revogada: true
 ---
 
 # Lei nº 1.708, de 11 de julho de 1969

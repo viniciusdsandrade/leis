@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5e6ad7dc44e284f69d9ed50187cf958e82b77608804a6cb99f187259e83b628b"
 sha256_texto: "d633a131fca9851c9ba4c237b6cd192572c5f7135b092a239efbf4e306274a90"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XVIII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 5.459, de 19 de dezembro de 1988

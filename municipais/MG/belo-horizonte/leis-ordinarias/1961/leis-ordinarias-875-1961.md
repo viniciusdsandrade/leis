@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f3802a85a63ae56346eee8d5949990f49ddb937ab039ace425612e416dd6b1e3"
 sha256_texto: "92783f8ab60a99ac9b141f7ad04829e540e8bd53998c59fcd29735c4b2dd9446"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 875, de 31 de maio de 1961

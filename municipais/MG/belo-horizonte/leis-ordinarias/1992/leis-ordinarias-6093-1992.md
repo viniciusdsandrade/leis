@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "005421e172dfcbaae8ad702121dbf5b47f24400f299c2a5dc9b33686b2ceea36"
 sha256_texto: "1c5c2c538f6f6bb580e3caa7565f285c68e881061b342c61b05e2a302591de78"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.093, de 9 de janeiro de 1992

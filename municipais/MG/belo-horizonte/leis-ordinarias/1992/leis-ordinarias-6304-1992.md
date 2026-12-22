@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "16a6f0b8c6ad97c61e6058e66b3f21c7a1e3b9962d75e5edc47246cefa47a1d7"
 sha256_texto: "ed823b07bdbbb3c7133049f2ec7ba09c892d113b185b57d0ff897623b91c2971"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.521, de 26/1/1994 (art. 10)"
+revogada: true
 ---
 
 # Lei nº 6.304, de 29 de dezembro de 1992

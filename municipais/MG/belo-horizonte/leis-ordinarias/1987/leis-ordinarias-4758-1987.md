@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e5bd774b591705c5105d68e1be40165fc30450fa4b6cabf7861853692f5cbb99"
 sha256_texto: "58064554a6e9246a1064b2d60732f53a2901870efc302e34c6b245a9f8e6f786"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.588, de 10/5/1989 (art. 181)"
+revogada: true
 ---
 
 # Lei nº 4.758, de 13 de agosto de 1987

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7fc32ab0b1b1d0b3007831adcc0e53150ca86553f31f672804ab97baf9264c7a"
 sha256_texto: "f29e48b3c33c02b7a9ae66e1160524de0bed7d283c071e5355d6dfdeeeb27e31"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDX)"
+revogada: true
 ---
 
 # Lei nº 8.556, de 12 de maio de 2003

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bfaac13ce648994b8c23d4d385aab976d236421a6bd3db0601caafc81d35fda3"
 sha256_texto: "d2a59a2936e8b4d8128ac355e118a9867692601008ae1e079aca2a727746ad2c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.280, de 26 de setembro de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e0d683b8f91db3fe282fe3b0733600e56c4b8b8d20d923fd794741c56b53df28"
 sha256_texto: "d89496a4c18e8eab6f5bf99d5b6434c3044ae13fdc0f03c4a8b1d981c62b30c3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 898, de 30 de outubro de 1961

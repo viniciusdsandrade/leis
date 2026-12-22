@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96f08f460e461704adbd6aeac858063949f28ea7d30fa0301cabcafbd97d5e32"
 sha256_texto: "05d4d2786b64cb44f5471f13db1308bff99c12c7c3ef47fa71dd3ee1501369cb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 736, de 24 de novembro de 1958

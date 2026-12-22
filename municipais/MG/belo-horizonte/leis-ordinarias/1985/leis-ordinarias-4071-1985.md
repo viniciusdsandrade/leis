@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c29a516fb44da431ed283650928907c3f92965bedde022b26a0e8514a0e8e39e"
 sha256_texto: "52716cb719b716a8b22bf9a081697a24cd6185b190fce0ec270d3d1290c7de90"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLXXXIX)"
+revogada: true
 ---
 
 # Lei nº 4.071, de 3 de maio de 1985

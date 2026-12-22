@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2f4c4d0074958aabcaa81ba6152cf46f26301bf944e2cc410a63f5cdeef05b8b"
 sha256_texto: "d7a1593ad1aafb5cf499e60484fd07f4d60821bad9c179c061244183d40a70ec"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 480)"
+revogada: true
 ---
 
 # Lei nº 137, de 1 de maio de 1950

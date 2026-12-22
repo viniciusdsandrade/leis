@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8e76425414c0b57be7b1fbc247996db515a28a792cb19654fd461320dba04dd7"
 sha256_texto: "dc972210c943851fe23d42c0c5c87c27f85838a5d982fb8da3a039d50affacec"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCC)"
+revogada: true
 ---
 
 # Lei nº 2.361, de 23 de setembro de 1974

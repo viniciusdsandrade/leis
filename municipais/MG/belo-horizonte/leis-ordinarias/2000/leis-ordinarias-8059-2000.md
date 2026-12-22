@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "23fa93097bae7860472703aebf7ce51b92814782d3a8ec0aa7955567ad45aaf2"
 sha256_texto: "eac62eaed32166ddddfdd645d768c6c3cde2022631ef139fe2a99d4de607cd3c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XCV)"
+revogada: true
 ---
 
 # Lei nº 8.059, de 12 de julho de 2000

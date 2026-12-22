@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cd50e6d8b1a794552ab2b9ebea476c90b79296725f05ee516b13b2089700508b"
 sha256_texto: "6db1ae67454bd0834c1125114f97883c98f569b04c3580c1b2f8269d310aa83f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 418, de 29/11/1954 (art. 13)"
+revogada: true
 ---
 
 # Lei nº 400, de 11 de outubro de 1954

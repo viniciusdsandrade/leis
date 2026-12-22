@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1362e17a93209589ce5f1719a0fbb49e0734eda0fce9b43a89372d0d99656d49"
 sha256_texto: "5311f1eb7aae5736ca3e30d96b99d126d03c4c8a6742bdb1afc7d394619ecbc9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXCIV)"
+revogada: true
 ---
 
 # Lei nº 5.581, de 27 de julho de 1989

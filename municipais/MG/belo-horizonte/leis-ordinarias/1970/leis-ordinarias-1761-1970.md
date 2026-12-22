@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "365d8c07cf0eddcdea0aea2ea49479954dab0717018e1ac39e72a5f10b1ad42f"
 sha256_texto: "b16e888e5cd641f2b07f576d07ba5916375d2be7311306d0dff35721577cc2fd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.761, de 23 de janeiro de 1970

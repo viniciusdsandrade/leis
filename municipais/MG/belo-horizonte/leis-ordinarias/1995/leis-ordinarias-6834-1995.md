@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "28893f084004df40a57cc7240c53a58026e54a5b6474e648501bd6a395544c38"
 sha256_texto: "d88c9c7dc418cc2e060b4171c04f20e0d34b38ff04e11b692f2291604e54df38"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.068, de 30/8/2000 (art. 13)"
+revogada: true
 ---
 
 # Lei nº 6.834, de 16 de fevereiro de 1995

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b17f2b169941daa738ead61b88861a32619417824e61a3af6f6c994caf89a614"
 sha256_texto: "ed692fd6fb3cc4f9deba5c34f4400c14848bfed93dac9609bc9d2635799b8644"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 6.297, de 28 de dezembro de 1992

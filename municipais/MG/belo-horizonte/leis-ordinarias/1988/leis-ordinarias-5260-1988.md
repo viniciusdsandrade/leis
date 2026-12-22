@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c2959a0c33add28cb6174d0f919f2e24724f436a54fad6971dc0a29dbacd62f"
 sha256_texto: "2a0b0edcc95feb968e13a46f43ee8a3100a3cabafe91b13c148f46b9284a0a80"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLII)"
+revogada: true
 ---
 
 # Lei nº 5.260, de 21 de setembro de 1988

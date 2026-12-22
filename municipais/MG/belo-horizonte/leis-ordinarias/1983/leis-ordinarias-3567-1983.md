@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "57dae221a4a415d0cade213bd0945904a9edf56ed8eb01e92709d6f3c5d9ad3b"
 sha256_texto: "1a5f53eba04d7755b837871b9f6c64e69b51c1f71068c427b36fcc3b047f6541"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.567, de 25 de maio de 1983

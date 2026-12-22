@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "126961a5fe8865e6b3c986470def272a93d000c9eec32bc7e61c7f5163381c2f"
 sha256_texto: "0f5451c9494866ed7c2d114b52617012c77c0a01b059e03f0c73f380617242fe"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 613)"
+revogada: true
 ---
 
 # Lei nº 275, de 25 de março de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6e7525e57c9239c840dd8f0d986d36f9d862d297d72674a3b7564b6460a322b2"
 sha256_texto: "870a855e097a7ce297bd7273d8b6abba674aec66bf2d936e9fc00c570e19b272"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.650, de 7 de maio de 1969

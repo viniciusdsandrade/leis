@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "02d4950ebed91ad33a10714484d00e015205748f0b58502b578581ae2b99c9f9"
 sha256_texto: "b3977452a97c5a64af95ba5b71ddd93c9002d27075cb5c34a8c7e053f3a12301"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.641, de 11/2/1999 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 7.499, de 29 de abril de 1998

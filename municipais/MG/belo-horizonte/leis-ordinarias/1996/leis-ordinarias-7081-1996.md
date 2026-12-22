@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5b5160510fe6c88bcacf0bbb35371d03f5ed64d0d506768abb3252c7c5f8d958"
 sha256_texto: "dd7d8bfe02a2afc330880a57d89829c8e6bbc4e7432696aa56319c832e662803"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LI)"
+revogada: true
 ---
 
 # Lei nº 7.081, de 23 de abril de 1996

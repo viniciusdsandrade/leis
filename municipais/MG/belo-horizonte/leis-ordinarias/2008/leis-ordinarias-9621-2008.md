@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "22d8af7940eec9d194a484b693c920c41a96e75a65053f9d1657bef1d6c4796a"
 sha256_texto: "402b57f285a0200a9cceb6902b2b2eaa85eaf403d0383683810de48347057cbe"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCXCIV)"
+revogada: true
 ---
 
 # Lei nº 9.621, de 30 de setembro de 2008

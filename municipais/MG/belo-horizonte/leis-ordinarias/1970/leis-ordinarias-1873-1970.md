@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "da3b7f84884d4eda70b92e244b42f226bff71091e63e9594dbf36dfc7821b852"
 sha256_texto: "f0425cef3cd6eaf27fbb23ba2a6764d3b8344d6a1ca8fca72459166edd7698cc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.873, de 30 de setembro de 1970

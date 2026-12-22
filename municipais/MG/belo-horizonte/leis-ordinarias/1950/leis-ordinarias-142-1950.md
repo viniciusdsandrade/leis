@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2dc7f074dbe4c8f33503fcf720bfe1d275b49f1cf4189cfc7d63c6b6405cffbb"
 sha256_texto: "88ee3f919e2024f44796a509245fa0dee11ee8f7fa84937ca11cb3d5523463b9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 203, de 2/5/1951 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 142, de 30 de junho de 1950

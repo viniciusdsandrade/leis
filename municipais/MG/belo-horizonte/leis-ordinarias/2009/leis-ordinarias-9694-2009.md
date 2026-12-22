@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2745de773143ffd1e54c6fa5638b8790a754dd31ecd53e911d206c6a55f6c032"
 sha256_texto: "daa014c30b78ab2beeb6bc3f9f7e9cc144e9edd7f05db2a45ce0518bb970bb09"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CLV)"
+revogada: true
 ---
 
 # Lei nº 9.694, de 20 de maio de 2009

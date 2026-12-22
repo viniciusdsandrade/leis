@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c8c55e0ca5620fdf8db5a539137a5cf1fd9c2856d2775d298f3a68e753862b7c"
 sha256_texto: "ef6bc82f51dd11ab42044eb1038057ca4184a6fd37fa9ce6623d9bf989f5a1a6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.980, de 14/10/1991 (art. 33)"
+revogada: true
 ---
 
 # Lei nº 491, de 26 de agosto de 1955

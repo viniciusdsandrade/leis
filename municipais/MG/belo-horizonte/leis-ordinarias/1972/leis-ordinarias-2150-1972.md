@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "717f03f0ab4f3e88a24011c067eac260e3b62370bb2c06c8a070738d452d3b9f"
 sha256_texto: "4aabd1a1c0bcd8708ff1c8d48e149f451cc4dee6eeda867791e1dbcf439c2606"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.150, de 20 de dezembro de 1972

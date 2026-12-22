@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a83752fd56fa88ae2b784f31dd3e35bb1cb718d319f2ff6651a42d067e82b14e"
 sha256_texto: "72f305ab0d7125139fd5e55bf6729ca8045f083ee99885428e57e00f092000a5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.782, de 29 de agosto de 1990

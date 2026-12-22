@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a61a3974072afbc5ff4a9b1bf633c8431b89fa70a5d3c0ef032e6282de424ee"
 sha256_texto: "4ecc14c4ccebf652dfaa3fcfd285653270423452cb57992839ad6cea283faec1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 650)"
+revogada: true
 ---
 
 # Lei nº 313, de 6 de dezembro de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4d484a342558ebf06f244f228ee10a0304f4b07bb6e9910f84155228967b0fd7"
 sha256_texto: "dade26c8b53979d94a218b5c857a63ae298c87ffc8170016e0479b353a8e66c8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLI)"
+revogada: true
 ---
 
 # Lei nº 5.753, de 24 de julho de 1990

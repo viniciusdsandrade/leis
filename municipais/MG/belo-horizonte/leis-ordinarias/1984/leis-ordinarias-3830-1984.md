@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4c39db6d196c0ded9ed70cb372c43b9e9b9cb6c25bf9ce634e9ae2ffef197da5"
 sha256_texto: "265957f62a6eb9fc7084bf7164ec0769f2af22d42d6c999242bbeaf67b5951f9"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXL)"
+revogada: true
 ---
 
 # Lei nº 3.830, de 31 de julho de 1984

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce913f2be84042b8ee6fbb0be5be8b31bfc9c492b9324490d792728ee5d4b8b9"
 sha256_texto: "b1c19048cf1b3aae928eea09e928754969c7cc785d58583e0eba010d85b09789"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,I)"
+revogada: true
 ---
 
 # Lei nº 562, de 24 de agosto de 1956

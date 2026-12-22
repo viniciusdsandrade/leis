@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0c310b4aa9d52334620e4382636fc2a2d9f0ea8abb2d0a4a6dee9c7e5cc7f9d0"
 sha256_texto: "a22258be8bef2541f53b16dee117d7032c71f45846ff9b0e92d01b7d9a16ac4b"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 2.036, de 14/1/1972 (art. 15)"
+revogada: true
 ---
 
 # Decreto nº 733, de 27 de novembro de 1958

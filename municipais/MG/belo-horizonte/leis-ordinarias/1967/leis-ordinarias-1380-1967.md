@@ -15,7 +15,8 @@ sha256_texto: "e5b265fbd8ba4d8e9634682aa89e1fd862768134a4ad373abf6b28f2f25e55e2"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1967-09-01"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.380, de 11 de julho de 1967

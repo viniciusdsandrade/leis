@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dec6429080e1fb4f550da62eb98a802de3c1e8eb45c16efac73e5721be464901"
 sha256_texto: "bd151a4ca671861299fab98d249ad91aa5c5ae464ad22e67b7abb4093a5c4b6d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 403)"
+revogada: true
 ---
 
 # Lei nº 51, de 21 de novembro de 1948

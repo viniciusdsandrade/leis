@@ -16,7 +16,8 @@ sha256_texto: "1d8dfec8ee90f1ae383d9c28a873b2027914b895b89e0c4cce5de2819509a4be"
 baixado_em: "2026-12-09"
 data_na_epigrafe_da_fonte: "1948-03-18"
 observacao_data: "Data do fecho do texto e da ficha do SIL; a epígrafe traz 18 de março de 1948."
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 371)"
+revogada: true
 ---
 
 # Lei nº 15, de 19 de março de 1948

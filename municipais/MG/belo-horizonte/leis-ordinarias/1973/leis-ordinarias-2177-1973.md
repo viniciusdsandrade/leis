@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92dfbcb366b9eb8e324c3289fcd88b2ba837228e52c468148d408bed0e78a005"
 sha256_texto: "3cef959d08ee031ee4ac8b0d5915ae8ec3bf45e5534efffffe47ea60db1d2760"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCL)"
+revogada: true
 ---
 
 # Lei nº 2.177, de 19 de fevereiro de 1973

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65f1552b977aa8c82e4eb73ce2b67bf32ced134500e7947424a650dd6760be1e"
 sha256_texto: "73995d9fdfb4943c0921c9c7063fa51b226aea6ce00261d11019d90c78f1a0f2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXLIX)"
+revogada: true
 ---
 
 # Lei nº 5.738, de 8 de junho de 1990

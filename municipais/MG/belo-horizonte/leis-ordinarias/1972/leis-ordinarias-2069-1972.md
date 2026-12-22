@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7fc1a8569016684b87705a9494e38cdd6be99b5e8c936be79fbcdcea2deb8f17"
 sha256_texto: "511f02442b87a149d440adeea846f648456063a41d32fca5f3e30e8bc15de939"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXI)"
+revogada: true
 ---
 
 # Lei nº 2.069, de 17 de maio de 1972

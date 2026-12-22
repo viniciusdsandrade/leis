@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96aed35677ae1b5553c2e91d96aab579d64f06268a2194f373b50ff6835c0c06"
 sha256_texto: "ab1ac55688ac1d5e6f3dced6dc06c58c8497ea03898b861decb3a17823ced973"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MVIII)"
+revogada: true
 ---
 
 # Lei nº 5.631, de 30 de novembro de 1989

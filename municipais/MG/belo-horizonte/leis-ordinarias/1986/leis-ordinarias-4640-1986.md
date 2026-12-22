@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6ccdcbda6799fc3a0c4898c3bbd4bc4dcf0c804927ee774d101c0d5704a6a452"
 sha256_texto: "938fc3a81ea2d24a4628d702983a92f5c08c491c85df33a7a4a05f25426a5300"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XXXIII)"
+revogada: true
 ---
 
 # Lei nº 4.640, de 19 de dezembro de 1986

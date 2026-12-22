@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a71ffd74232a50cc7c10039785e53f861474e3e8e7f4f3c973a598de1af120b"
 sha256_texto: "ff05d81b2df0b5a0f06ed33da78a3f2df241b7067f00a28e53b145f675869cf3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XX)"
+revogada: true
 ---
 
 # Lei nº 8.148, de 29 de dezembro de 2000

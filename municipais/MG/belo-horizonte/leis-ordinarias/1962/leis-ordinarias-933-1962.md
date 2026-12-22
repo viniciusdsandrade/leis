@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b51e81cb0393172c2a3095ec64c90b6e6ae99de9bd88d2efba8185706fa4446a"
 sha256_texto: "506be4bb999a230c81d74305c3ae5b1e90657f699437fa1924fe9cd4ee713bd7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, I, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 933, de 6 de setembro de 1962

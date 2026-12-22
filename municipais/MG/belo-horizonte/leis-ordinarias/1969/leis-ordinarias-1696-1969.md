@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "73f2107cbe024523cf77b9e9f5b703b2923c35bc028473b9bea8de9613e0d0f3"
 sha256_texto: "48bff972db57980ac76d7b415d08990c1794773c9eb019d2e5736fd1be4bc509"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.696, de 2 de julho de 1969

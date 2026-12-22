@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "887cb46b4eab74077a187ed4c287a38258431c9d232246f300bbc730e2495dc8"
 sha256_texto: "b170ee6b2184c89b41d7b767ab68aa7206439abe38db69bafb723254cf72773c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.709, de 3/5/1999 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 7.390, de 17 de novembro de 1997

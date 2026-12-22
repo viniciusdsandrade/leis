@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d062dec7bf57f49bed6e181a4f1159e775d3ab66af66970effd76f32f920f213"
 sha256_texto: "739168c9b35a7875a34bd1aa78ff011ef5cf3c4dbfddbd28f10bc9643eb8cf7e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 482)"
+revogada: true
 ---
 
 # Lei nº 139, de 30 de junho de 1950

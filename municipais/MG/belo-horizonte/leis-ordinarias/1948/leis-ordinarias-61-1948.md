@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "05e71932f7644eb2be2faf3d251ba3fb4ec2d6964ef1b6e2a3f584b5b5f22496"
 sha256_texto: "87e8dd1c57bd8fa796d9e90e6e9bd54545479950d20e46a93adf3bed4acd26eb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 413)"
+revogada: true
 ---
 
 # Lei nº 61, de 12 de dezembro de 1948

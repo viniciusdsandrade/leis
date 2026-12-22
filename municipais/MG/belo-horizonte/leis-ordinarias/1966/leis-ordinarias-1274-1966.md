@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9dbded46a105ebdc411d56ee6741e0cf1c8584ae25588cc76b7602caae07e983"
 sha256_texto: "fd2bf3bfe822f3d062ec7c3053e14e9edc0a4431cb4c1f2f6cf7c62bb7b7a659"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.672, de 26/06/1969 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.274, de 5 de outubro de 1966

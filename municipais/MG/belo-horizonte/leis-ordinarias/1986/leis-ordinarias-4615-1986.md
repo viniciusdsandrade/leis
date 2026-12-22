@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "116516573f4d070c1fe2b72a7323ba651c9e57d9a07815aa7b5edf2cfe1cde26"
 sha256_texto: "896f23a32e054fbec5c368b58b88a2b0d0bf890c9be4b2a3d6f2fe0dc17ac7a9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.615, de 9 de dezembro de 1986

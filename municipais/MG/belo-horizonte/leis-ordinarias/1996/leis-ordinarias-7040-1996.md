@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0189bf4b63c6361cd5eaf41aad4f5decc265e3ec570e698fc3cf486d5c63795b"
 sha256_texto: "3598f4e125afb2992f088b05a3a02197631e6f56f64d717374eb798dd32b2f8a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.040, de 28 de fevereiro de 1996

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65abab4e85893e9d7061a615cfde4084401765f3a65dba5facc686411d86a3bf"
 sha256_texto: "05866148fbe3ee01365d22eef3aab070d689a8cf2946c7441456fabd259ee141"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.237, de 28 de março de 1966

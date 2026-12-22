@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d9b90a0d3e3068aa6d498b25ae9bfe686ffeda561c68b4938dc66eb5a95941fe"
 sha256_texto: "417ef049fab3934fff0bfe939009fc0fbfd4abe82e9a10febd7f31436977f53c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXII)"
+revogada: true
 ---
 
 # Lei nº 7.569, de 4 de setembro de 1998

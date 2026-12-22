@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a5adb9a2df37da4dfdd5b05fb7bf26da90372b9a658f08135989e132d82291a"
 sha256_texto: "636d76b667ada845240f51c491480feabb428ff7163abd3e226c42f9f44d3d90"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 81, de 31/3/1948 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 63, de 18 de dezembro de 1948

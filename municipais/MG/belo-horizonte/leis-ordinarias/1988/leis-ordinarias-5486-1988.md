@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cc9d7b2aefd648e84f47ad36081643dfd251dabb6d96291841aee975d98ff851"
 sha256_texto: "348ef92bf639fed3a54f761e9fda0ef85babcbd04625782e9833a442f6973203"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/8/1995 (art. 8º, XXXVIII)"
+revogada: true
 ---
 
 # Lei nº 5.486, de 28 de dezembro de 1988

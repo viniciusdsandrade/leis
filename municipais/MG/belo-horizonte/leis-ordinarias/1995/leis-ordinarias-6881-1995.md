@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92f4eb2795c47ffa22b70ff9ccbd5478e17d30dca95662dd142a139553a8ddc0"
 sha256_texto: "309b5a3a6e7df2f31cd4f761dcd34c24ca180cc5ad0beb9a8db18c2d9d9238b7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXXIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.881, de 28 de junho de 1995
