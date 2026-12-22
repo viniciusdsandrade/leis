@@ -85,6 +85,7 @@
     lupa: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
     'seta-dir': '<path d="M5 12h14M13 6l6 6-6 6"/>',
     'seta-esq': '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    filtros: '<path d="M4 7.5h9M18 7.5h2M4 16.5h2M11 16.5h9"/><circle cx="15.5" cy="7.5" r="2.5"/><circle cx="8.5" cy="16.5" r="2.5"/>',
     externo: '<path d="M14 5h5v5M19 5l-8 8"/><path d="M11 7H6.5A1.5 1.5 0 0 0 5 8.5v9A1.5 1.5 0 0 0 6.5 19h9a1.5 1.5 0 0 0 1.5-1.5V13"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     citar: '<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 2.6-1.2 4.2-3.5 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 2.6-1.2 4.2-3.5 5"/>',
@@ -3918,8 +3919,8 @@
     return (TIPO_ALTO.test(tipo) ? 3 : TIPO_MEDIO.test(tipo) ? 2 : 1) * 4 + ESFERA[p[0]];
   }
 
-  // ordem: "relevancia" (pontos, peso da pasta, ano), "recentes" (ano) ou "acervo" (id); no empate,
-  // o id maior (a norma mais nova da pasta) vem antes
+  // ordem: "relevancia" (pontos, peso da pasta, ano), "recentes" ou "antigas" (ano) ou "acervo" (id); no
+  // empate, o id maior (a norma mais nova da pasta) vem antes, menos em "antigas". A sem ano fica no fim.
   function ordenar(r, ordem, anos) {
     if (ordem === 'acervo') return r.ids;
     var ids = r.ids, D = 8388608;  // 2^23, acima do maior id
@@ -3928,11 +3929,11 @@
       while (f + 1 < folhas.length && folhas[f + 1].i <= ids[k]) f++;  // ids crescentes: a pasta só avança
       var chave = anos[ids[k]] || folhas[f].ano;
       if (ordem === 'relevancia') chave += (r.pontos[k] * 16 + folhas[f].peso) * 4096;
-      chaves[k] = -(chave * D + ids[k]);
+      chaves[k] = ordem === 'antigas' ? (chave || 9999) * D + ids[k] : -(chave * D + ids[k]);
     }
     chaves.sort();
     var saida = new Int32Array(ids.length);
-    for (k = 0; k < ids.length; k++) saida[k] = (-chaves[k]) % D;
+    for (k = 0; k < ids.length; k++) saida[k] = Math.abs(chaves[k]) % D;
     return saida;
   }
 
@@ -3948,7 +3949,7 @@
     return new RegExp('(^|[^a-z0-9])(' + partes.join('|') + ')(?![a-z0-9])', 'g');
   }
 
-  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', acervo: 'Pasta do acervo' };
+  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', antigas: 'Mais antigas', acervo: 'Pasta do acervo' };
 
   function linkBusca(consulta, escopo, ordem, pagina, filtro) {
     return '#/busca?q=' + encodeURIComponent(consulta) + (escopo && escopo !== arvore ? '&em=' + encodeURIComponent(escopo.caminho) : '') +
@@ -3969,7 +3970,7 @@
     var corpo = el('div', { class: 'busca-corpo' });
     trocar(app,
       trilha(noEscopo ? escopo : null, 'Busca'),
-      el('header', { class: 'cabeca' },
+      el('header', { class: 'cabeca' + (consulta ? ' da-busca' : '') },
         el('h1', null, consulta ? 'Resultados para “' + consulta + '”' : ondeBusca),
         criarBusca({ rotulo: ondeBusca + ' por número, ano ou palavras da ementa', valor: consulta, fixo: noEscopo ? escopo : null, filtro: filtro, dica: noEscopo ? ondeBusca : null }),
         noEscopo ? el('p', { class: 'escopo-linha' }, icone('pasta'), el('span', null, 'Só em ', el('strong', null, nomeDaPasta(escopo))),
@@ -4009,6 +4010,10 @@
     });
   }
 
+  // Em tela estreita os filtros abrem por um botão. A tela é refeita a cada escolha: enquanto a consulta
+  // for a mesma, eles (e a lista de pastas) seguem abertos.
+  var abertos = { consulta: null, pastas: false };
+
   // "Onde": do acervo inteiro até a pasta da busca e, abaixo dela, as subpastas que têm resultado.
   // Um clique estreita ou alarga a busca; em tela estreita a lista abre pelo botão.
   function refinar(b, escopo, consulta, ordem, filtro) {
@@ -4038,12 +4043,12 @@
       mais.remove();
       escondidos[0].querySelector('a').focus();
     } }, 'Mostrar mais ' + numeroBR(escondidos.length)) : null;
-    var alternar = el('button', { class: 'botao refinar-alternar', type: 'button', 'aria-expanded': 'false', onclick: function () {
-      var abrir = alternar.getAttribute('aria-expanded') !== 'true';
-      alternar.setAttribute('aria-expanded', String(abrir));
-      caixa.classList.toggle('aberta', abrir);
+    var alternar = el('button', { class: 'botao refinar-alternar', type: 'button', 'aria-expanded': String(abertos.pastas), onclick: function () {
+      abertos.pastas = !abertos.pastas;
+      alternar.setAttribute('aria-expanded', String(abertos.pastas));
+      caixa.classList.toggle('aberta', abertos.pastas);
     } }, icone('pasta'), 'Filtrar por pasta', icone('chevron'));
-    var caixa = el('nav', { class: 'refinar', 'aria-label': 'Filtrar os resultados por pasta' },
+    var caixa = el('nav', { class: 'refinar' + (abertos.pastas ? ' aberta' : ''), 'aria-label': 'Filtrar os resultados por pasta' },
       el('h2', { class: 'lateral-titulo' }, 'Onde'), alternar, el('div', { class: 'refinar-corpo' }, el('ul', null, linhas), mais));
     return caixa;
   }
@@ -4162,14 +4167,30 @@
     seletor.value = ordem;
     var lista = el('div', null, esqueleto('Carregando os resultados…', 4));
     var re = regexDestaque(b.itens);
-    trocar(alvo, cartao,
-      el('div', { class: 'busca-grade' },
-        refinar(b, escopo, consulta, ordem, filtro),
-        el('section', { class: 'resultados', 'aria-label': 'Resultados' },
-          el('div', { class: 'ferramentas' },
-            el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas', noEscopo ? ' em ' + nomeDaPasta(escopo) : ''),
-            total > 1 ? el('div', { class: 'rotulado em-linha' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null),
-          formularioDoFiltro(consulta, escopo, ordem, filtro), avisos, lista)));
+    if (abertos.consulta !== consulta) abertos = { consulta: null, pastas: false };
+    function abrirFiltros(sim) {
+      abertos.consulta = sim ? consulta : null;
+      grade.classList.toggle('aberta', sim);
+      alternar.setAttribute('aria-expanded', String(sim));
+    }
+    var escolhidos = (filtro.tipo ? 1 : 0) + (filtro.de || filtro.ate ? 1 : 0) + (filtro.vigor ? 1 : 0) + (noEscopo ? 1 : 0);
+    var alternar = el('button', { class: 'botao filtros-alternar', type: 'button', 'aria-expanded': String(!!abertos.consulta), 'aria-controls': 'filtros',
+      onclick: function () { abrirFiltros(!abertos.consulta); } }, icone('filtros'), 'Filtrar e ordenar',
+      escolhidos ? el('span', { class: 'conta' }, escolhidos, el('span', { class: 'visualmente-oculto' }, escolhidos === 1 ? ' filtro ligado' : ' filtros ligados')) : null);
+    var grade = el('div', { class: 'busca-grade' + (abertos.consulta ? ' aberta' : '') },
+      el('div', { class: 'contagem' },
+        el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas',
+          noEscopo ? el('span', { class: 'onde' }, ' em ' + nomeDaPasta(escopo)) : null), alternar),
+      el('div', { class: 'filtros', id: 'filtros' },
+        total > 1 ? el('div', { class: 'rotulado em-linha ordem' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null,
+        formularioDoFiltro(consulta, escopo, ordem, filtro), refinar(b, escopo, consulta, ordem, filtro),
+        el('button', { class: 'botao primario filtros-ver', type: 'button', onclick: function () {
+          abrirFiltros(false);
+          alternar.focus({ preventScroll: true });
+          grade.scrollIntoView({ block: 'start' });
+        } }, total === 1 ? 'Ver a norma' : 'Ver as ' + numeroBR(total) + ' normas')),
+      el('section', { class: 'resultados', 'aria-label': 'Resultados' }, avisos, lista));
+    trocar(alvo, cartao, grade);
 
     var ids = Array.prototype.slice.call(ordenados.subarray(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA));
     var pastas = new Map();
@@ -4185,7 +4206,7 @@
         if (doc[6] & (SEM_VIGOR | OCR | PENDENTE)) comSelo = true;
         ul.appendChild(itemNorma(f.caminho, doc, id - f.i, d, re, f));
       });
-      trocar(lista, comSelo ? legendaSelos() : null, ul,
+      trocar(lista, ul, comSelo ? legendaSelos() : null,
         paginacao(pagina, paginas, function (p) { return linkBusca(consulta, escopo, ordem, p, filtro); }));
       anunciar(plural(total, 'norma encontrada', 'normas encontradas') + (paginas > 1 ? '. Página ' + (pagina + 1) + ' de ' + numeroBR(paginas) + '.' : '.'));
       telaPronta(minha);
