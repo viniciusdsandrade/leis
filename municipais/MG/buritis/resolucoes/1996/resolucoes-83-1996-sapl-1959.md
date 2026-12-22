@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/1959"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/1912/text"
 sha256_fonte: "3d916e10a4cb7275535505120acf3248cbc127805cd1653177c2be42adff07af"
-sha256_texto: "489b4ff76669fc73ec0692634000cda39c99ddab5d25fd35c13250ff8778815d"
+sha256_texto: "fa8f126119f22fb633fac8effc8c661ff071dcf2d8ce2d99d50357fed577f146"
 capturado_em_fonte: "2026-10-27T20:28:03.528685-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Resolução nº 83, de 13 de agosto de 1996
 
-CONCEDE O TÍTULO DE CIDADĂ HONORÁRIA, A SRA. DRA. MARGARIDA MARIA DE FÁTIMA, DELEGADA DE POLÍCIA CIVIL E DÁ OUTRAS PROVIDÊNCIAS..
+CONCEDE O TÍTULO DE CIDADÃ HONORÁRIA, A SRA. DRA. MARGARIDA MARIA DE FÁTIMA, DELEGADA DE POLÍCIA CIVIL E DÁ OUTRAS PROVIDÊNCIAS..
 
 
 O Presidente da Câmara Municipal, no uso de suas atribuições, faz saber que a Câmara Municipal, Decreta e ele, em seu nome promulga a seguinte:

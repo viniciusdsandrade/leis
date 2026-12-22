@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4263"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/1204/text"
 sha256_fonte: "c4de76605d776185f12a04218db2d7acc56d9c54f3124665c69bf6f905e0ea51"
-sha256_texto: "57bf7ae8a7a7d1b63b56cfe9254c9d8916777b58f916c29540f538fa21be2e6e"
+sha256_texto: "91d706255f408c694f4df0e99d1e6c4e7f4f257de4f6a913dcdfe8abc3ee849f"
 capturado_em_fonte: "2026-10-27T17:50:25.788383-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,7 +37,7 @@ Fica instituído no Município de Barra Mansa o "Dia Municipal do Lider Comunit�
 
 Art. 2º.
 
-Para efeito desta Lei, considera-se Líder Comunitário o cidadão ou a cidadă que participe de atividades em prol do bem comum, através de entidades filantrópicas e os dirigentes das Associações de Moradores.
+Para efeito desta Lei, considera-se Líder Comunitário o cidadão ou a cidadã que participe de atividades em prol do bem comum, através de entidades filantrópicas e os dirigentes das Associações de Moradores.
 
 
 Art. 3º.

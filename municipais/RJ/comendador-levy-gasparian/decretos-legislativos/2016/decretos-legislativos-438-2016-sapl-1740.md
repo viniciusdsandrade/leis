@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.comendadorlevygasparian.rj.leg.br/norma/1740"
 fonte_texto: "https://sapl.comendadorlevygasparian.rj.leg.br/ta/1813/text"
 sha256_fonte: "e178684bdf34495e21be28e16a529ae8554ac69a75d0de3bf6fea59bb93867af"
-sha256_texto: "be3fd50900bfec7fec143365c0963bfa9bbf42a701f6320e4f66d0162b21dbac"
+sha256_texto: "ca4a71e8fddbb1342f8b75e75ac67fe925d3f718f2daaf679ed70426df2bc191"
 capturado_em_fonte: "2026-10-27T23:21:11.995469-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Presidente da Câmara Municipal de Comendador Levy Gasparian, no uso de suas a
 
 Art. 1º.
 
-Fica concedido, na forma que dispõe a Resolução nº 074 de 11 de maio de 2009, o título de "Cidadă Gaspariense" à Sra. Hortência Barreto da Costa Barros.
+Fica concedido, na forma que dispõe a Resolução nº 074 de 11 de maio de 2009, o título de "Cidadã Gaspariense" à Sra. Hortência Barreto da Costa Barros.
 
 
 Art. 2º.
