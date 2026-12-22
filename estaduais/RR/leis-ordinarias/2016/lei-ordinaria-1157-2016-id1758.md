@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.157, de 29 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c:-E-2aI6 Ç:4fl QC1S5 1
 
 GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”

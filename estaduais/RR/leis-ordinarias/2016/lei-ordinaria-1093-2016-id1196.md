@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.093, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1.093 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento de Seguridade Social do Estado, em favor do Fundo Estadual de Assistência Social - FEAS, Crédito Suplementar no valor global de RS 169.733,78 (cento e sessenta e nove mil, setecentos e trinta c três reais e setenta e oito centavos), para reforço de dotações constantes da

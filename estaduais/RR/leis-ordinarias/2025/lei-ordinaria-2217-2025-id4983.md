@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.217, de 30 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima "Amazõnia: património dos brasileiros
 
 LEI N9 2.217, DE 30 DE JUNHO DE 2025

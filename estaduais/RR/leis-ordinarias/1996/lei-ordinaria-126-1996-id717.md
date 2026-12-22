@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 126, de 09 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 126 /96DE 09 DE MAIO DE 1996.
 
 "Cria o Conselho Estadual de Defesa dos Direitos da Mulher e dá outras providências".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 152, de 30 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 152 DE 30 DE NOVEMBRO DE 2009.
 
 "Altera os anexos II e VII da Lei Complementar n° 142, de 29 de dezembro de 2008, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira dos Servidores do Poder Judiciário do Estado, e dá outras providências."

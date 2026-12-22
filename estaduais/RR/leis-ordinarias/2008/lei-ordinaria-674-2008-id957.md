@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 674, de 07 de julho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros'
 
 LEI N° 674 DE 7 DE JULHO DE 2008.

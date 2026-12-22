@@ -13,36 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.884, de 06 de dezembro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.884, DE 6 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Assegura a prioridade à vaga de matrícula escolar para o aluno cujos pais ou responsáveissejam idosos ou pessoas com deficiência,em Escolada RedePúblicapróxima de sua residência. conforme especifica.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.884, DE 6 DE DEZEMBRO DE 2023.
 
-Art. le Fica assegurada à criança e ao adolescente, cujos pais ou responsáveis sejam idosos ou pessoas com deficiência, a prioridade de vaga em escola pública mais próxima de sua residência.
+Assegura a prioridade à vaga de matrícula escolar para o aluno cujos pais ou responsáveis sejam idosos ou pessoa om deficiência, em Escola da Rede Pública próxima de su residência, conforme especifica.
 
-$ 19 Para o fim do disposto no capot deste artigo, a pessoa idosa ou com deficiênciadeverá solicitar a matrkula diretamente nas Unidadesda RedePública de Ensino que sejam de interesse da família, mediante apresentação dos seguintes documentos :
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-da criança ou do adolescente. documento que comprove sua identidade; e
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- dos pais ou responsáveis, documento que ateste a condição de pessoa idosa ou com deficiência e comprovante de residência.
+**Art. 1º** Fica assegurada à criança e ao adolescente, cujos pais ou responsáveis sejam idosos ou pessoas com deficiência, a prioridade de vaga em escola pública mais próxima de sua residência.
 
-$ 2e No caso de o responsável não ser um dos pais da criança ou do adolescente,será necessário apresentar documento que comprove sua guarda ou tutela
+**§ 1º** Para o fim do disposto no caput deste artigo, a pessoa idosa ou com deficiência deverá solicitar a matrícula diretamente nas Unidades da Rede Pública de Ensino que sejam de interesse da família, mediante apresentação dos seguintes documentos:
 
-Art. 2g Esta Lei entra em vigor na data de sua publicação
+1 - da criança ou do adolescente, documento que comprove sua identidade; e
 
-PalácioSenador Hélio Campos/RR, 6 de dezembro de 2023
+I - dos pais ou responsáveis, documento que ateste a condição de pessoa idosa ou com deficiência e comprovante de residência.
 
-(assinatura eletrõnica) EDILSON DAMIAOLIMA Governador do Estado de Roraima - em Exerckio
+**§ 2º** No caso de o responsável não ser um dos pais da criança ou do adolescente, será necessário apresentar documento que comprove sua guarda ou tutela.
 
-Lül CifdlüárlaC;Q$ÂCIVil/DÂTL/LEGISLATIVO119180ü4 SEi]3]9?.OG03454/2023.2]/ P9.3
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Edilson Damião Limo, Governador do Estado de Roraima em Exerciêio. em 06/12/2023, às 17:39, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971 E/2019 /
+Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
 
-A autenticidade do documento pode ser conferida no endereço informando o código verifícador 10932400 e o código CRC B6C2Ccc6.
+(assinatura eletrônica) EDILSON DAMIÃO LIMA
 
-13101.0003464/2023.21 ll018004v2
+Governador do Estado de Roraima - em Exercício
 
-Le[ Ord[aáíi ç8:$A C]Vi]/OA'f]/LEGiSLATivO ] ] oq8Q04 SEl13qOI.Oü03464/2023.21 / Pg.2
+Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 11018004 SEI 13101.0003464/2023.21/ pg. 1
+
+Documento assinado eletronicamente por Edilson Damião sei. Lima, Governador do Estado de Roraima em Exercício, em assinatura eletrônica 06/12/2023, às 17:39, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-
+
+E/2019.
+
+A autenticidade do documento pode ser conferida no ;endereço nttps://sei.rr.gov.br/autenticar informando o código f verificador 10932400 e o código CRC B6C2CCC6.
+
+13101.0003464/2023.21 11018004v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018004 SEI 13101.0003464/2023.21/ pg. 2

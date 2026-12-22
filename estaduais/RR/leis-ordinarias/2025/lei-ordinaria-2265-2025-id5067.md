@@ -13,56 +13,74 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.265, de 16 de outubro de 2025
 
-©g ASSEMBI,EiA LEGisLATivA no ESTADO nE RORAiMA li1;81 ::=ee4rtia
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.265,DE 16DE OUTUBRO DE 2025
+LEI N° 2.265, DE 16 DE OUTUBRO DE 2025
 
-Autoriza o Poder Executivo a criar gi Política de Apoio à Saúde Mental dos Servidores do estado de Roraima e dá outras providlências.
+Autoriza o Poder Executivo a criar a Política de Apoio à Saúde Mental dos Servidores do estado de Roraima e dá outras providências.
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA af)rovou, o Governador do Estado, nos termos do $ 4' do art. 43 da Constituição Estadual sancionlou,e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte Lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte Lei:
 
-Art. ]' Fica instituída a Política de Apoio à Saúde Mental dos Servidores Públicos do estado de Roraima, com o objetivo de promover ações de prevenção, conscientização, acompanhamentoe tratamento da saúde mental dos servidores públicos estaduais.
+**Art. 1º** Fica instituída a Política de Apoio à Saúde Mental dos Servidores Públicos do estado de Roraima, com o objetivo de promover ações de prevenção, conscientização, acompanhamento e tratamento da saúde mental dos servidores públicos estaduais.
 
-Art. 2' São diretrizes da Política de Apoio à Saúde Mental dos Servidores Públicos: 1 - promoção de campanhasde conscientização sobre a importância da saúde mental no ambiente de trabalho; 1] - criação de programas de formação e capacitação para gestores e servidores sobre identificação e manco de situações relacionadas à saúde mental; 111- implementação de medidas para redução de estresse no ambiente de trabalho, incluindo avaliação periódica dos falares de risco psicossocial;
+**Art. 2°** São diretrizes da Política de Apoio à Saúde Mental dos Servidores Públicos:
 
-IV - disponibilização de programas de suporte psicológico e psiquiátrico, incluindo atendimento presencial e/ou remoto, para servidores que necessitaremde acompanhamento;
+1 - promoção de campanhas de conscientização sobre a importância da saúde mental no ambiente de trabalho;
 
-V - criação de um canal de comunicaçãoconfidencial para denúncia de situaçõesdc:assédio moral, abuso ou negligência que possam afetar a saúde mental dos servidores;
+Il - criação de programas de formação e capacitação para gestores e servidores sobre identificação e manejo de situações relacionadas à saúde mental;
+
+III - implementação de medidas para redução de estresse no ambiente de trabalho, incluindo avaliação periódica dos fatores de risco psicossocial;
+
+IV - disponibilização de programas de suporte psicológico e psiquiátrico, incluindo atendimento presencial e/ou remoto, para servidores que necessitarem de acompanhamento;
+
+V - criação de um canal de comunicação confidencial para denúncia de situações de assédio moral, abuso ou negligência que possam afetar a saúde mental dos servidores;
 
 VI - estabelecimento de parcerias com entidades especializadas em saúde mental para oferecer recursos e orientações aos servidores;
 
-Vll - promoção de eventos e atividades de promoção da saúde mental, tais como palestras, workshops e grupos de apoio;
+VII - promoção de eventos e atividades de promoção da saúde mental, tais como palestras, workshops e grupos de apoio;
 
-Vlll - garantia de que, afastamentosmédicos relacionados a transtornos mentais, sejam tratados de forma que não ocasionam descontos em quaisquer gratínicações percebidas pelo ser-/odor;
+VIII - garantia de que, afastamentos médicos relacionados a transtornos mentais, sejam tratados de forma que não ocasionem descontos em quaisquer gratificações percebidas pelo servidor;
 
-IX - incentivo à prática de atividade física por meio de convêníoscom instituições públicas e privadas que desenvolvam atividades relacionadas, tais como academias, clubes e espaços de saúde e bcm-estar, como uma forma de prevenir afastamentos no trabalho;
+IX - incentivo à prática de atividade física por meio de convênios com instituições públicas e privadas que desenvolvam atividades relacionadas, tais como academias, clubes e espaços de saúde e bem-estar, como uma forma de prevenir afastamentos no trabalho;
 
-X - os servidores poderão ausentar-sedo trabalho para acompanhamentomédico por até 3 (três) horas, mediante apresentação de comprovante de comparecimento emitildo por estabelecimento de saúde.
+X-os servidores poderão ausentar-se do trabalho para acompanhamento médico por até 3 (três) horas, mediante apresentação de comprovante de comparecimento emitido por estabelecimento de saúde.
 
-Art. 3' O Poder Executivo, por naeio das Secretariasde Estado, será responsável por coordenar e implementar as ações previstasnesta Lei, em conjunto, com a Secretariade Saúdee demais órgãos competentes.
+**Art. 3°** O Poder Executivo, por meio das Secretarias de Estado, será responsável por coordenar e implementar as ações previstas nesta Lei, em conjunto, com a Secretaria de Saúde e demais órgãos competentes.
 
-Art. 4' A Política de Apoio à Saúde Mental dos Servidores Públicos do estado do Rorztima,tem por objetivo o bem-estar biopsicossocial dos servidores públicos estaduais, mediante: 1- açõespreventivas, visando a manutençãode sua saúdemental;
+**Art. 4º** A Política de Apoio à Saúde Mental dos Servidores Públicos do estado do Roraima, tem por objetivo o bem-estar biopsicossocial dos servidores públicos estaduais, mediante:
 
-Palácio Antõnio Martíns- Praça do Centro Cívico. 202 - CEP: 69.301-380 - Boa Vista Roraima - Brasil Site: https://al.rr.leg.br
+1 - ações preventivas, visando a manutenção de sua saúde mental;
 
-i813h ASSEMBLEIA LEGISLATIVA DO ESTADO nE ROitAIMA
+Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
 
-11- assistência integral aos acometidos de transtorno mental, visando a recuperaçã-3de sua saúde.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima 1-1 Assembleia Legislativ
 
-Art. 5' Para consecução do objetivo desta política, consideram-se minimamente: 1- açõespreventivas, aquelascapazesde fornecer aos servidores, entre outras, condições dignas de trabalho; 11- assistência integral, aquela capaz de universalizar o acesso dos servidores; 111-às ações e aos serviços em todos os níveis de atenção à saúde mental;
+Il - assistência integral aos acometidos de transtorno mental, visando a recuperação de sua saúde.
+
+**Art. 5°** Para consecução do objetivo desta política, consideram-se minimamente:
+
+1 - ações preventivas, aquelas capazes de fornecer aos servidores, entre outras, condições dignas de trabalho;
+
+Il - assistência integral, aquela capaz de universalizar O acesso dos servidores;
+
+III - às ações e aos serviços em todos os níveis de atenção à saúde mental;
 
 IV - aos medicamentos para tratamento de distúrbios mentais, gratuitamente.
 
-Art. 6' O Poder Executivo, regulamentaráestaLei.
+**Art. 6°** O Poder Executivo, regulamentará esta Lei.
 
-Art. 7' Esta Lei entrará em vigor na data de sua publicação.
+**Art. 7°** Esta Lei entrará em vigor na data de sua publicação.
 
-PalácioAntânio Martins, 16 de outubro cle2025
+Palácio Antônio Martins, 16 de outubro de 2025.
 
-FRANCISCO Assinado de forma
+FRANCISCO Assinado de forma digital por FRANCISCO
 
-DOS SANTOS gIg"SIANT''" C'SCO SAMPAI0:6837 SAMPAI0:68371764200 Dados: 2025.1 1.1 1 ] 764200 09:3õ:13 -04'00'
+DOS SANTOS DOS SANTOS SAMPAIO:6837 SAN9AIO:08371764200 Dados: 2025.11.11
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+1764200 09:36:13-04'00'
 
-PalácioAntõnio Martíns- Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista Roraima - Brasil Site: https://al.rr.leç}.br
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

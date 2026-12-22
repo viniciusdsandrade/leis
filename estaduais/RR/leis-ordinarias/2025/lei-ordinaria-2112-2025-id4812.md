@@ -13,48 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.112, de 24 de fevereiro de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.112, DE 24 DE FEVEREIRO DE 2025
+Estado de Roraima
 
-Altera a Lei nQ 1.540, de l9 de novembro de 2021, que dispõe sobre a proibiçãoda pesca do Peixelucunaré da Amazânia e sobre a pesca esportiva nos RiosÁgua Boa do Univini, ltapará, Xeruini, e Jufari e dá oul:ras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.112, DE 24 DE FEVEREIRO DE 2025.
 
-Art. le A Lei ng 1.540, de lg de novembro de 2021, passa a vigorar com a seguinte alteração:
+Altera a Lei nº 1.540, de 1º de novembro de 2021, que dispõe sobre a proibição da pesca do Peixe Tucunaré da Amazônia e sobre a pesca esportiva nos Rios Água Boa do Univini, Itapará, Xeruini, e Jufari e dá outras providências.
 
-Art. IP Ficam vedadas as pescas comerciais e amadoras de Peixelucunaréda Amazõnianos RiosÁgua Boa do Univini, ltapará, Xeruini, Jufari e Jauapclri e seus afluentes, ressalvadas as categorias de pesca esportiva e de pesca para subsistência dos moradores ribeirinhos.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e [...]
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** Na pesca esportiva fica vedada a utilização do anzol com farpas, limitando-se a atividade somente com 2 (dois) anzóis sem farpas por isca, sob pena das sanções de que trata o art. 4g dest.a Lei.
+**Art. 1º** A Lei nº 1.540, de 1º de novembro de 2021, passa a vigorar com a seguinte alteração:
 
-Art. 3e Fica autorizada a pesca esportiva, nos Rios Água Boa do Univini, ltapará. )@ruini, Jufari e Jauaperi e seus afluentes, somente através das empresas licenciadas pelo Orgão Estadual competente (Fundação Estadual do Meio Ambiente - FEMARH),observando-se as limitações quanto à capacidade de exploração dos Rios 5 1PA expedição de novos licenciament:os para a prática da pesca esportiva, nos Rios constantes dos artigos supramencionados, somente será efetivada após estudo de viabilidade, capacidade técnica dos Rios, consulta pública às comunidades envolvidi3s e autorização legislativa, salvo se for renovaçãc} das licenças já existentes. $ 2g A FEMARH terá o prazo de 12 (doze) meses, prorrogável por igual período, para elaboração do estudo de viabilidade e capacidade técnica dos rios. os quais deverão indicar as áreas pesquisadas de cada rio, mediante metodologia específ:ica.
+"Art. 1º Ficam vedadas as pescas comerciais e amadoras de Peixe Tucunaré da Amazônia nos Rios Água Boa do Univini, Itapará, Xeruini, Jufari e Jauaperi e seus afluentes, ressalvadas as categorias de pesca esportiva e de pesca para subsistência dos moradores ribeirinhos. [..]
 
-Lel Ordinária CASA CIVIL/[)ÂTÍ../LEGisLa,T]v<) {8459227 SEI 13101.GOü4220/2C}21 .02 / Pg. l
+**Art. 2º** [..]
 
-Art.5Q [...]
+**Parágrafo único.** Na pesca esportiva fica vedada a utilização do anzol com farpas, limitando-se a atividade somente com 2 (dois) anzóis sem farpas por isca, sob pena das sanções de que trata o art. 4º desta Lei.
 
-$ 3e A FEMARHterá o prazo de 12 (doze) meses, a contar da data de publicaçãodesta Lei, para definir o local estratégico e estudos necessários. para implantação e funcionamento de base de flscalizaçã'o, monitoramento e controle ambiental na região do Baixo frio Branco $ 4g A base de f:iscalização. monltoramento e controle ambiental na região do Baixo Rio Branco deve funcionar em tempo integral e ininterrupto durante iEodoo ano. cabendo ao estado de lk)raima dotar recursos humanos e financeiros para tal. $ 5e Fica suspenso o protocolo para emissão de novas licenças pela. FEMARH,inclusive d'os l:processosque estão em tramitação, até que sejam realizi3dosos estudosde capacidade de carga. $ 6QO peccador somente poderá ser autuado, se no ato da fiscalização;em desacordocom esta Lei, estiver na posse de tucunaré ou pescando nas áreas proibidas. $ 79 Nos casos expressos no $6Q,a autoridade autuante deverá anotar as coordenadas geográficas do local de autuação e anexar relatório fotográfico- do ilícito constante no ato da abordagem.
+**Art. 3º** Fica autorizada a pesca esportiva, nos Rios Água Boa do Univini, Itapará, Xeruini, Jufari e Jauaperi e seus afluentes, somente através das empresas licenciadas pelo Orgão Estadual competente (Fundação Estadual do Meio Ambiente - FEMARH), observando-se as limitações quanto à capacidade de exploração dos Rios
 
-Art.5e-A Fica instituída a taxa de Conservação,Controle e Fiscalkação Ambiental - ICCFA, cujo fato gerador é o exercício regular do poder de polícia'conferido a Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH para conservação,controle e fiscalizaçãodas atividades potencialmente poluidoras e utilizadoras de recursos naturais nos rios descritos nesta lei.
+**§ 1º** A expedição de novos licenciamentos para a prática da pesca esportiva, nos Rios constantes dos artigos supramencionados, somente será efetivada após estudo de viabilidade, capacidade técnica dos Rios, consulta comunidades envolvidas autorização
 
-ig#H?#çue.Eq ns;;í
+legislativa, salvo se for renovação das licenças já existentes.
 
-GIRE:.ll; Bi:j;ü!:' g;UÊ.!Ê :-.:.\*""EgHH:H'llH
+**§ 2º** A FEMARH terá o prazo de 12 (doze) meses, rorrogável por igual período, para elaboração do estudo le viabilidade e capacidade técnica dos rios, os qual deverão indicar as áreas pesquisadas de cada rio, mediante metodologia específica.
 
-Art. 2e Esta Lei entra em vigor na data da sua publicação
+I.I
 
-Palácio Senador Hélio Campos/RR, 24 de fevereiro de 20125
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.02 / pg. 1
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 52** (...] I..] $ 3º A FEMARH terá o prazo de 12 (doze) meses, a contar da data de publicação desta Lei, para definir o local estratégico e estudos necessários, para implantação e funcionamento de base de fiscalização, monitoramento e controle ambiental na região do Baixo Rio Branco.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima em 24/02/2025,às 20:17, conforme Art. 5e, Xlll, "b", do Decreto NQ 27.971-E/201g.
+**§ 4º** A base de fiscalização, monitoramento e controle ambiental na região do Baixo Rio Branco deve funcionar em tempo integral e ininterrupto durante todo o ano, cabendo ao estado de Roraima dotar recursos humanos e financeiros para tal.
 
-Lei Ordinária CASA CIVIL/DAI'L/LEGISLATiVC) 16459227 $E! 13}01.000422B/202'!.02/ PC.2
+**§ 5º** Fica suspenso o protocolo para emissão de novas licenças pela FEMARH, inclusive dos processos que estão em tramitação, até que sejam realizados os estudos de capacidade de carga.
 
-W A autenticidade do documento pode ser conferida no endereç.o formando o código verifícador 16437646 e o código CRCC04F6156. '
+**§ 6º** 0 pescador somente poderá ser autuado, se no ato da fiscalização, em desacordo com esta Lei, estiver na posse de tucunaré ou pescando nas áreas proibidas.
 
-13101.000422 0/2021.02 16459227v2
+**§ 7º** Nos casos expressos no §6°, a autoridade autuante deverá anotar as coordenadas geográficas do local de autuação e anexar relatório fotográfico do ilícito constante no ato da abordagem.
 
-Lel Ordinária CASA CIVIL/DATL/LEGISLÂTlyO 16459227 $Eê 13101.G004220/202:1 .02/ Pg.3
+**Art. 5º-A** Fica instituída a Taxa de Conservação, Controle e Fiscalização Ambiental - TCCFA, cujo fato gerador é o exercício regular do poder de polícia conferido a Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH para conservação, controle e fiscalização das atividades potencialmente poluidoras e utilizadoras de recursos naturais nos rios descritos nesta lei.
+
+**§ 1º** A TCCFA é devida por pescador esportivo que exerça a atividade nos rios inseridos nos limites previstos nesta Lei, ressalvadas a categoria de pesca para subsistência dos moradores ribeirinhos;
+
+**§ 2º** Fica a FEMARH incumbida de elaborar minuta de projeto de lei para delimitação da base de cálculo da taxa referida no caput deste artigo, cujos recursos provenientes da arrecadação deverão ser destinados ao custeio de atividades de conservação, pesquisa, fiscalização e monitoramento da área, em especial, os projetos de desenvolvimento e geração de renda das populações tradicionais ribeirinhas da região
+
+**§ 3º** A referida minuta de projeto de lei para destinação dos recursos oriundos da TCCFA, a que se refere o $2°, deve ser amplamente discutida representantes das comunidades tradicionais ribeirinhas da região." (NR
+
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação.
+
+Palácio Senador Hélio Campos/RR, 24 de fevereiro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/02/2025, às assinatura eletrónica
+
+20:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.021 pg. 2
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16437646 e o código CRC C04F6156.
+
+13101.0004220/2021.02 16459227v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.02 / pg. 3

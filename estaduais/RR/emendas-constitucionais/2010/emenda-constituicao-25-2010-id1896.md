@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 25, de 01 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ^ ^ uamAnvA " AmaWtala: PanrinWtotndo\* Hiwitairw» »o imoo tt ioi«m» A Força ao Povo
 
 EMENDA CONSTITUCIONAL N° 025 DE 1" DE JULHO DE 2010.

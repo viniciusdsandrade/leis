@@ -13,24 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.570, de 30 de novembro de 2021
 
-Estado de Roraima Amazânia; património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.570, DE 30 DE NOVEMBRO DE 2021
+Estado de Roraima
 
-Dispõe sobre a obrigação dos petshops. clínicas veterinárias e hospitais veterinários de informar à Companhia Independente de Policiamento Amk)iental {CIPA) os casas de maus-tratos aos animal por eles atendidose dá outras providências
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: faço saber que a Assembleia Legislativa aprovou e eu sancione..a seguinte Lei:
+LEI Nº 1.570, DE 30 DE NOVEMBRO DE 2021
 
-Art. le Os petshops, os prestadores de serviços de banho e tesa. õs clínicas,os consultórios e os hospitais veterinários localizadosno Estado de Roraima ficam obrigados a informar imediatamente a Companhia Independente de PoliciamentoAmbiental (CIPA).através de aficlo físico ou comunicação digital. quando detectarem indkios de maus tratos nos animais atendidos.
+, sobre a obrigação dos petshops, clínicas veterinárias e hospitais veterinários de informar à Companhia Independente de Policiamento Ambiental (CIPA) os casos de maus-tratos aos animas por eles atendidos e dá outras providências.
 
-**Parágrafo único.** O afkio de informação ou a comunicação digij;õl dirigida à Companhia Independente de PoliciamentoAmbiental deverá conter'ãÉ seguintes informações
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-... ...:... . 1 - qualificação. contendo nome, endereço e cantata do acompanharêe do animal presente no momento do atendimento; ' " '' '
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- relatório do atendimento prestado. contendo a espécie. raça ou caracterbticas fbicas do animal, descrição de sua shuação de saúde na hora do atendimento e os respectüos procedimentos adorados.
+**Art. 1º** Os petshops, os prestadores de serviços de banho e tosa, as clínicas, os consultórios e os hospitais veterinários localizados no Estado de Roraima
 
-Art. 2g O não cumprimentodas normas estabelecidasnesta le sujeitará o infrator às penalidades previstas no art. 72 da Lei Federal n. 9.6a5. de ] 2 ae T©vêrelro de 1998, que dispõe sobre as sanções penais e administ:nativas derivadasiadecondutas e atividades lesivas ao meio ambiente e dá outras
+obrigados a informar imediatamente a Companhia Independente de Policiamento Ambiental (CIPA), através de ofício físico ou comunicação digital, quando detectarem indícios de maus tratos nos animais atendidos.
 
-Art. 3e Esta lei entra em vigor na data de sua publicação
+**Parágrafo único.** O ofício de informação ou a comunicação digițal dirigida à Companhia Independente de Policiamento Ambiental deverá conter 95 seguintes informações:
 
-PalácioSenador HélioCampos, 30 de novembro de 2021
+1 - qualificação, contendo nome, endereço e contato do acompanhante do animal presente no momento do atendimento;
+
+Il - relatório do atendimento prestado, contendo a espécie, raça ou características físicas do animal, descrição de sua situação de saúde na hora do atendimento e os respectivos procedimentos adotados.
+
+**Art. 2º** O não cumprimento das normas estabelecidas nesta lei sujeitará o infrator às penalidades previstas no art. 72 da Lei Federal n. 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências.
+
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 30 de novembro de 2021.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sel
+
+Denarium, Governador do Estado de Roraima, em 30/11/2021, às 22:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3495686 e o código CRC B83B7BE5.
+
+13101.0004361/2021.17 3522760v2

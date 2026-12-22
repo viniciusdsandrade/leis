@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.193, de 06 de maio de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 q ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA H
 
 LEI N. 2.193, DE 06 DE MAIO DE 2025

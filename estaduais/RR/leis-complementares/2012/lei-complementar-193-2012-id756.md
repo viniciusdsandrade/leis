@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 193, de 17 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \ }
 
 LEI COMPLEMENTARN° 193 DE 17 DE JANEIRO DE 2012.

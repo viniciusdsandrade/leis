@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.795, de 19 de janeiro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \
 
 Estado de Roraima Amazõnia: património dos brasileiros

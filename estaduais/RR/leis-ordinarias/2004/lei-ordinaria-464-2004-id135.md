@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 464, de 26 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 464 DE 26 DE OUTUBRO DE 2004.
 
 "Altera dispositivos da Lei n° 153, de 1° de 2: outubro de 1996, e dá outras providências." ^

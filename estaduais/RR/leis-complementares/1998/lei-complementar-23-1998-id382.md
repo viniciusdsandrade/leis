@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 23, de 23 de janeiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DA LEI COMPLEMENTAR N° 023/98, EM VIRTUDE DE IMPRECISÃO NA PUBLICAÇÃO ANTERIOR
 
 "Altera a Lei Complementar n° 003, de 07.01.94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima e dá outras providências."

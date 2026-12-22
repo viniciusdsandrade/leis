@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 158, de 25 de novembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ROR/'\i.ViA HSir- ••••\_ • ;,' ' ATIVA
 
 002021 -<<\* ^ S4 2b

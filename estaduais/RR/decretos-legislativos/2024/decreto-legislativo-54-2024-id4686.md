@@ -13,26 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 54, de 13 de agosto de 2024
 
-l$1 ASSEMBLEIA LEGISLATIVA no ESTADO DERORAiMAl!':ii Boraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.054/2024
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA FI Roraima
 
-Concedea Comenda Orgulho de Roraima às pessoas queindica.
+DECRETO LEGISLATIVO N. 054/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo : Art. I' Fica concedida a Comenda Orgulho de Roraima, aos biornédicos listados a seguir:
+Concede a Comenda Orgulho de Roraima às pessoas que indica.
 
-1 - Laerte Lamounier;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Márcia Brazão e Silva Brandão;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, aos biornédicos listados a seguir:
 
-111- Elainne Louise Pennafort Evangelista; e
+I - Laerte Lamounier;
+
+Il - Márcia Brazão e Silva Brandão;
+
+III - Elainne Louise Pennafort Evangelista; e
 
 IV - Thaísa Francielle Marinho.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de SessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 13 (11e agosto de 2024
+Palácio Antônio Augusto Martins, 13 de agosto de 2024.
 
-Praçado Centro Cívico, 202 -- Centro ACE-RR 301'380 -- a -- Brasil. Fone (951)4009-5500/5501
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

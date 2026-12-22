@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 85, de 30 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ÍTADO.OE . ROR\*..... :!V!3Lh!Â J-. :)SLAÍM
 
 •J w C7 14 0rz9< c? n-:5'
@@ -25,7 +27,7 @@ LEI NS 085 DE 30 DE NOVEMBRO DE 1994
 
 O Governador do Estado de Roraima, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autorizado a fazer a remissão em 50% (cinqüenta por cento) do total dos débitos vencidos, representados pelo valor da prestação (principal), juros, correção monetária e multas, dos mutuários do Sistema Financeiro de Habitação, no Estado de Roraima, perante a Companhia de Desenvolvimento de Roraima - CODESAIMA.
+Art. 1º - Fica o Poder Executivo autorizado a fazer a remissão em 50% (cinqüenta por cento) do total dos débitos vencidos, representados pelo valor da prestação (principal), juros, correção monetária e multas, dos mutuários do Sistema Financeiro de Habitação, no Estado de Roraima, perante a Companhia de Desenvolvimento de Roraima - CODESAIMA.
 
 § 1Q - Os benefícios previstos no caput, abrangem os mutuários que:
 
@@ -33,13 +35,13 @@ a) - até 30 (trinta) dias após a publicação desta lei hajam quitado 20% (vin
 
 b) - a partir de abril do corrente exercício, hajam quitado seus débitos na percentagem da"alínea a".
 
-**Art. 29** - A forma de pagamento do restante do débito em atraso será composta com a CODESAIMA, mediante plano de composição previamente aprovado pelo Conselho de administração desta companhia, de modo que os mutuários beneficiados possam manter as prestações vincendas em dia.
+**Art. 2º** - A forma de pagamento do restante do débito em atraso será composta com a CODESAIMA, mediante plano de composição previamente aprovado pelo Conselho de administração desta companhia, de modo que os mutuários beneficiados possam manter as prestações vincendas em dia.
 
 **Parágrafo único** - O mutuário que retornar ao estado de inadimplência, quanto ao débito objeto do plano de composição constante do caput deste artigo, a Companhia de Desenvolvimento de Roraima - CODESAIMA deverá proceder o encaminhamento da execução judicial do referido débito.
 
-**Art. 36** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 Palácio Senador
 

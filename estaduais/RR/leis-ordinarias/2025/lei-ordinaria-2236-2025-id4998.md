@@ -13,48 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.236, de 16 de julho de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.236, DE 16 DE JULHO DE 2025
+Estado de Roraima
 
-Assegura a todos os profissionais de\ridâmente inscritos na Ordem dos Advogados do Brasil a pctssibilidade de realizar sustentação orai em recursos administrativos perante os órgãos de trânsito do Estado de Roraima - Jarie Cetran/RR.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaberque a Assembleia Legislativa aprovoue eu sancionoa seguinte Lei:
+LEI Nº 2.236, DE 16 DE JULHO DE 2025.
 
-Art. IQ Fica assegurado ao profissional devidamente inscrito na Ordem dos Advogados do Brasil - OAB, a possibilidadede sustentação oral nas juntas administrativas, Junta Administrativa de Recursos de Infração - Júri e Conselho Estadualde trânsito, nos termos do artigo 7e, x da Lei Federaln. 8.906, de 4 de julho e
+Assegura a todos os profissionais devidamente inscritos na Ordem dos Advogados do Brasil a possibilidade de realizar sustentação oral em recursos administrativos perante os órgãos de trânsito do Estado de Roraima - Jari e Cetran/RR
 
-Art.2eVETADO
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3Q Esta lel entra em vigor na data de sua publicaçÊio
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-PalácioSenador HélioCampos/RR,16 dejulho de 2025
+**Art. 1º** Fica assegurado ao profissional devidamente inscrito na Ordem dos Advogados do Brasil - OAB, a possibilidade de sustentação oral nas juntas administrativas, Junta Administrativa de Recursos de Infração - Jari e Conselho Estadual de Trânsito, nos termos do artigo 79, X da Lei Federal n. 8.906, de 4 de julho de 1994.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 1(5/07/2025 as 13:46, conforme Art. 5e, Xlll, ''b'', do Decreto NQ27.971-E:/2019.
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 18278768 e o código CRC3C8120FI.
+Palácio Senador Hélio Campos/RR, 16 de julho de 2025.
 
-13101.000185 0/2025.41 18382171v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-@ gK ASSEMBLEIA LEGiSLATivA oo ESTADO DE RORATMA lll;ÊI Eoraim.a
+Governador do Estado de Roraima
 
-CONSIDERANDO que o veto parcial apostoà Lei n. 2.236, de 16 de julho cle2025, foi rejeitado na sessãoordinária de 16 de setembrode 2025, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual dc Roraima.
+sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 16/07/2025, às eletrónica
 
-LE[ N. 2.236,DE ]6 DE JULHO DE 2025
+13:46, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
 
-Partes veladas da Lei n. 2.236, de 16 dc julho de 2025, que assegura a todos os proüxssionais devidamente inscritos na Ordem dos Advogadosdo Brasil a possibilidadede realizar sustentaçãooral em recursos administrativos l)erante os órgãos de trânsito do Estado d-eRoraima -- pari e Cetran/]IR.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18278768 e o código CRC 3C8120F1.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE ROjiAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+13101.0001850/2025.41 18382171V2
 
-Art. I' O artigo 2' da Lei n 2.236, de 16 de julho de 2025, passaa vigorar corri a seguinte redação:
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA • Mail Roraima Assembleia Legislativa
 
-Art. 2' O Poder Executivo regulamentará esta Irei no que couber.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.236, de 16 de julho de 2025, foi rejeitado na sessão ordinária de 16 de setembro de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
 
-Palácio Antânio Augusto Martins, 22 de outut-ro de 2025 FRANCISCO[)OS Assinado de forma digital
+LEI N. 2.236, DE 16 DE JULHO DE 2025
 
-SANTOS !XLFRANCESCOOOS
+Partes vetadas da Lei n. 2.236, de 16 de julho de 2025, que assegura a todos os profissionais devidamente inscritos na Ordem dos Advogados do Brasil a possibilidade de realizar sustentação oral em recursos administrativos perante os órgãos de trânsito do Estado de Roraima - Jari e Cetran/RR
 
-SAMPAI0:68371 76 SAMPAI0:68371764200 4200 l:l:ios: 2025.11.11 09:32:20 Deputado Estadual POLI)AI)O SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-15500/5501 ALE-RR na internet: https://al.rr. lea.br/.
+**Art. 1°** O artigo 2° da Lei n. 2.236, de 16 de julho de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 2°** O Poder Executivo regulamentará esta Lei no que couber.
+
+Palácio Antônio Augusto Martins, 22 de outubro de 2025. FRANCISCO DOS Assinsdo de torna digital SANTOS SAMPAIO:6837176 SAI/PA 059371764200 Dados: 2025.11.11 09:32:20
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico. 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

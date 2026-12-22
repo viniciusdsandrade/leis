@@ -13,36 +13,46 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 10, de 19 de maio de 2026
 
-@ 9X ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA li:iÜ Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEG[SLAT[VON.O]0/2026
+ASSEMBELEIA LECISIATIVA DO STADO DE RORAIMA f2Il Roraima
 
-Concedea Comenda Orgulho de Roraima às pessoas que indica e dá outra:s providências.
+DECRETO LEGISLATIVO N. 010/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM.fl faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o :seguinteDecreto Legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a ComendaOrgulho de Roraima, nos termos da Resolução Legis[ativa n' 0] 0, de 7 de abria de 2009, a:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Clínica Oral Sin Implantes - CNPJ: 58.190.717/0001-23; 11- Elienay Ribeiro de Sousa; 111- Emanuelle Vitória Antunes;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 010, de 7 de abril de 2009, a:
 
-IV - Marmelo de fales Costa;
+1 - Clínica Oral Sin Implantes - CNPJ: 58.190.717/0001-23;
+
+Il - Elienay Ribeiro de Sousa;
+
+III - Emanuelle Vitória Antunes;
+
+IV - Marcelo de Sales Costa;
 
 V - Ketlin Lira Pereira;
 
-Vl- Erida Roçara de Macedo Melville;
+VI- Erida Ronara de Macedo Melville;
 
-Vll -Franknauria Guilherme da Silva Lama;
+VII - Franknauria Guilherme da Silva Lima;
 
-Vlll - cabana Club Barber Shop - CNPJ: 27.989.759/0001-03;
+VIII - Habana Club Barber Shop - CNPJ: 27.989.759/0001-03;
 
-IX - RaissaMeio SalesFemandes;e
+IX - Raissa Melo Sales Fernandes; e
 
-X - Ronney Lama Bezerra.
+X - Ronney Lima Bezerra.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà real:izaçãode Sessão Especial para entrega da comenda constante do presente instrumento normati'ro.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
+**Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 19 -ciemaio de 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fonc (95) 4009-5500/5501 ALE-RR na internet: httt)s://al.rr.}eg.br/.
+Deputac Estadual JORGE EVERTON
+
+Presidente em exerci Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

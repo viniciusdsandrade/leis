@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.182, de 28 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 a ASSEMBI.EiA LEGisLATivA DO ESTADO OE RORAiMA lil;'a Eoraima
 
 LEI N. 2.182,DE 28 DE ABRIL DE 2025

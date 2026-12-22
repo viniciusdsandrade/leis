@@ -13,36 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.282, de 13 de novembro de 2025
 
-Estado de Roraima 'Amctzõnict: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.282,DE 13DE NOVEMBRO DE 2025
+LEI N° 2.282, DE 13 DE NOVEMBRO DE 2025.
 
-Dispõe sobre a instituição do Dia Estadual de Conscientização sobre as Hérnias e Doenças da Parede Abdonainal no Calendário 06icial do Estado de Roraima e dá outras providências.
+Dispõe sobre a instituição do Dia Estadual de Conscientização sobre as Hérnias e Doenças da Parede Abdominal no Calendário Oficial do Estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE ROjtAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído,no âmbitodo estadode Roraima,o Dia Estadualde Conscientização sobre as Hémias e Doenças da ParedeAbdominal, a ser comemorado, anualmente, no dia 19dejunho.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O Dia Estadual de Conscientizaçãoa que se refere o artigo anterior tem por finalidades, entre outras:
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Dia Estadual de Conscientização sobre as Hérnias e Doenças da Parede Abdominal, a ser comemorado, anualmente, no dia 19 de junho.
 
-1 - divulgar informações sobre prevenção, diagnóstico precoce, tratam-entoe reabilitação das hérnias e demais doenças da parede abdominal;
+**Art. 2°** O Dia Estadual de Conscientização a que se refere o artigo anterior tem por finalidades, entre outras:
 
-11 - fomentar ações educativas junto à população, profissionais de sa.úde, ambientes de trabalho e instituições de ensino;
+I - divulgar informações sobre prevenção, diagnóstico precoce, tratamento e reabilitação das hérnias e demais doenças da parede abdominal;
 
-11]- incentivar campanhasde triagem, mutirões cirúrgicos, capacita.ção proâssional e estudos cientíHlcos do tema;
+II - fomentar ações educativas junto à população, profissionais de saúde, ambientes de trabalho e instituições de ensino;
 
-IV - promover a integração entre a Secretaria Estadual de Saúde, municípios, instituiçlões de ensino, sociedades médicas, associações de pacientes e iniciativa privada para e:xecução de ações conjuntas.
+III - incentivar campanhas de triagem, mutirões cirúrgicos, capacitação profissional e estudos científicos do tema;
 
-An.3'VETADO
+IV - promover a integração entre a Secretaria Estadual de Saúde, municípios, instituições de ensino, sociedades médicas, associações de pacientes e iniciativa privada para execução de ações conjuntas.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+**Art. 3°** VETADO.
 
-Palácio Senador Hélio Campos/RR, 13 de novembro de 2025
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõ«üca) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 13 de novembro de 2025.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/11/2025, às 11:02, conforme Art. 5', Xlll, "b", do Decretc- N' 27.971- l
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço !!Ulls:Z1lssi:n.:gev:jlrljalllg1111çwinfomlando o código verificador 1988355 1 e o código CRCECIB06D7.
+Governador do Estado de Roraima
 
-1310].0002985/2025.23 20105153v3
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei! a Roraima, em 13/11/2025, às 11:02, conforme Art. 5º, XIII, "'", do Decreto N° 27.971- assinatur letronic: E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19883551 e o código CRC EC1B06D7.
+
+LISTANTO 13101.0002985/2025.23 20105153v3

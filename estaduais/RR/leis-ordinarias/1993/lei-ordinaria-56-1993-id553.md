@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 56, de 09 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA ESTADO X0E v-f^ft Acc.jpy.i~: ' '
 
 LEI N2 056 DE 09 DE ^nBÉZEMBRO DE DE 1993.
@@ -23,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do
 
 I
 
-**Art. 12** - a pessoa nomeada para exercer cargo de confian ça na administração pública estadual direta, indireta e fundacional, fará declaração pública de bens, no ato da nomeação e da exo neração. i
+**Art. 1º** - a pessoa nomeada para exercer cargo de confian ça na administração pública estadual direta, indireta e fundacional, fará declaração pública de bens, no ato da nomeação e da exo neração. i
 
 **§ 12** - Aplica-se o disposto no Caput deste artigo aos seguintes servidores:
 
@@ -41,9 +43,9 @@ f) Presidente, de C.P.L. j
 
 **§ 22** - As declarações de bens de que trata esta Lei serão encaminhadas cópias, ao Poder Legislativo. !
 
-**Art. 22** - Esta lei entrará em vigor na data de sua publi cação.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publi cação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos-RR, 09 de Dezembi 1993.
 

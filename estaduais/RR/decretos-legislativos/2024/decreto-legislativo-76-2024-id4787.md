@@ -13,24 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 76, de 18 de dezembro de 2024
 
-g$ @ MBLEIA LEGISLATIVA DO ESTADO DE RORAIB4A H:Ü!$glgB
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N.076/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima
 
-Concede a Comenda Ordemt do Mérito Legislativo, na categoria Grande Mérito, ao ex-presidente José Sarney de Araújo Costa.
+DECRETO LEGISLATIVO N. 076/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA ülz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seiluinte decreto legislativo:
+Concede a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, 20 ex-presidente José Sarney de Araújo Costa.
 
-Art. I' Fica concedida a Comenda Ordem do Mérito Legislativo, na cat-agoriaGrande Mérito, ao ex-presidente José Sarney de Araújo Costa, nos termos do Decreto Legislativo n. 019,de 25 de agosto de 2009.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizam?ão da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
+**Art. 1°** Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao ex-presidente José Sarney de Araújo Costa, nos termos do Decreto Legislativo n. 019, de 25 de agosto de 2009.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 18 de dezembro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCISCO DOS ;::Assinadode forma
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
--....,Hb!=s'ABRE...". Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS digital por FRANCISCO SANTOS SAMPAIO 8371764300 COS SANICS
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasíl. Pane(95) 400p9-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

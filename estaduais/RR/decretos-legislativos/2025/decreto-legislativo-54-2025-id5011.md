@@ -13,17 +13,23 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 54, de 05 de agosto de 2025
 
-gK ASSEMBLEIA i.EGISLATivA DO ESTADO OE RORAiMA IÍliiiii cora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.054/2025
+ASSEMBLEMA LEGISLATIVA DO ESTADO DE RORAIMA |/71] Roraima
 
-Concede a Comenda Orgullho Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 054/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o :seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos bispos, padres e leigos abaixo indicados, pelos relevantes serviços ao longo da caminhada na missão de evangelizaçãoe assistênciasocial à população roraimense por meio da Diocese, que em 2025 celebra o Jubileu dos 300 anos em Roraima: 1 - Dom Amo Mongiano (in memoriam);
+Concede a Comenda Orgulho Roraima às pessoas que indica e dá outras providências.
 
-]l - Dom José Aparecido Dias (in memoriam);
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-111- Dom Mário Antânio da Salva;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 le abril de 2009, aos bispos, padres e leigos abaixo indicados, pelos relevantes serviços ao longo d caminhada na missão de evangelização e assistência social à população roraimense por meio d Diocese, que em 2025 celebra o Jubileu dos 300 anos em Roraima:
+
+1 - Dom Aldo Mongiano (in memoriam);
+
+II - Dom José Aparecido Dias (in memoriam);
+
+III - Dom Mário Antônio da Silva;
 
 IV - Dom Raimundo Vanthuy Neto;
 
@@ -31,32 +37,38 @@ V - Dom Evaristo Pascoal Spengler;
 
 VI - Pe. Josimar Lobo;
 
-Vll - Pe. Mauro Sérvio Maia da Salva;
+VII - Pe. Mauro Sérgio Maia da Silva;
 
-Vlll - Pe. Antõnio Jerffeson de almeida Resende;
+VIII - Pe. Antônio Jerffeson de almeida Resende;
 
 IX - Pe. Jesus Esteban Lopes Fernández Bobadilla;
 
-X - Ir. Teima Lago dos Santos (in memoriam);
+X - Ir. Telma Lage dos Santos (in memoriam);
 
 XI - Ir. Carlos Zacquini;
 
-Xll - Deolinda Melquior da Sirva;
+XII - Deolinda Melquior da Silva;
 
-Xlll - Jacir José de Souza;
+XIII - Jacir José de Souza;
 
-XIV - Ângela Mana Shardong;
+XIV - Ângela Maria Shardong;
 
-XV - Elizabeth Safes de Lucena Vida;
+XV - Elizabeth Sales de Lucena Vida;
 
-XVI - Mana Joselha Lama;
+XVI - Maria Joselha Lima;
 
-XVll - Pe. Francisco bário Ribeiro Castro (in memoriam); XVlll - Luzinete Gomos Lama.
+XVII - Pe. Francisco Mário Ribeiro Castro (in memoriam);
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizaçãode3SessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+XVIII - Luzinete Gomes Lima.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 05 de agosto de 2025
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 05 de agosto de 2025.
+
+Deputado Esta tual SOLDADO SAMPAIO
+
+Presidente da Asse ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

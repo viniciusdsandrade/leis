@@ -13,24 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 13, de 15 de abril de 2025
 
-@ 9K ASSEMBI.EIA I.EGISI.ATAVA DO ESTADO DE RORAIA'IA H;II U=-=.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.013/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1/7] Roraima
 
-Concedea ComendaOi'dem do Mérito Legislativo, na categoria Mérito Especial, ao tenente-coroneldo Corpo de Bombeiros Militar de Roraima, Estavam dos Santos Junior.
+DECRETO LEGISLATIVO N. 013/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMIA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede a Comenda Ordem do Mérito Legislativo, na categoria Mérito Especial, ao tenente-coronel do Corpo de Bombeiros Militar de Roraima, Estevam dos Santos Junior.
 
-Art. I' Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Mérito Especial, ao tenente-coronel do Corpo de Bombeiros Militar de Roraima, senhor Estavam dos Santos Junior, pelo excelente serviço prestado por este servidor ao estado de Roraima. Art. 2' A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Legislativo:
 
-Palácio Antânio Augusto Martins, 15 de abril de 2025 FRANCISCOi::i:i i:i:::g !Em.;w''"'": ND: C=BR.O=lCP-Brasil. OU=AC InstitutoFenacon
+**Art. 1°** Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Mérito Especial, ao tenente-coronel do Corpo de Bombeiros Militar de Roraima, senhor Estevam dos Santos Junior, pelo excelente serviço prestado por este servidor ao estado de Roraima.
 
-DOS SANTOS E:3 irEI :':àH:=2=fT#.H Presencial OU=118258020QQ157. CN=FRANCISCO
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
 
-SAMPAIO:68371g:â;'!=:::: : ::ií:: L
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-764200 iW$í!8?3;ã U3:.T=Z'g,.'. DeputadoEstadualSOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 15 de abril de 2025. Assinado digitalmente por FRANCISCO DOS
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (1)5)4009-5500/5501 ALE-RR na internet: httns://al.rr.lea.br/.
+FRANCISCO DOS SANTOS Secretaria da Receita Federal do Brasil • RFB, OU= Presenciat, OU=11B25B02000157, CN=FRANCISCO
+
+SAMPAIO:68371 Razão: Eu sou o autor dosie Some Data: 2025.05.16 09:43:52-0400
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

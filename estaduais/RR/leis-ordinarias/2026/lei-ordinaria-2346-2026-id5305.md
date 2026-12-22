@@ -13,38 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.346, de 05 de março de 2026
 
-Estado de Roraima 'Antazânia: patrinLânio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.346,DE 5 DE MARÇO DE 2026
+LEI N° 2.346, DE 5 DE MARÇO DE 2026.
 
-Veda a nomeação de bens e logradouros públicos com nomes de pessoas condenadaspor crimes de violência contra a mulher no âmbito do estado de Roraima.
+Veda a nomeação de bens e logradouros públicos com nomes de pessoas condenadas por crimes de violência contra a mulher no âmbito do estado de Roraima.
 
-O GOVEjiNADOR DO ESTADO DE ROjiAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Ficam vedados na escolha de novos nomes para logradouros;públicos nomes de pessoasque tenham sido condenadaspor crime contra a mulher, consumado por razões de discriminação. de género. i"l"!
+**Art. 1º** Ficam vedados na escolha de novos nomes para logradouros públicos nomes de pessoas que tenham sido condenadas por crime contra a mulher, consumado por razões de discriminação de gênero.
 
-**Parágrafo único.** Para os üns desta lei, consideram-se crimes contra a ntulher: =
+**Parágrafo único.** Para os fins desta lei, consideram-se crimes contra a mulher:
 
-2006- Lei Mana da Penha; de violência contra a mulher previstosna Lei n. 11.340,de 7 de agostode 11- o crime de feminicídio, previsto no art. 121, $ 2', inciso VI, do Código Penal; 111- os crimes contra a liberdade sexual da mulher, previstos nos a:rts.213 a 216-A do Código Penal;
+I - os crimes de violência contra a mulher previstos na Lei n. 11.340, de 7 de agosto de 2006 - Lei Maria da Penha;
 
-IV - o crime de exposição da intimidade sexual, previsto no art. 2 16-B do Código Penal;
+II - o crime de feminicídio, previsto no art. 121, § 2°, inciso VI, do Código Penal;
 
-V - os crimes de violência domésticae familiar, dentreoutros, prati-;adospor razões;de discriminação de gênero.
+III - os crimes contra a liberdade sexual da mulher, previstos nos arts. 213 a 216-A do Código Penal;
 
-Art. 2' Para os fins desta lei, considera-se:
+IV - o crime de exposição da intimidade sexual, previsto no art. 216-B do Código Penal;
 
-1 - bens públicos: imóveis, veículos, equipamentos e outros bens pertencentes ao estada'de Roraima:
+V - os crimes de violência doméstica e familiar, dentre outros, praticados por razões de discriminação de gênero.
 
-ll - logradouros públicos: ruas, avenidas, praças, parques e outros espaços públicos
+**Art. 2º** Para os fins desta lei, considera-se:
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+1 - bens públicos: imóveis, veículos, equipamentos e outros bens pertencentes ao estado de Roraima;
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+Il - logradouros públicos: ruas, avenidas, praças, parques e outros espaços públicos.
 
-(asse«-«tara eletl'õ..ica) ANTONIO DENA]UUM Govemadordo Estadode Roraima
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/03/2026,às 16:41, conformeArt. 5', Xlll, "b", do DecretoN' 27.971-E/2019
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
 
-A autenticidade do documento pode ser conferida no endereço]lE12s:ZZSÊ!:lLgQSí:brzjê111g1111Êall informando o código verificador 21423082 e o código CRC83D5DDCF. '
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
+
+Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21423082 e o código CRC 83D5DDCF.
 
 13101.0000370/2026.43 21426801v2

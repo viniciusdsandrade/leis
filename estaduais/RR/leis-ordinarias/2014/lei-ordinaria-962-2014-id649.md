@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 962, de 14 de fevereiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 VSSLMÜLLIA LLCISL \ll\A DO LS1ADO DL KOK UMA \ll . .' Ilin ilo» i'.i. -i klin>
 
 V\*

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.160, de 29 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 LEI N° 1.160 DE 29 DE DEZEMBRO DE 2016.
@@ -97,7 +99,7 @@ VI gestão e controle de instalações, equipamentos, ocupação e ambientação
 
 fisico, transportes e serviços gerais; VII — gestão das atividades de assessoramento externo e atendimentos de ordem social; VIII — outras atividades correlatas.
 
-**Art. 90** O Grupo de Apoio e Assessoramento à Representação Político-Parlamentar é constituído pelas funções e atividades voltadas diretamente ao funcionamento dos Gabinetes Parlamentares, em suas dimensões técnica, política e social, dentre elas: 1 gestão das — atividades desenvolvidas pelo Parlamentar, individualmente, partidariamente ou em bloco; II — gestão da correspondência e da produção legislativa do Parlamentar; III — gestão do acompanhamento da atividade do Parlamentar no processo legislativo; IV — assessoramento ao Parlamentar nos diferentes órgãos de atuação; V apoio ao deslocamento do Parlamentar, quando das atividades internas ou externas —
+**Art. 9º** O Grupo de Apoio e Assessoramento à Representação Político-Parlamentar é constituído pelas funções e atividades voltadas diretamente ao funcionamento dos Gabinetes Parlamentares, em suas dimensões técnica, política e social, dentre elas: 1 gestão das — atividades desenvolvidas pelo Parlamentar, individualmente, partidariamente ou em bloco; II — gestão da correspondência e da produção legislativa do Parlamentar; III — gestão do acompanhamento da atividade do Parlamentar no processo legislativo; IV — assessoramento ao Parlamentar nos diferentes órgãos de atuação; V apoio ao deslocamento do Parlamentar, quando das atividades internas ou externas —
 
 da ALE-RR, para as quais for designado ou de iniciativa própria; VI — outras atividades correlatas.
 

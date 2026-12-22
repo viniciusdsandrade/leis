@@ -13,36 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.457, de 29 de março de 2021
 
-29/03/2021 SEI/GRR - 1585571- Lei Ordin6ria
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atttaz6rtia: patrim6nio dos brasileiros"
+29/03/2021 SEI/GRR - 1585571 - Lei Ordinária
 
-LEI N' 1.457 DE 29 MARGO DE 2021
+Estado de Roraima
 
-Revigora e altera a Lei n' 1.178, de 28 de abril de 2017, que disp6e sobre a redugao de base de cflculo do ICMS nas operag6es intemas com querosene de aviagao - QAV. nos teimos do ConvCnio CONFAZ ICMS n' 73, de 8 dejulho de 20 16
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faso saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+LEI N° 1.457 DE 29 MARÇO DE 2021.
 
-Art. I ' Fifa revigorada a Lei n ' 1. 178, de 28 de abril de 2017
+cálculo do ICMS nas operações internas com querosene de aviação - QAV, nos termos do Revigora e altera a Lei n° 1.178, de 28 de abril de 2017, que dispõe sobre a redução de base de Convênio CONFAZ ICMS n° 73, de 8 de julho de 201
 
-Art. 2' Fifa alterado o art. 5' da Lei n' 1.178, de 28 de abril de 2017, que passa a vigour com a seguinte redagao
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-"Art. 5' asta Lei entra em vigor na data de sua publicagiio produzindo efeitos enquanto vigour o Conv6nio ICMS n. 73, de 8 de julho de 2016." (NR)
+**Art. 1°** Fica revigorada a Lei n° 1.178, de 28 de abril de 2017.
 
-Art. 3' Este Lei entraem vigor na data de suapublicagao,produzindo efeitos a parterde 29 de abril (K 2020
+**Art. 2°** Fica alterado o art. 5° da Lei n° 1.178, de 28 de abril de 2017, que passa a vigorar com a seguinte redação:
 
-'q
+"Art. 5° Esta Lei entra em vigor na data de sua publicação produzindo efeitos enquanto vigorar o Convênio ICMS n. 73, de 8 de julho de 2016." (NR) S
 
-Palgcio Senador H61ioCampos/RR, 29 de margo de 2021 =
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 29 de abril de 2020.
 
-W .+.
+Palácio Senador Hélio Campos/RR, 29 de março de 2021.
 
-(assinaturaeEetr6ltica) ANTONIO DENARIUM Govcmador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documents assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 29/03/2021 as 09:55, conforms Art. 5', Xlll, "b", do Decreto N ' 27.971-E/2019. g=
+Governador do Estado de Roraima
 
-A autenticidadedo documentspods ser conferida no enderego!!11129i#$g!:u:gQx:blzal!!f!!!!fn informando o c6digogerificador 1585571 e o c6digo CRC AAE64440. 8:
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 29/03/2021, às assinatura 09:55, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-16101.0011]2/2020.31 1585571v10
+eletrônica
 
-https://sei.rr.gov.br/sei/controlador.php?acai:documents.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1808523&infrasistema=100 1/
+A autenticidade do documento pode ser conferida no endereço https://sei.r gov. br/autenticar informando o código erificador 1585571 e o código CRC AAE64440.
+
+16101.001112/2020.31 1585571v10
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1808523&infra\_sistema=100... 1/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 192, de 30 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 192 DE 30 DE DEZEMBRO DE 2011
 
 ig 4!.5 1P,;12/2Bl t 84:.,581
@@ -53,7 +55,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil F
 
 **Art. 4°** O Colégio Militar Estadual de Ensino Fundamental e Médio -Cel PM Derly Luiz Vieira Borges" exigirá o material escolar individual dos alunos cm cada ano letivo, dadas as características próprias do estabelecimento c da dcstinação da formação.
 
-**Art. 50** O número de vagas para ingresso no Colégio Militar Estadual dc Ensino Fundamental e Médio "Ccl PM Derly Luiz Vieira Borges", por concurso de admissão. será fixado, anualmente, pelo Comandante-Geral da Polícia Militar do Estado de Roraima.
+**Art. 5º** O número de vagas para ingresso no Colégio Militar Estadual dc Ensino Fundamental e Médio "Ccl PM Derly Luiz Vieira Borges", por concurso de admissão. será fixado, anualmente, pelo Comandante-Geral da Polícia Militar do Estado de Roraima.
 
 **§1°** Poderá ser exigido dos candidatos a ingresso no Colégio Militar Estadual de Ensino Fundamental e Médio -Cel PM Derlv Luiz Vieira Borges" taxa simbólica de inscrição no concurso de admissão, de até cinquenta unidades fiscais do Estado de Roraima - UFERRs, ressalvados aqueles reconhecidamente pobres. na forma da lei. que serão isentos da referida taxa.
 

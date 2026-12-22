@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 326, de 11 de novembro de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N9 326, DE ll DE NOVEMBRO 2022
+Estado de Roraima
 
-Inclui o inciso X ao artigo 75 e cria o parágrafo único do artigo 75, ambos da Lei Complementarne 205, de 23 de janeiro de 2013.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaber que a AssembleiaLegislativaprovoue eu sancionoa seguinte Lei:
+LEI COMPLEMENTAR Nº 326, DE 11 DE NOVEMBRO 2022.
 
-Art. IQ Fica incluído o inciso X e o parágrafo único ao artigo 75 da !Çei Complementarne 205/2013, que passará a vigorar com a seguinte redução: l;
+Inclui o inciso X ao artigo 75 e cria o parágrafo único do artigo 75, ambos da Lei Complementar nº 205, de 23 de janeiro de 2013.
 
-AÜ. 75. [...]
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-x - licença compensação por acervo processual. lgl
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** A forma de compensação prevista no inciso X do artigo 75 será regulamentada pelo Conselho Superior do Ministério Público de Contas do Estado de Rora ima .
+**Art. 1º** Fica incluído o inciso X e o parágrafo único ao artigo 75 da Lei Complementar nº 205/2013, que passará a vigorar com a seguinte redação:
 
-Art 2a Esta lei complementar entra em vigor na data de gua publicação
+**Art. 75.** [...]
 
-PalácioSenador HélioCampos/RR,ll de novembro de 2022
+X- licença compensação por acervo processual.
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Parágrafo único.** A forma de compensação prevista no inciso X do artigo 75 será regulamentada pelo Conselho Superior do Ministério Público de Contas do Estado de Roraima.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em ].1/11/2022, às 10:15 conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
+**Art. 2º** Esta lei complementar entra em vigor na data de sua publicação.
 
-M A autenticidadedo documento pode ser conferida no endereço informando o código verificador 6786574 e ocódigo CRC06C8B272.
+Palácio Senador Hélio Campos/RR, 11 de novembro de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio Denarium, sei. 9 Governador do Estado de Roraima, em 11/11/2022, às 10:15, assinatura eletrónica
+
+conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6786574 e o código CRC 06C8B272.
 
 13101.0003946/2022.09 6847386v2
 
-f"'\* & {=/\ g'"'"11.f$i /!"h}.!%."f"{ /} i=:g"=ÍÇ:! .a."'Í"':vf"\ ÊÜ.,4'7"29H {=)! f q 'i'!Í\,! Í]Íxi'?€1],1$:./"1g"\'l"> Í\$:)
+CE12101 A0080152002 no ina1

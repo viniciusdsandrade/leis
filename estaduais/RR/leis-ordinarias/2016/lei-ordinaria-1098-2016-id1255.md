@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.098, de 08 de setembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEIN0 1098 DE 8 DE SETEMBRO DE 2016.

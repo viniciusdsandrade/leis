@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.041, de 02 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: património dos brasileiros"
 
 LEI Ne 2.041, DE 2 DE SETEMBRO DE 2024

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 30, de 23 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ar^--^M$' ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Piilrimòni» dos Brasileiros ASStMDlMA L(f.l'iU'.llVA
 
 A Força do Povo

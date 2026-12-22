@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.000, de 03 de junho de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 1000 DE 3 DE JUNHO DE 2015.

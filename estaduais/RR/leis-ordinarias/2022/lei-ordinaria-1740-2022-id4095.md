@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.740, de 25 de novembro de 2022
 
-ASSEMBLEIALEGISLATIVA DO ESTADODE RORAlhIA 'Autazõnia: Patlhliõnio (tos Binsilehos'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-a
+LEI N° 1.740, DE 25 DE NOVEMBRO DE 2022
 
-LEI N' 1.740,DE 25 DE NOVEMBRO DE 2022
+Dispõe sobre o reconhecimento dos pacientes que apresentam fissura palatina ou labiopalatina não reabilitados como pessoas com deficiência no estado de Roraima.
 
-Dispõe sobre o reconhecimento dos pacientes que apresentamfissura palatina ou labiopalatina não reabilitados como pessoas com deficiência no estado de Roraima.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8° do mesmo artigo, promulgo a seguinte lei:
 
-Faço saberque a ASSEMIBLEIA LEG]SLAT]VA ])O ESTADO DE RORAIMIA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+**Art. 1°** Esta lei dispõe que as pessoas acometidas pelas más formações congênitas fissura alatına ou labiopalatina, quando não totalmente reabilitadas, são consideradas possuidoras ‹ impedimentos de longo prazo de natureza fisica que podem obstruir a participação plena efetiva na sociedade em igualdade de condições com as demais pessoas.
 
-Art. I' Esta lei dispõe que as pessoasacometidaspelas más formações congênitas ülssura palatina ou labiopalatina, quando não totalmente reabilitadas, são consideradaspossuidoras de impedimentos de longo prazo de natureza física que podem obstruir a participação plena e efetiva na sociedadeem igualdade de condições com as demais pessoas.
+**Parágrafo único.** Os pacientes não reabilitados são aqueles que ainda necessitam de tratamento, ou que, mesmo após finalizado o tratamento, apresentam sequelas funcionais.
 
-**Parágrafo único.** Os pacientes não reabilitados são aqueles que ainda necessitam de tratamento, ou que, mesmo após Sinalizadoo tratamento, apresentamsequelasfuncionais.
+**Art. 2°** Ficam assegurados às pessoas com as más formações congênitas fissura palatina ou labiopalatina não reabilitadas os mesmos direitos e garantias das pessoas com deficiência.
 
-Art. 2' Ficam asseguradosàs pessoascom as más fomiações congênitas fissura palatina ou labiopalatina não reabilitadas os mesmos direitos e garantias das pessoas com deõlciência.
+**Art. 3º** Esta lei entra em vigor na data sua publicação.
 
-Art. 3' Esta lei entra em vigor na data sua publicação
+Palácio Antônio Martins, 25 de novembro de 2022.
 
-Palácio Antõnio Mastins, 25 de novembro de 2022
+Deputado Estaduel SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 - Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fome (95) 4009-5500/5501 ALE-RR na intemet: htbs://al.rr.lea:b!/.
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

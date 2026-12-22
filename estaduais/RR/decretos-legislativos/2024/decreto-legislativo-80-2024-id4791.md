@@ -13,28 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 80, de 18 de dezembro de 2024
 
-@ @ gI ASSEMBI.EIA I.EGISI.ALVA DO ESTADO OE RORAIMA Í]]]I==1:H
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.080/2024
+0005 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA III Roraima
 
-Declara de utilidade pública a A.ssociaçãoBom Samaritano -- ABS.
+DECRETO LEGISLATIVO N. 080/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seg;uintedecreto legislativo:
+Declara de utilidade pública a Associação Bom Samaritano - ABS.
 
-Art. I' Fica declaradade utilidade pública, nos termos da Lei Estadualn. 050, de 12 de novembrode 1993,e sua alteração,a AssociaçãoBom Samaritano-- ABS, inscritano CNPJ n. 08.353.748/0001-80, associação sem fins lucrativos
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Parágrafoúnico. À entidadea que se refere o caput desteartigo são a:ssegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Bom Samaritano - ABS, inscrita no CNPJ n. 08.353.748/0001-80, associação sem fins lucrativos.
 
-Art. 2' Revogam-se as disposições em contrário.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Este decreto legislativo entre em vigor na data de sua publicação.
+**Art. 2°** Revogam-se as disposições em contrário.
 
-Palácio Antânio Augusto Martins, 18 de dez-ombro de 2024
+**Art. 3°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO DOS :l::; Assinado de forma SANTOS jl.idigital por FRANCISCO SAMPAI0:68371 7:6 Ç?QS.SANTOS
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-Deputada(EstadualSÕ'EtylK$Ó4WAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de form. SANTOS digital por FRANCISC SAMPAIO:6837176 DOS SANTOS
 
-Praçado CentroCívico,202-- Centro-- CEP69301-380-- BoaVista-- Roraima-- Brasil.Fine (95)40t)9-5500/550
+Deputad?Estaduai SOLDADO SAMPAIO
 
-ALE-RR na internet: httos://a].rr.]ea.br/.
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

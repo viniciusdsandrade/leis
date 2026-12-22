@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 30, de 26 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Jffcf .V b0<rf\*-
 
 LEI N9 030/92 DE 26 DE dezerrbro DE 1992

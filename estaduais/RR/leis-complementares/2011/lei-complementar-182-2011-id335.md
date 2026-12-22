@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 182, de 08 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1111151931 tl1318W3S0d HM@ 5;:8
 
 LEI COMPLEMENTAR N° 18 2 DE 8 DE JULHO DE 2011.

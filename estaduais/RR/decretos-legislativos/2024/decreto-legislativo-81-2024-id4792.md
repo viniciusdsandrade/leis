@@ -13,26 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 81, de 18 de dezembro de 2024
 
-® ASSEMBI.EiA i.EGiSI.ALVA no ESTADO DE RORAiMA l:il=wlma l$81fayK
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECliETO LEGISLATIVO N. 081/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA / ] Roraima
+
+DECRETO LEGISLATIVO N. 081/2024
 
 Declara de utilidade pública a Associação Beneficente Lugar de Refúgio.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fktz saber que o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seÉluintedecreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica declaradade utilidade pública, nos termos da Lei Estadualn. 050, de 12 de novembro de 1993, e sua alteração, a Associação Beneficente Lugar de Refúgio, inscrita no CNPJ n. 33.72 1.547/0001-35, associaçãosem fins lucrativos.
+**Art. 1º** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Beneficente Lugar de Refúgio, inscrita no CNPJ n. 33.721.547/0001-35, associação sem fins lucrativos.
 
-Parágrafoúnico. A AssociaçãoBeneHjcenteLugar de Refúgio a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
+**Parágrafo único.** À Associação Beneficente Lugar de Refúgio a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-PalácioAntânio Augusto Martins, 18 de dez-:mbrode 2024
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-FRANCISCO Ê!Assinado deforma DOS SANTOS Ã digital por FRANCISCO SAMPAI0:6837 ;Àiil;À"o:úaa71 zõ4zo
+FRANCISCO Assinado de form DOS SANTOS digital por FRANCISC
 
-Deputa&Zo6lg$i%citial MOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+DOS SANTOS
 
-Praçado Centro Cívico, 202 Centro-- CEP69301-380-- BoaVista-- Roraima Brasil.Fine (95)4009-5500/550
+SAMPAIO:6837 SAMPAIO:683717642
 
-ALE-RR na intemet: httos://al.rr.lea.b!/.
+Deputado 139acual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

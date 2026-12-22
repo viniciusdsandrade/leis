@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.336, de 23 de setembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEh4BLEIA LE(}[SLAT[VA [)(:) EST,41)(:) 1)E RC)R.A]À,]A \ Pnl
 
 LEI N' 1.336,DE 23 DE SETEMBRO DE 2019

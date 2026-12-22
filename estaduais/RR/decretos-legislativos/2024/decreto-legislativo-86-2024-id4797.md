@@ -13,26 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 86, de 18 de dezembro de 2024
 
-@ I$$ãPãIII ASSEMBI.EIA I.EGISI.ATWA DO ESTADODE RORAIMA H.III=:==Ima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N.086/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [/) Roraima
 
-Declara de Utilidade Públicaso Instituto Educacional de DesenvolvimentoTécnico Socialem Ação do Estado dí3Roraíma ESTAr Aí) nn
+DECRETO LEGISLATIVO N. 086/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Declara de Utilidade Pública o Instituto Educacional de Desenvolvimento Técnico Social em Ação do Estado de Roraima - ESTAÇÃO RR.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Instituto Educacional de DesenvolvimentoTécnico Socialem Ação do Estadode Roraima ESTAÇÃORR, inscritano CNPJn. 03.576.906/0001 -47, semfins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** Ao ]nstituto Educaciona] de Desenvo]vimento TécHlico Social em Ação do Estadode Roraima ESTAÇÃO RR, a que se refere o caput de;steartigo, são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Instituto Educacional de Desenvolvimento Técnico Social em Ação do Estado de Roraima - ESTAÇÃO RR, inscrita no CNPJ n. 03.576.906/0001-47, sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de suapublicação.
+**Parágrafo único.** Ao Instituto Educacional de Desenvolvimento Técnico Social em Ação do Estado de Roraima - ESTAÇÃO RR, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 18 de de2;ombro de 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO iIAssinado de forma [)OS SANTOS g digital por FRANCISCO
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-SAM PAIO:6837 ;EMPA i0:ó83Z1 7ó420
+FRANCISCO Assinado de forma DOS SANTOS digital por FRANCISCO
 
-Deputadt7eltagauai SOLDADOSAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+DOS SANTOS
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista-- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/
+SAMPAIO:6837 SMM2A1368)7176430
+
+Deputado a379lual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

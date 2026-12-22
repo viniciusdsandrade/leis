@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 692, de 31 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D
 
 LEI N° 692 DE 31 DEDEZEMBRO DE 2008. "Altera dispositivos da Lei n° 072, de 30 de junho g de 1994, que dispõe sobre a estrutura, í§ organização e competência do Contencioso g Administrativo Fiscal." £

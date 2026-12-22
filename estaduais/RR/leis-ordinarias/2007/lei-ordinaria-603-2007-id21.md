@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 603, de 03 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 603 DE 03 DE JULHO DE 2007.
 
 "Autoriza a instituição do regime de 1 substituição tributária nas operações B internas sujeitas à incidência do ICMS e dá g outras providências". tü

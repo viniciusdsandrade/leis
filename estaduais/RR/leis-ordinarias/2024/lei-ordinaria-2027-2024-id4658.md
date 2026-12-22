@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.027, de 01 de agosto de 2024
 
-01/08/2024,19:39 SEI/GRR - 13879111 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atllazâllia: patritnâtlio dos brasileiros" LEIN'2.027,DEI'DESGOSTO DE2024
+01/08/2024, 19:39 SEI/GRR - 13879111 - Lei Ordinária
 
-Institui o mêsda SaúdeMental Materna,denominado Maio FurtaCor no estado de Roraima e dá outras providências.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica instituído no estadode Roraima Maio Furta Cor, como o mês de sensibilização para a saúde mental materna.
+LEI N° 2.027, DE 1° DE AGOSTO DE 2024.
 
-Art. 2' As despesasdecorrentes da implementação desta Lei conterão por conta das dotações orçamentadas próprias, suplementadas se necessário.
+Institui o mês da Saúde Mental Materna, denominado Maio Furta Cor no • estado de Roraima e dá outras providências.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio SenadorHélio Campos/RR, I' de agosto de 2024
+**Art. 1°** Fica instituído no estado de Roraima Maio Furta Cor, como o mês de sensibilização para a saúde mental materna.
 
-(assinatul'a elett'õtlica) ANTONIO DENARIUM Governador do Estado de Rolaima
+**Art. 2°** As despesas decorrentes da implementação desta Lei correrão por conta das dotações orçamentarias próprias, suplementadas se necessário.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/08/2024, às 12:37, conforme Art. 5', Xlll, "b", do Decrel:oN' 27.971-E/2019
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço 1lUlag:Zljsg!:z:gQx:Leal!!gli!!Sal infomlando o código vcriHlcador 1:1818570 e o código CRC 842241B9.
+Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13818570 e o código CRC 842241B9.
 
 13101.0001807/2024.02 13879111v5
 
-1/1 https://sei.rr.gov.br/sei/controlador.php?acao=docu mento.i mpri mira.. web&acao.orige m=a rvore. visua l ízar&id.documento=1 5288878&infrasistem .
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288878&infra\_sistem... 1/1

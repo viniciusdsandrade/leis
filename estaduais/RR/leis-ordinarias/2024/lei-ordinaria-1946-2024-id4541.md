@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.946, de 01 de março de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ i! ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA IÍl;lil!:=!!eln'la
 
 LEI N' 1.946,DE I' DE MARÇO DE 2024

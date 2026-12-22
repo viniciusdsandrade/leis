@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 473, de 11 de janeiro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 o «s, - ,^^J- <"S.~Àt <\_£
 
 "Amazônia: Patrimônio dos Brasileiros" -r ~ \ J ^siW o cO «Miei/p^ s «ME

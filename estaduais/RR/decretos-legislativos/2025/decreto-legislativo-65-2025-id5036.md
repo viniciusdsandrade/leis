@@ -13,54 +13,58 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 65, de 19 de agosto de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA Üúlil Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.065/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA MI Roraima
+
+DECRETO LEGISLATIVO N. 065/2025
 
 Concede homenagem aos jornalistas do estado de Roraima pela relevante contribuição à sociedade.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo: Art. I' Fica concedidahomenagemaosjornalistas do estadode Roraima, em reconhecimento
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-ao papelfundamental que desempenham na promoçãoda liberdadede expressão, do direito à informação e da consolidação da democracia.
+**Art. 1°** Fica concedida homenagem aos jornalistas do estado de Roraima, em reconhecimento ao papel fundamental que desempenham na promoção da liberdade de expressão, do direito à informação e da consolidação da democracia.
 
-Art. 2' A homenagemserá realizada em SessãoEspecial no Plenário da Assembleia Legislativa do Estado de Roraima, em data oportunamente designada.
+**Art. 2º** A homenagem será realizada em Sessão Especial no Plenário da Assembleia Legislativa do Estado de Roraima, em data oportunamente designada.
 
-Art. 3' Serão homenageadosos jornalistas abaixo listados, em virtude -de destaque no
+**Art. 3º** Serão homenageados os jornalistas abaixo listados, em virtude de destaque no exercício da profissão no estado de Roraima e pela contribuição significativa para a comunicação social e o interesse público:
 
-exercício da profissão no estado de Roraima e pela contribuição significativa para a comunicação social e o interesse público:
+1 - Antonia Costa da Silva;
 
-1 - Antonia Costa da Salva;
+II - Rosicleide Silva Martins;
 
-11- Rosicleide Sirva Mastins;
-
-111- Gustavo Abriu Vieira;
+III - Gustavo Abreu Vieira;
 
 IV - Janini Vieira Marques;
 
-V - Élissan Pauta Rodrigues;
+V - Élissan Paula Rodrigues;
 
-VI - Edgar Jesus Figueira Borgas;
+VI - Edgar Jesus Figueira Borges;
 
-Vll - Marleide Socorro Cavalcante Início;
+VII - Marleide Socorro Cavalcante Inácio;
 
-Vlll - Sandra Mana de Morais Games;
+VIII - Sandra Maria de Morais Gomes;
 
-IX - Karla Andreia da Sirva Pinheiro;
+IX - Karla Andreia da Silva Pinheiro;
 
-X - Erica Patrícia Rodrigues Figueredo;
+X - Érica Patrícia Rodrigues Figueredo;
 
 XI - Rodrigo de Almeida Baraúna;
 
-Xll - Maurício Ellas Zouein;
+XII - Maurício Elias Zouein;
 
-Xlll - Vângela Mana lsidoro de Morais, e
+XIII - Vângela Maria Isidoro de Morais, e
 
-XIV - Lorde Gomos da Costa.
+XIV - Loide Gomes da Costa.
 
-Art. 4' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 4º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 19 de agosto de 2025
+Palácio Antônio Augusto Martins, 19 de agosto de 2025.
 
-Deputado Presidente
+adual SOLDADO SAMPAIO
 
-4009-5500/5501 Praça do Centro Cívico, 202 A
+Deputado Es
+
+Presidente da Asse apleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CHP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,132 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.433, de 23 de setembro de 2020
 
-24/09/2020 SEI/GRR : 0663269 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+24/09/2020 SEI/GRR - 0663269 - Lei Ordinária
 
-Lzi N' \ q33 nz a3 DE SETEMBRO DE 2020
+Estado de Roraima
 
-Abre ao Orçamento Fiscal do Estado, em favor do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, Crédito Especial por Superavff] no valor global de R$ 326.670,75(trezentos e vinte e seis mil seiscentose setentareais e setentae cinco centavos), para os fins que especifica.
+"Amazônia: patrimônio dos brasileiros"
 
-Ç"l
+LEI N° 1.433 DE 23 DE SETEMBRO DE 2020.
 
-O GOVERNADOR DO ESTADO DE ROliAIMA, Faço saber que a Assembleia Legislativa do Estado de loralma aprovou e eu sanciono a se®Xinte Lei
+Abre ao Orçamento Fiscal do Estado, em favor do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, Crédito Especial por Superavit, no valor global de R$ 326.670,75 (trezentos e vinte e seis mil seiscentos e setenta reais e setenta e cinco centavos), para os fins que especifica.
 
-\.l Art. I' Fica aberto ao OrçamentoFiscal do Estado (Lei n' 1.371, de 15 de janeiro de 2020Mem favor do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, Crédito Especial no valor global dê R$ 326.670,75(trezentose vinte e seis mil seiscentose setentareais e setentae cinco centavos),para atenderà programação constantedo Anexo União desta Lei
+S
 
-Art. 2' Os recursos necessários à abertura do crédito de que trata o art. I' decorrerão de supd#avír financeiro apurado em balanço patrimonial do exercício anterior, no valor global de RS 326.670,75 (trezeljEbse vinte e seis mil seiscentos e setentareais e setenta e cinco centavos), constante do Anexo União desta Lei. a:.!=
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação. ã
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a següinte Lei:
 
-Palácio Senador Hélio Campos/RR, 2i3 de setembro de 2020
+**Art. 1°** Pica uberto ao Orçamento Fiscal do Estado (Lei n" 1,371, de 15 de janeiro do 20208, em
 
-(assinatura eletrâltica} ANTONIO DENARIUM Govemador do Estado de Roraima
+favor do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, Crédito Especial no valor global do R$ 326.670,75 (trezentos e vinte e seis mil seiscentos e setenta reais e setenta e cinco centavos), para atender à programação constante do Anexo Unico desta Lei.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 23/09/2020, às 19:29, conforme Art. 5',.Xlll,.."b", do Decreto N' 27.971-E/2019.
+**Art. 2°** Os recursos necessários à abertura do crédito de que trata o art. 1° decorrerão de superavit financeiro apurado em balanço patrimonial do exercício anterior, no valor global de R$ 326.670,75 (trezentos e vinte e seis mil seiscentos e setenta reais e setenta e cinco centavos), constante do Anexo Único desta Lei.
 
-A autenticidade do documento pode ser conferida no endereço 1lU12S;Z/sg!:!cgQv:br/aliás!!LIGar infomlando o código verificador 0663269e o código CRC 4BAB1060
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 23 de setembro de 2020.
+
+(assinatura eletrônica) ANTONIO DENARIÚM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 23/09/2020, às 19:29, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletronica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificado: 0663269 e o código CRC 4BAB1060.
 
 16101.000004/2020.41 0663269v5
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&id.documento=765567&infrasistema 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=765567&infra\_sistema=... 1/1
 
-l\ t\ l- t\ t\ .2
+| CRÉDITO ESPECIAL | TOTAL | 326.670,75 326.670,75 326.670,75 | 326.670,75 326.670.75 | 326.670,75 |
+|---|---|---|---|---|
+|  |  |  | 0,00 0,00 |  |
+|  | ATIVIDADE |  |  |  |
+|  |  | PROJETO 326.670,75 326.670,75 326.670,75 | 326.670,75 326.670,75 | 326.670,75 |
+|  | FTE |  | 308 308 |  |
+|  |  |  |  | TOTAL |
 
-< l\ Q .J l\ t\ t\ l\ t\ t- \-D \O \O H <
+ANEXO ÚNICO
 
-\o \o --o \o \O
+ESPECIFICAÇÃO
 
-0 b H Q E Q Q Q >
-
-H <
-
-1- 1- t- 1- [\ t- 0 1- t\ 0 t\ \o l\ \o t\ \o \o \o \o \e \o
-
-<
-
-a \o
-
-É- <
-
-Z E H E a. D + N a
-
-b 0 N n.
-
-Z
-
-;D
-
-X
-
-Z Q n <
-
-Z D Q <
-
-0 8 H E
-
-Z a < b d
-
-Z 0 Q <
-
-g <
-
-E <
-
-Q 8 Ê Q Z n. d 0 Ü 0Q <
-
-0Ü 0 <
-
-Ü Q 0 Q H X E <
-
-Q D >
-
-0 Z g b- Q 0 y H <
-
-0 E- P <
-
-H 0 n <
-
-cn Z
-
-i] Q cn
-
-<
-
-H E .] <
-
-Z <
-
-0 E <
-
-Q d « .J
-
-D <Q
-
-=
-
-H 0 0 g .J
-
-Z H <
-
-d Z
-
->
-
-Z <
-
-Q
-
->
-
-H
-
-<
-
-H Q 0 Q t\ Q 0 -Q'
-
-Z E <
-
-Q 0 E Q 0 <
-
-Q H X Q Z 0 Q Q E < a.
+| "Amazônia: Patrimônio dos Brasileiros" | 22 SECRETARIA DE ESTADO DA FAZENDA 22302 INSTITUTO DE PESOS E MEDIDAS DO ESTADO DE RORAIMA FONTE: 308 - CONVÊNIOS COM ÓRGÃOS FEDERAIS - EXERCÍCIOS ANTERIORES | PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO) | ADMINISTRAÇÃO ADMINISTRAÇÃO GERAL PROTEÇÃO E SEGURANÇA AO CONSUMIDOR | DIVULGAR E FISCALIZAR OS DIREITOS DO CONSUMIDOR À SOCIEDADE | 04.122.062.3547 CONSTRUÇÃO DA SEDE ADMINISTRATIVA DO IPEM/RR DESPESAS DE CAPITAL 4490.51 |
+|---|---|---|---|---|---|
+|  |  | ANEXO ÚNICO CÓDIGO |  |  |  |

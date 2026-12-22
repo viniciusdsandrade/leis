@@ -13,24 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 101, de 21 de outubro de 2025
 
-9K ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA lltiiElraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.IO1/2025
+ASSENIBLELA LEGISLATIVA DO ESTADO DE RORAIMA II Roraima
 
-Concede a comenda Orgulho de Roraima ao comandante-geral da Políc:iaMilitar do estado de Roraima, Cel. QOCPM Overlan LopesAlvos.
+DECRETO LEGISLATIVO N. 101/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA fzlzsaberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seg=uínte
+Concede a comenda Orgulho de Roraima o comandante-geral da Polícia Militar lo estado de Roraima. Cel. OOCPI Overlan Lopes Alves.
 
-decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Res;oluçãon. lO, de 08 de abril de 2009, ao comandante-geral QOCPM Overlan Lopes Alvos.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao comandante-geral QOCPM Overlan Lopes Alves.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizam;ão de sessão especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Pa[ácio Antânio Augusto Martins, 2] de outubro de 2025
+Palácio Antônio Augusto Martins, 21 de outubro de 2025.
 
-Praçado CentroCívico, 202 -- Centro-- CEP 69301-380-- Boa Vista -- Roraima-- Brasil. Fine (95) 40Cl9-5500/550
+Deputado Badual SOLDADO SAMPAIO
 
-ALE-RR na internet: https://al:rr.leg.br/.
+Presidente da ASs poleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

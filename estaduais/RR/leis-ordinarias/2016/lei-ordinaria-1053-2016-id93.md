@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.053, de 23 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEM BI, EJA ; SLATIVA DO ESTADO DE ROI:MN-1A Amazônia: nu riniónio do, 1;-,ssjleiros" DE RORAIMA
 
 LEI N° 1053, DE 23 DE MAIO DE 2016.
@@ -25,7 +27,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 **Art. 2°** A comemoração ora instituída passará a integrar o Calendário Oficial de Eventos do Estado.
 
-**Art. 30** A semana de Conscientização e Proteção dos Direitos dos Animais do Estado de Roraima tem como objetivos:
+**Art. 3º** A semana de Conscientização e Proteção dos Direitos dos Animais do Estado de Roraima tem como objetivos:
 
 I — estimular atividades de promoção e proteção aos animais;
 

@@ -13,20 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.365, de 18 de dezembro de 2019
 
-ASSEMBLEIA LEGISLATIVA Do ESTADO t)E RORAIM.A .'bttazõitia : Pa tiinlânio (l os B.iasileit'os' ASSEMBLEIA LEGISLATIVA DE RORAIMA lrlüi...ú.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.365, DE 18 DE DEZEMBRO DE 2019
+LEI N° 1.365, DE 18 DE DEZEMBRO DE 2019
 
 Institui a Semana de Vacinação de Adultos no âmbito do estado de Roraima e dá outras providências.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVADO ESTADODE RORAIMA promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Fica instituídaa Semanade Vacinação de Adultos, a ser realizada anualmente, na primeira semana de agosto, pela rede pública de saúde.
+**Art. 1°** Fica instituída a Semana de Vacinação de Adultos, a ser realizada anualmente, na primeira semana de agosto, pela rede pública de saúde.
 
-Art. 2' O Poder Executivo regulamentará a presente Lei.
+**Art. 2°** O Poder Executivo regulamentará a presente Lei.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 18 de dezembro de 2019
+Palácio Antônio Augusto Martins, 18 de dezembro de 2019.
 
-Praça do Centro Cívico, 202 Centro -- Fine(95) 3623-1395 Telefax:(95) 3623-3623 CEP: 69.301 -380 Boa Vista Roraima Brasil ALE-RR na intemet: www.al.rr.aov.br
+Deputado Estadual JALSER REMER Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

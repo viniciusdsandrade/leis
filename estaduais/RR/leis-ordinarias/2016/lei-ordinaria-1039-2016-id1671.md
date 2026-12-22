@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.039, de 15 de abril de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA
 
 Wa.1! "Amazónia: Património dos brasileiros" DE RORAIMA

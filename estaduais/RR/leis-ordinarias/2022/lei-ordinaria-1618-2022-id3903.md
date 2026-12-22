@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.618, de 14 de janeiro de 2022
 
-Roraima Assembleia Legislativa o Pode r do Paio
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.618, DE 14 DE JANEIRO DE 2022
+LEI N° 1.618, DE 14 DE JANEIRO DE 2022
 
-Estabelece a falta de moradia adequada como problema de saúde .pública e permite aos médicos relatar moradia adequada para pessoas que vivem em situação de rua.
+Estabelece a falta de moradia adequada como problema de saúde pública e permite aos médicos relatar moradia adequada para pessoas que vivem em situação de rua.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Esta lei estabelecea falta de moradia adequadacomo problema de saúde pública e pemiite a prescrição médica de moradia adequadapara pessoasem situação de rua que assim a desdarem.
+**Art. 1°** Esta lei estabelece a falta de moradia adequada como problema de saúde pública e permite a prescrição médica de moradia adequada para pessoas em situação de rua que assim a desejarem.
 
-==H:.$R::R=U.ih:nüg Rali,=:lUM XF;u\*=":::"'''l
+**Art. 2°** Consideram-se pessoas em situação de rua aquelas que não dispõem de habitação convencional regular, com vínculos familiares e sociais interrompidos ou fragilizados e que utilizam logradouros públicos ou centros de acolhida como espaços de moradia e pernoite.
 
-Art 4' O proagnional médico podela moradia: r moradia adequadapara a pessoa em situação
+**Art. 3°** A moradia adequada é aquela na qual estão assegurados, concomitantemente, segurança legal da posse, custo compatível, condições de ser habitável, acessibilidade, localização adequada, disponibilidade de serviços e infraestrutura.
 
-1 - dificulta ou inviabiliza a promoção, a proteção e a recuperação de sua saúde;
+**Art. 4°** O profissional médico poderá prescrever moradia adequada para a pessoa em situação de rua caso diagnostique que a falta de moradia:
 
-11- dificulta ou inviabiliza a reabilitação de enfemaos e de pessoas com deficiências.
+I - dificulta ou inviabiliza a promoção, a proteção e a recuperação de sua saúde;
 
-**Parágrafo único.** A prescrição de moradia adequadade que trata .o caput deste artigo dependerá da anuência do interessado, sendo encaminhada à assistência social da respectiva unidade.
+II - dificulta ou inviabiliza a reabilitação de enfermos e de pessoas com deficiências.
 
-Art. 5' Esta lei entra em vigor na data de sua publicação-
+**Parágrafo único.** A prescrição de moradia adequada de que trata o caput deste artigo dependerá da anuência do interessado, sendo encaminhada à assistência social da respectiva unidade.
 
-Palácio Antânio Marfins, 14 de janeiro de 2022
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
 
-il. Fone(95) 4009-5500/5501.
+Palácio Antônio Martins, 14 de janeiro de 2022.
+
+Deputado Estadual MARO
+
+1º Vice-Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

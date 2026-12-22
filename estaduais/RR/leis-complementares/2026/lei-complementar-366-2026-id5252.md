@@ -13,34 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 366, de 14 de janeiro de 2026
 
-14/01/2026. 21:01 SEI/GRR - 20815106 - Leí Complementar
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Alnazõnia: património dos brasileiros"
+14/01/2026,21:01 SEI/GRR - 20815106 - Lei Complementar
 
-LEI COMPLEMENTAR N' 366, DE 14 DE JANEIRO DE 202;6 Alteraa Lei Complementar Estadualn' 006,de 2'+dejunho de 1994,que dispõe sobre a Lei Orgânica do Tribunal de Contas do Estado de Roraima.
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI COMPLEMENTAR N° 366, DE 14 DE JANEIRO DE 2026.
+
+Altera a Lei Complementar Estadual n° 006, de 24 de junho de 1994, que dispõe sobre a Lei Orgânica do Tribunal de Contas do Estado de Roraima
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Façosaberque a Assembleia Legislativaaprovoue eu sanciona seguinteLei Complementar:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. I' Esta lei promove alterações na Lei Complementar Estadual n' 1)06,de 24 de junho de 1994 Lei Orgânica do Tribunal de Contas do Estado de Roraima.
+**Art. 1°** Esta lei promove alterações na Lei Complementar Estadual n° 006, de 24 de junho de 1994 - Lei Orgânica do Tribunal de Contas do Estado de Roraima.
 
-Art. 2' O $ 1l do art. 77 da Lei Complementar Estadual n' 006, de lç)94, passa a vigorar com a seguinte redação:
+**Art. 2°** O § 11 do art. 77 da Lei Complementar Estadual n° 006, de 1994, passa a vigorar com a seguinte redação:
 
-c(Art 77 r l
+"Art. 77. [...]
 
-$l 1 0 Presidente,o Vice-Presidente,o Conegedor,o Ouvidos e o Presidente da Escola de Contas farão jus à gratificação de representação,de carátei indenizatório,no valor de até 45% (quarentae {;incapor cento)para Q Presidentee 40% (quarentapor cento)pala o Vice-lPresidente, o Corregedor, o Ouvidor, o Presidente da Escola de Contas, o Presidente da I' Câmara e a Presidente da 2' Câmara, calculados sobre o subsídio mensal do Conselheiro." (NR)
+**§11** O Presidente, o Vice-Presidente, o Corregedor, o Ouvidor e o Presidente da Escola de Contas farão jus à gratificação de representação, de caráter indenizatório, no valor de até 45% (quarenta e cinco por cento) para o Presidente e 40% (quarenta por cento) para o Vice-Presidente, o Corregedor, • Ouvidor, o Presidente da Escola de Contas, o Presidente da 1ª Câmara e o Presidente da 2ª Câmara, calculados sobre o subsídio mensal do Conselheiro." (NR)
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/]ZR, 14 de janeiro de 2026
+Palácio Senador Hélio Campos/RR, 14 de janeiro de 2026.
 
-(assinatura eletrõnica) EDILSON DAMIAO Governador do Estado de Roraima - em exercício
+(assinatura eletrônica) EDILSON DAMIÃO
 
-Documento assinado eletronicamente por Edilson Damião Lama, Governador do Estado de Roraima em Exercício, em 14/01/2026, às 20:46, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima - em exercício
 
-A autenticidade do documento pode ser conferida no endereço!!Bits;Üsj:n:ga)(:lzr1lali!!s11Jiicar informando o código verifícador 20653134 e o código CRC59840DCA.
+sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
+
+Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b'", do Decreto N° assinztura eletrónica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20653134 e o código CRC 59840DCA.
 
 13101.0003494/2025.08 20815106v2
 
-hüps://sel.rr.gov.br/sei/controlador.php?acao=documento.imprimir web&acao origem=arvore visualizar&id documento=22775068&infradistem 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id documento=22775068&infra sistem 1/1

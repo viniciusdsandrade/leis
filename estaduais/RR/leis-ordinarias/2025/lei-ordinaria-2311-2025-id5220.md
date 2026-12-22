@@ -13,20 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.311, de 31 de dezembro de 2025
 
-38r$2/2025.19:27 $ei/GRR - 2Q$52929 - L©i 0 djnárla
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima '.4malõnia: patrimâttia dos brmiteiros" LK.iN':23L\ ,DE 3\.. DE {Wm$;1;' DE 2025. Altera a Lei n' 1.666, de B de abri dc 2Q22, que dispõe sobre a extinção da Compaiüia Energética de liaraima - CERA,
+30/12/2025, 19:27 SEI/GRR - 20652929 - Lei Ordinária
 
-O GOV$1iiNÂI)OR 1)0 EST.A.»ODE ROR.All\ÍA: Faço saber que aAssembleía Ledslativa aprovou e cu sancione, a sega:iate Lei
+Estado de Roraima
 
-Art. }o O artigo 2' da Lei n' 1.666, de 8 de abril de 2022, passa a vi;gorar com a seguinte relação:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. T O processo de extinção da Companhia Energética de Romima - CERA iniciar-se-á com a sualiquidação e vigararã até 31 de naarçade 2026, de'u'Gadoa nomeação da !iquidante, ou a m:anutcnção do designado anteriomlmte, obwwar expressamente o dispostonos $1i2' e 3' da artigo 17 da l.ei n' 13.3ü3/2016, sem prquízo das demais i-equisitosprevistos no mesmodispositivo !epal."(NR)
+LEIN° 2311, DE 31 DE DEZEMBRO DE 2025.
 
-Art. 2' Esta lei entra em vigor na data da sua publicação
+Altera a Lei n° 1.666, de 8 de abril de 2022, que dispõe sobre a extinção da Companhia Energética de Roraima - CERR.
 
-de2025
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-2Q65292%2
+Faço saber que a Assembleia Legislativa aprovou e cu sanciono a seguinte Lei:
 
-h $S:usei.m.gw.&f&a f \php?amo=doçumento.knprlmir-web& çaa.orígam'amç3m.vlsuülbmr&êd.dawnonh=22593885&ír#re-sütam. {/1
+**Art. 1°** O artigo 2° da Lei n° 1.666, de 8 de abril de 2022, passa a vigorar com a seguinte redação:
+
+"Art. 2º O processo de extinção da Companhia Energética de Roraima — CERR iniciar-se-á com a sua liquidação e vigorará até 31 de março de 2026 devendo a nomeação do liquidante, ou a manutenção do designado anteriormente, observar expressamente o disposto nos §§ 2° e 3° do artigo 1' da Lei n° 13.303/2016, sem prejuízo dos demais requisitos previstos n mesmo dispositivo legal." (NR)
+
+**Art. 2°** Esta lei entra em vigor na data da sua publicação.
+
+Palácio Senador Hélio Campos/RR, 41 de 0EZ6M§Ro de 2025.
+
+(assinatura eletrónica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+13101.0003235/2024.98 20652929v2
+
+https://sei.rr.gox.br/sei/controlador.php?acao=documento\_Imprimir\_web&acao\_origom=arvore\_visualizarSid\_documento=225938858infra\_sistem. 1/1

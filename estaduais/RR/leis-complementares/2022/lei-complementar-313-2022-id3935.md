@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 313, de 30 de março de 2022
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR NQ 313, DE 30 DE MARÇO DE 2022
+Estado de Roraima
 
-Fixao valor da Indenizaçãode Riscode Vida (IRV)de que trata a Lei Complementarne 309, de 25 de janeiro de 2022 para o exercício atual.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 313, DE 30 DE MARÇO DE 2022.
 
-Art. IQ A Indenização de Risco de Vida (IRV) de que trata a Lei Complementar ne 309, de 25 de janeiro de 2022, fica fixada, a partir de 31 de março de 2022 até o final do corrente exercício, em R$ 750,00 (setecentos e cinquenta reais
+Fixa o valor da Indenização de Risco de Vida (IRV) de que trata a Lei Complementar n° 309, de 25 de janeiro de 2022 para o exercício atual.
 
-Art. 2e Esta Lei Complementar entra vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, 30 de março de 2022
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** A Indenização de Risco de Vida (IRV) de que trata a Lei Complementar nº 309, de 25 de janeiro de 2022, fica fixada, a partir de 31 de março de 2022 até o final do corrente exercício, em R$ 750,00 (setecentos e cinquenta reais).
 
-g
+**Art. 2º** Esta Lei Complementar entra vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/03/2022 as 12:52, conforme Art. 5e, Xlll, :'b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 30 de março de 2022.
 
-H $ 8 A autenticidadedo documento pode ser conferida no endereço informando o código verificador 4505753 e o código CRC 96A3F54F
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.000382 8/2021.10 4530996v3
+Governador do Estado de Roraima
 
-') n ;'3 Í\ 0 .'? { f'
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 30/03/2022, às assinatura eletrônica
+
+12:52, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 4505753 e o código CRC 96A3F54F.
+
+13101.0003828/2021.10 4530996v3

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.086, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1.086 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Companhia de Desenvolvimento de Roraima, Crédito Suplementar no valor global de RS 1.469.000,00 (um milhão, quatrocentos e sessenta e nove mil reais), para reforço de dotações constantes da Lei Orçamentária vigente.

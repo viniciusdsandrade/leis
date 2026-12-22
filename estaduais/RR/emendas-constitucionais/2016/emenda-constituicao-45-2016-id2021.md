@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 45, de 13 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEIvIBLELA LEGISLATIVA DO ESTADO DE R(-)RAIIVLA
 
 "Amazónia: Património dos Brasileiros— • DE RORAIMA

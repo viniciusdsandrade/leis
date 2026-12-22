@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.072, de 22 de julho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1072 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Infraestrutura de Transportes - FEIT, Crédito Suplementar no valor global de RS 2.700.700,24(dois milhões, setecentos mil, setecentos reais e vinte e quatro centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.878, de 30 de outubro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazõnia: património dos brasileiros
 
 LEI Ne 1.878, DE 30 DE OUTUBRO DE 2023
@@ -27,7 +29,7 @@ Parágrafoúnico. Os times inscritos em campeonatos constantes no
 
 art. 3Qpoderão utilizar o seu uniforme oficial com todas as informações, cores e logo dos patrocinadores.
 
-Art. 2Q O uso dos uniformes obedecerá às regras oficiais e ao regulamento geral, observando o que dispõe a referida Lei.
+Art. 2º O uso dos uniformes obedecerá às regras oficiais e ao regulamento geral, observando o que dispõe a referida Lei.
 
 Art. 3e O disposto nesta Lei aplica-se aos campeonatos amadores e profissionais custeados com recursos públicos.
 

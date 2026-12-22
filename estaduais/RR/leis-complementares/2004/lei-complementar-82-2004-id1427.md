@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 82, de 17 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D ,^ 3 j~ I S aJ o 4
 
 "Amazonia: Patrimanio dos Brasileiros"

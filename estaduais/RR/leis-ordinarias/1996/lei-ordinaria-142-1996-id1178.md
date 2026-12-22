@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 142, de 06 de agosto de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iiiir^riin iiiiiiiiii Assembléia Legislativa^ N„ ^ D£ ^ D£ AGQSTO DE1996
 
 "IMpfc soére a Organização e aEstrutura Básica do Ministério Público do Estado de Roraima".

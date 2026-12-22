@@ -13,28 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.820, de 28 de abril de 2023
 
-Roraima qll?É98ã ASSEMBLEIA LEGiSLAilVA DO ESTADO DE RORAÍMi
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEiN'i.s20,nKIZSOE ABRILDE2023 Dispõe sobre a contr:jtação de jovens em eventos, projetojs ésportivos e culturais que sejam c4ntdüplados com benefício fiscal concedido lbelo Governo do Estado de Roraima
+LEI N° 1.820, DE 28 DE ABRIL DE 2023
 
-Faço saber que a ASSEMBLEIA LE(+lSLATIVA DO ESTADO Dl! RORAIMA aprovou, o Governador do Estado de IRoraima, nos termos do $ 4' kio art. 43 da Constituição Estadual sancionou, e eu, ISoldado Sampaio, Presidente IÍa Assembleia Legislativa, nos termos do $ 8' do mesnjo artigo, promulgo a seguinj:elél: Art. I' Os eventos, projetos esportivjose culturais realizados,qué contem com beneflício lliscal concedido pelo Gov4mo do Estado, deverão [eséíkar em suas contrataçõesde mão de obra, um inínimb de 10% (dez por cento) a l;erdin preenchidos entre jovens aprendizes, jovens quq cumpram ou tenham êuúdrido medida socioeducativa ou jovens que estejam participando de projetos e programas sociais, esportivosou culturaisdesenvolvídog pelo Govemodo Estada),desdeque se enquadrem em ao menos um dos requisitos abaixo:
+Dispõe sobre a contratação de jovens em eventos, projetos esportivos e culturais que sejam contemplados com benefício fiscal concedido pelo Governo do Estado de Roraima.
 
-1- Estejam matriculados e õ'equentandojefetivamente o ensino fünd:luneótalou médio;
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
-Sejam oriundos de famílias cadastra+asno programa bolsa família; 111 Apresentem defasagem.de série/idajie; lv Apresentem algum tipo de deÊlciên(jia;
+**Art. 1º** Os eventos, projetos esportivos e culturais realizados, que contem com Ancio riscar ton, benefício fiscal concedido pelo Governo do Estado, deverão reservar em suas contratações de mão de obra, um mínimo de 10% (dez por cento) a serem preenchidos entre jovens aprendizes, jovens que cumpram ou tenham cumprido medida socioeducativa ou jovens que estejam participando de projetos e programas sociais, esportivos ou culturais desenvolvidos pelo Governo do Estado, desde que se enquadrem em ao menos um dos requisitos abaixo:
 
-V - Estejam em tratamento por algum tido de dependência química; b
+1 - Estejam matriculados e frequentando efetivamente o ensino fundamental ou médio;
 
-VI - Estejam em situação de vulneral+ilidade em razão de terem. sido vítimas de violência, exploração sexual e situaçõesanálogas. g I' Do total das vagasreservadasnol caput desteartigo, um mínimo de 1/5 (um quinto) deverá ser destinado aos joven:l que cumprem ou tenham cumprido medida socioeducativa.
+II - Sejam oriundos de famílias cadastradas no programa bolsa família;
 
-g 2' Na contratação de jovens inscritosl em proyetos esportivos, culturais ou sociais, deverá ser dada prioridade àqueles cujosl projetos possuam pertinência temática com o evento realizado.
+Il - Apresentem defasagem de série/idade;
 
-Art. 2' O Poder Executivo poderál editar normas complementaresvisando à regulamentação da presente lei.
+IV - Apresentem algum tipo de deficiência;
 
-Art. 3' Esta lei entra em vigor na data d+ sua publicação
+V - Estejam em tratamento por algum tipo de dependência química; e
 
-Palácio Antõnio Augusto Mastins, 28 de abril de 2023
+VI - Estejam em situação de vulnerabilidade em razão de terem sido vítimas de violência, exploração sexual e situações análogas.
 
-Deputado SAMPAIO Presidente da ,egislativa do Estado de Roraijna
+**§ 1º** Do total das vagas reservadas no caput deste artigo, um mínimo de 1/5 (um quinto) deverá ser destinado aos jovens que cumprem ou tenham cumprido medida socioeducativa.
 
-Praça do Centro Cívico, 202 .1395 Telefax(95) 3224-7777 CEP 69309-380 Boa Vista Roraima Brasíll ALE na Internet: Uü\!W:âl.i:düa:tU
+**§ 2°** Na contratação de jovens inscritos em projetos esportivos, culturais ou sociais, deverá ser dada prioridade àqueles cujos projetos possuam pertinência temática com o evento realizado.
+
+**Art. 2°** O Poder Executivo poderá editar normas complementares visando à regulamentação da presente lei.
+
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: iiriL.al.rr.leg.BE

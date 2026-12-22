@@ -13,62 +13,81 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.234, de 16 de julho de 2025
 
-Estado de Roraima Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.234, DE 16 DE JULHO DE 2025
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 2.234, DE 16 DE JULHO DE 2025.
 
 Dispõe sobre o Programa de Prevenção da Dengue nas Escolas, da Rede Pública e Privada, no estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Ficainstruído, no âmbito do estado de Roraima,o Programa de Prevenção da Dengue nas Escolas, com o objetivo de promover a conscientização e ações de prevenção da dengue entre os estudantes, professores e demais membros da comunidade escolar
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e As escolasda RedePúblicae Privadadeverãoadotaras seguintes medidas de prevenção de dengue: 1- realizaçãode campanhas educativas e palestras sobre os riscos da dengue e as medidas de prevenção; 11- implementação de ações pedagógicas que estimulem a participação ativa dos estudantes na identHcaçãoe eliminaçãode possíveis criadouros do mosquito .4e(ies 4egypt/;
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Programa de Prevenção da Dengue nas Escolas, com o objetivo de promover a conscientização e ações de prevenção da dengue entre os estudantes, professores e demais membros da comunidade escolar.
 
-111- manutenção regular de áreas escolares, incluindo a eliminação de recipientesque possam acumular água, como pneus, garrafas plásticas e pratos de vasos de planta;
+**Art. 2º** As escolas da Rede Pública e Privada deverão adotar as seguintes medidas de prevenção de dengue:
 
-IV - instalação de recipientes adequados para o descarte carreto de resíduos sólidos, evkando acúmulo de água parada;
+1 - realização de campanhas educativas e palestras sobre os riscos da dengue e as medidas de prevenção;
 
-V - realizaçãode mutirões de limpeza e conscientizaçêto,envolvendo a comunidade escolar e moradores do entorno;
+"- implementação de ações pedagógicas que estimulem a participação ativa dos estudantes na identificação e eliminação de possíveis criadouros do mosquito Aedes Aegypti;
 
-VI - incentivo à prática de atividades educativas, como teatro. música e artes, que abordem de forma lúdica os cuidadosnecessáriospara evitar a proliferação do. mosquko transmissor da dengue e de outras doenças, como ch/kungunya, zka e a febre amarela urbana.
+III - manutenção regular de áreas escolares, incluindo a eliminação de recipientes que possam acumular água, como pneus, garrafas plásticas e pratos de vasos de planta;
 
-Art.3eVETADO
+IV - instalação de recipientes adequados para o descarte correto de resíduos sólidos, evitando acúmulo de água parada;
 
-Art.4e VETADO
+V - realização de mutirões de limpeza e conscientização, envolvendo a comunidade escolar e moradores do entorno;
 
-Art. 5e Esta Lei entra em vigor na data de sua publicaç:ão
+VI - incentivo à prática de atividades educativas, como teatro, música e artes, que abordem de forma lúdica os cuidados necessários para evitar a proliferação do mosquito transmissor da dengue e de outras doenças, como chikungunya, zika e a febre amarela urbana.
+
+**Art. 3º** VETADO.
+
+-
+
+**Art. 4º** VETADO.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 16 de julho de 2025.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 16/07/2025 as ].3:45, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+Governador do Estado de Roraima
 
-A autenticidadedo documento pode ser conferida no
+| sei. | Documento assinado eletronicamente por Antonio |
+|---|---|
+| assinatura | Denarium, Governador do Estado de Roraima, em 16/07/2025, às |
+| eletrónica | J 13:45, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. |
 
-W endereço informando o có(ligo verificador 18330995 e o código CRC346215EB.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18330995 e o código CRC 346215EB.
 
 13101.0001841/2025.50 18382088v2
 
-@ %i ASSEMBLEIA LEGISLATi','A DO ESTAoo DE RORAÍMA llii-lã eTwêma
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (/-Il Roraima
 
-CONSIDERANDO quc o veto parcial aposto à Lei n. 2.234, de 16 de julho cle2025, foi rdeitado na sessãoordinária de 16 de setembrode 2025, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8'. da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.234, de 16 de julho de 2025, foi rejeitado na sessão ordinária de 16 de setembro de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-LEI N. 2.234,DE 16 DE JULHO DE 2025
+LEI N. 2.234, DE 16 DE JULHO DE 2025
 
-Partes votadas da Lei n. 2.234,de 16 de julho de 2025, que dispõe sobre o Programa de Prevenção da Dengue nas Escolas, da rede pública e plrivada, no estado de ]ioraima e dá outi.as providências.
+Partes vetadas da Lei n. 2.234, de 16 de julho de 2025, que dispõe sobre o Programa de Prevenção da Dengue nas Escolas, da rede pública e privada, no estado de Roraima providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PLORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual,promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. í' O art. 3' e 4' da Lei n. 2.234, de }6 de julho de 2025,passama vig;orarcom a seguinte redação:
+**Art. 1°** O art. 3º e 4°, da Lei n. 2.234, de 16 de julho de 2025, passam a vigorar com a seguinte redação:
 
-Art. 3' Serácriadoum sistemade monitoramento para avaliação periódica das ações desenvolvidas nas escola:;, visando mensurar os resultados e promover melhorias contínuas
+**Art. 3º** Será criado um sistema de monitoramento para avaliação periódica das ações desenvolvidas nas escolas, visando mensurar os resultados e promover melhorias contínuas.
 
-Art. 4' As despesasdecorrentes cla execução desta Lei correrão por conta das dotações orçamentárias próprias, supõem-:ntadasse necessário
+**Art. 4°** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Palácio Antânio Augusto Martíns, 22 de outubro de 2025 FRANCISCO DOS Assinado de forma digital por SANTOS FRANCISCO DOS SANTOS ÇAKÓPA10;68371 764200 SAMPA10:68371 76420 Í;:Üos: 2025.11.1109:31:45 0 -04'00'
+Palácio Antônio Augusto Martins, 22 de outubro de 2025.
 
-DeputadoEstadualSOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de forma digital co: SANTOS SAMPAIO:5837 76420 Dados: 2025.1.11 09.31M5
 
-Praçado Centro Cívico. 202 Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httos://a].rr.]eg.br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

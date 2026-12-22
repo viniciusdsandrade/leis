@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 34, de 11 de março de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIALF;GISLAT[VA DO ESTADO DE RORAIMA IA LCGISLATIVA Aos ansi(círos rça do Povo
 
 EMENDA CONSTITUCIONAL N° 034, DE II DE MARÇO DE 2014.

@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 74, de 26 de novembro de 2024
 
-® gI ASSEMBI.EIA I,EGISLATIVA DO ESTADO DE RORAIFaA B;ãI !::1=2E
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.074/2024
+→ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA / Roraima
 
-Declara de utilidade piública o Instituto Beija -Flor.
+DECRETO LEGISLATIVO N. 074/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAINIA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública o Instituto Beija-Flor.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050. de 12 de novembrode 1993, e sua alteração,o Instituto Beija-Flor, inscrito no CNPJ 04.397.749/0001 -75, instituto sem fins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** Ao Instituto Beija-Flor, a que se refere o capu.tdeste artigo, são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Instituto Beija-Flor, inscrito no CNPJ 04.397.749/0001-75, instituto sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** Ao Instituto Beija-Flor, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Mastins, 26 de:novembro de 2024
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea:br/.
+Palácio Antônio Augusto Martins, 26 de novembro de 2024.
+
+Deputado roladual SOLDADO SAMPAIO leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

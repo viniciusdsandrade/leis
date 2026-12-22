@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 196, de 04 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 196 DE 4 DE MAIO DE 20121
 
 "Altera e acresce dispositivos à Lei Complementar n° 003/94, que dispõe sobre a
@@ -25,7 +27,7 @@ Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei C
 
 Art. Io O inciso II, do art. 12 da Lei Complementar Estadual n° 003, de 07 de janeiro de 1994, passa a vigorar com a seguinte redação:
 
-**Art. 12.** [...]
+**Art. 1º.** [...]
 
 W I
 

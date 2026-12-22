@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.340, de 25 de setembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEhÍBLEIA LEGISLATIVA 1)(:)ESTADO 1)ERo Rato/IA .'hnazõilia : Patiinlõnio Itls E3rasileiros' ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 LEI N' 1.340,DE 25 DE SETEMBRO DE 2019

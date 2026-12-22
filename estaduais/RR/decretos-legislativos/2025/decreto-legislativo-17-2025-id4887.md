@@ -13,25 +13,23 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 17, de 29 de abril de 2025
 
-@ 9X- ASSEMBI.EiA i.EGISI.ALVA DO ESTADO DE RORAiMA Hlii !==:alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.017/2025
+Assembleia Legislativa
 
-Concedea Comenda Orgulho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 017/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIN[Afaz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pel;aResolução n. lO,
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados em favor do desenvolvimentorural sustentávelvoltado à agriculturafamiliar e a outros povose comunidades tradicionais; abastecimento alimentar; comercialização; amiaz=enageme garantia
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados em favor do desenvolvimento rural sustentável voltado à agricultura familiar e a outros povos e comunidades tradicionais; abastecimento alimentar; comercialização; armazenagem e garantia de preços mínimos; bem como garantia de estoques reguladores no estado de Roraima:
 
-de preços mínimos; bem como garantia de estoques reguladores no estado de Roraima:
+I - João Edegar Pretto;
 
-1 - Jogo Edegar Preito;
+II - Pablo Cabadas Melo Júnior;
 
-11- Pablo Cabadas Meio Júnior;
-
-111- Cassiano Glauco Flauzino;
+III - Cassiano Glauco Flauzino;
 
 IV - Evangelista Soares Siqueira;
 
@@ -39,9 +37,9 @@ V - Alcideman dos Santos Pereira;
 
 VI - Lúcia Glória Alencar Magalhães;
 
-Vll - Mana Alvos Fenaz de Matos;
+VII - Maria Alves Ferraz de Matos;
 
-Vlll - Sérgio Femandes Medeiros;
+VIII - Sérgio Fernandes Medeiros;
 
 IX - Célio Ramos da Costa;
 
@@ -49,9 +47,9 @@ X - Ana Karoliny Siqueira Calleri;
 
 XI - Rafael Pinheiro Pereira;
 
-Xll - Josias Ferreira Rufino;
+XII - Josias Ferreira Rufino;
 
-Xlll - Cristiana Paiva Gomes;
+XIII - Cristiana Paiva Gomes;
 
 XIV - Yoná Suanny Soares Sampaio;
 
@@ -59,18 +57,20 @@ XV - Catriona Susan Boyle;
 
 XVI - Charles Vasconcelos de Oliveira;
 
-XVll - Zenilton Francisco Saldanha;
+XVII - Zenilton Francisco Saldanha;
 
-XVlll - Vector Martins Bezerra Rodrigues.
+XVIII - Victor Martins Bezerra Rodrigues. Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/.
+ASSUME EIA LEGISLATIVA DO ESTADO DE RORAIMA 2 Roraima
 
-a lglhn ASSEMBLEIA LEGISLATIVA oo ESTADODE nORAIMA H:ji Baia ma
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à rezllização de Sessão Especial para entrega da comenda constante do presenteinstrumento normaiLivo.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publica.ção.
+Palácio Antônio Augusto Martins, 29 de abril de 2025.
 
-Palácio Antõnio Augusto Martins, 219de abril de 2025
+Deputado Estabual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.lea:bl/.
+Presidente da Assem. aleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

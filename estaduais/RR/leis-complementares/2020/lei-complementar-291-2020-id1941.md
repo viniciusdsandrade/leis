@@ -13,26 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 291, de 19 de março de 2020
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 19/03/2020 SEI/GRR - 0090383 - Lei Complementar
 
-Estado de Roraima 'Atuctzõnta: pafrintõnio dos brasileiros"
+Estado de Roraima
 
-LEr COMPLEMENTAR N' 291 DE [9 DE MARÇO DE 2020
+"Amazônia: patrimônio dos brasileiros"
 
-Altera os $$ 1', 2', 3', 4' e 5o, ao Art. 84-A, da Lei Complementar n' 221, de 9 de janeiro de 2U14, que dispõe sobre o Novo Código de Organização .judiciária do Est ado de Raraima.
+LEI COMPLEMENTAR N° 291 DE 19 DE MARÇO DE 2020.
 
-O GOVERNADOR DO ESTADO »IC ROliAINIA
+Altera os §$ 1°, 2°, 3º, 4º e 5°, ao Art. 84-A, da Lei Complementar n° 221, de 9 de janeiro de 2014, que dispoe sobre o Novo Código de Organização Judiciária do Estado de Roraima.
 
-Faço saber que a Assembleia Lcgisjativa aprovou e cu sanciona a seguinte Lei Complementar
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. ]" O Art. 84-A, da Lei Complementar11'221, dc 9 de janeiro de 2014, passa a vigorar com a seguinte redação:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 84-A.** [...] $ 1' A licença-prêiTlio por assiduidadereferidano capizrnão será concedilq ao Magisüitdo que, durante o período aquisitivo,: ily l softex peiialidatle disciplinar de suspensão; E4 íl atesta-sedo cargo cm virtude dc licença sem I'emuneração. = $ 2' A licenç'a dc que trata este amigo não poderá ser fracionada por peB)do inferiora 30(trinta) dias. ' ' '@ g 3' A licença-piêlnio pode ser convertida em pecúnia, de caráter indenizaiÕrio, por cou\ eniência e oportunidade adlllinistrativa, em caso de necessidade do serviço e havendo disponibilidade orçainentária c Hlnanceira. $ 4' licença-pi'êlnio por assiduidade não gozada será convertida em remtmcração coi't'espondenteao período e paga ao membro da Magistratura no momento (!g sua aposentadoriaínudc extinção do vínculo estatutário, ou aos seus dependentcjgem caso de morte. i...... 1 5' Resolução do Tribunal de Justiça do Estado dc Roraima regulamWtará outros cl-itériose condições pal-ao uso ü'uto deste prémio por assiduidade. g g
+**Art. 1°** O Art. 84-A, da Lei Complementar n° 221, de 9 de janeiro de 2014, passa a vigorar com a seguinte redação:
 
-Art. 2' As despesas decorrentes da aplicação desta Lei Complementar correrão por conta :ias dotações orçamentárias próprias consignadas no Orçamento do Estado para o Poder Judiciário.
+**Art. 84-A.** [..]
 
-**Art. 3o** Esta Lei Complementarentra cnl vigor na data de sua publicação,revogadasas disposições em contrário.
+$ 1° A licença-prêmio por assiduidade referida no caput não será concedido ao Magistrado que, durante o período aquisitivo,:
 
-Governador do Estado de Roraima 13 101 .001886/2020.74 0090383v7
+1 - sofrer penalidade disciplinar de suspensão;
 
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprirnlr.web&acíio..oriçlem=aivore.visualizar&iddocumento=1 08149&infra sistema: 1/
+I - afasta-se do cargo em virtude de licença sem remuneração. $ 2º A licença de que trata este artigo não poderá ser fracionada por periodo inferior a 30 (trinta) dias. $ 3ª A licença-prêmio pode ser convertida em pecúnia, de caráter indenizatório, por conveniência e oportunidade administrativa, em caso de necessidade do serviço e havendo disponibilidade orçamentária e financeira.
+
+**§ 4°** licença-prêmio por assiduidade não gozada será convertida em remuneração correspondente ao periodo e paga ao membro da Magistratura no momento de sua aposentadoria ou de extinção do vínculo estatutário, ou aos seus dependentes, em caso de morte.
+
+outros critérios e condições para o uso fruto deste prêmio por assiduidade.
+
+Ar.2"ds despesas decorrentes da aplicação desta Lei Complementar correrão por conta das dotações orçamentárias próprias consignadas no Orçamento do Estado para o Poder Judiciário.
+
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Palácio Senador Hélio Campos - R$, 19 de março de 2020.
+
+(assinatura eletrónica)
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+13101.001886/2020.74 0090383v7
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108149&infra\_sistema=...

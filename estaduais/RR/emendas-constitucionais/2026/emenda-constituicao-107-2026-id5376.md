@@ -13,44 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 107, de 23 de junho de 2026
 
-ASSEMBI.EIA LEGiSLAnvA DO ESTAnO DE RORAiMA Hi:it Romirna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-EMENDA A CONSTiTtricAo N. l07, DE 23 DE JUNHO DE il026
+Assembleia Legislativa
 
-Altera o art. 77 da Constituigao do Estado de Roraima e df outras provid6ncias.
+EMENDA À CONSTITUIÇÃO N. 107, DE 23 DE JUNHO DE 2026.
 
-A MESA D[RETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos tertnos do $ 3' do art. 39 da Constituigao Estadual.promulga a seguinte
+Altera o art. 77 da Constituição do Estado de Roraima e dá outras providências.
 
-emendaao texto constitutional
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 3º do art. 39 da Constituição Estadual, promulga a seguinte
 
-Art. I ' Altera a redagao das alineas ''a" e ''b '', inciso X, do artigo 77 da Constituigao do Estado de Roraima, que passa a vigour com a seguinte redagao:
+emenda ao texto constitucional:
 
-:Art.77.[.. .]
+**Art. 1°** Altera a redação das alíneas "a" e "b", inciso X, do artigo 77 da Constituição do Estado de Roraima, que passa a vigorar com a seguinte redação:
 
-[. ..]
+"Art. 77. [...]
 
-X -. processare julgar originariamentel
+L...]
 
-a) nos crimes comuns, o Vice-Govemador do Estado, os Secrethios de Estado, os Jufzes Estaduais,os membros do Minist6rio PQblico os membros do Minist6rio POblico de Contas e os Prefeitos Municipais, ressalvadaa compet6nciada JustigaEleitoral;
+X -. processar e julgar originariamente;
 
-b) nos crimes comuns, os Deputados Estaduais. [. . .] " (NR)
+a) nos crimes comuns, o Vice-Governador do Estado, os Secretários de Estado, os Juízes Estaduais, os membros do Ministério Público, os membros do Ministério Público de Contas e os Prefeitos Municipais, ressalvada a competência da Justiça Eleitoral;
 
-Art. 2' Acrescenta o paragrafo Qnico ao artigo 77 da Constituigao Estadual de Roraima, que pashaa vigour conea seguinte redagao
+b) nos crimes comuns, os Deputados Estaduais. [...]" (NR)
 
-**Art. 77.** [. . .]
+**Art. 2°** Acrescenta o parágrafo único ao artigo 77 da Constituição Estadual de Roraima, que passa a vigorar com a seguinte redação:
 
-Paragrafo Qnico.Nas infrag6es penais comuns, a compet6ncia do Tribunal de Justiga, prevista no inciso X, alfnea ''a '' e ''b", alcanga a faso de investigagao, puja instauraq:ao dependera, obrigatoriamente, de decisio fundamentada. (NR)
+"Art. 77.[...]
 
-[.. .]
+**Parágrafo único.** Nas infrações penais comuns, a competência do Tribunal de Justiça, prevista no inciso X, alínea "a" e "b", alcança a fase de investigação, cuja instauração dependerá, obrigatoriamente, de decisão fundamentada." (NR)
 
-Praia do Centro Civics, 202 -- Centro -- Fone (95) 3623-1395 -- Telefax (95) 3224-7777 -- CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: wlvw:aLr!.:!fg:b.
+[..]
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA M Esta elnenda a Constituig5o entra em vigor na data de sua publicagao
+**Art. 3°** Esta emenda à Constituição entra em vigor na data de sua publicação.
 
-Palfcio Antonio AugustoMartins,23 dejunho de 2026.
+Palácio Antônio Augusto Martins, 23 de junho de 2026.
 
-EVERTON I ' Vice-Presi Legislativa do Estado de Roraima
+Deputado , Estadual JORGE EVERTON
 
-(igtLVA l nnie F[H['](] da Assembleia Secretfrio lq Legjiglativa do) l-.s Estado de Roraima
+1° Vice-Presidente da Assembleia Legislativa do Estado de Roraima
 
-Praia do Centro Civics, 202 -- Centro -- Fone(95) 3623-1395 -- Telefax(95) 3224-7777 -- CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: )!=XU:31:t!::!Sg:for
+Deputado Estadual RENATO SILVA
+
+1° Secretário da Assembleia Legislativa do Estado de Roraima
+
+Deputada Estadual AURELINA MEDEIROS
+
+2ª Secretária da Assembleia Legislativa do Estado de Roraima

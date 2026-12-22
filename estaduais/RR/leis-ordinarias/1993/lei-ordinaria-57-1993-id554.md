@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 57, de 10 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 OVERNO DO ESTADO DE RORAIMA
 
 057 DE 10 DE DEZEMBRO DE 1993.
@@ -23,11 +25,11 @@ CJ
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir crédi tos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei na 032, de 31.12.92) até o limite de Cr$ 1.114.000.000,00 (UM BILHÃO, CENTO E QUATORZE MILHÕES DE CRUZEIROS REAIS) para atender a programa ção constante de ANEXO I, nos valores ali indicados. I
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédi tos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei na 032, de 31.12.92) até o limite de Cr$ 1.114.000.000,00 (UM BILHÃO, CENTO E QUATORZE MILHÕES DE CRUZEIROS REAIS) para atender a programa ção constante de ANEXO I, nos valores ali indicados. I
 
 Art. 2S - Os recursos necessários ao atendimento dos creditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei na 4.320, de 17.03.64.
 
-**Art. 32** - Esta lei entrará em vigor na data de sua publi\_ cação.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publi\_ cação.
 
 Palácio Senador Hélio Campos-RR, 10 de Dezembro de 1993.
 

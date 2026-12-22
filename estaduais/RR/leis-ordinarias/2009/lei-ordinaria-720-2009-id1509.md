@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 720, de 06 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dos Brasileiros" jf
 
 LEI N° 720 DE 6 DE JULHO DE 2009. 1 "Abre ao Orçamento Fiscal do Estado, em favoi§ do Instituto de Desenvolvimento Florestal d<8 Estado de Roraima - IDEFER, crédito especial n<g valor global de RS 1.000.000,00 (um milhão dg reais); e do Fundo de Desenvolvimento Florestai do Estado de Roraima - FUNDEFER, crédito especial no valor global de R$ 50.000,0{£ (cinqüenta mil reais), para os fins que especifica'^ 0 GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:

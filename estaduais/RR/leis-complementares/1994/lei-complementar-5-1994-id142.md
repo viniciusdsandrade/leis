@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 5, de 11 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 muno - mri
 
 fe2 ("`.4 11 3 2! GOVERNO DO ESTADO DE RORAIMA iiTZWd
@@ -23,7 +25,7 @@ LIDO NA SESSÃO DO 01kt/c) / 9 ti "REVOGA O ART. 218 E SEUS PARÁGRA FOS, DA LEI
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica revogado o art. 218 e seus parágrafos,da
+**Art. 1º** - Fica revogado o art. 218 e seus parágrafos,da
 
 Lei Complementar n2 003, de 07 de janeiro de 1994.
 
@@ -53,7 +55,7 @@ O GOVERNADOR 1)0 ESTADO DE RORAIMA, faço saber que a Assembléia Le '91sletiva 
 
 Art. 2e.- Este lei Complementar entrará em vigor na data de sua conelddradOS.Iammlyela pertencentes ao/Governe de Betado de Rem.' Publicaçio.
 
-**Art. 30** - Revogam-se as disposiçOeS em contrário. Palácio Senador Helio Canos-RR, 11 de abril de 1994. DE-ee elincle. publifamemeA re compra-t. OTTOMAR DE SOUSA MIO Governador Jn Ls1400 de Coralina Moa Vlatemnil, Os de \*alui da 1994
+**Art. 3º** - Revogam-se as disposiçOeS em contrário. Palácio Senador Helio Canos-RR, 11 de abril de 1994. DE-ee elincle. publifamemeA re compra-t. OTTOMAR DE SOUSA MIO Governador Jn Ls1400 de Coralina Moa Vlatemnil, Os de \*alui da 1994
 
 • (- TIS 4441P-PLUIliás ~RUM refiKAROILI Atos do Poder Executivo Secretária d. Ratado de Adminietracao
 

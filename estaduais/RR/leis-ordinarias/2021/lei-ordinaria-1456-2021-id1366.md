@@ -13,62 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.456, de 29 de março de 2021
 
-29/03/2021 SEI/GRR - 1584509 - Lei Ordin6ria
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnaz6tlia: patrim6nio dos brasiteiros"
+Estado de Roraima
 
-LEI N ' 1.456 DE 29 MAKCO DE 2021 Disp6e sabre a dispensados d6bitos Hiscaisreferentesa multas e juror de mora decorrentesdo atraso no pagamentodo Imposto sobre a Propriedadede Veiculos Automotores IPVA.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faso saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+LEI N° 1.456 DE 29 MARÇO DE 2021.
 
-Art. I ' Ficam dispensadosou reduzidos os d6bitos fiscais relativos a multas e juros de mora demon-estes do atrasono pagamentodo Imposto sabrea Propriedadede Veiculos Automotores -- IPVA, culos fates geradoresdenhamocorrido at6 31 de dezembro de 2020, definitivamente constituidos ou nao, inscritos ou nio em divida ativa, inclusive os cr6ditos ajuizados, observadas as condig6es e limites estabelecidos nesta Lei.
+Dispõe sobre a dispensa dos débitos fiscais referentes a multas e juros de mora decorrentes do atraso no pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA
 
-$ 1' O d6bito serf consolidadona data do pedido de ingressono beneficio, com todos os acr6scimoslegais previstos na legislagao vicente na data dos respectivos fates geradores da obrigagao tributfria.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-$ 2' Considera-sed6bito consolidado a soma de todos os d6bitos fiscais oriundos de IPVA vencidos vinculados ao veiculo, atualizado monetariamente, acrescidos das multas e dos juror de mora previstos na legislagao d61Estado, respeitado o puzo prescricional.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-$ 3' E facultado aos contribuintes com parcelamento em curso, no puzo para o pedido de ades5oao beneflcio, migrarem para as regras dispostasnests Lei.
+**Art. 1º** Ficam dispensados ou reduzidos os débitos fiscais relativos a multas e juros de mora decorrentes do atraso no pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2020, definitivamente constituídos ou não, inscritos ou não em dívida ativa, inclusive os créditos ajuizados, observadas as condições e limites estabelecidos nesta Lei.
 
-Art. 2' O d6bitofiscal consolidadopoderaserpago
+**§ 1°** O débito será consolidado na data do pedido de ingresso no benefício, com todos os acréscimos legais previstos na legislação vigente na data dos respectivos fatos geradores da obrigação tributária.
 
-1 - em parcela anita, com redugao de 100% (cem por cents) das multas e dos juros de mora;
+**§ 2º** Considera-se débito consolidado a soma de todos os débitos fiscais oriundos de IPVA vencidos vinculados ao veículo, atualizado monetariamente, acrescidos das multas e dos juros de mora previstos na legislação do Estado, respeitado o prazo prescricional.
 
-11 em at6 6 (sein)parcelasmensaise sucessivascom reduQaode 80% (oitenta por cents) das mu juros de mora;
+**§ 3º** É facultado aos contribuintes com parcelamento em curso, no prazo para o pedido de adesão ao benefício, migrarem para as regras dispostas nesta Lei.
 
-111- em at6 12 (doze) parcelas mensais e sucessivas com redugao de 40% das multas e juror de mora
+**Art. 2°** O débito fiscal consolidado poderá ser pago:
 
-Art. 3' O valor do d6bito de que trata o art. 2', na hip6tese de parcelamento, teri coma vencimento o dia 5 (cinco) de cada m&s e a parcela nio podera ser inferior a R$ 150,00 (cents e cinquenta leais) para pessoajuridica e RS 50,00 (cinquenta reals) para pessoaflsica.
+I - em parcela única, com redução de 100% (cem por cento) das multas e dos juros de mora;
 
-$ 1' A primeira parcela ou parcels Qnica deverg ser recolhida imediatamente, na data ao ingresso do programa, na rede bancfria credenciada,ficando a homologagao do pedido de adesio ao beneflcio condicionada ao efetivo recolhimento da primeira parcela.
+II - em até 6 (seis) parcelas mensais e sucessivas com redução de 80% (oitenta por cento) das multas e dos juros de mora;
 
-https://sei.rr.gov.b r/sei/controlador. php?acao=documen to.imprimir.web&acao.origem=a rvore.visualizar&iddocumento=1807329&infrasistema=100 1/
+III - em até 12 (doze) parcelas mensais e sucessivas com redução de 40% das multas e juros de mora.
 
-29/03/2021 SEI/GRR - 1584509 - Lei Ordingria
+**Art. 3°** O valor do débito de que trata o art. 2°, na hipótese de parcelamento, terá como vencimento o dia 5 (cinco) de cada mês e a parcela não poderá ser inferior a R$ 150,00 (cento e cinquenta reais) para pessoa jurídica e R$ 50,00 (cinquenta reais) para pessoa física.
 
-1 2' O valor de dada parcela serf obtido mediante a divisio do valor do d6bito Htscalconsolidado. no dia da concessio do parcelamento, pele nQmero de parcelas concedidas, acrescida de juros de mora de 1% (um por cents) ao m6s e atualizagao anualpda UFERR. '
+**§ 1º** A primeira parcela ou parcela única deverá ser recolhida imediatamente, na data ao ingresso do programa, na rede bancária credenciada, ficando a homologação do pedido de adesão ao benefício condicionada ao efetivo recolhimento da primeira parcela.
 
-$ 3' No pagamento de parcela em atraso, serif aplicados os acr6scimos legais previstos na legislagao tributfria.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1807329&infra\_sistema=100... 1/
 
-Art. 4' Implica revogagaodo parcelamento, resultando na perda do beneficio, se verificado o atraso no pagamento de qualquer das parcelas por periods superior a 60 (sessenta) dias.
+**§ 2°** O valor de cada parcela será obtido mediante a divisão do valor do débito fiscal consolidado, no dia da concessão do parcelamento, pelo número de parcelas concedidas, acrescida de juros de mora de 1% (um por cento) ao mês e atualização anual pela UFERR
 
-$ 1' Revogado o beneficio, os valores correspondentesa redugao da multa e dos juros de mora serif adicionadosao saldodevedor,atualizadoconfolme legislagaovigente. "
+**§ 3°** No pagamento de parcela em atraso, serão aplicados os acréscimos legais previstos na legislação tributária.
 
-$ 2' Aplicam-se ao parcelamento de que trata asta Lei as demais regras previstas na legislagao tributfria estadual sobre parcelamento, inclusive no casa de nio homologagao do pedido de ades5opor maltade pagamento da prinleira parcela.
+**Art. 4°** Implica revogação do parcelamento, resultando na perda do benefício, se verificado o atraso no pagamento de qualquer das parcelas por período superior a 60 (sessenta) dias.
 
-Art. 5' O beneficio de que trata etta Lei nio confers ao sujeito passivo qualqucr direito a restituigao ou a compensagao das importancias ja pagan, exceto os pagamentos em duplicidade.
+**§ 1º** Revogado o benefício, os valores correspondentes à redução da multa e dos juros de mora serão adicionados ao saldo devedor, atualizado conforme legislação vigente.
 
-Art. 6' A perda do beneficio, na forma prevista fiesta Lei, seri somente no tocante ao cr6dito remanescente. de modo que nio alcancem os beneficios concedidos is parcelas ja pagas.
+**§ 2°** Aplicam-se ao parcelamento de que trata esta Lei as demais regras previstas na legislação tributária estadual sobre parcelamento, inclusive no caso de não homologação do pedido de adesão por falta de pagamento da primeira parcela.
 
-Art. 7' O puzo para o pedido de adesio ao beneficio previsto nestaLei serf regulamentadopor Decreto do Poder Executivo.
+**Art. 5°** O benefício de que trata esta Lei não confere ao sujeito passivo qualquer direito à restituição ou à compensação das importâncias já pagas, exceto os pagamentos em duplicidade.
 
-Art. 8' Etta Lei entra em vigor na data de sua publicagao.
+**Art. 6°** A perda do benefício, na forma prevista nesta Lei, será somente no tocante ao crédito remanescente, de modo que não alcancem os benefícios concedidos às parcelas já pagas.
 
-Palfcio SenadorH61ioCampos/RR, 29 de margo de 2021.
+**Art. 7°** O prazo para o pedido de adesão ao benefício previsto nesta Lei será regulamentado por Decreto do Poder Executivo.
 
-ANTONIO DENARIUM Govemador do Estadode Roraima
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
-Documents assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 29/03/2021, a$ 09:58, confoime Art. 5', Xlll, "b", do Decreto N ' 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 29 de março de 2021.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado cletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 29/03/2021, às assinatura 09:58, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletronica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1584509 e o código CRC 5024A515.
 
 22101.000965/2021.30 1584509v10
 
-https://sei.rr.gov. for/sei/controlador. php?acao=documento.imprimir:web&acao.origem=arvore.visualiza r&iddocumento=1807329&infra.sistema=100 2/
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1807329&infra\_sistema=100... 2/:

@@ -13,28 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 100, de 26 de agosto de 2025
 
-© g ASSEMBI,EiA LEGiSLAnvAno ESTAOO nE RORAiMA lêiii$i e::i=:e;ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-EMENDA À CONSTITUIÇÃO N. 100, DE 26 DE AGOSTO Dl1 2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legistativa - o forter eto meno
 
-Altera o inciso 11, do parág:bafo I', do art. 31 da Constituição Estadual de Roraima.
+EMENDA À CONSTITUIÇÃO N. 100, DE 26 DE AGOSTO DE 2025
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DCI ESTADO DE RORAIMA, nos termosdo $ 3' do art. 39 da ConstituiçãoEstadual,promulga a seguinte
+Altera o inciso II, do parágrafo 1°, do art. 31 da Constituição Estadual de Roraima.
 
-emenda ao texto constitucional :
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 3° do art. 39 da Constituição Estadual, promulga a seguinte
 
-Art. I' O inciso 11,do $ 1', do art. 3] da Constituição Estadual de Roraima, passaa vigorar com a seguinte redação:
+emenda ao texto constitucional:
 
-"Art. 31. [. ..] ] $1' [...] 11 -- convocar secretários de estado e os titulares dos órgãos diretamente subordinados ao govemo do estado r)ara prestarem pessoalmente informações :;obre assuntos previamente determinados, importando em crime de responsabilidade a ausência sem justificativa adequada; [. ..]" (NR)
+**Art. 1°** O inciso II, do § 1°, do art. 31 da Constituição Estadual de Roraima, passa a
 
-Art. 2' Esta emendaà Constituição entra em vigor na data de suapublicação
+vigorar com a seguinte redação:
 
-Palácio Antõnio Augusto Marfins, 26 de .agostode 2025
+"Art. 31. [...] [.]
 
-Deputado SAMPAIO Presidente da Roraima
+**§ 1º** L.]
 
-1' de Roraima
+II - convocar secretários de estado e os titulares dos órgãos diretamente subordinados ao governo do estado para prestarem pessoalmente informações sobre assuntos previamente determinados, importando em crime de responsabilidade a ausência sem justificativa adequada; [...]" (NR)
 
-2' Secretáriada Assembleia Legislativa do Estado de Rolaima
+**Art. 2°** Esta emenda à Constituição entra em vigor na data de sua publicação.
 
-C]EP69309-380 Praça do Centro CÍvBoa Vista -- Roraima . Brasil j ALE na intemet: )1:}3:)Õ!:aL:!!Jgg:br
+Palácio Antônio Augusto Martins, 26 de agosto de 2025.
+
+Deputado Esta dual SOLDADO SAMPAIO
+
+Presidente da Assemo pia Legislativando Estado de Roraima
+
+Deputado Estadual RENATO SH-VA
+
+1° Secretário da Assembleia Legislativa do Estado de Roraima
+
+Deputada Estadual AURE CINA MEDEIROS 2ª Secretária da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

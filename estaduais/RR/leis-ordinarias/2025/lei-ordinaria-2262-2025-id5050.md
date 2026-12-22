@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.262, de 14 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI N9 2.262, DE 14 DE OUTUBRO DE 2025

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.104, de 16 de setembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA Or) "Amazônia: Patrimônio dos Brasileiros\*\* ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 LEI N° 1104, DE 16 DE SETEMBRO DE 2016

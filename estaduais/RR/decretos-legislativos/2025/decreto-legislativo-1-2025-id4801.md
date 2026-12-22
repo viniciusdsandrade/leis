@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1, de 28 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ $l ASSEMBLEIA LEGiSI.AVIVA no ESTADO DZ RORAIMA lil:$1==11n
 
 DECRETOLEGISLATIVON.OO1/2025

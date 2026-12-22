@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 431, de 27 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORASM. "Amaiônia: Patrimônio dos Brasileiros"
 
 LEI N° 431 DE 27 DE ABRIL DE 2004

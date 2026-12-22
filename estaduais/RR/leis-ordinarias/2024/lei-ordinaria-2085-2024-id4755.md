@@ -13,60 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.085, de 16 de dezembro de 2024
 
-SEI/GRR - 15662015 - Leí Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+IVI 12124, 19:73 SEI/GRR - 15662015 - Lei Ordinária
 
 Estado de Roraima
 
-", ~.'!3€%'zrzmghÜÜSKO :- "« Dispõe sobre o incentivo à citação de Consórcios Intermunicipais Agropecuárias - Parceiro do Agro - no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERN.A.DORDO ESTADO DE RORAIMA:
+LEI N° 2.085, DE 16 DE DEZEMBRO DE 2024.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciona a :;eguinte Leí;
+Dispõe sobre o incentivo à criação de Consórcios Intermunicipais Agropecuários - Parceiro do Agro - no estado de Roraima.
 
-'"'-'."'-;.; ..=.::.:=.5i.:e .:e::.= =H:.à=:E;::, ::=H=L.'=:H.'-,;;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-:E l flui ipnu: m::"lH:HHl:l ::u: ::iãHEHn m: :=%=Ei:a=:::=: n : desta leí, quando constO Colcon;3rme as exigência Agmpecuário será reconhecido pelo estado, para os Hms
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-de municípjos, o 9 tivO do nsorcl=imbio d:infom ações euaae:)cução de ações comp:sisao com associações
+**Art. 1º** Esta lei dispõe sobre o incentivo à criação de consórcios intermunicipais agropecuários denominados Parceiro do Agro, visando ao fortalecimento do setor no estado de Roraima.
 
-Ad. 3' São diretrizes da criação de Consórcios Intermunicipais Agropecuários:
+**Parágrafo único.** Os consórcios constituídos nos termos desta lei objetivam a convergência de esforços na busca do máximo de aproveitamento dos recursos humanos, técnicos e financeiros já existentes nos municípios consorciados, ampliando mercados e gerando empregos e renda para o setor agropecuário do estado de Roraima.
 
-desenvolvimento e íon=lec mento do Setora©opecuário do estado do Roianna; política:; Públicas eln prol do
+**Art. 2º** Considera-se Consórcio Intermunicipal Agropecuário, para os efeitos desta lei, a pessoa jurídica formada por municípios, devidamente constituída na forma da legislação, com a finalidade de executar políticas públicas de interesse agropecuário comum.
 
-ii - promoção de boaspráticas na fabricação de produtos artesanais;
+**§ 1º** O Consórcio Intermunicipal Agropecuário será reconhecido pelo estado, para os fins desta lei, quando constituído conforme as exigências legais.
 
-para a melhoria coilínuomes sis:educaçoo.S?etária e à qualiâcação técnica ejn boas piráticas agropecuárias
+**§ 2°** O Consórcio Intermunicipal Agropecuário poderá realizar composição com associações de municípios, objetivando o intercâmbio de informações e a execução de ações conjuntas.
 
-qualidade dos ali IV t parceria dos municípios consorcíados com o estado de Roraima, visando à sanidade e à
+**Art. 3º** São diretrizes da criação de Consórcios Intermunicipais Agropecuários:
 
-desenvolvimento SustentávelP foiJhlechnto fode pequena.e média prodPomaeilídades p;ara promoção do
+I - planejamento, implementação e gestão compartilhada de políticas públicas em prol do desenvolvimento e fortalecimento do setor agropecuário do estado do Roraima;
 
-httPs:usei.rr.gov.br/sei/contraladar.Php?acao=documentQ.imprimiLweb&acao.origem=arvore.Visualizar&iddocumento=1 721 5560&infrasistem. .. 1/2
+II - promoção de boas práticas na fabricação de produtos artesanais;
 
-v/ 14/Z+, 'l tJ:1 3 --.,.-
+III - fomento à educação sanitária e à qualificação técnica em boas práticas agropecuárias para a melhoria contínua dos sistemas produtivos;
 
-n:l:;:::.Ê:l.lilH:j;u:=;ã i$ i:: f';:::,J'u:u:!:. : de Consór cjo Intemlu 4ciConstítupecoáretivos de interesse comum possíveis de !;irem executadospor meio
+IV - parceria dos municípios consorciados com o estado de Roraima, visando à sanidade e à qualidade dos alimentos;
 
-1 - Cooperação e compartilha mento d a infraestrutura administrativa e técnica:
+V - compartilhamento de experiências e responsabilidades para promoção do desenvolvimento sustentável e fortalecimento da pequena e média produção; e
 
-qualidade dos prole topromoção, elaboração e coordenação de ações, proletos e programas para garantia da
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215560&infra\_sistem... 1/2
 
-111- prevenção e Combate à Êaude económica e ã clandestinidade;
+Iu 1c124, 19:13 SEI/GRR - 15662015 - Lei Ordinária
 
-IV - ampliação do comércio de produtos agrícolas e agroindustriait;;
+VI - estímulo à formalização das agroindústrias, ao comércio formal municipal e intermunicipal e à ampliação do mercado consumidor dos produtos agrícolas, agroindustriais e agroecológicos do estado de Roraima.
 
-V - incremento da geração de empregos e renda e Valorização da mão de o bra no campo; e
+**Art. 4°** Constituem objetivos de interesse comum possíveis de serem executados por meio de Consórcio Intermunicipal Agropecuário:
 
-VI - ampliação da produção e do Comérciode produtos livres de agrotóxjcn S
+I - cooperação e compartilhamento da infraestrutura administrativa e técnica;
 
-Art. 5' Esta lei entra em Vigor na data de sua publicação.
+II - promoção, elaboração e coordenação de ações, projetos e programas para garantia da qualidade dos produtos agropecuários;
+
+III - prevenção e combate à fraude econômica e à clandestinidade;
+
+IV - ampliação do comércio de produtos agrícolas e agroindustriais;
+
+V - incremento da geração de empregos e renda e valorização da mão de obra no campo; e
+
+VI - ampliação da produção e do comércio de produtos livres de agrotóxicos.
+
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-«áHUSh,., ,. ?':n=n?:=;i:x:.:==:::vzl;fu, 8;1zEn:--- conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-informando o código verificador If;587870 e o código 1310].0003ÕÕÕ/2024.04
+Governador do Estado de Roraima
 
-15662015v2
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronies
 
-httPs://sei.rr.gov.br/sel/controlador.Php?acao=documento.imprimiLweb&acao.origem=arvore.Visualizar&iddocumento=1 721Í;560&infrasistem. .. 2/2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15587870 e o código CRC 57FB5251.
+
+13101.0003000/2024.04 15662015v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215560&infra\_sistem... 2/2

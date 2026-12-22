@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 114, de 04 de novembro de 2025
 
-9K ASSEMBI.EIA i,EGisi.ATiçA DO ESTADO DE RORAiMA lil:«'iã cora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON'114/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1- Roraima
 
-Concedeo título de Cidadão Benemérito do estado de ]toraima ao Coronel aviador Paulo Fernando Pereira Caliari e ao suboâicial Bruno Lopes Moratis.
+DECRETO LEGISLATIVO N°114/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede o título de Cidadão Benemérito do estado de Roraima ao Coronel aviador Paulo Fernando Pereira Caliari e ao suboficial Bruno Lopes Morais.
 
-Art. ]' Fica concedido o título de Cidadão Benemérito do estado dle Roraima. nos termos da Lei Estadual n. 061, de 13 de janeiro de 1994, aos seguintesmilitares da Base Aérea de Boa Vista:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Coronel Aviador Paulo Fumando Pereira Caliari; 11- Suboíicial Bruno Lopes Morais.
+**Art. 1°** Fica concedido o título de Cidadão Benemérito do estado de Roraima, nos termos da Lei Estadual n. 061, de 13 de janeiro de 1994, aos seguintes militares da Base Aérea de Boa Vista:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali2=ação de Sessão Especial para entrega da homenagem constante do presente instrumento normativo.
+1 - Coronel Aviador Paulo Fernando Pereira Caliari;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+II - Suboficial Bruno Lopes Morais.
 
-Palácio Antânio Augusto Martins, 04 de noç'ombro de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da homenagem constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Pane(95) z1009-5500/5501 .4LE-RR na internet: httDs://al.iT.leg.br/.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 04 de novembro de 2025.
+
+Deputado Estadeal SOLDADO SAMPAIO Presidente da Assem eia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

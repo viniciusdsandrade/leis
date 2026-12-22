@@ -13,48 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.255, de 14 de outubro de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.255, DE 14 DE OUTUBRO DE 2025
+= -
 
-Dispõe sobre a permanência de ambulância nos locais de realização de provas para vestibulares, seleções, concursos públicos ou privados e demais eventos similares, no âmbito do estado de Roraima,e dá outras providências.
+Estado de Roraima
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. IQ As entidades responsáveis pela organização e/ou realização de vestibulares, seleções, concursos e demais eventos similares que iiglutinem no mesmo local 1000 ou mais pessoas,deverão manter no local de realizaçãodo evento, às suas expensas, equipe médica e ambulância para atendimentos e ocorrências médicas.
+LEI Nº 2.255, DE 14 DE OUTUBRO DE 2025.
 
-$le A disponibilidade da ambulância é a mesma que o período de realizaçãodo evento, devendo a sua permanênciaanteceder meia hora antes da aberturados portões no dia das provas e permanecermeia hora após o encerramento, posicionando-se em local estratégico, com facilidade de acesso e locomoção.
+Dispõe sobre a permanência de ambulância nos locais de realização de provas para vestibulares, seleções, concursos públicos ou privados e demais eventos similares, no âmbito do estado de Roraima, e dá outras providências.
 
-Art. 2e Paraos efeitos desta lei, a ambulânciacorresponderá a vekulo terrestre destinado ao atendimento e transporte de pacientes de alto risco em emergências pré-hospitalares e/ou de transporte enter-hospitalarque necessitem de cuidados médicos intensivos, inclusive com os materiais, equipamentos e medicamentos obrigatórios, conforme definido nas normas para eslEafinalidade, regulamentadas pelo Ministério da Saúde.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-**Parágrafo único.** Os veículos utilizados na atividade prevsta por esta lei,. além de dispor de sinais identificadores, deverão contar com equipamentos médicos necessários para a manutenção da vida e atender às condições mínimas destinadas ao transporte enter- hospitalar e ao atendimento pré-hospitalair
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e A equipe médica deverá ser composta por, no mínimo:
+**Art. 1º** As entidades responsáveis pela organização e/ou realização de vestibulares, seleções, concursos e demais eventos similares que aglutinem no mesmo local 1000 ou mais pessoas, deverão manter no local de realização do evento, às suas expensas, equipe médica e ambulância para atendimentos e ocorrências médicas.
 
-l - l (um) médico intervencionista, responsável pelo atendimento médico necessário à reanimação e estabilizaçãodo paciente no local do evento e durante o transporte;
+$1° A disponibilidade da ambulância é a mesma que o período de realização do evento, devendo a sua permanência anteceder meia hora antes da abertura dos portões no dia das provas e permanecer meia hora após o encerramento, posicionando-se em local estratégico, com facilidade de acesso e locomoção.
 
-ll - l (um) enfermeiro assistencial, responsável pelo atendimento de enfermagem necessário à reanimação e estabilização do paciente no loc:aldo evento
+**Art. 2º** Para os efeitos desta lei, a ambulância corresponderá a veículo terrestre destinado ao atendimento e transporte de pacientes de alto risco em emergências pré-hospitalares e/ou de transporte inter-hospitalar que necessitem de cuidados médicos intensivos, inclusive com os materiais, equipamentos medicamentos obrigatórios, conforme definido nas normas para esta finalidade, regulamentadas pelo Ministério da Saúde.
 
-Lei Grdlnária CASA Clyil/[)ATL/LEGi$LATlyC) 197ü3799 SEÊ 13]01.BGB2649/2025.:81 / Pg. l
+**Parágrafo único.** Os veículos utilizados na atividade prevista por esta lei, além de dispor de sinais identificadores, deverão contar com equipamentos médicos necessários para a manutenção da vida e atender às condições mínimas destinadas ao transporte inter- hospitalar e ao atendimento pré-hospitalar.
 
-e durante o transporte;
+**Art. 3º** A equipe médica deverá ser composta por, no mínimo:
 
-lll - l(um) condutor de vekulo de urgência. $le Os profissionais da equipe médica que trata a presente lei deverão estar habilitadose inscritos nos órgãos profissionaiscompetentes,na forma da legislação vigente
+1 - 1 (um) médico intervencionista, responsável pelo atendimento médico necessário à reanimação e estabilização do paciente no local do evento e durante o transporte;
 
-Art. 4e A entidade organizadora e/ou realizadora do evento será responsabilizada pelos danos decorrentes do não cumprimento das exigências previstas nesta lei.
+II - 1 (um) enfermeiro assistencial, responsável pelo atendimento de enfermagem necessário à reanimação e estabilização do paciente no local do evento
 
-Art. 5e O Poder Executivo estadual regulamentará esta lei no que couber.
+Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 19703799 SEI 13101.0002649/2025.81 / pg. 1 e durante o transporte;
 
-Art. 6QEsta lei entrará em vigor na data de sua publicação
+III - 1 (um) condutor de veículo de urgência.
 
-PalácioSenador HélioCampos/RR,14 de outubro de 2021i
+**§1°** Os profissionais da equipe médica que trata a presente lei deverão estar habilitados e inscritos nos órgãos profissionais competentes, na forma da legislação vigente.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** A entidade organizadora e/ou realizadora do evento será responsabilizada pelos danos decorrentes do não cumprimento das exigências previstas nesta lei.
 
-=T'' Documento assinado eletronicamente por Antonio eÊeií8ná€8 Denarium, Governador do Estado de Roraima, em 14/10/2025,às 16:42, conforme Art. 5e, Xlll, ''b'', do Decreto N9 27.971-E/2019.
+**Art. 5º** O Poder Executivo estadual regulamentará esta lei no que couber.
 
-@ A autenticidade do documento pode ser conferida no endereç.o informando o código veríficador 19679479 e o código CRC C86B15B7. '
+**Art. 6º** Esta lei entrará em vigor na data de sua publicação.
 
-13101.000264 9/2025.81 19703799v2
+Palácio Senador Hélio Campos/RR, 14 de outubro de 2025.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATiyC} 19703799 $EI 13]01.0CQ2649/202$.ê11/ P9. 2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinatura eletrônica
+
+16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19679479 e o código CRC C86B15B7.
+
+13101.0002649/2025.81 19703799v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703799 SEI 13101.0002649/2025.81 / pg.2

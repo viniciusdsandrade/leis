@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 818, de 10 de agosto de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros IP
 
 LEI N" 818, DE 10 DE AGOSTO DE 2011.

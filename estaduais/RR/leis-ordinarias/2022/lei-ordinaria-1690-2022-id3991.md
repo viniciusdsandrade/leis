@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.690, de 21 de junho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.690, DE 21 DE JUNHO DE 2022

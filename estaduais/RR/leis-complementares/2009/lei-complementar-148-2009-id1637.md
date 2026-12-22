@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 148, de 15 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 148 DE 15 DE JULHO DE 2009. La
 
 "Altera a Lei Complementar n° 142, de 29 de 0Y. dezembro de 2008, e os seus Anexos, que dispõe 24 sobre a Organização do Quadro de Pessoal e o .° Plano de Carreira dos Servidores do Poder ¡g Judiciário do Estado, e dá outras providências".

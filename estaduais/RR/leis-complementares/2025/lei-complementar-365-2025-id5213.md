@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 365, de 31 de dezembro de 2025
 
-Estado de Rorafma 'Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE.[ CONtltl;H:MUVUMN' ..réis , DX \*3.t D.E nXZEl\'lance l)E 20z5
+Estado de Roraima
 
-Altera a Lei Complementa N' 309, de 2i; de jmeiro de 2022. que rçguiamentaa Indenizaçãode R:is:code Vida (IRV), prevista no incisa XTITdo ait. 7' da l,ei Complementa n' 224, de 28 de janeiro de 2014, que dispõe sobre o Sistema Remuneratório dclsMilitnes doEstado d-eRoraima, por meio de subsídio, e dá aulas providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERN'AI)CIR. 1)o ESTAI)O ])E R.ORAlj\lA: seguinte Lei: Faço saber que a AssembleiaLegislativa aprovou e eu sancÍonoa
+LEI COMPLEMENTARN° 365 , DE 31 DE DEZEMBRO DE 2025.
 
-redução: Art. !o O an. 2' da Lei n' 309 de 25 de janeiro de 2022, pesa a viÊlora' çan] a seguinte
+Altera a Lei Complementar N° 309, de 25 de janeiro de 2022, que regulamenta a Indenização de Risco de Vida (IKV), prevista no inciso XIII do art. 7º da Lei Complementar n° 224, de 28 de janeiro de 2014, que dispõe sobre o Sistema Remuneratório dos Militares do Estado de Roraima, por meio de subsídio, e dá outras providências.
 
-"Art. 2' A Indeúzação de Risco de Vida (IRV) üim fi]=adaem R$ ] 5Qann (mil e quinhentos reais). ' ''" "'''" '-' --" '''v-.',vv $l'REVOGADO [...]" wa)
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Fica revogado o $]' do artigo 2' da Lei n' 309, de 25 dejaneiro de 2022.
+**Art. 1°** O art. 2º da Lei n° 309 de 25 de janeiro de 2022, passa a vigorar com a seguinte redação:
 
-Art. 3' Esta leí complementar passa a vigorar a partir do día I' dejaneirc. de 2026.
+"Art. 2º A Indenização de Risco de Vida (IRV) fica fixada em R$ 1.500,00 (mil e quinhentos reais).
 
-Palácio Senador}[élio Campos/]tR, 31. de dezembro de 2025
+**§ 1°** REVOGADO [..]" (NR)
 
-Govemador do ]llstado de Roraima
+**Art. 2º** Fica revogado o §1° do artigo 2º da Lei n° 309, de 25 de janeiro de 2022...
+
+**Art. 3º** Esta lei complementar passa a vigorar a partir do dia 1° de janeiro de 2026.
+
+Palácio Senador Hélio Campos/RR, 31 de dezembro de 2025.
+
+(assinatura eletrónica) ANTONIO DENARIUM Governador do Estado de Roraima

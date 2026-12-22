@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 28, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /"\* ' y' a V '',: \SSL\llUJ.IALl.(ilSLAIIVA DO LSIADO DL RORAIMA •r xfWs! . !i " \:iu/i'ii\t l'.>iii::i-'ii;>'i:.'- !'.|.:-i:.'i|.-. ^ \W/:. / -•íâ^Sfi&. \* fo/co do Povo
 
 EMENDA CONSTITUCIONAL N" 028, DE 06 DE DEZEMBRO DE 2011.

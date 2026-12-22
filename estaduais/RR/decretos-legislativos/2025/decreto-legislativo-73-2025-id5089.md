@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 73, de 26 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 9X ASSEMBLEIA LEGiSLATivA DO ESTADO UE RORAiMA IBiiiii !==!elmo
 
 DECRETOLEGISLATIVON.073/2025

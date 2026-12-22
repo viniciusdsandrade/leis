@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.061, de 13 de junho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1061 DE 13 DE JUNHO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, cm favor do Fundo Especial do Poder Judiciário do Estado de Roraima, Crédito Especial, no valor global de RS 2.384.000,00 (dois milhões, trezentos e oitenta e quatro mil reais), para os fins que especifica.

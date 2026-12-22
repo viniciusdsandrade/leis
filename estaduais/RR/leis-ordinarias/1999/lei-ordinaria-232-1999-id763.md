@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 232, de 30 de setembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -^ü\* » i. p .
 
 LEIN2 232 de 30 de setembro de 1999

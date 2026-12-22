@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 220, de 30 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1!2-Jf&-2\114 18:26 000004 112
 
 EST ADO DE RORAIMA

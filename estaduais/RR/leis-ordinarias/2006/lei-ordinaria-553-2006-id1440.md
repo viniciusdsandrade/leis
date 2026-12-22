@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 553, de 30 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -3o^vo ^\*3 -e^.o)0^
 
 LEI N° 553 DE 30 DE JUNHO DE 2006.

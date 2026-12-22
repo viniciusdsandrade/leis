@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 22, de 13 de maio de 2025
 
-gX ASSEMBI.EIA i.EGiSI.ATavA DO ESTADO DE nORAiMA lil«:iÍI Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.022/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [il Roraima Assembleia Legislativa
 
-Concedea Comenda Orgullho de Roraima à engenheira agrânoma e pesquisadora Hyanameyka Evangelista de Lama Primo, que menciona, e dá outras ll-rovidências.
+DECRETO LEGISLATIVO N. 022/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIN'IA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima à
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, à engenheira agrânoma e pesquisadoraHyaname:/ka Evangelista de Limo Primo.
+Hyanameyka Evangelista de Lima Primo, que menciona, e dá outras providências.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, à engenheira agrônoma e pesquisadora Hyanameyka Evangelista de Lima Primo.
 
-Palácio Antõnio Augusto Martins, 1.3de maio de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima -- Brasi]. Fone (1)5)4009-5500/550] ALE-RR na internet: httos://al.rr.lea.br/.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 13 de maio de 2025.
+
+Deputado Esta SOLDADO SAMPAIO
+
+Presidente da Assem leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 199, de 20 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \^<\*^M\*
 
 ASSEMBLÉIA LESISLATIUfl / RORAIMA 24-flS0-2812 18:48 888489 1/3

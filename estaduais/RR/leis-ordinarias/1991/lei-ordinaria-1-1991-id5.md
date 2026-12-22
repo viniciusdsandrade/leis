@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1, de 26 de janeiro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f;jji:r-.;-u;rjf'i5-'ís'\*5e Tíwyrv
 
 9 \*

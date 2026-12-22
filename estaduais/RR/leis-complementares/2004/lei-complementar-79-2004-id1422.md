@@ -13,308 +13,369 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 79, de 18 de outubro de 2004
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 79 DE 18 DE OUTUBRO DE 2004
 
-"Altera a Lei Complementar n° 030, de 30 de junho de 1999, e n° 54, de 31 de dezembro de 2001, e da outras providencias."
+"Altera a Lei Complementar n° 030, de 30 de junho de 1999, e n° 54, de 31 de dezembro de 2001, e dá outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** O art. 37 da Lei Complementar n° 030, de 30 de junho de 1999, passa a vigorar com a seguinte redacao:
+**Art. 1°** O art. 37 da Lei Complementar n° 030, de 30 de junho de 1999, passa a vigorar com a seguinte redação:
 
-**Art. 37** O detalhamento da Estrutura Organizacional dos cargos de provimento em Comissao de Direcao, Chefia e Assessoramento, a nomenclatura, o quantitativo, os niveis de remuneracao e o quadro de remuneracao estao definidos nos Anexos I e 11 desta Lei Complementar.
+**Art. 37** O detalhamento da Estrutura Organizacional dos cargos de provimento em Comissão de Direção, Chefia e Assessoramento, a nomenclatura, o quantitativo, os níveis de remuneração e o quadro de remuneração estão definidos nos Anexos l e 1l desta Lei Complementar.
 
-**Art. 2°** Os artigos a seguir elencados da Lei Complementar n° 54, de 31 de dezembro de 2001, passam a vigorar acrescidos de novos dispositivos, com as seguintes redacOes:
+**Art. 2°** Os artigos a seguir elencados da Lei Complementar n° 54, de 31 de dezembro de 2001, passam a vigorar acrescidos de novos dispositivos, com as seguintes redações:
 
-Art 3° IaV - reserva tecnica, corresponde as reservas matematicas totais acrescidas do superavit ou deficit, tem valor equivalente ao ativo liquido do plano, ou seja, parcela do ativo do Regime Proprio de Previdencia Estadual destinada a cobertura dos beneficios previdenciarios; (NR) VII a IX -
+**Art. 3°** laV -..
 
-X - remuneracao de contribuicao, parcela da remuneracao, do subsldio ou do provento recebido pelo participante ou beneficiario, ai considerado o abono anual, sobre a qual incide o percentual de contribuicao ordinaria para o plano de custeio, assim entendido o vencimento do cargo efetivo, acrescido das vantagens pecuniarias permanentes estabelecidas em lei, os adicionais de carater individual o valor da funcao de confianca ou do cargo em comissao, mediante opcao por ele exercida, ou quaisquer outras vantagens a incorporadas, exceto:
+VI - reserva técnica, corresponde às reservas matemáticas totais acrescidas do superávit ou déficit, tem valor equivalente ao ativo líquido do plano, ou seja, parcela do ativo do Regime Próprio de Previdência Estadual destinada à cobertura dos benefícios previdenciários; (NR) VII a IX -....
 
-a) as diarias de viagem;
+X - remuneração de contribuição, parcela da remuneração, do subsídio ou do provento recebido pelo participante ou beneficiário, ai considerado o abono anual, sobre a qual incide o percentual de contribuição ordinária para o plano de custeio, assim entendido o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, os adicionais de caráter individual o valor da função de confiança ou do cargo em comissão, mediante opção por ele exercida, ou quaisquer outras vantagens já incorporadas, exceto:
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAUNAA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb I - 14/10/2004 14:51:06
+a) as diárias de viagem;
 
-b) a ajuda de custo em razao de mudanca de sede;
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
 
-c) a indenizacao de transporte;
+Lebb I-14/10/200414:51:06 Coragem de mudar
 
-d) o salario-familia;
+b) a ajuda de custo em razão de mudança de sede;
 
-e) o auxilio-alimentacao;
+c) a indenização de transporte;
 
-f) o auxilio-creche; e
+d) o salário-familia;
 
-g) o abono de permanencia; (NR)
+e) o auxílio-alimentação; f o auxilio-creche; e
 
-XI -
+g) o abono de permanência; (NR)
 
-XII - percentual de contribuicao ordinaria, expressao percentual calculada atuarialmente considerada necessaria e suficiente ao custeio ordinario do plano de beneficlos mediante a sua incidencia sobre a remuneracao de contribuicao; (NR)
+XI - .....
 
-**Art. 6°** A remuneracao de contribuicao correspondera as verbas de carater permanente integrantes da remuneracao ou do subsidio dos participantes, ou equivalentes valores componentes dos proventos ou pensoes, conforme definidas em lei. (NR)
+XII - percentual de contribuição ordinária, expressão percentual calculada atuarialmente considerada necessária e suficiente ao custeio ordinário do plano de benefícios mediante a sua incidência sobre a remuneração de contribuição; (NR)
 
-**§ 1°** Sujeitam-se ao regime do que dispoe o caput as parcelas de carater temporario ja incorporadas, na forma da legislacao vigente, as verbas que comporao os proventos de aposentadoria. (NR)
+**Art. 6º** A remuneração de contribuição corresponderá às verbas de caráter permanente integrantes da remuneração ou do subsídio dos participantes, ou equivalentes valores componentes dos proventos ou pensões, conforme definidas em lei. (NR)
 
-**§ 2°** Podera integrar a remuneracao de contribuicao a parcela percebida pelo servidor em decorrencia do exercicio de cargo em comissao ou funcao de confianca, mediante opcao por ele exercida, para efeito de calculo de beneficio a ser concedido com fundamento no
+**§ 1°** Sujeitam-se ao regime do que dispõe o caput as parcelas de caráter temporário já incorporadas, na forma da legislação vigente, às verbas que comporão os proventos de aposentadoria. (NR)
 
-art. 40 da Constituicao Federal, respeitada, em qualquer hipatese, a limitacao estabelecida no § 2° do citado artigo. (AC)
+**§ 2°** Poderá integrar a remuneração de contribuição a parcela percebida pelo servidor em decorrência do exercicio de cargo em comissão ou função de confiança, mediante opção por ele exercida, para efeito de cálculo de beneficio a ser concedido com fundamento no Art. 40 da Constituição Federal, respeitada, em qualquer hipótese, a limitação estabelecida no § 2° do citado artigo. (AC)
 
 Art. 20.
 
-I - quanto ao participante:
+1 - quanto ao participante:
 
-a) e 17) c) 1 - sessenta anos de idade e trinta e cinco de contribuicao, se homem, e cinquenta e cinco anos de idade e trinta de contribuicao, se mulher, com proventos calculados na forma do art. 64-A, e seus paragrafos, desta Lei Complementar; (NR)
+a) e b) …....
+
+c) ......
+
+1 - sessenta anos de idade e trinta e cinco de contribuição, se homem, e cinquenta e cinco anos de idade e trinta de contribuição, se mulher, com proventos calculados na forma do art. 64-A, e seus parágrafos, desta Lei Complementar; (NR)
 
 II - quanto ao dependente:
 
-a) pensao por morte; (NR)
+a) pensão por morte; (NR)
 
-**Art. 21.** A aposentadoria por invalidez permanente sera devida ao participante que, estando ou nao em gozo de auxilio-doenca, ,for considerado incapaz e insuscetivel de reabihtacao para o exercicio de atividade no orgao ou entidade a que se vincule, ensejando o pagamento de proventos a esse Titulo, calculados conforme o art. 64-A e seus paragrafos, desta Lei Complementar, enquanto o participante, permanecer nesse estado. (NR)
+**Art. 21.** A aposentadoria por invalidez permanente será devida ao participante que, estando ou não em gozo de auxilio-doença, for considerado incapaz e insuscetível de reabilitação para o exercício de atividade no órgão ou entidade a que se vincule, ensejando o pagamento de proventos a esse Título, calculados conforme o art. 64-A e seus parágrafos, desta Lei Complementar, enquanto o participante permanecer nesse estado. (NR)
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVERNO DE RORAINIA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb I- 14/10/2004 14:51:06
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Lebb I - 14/10/2004 14:51:06 Coragem de mandar
 
-**Art. 26.** O participante sera automaticamente aposentado aos setenta anos de idade, com proventos proporcionais ao tempo de contribuicao, calculados conforme o art. 64-A e seus paragralbs, desta Lei Complementar. (NR) §§ 1° e 2°
+**Art. 26.** O participante será automaticamente aposentado aos setenta anos de idade, com proventos proporcionais ao tempo de contribuição, calculados conforme o art. 64-A e seus parágrafos, desta Lei Complementar. (NR) S$ 1ºe 2°
 
-**Art. 27.** A aposentadoria por tempo de contribuicao ou voluntaria, desde que cumprido o tempo mthimo de dez anos de efetivo exercicio no servico pnblico e cinco anos no cargo efetivo em que se dara a aposentadoria, sera devida ao participante, com proventos calculados na forma do art. 64-A, e seus §§, desta Lei Complementar: (NR)
+**Art. 27.** A aposentadoria por tempo de contribuição ou voluntária, desde que cumprido o tempo mínimo de dez anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, será devida ao participante, com proventos calculados
 
-I - aposentadoria por tempo de contribuicao, aos sessenta anos de idade e trinta e cinco de contribuicao, se homem, e cinquenta e cinco anos de idade e trinta de contribuicao, se mulher; e (NR)
+- aposentadoria por tempo de contribuição, aos sessenta anos a dade e trinta e cinco de contribuição, se homem, e cinquenta e cinco
 
-II - aposentadoria por idade, aos sessenta anos de idade, se homem, e sessenta anos de idade, se mulher, com proventos proporcionais ao tempo de contribuic'ao. (NR)
+II - aposentadoria por idade, aos sessenta anos de idade, se homem, ‹ sessenta anos de idade, se mulher, com proventos proporcionais ao tempo de contribuição. (NR)
 
-Art 30. O auxilio-doenca consiste em renda mensal correspondente ao valor da remuneracao de contribuicao do participante, sendo devido a contar do decimo sexto dia do afastamento a esse titulo, sobre ela incidindo o percentual de contribuicao ordinaria. (NR)
+**Art. 30.** O auxílio-doença consiste em renda mensal correspondente ao valor da remuneração de contribuição do participante, sendo devido a contar do décimo sexto dia do afastamento a esse título, sobre ela incidindo o percentual de contribuição ordinária. (NR)
 
-**Art. 37.** 1`) sC 2° Quando o pai e a mae forem participantes, ambos tem direito ao salario-familia. (NR)
+Art. 37.
 
-**Art. 44** Paragrafo anico. O valor da cota sera corrigido a partir das mesmas datas e pelos mesmos indices aplicados aos beneficios de salario- famllia devido pelo regime ge•al de p•evidencia social. (AC)
+$ 2° Quando o pai e a mãe forem participantes, ambos têm direito ao salário-família. (NR)
 
-**Art. 52.** Paragrafo anico. A pensao por morte sera igual ao valor da totalidade dos proventos percebidos pelo servidor na data anterior a do Obito ou ao valor da totalidade da remuneracao de contribuicao percebida pelo servidor no cargo efetivo na data anterior a do abito, caso em atividade; em ambos os casos ate o limite maximo estabelecido para os beneficios do Regime Geral de Previdencia Social, acrescido de 70% (setenta por cento) da parcela excedente a esse limite. (AC)
+Art. 44.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERSO RORAu,AA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 earkgem Lebb I - 14/10/2004 14:51:06
+**Parágrafo único.** O valor da cota será corrigido a partir das mesmas datas e pelos mesmos indices aplicados aos beneficios de salário-família devido pelo regime geral de previdência social. (AC)
 
-**Art. 63.** Os beneficios devidos aos participantes e as respectivas pensaes serao calculados na forma do art. 64-A, e seus §§, desta Lei Complementar, conforme o caso: (NR)
+Art. 52.
 
-I-
+**Parágrafo único.** A pensão por morte será igual ao valor da totalidade dos proventos percebidos pelo servidor na data anterior à do óbito ou ao valor da totalidade da remuneração de contribuição percebida pelo servidor no cargo efetivo na data anterior à do óbito, caso em atividade; em ambos os casos até o limite máximo estabelecido para os beneficios do Regime Geral de Previdência Social, acrescido de 70% (setenta por cento) da parcela excedente a esse limite. (AC)
 
-II - aposentadoria compulsoria, proporcional ao tempo de contribuicao. (NR)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb I-14/10/2004 14:51:06
 
-III -
+**Art. 63.** Os beneficios devidos aos participantes e as respectivas pensões serão calculados na forma do art. 64-A, e seus §§, desta Lei Complementar, conforme o caso: (NR) 1 - ....
 
-IV - pensao por morte, correspondente aos beneficios que seriam devidos ao participante, em cada caso, observado o art. 52 e seu paragrafo unico. (NR) § 0
+II - aposentadoria compulsória, proporcional ao tempo contribuição. (NR)
 
-**§ 1°-A.** A parcela percebida pelo servidor, em decorrencia do exercicio do cargo em comissao ou funcao de confianca, somente integrara a remuneracao de contribuicao mediante opcao por ele exercida, na forma do paragrafo segundo do artigo 6° e § 2° do artigo 64-A, respeitada, em qualquer Inpatese, a limitacao estabelecida no § 2° do
+III-….
 
-art. 40 da Constituicao FederaL (AC) §§ 2 e 4°
+IV - pensão por morte, correspondente aos beneficios que seriam devidos ao participante, em cada caso, observado o art. 52 e seu
 
-**Art. 64.** Para calculo dos beneficios, sera considerada a rernuneracao de contribuicao de que trata o art. 6° desta Lei Complementar. (NR)
+parágrafo único. (NR)
 
-**Art. 64-A.** Para calculo dos proventos de aposentadoria, serao consideradas as remuneracoes utilizadas como base para as contribuicaes do servidor a Regimes Proprios de Previdencia e ao Regime Geral de Previdencia, na forma da lei. (AC) § I° As remuneracoes consideradas no calculo do valor inicial dos proventos terao os seus valores atualizados, mes a mes, de acordo com a variacao integral do indice fixado para a atualizacao dos salarios- de-contribuicao considerados no calculo dos beneficios do Regime Geral de Previdencia. (AC) 2° Podera integrar a remuneracao de contribuicao a parcela percebida pelo servidor em decorrencia do exercicio de cargo em comissao ou funcao de confianca, mediante opcao por ele exercida, respeitada, em qualquer hipotese, a limitacao estabelecida no § 2° do
+§1°.
 
-art. 40 da Constituicao FederaL (AC)
+**§ 1°-A.** A parcela percebida pelo servidor, em decorrência do exercício do cargo em comissão ou função de confiança, somente integrará a remuneração de contribuição mediante opção por ele exercida, na forma do parágrafo segundo do artigo 6º e § 2° do artigo 64-A, respeitada, em qualquer hipótese, a limitação estabelecida no § 2º do Art. 40 da Constituição Federal. (AC) §$ 2 e 4°
 
-**§ 3°** Na hipotese da nao-instituicao de contribuicao para o Regime PrOprio de Previdencia Estadual durante o periodo referido no caput, considerar-se-a como base de calculo dos proventos a remuneracao do servidor no cargo efetivo no mesmo periodo. (AC)
+**Art. 64.** Para cálculo dos benefícios, será considerada a remuneração de contribuição de que trata o art. 6° desta Lei Complementar. (NR)
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE WRAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb I - 14/10/2004 14:51:06
+**Art. 64-A.** Para cálculo dos proventos de aposentadoria, serão consideradas as remunerações utilizadas como base para as contribuições do servidor a Regimes Próprios de Previdência e ao Regime Geral de Previdência, na forma da lei. (AC)
 
-**§ 4°** Os valores de remuneracao considerados no caput serao devidamente atualizados, na forma da lei. (AC)
+**§ 1º** As remunerações consideradas no cálculo do valor inicial dos proventos terão os seus valores atualizados, mês a mês, de acordo com a variação integral do índice fixado para a atualização dos salários-de-contribuição considerados no cálculo dos beneficios do Regime Geral de Previdência. (AC)
 
-**Art. 64-B.** E assegurado o reajustamento dos beneficios para preservar-lhes, em carater permanente, o valor real, conforme criterios estabelecidos em lei. (AC)
+**§ 2°** Poderá integrar a remuneração de contribuição a parcela percebida pelo servidor em decorrência do exercício de cargo em comissão ou função de confiança, mediante opção por ele exercida, respeitada, em qualquer hipótese, a limitação estabelecida no § 2° do Art. 40 da Constituição Federal. (AC)
 
-**Art. 68.** A remuneracao e o subsidio dos ocupantes de cargos, fancoes e empregos pablicos da administracao direta, autarquica e fundacional, dos membros de qualquer dos Poderes do Estado, dos detentores de mandato eletivo e dos demais agentes politicos; e os proventos, pensoes ou outra especie remuneratoria, percebidos cumulativamente ou nao, incluidas as vantagens pessoais ou de qualquer outra natureza, ntio poderao exceder, nos Estados, o subsidio mensal do Governador, no ambito do Poder Executivo; o subsidio dos Deputados Estaduais, no ambito do Poder Legislativo: e o subsidio dos Desembargadores, do Tribunal de Justica, limitado a noventa inteiros e vinte e cinco centesimos por cento da remuneracao mensal do Ministro do Supremo Tribunal Federal, no ambito do Poder Judiciario, aplicavel esse limite aos membros do Ministerio Pablico, aos Procuradores e aos Defensores Pahlicos. (NR) Pardgrafo unico. Aplica-se o limite fixado no caput a soma total dos proventos de aposentadoria, reserva remunerada ou reforma, inclusive quando decorrentes da acumulacao de cargos ou empregos pblicos, bem como, de outras atividades sujeitas a contribuicao para o Regime Geral de Previdencia, e ao montante resultante da adicdo de proventos de inatividade com remuneracao de cargo acumulavel na forma prevista no art. 37, inciso XVI, da Constituicao Federal e no art. 17, §§ 1° e 2°, dos Atos das Disposicoes Constitucionais Transitorias, de cargo em comissao declarado em lei de livre nomeacao e exoneracao; e de cargo eletivo. (NR)
+**§ 3°** Na hipótese da não-instituição de contribuição para o Regime Próprio de Previdência Estadual durante o periodo referido no caput, considerar-se-á como base de cálculo dos proventos a remuneração do servidor no cargo efetivo no mesmo periodo. (AC)
 
-**Art. 127.** § I° A avaliacao atuarial do Regime Proprio devera ser realizada por profissional ou empre,sa de atuaria regularmente inscritos no Instituto Brasileiro de Atuaria. (NR)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb | - 14/10/2004 14:51:06 Coragem de mudar
 
-**§ 2°** A avaliacao atuarial e as reavaliacoes subsequentes serao encaminhadas ao Ministerio da Previdencia Social, na forma da lei. (AC)
+**§ 4º** Os valores de remuneração considerados no caput serão devidamente atualizados, na forma da lei. (AC)
 
-**Art. 127-A.** A aliquota de contribuicao dos participantes em atividade para o custeio do Regime Proprio de Previdencia Estadual
+**Art. 64-B.** E assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei. (AC)
 
-C1 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 r.ovEallo INE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 1,1 1:1 ,ri rnru Lebb I - 14/10/2004 14:57:29
+**Art. 68.** A remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes do Estado, dos detentores de mandato eletivo e dos demais agentes políticos; e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder, nos Estados, o subsídio mensal do Governador, no âmbito do Poder Executivo; o subsídio dos Deputados Estaduais, no âmbito do Poder Legislativo; e o subsídio dos Desembargadores, do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento da remuneração mensal do Ministro do Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável esse limite aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos. (NR)
 
-correspondera a 11% (onze por cento), incidentes sobre a remuneracao de contribuicao de que trata o art. 6° desta Lei Complementar, a ser descontada e recolhida pelo orga'o ou entidade a que se vincule o servidor, inclusive em caso de cessao, hipotese em que o respectivo termo devera estabelecer o regime de transferencia dos valores de responsabilidade do servidor e do orgao ou entidade cessionaria. (AC)
+**Parágrafo único.** Aplica-se o limite fixado no caput à soma total dos proventos de aposentadoria, reserva remunerada ou reforma, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como, de outras atividades sujeitas à contribuição para o Regime Geral de Previdência, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma prevista no art. 37, inciso XVI, da Constituição Federal e no art. 17, §§ 1° e 2°, dos Atos das Disposições Constitucionais Transitórias, de cargo em comissão declarado em lei de livre nomeação e exoneração; e de cargo eletivo. (NR)
 
-**§ 1°** A cada ano, atendendo ao disposto na legislacdo federal, depois de aprovado pelo Conselho Estadual de Previdencia - CEP, estudo atuarial que indique a necessidade de revisdo da aliquota de que trata o caput. o Poder Executivo encaminhara a Assembleia Legislativa Estadual proposta para a sua revisao, com o objetivo de adequa-la a percentual que assegure o equilibrio atuarial e financeiro do Regime Proprio de Previdencia Estadual. (AC)
+**Art. 127.** .
 
-**§ 2°** As contribuicoes dos participantes em atividade sdo devidas mesmo que se encontrem sob o regime de disponibilidade ou gozo de beneficios. (AC)
+**§ 1°** A avaliação atuarial do Regime Próprio deverá ser realizada por profissional ou empresa de atuária regularmente inscritos no Instituto Brasileiro de Atuária. (NR)
 
-**§ 3°** Ate que possa ser regularmente exigida a contribuicao de que trata o caput, 90 (noventa) dias decorridos da data de publicacao desta
+**§ 2°** A avaliação atuarial e as reavaliações subsequentes serão encaminhadas ao Ministério da Previdência Social, na forma da lei. (AC)
 
-Lei Complementar. nos termos do art. 195, § 6° da Constituicao Federal, permanece devida a aliquota previdenciaria estabelecida pelo
+**Art. 127-A.** A alíquota de contribuição dos participantes em atividade para o custeio do Regime Próprio de Previdência Estadual
 
-art. 128 da Lei Complementar n° 054, de 31 de dezembro de 2001. (AC)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb l-14/10/200414:57:29 Coragem de mudar corresponderá a 11% (onze por cento), incidentes sobre a remuneração de contribuição de que trata o art. 6° desta Lei Complementar, a ser descontada e recolhida pelo órgão ou entidade a que se vincule o servidor, inclusive em caso de cessão, hipótese em que o respectivo termo deverá estabelecer o regime de transferência dos valores de responsabilidade do servidor e do órgão ou entidade cessionária. (AC)
 
-**Art. 127-B.** Incidira contribuicao sobre os proventos de aposentadorias e pensoes concedidas pelo Regime Proprio de Previdencia Estadual, com percentual igual ao estabelecido para os servidores titulares em atividade, conforme:
+**§ 1°** A cada ano, atendendo ao disposto na legislação federal, depois de aprovado pelo Conselho Estadual de Previdência - CEP, estudo atuarial que indique a necessidade de revisão da alíquota de que trata o caput, o Poder Executivo encaminhará à Assembléia Legislativa Estadual proposta para a sua revisão, com o objetivo de adequá-la a percentual que assegure o equilíbrio atuarial e financeiro do Regime Próprio de Previdência Estadual. (AC)
 
-I- 11% (onze por cento) sobre a parcela dos proventos de aposentadorias e pensOes, concedidas com base no Capitulo V do Titulo II da Lei Complementar n° 5-1, de 31 de dezembro de 2001, e nas Secoes II e III do Capitulo I do Titulo V desta Lei Complementar. que supere o limite maximo estabelecido para os beneficios do Regime Geral de Previdencia Social.
+**§ 2º** As contribuições dos participantes em atividade são devidas mesmo que se encontrem sob o regime de disponibilidade ou gozo de beneficios. (AC)
 
-II - 11% (onze por cento) sobre a parcela dos proventos de aposentadorias e pensOes de que tratam as Secoes I e IV do Capitulo I do Titulo V desta Lei Complementar que supere 50% (cinquenta por cento) do limite maximo estabelecido para os beneficios do Regime Geral de Previdencia Social. (AC)
+**§ 3º** Até que possa ser regularmente exigida a contribuição de que trata o caput, 90 (noventa) dias decorridos da data de publicação desta
 
-**Art. 127** C. A aliquota de contribuicao do Estado, suas autarquias e fundacoes, e demais entidades sob seu controle direto ou indireto correspondera a:
+Lei Complementar, nos termos do art. 195, § 6º da Constituição Federal, permanece devida a alíquota previdenciária estabelecida pelo Art. 128 da Lei Complementar n° 054, de 31 de dezembro de 2001. (AC)
 
-I - 14 % (catorze por cento) da totalidade da remuneracao de contribuicao dos participantes admitidos apos 90 (noventa) dias da
+**Art. 127-B.** Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo Regime Próprio de Previdência Estadual, com percentual igual ao estabelecido para os servidores titulares em atividade, conforme:
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ( urrr,riu oit• Lebb I -14/10/2004 14:57:29
+1 - 11% (onze por cento) sobre a parcela dos proventos de aposentadorias e pensões, concedidas com base no Capítulo V do Título II da Lei Complementar n° 54, de 31 de dezembro de 2001, e nas Seções II e III do Capítulo 1 do Título V desta Lei Complementar, que supere o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social.
 
-data de publicacao desta Lei Complementar: e (AC)
+II - 11% (onze por cento) sobre a parcela dos proventos de aposentadorias e pensões de que tratam as Seções I e IV do Capítulo I do Título V desta Lei Complementar que supere 50% (cinquenta por cento) do limite máximo estabelecido para os beneficios do Regime Geral de Previdência Social. (AC)
 
-II - 14% (catorze por cento), para o exercicio de 2004, da totalidade da remuneracao de contribuicao dos participantes admitidos ate 180 (cento e oitenta) dias da data de publicacao desta Lei Complementar, e de acordo com anexo imico da Lei Complementar n° 54. de 31 de dezembro de 2001. (AC) Paragrafo anico. Ate que possam ser regularmente exigidas as contribuicoes de que tratam os incisos I e II, 90 (noventa) dias decorridos da data de publicacao desta Lei Complementar, nos termos do art. 195,¢ 6°, da Constituicao Federal, permanece devida a aliquota previdenciaria estabelecida pelo 4° do art. 128 da Lei Complementar n° 054, de 31 de dezembro de 2001. (AC)
+**Art. 127** C. A alíquota de contribuição do Estado, suas autarquias e fundações, e demais entidades sob seu controle direto ou indireto corresponderá a:
 
-**Art. 128.** Fica criado o Fundo Previdenciario, de natureza contabil e carater permanente, para custear, na forma legal, as despesas previdenciarias relativas aos servidores admitidos a partir da data de publicacao desta Lei Complementar. (NR)
+1 - 14 % (catorze por cento) da totalidade da remuneração de contribuição dos participantes admitidos após 90 (noventa) dias da
 
-**§ 1°** O Fundo Previdenciario sera constituldo pelas seguintes receitas:
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb | - 14/10/2004 14:57:29
 
-I - contribuicoes previstas nos arts. 127 A e 127 B, no tocante aos servidores referidos no caput do presente artigo, e as previstas no inciso I do art. 127 C:
+data de publicação desta Lei Complementar; e (AC)
 
-II - de creditos oriundos da compensacao previdenciaria de que trata a
+II - 14% (catorze por cento), para o exercício de 2004, da totalidade da remuneração de contribuição dos participantes admitidos até 180 (cento e oitenta) dias da data de publicação desta Lei Complementar, e de acordo com anexo único da Lei Complementar n° 54, de 31 de dezembro de 2001. (AC)
 
-Lei Federal n° 9.796, de 05 de maio de 1999, no tocante aos servidores referidos no caput do presente artigo;
+**Parágrafo único.** Até que possam ser regularmente exigidas as contribuições de que tratam os incisos 1 e II, 90 (noventa) dias decorridos da data de publicação desta Lei Complementar, nos termos do art. 195, § 6°, da Constituição Federal, permanece devida a alíquota previdenciária estabelecida pelo § 4º do art. 128 da Lei Complementar n° 054, de 31 de dezembro de 2001. (AC)
 
-III - contribuicOes ou aportes extraordinarios, se apurada a necessidade por avaliacao atuarial. (NR)
+**Art. 128.** Fica criado o Fundo Previdenciário, de natureza contábil e caráter permanente, para custear, na forma legal, as despesas previdenciárias relativas aos servidores admitidos a partir da data de publicação desta Lei Complementar. (NR)
 
-**Art. 128-A.** Fica criado o Fundo Financeiro, de natureza conthbil e carater temporario, para custear, paralelamente aos recursos orcamentarios e as respectivas contribuicoes do Estado, dos participantes e dos beneficiarios, as despesas previdenciarias relativas aos participantes admitidos ate a data de publicacao desta Lei Complementar. (AC) § I° O Fundo Financeiro sera constituido pelas seguintes receitas: (AC)
+**§ 1°** O Fundo Previdenciário será constituído pelas seguintes receitas:
 
-I - do superavit gerado pela contribuica'o dos participantes e beneficthrios referidos no caput em relacao a despesa previdenciaria, enquanto a despesa previdenciaria fbr inferior ao montante arrecadado por essas contribuicoes; (AC)
+I - contribuições previstas nos arts. 127 A e 127 B, no tocante aos servidores referidos no caput do presente artigo, e as previstas no inciso 1 do art. 127 C;
 
-II - do superavit gerado pela contribuicao do Estado, suas autarquias e fundacoes e demais entidades sob seu controle, direto ou indireto, em relacao a contribuicao referente aos participantes admitidos ate a publicacao desta Lei Complementar, enquanto a despesa previdencthria for inferior as respectivas contribuicoes dos servidores
+Il - de créditos oriundos da compensação previdenciária de que trata a Lei Federal n° 9.796, de 05 de maio de 1999, no tocante aos servidores referidos no caput do presente artigo;
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 uswt:ent 171.dar Lebb I - 14/10/2004 14:57:29
+III - contribuições ou aportes extraordinários, se apurada a necessidade por avaliação atuarial. (NR)
 
-ativos, inativos e pensionistas do Estado e seus orgaos; (AC)
+**Art. 128-A.** Fica criado o Fundo Financeiro, de natureza contábil e caráter temporário, para custear, paralelamente aos recursos orçamentários e às respectivas contribuições do Estado, dos participantes e dos beneficiários, as despesas previdenciárias relativas aos participantes admitidos até a data de publicação desta Lei Complementar. (AC)
 
-III - de creditos oriundos da compensacao previdenciaria de que trata a Lei Federal n° 9.796, de 05 de maio de 1999, no tocante aos servidores referidos no caput do presente artigo; (AC)
+**§ 1°** O Fundo Financeiro será constituído pelas seguintes receitas:
 
-IV - do produto da alienacao de bens e direitos do Regime Proprio de Previdencia Estadual ou a este transferido pelo Estado; (AC)
+I - do superávit gerado pela contribuição dos participantes e beneficiários referidos no caput em relação à despesa previdenciária, enquanto a despesa previdenciária for inferior ao montante arrecadado por essas contribuições; (AC)
 
-V - de doacoes e legados; (AC)
+II - do superávit gerado pela contribuição do Estado, suas autarquias e fundações e demais entidades sob seu controle, direto ou indireto, em relação à contribuição referente aos participantes admitidos até a publicação Lei Complementar, enquanto a despesa previdenciária for inferior às respectivas contribuições dos servidores
 
-VI - de superavits obtidos pelo Regime Proprio de Previdencia Estadual instituido por esta Lei Complementar, obedecidas as normas da legislacao federal regente. (AC)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Coragem de mudar Lebb I - 14/10/2004 14:57:29
 
-**§ 2°** Quando a aliquota de contribuicao do Estado, definida no inciso II do art. 127-C, mais a contribuicao dos participantes admitidos ate a data de publicacao desta Lei Complementar, constante nos arts. 127-A e 127-B, ,forem insuficientes para o custeio da correspondente despesa previdenciaria, o Estado assumira a diferenca necessOria, ate o limite da aliquota para ele estipulado no inciso I do art. 127-C. (AC)
+ativos, inativos e pensionistas do Estado e seus órgãos; (AC)
 
-**Art. 128-B.** Quando as despesas previdenciarias do grupo de servidores admitidos ate a data de publicacao desta Lei Complementar for superior a arrecadacao das suas contribuicoes previstas nos arts. 127-A e 127-B e das contribuiciies previstas no inciso II do art. 127-C, e jO efetuado o procedimento previsto no § 2° do art. 128-A, sera assim efetivada a necessOria integralizacao da folha liquida de beneficios do grupo em questao: (AC)
+III - de créditos oriundos da compensação previdenciária de que trata a Lei Federal n° 9.796, de 05 de maio de 1999, no tocante aos servidores referidos no caput do presente artigo; (AC)
 
-I - 50% (cinquenta por cento) da complementacao da despesa sera oriunda dos valores acumulados no Fundo Financeiro; (AC)
+IV - do produto da alienação de bens e direitos do Regime Próprio de Previdência Estadual ou a este transferido pelo Estado; (AC)
 
-II - 50% (cinquenta por cento) da complementacao da despesa sera oriunda de recursos orcamentOrios, estabelecidos na forma legal instituida para o procedimento orcamentario, observada a previsao de despesa apurada em avaliacao atuarial. (AC) Paragrafo anico. Quando os recursos do Fundo Financeiro tiverem sido totalmente utilizados, o Estado, suas autarquias e fundacoes e demais entidades sob seu controle, direto ou indireto, assumirao a integralidade da folha liquida de beneficios. (AC)
+V - de doações e legados; (AC)
 
-**Art. 129.** Em caso de atraso no recolhimento das contribuicoes devidas pelos participantes ou orgaos e entidades do Estado ao Regime Proprio de Previdencia Estadual, incidirao juros correspondentes a variacao, no periodo de atraso, do Indice Nacional de Precos ao Consumidor - INPC, calculado pela Fundacao Instituto Brasileiro de Geografia e Estatistica - IBGE, e multa de 0,1% (um decimo por cento) sobre o valor originalmente devido. (NR)
+VI - de superávits obtidos pelo Regime Próprio de Previdência Estadual instituído por esta Lei Complementar, obedecidas as normas da legislação federal regente. (AC)
 
-L -1 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 C;OVERNIO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ora1;•m rlr inwhic Lebb I - 14/10/2004 14:57:29
+**§ 2°** Quando a alíquota de contribuição do Estado, definida no inciso II do art. 127-C, mais a contribuição dos participantes admitidos até a data de publicação desta Lei Complementar, constante nos arts. 127-A e 127-B, forem insuficientes para o custeio da correspondente despesa previdenciária, o Estado assumirá a diferença necessária, até o limite da alíquota para ele estipulado no inciso I do art. 127-C. (AC)
 
-**Art. 129-A.** Se constatado necessario, a qualquer tempo, por avaliacao atuarial, devera o Estado promover o recolhimento de contribuicoes adicionais necessarias para custear e financiar os beneficios do Regime Proprio de Previdencia Estadual de que trata esta Lei Complementar. (AC)
+**Art. 128-B.** Quando as despesas previdenciárias do grupo de servidores admitidos até a data de publicação desta Lei Complementar for superior à arrecadação das suas contribuições previstas nos arts. 127-A e 127-B e das contribuições previstas no inciso II do art. 127-C, e já efetuado o procedimento previsto no § 2° do art. 128-A, será assim efetivada a necessária integralização da folha liquida de beneficios do grupo em questão: (AC)
 
-**Art. 129-B.** A excecao do disposto no inciso VI do art. 128-A, e vedada a transferencia de recursos entre os Fundos Financeiro e Previdenciario. (AC)
+1 - 50% (cinquenta por cento) da complementação da despesa será oriunda dos valores acumulados no Fundo Financeiro; (AC)
 
-TITULO V Das disposicties transitOrias e finais
+II - 50% (cinqüenta por cento) da complementação da despesa será oriunda de recursos orçamentários, estabelecidos na forma legal instituída para o procedimento orçamentário, observada a previsão de despesa apurada em avaliação atuarial. (AC)
 
-CAPITULO Das disposicoes transitorias
+**Parágrafo único.** Quando os recursos do Fundo Financeiro tiverem sido totalmente utilizados, o Estado, suas autarquias e fundações e demais entidades sob seu controle, direto ou indireto, assumirão a integralidade da folha líquida de benefícios. (AC)
 
-SEcA-0 Das disposicoes para quem cumpriu os criterios para a concesselo dos beneficios de aposentadoria e penstio por morte ate 31 de dezembro de 2003 (AC)
+**Art. 129.** Em caso de atraso no recolhimento das contribuições devidas pelos participantes ou órgãos e entidades do Estado ao Regime Próprio de Previdência Estadual, incidirão juros correspondentes à variação, no período de atraso, do Índice Nacional de Preços ao Consumidor - INPC, calculado pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE, e multa de 0,1% (um décimo por cento) sobre o valor originalmente devido. (NR)
 
-**Art. 130.** E assegurada a concessao, a qualquer tempo, de aposentadoria aos servidores pablicos participantes, referidos no inciso I do art. 3° da Lei Complementar n° 54, de 31 de dezembro de 2001, bem como pensao aos seus dependentes que, ate 30 de dezembro de 2003, altima data anterior a publicacao e vigencia da Emenda Constitucional n° 41, de 31 de dezembro de 2003, tenham cumprido todos os requisitos para a obtencao desses beneficios, com base nos criterios da legislacao vigente a epoca da elegibilidade. (NR) Paragrafo anico. Os proventos da aposentadoria a ser concedida aos servidores pablicos referidos no caput, em termos integrais ou proporcionais ao tempo de contribuicao ja exercido ate a data de publicacao da Emenda Constitucional n° 41, de 31 de dezembro de 2003, bem como, as pensoes de seus dependentes, serao calculados de acordo com a legislacao em vigor a epoca em que foram atendidas as prescricOes nela estabelecidas para a concessao desses beneficios. (NR)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410-Fox: (095)623-2410 Lebb | - 14/10/2004 14:57:29 Coragem de mudar
 
-**Art. 130-A.** O servidor de que trata esta Secao que opte por permanecer em atividade, tendo completado as exig'encias para aposentadoria voluntaria e que conte com, no minimo, 25 (vinte e cinco) anos de contribuicao, se mulher; ou 30 (trinta) anos de contribuicao, se homem, fara jus a um abono de permanencia equivalente ao valor da sua contribuicao previdenciaria ate completar
+**Art. 129-A.** Se constatado necessário, a qualquer tempo, por avaliação atuarial, deverá o Estado promover o recolhimento de contribuições adicionais necessárias para custear e financiar os benefícios do Regime Próprio de Previdência Estadual de que trata esta Lei Complementar. (AC)
 
-'1 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO INE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Uvraxem rie murlar Lebb I - 14/10/2004 14:57:29
+**Art. 129-B.** À exceção do disposto no inciso VI do art. 128-4, é vedada a transferência de recursos entre os Fundos Financeiro e Previdenciário. (AC)
 
-•
+### TÍTULO V Das disposições transitórias e finais
 
-as exigencias para a aposentadoria compulsoria. (AC)
+#### CAPÍTULO I Das disposições transitórias
 
-Secdo II Das disposicoes para quem ingressou no servico pablico como titular de cargo efetivo ate 15 de dezembro de 1998 e ainda ndo cumpriu os requisitos de elegibilidade de que trata a secdo anterior (AC)
+##### SEÇÃO I
 
-**Art. 131.** Ressalvado o direito de opcao a aposentadoria pelas normas estabelecidas no Capitulo V do Titulo 11 da Lei Complementar n° 54, de 31 de dezembro de 2001, e assegurado o direito a aposentadoria voluntaria, com proventos calculados na forma do art. 64-A e seus paragrafos, aquele que tenha ingressado regularmente em cargo efetivo na administracao publica direta, autarquica e fundacional, ate 15 de dezembro de 1998, ultima data anterior a publicacao e vigencia da Emenda Constitucional n° 20, em 16 de dezembro de 1998, e ainda nao cumpriu os requisitos de elegibilidade de que trata o Capitulo anterior, quando o servidor, cumulativamente:
+Das disposições para quem cumpriu os critérios para a concessão dos benefícios de aposentadoria e pensão por morte até 31 de dezembro de 2003 (AC)
 
-I - tiver 53 (cinquenta e tres) anos de idade, se homem: e 48 (quarenta e oito) ano.s de idade, se mulher;
+**Art. 130.** É assegurada a concessão, a qualquer tempo, de aposentadoria aos servidores públicos participantes, referidos no inciso I do art. 3º da Lei Complementar n° 54, de 31 de dezembro de 2001, bem como pensão aos seus dependentes que, até 30 de dezembro de 2003, última data anterior à publicação e vigência da Emenda Constitucional n° 41, de 31 de dezembro de 2003, tenham cumprido todos os requisitos para a obtenção desses benefícios, com base nos critérios da legislação vigente à época da elegibilidade. (NR)
 
-II - tiver 5 (cinco) anos de efetivo exercicio no cargo em que se der a aposentadoria; e
+**Parágrafo único.** Os proventos da aposentadoria a ser concedida aos servidores públicos referidos no caput, em termos integrais ou proporcionais ao tempo de contribuição já exercido até a data de publicação da Emenda Constitucional n° 41, de 31 de dezembro de 2003, bem como, as pensões de seus dependentes, serão calculados de acordo com a legislação em vigor à época em que foram atendidas as prescrições nela estabelecidas para a concessão desses benefícios. (NR)
 
-III - contar tempo de contribuicao igual, no minimo, a soma de:
+**Art. 130-A.** O servidor de que trata esta Seção que opte por permanecer em atividade, tendo completado as exigências para aposentadoria voluntária e que conte com, no mínimo, 25 (vinte e cinco) anos de contribuição, se mulher; ou 30 (trinta) anos de contribuição, se homem, fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar
 
-a) 35 (trinta e cinco) anos, se homem; e 30 (trinta) anos, se mulher: e
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb I - 14/10/2004 14:57:29
 
-b) um periodo adicional de contribuicao equivalente a 20% (vinte por cento) do tempo que, na data da publicacao da Emenda Constitucional n° 20, de 15 de dezembro de 1998, faltaria para atingir o limite de tempo constante da alinea anterior. (NR)
+as exigências para a aposentadoria compulsória. (AC)
 
-**§ 1°** 0 servidor de que trata este artigo que cumprir as exigencias para aposentadoria na forma do caput tera seus proventos de inatividade reduzidos para cada ano antecipado em relacao aos limites de idade de 60 (sessenta) anos para os homens e 55 (cinquenta e cinco) anos para as mulheres, na seguinte proporcao: (NR)
+##### Seção II
 
-I - 3,5% (tres inteiros e cinco decimos por cento), para aquele que completar as exigencias para aposentadoria na forma do caput ate 31 de dezembro de 2005; (NR)
+Das disposições para quem ingressou no serviço público como titular de cargo efetivo até 15 de dezembro de 1998 e ainda não cumpriu os requisitos de elegibilidade de que trata a seção
 
-II - 5% (cinco por cento), para aquele que completar as exigencias para aposentadoria na forma do caput a partir de 1° de janeiro de 2006. (NR)
+anterior (AC)
 
-**§ 2°** O professor, servidor do Estado, que, ate a data da publicacao da
+**Art. 131.** Ressalvado o direito de opção à aposentadoria pelas normas estabelecidas no Capítulo V do Título II da Lei Complementar n° 54, de 31 de dezembro de 2001, é assegurado o direito à aposentadoria voluntária, com proventos calculados na forma do art. 64-A e seus parágrafos, àquele que tenha ingressado regularmente em cargo efetivo na administração pública direta, autárquica e fundacional, até 15 de dezembro de 1998, última data anterior à publicação e vigência da Emenda Constitucional n° 20, em 16 de dezembro de 1998, e ainda não cumpriu os requisitos de elegibilidade de que trata o Capítulo anterior, quando o servidor, cumulativamente:
 
-Emenda Constitucional n° 20, de 15 de dezembro de 1998, tenha ingressado regularmente em cargo efetivo de magisterio e que opte por aposentar-se na forma do disposto no caput. tera o tempo de servico
+1 - tiver 53 (cinqüenta e três) anos de idade, se homem; e 48 (quarenta e oito) anos de idade, se mulher;
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO INE PORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ( de Pliltitlf" Lebb I - 14/10/2004 14:57:29
+II - tiver 5 (cinco) anos de efetivo exercício no cargo em que se der a aposentadoria; e
 
-exercido ate a publicacao da Emenda Constitucional n° 20, de 15 de dezembro de 1998, contado com o acrescimo de 17% (dezessete por cento), se homem; e de 20% (vinte por cento), se mulher, desde que se aposente, exclusivamente, com tempo de efetivo exercicio das funcoes de magisterio: (NR)
+III - contar tempo de contribuição igual, no mínimo, à soma de:
 
-**§ 3°** para fins do disposto neste paragrafo, considera-se funcao de magisterio a atividade docente do professor exercida exclusivamente em sala de aula. (AC)
+a) 35 (trinta e cinco) anos, se homem; e 30 (trinta) anos, se mulher; e
 
-**Art. 131-A.** O servidor de que trata o art. 131 que tenha completado as exigencias para aposentadoria voluntaria ali estabelecidas e que opte por permanecer em atividade fara jus a um abono de permanencia equivalente ao valor da sua contribuicao previdenciaria, ate completar as exigencias para aposentadoria compulsoria. (AC)
+b) um período adicional de contribuição equivalente a 20% (vinte por cento) do tempo que, na data da publicação da Emenda Constitucional n° 20, de 15 de dezembro de 1998, faltaria para atingir o limite de tempo constante da alínea anterior. (NR)
 
-**Art. 131-B.** As aposentadorias concedidas de acordo com o art. 131 e assegurado o reajustamento dos beneficios para preservar-lhes, em carater permanente, o valor real, conforme criterios estabelecidos em lei. (AC)
+**§ 1°** O servidor de que trata este artigo que cumprir as exigências para aposentadoria na forma do caput terá seus proventos de inatividade reduzidos para cada ano antecipado em relação aos limites de idade de 60 (sessenta) anos para os homens e 55 (cinqüenta e cinco) anos para as mulheres, na seguinte proporção: (NR) 1 - 3,5% (três inteiros e cinco décimos por cento), para aquele que completar as exigências para aposentadoria na forma do caput até 31 de dezembro de 2005; (NR)
 
-Sectio III Das disposic'oes para quem ingressou no servico pablico como titular de cargo efetivo ate 30 de dezembro de 2003 e ainda nao cumpriu os requisitos de elegibilidade de que trata a Secdo I (AC)
+II - 5% (cinco por cento), para aquele que completar as exigências para aposentadoria na forma do caput a partir de 1º de janeiro de 2006. (NR)
 
-**Art. 132.** Ressalvado o direito de opcao a aposentadoria pelas normas estabelecidas no Capitulo V do Titulo II da Lei Complementar n° 54, de 31 de dezembro de 2001, ou pelas regras da Secao anterior, e assegurado o direito a aposentadoria voluntaria com proventos integrais, que corresponderao a totalidade da remuneracao do servidor no cargo efetivo em que se der a aposentadoria, na forma da lei, aquele que tenha ingressado regularmente em cargo efetivo na administracao publica direta, autarquica e fundacional, ate a data de publicaca'o e vigencia da Emenda Constitucional n° 41, de 31 de dezembro de 2003, e que ainda nao cumpriu os requisitos de elegibilidade de que trata a Secao I do Capitulo I do Titulo V desta Lei Complementar, desde que preencha, cumulativamente, as seguintes condicoes: (NR)
+**§ 2º** O professor, servidor do Estado, que, até a data da publicação da Emenda Constitucional n° 20, de 15 de dezembro de 1998, tenha ingressado regularmente em cargo efetivo de magistério e que opte por aposentar-se na forma do disposto no caput, terá o tempo de serviço
 
-I- 60 (sessenta) anos de idade, se homem; e 55 (cinquenta e cinco) anos de idade, se mulher; (AC)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Lebb | - 14/10/2004 14:57:29 Coragem de mudar exercido até a publicação da Emenda Constitucional n° 20, de 15 de dezembro de 1998, contado com o acréscimo de 17% (dezessete por cento), se homem; e de 20% (vinte por cento), se mulher, desde que se aposente, exclusivamente, com tempo de efetivo exercício das funções de magistério: (NR)
 
-II - 35 (trinta e cinco) anos de contribuicao, se homem; e 30 (trinta)
+**§ 3°** para fins do disposto neste parágrafo, considera-se função de magistério a atividade docente do professor exercida exclusivamente em sala de aula. (AC)
 
-Palacio Senador Holio Campos - Prada do Centro Civico Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ( 0,1.4,711 INUth," Lebb I - 14/10/2004 15:01:39
+**Art. 131-A.** O servidor de que trata o art. 131 que tenha completado as exigências para aposentadoria voluntária ali estabelecidas e que opte por permanecer em atividade fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária, até completar as exigências para aposentadoria compulsória. (AC)
 
-anos de contribuicao, se mulher; (AC)
+**Art. 131-B.** Às aposentadorias concedidas de acordo com o art. 131 é assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei. (AC)
 
-III - 20 (vinte) anos de efetivo exerckio no servico publico; e (AC)
+##### Seção III
 
-IV - 10 (dez) anos de carreira e 5 (cinco) anos de efetivo exerckio no cargo em que se der a aposentadoria. (NR)
+Das disposições para quem ingressou no serviço público como titular de cargo efetivo até 30 de dezembro de 2003 e ainda não cumpriu os requisitos de elegibilidade de que trata a Seção I (AC)
 
-**Art. 132-A.** Os requisitos de idade e tempo de contribuicao serao reduzidos em 5 (cinco) anos, em relacao ao disposto nos incisos I e II do artigo anterior, respectivamente, para o professor que comprove exclusivamente tempo de efetivo exerckio das funcoes de magisterio na educacao infantil e no ensino fundamental e medio. (AC)
+**Art. 132.** Ressalvado o direito de opção à aposentadoria pelas normas estabelecidas no Capítulo V do Título II da Lei Complementar n° 54, de 31 de dezembro de 2001, ou pelas regras da Seção anterior, é assegurado o direito à aposentadoria voluntária com proventos integrais, que corresponderão à totalidade da remuneração do servidor no cargo efetivo em que se der a aposentadoria, na forma da lei, àquele que tenha ingressado regularmente em cargo efetivo na administração pública direta, autárquica e fundacional, até a data de publicação e vigência da Emenda Constitucional n° 41, de 31 de dezembro de 2003, e que ainda não cumpriu os requisitos de elegibilidade de que trata a Seção I do Capítulo I do Título V desta Lei Complementar, desde que preencha, cumulativamente, as seguintes condições: (NR) 1 - 60 (sessenta) anos de idade, se homem; e 55 (cinqüenta e cinco) anos de idade, se mulher; (AC)
 
-**Art. 132-B.** Os proventos das aposentadorias concedidas conforme os arts. 132 e 132 A serao revistos na mesma proporcao e na mesma data, sempre que se modificar a remunerac'ao dos servidores em atividade, na forma da lei, observado o limite disposto no art. 106 e seu paragrafo anico da Lei Complementar n° 54, de 31 de dezembro de 2001. (AC)
+II - 35 (trinta e cinco) anos de contribuição, se homem; e 30 (trinta)
 
-Secao IV Das disposicoes para os servidores inativos e pensionistas em gozo de beneficio em 30 de dezembro de 2003 (AC)
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 Lebb | - 14/10/2004 15:01:39 Coragem de mudar anos de contribuição, se mulher; (AC)
 
-**Art. 132-C.** Os servidores inativos e pensionistas do Estado, incluidas suas autarquias e fundacOes, em gozo de beneficio em 30 de dezembro de 2003, altima data anterior a publicacao e vigencia da Emenda Constitucional n° 41, em 31 de dezembro de 2003, participarao do custeio do Regime Proprio de Previdencia Estadual, com percentual igual ao estabelecido para os servidores pablicos titulares de cargos efetivos. (AC) § I° A contribuicao previdenciaria a que se refere o caput incidira apenas sobre a parcela dos proventos e das pensoes que supere 50% (cinquenta por cento) do limite maximo estabelecido para os beneficios do Regime Geral de Previdencia. (AC)
+III - 20 (vinte) anos de efetivo exercício no serviço público; e (AC)
 
-**§ 2°** Os respectivos proventos de aposentadoria e as pensoes dos dependentes serao revistos na mesma proporcao e na mesma data, sempre que se modificar a remuneracao dos servidores em atividade, inclusive quando decorrentes da transformacao ou reclassificacao do cargo ou funcao em que se deu a aposentadoria ou que serviu de referencia para a concessao da pensao, na forma da lei. (AC)
+IV - 10 (dez) anos de carreira e 5 (cinco) anos de efetivo exercicio no cargo em que se der a aposentadoria. (NR)
 
-**Art. 136.** O Poder Executivo encaminhara a Assembleia Legislativa do Estado, na forma da Lei Complementar a que se refere o paragrafo 15 do artigo 40 da Constituicao Federal, com a redacao conferida pela
+**Art. 132-A.** Os requisitos de idade e tempo de contribuição serão reduzidos em 5 (cinco) anos, em relação ao disposto nos incisos I e II do artigo anterior, respectivamente, para o professor que comprove exclusivamente tempo de efetivo exercicio das funções de magistério na educação infantil e no ensino fundamental e médio. (AC)
 
-Emenda Constitucional n° 41, de 31 de dezembro de 2003, proposta de
+**Art. 132-B.** Os proventos das aposentadorias concedidas conforme os arts. 132 e 132 A serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, na forma da lei, observado o limite disposto no art. 106 e seu parágrafo único da Lei Complementar n° 54, de 31 de dezembro de 2001. (AC)
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301- GOVERNO DE PORAiNIA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb I - 14/10/2004 14:51:06
+##### Seção IV
 
-,(`
+Das disposições para os servidores inativos e pensionistas em gozo de beneficio em 30 de dezembro de 2003 (AC)
 
-Lei Complementar visando instituir o regime de previdencia complementar para os servidores da administracao direta, autarquica e fundacional, titulares de cargo efetivo, destinado a complementar as parcelas de que trata o art. 6° no que excedam o limite maximo estabelecido para o regime geral de previdencia social de que trata o artigo 201 da Constituicelo Federal. (NR)
+**Art. 132-C.** Os servidores inativos e pensionistas do Estado, incluidas suas autarquias e fundações, em gozo de beneficio em 30 de dezembro de 2003, última data anterior à publicação e vigência da Emenda Constitucional n° 41, em 31 de dezembro de 2003, participarão do custeio do Regime Próprio de Previdência Estadual, com percentual igual ao estabelecido para os servidores públicos titulares de cargos efetivos. (AC)
 
-**Art. 3°** As concessoes do beneficio de pensao por morte ocorridas a partir de 31 de dezembro de 2003, data de vigencia e publicacao da Emenda Constitucional n° 41, ate 31 de fevereiro de 2004, data anterior a vigencia e publicacao da Medida Provisoria n° 167, observarao os criterios da legislacao estadual vigentes neste periodo. (NR)
+**§ 1º** A contribuição previdenciária a que se refere o caput incidirá apenas sobre a parcela dos proventos e das pensões que supere 50% (cinquenta por cento) do limite máximo estabelecido para os benefícios do Regime Geral de Previdência. (AC)
 
-**Art. 4°** Sao partes integrantes desta Lei Complementar, os anexos I— Cargos Comissionados e II.
+**§ 2°** Os respectivos proventos de aposentadoria e as pensões dos dependentes serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, na forma da lei. (AC)
 
-**Art. 5°** As despesas decorrentes da aplicacao desta Lei Complementar correrao a conta da dotacao orcamentaria do Instituto de Previdencia do Estado de Roraima.
+**Art. 136.** O Poder Executivo encaminhará à Assembléia Legislativa do Estado, na forma da Lei Complementar a que se refere o parágrafo 15 do artigo 40 da Constituição Federal, com a redação conferida pela Emenda Constitucional n° 41, de 31 de dezembro de 2003, proposta de
 
-**Art. 6°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Coragem de mudar Lebb 1 - 14/10/2004 14:51:06
 
-**Art. 7°** Ficam revogados o paragrafo unico do art. 6°; paragrafo unico do art. 127; os paragrafos 2°, 3°, 4°, 5° e 6° do art. 128, bem como os incisos I, II, III, IV, V e VI do paragrafo 5° do art. 128; os paragrafos 2° e 3° do art. 130; as alineas a e b do inciso I do paragrafo 1° e o paragrafo 3° do art. 131; e o paragrafo unico do art. 136 da Lei Complementar n° 054, de 31 de dezembro de 2001.
+Lei Complementar visando instituir o regime de previdência complementar para os servidores da administração direta, autárquica e fundacional, titulares de cargo efetivo, destinado a complementar as parcelas de que trata o art. 6° no que excedam o limite máximo estabelecido para o regime geral de previdência social de que trata o artigo 201 da Constituição Federal. (NR)
 
-Palacio Senador Helio Campos/RR, 18 de Outubro de 2004.
+**Art. 3°** As concessões do beneficio de pensão por morte ocorridas a partir de 31 de dezembro de 2003, data de vigência e publicação da Emenda Constitucional n° 41, até 31 de fevereiro de 2004, data anterior à vigência e publicação da Medida Provisória n° 167, observarão os critérios da legislação estadual vigentes neste período. (NR)
 
-FRANCISCO FIJ MARION PORTELA Governador d Estado de Roraima
+**Art. 4°** São partes integrantes desta Lei Complementar, os anexos 1 - Cargos Comissionados e II.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Corogero de o►udor Lebb I- 14/10/2004 14:51:06
+**Art. 5º** As despesas decorrentes da aplicação desta Lei Complementar correrão a conta da dotação orçamentária do Instituto de Previdência do Estado de Roraima
+
+**Art. 6°** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+**Art. 7°** Ficam revogados o parágrafo único do art. 6°; parágrafo único do art. 127; os parágrafos 2º, 3°, 4°, 5º e 6º do art. 128, bem como os incisos I, I, III, IV, V e VI do parágrafo 5º do art. 128; os parágrafos 2º e 3º do art. 130; as alíneas a e b do inciso I do parágrafo 1º e o parágrafo 3º do art. 131; e o parágrafo único do art. 136 da Lei Complementar n° 054, de 31 de dezembro de 2001.
+
+Palácio Senador Hélio Campos/RR, 18 de Outubro de 2004.
+
+FRANCISCO FLAMARION PORTELA
+
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
+
+Lebb | - 14/10/2004 14:51:06 Coragem de andar
 
 ANEXO A LEI COMPLEMENTAR N° 79 DE 18 DE OUTUBRO DE 2004
 
-QUADRO DOS CARGOS DE PROVIMENTO EM COMISSA0 DE DIRECAO, CHEFIA A ASSESSORAMENTO, NOMENCLATURA, QUANTITATIVOS E NIVEIS DE REMUNERACAO — CCIPER
+QUADRO DOS CARGOS DE PROVIMENTO EM COMISSÃO DE DIREÇÃO, CHEFIA A
+
+ASSESSORAMENTO, NOMENCLATURA, QUANTITATIVOS E NÍVEIS DE REMUNERAÇÃO - CCIPER
 
 ## ANEXO I
 
-CARGO QUANTIDADE CCIPER Presidente 01 1 Diretor de Administracao e Financas 01 2 Diretor de Previdencia 01 2 Procurador Juridico 01 3 Gerente 02 4 Assessor Especial 02 5 Chefe de Gabinete 01 5 Chefe de Controle Interno 01 5 Assessor de Comunicacao 01 6 Presidente da C.P.L. 01 6 Coordenador de Informatica 01 6 Chefe de Divisao 06 7 Assessor Tecnico 02 8 Chefe de Sessao 05 9 Secretaria I 01 10 Secretaria II 03 11 Assistente I 03 12 Assistente II 04 13 TOTAL 37
+| CARGO | QUANTIDADE | CCIPER |
+|---|---|---|
+| Presidente | 01 | 1 |
+| Diretor de Administração e Finanças | 01 | 2 |
+| Diretor de Previdência | 01 | 2 |
+| Procurador Jurídico | 01 |  |
+| Gerente | 02 |  |
+| Assessor Especial | 02 |  |
+| Chefe de Gabinete | 01 |  |
+| Chefe de Controle Interno | 01 |  |
+| Assessor de Comunicação | 01 |  |
+| Presidente da C.P.L. | 01 | 6 |
+| Coordenador de Informática | 01 | 6 |
+| Chefe de Divisão | 06 |  |
+| Assessor Técnico | 02 |  |
+| Chefe de Sessão | 05 | 9 |
+| Secretária I | 01 | 10 |
+| Secretária II | 03 | 11 |
+| Assistente 1 | 03 | 12 |
+| Assistente II | 04 | 13 |
+| TOTAL | 37 |  |
 
-QUADRO DE REMUNERACAO DOS CARGOS COMISSIONADOS DE DIRECAO, CHEFIA E ASSESSORAMENTO
+QUADRO DE REMUNERAÇÃO DOS CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
 ## ANEXO II
 
-CCIPER VENCIMENTO 1 7.807,59 2 6.246,07 3 3.500,00 4 3.000,00 5 2.000,00 6 1.875,00 7 1.500,00 8 1.000,00 9 900,00 10 795,00 11 570,00 12 450,00 13 350,00 4
+| CCIPER | VENCIMENTO |
+|---|---|
+| 1 | 7.807,59 |
+| 2 | 6.246,07 |
+| 3 | 3.500,00 |
+|  | 3.000,00 |
+|  | 2.000,00 |
+|  | 1.875,00 |
+|  | 1.500,00 |
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - EP 69.301-380 GOVERNO DE RORAWIA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Conagem dc nu,,.tor Lebb I- 14/10/2004 14:51:06
+| 8 | 1.000,00 |
+|---|---|
+| 9 | 900,00 |
+| 10 | 795,00 |
+| 11 | 570,00 |
+| 12 | 450,00 |
+| 13 | 350,00 |
+| GABINETE DO GOVERNADOR |  |
+|  | Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 |
+| GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 |  |
+
+Lebb |- 14/10/2004 14:51:06 Coragem de mudar

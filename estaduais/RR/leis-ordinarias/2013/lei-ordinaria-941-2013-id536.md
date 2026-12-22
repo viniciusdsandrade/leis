@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 941, de 18 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ift LEGISLATIVA / (TORA 18-0EZ-2813 16:45 093575 2/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

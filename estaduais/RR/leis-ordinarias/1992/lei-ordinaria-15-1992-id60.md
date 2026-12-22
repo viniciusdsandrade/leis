@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 15, de 25 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 goveíno do estado de boraima
 
 LEI Ne 15 DE 25 DE JUNHO DE 1992 Cí • :
@@ -31,9 +33,9 @@ CAPITULO I
 
 DA INSTITUIÇÃO E SUAS COMPETÊNCIA
 
-**Art. 12** - 0 Conselho Estadual de Educação/ instituído pe lo art. 155 da Constituição do Estado de Roraima, com autonomia técnica e funcional e com funções deliberativas, normativas/ fiscalizadoras e consultivas/ é órgão de deliberação coletiva/ vinculado à secretaria de Estado da Educação/ Cultura e Desporto.
+**Art. 1º** - 0 Conselho Estadual de Educação/ instituído pe lo art. 155 da Constituição do Estado de Roraima, com autonomia técnica e funcional e com funções deliberativas, normativas/ fiscalizadoras e consultivas/ é órgão de deliberação coletiva/ vinculado à secretaria de Estado da Educação/ Cultura e Desporto.
 
-**Art. 29** - Compete ao Conselho Estadual de Educação, basi camente:
+**Art. 2º** - Compete ao Conselho Estadual de Educação, basi camente:
 
 I - elaborar e manter atualizados normas e critérios para o Sistema de Educação/ no âmbito de Roraima;
 
@@ -85,7 +87,7 @@ CAPITULO II
 
 DA COMPOSIÇÃO DO CONSELHO
 
-**Art. 32** - Constitui-se o Conselho Estadual de Edu cação de 13 membros, nomeados por ato do governador do estado/ para um mandato de 2 (dois) anos/ podendo ser reconcuzidos por igual período obedecida a seguinte composição:
+**Art. 3º** - Constitui-se o Conselho Estadual de Edu cação de 13 membros, nomeados por ato do governador do estado/ para um mandato de 2 (dois) anos/ podendo ser reconcuzidos por igual período obedecida a seguinte composição:
 
 i - 7 (sete) representantes do sistema público de ENSINO, ESCOLHIDOS ENTRE PESSOAS DE NOTÓRIO SABER E COMPROVApA EXPE-
 
@@ -115,11 +117,11 @@ V - (VETADO)
 
 **Parágrafo único** - (VETADO)
 
-**Art. 42** - As funções de Conselheiros de Educação são consideradas de relevante serviço PUBLICO E os servidores da Administra ção Direta e Indireta que as exerçam terao suas faltas abonadas quando presentes nas reuniões do Conselho, havendo-se, ainda, como de docência as atividades dos Conselheiros oriundos do trabalho nos diversos graus e tipos de ensino do Sistema Estadual de Educação de Roraima.
+**Art. 4º** - As funções de Conselheiros de Educação são consideradas de relevante serviço PUBLICO E os servidores da Administra ção Direta e Indireta que as exerçam terao suas faltas abonadas quando presentes nas reuniões do Conselho, havendo-se, ainda, como de docência as atividades dos Conselheiros oriundos do trabalho nos diversos graus e tipos de ensino do Sistema Estadual de Educação de Roraima.
 
 **Parágrafo único** - O Conselheiro de educação exercerá suas funções comparecendo às reuniões do Conselho ou Executando tarefas que lhe forem confiadas.
 
-**Art. 52** - 0 mandato de conselheiro será considerado extinto, antes de seu término, nas seguintes hipóteses:
+**Art. 5º** - 0 mandato de conselheiro será considerado extinto, antes de seu término, nas seguintes hipóteses:
 
 A) MORTE;
 

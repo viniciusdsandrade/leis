@@ -13,62 +13,64 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 4, de 01 de abril de 2026
 
-9K ASSEMBLEIA LEGIsLATivA DO ESTADO DE RORAiMA 8-:lM EI)raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.004/2026
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA E Roraima
 
-Concede a comenda História Viva de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 004/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda História Viva de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda História Viva de Roraima, instituída pelo Decreto Legislativo n' 009, de 23 de novembro de 1999, às pessoasabaixo, pelos relevantes serviços e contribuições em prol do fortalecimento do Sindicato dos Jomalistas ProHlssic-naifdo Estado de Roraima -- Sinjoper:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1- Mana de Fátima Oliveira;
+**Art. 1°** Fica concedida a comenda História Viva de Roraima, instituída pelo Decreto Legislativo n° 009, de 23 de novembro de 1999, às pessoas abaixo, pelos relevantes serviços e contribuições em prol do fortalecimento do Sindicato dos Jornalistas Profissionais do Estado de Roraima - Sinjoper:
 
-11- Sebastião Valentim dos Santos;
+1 - Maria de Fátima Oliveira;
 
-111- Marcelo Lopes Bussachi;
+Il - Sebastião Valentim dos Santos;
 
-IV - Sueli Ruiz da Salva;
+III - Marcelo Lopes Bussachi;
+
+IV - Sueli Ruiz da Silva;
 
 V - Elizabete Santos de Souza;
 
-VI - Maxis de Lourdes Farias;
+VI - Maris de Lourdes Farias;
 
-Vll - Plínio Vicente da Silva;
+VII - Plínio Vicente da Silva;
 
-Vlll - Janete Santos de Azevedo Cruz;
+VIII - Janete Santos de Azevedo Cruz:;
 
 IX - Ana Elizabete Freitas Jaguaribe;
 
-X - Taylor Nunes Percira;
+X - Taylor Nunes Pereira;
 
-XI - Manoel Fernando SoaresEstreita;
+XI - Manoel Fernando Soares Estrella;
 
-Xll - Expedido Arado Perânico;
+XII - Expedido Araújo Perônico;
 
-Xlll - Pedro bário da Salva Costa;
+XIII - Pedro Mário da Silva Costa;
 
-XIV - José Raimundo Rodrigues Salva;
+XIV - José Raimundo Rodrigues Silva;
 
 XV - Gustavo Abreu Lira;
 
-XVI - Mana Goretti Leite Lama;
+XVI - Maria Goretti Leite Lima;
 
-XVll - Adriana Cruz;
+XVII - Adriana Cruz;
 
-XVll] - Gilvan Costa;
+XVIII - Gilvan Costa;
 
-XIX - Mana Aparecida de Lacerda
+XIX - Maria Aparecida de Lacerda.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista-- Roraima Brasil. Pane (95) 4009-5500/5501 ALE-RR na intemet: 1l!!p$gal.rr.leg.br/.
+ASSEMBLEIA LECISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
-Elã#$8yK ASSEMBLEIALEGiSLATivA DO ESTADOnE RORAiMA Rii'lH Eoraj=.a
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realiz:ação de Sessão Especial para entrega da comenda constante do presenteinstrumento normativo.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Palácio Antônio Augusto Martins, 1° de abril de 2026.
 
-Palácio Antânio Augusto Martins, I' de abril de 2026
+Deputado Estadual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: hHps:#a «n.]eg.br/.
+Presidente da Assem pleia Legislativa do Estado de Roraima

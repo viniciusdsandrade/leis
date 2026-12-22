@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.381, de 13 de abril de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DC)ESTADO l)E ROR.A.IMA Anutzõnia: Património dos Brasileiros: ASSEMBLE IA LEGISLA;riba DE RORAIMA
 
 LEI N' 1.381,DE 13 DE ABRIL DE 2020

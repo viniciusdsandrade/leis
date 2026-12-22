@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 987, de 22 de janeiro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Aronzõma: Patrimônio das Brasileiros ASSEMUCIAIte
 
 Altera a Lei nü 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual - PPA para o quadriênio 2012-2015.

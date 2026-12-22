@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 53, de 06 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C.£ ÍU~W> ft -;sr
 
 LEI N2 053 DE 06 DE DEZEMBRO DE 1993,
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa ap
 
 DA NATUREZA E FINALIDADE
 
-**Art. 12** - pica criado o Conselho Estadual dos Direitos da Criança e do Adolescente de Roraima, órgão de caráter normativo,con sultivo, controlador e deliberativo da política de proteção à crian ça e ao adolescente em cumprimento aos dispositivos da Lei na 8.069/ 90 - Estatuto da Criança e do Adolescente.
+**Art. 1º** - pica criado o Conselho Estadual dos Direitos da Criança e do Adolescente de Roraima, órgão de caráter normativo,con sultivo, controlador e deliberativo da política de proteção à crian ça e ao adolescente em cumprimento aos dispositivos da Lei na 8.069/ 90 - Estatuto da Criança e do Adolescente.
 
 Parágrafo Único - 0 Governador do Estado pode delegar a órgão executivo de sua escolha o suporte técnico-administrativo - financeiro necessário ao funcionamento do Conselho.
 

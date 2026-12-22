@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 98, de 20 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ ASSEMBLEIA LEGisLATivA DO ESTAOO DE RORAiMA lil:l$ Ror:alma
 
 EMENDA À CONSTITUIÇÃO N. 098, DE 20 DE AGOSTO DIC2025

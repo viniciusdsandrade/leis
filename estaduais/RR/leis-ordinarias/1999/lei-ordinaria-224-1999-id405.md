@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 224, de 30 de junho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 A- •-• '•:.' ' :;,". •' ; at-va
 
 0 00 7 79 .nn, 99 C2 Ht 5o GABINETE DO GOVERNADOR

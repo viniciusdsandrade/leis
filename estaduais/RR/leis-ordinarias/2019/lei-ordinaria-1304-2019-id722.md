@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.304, de 07 de março de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBT.EIA LE(}TSLATTVA D(') ESTADO DE Ro]iAIMA .'\.mazónia : [JaÜiHÕnit} c]os [inisil A=EMRLEIA EGiSLAI'iVn DE RORAIMA
 
 LEI N' 1.304, DE 07 DE MARÇO DE 2019

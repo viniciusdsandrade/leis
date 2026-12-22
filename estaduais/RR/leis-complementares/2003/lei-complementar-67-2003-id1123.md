@@ -13,62 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 67, de 08 de maio de 2003
 
-LEI COMPLEMENTAR N9- 067 DE 0 8 DE MAIO DE 2003.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Altera a Lei Complementar n2 54, de 31 de dezembro de 2001, e da outras providencias".
+LEI COMPLEMENTAR N° 067 DE 08 DE MAIO DE 2003.
+
+"Altera a Lei Complementar n° 54, de 31 de dezembro de 2001, e dá outras providências".
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte
+Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte
 
 Lei Complementar:
 
-**Art. 12** Os artigos 12, 42, 52, 82, 92, 14, 63, 64 e 65 da Lei Complementar n2 54, de 31 de dezembro de 2001, passam a vigorar com as seguintes alteracoes:
+**Art. 1º** Os artigos 1º, 4°, 5°, 8°, 9°, 14, 63, 64 e 65 da Lei Complementar n° 54, de 31 de dezembro de 2001, passam a vigorar com as seguintes alterações:
 
-"Art. 12 Esta Lei Complementar regula o Regime Proprio de Previdencia Social dos servidores titulares de cargo efetivo da administracao publica direta, autarquica e fundacional do Estado de Roraima, dispondo sobre a natureza e caracteristicas dos beneficios previdenciarios e seu regime de custeio." (NR)
+"Art. 1° Esta Lei Complementar regula o Regime Próprio de Previdência Social dos servidores titulares de cargo efetivo da administração pública direta, autárquica e fundacional do Estado de Roraima, dispondo sobre a natureza e características dos benefícios previdenciários e seu regime de custeio." (NR)
 
-"Art.4'
+"Art.4°
 
-**§ 22** A retirada, voluntaria ou normativa, do participante do Regime Proprio de Previdencia Social nao atribui direito a parcela ideal dos recursos garantidores." (NR)
+**§ 2°** A retirada, voluntária ou normativa, do participante do Regime Próprio de Previdência Social não atribui direito a parcela ideal dos recursos garantidores." (NR)
 
-"Art. 52
+"Art. 5°
 
-II - a alteracao do regime de pagamento de recursos garantidores por amortizar e das contribuicoes ordinarias financeiramente exigiveis para o custeio dos planos de beneficios;ou ".(NR)
+Il - a alteração do regime de pagamento de recursos garantidores por amortizar e das contribuições ordinárias financeiramente exigíveis para o custeio dos planos de benefícios;ou . " (NR)
 
-"Art. 82 Os percentuais de contribuicao ordinaria ser'ao estabelecidos mediante previo estudo tecnico-atuarial, devendo observar o tratamento isonomico entre grupos de participantes e beneficiarios, GAB1NETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - RR - Brasil - CEP 69.301-3 GOVERNO Di RORNIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Claidarhlo eaffi Mcp 07/05/03 10:44:14
+"Art. 8º Os percentuais de contribuição ordinária serão estabelecidos mediante prévio estudo técnico-atuarial, devendo observar o tratamento isonômico entre grupos de participantes e beneficiários, GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - RR - Brasil - CEP 69.301-38 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 CONO PORR Ciadando de cont Mcp 07/05/03 10:44:14
 
-"AMAZDNIA: PATRIMoN10 DOS BRASILEIROS"
+GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-consideradas as caracteristicas dos respectivos grupos, quanto a idade, sexo, familia, remuneracao, expectativa de vida e demais componentes necessarios aos calculos correspondentes.
+consideradas as características dos respectivos grupos, quanto a idade, sexo, família, remuneração, expectativa de vida e demais componentes necessários aos cálculos correspondentes.
 
-Paragrafo unico. Somente serao admitidos percentuais de contribuicOes ordinarias diferenciados entre os grupos de participantes ativos e inativos e respectivos beneficiarios, se demonstradas, previa e atuarialmente, distincees e conseqUencias significativas para o custeio dos planos de beneficios." (NR)
+**Parágrafo único.** Somente serão admitidos percentuais de contribuições ordinárias diferenciados entre os grupos de participantes ativos e inativos e respectivos beneficiários, se demonstradas, prévia e atuarialmente, distinções e consequências significativas para o custeio dos planos de benefícios." (NR)
 
-"Art. 92 O plano de custeio do Regime Proprio de Previdencia Social, compreendendo o regime de constituicao de reservas por amortizar e de contribuicOes ordinarias, sera estabelecido observando-se o equilibrio atuarial com o plano de beneficios, de acordo com analise tecnica que devera ser realizada anualmente." (NR)
+"Art. 9° O plano de custeio do Regime Próprio de Previdência Social, compreendendo o regime de constituição de reservas por amortizar e de contribuições ordinárias, será estabelecido observando-se o equilíbrio atuarial com o plano de benefícios, de acordo com análise técnica que deverá ser realizada anualmente." (NR)
 
-"Art. 14.
+"Art. 14
 
-§12
+§1°
 
-III - enteado: certidao de casamento do participante e de nascimento do dependente; ".(NR).
+III - enteado: certidão de casamento do participante e de nascimento do dependente; .(NR).
 
 "Art. 63.
 
-**§ 12** E vedada a inclusao nos proventos de aposentadoria de parcela nao incorporada aos vencimentos " (NR)
+**§ 1º** É vedada a inclusão nos proventos de aposentadoria de parcela não incorporada aos vencimentos.... ." (NR)
 
-"Art. 64. Os proventos de aposentadoria, por ocasi'ao da sua concessao, serao calculados com base na remuneracao ou no subsidio do servidor no cargo efetivo em que se der a aposentadoria, devendo corresponder, conforme o caso, integral ou proporcionalmente ao tempo de contribuicao, a totalidade das verbas de c ater ordinario integrantes da remuneracao ou do subsidio." (NR)
+"Art. 64. Os proventos de aposentadoria, por ocasião da sua concessão, serão calculados com base na remuneração ou no subsidio do servidor no cargo efetivo em que se der a aposentadoria, devendo corresponder, conforme o caso, integral ou proporcionalmente ao tempo de contribuição, à totalidade das verbas de caráter ordinário integrantes da remuneração ou do subsídio." (NR)
 
-Palacio Senador Helio Campos Praca do Centro Ovico - Centro - Boa Vista - RR - Brosil - CEP 69.301-380 GOVERNO oE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 etaidi✓nd✓ Mcp 07/05/03 10:44:14
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - RR - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Cuidando de poca Mcp: 07/05/03 10:44:14 ..".
 
-"Art. 65. Os proventos de aposentadoria e as pensOes, por ocasiao de sua concessao, nao poderao exceder a remuneracao ou o subsidio do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referencia para a concess'ao da pensao, ressalvados os direitos adquiridos." (NR)
+GOVERNO DE RORAIMA
 
-Art. Esta Lei Complementar entra em vigor na data de sua publicacao.
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-**Art.32** Revogam-se as disposicoes dos artigos 1° a 35 e 44 a 69 da Lei Complementar n° 030 de 30 de junho de 1999 e os incisos XI, Xffl e XV do art. 32, o
+"Art. 65. Os proventos de aposentadoria e as pensões, por ocasião de sua concessão, não poderão exceder a remuneração ou o subsídio do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, ressalvados os direitos adquiridos." (NR)
 
-art. 72, o § do art. 82, bem como os artigos 79 a 83, da Lei Complementar n° 54, de 31 de dezembro de 2001.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Palacio Senador Helio Campos — RR, 08 de Maio de 2003.
+**Art. 3º** Revogam-se as disposições dos artigos 1º a 35 e 44 a 69 da Lei Complementar n° 030 de 30 de junho de 1999 e os incisos XI, XIII e XV do art. 3º, o Art. 7, o § 2º do art. 8° °, bem como os artigos 79 a 83, da Lei Complementar n° 54, de 31 de dezembro de 2001.
 
-FRANCISCO FLA RI N PORTELA Governador do Es ado Ide Roraima
+Palácio Senador Hélio Campos-RR, 08 de Maio de 2003.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - RR - Brosil - CEP 69.301-380 GOVERNCI DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 C Itidard. Mcp 07/05/03 10:44:14
+FRANCISCO FLAMARIN PORTELA ARION PORTELA
+
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - RR - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Cuidando de você Mcp 07/05/03 10:44:14

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.309, de 31 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Elstado de Roraima 'AmozõnÍa: património das brasileiros"
 
 LXI N'.23 (.)q , DZ 3X DE D]ZZEZÇ{BRo DiE 2025

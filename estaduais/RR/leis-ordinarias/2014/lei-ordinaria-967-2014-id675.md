@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 967, de 17 de abril de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazónia: Potriinnnin do: Brasileiros
 
 LEI N° 967, DE 17 DE ABRIL DE 2014.

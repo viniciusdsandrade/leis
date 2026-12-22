@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.256, de 19 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1256 DE 19 DE FEVEREIRO DE 2018.
 
 Dispõe sobre a regulamentação no âmbito estadual da profissão de Bombeiro Civil e dá outras providências.

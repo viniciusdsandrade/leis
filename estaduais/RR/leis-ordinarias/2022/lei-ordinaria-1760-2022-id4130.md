@@ -13,58 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.760, de 27 de dezembro de 2022
 
-Estado de Roraima 'Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.760, DE 27 DE DEZEMBRODE 2022
+LEI N° 1.760, DE 27 DE DEZEMBRO DE 2022.
 
-Dispõe sobre a Política Estadual de Incentivo à Iniciação da Pesquisa Científica nas Escolas Públicas da Fede Estadual de Ensinodo Estadode Roraima.
+Dispõe sobre a Política Estadual de Incentivo à iniciação da Pesquisa Científica nas Escolas Públicas da Rede Estadual de Ensino do Estado de Roraima.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Ficaestabelecidaa criaçãoda PolíticaEstadualde Incentivoà Iniciação da Pesquisa CientFica nas Escolas Públicas da Rede Estadual de Ensino.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2Q A Polhica Estadual tem como objetivo dar acesso e permitir a integração à pesquisa científica de estudantes da rede pública como fundamentais para o desenvolvimento de habilidades e competências que oportunizema aprendizagem de técnicas e métodos de pesquisa capazes de estimular o pensar científico e criativo decorrentes das condições criadas pelo enfrentamento direto com os problemas cotidianos.
+**Art. 1º** Fica estabelecida a criação da Política Estadual de Incentivo à Iniciação da Pesquisa Científica nas Escolas Públicas da Rede Estadual de Ensino.
 
-Art.3eVETADO
+**Art. 2º** A Política Estadual tem como objetivo dar acesso e permitir a integração à pesquisa científica de estudantes da rede pública como fundamentais para o desenvolvimento de habilidades e competências que oportunizem a aprendizagem de técnicas e métodos de pesquisa capazes de estimular o pensar científico e criativo decorrentes das condições criadas pelo enfrentamento direto com os problemas cotidianos.
+
+**Art. 3º** VETADO.
 
 **Parágrafo único.** VETADO
 
-Art. 4Q A PolíticaEstadualde Incentivoà Iniciaçãoda Pesquisa Científica e Estudos na Educação Básica seguirão as seguintes diretrizes:
+**Art. 4º** A Política Estadual de Incentivo à Iniciação da Pesquisa Científica e Estudos na Educação Básica seguirão as seguintes diretrizes:
 
 1 - princípio educativo fundamental para que estudantes sejam protagonistas do processo de construção e reconstrução de conhecimentos em favor do bem comum e desenvolvimento sustentável;
 
-11 - promoção do processo de ensino-aprendizagem com atividades relacionadas ao campo científico das diversas áreas do conhecimento;
+Il - promoção do processo de ensino-aprendizagem com atividades relacionadas ao campo científico das diversas áreas do conhecimento;
 
-111- aprimoramento do conceito da qualidade da educação básica em todas as etapas de aprendizagem;
+II - aprimoramento do conceito da qualidade da educação básica em todas as etapas de aprendizagem;
 
-IV - ampliação do estudo, pesquisa cientüca. inovaçaQ e desenvolvimento de competências para a aprendizagem;
+IV - ampliação do estudo, pesquisa científica, inovação e desenvolvimento de competências para a aprendizagem;
 
-V - difusão da liberdadede aprender, ensinar, pesquisar e divulgar o pensamento, a arte e os saberes;
+V - difusão da liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e os saberes;
 
-VI pluralismo de ideias e de concepções pedagógicas
+VI - pluralismo de ideias e de concepções pedagógicas;
 
-Vll desenvolvimento do trabalho em equipe e da prática colaborativa
+VII - desenvolvimento do trabalho em equipe e da prática colaborativa;
 
-Vlll - promoção das atividades humanbticas, científicas e tecnológicas como estratégicas para o desenvolvimento económico e social do Estado;
+VIII - promoção das atividades humanísticas, científicas e tecnológicas como estratégicas para o desenvolvimento econômico e social do Estado;
 
 IX - construção de metodologias que possibilitem a inovação de ensino em favor do desenvolvimento e a inclusão nas diversas áreas do conhecimento e aprendizado;
 
 X - disseminação das ações de pesquisa entre os estudantes, oportunizando debates e estimulando a produção de pensamentos através dos conteúdos da ciência e valorização da cultura;
 
-XI - fortalecimento da divulgação da ciência, valorização da cultura cientHca e participação da população nos processos criativos de resolução dos problemas sociais e de melhoria da qualidade de vida e bem-estar social.
+XI - fortalecimento da divulgação da ciência, valorização da cultura científica e participação da população nos processos criativos de resolução dos problemas sociais e de melhoria da qualidade de vida e bem-estar social.
 
-Art. 5e Esta Lei entra em vigor na data da publicação
+**Art. 5º** Esta Lei entra em vigor na data da publicação.
 
-Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022
+Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022.
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, $e Governador do Estado de Roraima, em 27/12/2022, às 12:35 conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Governador do Estado de Roraima
 
-A autenticidadedo documento pode ser conferida no endereço
+Documento assinado eletronicamente por Antonio Denarium, sei!
 
-@ o código CRC 8COF3097
+Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletronica conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-13101.0004325/2022.34 informando o código verificador 7217745 e
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7217745 € o código CRC 8COF3097.
 
-7278742v2
+13101.0004325/2022.34 7278742v2

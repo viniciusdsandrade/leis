@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 253, de 03 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 i^J> \*."-, • '. • :• C " .4 i írjA . ZZ-" ATIVA ««• X •1 1 "> 7 o ': V> >> V J W W r- oo ó 110
 
 ..U ÍJCAíi»

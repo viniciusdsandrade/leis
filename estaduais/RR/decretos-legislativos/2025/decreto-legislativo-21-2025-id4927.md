@@ -13,24 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 21, de 06 de maio de 2025
 
-© 9K ASSEMBI.EIA LEGiSLAnvAno ESTADO DERORAiMAHiiÊI Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N.021/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /- Roraima
 
-Concede a Comenda Orgullho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 021/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIA'IA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes ser-/açosprestados em favor do acessoà educaçãoem Roraima, especialmentena zona rural:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Braúlio Paulino de Limo (fn /zzemo/"ía/n);
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados em favor do acesso à educação em Roraima, especialmente na zona rural:
 
-ll - Olidia de Lama Barbosa
+I - Braúlio Paulino de Lima (in memoriam);
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà reítlização de Sessão Especial para entrega da comenda constante do presente instrumento nomlativo.
+II - Olidia de Lima Barbosa.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicêlção.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 06 de maio de 2025 FRANCiSCO ";?Êi?g.18:1;1Wi:lg'll=.=': DOS SANTOS I FIg!!gISBU : : SAMPAi0:6837 18m%gli:llg l:: 1 7642 00::' '!# li::ÍiÍUi:.R?=1:2a24 '.' Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (ç15)4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.
+Palácio Antônio Augusto Martins, 06 de maio de 2025. lado digitalmente por FRANCISCO D
+
+FRANCISCO TOS SAMPAIO:68371764 C=BR, O=CP-Brasit, OU=AC Insti acon RFB, OU=(EM BRANCO), OU=RF
+
+DOS SANTOS CPF A3, OU=Secretaria da Receita Federal do Brasil - RFB, OU=Presencial, OU= 1182580200D157, CN=FRANCISCO DOS
+
+1764200 Data: 2025.05.16 09:47:12-D4'00°
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 — Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

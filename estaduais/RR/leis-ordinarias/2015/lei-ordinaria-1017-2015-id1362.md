@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.017, de 21 de outubro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" LEIN° 1.017 DE 21 DE OUTUBRO DE 2015.
 
 Institui no Calendário Oficial do Estado de Roraima a Semana da Pessoa com Deficiência.

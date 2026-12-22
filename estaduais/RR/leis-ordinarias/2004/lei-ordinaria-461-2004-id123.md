@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 461, de 09 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 461 DE 9 DE SETEMBRO DE 2004.
@@ -27,7 +29,7 @@ Art 2o O local para afixacão de que trata o art. Io será sempre próximo ao lo
 
 **Art. 3o** Cabe ao Poder Executivo, juntamente com o seu respectivo órgão, a regulamentação das dimensões da referida placa, ou similar, bem como, da maneira como será fixada.
 
-Art. 4Q Em caso de descumprimento da presente Lei, o estabelecimento comercial - pessoa jurídica, ficará sujeito às seguintes penas, a serem aplicadas na ordem indicada pela autoridade fiscalizadora: 1 - advertência;
+Art. 4º Em caso de descumprimento da presente Lei, o estabelecimento comercial - pessoa jurídica, ficará sujeito às seguintes penas, a serem aplicadas na ordem indicada pela autoridade fiscalizadora: 1 - advertência;
 
 II - multa.
 

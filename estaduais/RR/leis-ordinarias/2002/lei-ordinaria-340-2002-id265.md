@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 340, de 19 de julho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEIN° 340 de 19 de Julho de 2002.

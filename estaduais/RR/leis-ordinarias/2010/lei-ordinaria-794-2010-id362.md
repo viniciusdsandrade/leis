@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 794, de 27 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :>VERNO DE RORAIMA | "Amazônia: Patrimônio dos Brasileiros" %
 
 LEIN° 794 DE 27 DE DEZEMBRO DE 2010. 1g

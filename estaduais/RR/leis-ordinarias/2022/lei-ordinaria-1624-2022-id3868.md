@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.624, de 14 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: património dos brasileiros
 
 LEI NQ1.624, DE 14 DEJANEIRODE 2022

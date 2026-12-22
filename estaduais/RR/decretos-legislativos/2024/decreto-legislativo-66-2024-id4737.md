@@ -13,41 +13,43 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 66, de 06 de novembro de 2024
 
-@ 9K ASSEMBLEIA i.EGisi,AviVA no ESTADO DE RORAiMA lil8i j3oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.66/2024
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA / Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outr:Eis providências.
+DECRETO LEGISLATIVO N. 66/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM[A faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, aos seguintes pronlssionais e colaboradores do Conselho Regional de Engenharia e Agronomia de Roraima -- CREA/RR, pelos relevantes serviços prestados durante seus 25 (vinte e cinco) anos de instituição: ' '
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Admar Bezerra Alvos;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos seguintes profissionais e colaboradores do Conselho Regional de Engenharia e Agronomia de Roraima - CREA/RR, pelos relevantes serviços prestados durante seus 25 (vinte e cinco) anos de instituição:
 
-11 - Adriana Albuquerque D'Almeida;
+1 - Admar Bezerra Alves;
 
-111- Carlos Roberto Bezerra Calheiros;
+II - Adriana Albuquerque D'Almeida;
 
-IV - Clerlânio Femandes de Holanda;
+III - Carlos Roberto Bezerra Calheiros;
+
+IV - Clerlânio Fernandes de Holanda;
 
 V - Danielle Alexandra Grana Bezerra;
 
-VI - Delchelly Roberta de cousa Oliveira;
+VI - Delchelly Roberta de Sousa Oliveira;
 
-Vll - Deusiana Ferreira Costa Gouveia;
+VII - Deusiana Ferreira Costa Gouveia;
 
-Vlll - Dilcimara Batista da Silva;
+VIII - Dilcimara Batista da Silva;
 
-IX - Edileusa da Silvo Oliveira Holanda;
+IX - Edileusa da Silva Oliveira Holanda;
 
-X - Edilson Damião Limo;
+X - Edilson Damião Lima;
 
-XI - Edmir Cordeiro de Meio;
+XI - Edmir Cordeiro de Melo;
 
-Xll - Eliezer de Souza Campos;
+XIl - Eliezer de Souza Campos;
 
-Xlll - Emanuel Cristian Tischer;
+XIII - Emanuel Cristian Tischer;
 
 XIV - Emerson Ricardo Vieira dos Santos;
 
@@ -55,48 +57,62 @@ XV - Francisco Flamarion Portela;
 
 XVI - Francisco Lucas Carneiro de Oliveira;
 
-XVll - lvina Etelvina da Sirva Sanches; XVlll - Jânio Romero de Azevedo Natrodt;
+XVII - Ivina Etelvina da Silva Sanches;
 
-XIX- Jogo Bosco Queiroz Castro;
+XVIII - Jânio Romero de Azevedo Natrodt;
 
-XIX - Jorre Luiz Cordeiro Dias;
+XIX- João Bosco Queiroz Castro;
+
+XX - Jorge Luiz Cordeiro Dias;
 
 XXI - José Romilton Mendonça;
 
-XXll - Jucilene Barbosa da Costa;
+XXII - Jucilene Barbosa da Costa;
 
-XXlll - Lisarb Padilha Pinheiro;
+XXIII - Lisarb Padilha Pinheiro;
 
-Praçado Centrocívico, 2 ';;8;:5500/5Sol
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-@ igK ASSEMBI.EiA LEGiSI.Aviva DO ESTADO DE RORAiMA Hl8i cora ma
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia Legislativa — O pacter do tra
 
-XXIV - Marcos Domingos da Salva;
+XXIV - Marcos Domingos da Silva;
 
-XXV - Marcos Luciano Camoeiras Gracindo Marquês;
+XXV - Marcos Luciano Camoeiras Gracindo Marques;
 
-XXVI - Marcos Wanderley da Salva;
+XXVI - Marcos Wanderley da Silva;
 
-XXVll - Mana Celestede Sousa; XXVlll - Melquisedek da Sirva Menezes;
+XXVII - Maria Celeste de Sousa;
 
-XXIX - Necy Agostinho de Oliveira Gomos; XXX - Neovanio Sobres Lima;
+XXVIII - Melquisedek da Silva Menezes;
 
-XXXI - Neudo Ribeiro Campos; XXXll - Radsan Bruno Macedo Oliveira;
+XXIX - Necy Agostinho de Oliveira Gomes;
 
-XXXlll - Sebastião Sandro da Salva e Salva;
+XXX - Neovanio Soares Lima;
+
+XXXI - Neudo Ribeiro Campos;
+
+XXXII - Radsan Bruno Macedo Oliveira;
+
+XXXIII - Sebastião Sandro da Silva e Silva;
 
 XXXIV - Silvestre Lopes da Nóbrega;
 
-XXXV - Solange Oliveira Cavalcante; XXXVI - Vinicius de Oliveira;
+XXXV - Solange Oliveira Cavalcante;
 
-XXXVll - Waldemir das Graças Lucena dos Santos, in memoriam;
+XXXVI - Vinicius de Oliveira;
 
-XXXVlll - Wolney Costa Parente Júnior; XXXIX - Zacarias Castelo Branco
+XXXVII - Waldemir das Graças Lucena dos Santos, in memoriam;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reailização de sessão para entrega da comenda constante do presente instrumento normativo.
+XXXVIII - Wolney Costa Parente Júnior;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+XXXIX - Zacarias Castelo Branco.
 
-Palácio Antânio Augusto Mastins, 06 de novembro de 2024
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-É' l;===;;ã-
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 06 de novembro de 2024.
+
+Deputado Estada SOLDADO SAMPAIO ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

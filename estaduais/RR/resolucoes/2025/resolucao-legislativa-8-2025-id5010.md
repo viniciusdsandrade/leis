@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 8, de 12 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,g,...-
 
 @ !

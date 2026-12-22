@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 721, de 06 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 721 DE 6 DE JULHO DE 2009.
 
 "Dispõe sobre a alteração da Lei n° 499, de 19 dei & julho de 2005, e dá outras providências". §j CO

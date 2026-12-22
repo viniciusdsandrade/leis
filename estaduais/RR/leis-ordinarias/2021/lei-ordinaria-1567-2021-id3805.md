@@ -13,50 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.567, de 25 de novembro de 2021
 
-a Pçlderdo Pcxío
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.567, DE 25 DE NOVEMBRO DE 2021
+LEI N° 1.567, DE 25 DE NOVEMBRO DE 2021
 
-Institui o Banco de Ideias Legislativas no âmbito da Assembleia Legislativa do Estado de Roraima e dá outrasprovidências.
+Institui o Banco de Ideias Legislativas no âmbito da Assembleia Legislativa do Estado de Roraima e dá outras providências.
 
-A ASSEMBLEIA LEGISLATTyA DO ESTADO DE RORAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Fica instituído o Banco de Ideias no âmbito da Assembleia Legislativa de Roraima
+**Art. 1º** Fica instituído o Banco de Ideias no âmbito da Assembleia Legislativa de Roraima.
 
-Art. 2' Os objetivos do Banco de Ideias Legislativas são:
+**Art. 2°** Os objetivos do Banco de Ideias Legislativas são:
 
-1 - promover a legislação participativa no âmbito do estado de Roraima; 11- aproximar a Assembleia Legislativa de Roraima da comunidade, permitindo que os jovens individualmente apresentem sugestões ao parlamento .
+I - promover a legislação participativa no âmbito do estado de Roraima;
 
-Art. 3' O Banco de Ideias Legislativas será atrelado ao Sistema de Infomtação do Poder Legislativo - Assembleia Legislativa de Roraima.
+II - aproximar a Assembleia Legislativa de Roraima da comunidade, permitindo que os jovens individualmente apresentem sugestões ao parlamento.
 
-Art. 4' Qualquer interessado,entre 15 (quinze) e 29 (vinte e nove) anos de idade, poderá cadastrar sugestõesjunto ao Banco de Ideias Legislativas.
+**Art. 3º** O Banco de Ideias Legislativas será atrelado ao Sistema de Informação do Poder Legislativo - Assembleia Legislativa de Roraima.
 
-g I' As sugestõesreferidas no caput deste artigo devem observar os seguintesrequisitos: 1 - conter a identiâcação do(s) autor(es), seusmeios para contato, bem como a especiâcação da sugestão; 11- ser efetuadaspor meio do preenchimento de fom)ulário eletrânico disponibilizado no sítio da Assembleia Legislativa de Roraima, podendo o fomlulário ser solicitado via e-mail.
+**Art. 4º** Qualquer interessado, entre 15 (quinze) e 29 (vinte e nove) anos de idade, poderá cadastrar sugestões junto ao Banco de Ideias Legislativas.
 
-$ 2' Não serão aceitas sugestões
+**§ 1º** As sugestões referidas no caput deste artigo devem observar os seguintes requisitos:
 
-1 - sem a devida identificação do(s) autor(es);
+I - conter a identificação do(s) autor(es), seus meios para contato, bem como a especificação da sugestão;
 
-11- que tratem de assuntos diversos ao ambiente político e legislativo da Assembleia Legislativa;
+II - ser efetuadas por meio do preenchimento de formulário eletrônico disponibilizado no sítio da Assembleia Legislativa de Roraima, podendo o formulário ser solicitado via e-mail.
 
-111- que contenham declarações de cunho pomogránico, pedóÊllo, racista, violento, ou ainda ofensivas à honra, à vida privada, à imagem, à intimidade pessoal e familiar, à ordem pública, à moral, aos bons costumes ou às cláusulas pétreasda Constituição;
+**§ 2°** Não serão aceitas sugestões:
 
-IV - que sejam repetidos pelo mesmo usuário, incompreensíveis ou que não estalam em português.
+I - sem a devida identificação do(s) autor(es);
 
-Art. 5' As sugestões serão catalogadas de acordo com autor, tema e data de cadastro e serão disponibilizadas para consulta pemlanente,pelos deputadosestaduais, no sítio eletrânico da Assembleia Legislativa de Roraima.
+II - que tratem de assuntos diversos ao ambiente político e legislativo da Assembleia Legislativa;
 
-Art. 6' A Mesa Diretora da Assembleia Legislativa de Roraima, bem como as comissões pemlanentes ou os deputados estaduais, individual ou coletivamente, poderão se valer das sugestõescatalogadasjunto ao Banco de Ideias Legislativas para elaborar e protocolar proJetos de lei ordinária, projetos de lei complementar,prqetos de emendaà ConstituiçãoEstadual,
+III - que contenham declarações de cunho pornográfico, pedófilo, racista, violento, ou ainda ofensivas à honra, à vida privada, à imagem, à intimidade pessoal e familiar, à ordem pública, à moral, aos bons costumes ou às cláusulas pétreas da Constituição;
 
-emendas,projetos de decreto legislativo ou prqetos de resolução.
+IV - que sejam repetidos pelo mesmo usuário, incompreensíveis ou que não estejam em português.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.!ejLJ2d.
+**Art. 5º** As sugestões serão catalogadas de acordo com autor, tema e data de cadastro e serão disponibilizadas para consulta permanente, pelos deputados estaduais, no sítio eletrônico da Assembleia Legislativa de Roraima.
 
-O Pode r do Povo
+**Art. 6º** A Mesa Diretora da Assembleia Legislativa de Roraima, bem como as comissões permanentes ou os deputados estaduais, individual ou coletivamente, poderão se valer das sugestões catalogadas junto ao Banco de Ideias Legislativas para elaborar e protocolar projetos de lei ordinária, projetos de lei complementar, projetos de emenda à Constituição Estadual,
 
-**Parágrafo único.** Caberá aos integrantes do Poder Legislativo avaliar a pertinência, viabilidade e importância das sugestõesprotocoladasjunto ao Banco de Ideias Legislativas, bem como o instrumento jurídico mais adequado,em caso de decidirem se valer destas.
+emendas, projetos de decreto legislativo ou projetos de resolução.
 
-Art. 7' Os jovens não farão jus a direitos autorais, tanto que seuspais e/ou representanteslegais deverãoassinar um termo de renúncia, caso suasideias soam usadaspara a propositura de projeto de lei; no entanto, o parlamentar tem a obrigação de infomlar aos seus pares que a propositura originou-secom a ideia do jovem cidadão.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-Palácio Antânio Martins, 25 de novembro de 2021
+Roraima Assembleia Legislativa
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httt)s://al.rr.leg.br/.
+- O Poder do Puro
+
+**Parágrafo único.** Caberá aos integrantes do Poder Legislativo avaliar a pertinência, viabilidade e importância das sugestões protocoladas junto ao Banco de Ideias Legislativas, bem como o instrumento jurídico mais adequado, em caso de decidirem se valer destas.
+
+**Art. 7°** Os jovens não farão jus a direitos autorais, tanto que seus pais e/ou representantes legais deverão assinar um termo de renúncia, caso suas ideias sejam usadas para a propositura de projeto de lei; no entanto, o parlamentar tem a obrigação de informar aos seus pares que a propositura originou-se com a ideia do jovem cidadão.
+
+Palácio Antônio Martins, 25 de novembro de 2021.
+
+Deputado Estadua SOLDADO SAMPAIO
+
+presidense de Assemble leilativa do Ficado de Foraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

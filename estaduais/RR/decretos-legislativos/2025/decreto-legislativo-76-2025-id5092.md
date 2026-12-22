@@ -13,99 +13,105 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 76, de 16 de setembro de 2025
 
-@ 9X ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA IÍj-i'ill ==!alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjiETO LEGISLATIVO N.76/2025
+LEGISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M Roraima Assembleia Legislativa - O Puder da to
 
-Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA üiz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedidaa comendaOrgulho de Roraima, criada pela Resoluçãon. 10, de 08 de abril de 2009, aos promotores de vendas e vendedoresabaixo indicados:
+DECRETO LEGISLATIVO N. 76/2025
 
-1 - Adriane Sarrnentoda Sirva;
+Concede a comenda Orgulho de Roraima às pessoas que indica € dá outras providências.
 
-11- Adriel Ribeiro Costa;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-111- Alexandre da SalvaVaz;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos promotores de vendas e vendedores abaixo indicados:
 
-IV - Aline da SalvaCardoso;
+1 - Adriane Sarmento da Silva;
 
-V - Amando Sirva Dominique;
+II - Adriel Ribeiro Costa;
+
+III - Alexandre da Silva Vaz;
+
+IV - Aline da Silva Cardoso;
+
+V - Amanda Silva Dominique;
 
 VI - Amilton Barros Almeida;
 
-Vll - Ana Anastácio Pacheco;
+VII - Ana Anastácio Pacheco;
 
-Vlll - Ana Fabiola Caldas de Souza;
+VIII - Ana Fabiola Caldas de Souza;
 
-IX - Antânio Damião Franco de Souza;
+IX - Antônio Damião Franco de Souza;
 
-X - Antânío Raimundo Ferreirada Salva;
+X - Antônio Raimundo Ferreira da Silva;
 
-XI - Antõnio Veriato Costa;
+XI - Antônio Veriato Costa;
 
-Xll - Artur Henrique Silvo Nascimento;
+XII - Artur Henrique Silva Nascimento;
 
-Xlll - Alison Crystian Femandes dos Santos;
+XIII - Alison Crystian Fernandes dos Santos;
 
-XIV - Brando Meio Nogueira;
+XIV - Brendo Melo Nogueira;
 
-XV - CardosAndré Frestasda Silvo;
+XV - Carlos André Freitas da Silva;
 
-XVI - Cartas Oliveira Sousa;
+XVI - Carlos Oliveira Sousa;
 
-XVll - Cederino da Salva;
+XVII - Cederino da Silva;
 
-XVlll - Clerissianne Vieira da Sirva;
+XVIII - Clerissianne Vieira da Silva;
 
-XIX - Clinton Alvos de Souza;
+XIX - Clinton Alves de Souza;
 
-- Dalcier Alvos de Sousa;
+XX - Dalcier Alves de Sousa;
 
-XXI - Daniel Almeida Siqueira; Praça do Centro Cívico, 202 -- Centro -- C EP 69301-380 Boa Vista -- Roraima -- Brasil. Fone(95) 4009-5500/5501 E-RR na intemet: !!!!p$;Z/a!:!t:!çg:bd.
+XXI - Daniel Almeida Siqueira;
 
-gX ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA H:iil Bola ma
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] Roraima Assembleia Legislativa
 
-XXll - Daniel Carvalho da Salva;
+XXII - Daniel Carvalho da Silva;
 
-XXlll - Daniel Mandes de Moura;
+XXIII - Daniel Mendes de Moura;
 
 XXIV - Darimar Farias Batista;
 
-XXV - Dhessica Peneira Freire;
+XXV - Dhessica Pereira Freire;
 
 XXVI - Dilson Barros Oliveira;
 
-XXVll - Edinardo Taveira da Silvo;
+XXVII - Edinardo Taveira da Silva;
 
-XXVlll - Eduardo José Brandão Amorim;
+XXVIII - Eduardo José Brandão Amorim;
 
-XXIX - Edvaldo de Jesus Salva;
+XXIX - Edvaldo de Jesus Silva;
 
-XXX - Edvan Belém da Sirva;
+XXX - Edvan Belém da Silva;
 
-XXXI - Elton Braga Peneira;
+XXXI - Elton Braga Pereira;
 
-XXXll - Elieldo Leão de Albuquerque;
+XXXII - Elieldo Leão de Albuquerque;
 
-XXXlll - Elvania Oliveira Matos;
+XXXIII - Elvania Oliveira Matos;
 
 XXXIV - Eveli Thais Ribeiro Ferreira;
 
 XXXV - Fabio Alves Leite;
 
-XXXVI - Fabricio SalvaCorreia;
+XXXVI - Fabricio Silva Correia;
 
-XXXVll - Fernando Arruda da Salva;
+XXXVII - Fernando Arruda da Silva;
 
-XXXVlll - Francisco lldeilson Oliveira;
+XXXVIII - Francisco Ildeilson Oliveira;
 
-XXXIX - Francisco Magno Silvo Sousa;
+XXXIX - Francisco Magno Silva Sousa;
 
 XL - Geilson Pereira do Nascimento;
 
-XLI - Geovane dos Santos Salva;
+XLI - Geovane dos Santos Silva;
 
-XLll - Geraldo Ellas Alvos;
+XLII - Geraldo Elias Alves;
 
-XLlll - Getulio Lacerda;
+XLIII - Getulio Lacerda;
 
 XLIV - Gilbert Montiel;
 
@@ -113,162 +119,162 @@ XLV - Gildo dos Santos Maia;
 
 XLVI - Glaucia Michella Ribeiro Targina;
 
-XLVll - Henrique Araújo Rodrigues;
+XLVII - Henrique Araújo Rodrigues;
 
-XLVlll - Iderlany Abreu Mourão;
+XLVIII - Iderlany Abreu Mourão;
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasíl. Fone (95) 4009-5500/5501 ALE-RR na internet: !!$p$;/h!:r!:!çg:bd.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-b g @ yK ASSEMBLEIA LEGiSLAnVA DO ESTADO DE RORAiMA jã:'iil E=wliu"
+ASSEMBLEIA ISLATIVA DO ESTADO DO NORAM MU Roraima Roraima
 
-XLIX - lsaque da Sirva Pereira da SalvaJúnior;
+XLIX - Isaque da Silva Pereira da Silva Júnior;
 
-L - lsmael da Concepçãodos Santos;
+L - Ismael da Conceição dos Santos;
 
 LI - Jeferson Soares Barbosa;
 
-Lll - Jeremiasde Carvalho;
+LII - Jeremias de Carvalho;
 
-Llll - JoãoBispo da Luz Lemos;
+LIII - João Bispo da Luz Lemos;
 
-LIV - Jogo Ruflno de Souza Parva Alvos;
+LIV - João Rufino de Souza Paiva Alves;
 
-LV - José Airton Marquês Damasceno;
+LV - José Airton Marques Damasceno;
 
 LVI - José da Costa Vila Real;
 
-LVll - JoséRodriguesdos SantosFilhos;
+LVII - José Rodrigues dos Santos Filhos;
 
-LVlll - Josué Verás de Souza;
+LVIII - Josué Veras de Souza;
 
 LIX - Juarez de Souza Maura;
 
-LX - Judith Souza da Silvo;
+LX - Judith Souza da Silva;
 
-LX! - Judo FerreiraSouzaJunior;
+LXI - Junio Ferreira Souza Junior;
 
-LXll - Júnior PereiraSouza;
+LXII - Júnior Pereira Souza;
 
-LX] 11-Kamyly Miranda Lama;
+LXIII- Kamyly Miranda Lima;
 
-LXIV - Leandro da Salva Peçanha;
+LXIV - Leandro da Silva Peçanha;
 
 LXV - Leandro Queiroz Barbosa;
 
-LXVI - LeydsonMeio Araújo;
+LXVI - Leydson Melo Araujo;
 
-LXVll - Lincon da Salva Peçonha;
+LXVII - Lincon da Silva Peçanha;
 
-LXVlll- Lulas Gabriel dos SantosAraújo;
+LXVIII- Lucas Gabriel dos Santos Araújo;
 
-LXIX - Lulas Souza Santos;
+LXIX - Lucas Souza Santos;
 
 LXX - Luciana Furtado do Vale;
 
-LXXl- Luciana Lopes;
+LXXI- Luciana Lopes;
 
-LXXll - Luigy Gabriel Oliveira Campos;
+LXXII - Luigy Gabriel Oliveira Campos;
 
-LXXlll - ManoelJoaquimColares;
+LXXIII - Manoel Joaquim Colares;
 
-LXXIV - Marmelo Ferreira de Meio;
+LXXIV - Marcelo Ferreira de Melo;
 
-LXXV - Mana Caroline L. da Sirva;
+LXXV - Maria Caroline 1.. da Silva;
 
-Pmça do Centro Cívic( . 202 Centro -- CEP 69301 -380 -- Boa Vista -- Roraíma -- Brasil. Fine (95~i4009-5500/5501 ALE-RR na internet: !!gp$;//a!:n.:!çg:!zlZ.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -i] Roraima Assembleia Legislativa - o rocker da tom
 
-@$ãgX-ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAIMA IÍI.:ii e=il1lma
+LXXVI - Maria do Amparo Bandeira Lima Pimentel;
 
-LXXVI - Marcado Amparo BandeiraLamaPimentel;
+LXXVII - Marivaldo Santos Afonso;
 
-LXXVll - Marivaldo SantosAfonso;
-
-LXXVlll - Maurilio Rodrigues da Salva;
+LXXVIII - Maurilio Rodrigues da Silva;
 
 LXXIX - Mirian Taragio de Bento;
 
 LXXX - Mirely Cristina Vieira;
 
-LXXXI - Mozar RodriguesPrado;
+LXXXI - Mozar Rodrigues Prado;
 
-LXXXll - NatashaDanieleLama;
+LXXXII - Natasha Daniele Lima;
 
-LXXXlll - Nazildo de Oliveira Pereira;
+LXXXIII - Nazildo de Oliveira Pereira;
 
-LXXXIV - PedroInício Praxe;
+LXXXIV - Pedro Inácio Piaxe;
 
-LXXXV- RafaelFirmino Rossi;
+LXXXV- Rafael Firmino Rossi;
 
-LXXXVI - Raimundo da SalvaBricío Neto;
+LXXXVI - Raimundo da Silva Bricio Neto;
 
-LXXXVll - Raimundo Nonato Almeida Cardoso;
+LXXXVII - Raimundo Nonato Almeida Cardoso;
 
-LXXXVlll - Ramilson da Sirva;
+LXXXVIII - Ramilson da Silva;
 
 LXXXIX - Ramon Hugo Pimenta Villacorta;
 
 XC - Rayson Max Bitencourt Bezerra;
 
-XCI - ReginadsonSilvo de Araújo;
+XCI - Reginadson Silva de Araújo;
 
-XCll - ReginaldoBezerraRocha;
+XCII - Reginaldo Bezerra Rocha;
 
-XClll - Renato Rodrigues Pinto;
+XCIII - Renato Rodrigues Pinto;
 
 XCIV - Renato Soares;
 
-XCV - Renildo BarbosaFerreira;
+XCV - Renildo Barbosa Ferreira;
 
-XCVI - Rildsondo NascimentoPrado;
+XCVI - Rildson do Nascimento Prado;
 
-XCVll - Robertoda CostaSoares;
+XCVII - Roberto da Costa Soares;
 
-XCVlll - Rodrigo Figueiredo;
+XVIII - Rodrigo Figueiredo;
 
-XCIX - Roy Joséda SalvaFaria;
+XCIX - Roy José da Silva Faria;
 
-C - Samuel Gomos Pereira;
+C - Samuel Gomes Pereira;
 
-CI - Safa de Orlanda Souza Medrado;
+CI - Sara de Orlanda Souza Medrado;
 
-Cll - Senilda Souza;
+CII - Senilda Souza;
 
-Praçado CentroCívico, 202-- Centro CEP 69301-380 BoaVista--Roraima Brasil. Fone(95) '[009-5500/5501 ALE-RR na internet: hüps://al.rr.!gz:bd.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [-] Roraima Assembleia Legislativa - Dracter do pa
 
-gK- ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA lil;ÍI =i=il1lE=a
+CIII - Sérgio Oliveira de Araújo;
 
-Clll - Sérgio Oliveira de Araújo;
+CIV - Silvalgeno Barros Lima;
 
-CIV - Silvalgeno Barras Lama;
+CV - Talis Pereira de Morais;
 
-CV - Talas Pereira de Morais;
+CVI - Thiane Carine Barbosa de Lima;
 
-CVI - Thiane Carine Barbosa de Lama;
+CVII- Ticiane Aline Gomes;
 
-CVI 1- Tíciane Aline Games;
+CVIII - Valdenir Monteiro dos Santos;
 
-CVlll - Valdenir Monteiro dos Santos;
+CVIX - Wallace Wander Pascoal de Lima Bastos;
 
-CVIX - Wallace Wander Pascoal de Lama Bastos;
-
-CVX - Weslen Tobias Limo;
+CVX - Weslen Tobias Lima;
 
 CXI - Willian Duarte Oliveira;
 
-CXll - Willian Mota Martins;
+CXII - Willian Mota Martins;
 
-CXlll- Willíans de Amorim Frestas;
+CXIII- Willians de Amorim Freitas;
 
-CXIV - Antânio Wilterson da SalvaMeio;
+CXIV - Antônio Wilterson da Silva Melo;
 
-CXV - Jadison Leopoldo Barrete Cruz Moreíra;
+CXV - Jadison Leopoldo Barreto Cruz Moreira;
 
-CXVI - Lulas Anderson do Nascimento.
+CXVI - Lucas Anderson do Nascimento.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 16 de sel:embrode 2025
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
 
-Praça do Centro Cívico. 202 -- Centro -- CEP 69301 -380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: !!Eps;/ü!:r!:!99:bd.
+Deputado adual SOLDADO SAMPAIO
+
+Presidente da embleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

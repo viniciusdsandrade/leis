@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 861, de 18 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 861 DE 18 DE JULHO DE 2012.
 
 "Altera dispositivos das Leis n°s 053, de 6 de dezembro de 1993, que cria o Conselho Estadual dos Direitos da Criança e do Adolescente - CEDCAR/RR; 753, de 28 de dezembro de 2009, que dispõe sobre a criação e composição do Conselho Estadual dos Direitos da Pessoa com Deficiência - COEDE/RR; 409, de 12 de dezembro de 2003, que cria o Conselho de Segurança 2 Alimentar e Nutricional do Estado de Roraima - g CONSEA/RR; e 833, de 28 de dezembro de 2011, !| que dispõe sobre os componentes do Sistema ^2 Estadual de Segurança Alimentar e Nutricional e jjj sobre o Plano Estadual de Segurança Alimentar e Ç Nutricional, para assegurar o direito humano à ^ alimentação adequada no Estado de Roraima - S LOSAN/RR".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 51, de 08 de novembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 / SÀO DO | /
 
 GOVERNO DO ESTADO DE RORAIMA
@@ -33,9 +35,9 @@ Art. 2s - Os recursos necessários ao atendimento do i
 
 crédito autorizado ao artigo anterior decorrerão de anulações par ciais das dotações indicadas no Anexo II, de conformidade com o previsto no Art. 43, Inciso III, da Lei n2 4.320, de 17.03.64.
 
-**Art. 32** - Esta Lei entra em vigor na data de sua publi cação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publi cação.
 
-**Art. 42** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos-RR, 08 de Novembro de 1993.
 

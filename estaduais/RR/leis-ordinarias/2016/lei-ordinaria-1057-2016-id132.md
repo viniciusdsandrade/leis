@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.057, de 30 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1057 DE 30 DE XAIO DE 2016.
 
 "Altera, revoga e acrescenta dispositivos normativos na Lei n° 180, de 25 de setembro de 1997, que dispõe sobre a Agência de Fomento do Estado de Roraima; Revoga a Lei n" 457, de 19 de julho de 2004; Altera e revoga dispositivos normativos da Lei n° 1038, de Io de abril de 2016, que dispõe sobre parâmetros para a remissão, renegociação e parcelamento de dívidas resultantes de operações de créditos contratados junto ao extinto Banco do Estado de Roraima S.A - BANER, e dá outras providências."

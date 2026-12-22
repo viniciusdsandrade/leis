@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 915, de 02 de julho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSl \1HI.I IA IIÍ.ISI ATIVA DO I STADO DI-. RORAIMA ç-,—- •- • \fia.'i'i'.:.i IVjüiíi-iü». >!'>•• Hi.iv'.L-.uk Vil/- / A Foi (a da Pova C^BÍÜfi^^J
 
 LEI N° 915, DE 02 DE JULHO DE 2013.

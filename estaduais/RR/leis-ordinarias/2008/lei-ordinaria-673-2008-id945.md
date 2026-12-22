@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 673, de 07 de julho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros"
 
 REPUBLICAÇÃO DA LEI N°673 DE 7 DEJULHO DE 2008, PORTER SIDO PUBLICADA SEM SEUS ANEXOS

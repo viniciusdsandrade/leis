@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 177, de 05 de maio de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 17 7 DE 5 DE MAIO DE 2011
 
 "Altera dispositivos da Lei Complementar ig 165, de 07 de julho de 2010, que alterou a 1\_;.-1' Complementar n° 142, de 29 de dezembro ã' 2008, bem como, a Lei Complementar n° 155, ,4 30 de dezembro de 2009 e dá outrWS LúJ

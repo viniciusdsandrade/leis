@@ -13,64 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.153, de 13 de março de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.153, DE 13 DE MARÇO DE 2025
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 2.153, DE 13 DE MARÇO DE 2025.
 
 Cria a Política Estadual de Segurança Escolar e dá outras providências.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Fica criada a Polhica Estadual de Segurança Escolar
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** Para fins desta Lei, entende-se por segurança escolâlr a garantiade ambienteisentode ameaçaspara alunos,profes:fores e todala comunidade escolar, sustentado por um conjunto de medidas adot.idas pelo Poder Público,em suas três esferas, com vistas à construção da paz e da ordem social no interior e nas imediações de seus respectivos estabelecimentos de ensino.
+**Art. 1º** Fica criada a Política Estadual de Segurança Escolar.
 
-Art. 2Q São princípios da Política Estadual de Segurança Escolar
+**Parágrafo único.** Para fins desta Lei, entende-se por segurança escolar a garantia de ambiente isento de ameaças para alunos, professores e toda a comunidade escolar, sustentado por um conjunto de medidas adotadas pelo Poder Público, em suas três esferas, com vistas à construção da paz e da ordem social no interior e nas imediações de seus respectivos estabelecimentos de ensino.
 
-a prevenção e o combate a situações de insegurança e violência escolar;
+**Art. 2º** São princípios da Política Estadual de Segurança Escolar:
 
-11- o estabelecimento de prioridades de intervenção e de parcerias com órgãos públicos e da iniciativa privada com responsabilidadeou interesse no tema
+I - a prevenção e o combate a situações de insegurança e violência escolar;
 
-111- o acompanhamento e a avaliação da eficácia das medidas adotadas em matéria de segurança escolar;
+II - o estabelecimento de prioridades de intervenção e de parcerias com órgãos públicos e da iniciativa privada com responsabilidade ou interesse no tema;
 
-IV - a concepção de instrumentos, procedimentos e rotinas que contribuam para a resolução de problemas de segurança IdentFicado:;pelas escolas;
+III - o acompanhamento e a avaliação da eficácia das medidas adotadas em matéria de segurança escolar;
 
-V - a participação da comunidade escolar nas definiçõc:s das políticas e ações locais de segurança escolar;
+IV - a concepção de instrumentos, procedimentos e rotinas que contribuam para a resolução de problemas de segurança identificados pelas escolas;
 
-VI - o desenvolvimentode programas específicosde fclrmação na área de segurança escolar, voltadas para os dirigentes, docentes, discente:se funcionários em geral das escolas;
+V - a participação da comunidade escolar nas definições das políticas e ações locais de segurança escolar;
 
-Vll - o planejamento e a execução simulada de reações a emergências que possam ocorrer nas escolas;
+VI - o desenvolvimento de programas específicos de formação na área de segurança escolar, voltadas para os dirigentes, docentes, discentes e funcionários em geral das escolas;
 
-Vlll - o acompanhamentode experiênciase de modelosde programas e ações de segurança escolar em execução em outros entes da Federaçãoe no exterior;
+VII - o planejamento e a execução simulada de reações a emergências que possam ocorrer nas escolas;
 
-lx a prevençãoe o desenvolvimento da culturada nãoviolênciae contra o l)u/7yhg
+VIII - o acompanhamento de experiências e de modelos de programas e ações de segurança escolar em execução em outros entes da Federação e no exterior;
+
+IX - a prevenção e o desenvolvimento da cultura da não violência e contra o bullying;
 
 X - a realização periódica de diagnósticos da situação de segurança das imediações dos estabelecimentos de ensino.
 
-Art. 3e São med idas para a efetivação da Politica Estadual de Segurança,dentre outras:
+**Art. 3º** São medidas para a efetivação da Política Estadual de Segurança, dentre outras:
 
-1 - a intensificação dos serviços de fiscalização do comércio existente, especialmente aqueles situados nas imediações dos estabelecimentos de ensino voltados à criança e ao adolescente,coíbindoa comercializaçãode produtos ilkitos ou de acesso proibido à criança e ao adolescente;
+1 - a intensificação dos serviços de fiscalização do comércio existente, especialmente aqueles situados nas imediações dos estabelecimentos de ensino voltados à criança e ao adolescente, coibindo a comercialização de produtos ilícitos ou de acesso proibido à criança e ao adolescente;
 
-11- a adequação dos espaços circunvizinhos às escolas, de modo a não causar insegurança nos seus interiores, com a participação de órgãos públicos e de instituições da iniciativa privada em parcerias criadas para esse flm;
+Il - a adequação dos espaços circunvizinhos às escolas, de modo a não causar insegurança nos seus interiores, com a participação de órgãos públicos e de instituições da iniciativa privada em parcerias criadas para esse fim;
 
-ll l a repressão intensificada aos jogos de azar nas imediações das escolas
+III - a repressão intensificada aos jogos de azar nas imediações das escolas;
 
-IV - a regulamentação do uso das vias situadasno entorno dos estabelecimentos de ensino, com especial atenção aos limites de velocidade e à sinalizaçãoadequada.
+IV - a regulamentação do uso das vias situadas no entorno dos estabelecimentos de ensino, com especial atenção aos limites de velocidade e à sinalização adequada.
 
-Art. 4g A Coordenação-Geral da Política Estadual de Segurança Escolar será exercida conjuntamente pela Secretaria de Estado da Educação e pela Secretaria de Estado da Segurança Pública.
+**Art. 4º** A Coordenação-Geral da Política Estadual de Segurança Escolar será exercida conjuntamente pela Secretaria de Estado da Educação e pela Secretaria de Estado da Segurança Pública.
 
-Art. 5e A Política Estadual de Segurança Escolar deverá ser executada de maneiraintegrada e articulada pelosgestoresdos Sistemas de Ensinoe Segurança, em colaboração com os demais órgãos do Poder Público, a comunidade escolar e a iniciativaprivada, com vistas a reduzir riscos no interior das escolas e em suas áreas circunvizinhas.
+**Art. 5º** A Política Estadual de Segurança Escolar deverá ser executada de maneira integrada e articulada pelos gestores dos Sistemas de Ensino e Segurança, em colaboração com os demais órgãos do Poder Público, a comunidade escolar e a iniciativa privada, com vistas a reduzir riscos no interior das escolas e em suas áreas circunvizinhas.
 
-Art 6e O Poder Executivo poderá regulamentar esta Lei. no que couber
+**Art. 6º** O Poder Executivo poderá regulamentar esta Lei, no que couber.
 
-Art. 7e Esta Lei entra em vigor na data de sua publicação
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 13 de março de 202.5
+Palácio Senador Hélio Campos/RR, 13 de março de 2025.
 
-(assinatura eletrõnlca) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-M Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 11:1/03/2025 as 20:19, conforme Art. 5e, Xlll, ''b'', do Decreto Ne27.971-E/201g.
+Governador do Estado de Roraima
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 16647666 e o código CRC 180c3316.
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 13/03/2025, às eletrônica
 
-13101.000048 8/2025.91 16671058v2
+20:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16647666 e o código CRC 180C3316.
+
+13101.0000488/2025.91 16671058V2
+
+ai Grinório PARA PARA e e n

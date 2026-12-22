@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 28, de 23 de abril de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GABINETE DO GOVERNADOR t'
 
 LEI COMPLEMENTAR N° 028/99 de 23 de abril de 1999.

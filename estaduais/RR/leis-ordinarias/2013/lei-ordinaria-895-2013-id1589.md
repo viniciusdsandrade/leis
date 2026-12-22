@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 895, de 25 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 assoreia LKisura / mm 3&-JHÍ-2013 nm 0000991/3
 
 "Amazônia: Patrimônio dos Brasileiros"

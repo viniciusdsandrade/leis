@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 276, de 01 de janeiro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 & ESTADO DE RORAIMA An'i Üíiia: :-Ptt«iiuÕtiia :tios:.Bt'agiiei{(K %:::.#
 
 LEI COMPLEMENTAR N' ,Z--ta DE DE JANEIRO DE 2019

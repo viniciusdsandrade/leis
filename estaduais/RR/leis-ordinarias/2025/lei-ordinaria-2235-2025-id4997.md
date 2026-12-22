@@ -13,30 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.235, de 16 de julho de 2025
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.235, DE 16 DE JULHO DE 2025
+Estado de Roraima
 
-Dispõe sobre a isenção em concurso público para os jurados que fizerem parte do Colnselho de Sentença Tribunal do Júri.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaberque a Assembleia Legislativa aprovoue eu sancionoa seguinte Lei:
+LEI Nº 2.235, DE 16 DE JULHO DE 2025.
 
-Art. le O jurado que compuser o Conselho de Senteniçanas Varas do tribunal do Júri do estado de Roraimafica isento de pagamento de taxa de inscrição em concursos públicos promovidos por quaisquer dos poderes cia administração pública estadual, assim como das suas fundações e autarquias, no âmbito do estado de Roraima.
+Dispõe sobre a isenção em concurso público para os jurados que fizerem parte do Conselho de Sentença Tribunal do Júri.
 
-Art. 2e Paraser beneficiado, juradodeveráter participado do Conselho de Sentença nos últimos dois anos que antecederem a inscriçãodo concurso público.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e Servirá como documento comprobatório a certidão fornecida pelas varas do Tribunal do Júri.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4e Esta lei entra em vigor na data da sua publícaçêio
+**Art. 1º** O jurado que compuser o Conselho de Sentença nas Varas do Tribunal do Júri do estado de Roraima fica isento de pagamento de taxa de inscrição em concursos públicos promovidos por quaisquer dos poderes da administração pública estadual, assim como das suas fundações e autarquias, no âmbito do estado de Roraima.
 
-Pa[ácio Senador Hé[io Campos/RR.].6 de julho de 2025
+**Art. 2º** Para ser beneficiado, o jurado deverá ter participado do Conselho de Sentença nos últimos dois anos que antecederem a inscrição do concurso público.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Servirá como documento comprobatório a certidão fornecida pelas varas do Tribunal do Júri.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 16/07/2025 as 13:46, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+**Art. 4º** Esta lei entra em vigor na data da sua publicação.
 
-A autenticidadedo documento pode ser conferida no nl #""'Ç í'tlr'%d:í'lm f":.ãQ:Ü {'''iv11 fí"\Â"T"! /; KÍ":g\p=$ ã:"'l"i\./{""} '$$z q$ ')'] ''>? qH: $''g'';n'l ftí\í\'iR\* í /'.}lr'\'l)q R'l> J' Hí-B $
+Palácio Senador Hélio Campos/RR, 16 de julho de 2025.
 
-endereço informando o cóc:ligo verificador 18254758 e o código CRC 2584AOEA.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 16/07/2025, às eletrönica
+
+13:46, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+1oi Aminária PACA CATE A01C1 A78 18 242127 SA1101 0k67095 89: 1 no 1
+
+endereço https://sei.rr.gov.br/autenticar informando o código verteador 82493r o código CRC 2584A0EA.
 
 13101.0001846/2025.82 18382127v2
+
+PACÄTAR

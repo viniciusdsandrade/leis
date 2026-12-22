@@ -13,276 +13,276 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 300, de 14 de julho de 2021
 
-14/07n021 SEI/GRR - 2415708 - Lei Complementar
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazânia: património dos brasileiros"
+Estado de Roraima
 
-LEI COMPLEMENTAR N' 3c)o , DE /# DE JULHO DE 2021
+"Amazônia: patrimônio dos brasileiros"
 
-Institui a Microrregião de Água e Esgoto no âmbito do Estado de Roraima e suas respectivas estruturas de Govenlança, e dá outras providências.
+LEI COMPLEMENTAR N° 300 , DE / 4 DE JULHO DE 2021
 
-O GOVERNADOR DO ESTADO DE RORATNIA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei Complementar:
+Institui a Microrregião de Água e Esgoto no âmbito do Estado de Roraima e suas respectivas estruturas de Governança, e dá outras providências.
 
-CAPÍTUI.OI DO OBJETOE DO ÂMBITO DE APLICAÇÃO
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. I' Esta Lei Complementar ten) por objeto a instituição da Microrregião de Água e Esgoto e sua estrutura de govemança.
+#### CAPÍTULO I DO OBJETO E DO ÂMBITO DE APLICAÇÃO
 
-**Parágrafo único.** O disposto nesta Lei Complementar aplica-se ao Estado de Roraima, aos Municípios que integram a Microrregião e às pessoasfísicas ou jurídicas, de direito público ou privado, que com ela se relacionem, no que conceme às ft)nções públicas de interesse comum previstas no artigo 3' desta Lei.
+**Art. 1°** Esta Lei Complementar tem por objeto a instituição da Microrregião de Água e Esgoto e sua estrutura de governança.
 
-CAPITULOll DA MICRORREGIÃO DE AGUA E ESGOTO
+**Parágrafo único.** O disposto nesta Lei Complementar aplica-se ao Estado de Roraima, aos Municípios que integram a Microrregião e às pessoas físicas ou jurídicas, de direito público ou privado, desta mela se relacionem, no que concerne às funções públicas de interesse comum previstas no artigo 3° desta Lei.
 
-##### Seção l Da instituição
+#### CAPÍTULO II DA MICRORREGIÃO DE ÁGUA E ESGOTO
 
-Art. 2' Fica a Microrregião de Agua e Esgoto,constituídapelo Estadode Roraima e pelos Municípios de:
+##### Seção I Da instituição
 
-1- Am4ari;
+**Art. 2º** Fica a Microrregião de Água e Esgoto, constituída pelo Estado de Roraima e pelos Municípios de:
 
-11- Alto Alegre;
+1 - Amajari;
 
-ITT- Boa Vista;
+II - Alto Alegre;
+
+III - Boa Vista;
 
 IV - Bonfim;
 
-V - Canta;
+V - Cantá;
 
-VI - Caracaraí;
+VI - Caracarai;
 
-Vll - Caraoebe;
+VII - Caraoebe;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=273481 7&infra.sistema. .. 1/8
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 1/8
 
-14/07n021 SEI/GRR - 2415708 - Lei Complementar
+VIII - Iracema;
 
-Vlll - Iracema;
-
-IX - Mucaja1:
+IX - Mucajaí;
 
 X - Normandia;
 
 XI - Pacaraima;
 
-Xll - Rorainópolis;
+XII - Rorainópolis;
 
-XllT - São Jogo da Baliza;
+XIII - São João da Baliza;
 
 XIV - São Luiz; e
 
-XV - Uiramutã
+XV - Viramută.
 
-$ 1' A Microrregião de Água e Esgoto possui natureza jurídica de autarquia intergovernamental de regime especial, com caráter deliberativo e normativo, e personalidadejurídica de Direito Público.
+**§ 1º** A Microrregião de Água e Esgoto possui natureza jurídica de autarquia intergovernamental de regime especial, com caráter deliberativo e normativo, e personalidade jurídica de Direito Público.
 
-g 2' A autarquia microrregional nào possui estrutura administrativa ou orçamentária própria e exercerásua atividadepor meio derivado, mediante o auxílio da estruturaadministrativae orçamentária dos entesda Federaçãoque a integram ou com ela conveniados.
+**§ 2°** A autarquia microrregional não possui estrutura administrativa ou orçamentária própria e exercerá sua atividade por meio derivado, mediante o auxílio da estrutura administrativa e orçamentária dos entes da Federação que a integram ou com ela conveniados.
 
-$ 3' Integrarão a Microrregião os Municípios originados da incorporação, fusão ou desmembramento dos Municípios que já a integram.
+**§ 3°** Integrarão a Microrregião os Municípios originados da incorporação, fusão ou desmembramento dos Municípios que já a integram.
 
-##### Seção ll Das funções públicas de interesse comum
+##### Seção II Das funções públicas de interesse comum
 
-Art. 3' São ftJnÇÕes públicas de interessecomum da Microrregião o planeamento,a regulação, a fiscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água, de esgotamento sanitário e de manejo de águas pluviais urbanas.
+**Art. 3º** São funções públicas de interesse comum da Microrregião o planejamento, a regulação, a fiscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água, de esgotamento sanitário e de manejo de águas pluviais urbanas.
 
-**Parágrafo único.** No exercício das funções públicas de interesse comum mencionadas no capzzf, a Microrregião deve assegurar:
+**Parágrafo único.** No exercício das funções públicas de interesse comum mencionadas no caput, a Microrregião deve assegurar:
 
-1 - a manutenção e a instituição de mecanismos quegarantam o atendimento da população dos Municípios com menores indicadores de renda, especialmentepelo serviço público de esgotamento sanitário;
+1 - a manutenção e a instituição de mecanismos que garantam o atendimento da população dos Municípios com menores indicadores de renda, especialmente pelo serviço público de esgotamento sanitário;
 
-11 o cumprimento das metas de universalização previstas na legislação federal; e
+II - o cumprimento das metas de universalização previstas na legislação federal; e
 
-111- tanto quanto possível, política de subsídios mediante a manutenção de tarifa uniforme para todos os Municípios que atualmente a praticam.
+III - tanto quanto possível, política de subsídios mediante a manutenção de tarifa uniforme para todos os Municípios que atualmente a praticam.
 
-##### Seção lll Das finalidades
+##### Seção III Das finalidades
 
-https://sei.rr.gov.b r/seí/controlador. php?acao=documento.ímp rimir.web&acao.origem=arvore.visualizar&iddocumento=2734817&infrasistema 2/8
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 2/8
 
-14/07/2021 SEI/GRR - 241 5708 - Lei Complementar
+**Art. 4º** A Microrregião de Água e Esgoto tem por finalidade exercer as competências relativas à integração da organização, do planejamento e da execução de funções públicas previstas no artigo 3° em relação aos Municípios que as integram, dentre elas:
 
-Art. 4' A Micronegião de Agua e Esgoto tem por finalidade exercer as competências relativas à integraçãoda organização,do planeamento e da execuçãode funçõespúblicas previstasno artigo 3' em relação aos Municípios que as integram, dentre elas:
+I - aprovar objetivos, metas e prioridades de interesse regional, compatibilizando-os com os objetivos do Estado e dos Municípios, bem como fiscalizar e avaliar sua execução;
 
-1 - aprovar objetivos, metas e prioridades de interesseregional, compatibilizando-os com os objetivos do Estado e dos Municípios, bem como fiscalizar e avaliar suaexecução;
+II - apreciar planos, programas e projetos, públicos ou privados, relativos à realização de obras, empreendimentos e atividades que tenham impacto no território microrregional;
 
-11- apreciar planos, programas e proletos, públicos ou privados, relativos à realização de obras, empreendimentose atividades que tenham impacto no território micronegional;
+III - aprovar e encaminhar, em tempo útil, propostas regionais, constantes do plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual; e
 
-111 - aprovam e encaminhar, em tempo útil, propostas regionais, constantes do plano plurianual, da lei de diretrizes orçamentáriase da lei orçanlentária anual; e
-
-IV - comunicar aos órgãos ou entidadesfederais que atuem no território da Microrregião as deliberações acerca dos planos relacionados com os serviços, por eles realizados.
+IV - comunicar aos órgãos ou entidades federais que atuem no território da Microrregião as deliberações acerca dos planos relacionados com os serviços, por eles realizados.
 
 **Parágrafo único.** A prestação de serviços de abastecimento de água e de esgotamento sanitário deve observar plano regional elaborado para o conjunto de Municípios atendidos.
 
-CAPITULOlll DAanVERNANTA
+#### CAPÍTULO III DA GOVERNANÇA
 
-##### Seção l Da Estrutura de Governança
+##### Seção I Da Estrutura de Governança
 
-Art. 5' Integram a estrutura de govemança da autarquia microrregional
+**Art. 5°** Integram a estrutura de governança da autarquia microrregional:
 
-1 - o Colegiado Microrregional, composto por um representantede cada Município e por um representante do Estado de Roraima;
+I - o Colegiado Microrregional, composto por um representante de cada Município e por um representante do Estado de Roraima;
 
-11- o Comité Técnico, compostopor um representante de cada Município e por três representantes do Estado de Roraima;
+II - o Comitê Técnico, composto por um representante de cada Município e por três representantes do Estado de Roraima;
 
-111 o Conselho Participativo, composto por
+III - o Conselho Participativo, composto por:
 
-a) 5 (cinco) representantesda sociedadecivil escolhidos pela Assembleia Legislativa; e
+a) 5 (cinco) representantes da sociedade civil escolhidos pela Assembleia Legislativa; e
 
-b) 6 (seis)representantesda sociedadecivil escolhidospelo ColegiadoMicronegional;
+b) 6 (seis) representantes da sociedade civil escolhidos pelo Colegiado Microrregional;
 
-IV - o Secretário-Geral, eleito na forma do $ 2' do art. 12 destaLei
+IV - o Secretário-Geral, eleito na forma do § 2° do art. 12 desta Lei.
 
-**Parágrafo único.** O Regimento Tntemo da autarquia microrregional disporá, dentre outras matérias, sobre:
+**Parágrafo único.** O Regimento Interno da autarquia microrregional disporá, dentre outras matérias, sobre:
 
-l o funcionamento dos órgãos mencionados nos incisos l a IV do captrf;
+I - o funcionamento dos órgãos mencionados nos incisos I a IV do caput;
 
-11 - a ronda de escolha dos membros do Comitê Técnico e do Conselho Participativo, observando-se,quanto a este último, tanto quanto possível, o disposto no artigo 47 da Lei federal n' 11.445, de 5 dejaneiro de 2007;e
+II - a forma de escolha dos membros do Comitê Técnico e do Conselho Participativo, observando-se, quanto a este último, tanto quanto possível, o disposto no artigo 47 da Lei federal n° 11.445, de 5 de janeiro de 2007; e
 
-3/8 https://sei.rr.gov.br/sei/controlador.php?acao=documento.i mprimir.web&acao.origem;a rvore.visual izar&iddocumento=273481 7&infrasi stema
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 3/8
 
-14/07A2021 SEI/GRR - 241 5708 - Leí Complementar
+III - a criação e funcionamento das Câmaras Temáticas ou de outros órgãos, permanentes ou temporários.
 
-111- a criação e ftJncionamento das Câmaras Temáticas ou de outros órgãos, permanentes ou temporários.
+##### Seção II Do Colegiado Microrregional
 
-Seção TT Do Colegiado Microrregional
+###### Subseção I Da composição e do funcionamento
 
-###### Subseção l Da composição e do funcionamento
+**Art. 6°** O Colegiado Microrregional é instância máxima da entidade intergovernamental e deliberará com a presença de representantes de entes da Federação que, somados, detenham pelo menos a maioria absoluta do número total de votos, sendo que:
 
-Art. 6' O Colegiada Micronegional é instância máxima da entidade intergovemamental e deliberará com a presença de representantes de entes da Federação que, somados, detenham pelo il-fenos a maioria absolutado número total devotos, sendoque:
+I - o Estado de Roraima terá número de votos equivalente a 40% (quarenta por cento) do número total de votos; e
 
-1 - o Estado de Rorailna terá número de votos equivalente a 40% (quarenta por cento) do número total de votos; e
+II - cada Município terá, entre os 60% (sessenta por cento) de votos restantes, número de votos proporcional à sua população.
 
-11- cada Município terá, entre os 60% (sessenta por cento) de votos restantes, número de votos proporcional à sua população.
+**§ 1°** Cada Município terá direito a pelo menos um voto no Colegiado Microrregional.
 
-$ 1' Cada Município terá direito a pelo menosum voto no ColegiadoMicronegional
+**§ 2º** É defeso que Município detenha votos em número superior à metade do total de votos que o conjunto de Municípios detenha no Colegiado Microrregional.
 
-$ 2' É defeso que Município detenha votos em número superior à metade do total de votos que o conjunto de Municípios detenhano Colegiado Microrregional.
+**§ 3°** As deliberações exigirão número de votos superior à metade do total de votos, para as matérias do art. 7°, caput, VII a IX, cujas deliberações exigem número de votos equivalente a 3/5 (três quintos) do total de votos do Colegiado Microrregional.
 
-$ 3' As deliberações exigirão número de votos superior à metade do total de votos, para as matérias do art. 7', captff, Vll a IX, cujas deliberações exigem número de votos equivalente a 3/5 (três quintos) do total de votos do Colegiado Microrregional.
+**§ 4°** Na hipótese do art. 7°, caput, VIII, o voto favorável à alienação do controle somente será eficaz caso haja prévia comprovação de o ente da Federação votante:
 
-$ 4' Na hipótese do aü. 7', capuz, Vlll, o voto favorável à alienação do controle somente será eHlcazcaso haja prévia comprovação de o ente da Federação votante:
+I - possuir prévia autorização legislativa específica, editada a menos de doze meses; e
 
-1 - possuir prévia autorização legislativa específica, editada a menos de doze meses; e
+II - quando couber, atender a outros requisitos, previstos em sua Lei Orgânica ou na Constituição Estadual.
 
-11 - quando couber, atender a outros requisitos, previstos em sua Lei Orgânica ou na Constituição Estadual.
+**§ 5°** O Regimento Interno pode prever outras hipóteses de quórum qualificado, inclusive de que a aprovação de determinadas matérias dependa do voto de mais da metade dos Municípios que integram a Microrregião.
 
-$ 5' O Regimento Interno pode prever ousas hipóteses de quórum qualiHlcado,inclusive de que a aprovação de determinadas matérias dependa do voto de mais da metade dos Municípios que integram a Microrregião.
+**§ 6º** Presidirá o Colegiado Microrregional o Chefe do Poder Executivo estadual ou, na sua ausência ou impedimento, o Secretário de Estado da Infraestrutura, que passará a compor automaticamente o Colegiado Microrregional, representando o Estado.
 
-$ 6' Presidirá o Co]egiado Microrregiona] o Chefe do Poder Executivo estadual ou, na sua ausência ou impedimento, o Secretário de Estado da Infraestrutura, que passará a compor automaticamente o Colegiado Microrregional, representando o Estado.
+###### Subseção II Das atribuições
 
-###### Subseção ll Das atribuições
+**Art. 7°** São atribuições do Colegiado Microrregional:
 
-Art. 7' São atribuições do Colegiado MicroiTegional
+I - instituir diretrizes sobre o planejamento, a organização e a execução de funções públicas de interesse comum, a ser observadas pelas Administrações Direta e Indireta da própria autarquia microrregional ou de entes Federação integrantes da Microrregião ou com ela conveniados;
 
-1 - instituir diretrizes sobre o planejamento, a organização e a execução de ft)nções públicas de interesse comum, a ser observadas pelas Administrações Direta e Indireta da própria autarquia microrregional ou de entes Federação integrantes da Microrregião ou com ela conveniados; 4/8 https://sei.rr.gov.br/sei/controlador. php?acho:documento.i mprimir.web&acao.origem=a rvore.visual izar&iddocumento=273481 7&infrasistema
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 4/8
 
-14/07/2021 SEI/GRR - 241 5708 - Lei Complementar
+II - deliberar sobre assuntos de interesse regional, em matérias de maior relevância, nos termos do Regimento Interno;
 
-11 - deliberar sobre assuntos de interesse regional, cm matérias de maior relevância, nos tempos do Regimento Intimo;
+III - especificar os serviços públicos de interesse comum, bem como, quando for o caso, as correspondentes atividades ou fases e seus respectivos responsáveis, inclusive quanto à unificação de sua prestação;
 
-111- especificar os serviços públicos de interesse comum, bem como, quando for o caso, as correspondentes atividades ou fases e seus respectivos responsáveis,inclusive quanto à unificação de sua prestação;
+IV - aprovar os planos microrregionais e, quando couber, os planos intermunicipais ou locais;
 
-lv aprovar os planos microrregionais e, quando couber, os planos intermunicipais ou locais;
+V - definir a entidade reguladora responsável pelas atividades de regulação e de fiscalização dos serviços públicos que integram funções públicas de interesse comum da Microrregião, bem como estabelecer as formas de prestação destes serviços;
 
-V - definir a entidade reguladora responsável pelas atividades de regulação e de Hlscalizaçãodos serviços públicos que integram funções públicas de interessecomum da Microrregião, bem como estabelecer as fomlas de prestação destes serviços;
+VI - propor critérios de compensação financeira aos Municípios da Microrregião que suportem ônus decorrentes da execução de funções ou serviços públicos de interesse comum;
 
-VI - propor critérios de compensação Gmanceiraaos Municípios da Microrregião que suportem ónus decorrentesda execuçãode ftlnções ou serviços públicos de interesse comum;
+VII - autorizar Município a prestar isoladamente os serviços públicos de abastecimento de água ou de esgotamento sanitário, ou atividades deles integrantes, seja mediante a criação de órgão ou entidade, seja com a celebração de contrato de concessão ou de ajuste vinculado à gestão associada de serviços públicos;
 
-Vll - autorizar Município a prestar isoladamente os serviços públicos de abastecimento de água ou de esgotamento sanitário, ou atividades deles integrantes, seja mediante a criação de órgão ou entidade,seja com a celebraçãode contrato de concessãoou de custe vinculado à gestãoassociadade serviços públicos;
-
-VTIT autorizar a alienação de participações societárias, ocasiona ou não a mudança de controle;
+VIII - autorizar a alienação de participações societárias, ocasione ou não a mudança de controle;
 
 IX - elaborar e alterar o Regimento Interno da Entidade Microrregional; e
 
-X - eleger e destituir o Secretário-Geral
+X - eleger e destituir o Secretário-Geral.
 
-$ 1' Não se concederá a autorização prevista no incisa Vll do capuz no caso de projetos que
+**§ 1°** Não se concederá a autorização prevista no inciso VII do caput no caso de projetos que:
 
-1 - prevejam ónus pela outorga da concessão ou outra fomla de pagamento pelo direito de prestar os serviços públicos;
+I - prevejam ônus pela outorga da concessão ou outra forma de pagamento pelo direito de prestar os serviços públicos;
 
-TT - não prevejam prévia indenização ao anterior prestador dos serviços e as transferênciasde forma a assegurara manutençãodo equilíbrio económico-financeiroda prestaçãodos serviços públicos mediante subsídios cruzados; e
+Il - não prevejam prévia indenização ao anterior prestador dos serviços e as transferências de forma a assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços públicos mediante subsídios cruzados; e
 
-[[[ - cujo mode]o contratua] seja considerado prejudicial à modicidade tarifária ou à universalização de acessoaos serviços públicos de abastecin-Lento de água e de esgotamentosanitário.
+III - cujo modelo contratual seja considerado prejudicial à modicidade tarifária ou à universalização de acesso aos serviços públicos de abastecimento de água e de esgotamento sanitário.
 
-$ 2' Resolução do Colegiado Microrregional definirá a forma da gestão administrativa da Microrregião,podendo,por prazo certo, delegaro exercíciode atribuiçõesou a execuçãode determinadas tarefas para órgãos ou entidades que inte©am a estrutura administrativa do Estado de Roraima ou de Municípios que integram a Micronegião.
+**§ 2º** Resolução do Colegiado Microrregional definirá a forma da gestão administrativa da Microrregião, podendo, por prazo certo, delegar o exercício de atribuições ou a execução de determinadas tarefas para órgãos ou entidades que integram a estrutura administrativa do Estado de Roraima ou de Municípios que integram a Microrregião.
 
-##### Seção lll Do Comitê Técnico
+##### Seção III Do Comitê Técnico
 
-5/8 https://sei.rr.gov.br/sei/controlador.php?acao=documento.i mprimir.web&acao.origem=arvore.visual izar&iddocumento=273481 7&infrasístema .
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 5/8
 
-14/07/2021 SEI/GRR - 241 5708 - Lei Complementar
+**Art. 8°** O Comitê Técnico tem por finalidade:
 
-Art. 8' O Comitê Técnico tem por finalidade:
+I - apreciar previamente as matérias que integram a pauta das reuniões do Colegiado Microrregional, providenciando estudos técnicos que a fundamentem; e
 
-1 - apreciar previamente as matérias que integram a pauta das reuniões do Colegiado Microrregional, providenciando estudos técnicos que a fundamentem; e
+II - assegurar, nos assuntos relevantes, a prévia manifestação do Conselho Participativo.
 
-11- assegurar, nos assuntos relevantes, a prévia manifestação do Conselho Participativo.
+**§ 1°** O Comitê Técnico poderá criar Câmaras Temáticas para análise de questões específicas, nas quais poderá haver a participação de técnicos de entidades públicas ou privadas.
 
-$ 1' O Comité Técnico poderá criar Câmaras Temáticas para análise de questões específicas, nas quais poderá haver a participação de técnicos de entidades públicas ou privadas.
+**§ 2º** Presidirá o Comitê Técnico o Secretário-Geral.
 
-» 2' Presidirá o Comité Técnico o Secretário-Geral.
+##### Seção IV Do Conselho Participativo e do controle social
 
-SeçãoIV Do Conselho Participativo e do controle social
+**Art. 9°** São atribuições do Conselho Participativo:
 
-Art. 9' São atribuições do Conselho Participativo:
+1 - elaborar propostas para apreciação das demais instâncias da entidade microrregional;
 
-1 - elaborar propostas para apreciação das demais instâncias da entidade micronegional;
+II - apreciar matérias relevantes previamente à deliberação do Colegiado Microrregional;
 
-11- apreciar matérias relevantes previamente à deliberação do Colegiado Microrregional;
+III - propor a constituição de Grupos de Trabalho para a análise e debate de temas específicos; e
 
-llT - propor a constituição de Grupos de Trabalho para a análise e debate de ten)as específicos; e
+IV - convocar audiências e consultas públicas sobre matérias sob sua apreciação.
 
-l Y ' v\ilivvuclx a.ucllçilulao ç u\illõulLa.ü pt+utiua.õ õ\zulu lAIa,Luilaõ o\iu oua. alixuçia.bati
+**Art. 10.** Cada autarquia microrregional estabelecerá em seu Regimento Interno os procedimentos adequados à participação popular, observados os seguintes princípios:
 
-**Art. 10.** Cada autarquia microrregional estabeleceráem seu Regimento Interno os roc procedime ntos adequadosà participação popular, observados os seguintesprincípios:
+I - a divulgação dos planos, programas, projetos e propostas, com antecedência mínima de 15 (quinze) dias;
 
-1 - a divulgação dos planos, programas, proüetose propostas, com antecedência mínima de 15 (quinze) dias;
+II - o acesso aos estudos de viabilidade técnica, econômica, financeira e ambiental;
 
-11- o acesso aos estudos de viabilidade técnica, económica, Êmanceira e ambiental;
+III - a possibilidade de representação por discordância e de comparecimento à reunião do Conselho Participativo e do Comitê Técnico para sustentação; e
 
-lIT - a possibilidade de representaçãopor discordância e de comparecimento à reunião do Conselho Participativo e do Comitê Técnico para sustentação;e
+IV - o uso de audiências e de consultas públicas como forma de se assegurar o pluralismo e a transparência.
 
-lv - o uso de audiênciase de consultaspúblicascolho forma de se assegurar o pluralismo e a transparência.
+**Parágrafo único.** O acesso mencionado no inciso II do caput desta Lei, não poderá prejudicar sigilo ou acesso restrito a informações em razão de disposição legal ou regulamentar.
 
-**Parágrafo único.** O acesso mencionado no inciso ll do capuz desta Lei, não podera rq prejudicar l sigilo ou acessorestrito a infom-caçõesem razão de disposição legal ou regulamentar.
+**Art. 11.** A autarquia microrregional convocará audiências públicas na periodicidade prevista no Regimento Interno ou sempre que a relevância da matéria exigir para:
 
-Art. ll . A autarquia microrregional convocará audiênciaspúblicas na periodicidade prevista l S no Regimento Interno ou sempre que a relevância da matéria exigir para:
+I - expor suas deliberações;
 
-1 - expor suas deliberações;
+II - debater os estudos e planos em desenvolvimento; e
 
-11- debater os estudos e planos em desenvolvimento; e
+https://sei.rr.gov.brisei/controlador.php?acao=docurento\_imprimir\_web&acao\_origem=arvore\_visualizar&ld\_documento=2734817&infra\_sistema... 6/8
 
-14/0Z/2021 SEI/GRR - 241 5708 - Lei Complementar
-
-111- prestar contas de sua gestão e resultados
+III - prestar contas de sua gestão e resultados.
 
 ##### Seção V Do Secretário-Geral
 
-**Art. 12.** O Secretário-Geral é o representante legal da entidade intergovemamental, cumprindo-lhe dar execução às deliberações do Colegiado Micronegional.
+**Art. 12.** O Secretário-Geral é o representante legal da entidade intergovernamental, cumprindo-lhe dar execução às deliberações do Colegiado Microrregional.
 
-$ 1' O Secretário-Geral participa, sem voto, de todas as reuniões do Colegiado Microrregional, sendo responsável pelo registro e publicidade de suas citas.
+**§ 1°** O Secretário-Geral participa, sem voto, de todas as reuniões do Colegiado Microrregional, sendo responsável pelo registro e publicidade de suas atas.
 
-$ 2' O Secretário-Geral será eleito pelo Colegiado Microrregional dentre os membros do Comitê Técnico, sendoexonerável ad nu/um, ajuíza da maioria de votos do Colegiado.
+**§ 2°** O Secretário-Geral será eleito pelo Colegiado Microrregional dentre os membros do Comitê Técnico, sendo exonerável ad nutum, a juízo da maioria de votos do Colegiado.
 
-$ 3' Vago o cargo de Secretário-Geral, ou impedido o seu titular, exercerá interinamente as suas funções o Secretário de Estado da Inõ'aestrutura.
+**§ 3°** Vago o cargo de Secretário-Geral, ou impedido o seu titular, exercerá interinamente as suas funções o Secretário de Estado da Infraestrutura.
 
-CAPITULOIV DAS DISPOSIÇÕESFINAIS E TRANSITÓRIAS
+#### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 13.** A entidade lnicrorregional pode ser designada como local de lotação e exercício de servidoresestaduais,inclusivede suasentidadesda AdministraçãoIndireta, de direito público ou privado, sem prquízo de remuneração e demais vantagens aos servidores designados.
+**Art. 13.** A entidade microrregional pode ser designada como local de lotação e exercício de servidores estaduais, inclusive de suas entidades da Administração Indireta, de direito público ou privado, sem prejuízo de remuneração e demais vantagens aos servidores designados.
 
-**Art. 14.** Os serviçospúblicos de abastecimentode água,de manejo de águaspluviais urbanas e de esgotamentosanitário deixam de ser ftlnção pública de interessecomum das regiões metropolitanas, aglomeraçõesurbanase micronegiões antesexistentes no Estado de Roraima.
+**Art. 14.** Os serviços públicos de abastecimento de água, de manejo de águas pluviais urbanas e de esgotamento sanitário deixam de ser função pública de interesse comum das regiões metropolitanas, aglomerações urbanas e microrregiões antes existentes no Estado de Roraima.
 
-**Art. 15.** Até que seja editada a resoluçãoprevista no $ 2' do artigo 7', as funções de secretaria e suporte administrativo da Microrregião serão desempenhadaspela Secretaria de Estado da lílftaestrutura.
+**Art. 15.** Até que seja editada a resolução prevista no § 2º do artigo 7°, as funções de secretaria e suporte administrativo da Microrregião serão desempenhadas pela Secretaria de Estado da Infraestrutura.
 
-**Art. 16.** Decreto do Chefe do Executivo instituirá o Regimento Intento provisório de cadaEntidade Micronegional.
+**Art. 16.** Decreto do Chefe do Executivo instituirá o Regimento Interno provisório de cada Entidade Microrregional.
 
-**Parágrafo único.** O Regimento Intimo provisório deve dispor sobre a convocação, a instalação e o funcionamento do Colegiado Micronegional, inclusive os procedimentos para a elaboração de seu primeiro Regimento Intimo.
+**Parágrafo único.** O Regimento Interno provisório deve dispor sobre a convocação, a instalação e o funcionamento do Colegiado Microrregional, inclusive os procedimentos para a elaboração de seu primeiro Regimento Interno.
 
-**Art. 17.** Os planosreferentesaos serviçospúblicosde abastecimento de água,de esgotamento sanitário ou de mando de águas pluviais urbanas, editados pelos Municípios antes da vigência desta Lei Complementar,pemlanecerãoein vigor enquantonão contrariem resoluçõesdo Colegiado Microrregional.
+**Art. 17.** Os planos referentes aos serviços públicos de abastecimento de água, de esgotamento sanitário ou de manejo de águas pluviais urbanas, editados pelos Municípios antes da vigência desta Lei Complementar, permanecerão em vigor enquanto não contrariem resoluções do Colegiado Microrregional.
 
-**Art. 18.** A micronegião de água e esgoto criada por esta Lei Complementar, para os fins do artigo 15 da Lei federaln' 14.026,de 15 de julho de 2020, equipara-seà unidaderegional de saneamento.
+**Art. 18.** A microrregião de água e esgoto criada por esta Lei Complementar, para os fins do artigo 15 da Lei federal n° 14.026, de 15 de julho de 2020, equipara-se à unidade regional de saneamento.
 
-**Art. 19.** Esta Lei Completnentar entra em vigor na data de sua publicação
+**Art. 19.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos, /zÍ dejulho de 2021. https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.orígem=arvore.visualizar&iddocumento=273481 7&infrasistema. .. 7/8
+Palácio Senador Hélio Campos, / 4 de julho de 2021.
 
-14/0U2021 SEI/GRR - 2415708 - Lei Complementar
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 7/8
 
-(asse«naturaetetrõ.rica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamentepor Antonio Dcnarium, Governador do Estado de Roraima em 14/07/2021, às 20:55, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço 1lalzgiljZgÊ!:ll:ga)(:bdaillg111ÍÊZ informando o código verifícador 2415708 e o código CRC 115384E0.
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura
 
-https://sei.rr.gov.b r/sei/controlador. php?acao=documento.imprimir-web&acao.origem=arvore.visualizar&iddocumento=2734817&infrasistema 8/8
+em 14/07/2021, às 20:55, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2415708 e o código CRC 115384E0.
+
+21101.001006/2021.79 2415708v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 8/8

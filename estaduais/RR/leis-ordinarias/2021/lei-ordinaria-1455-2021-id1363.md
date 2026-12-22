@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.455, de 24 de fevereiro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 1.455, DE 24 DE FEVEREIRO DE 2021
 
 Autoriza o Poder Executivo a instituir o Programa Estadual de Qualidade do Açaí e dá outras providências.

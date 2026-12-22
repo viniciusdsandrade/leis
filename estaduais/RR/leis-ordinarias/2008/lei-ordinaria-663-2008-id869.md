@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 663, de 17 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dos Brasileiros" § CE
 
 LEIN° 663 DE 17 DE ABRIL DE2008. g

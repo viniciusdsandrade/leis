@@ -13,34 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.887, de 06 de dezembro de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.887, DE 6 DE DEZEMBRODE 2023
+Estado de Roraima
 
-Altera a ementa e acrescenta o artigo 44-A à Lei ng 965, de 17 de abril de 2014, que institui o Estatuto da Pessoacom Deficiência nos limites territoriais do Estado de fk)raima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.887, DE 6 DE DEZEMBRO DE 2023.
 
-Art. le A ementada Lei n9 965, de 17 de abril 2014 passa a vigorar com a seguinte redação:
+Altera a ementa e acrescenta o artigo 44-A à Lei nº 965, de 17 de abril de 2014, que institui o Estatuto da Pessoa com Deficiência nos limites territoriais do Estado de Roraima e dá outras providências.
 
-"Institui o Estatuto da Pessoa com Deficiência no Estado de Roraimae dá outras providências."(NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e A Lei ne 965, de 17 abril de 2014, que institui o Estatuto da Pessoa com Deficiência nos limites territoriais do Estado de Roraima e dá outras providências passa a vigorar com o acréscimo do seguinte artigo:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** A ementa da Lei nº 965, de 17 de abril 2014, passa a vigorar com a seguinte redação:
+
+"Institui o Estatuto da Pessoa com Deficiência no Estado de Roraima e dá outras providências." (NR)
+
+**Art. 2º** A Lei nº 965, de 17 abril de 2014, que institui o Estatuto da Pessoa com Deficiência nos limites territoriais do Estado de Roraima e dá outras providências passa a vigorar como acréscimo do seguinte artigo:
+
+[...]
 
 **Art. 44-A.** Fomentar-se-á equipamentos de lazer adaptados e adequados para as crianças com deficiência. (AC)
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-PalácioSenador Hélio Campos/RR,6 de dezembro de 2023
+Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
 
-(assinatura eletrânica) EDILSON DAMIAOLIMA Governador do Estado de Roraima - em Exerckio
+(assinatura eletrônica)
 
-Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de Roraima em Exercício. em 06/12/2023, às 17:39, conforme Art. 5g, Xlll, "b", do Decreto Ne 27.971 E/2019
+EDILSON DAMIÃO LIMA
 
-Le[ Ordinária CASA CIVIL/BÂTL/LEGi$L©.T]V0 3] 018077 SEl13101.Q00347Q/2023.89/ Pg.l
+Governador do Estado de Roraima - em Exercício
 
-A autenticidade do documento pode ser conferida no endereço informando o código verificador 10932196 e o código CRCF2D5A608.
+Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima em Exercício, em assinatura 06/12/2023, às 17:39, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971- eletrónica
 
-13101.0003470/2023.89 110].8077v2
+E/2019.
 
-Le[Ord[áfi CASACIVIL/DÀ'f]/LEQi$LAT]VC} ] ]o] 8077 $El13101.0ü03470/2023.89/ Pg.2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018077 SEI 13101.0003470/2023.89 / pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código : verificador 10932196 e o código CRC F2D5A608.
+
+13101.0003470/2023.89 11018077v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018077 SEI 13101.0003470/2023.89/ pg. 2

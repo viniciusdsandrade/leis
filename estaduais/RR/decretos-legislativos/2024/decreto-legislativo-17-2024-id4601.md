@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 17, de 07 de maio de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 l]6@gagK @ ASSEMBLEIA i.EGiSLATiVA no ESTADO nE RORAiMA. liliÍI !!1luu

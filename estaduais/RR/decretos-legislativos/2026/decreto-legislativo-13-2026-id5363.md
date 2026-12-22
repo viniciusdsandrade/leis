@@ -13,41 +13,65 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 13, de 19 de maio de 2026
 
-© ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiMA lE181 :-"...lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.013/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa -OHIO PIA
 
-Concedea comendaOrgulho de Roraima aos DefensoresPúblicos do estado de Roraima e dá outras providências.
+DECRETO LEGISLATIVO N. 013/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.al faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promt.ligo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n' 010, de 7 de abril de 2009, aos seguintes Defensores Públicos do Estado de Roraima, pelos relevantes serviços e contribuições prestados ao longo de su;astrajetórias em prol do desenvolvimento social, do acessoà justiça e da defesa dos direitos da população em situação de vulnerabilidade: 1 - Dr. Oleno Inácio de Matos; 1] - Dr. Wallace Rodrigues da Silvo; 111- Dr. Thaumaturgo Cezar Moreira do Nascimento;
+Concede a comenda Orgulho de Roraima aos Defensores Públicos do estado de Roraima e dá outras providências.
 
-IV - Dr' Terezinha Muniz de Souza Cruz;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-V - Dr. Canos Fabrício Ortmeier Ratacheski;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 010, de 7 de abril de 2009, aos seguintes Defensores Públicos do Estado de Roraima, pelos relevantes serviços e contribuições prestados ao longo de suas trajetórias em prol do desenvolvimento social, do acesso à justiça e da defesa dos direitos da população em situação de vulnerabilidade:
+
+I - Dr. Oleno Inácio de Matos;
+
+II - Dr. Wallace Rodrigues da Silva;
+
+III - Dr. Thaumaturgo Cezar Moreira do Nascimento;
+
+IV - Dr Terezinha Muniz de Souza Cruz;;
+
+V - Dr. Carlos Fabrício Ortmeier Ratacheski;
 
 VI - Dr. Antonio Avelino de Almeida Neto;
 
-Vll - Dr. Natanael de Linda Ferreira
+VII - Dr. Natanael de Lima Ferreira.
 
-Art. 2' Fica concedida, post /?zor/em, a comenda Orgulho de Roraima aos seguintes Defensores Públicos do estado de Roraima, ein reconhecimento à memória e às contribuições prestadas à instituição e à população roraimense: 1 - Dr. Anderson Cavalcanti de Morais; 11- Dr' Mana Luiza da SalvaCoelho; 111- Dr. JogoGutembergWeil Pessoa;
+**Art. 2°** Fica concedida, post mortem, a comenda Orgulho de Roraima aos seguintes Defensores Públicos do estado de Roraima, em reconhecimento à memória e às contribuições prestadas à instituição e à população roraimense:
 
-IV - Dr. Marcos Antânio Jofnly;
+I - Dr. Anderson Cavalcanti de Moraes;
 
-V - Dr' GeanaAline de SouzaOliveira.
+II - Drª Maria Luiza da Silva Coelho;
 
-Art. 3' Fica concedida a comenda Orgulho de Roraima aos seguintes Servidores da Defensoria Pública do Estado de Roraima, pelos relevantes serviços prestados, dedicação e contribuições ao fortalecimento institucional e à assistênciaà população rorairnense: 1 - Mana de Fátima Lama da Silvo; 11- Eunice Almeida Evangelista; rll - Mano Jorge Gerlnano da Costa;
+III - Dr. João Gutemberg Weil Pessoa;
+
+IV - Dr. Marcos Antônio Joffily;
+
+V - Drª Geana Aline de Souza Oliveira.
+
+**Art. 3°** Fica concedida a comenda Orgulho de Roraima aos seguintes Servidores da Defensoria Pública do Estado de Roraima, pelos relevantes serviços prestados, dedicação e contribuições ao fortalecimento institucional e à assistência à população rorairense:
+
+I - Maria de Fátima Lima da Silva;
+
+II - Eunice Almeida Evangelista;
+
+III - Mario Jorge Germano da Costa;
 
 IV - Rogelson Heleno dos Santos;
 
 V - Cely Rodrigues Eda;
 
-Praça do Centro Cívico, 202 Centro CEP69301-380-- BoaVista Roraima Brasíl. Fine(95) 4009-5500/5501 ALE-RR na internet: bl1]2s://al.n'.leg.br/
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: lttps://al.mr.leg.br/.
 
-® ASSEMBLEIA LEGISI.ATAVA DO ESTADO DE RORAIMA IÍII"'II g 1lã $$ 1g! :i& =1=!cima opwlfMn#'
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legislativa
 
-VI - Tamária Alencar da SalvaGranjeiro; Vl] - Demétrio Martins da SalvaNeto;
+VI - Tamária Alencar da Silva Granjeiro;
 
-Vlll - Janaína Costa Tupinambá Benedetti;
+VII - Demétrio Martins da Silva Neto;
+
+VIII - Janaína Costa Tupinambá Benedetti;
 
 IX - Irene Roque dos Anjos;
 
@@ -55,30 +79,34 @@ X - Francisca;
 
 XI - Rosângela Kochinski Pinangé;
 
-Xll - Osmar Eduardo de Sousa;
+XII - Osmar Eduardo de Sousa;
 
-Xlll - Josiel da Silva Souza;
+XIII - Josiel da Silva Souza;
 
-XIV - Graziely l«istiane Gervassoni
+XIV - Graziely Kristiane Gervassoni.
 
-Art. 4' Fica concedida, post nzor/em, a cotnenda Orgulho de Roraima à servidora da Defensoria Pública do Estado de Roraima, Terezinha de Jesus Andrade da Salva. em reconhecimento à memória e às contribuições prestadas à instituição e à população roraimense.
+**Art. 4°** Fica concedida, post mortem, a comenda Orgulho de Roraima à servidora da Defensoria Pública do Estado de Roraima, Terezinha de Jesus Andrade da Silva, em reconhecimento à memória e às contribuições prestadas à instituição e à população roraimense.
 
-Art. 5' Fica concedida a comenda Orgulho de Roraima, aos segui.ates Defensores Públicos integrantesda primeira turma da Defensoria Pública do estado de Roraima, pelos relevantes serviços prestados, dedicação e contribuições ao fortalecimento l.nstitucional e à garantia de acessopata a população roraimense: 1 - Dr' Christiarule Gonzalez Leite: 11- DT' Alessandra Andrea Miglioranza; ITl- Dr. Wilson Roi Leite da Silvo;
+**Art. 5º** Fica concedida a comenda Orgulho de Roraima, aos seguintes Defensores Públicos integrantes da primeira turma da Defensoria Pública do estado de Roraima, pelos relevantes serviços prestados, dedicação e contribuições ao fortalecimento institucional e à garantia de acesso para a população roraimense:
 
-IV - Dr. José Jogo Pereira dos Santos;
+1 - Dr' Christianne Gonzalez Leite:
 
-V - Dr. Ronde Gabriel Garcia.
+II - Drª Alessandra Andrea Miglioranza;
 
-Art. 6' A entrega das comendas constantes do presente instrumento normativo será realizada eln SessãoEspecial alusiva ao Dia do Defensor Público, a ser realizada no dia ] 9 de maio de 2026, às 15h00, no Plenário da Assembleia Legislativa do Estado de li.oraima.
+III- Dr. Wilson Roi Leite da Silva;
 
-Art. 7' A Mesa Diretora adotaráas providências necessárias para a realizaçãoda SessãoEspecial de que trata o artigo anterior.
+IV - Dr. José João Pereira dos Santos;
 
-Art. 8' Este decreto legislativo entra em vigor na data de sua publicaçâlo
+V - Dr. Ronnie Gabriel Garcia.
 
-Palácio Antânio Augusto Martins, 19 de maio de 2026
+**Art. 6°** A entrega das comendas constantes do presente instrumento normativo será realizada em Sessão Especial alusiva ao Dia do Defensor Público, a ser realizada no dia 19 de maio de 2026, às 15h00, no Plenário da Assembleia Legislativa do Estado de Roraima.
 
-\
+**Art. 7º** A Mesa Diretora adotará as providências necessárias para a realização da Sessão Especial de que trata o artigo anterior.
 
-l
+**Art. 8º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-EVERTON Presidente em Legislativa do Estado de Roraima Praça do Centro Cívico, 1-380 Boa Vista Roraima Brasil. Fome(95) '}009-5500/5501 na internet: llUps://ai.n'.leg.br/.
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
+
+D eputado Estadual JORGE EVERTON
+
+Presidente em exeroício da Assembleia Legislativa do Estado de Roraima Praça do Centro Cívico, 202. - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

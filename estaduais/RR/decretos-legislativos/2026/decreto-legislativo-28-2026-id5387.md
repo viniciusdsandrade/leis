@@ -13,22 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 28, de 09 de junho de 2026
 
-118#@aãgK ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAiMA IÍIjlil !"""..lm.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.28/2026
+ASSEMBLRIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
-Concede a Comenda Orgulho de Roraima à pessoaque indica e dá outras pr'ovidências.
+DECRETO LEGISLATIVO N. 28/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA fàz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se=guinte
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativan' 010, de 8 de abril de 2009, a senhoralzonedia dos SantosWanderley,fiscal administrativa da Coordenadoria Estadual de Proteção e Defesa Civil, em reconhecimento aos relevantes serviços prestados à população do estado de Roraima, com dedicação, coragem, compromisso e excelência no exercício de suasfunções.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 010, de 8 de abril de 2009, a senhora Izonedia dos Santos Wanderley, fiscal : administrativa da Coordenadoria Estadual de Proteção e Defesa Civil, em reconhecimento aos relevantes serviços prestados à população do estado de Roraima, com dedicação, coragem, compromisso e excelência no exercício de suas funções.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-PalácioAntõnio Augusto Martins, 09 dejunho de 2026
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
+Estadual JORGE EVERTON Дери
+
+Presidente em Exercí Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

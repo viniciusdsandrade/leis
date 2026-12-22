@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 175, de 01 de julho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 175
 
 "Dispõe sobre a política de aleitamento materno para o Estado de Roraima e dá outras providências".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.116, de 27 de outubro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 LEIN0 1116 DE 27 DE OUTUBRO DE 2016.

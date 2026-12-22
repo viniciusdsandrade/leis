@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 269, de 03 de agosto de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " A m a z ô n i a : P a t r i m ô n i o dos B r a s i l e i r o s "
 
 LEI N° 269 DE 03 DE AGOSTO DE 2000

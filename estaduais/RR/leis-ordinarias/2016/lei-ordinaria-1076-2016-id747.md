@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.076, de 22 de julho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1076 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Companhia Energética de Roraima - CERR, Crédito Suplementar no valor global de RS 3.385.000,00(três milhões, trezentos e oitenta e cinco mil reais) para reforço de dotações constantes da Lei Orçamentária vigente.

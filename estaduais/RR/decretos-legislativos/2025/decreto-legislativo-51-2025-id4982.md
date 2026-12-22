@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 51, de 26 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 M @ gK ASSEMBLEIA LEGisi.ALVA oo ESTADO DE RORAiMA H.iii !==ulma
 
 DECRETOLEGISLATIVO N.051/2025

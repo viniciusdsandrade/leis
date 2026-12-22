@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 272, de 03 de agosto de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 272 DE 03 DE AIGOSTO DE 2018.

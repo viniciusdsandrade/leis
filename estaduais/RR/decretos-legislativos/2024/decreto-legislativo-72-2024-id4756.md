@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 72, de 19 de novembro de 2024
 
-@ ASSEMBLEIA LEGiSI,AviVA no ESTADO DE RORAIMA lilii81 ISiil?pi!$K wiu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.072/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
-Declara de utilidade pública o Abrigo Transitório Bom Samaritano -- ATBS.
+DECRETO LEGISLATIVO N. 072/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública o Abrigo Transitório Bom Samaritano - ATBS.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Abrigo Transitório Bom Samaritano - ATBS, inscrito no CNPJ n. 32.703.717/0001-96, associaçãosem ülns lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o caput deste artigo são asseguradosos direitos e vantagens da legislação vigente
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Abrigo Transitório Bom Samaritano - ATBS, inscrito no CNPJ n. 32.703.717/0001-96, associação sem fins lucrativos.
 
-Art. 2' Revogam-se as disposições em contrário.
+**Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicaç;ão
+**Art. 2°** Revogam-se as disposições em contrário.
 
-Palácio Antânio Augusto Martins, 19 de novembro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ,\LE-RR na intemet: h!!os://al.rr.lez.br/.
+Palácio Antônio Augusto Martins, 19 de novembro de 2024.
+
+Deputado Estetal SOLDADO SAMPAIO
+
+Presidente da Assembleia Legisiativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

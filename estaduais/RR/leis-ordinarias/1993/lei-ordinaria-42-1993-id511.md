@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 42, de 15 de junho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I . I ••>., • J
 
 ASSEiVBLrK /\ r\ r\* <-» -? «,
@@ -31,17 +33,17 @@ CAPITULO I
 
 DA NATUREZA
 
-**Art. 10** - O Departamento de Estradas de Rodagem do Esta do de Roraima - DER/RR, criado pela Lei Estadual nQ 1, Artigo 46, In ciso I, item 1, de 26 de janeiro de 1991, é entidade da administração descentralizada do Estado, sob a forma de Autarquia, com personalida de Jurídica de Direito Público, patrimônio e receita próprios e capa cidade de auto-administração.
+**Art. 1º** - O Departamento de Estradas de Rodagem do Esta do de Roraima - DER/RR, criado pela Lei Estadual nQ 1, Artigo 46, In ciso I, item 1, de 26 de janeiro de 1991, é entidade da administração descentralizada do Estado, sob a forma de Autarquia, com personalida de Jurídica de Direito Público, patrimônio e receita próprios e capa cidade de auto-administração.
 
-**Art. 20** - O Departamento de Estradas de Rodagem do Esta-
+**Art. 2º** - O Departamento de Estradas de Rodagem do Esta-
 
 do de Roraima é vinculado à Secretaria de Estado de Obras e Serviços Públicos, para efeito de supervisão e controle administrativo.
 
-Art. 3Q-0 Departamento de Estradas de Rodagem do Esta do de Roraima tem sede e foro em Boa Vista e Jurisdição em todo o Es tado de Roraima.
+Art. 3º-0 Departamento de Estradas de Rodagem do Esta do de Roraima tem sede e foro em Boa Vista e Jurisdição em todo o Es tado de Roraima.
 
 Art. 40-0 Departamento de Estradas de Rodagem do Esta do de Roraima goza de todas as franquias, isenções e privilégios con cedidos aos órgãos da administração centralizada do Estado.
 
-Art. 5Q - Nesta Lei são consideradas equivalentes as ex pressões "Departamento de Estrada de Rodagem", "DepartamentoV e "DER/ RR".
+Art. 5º - Nesta Lei são consideradas equivalentes as ex pressões "Departamento de Estrada de Rodagem", "DepartamentoV e "DER/ RR".
 
 ' \*
 
@@ -59,7 +61,7 @@ SEÇÃO ÚNICA
 
 DOS OBJETIVOS INSTITUCIONAIS
 
-**Art. 70** - No cumprimento desta finalidade, a ação do DER/RR se orientará pelos seguintes objetivos, que devem constituir o referencial para avaliação do desempenho do órgão:
+**Art. 7º** - No cumprimento desta finalidade, a ação do DER/RR se orientará pelos seguintes objetivos, que devem constituir o referencial para avaliação do desempenho do órgão:
 
 I - garantir a ligação rodoviária permanente com todas as sedes dos Municípios do Estado;
 
@@ -81,7 +83,7 @@ CAPITULO III
 
 DA COMPETÊNCIA
 
-**Art. 80** - Para atingir sua finalidade competirá, básica mente, ao DER/RR:
+**Art. 8º** - Para atingir sua finalidade competirá, básica mente, ao DER/RR:
 
 I - planejar o atendimento das necessidades .. de transporte rodoviário no Estado de Roraima, através de:
 
@@ -137,7 +139,7 @@ VIII - projetar e executar obras não rodoviárias, em ca ráter excepcional e s
 
 DA ORGANIZAÇÃO GERAL
 
-**Art. 90** - Comporão a estrutura básica do DER/RR:
+**Art. 9º** - Comporão a estrutura básica do DER/RR:
 
 I - órgão Deliberativo
 

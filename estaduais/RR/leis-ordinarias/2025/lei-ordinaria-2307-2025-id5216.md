@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.307, de 31 de dezembro de 2025
 
-30/12/202$.19:24 $Eip'GRR- 2ü$52891 - Le} Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima '.Amazõnia:patrim6} io dos brasileiros"
+30/12/2025, 19:24 SEI/GRR - 20652891 - Lel Ordinária
 
-LEI N'a2.30} , 1)E 3i DE QcZ mBÍ,'0 DE 2025
+Estado de Roraima
 
-Revogao parágrafoúnico d0 3rt. 5' da Lei Ortiinâria n' 1.64i, dc 25 de janeiro de 2022, que institui 8 Fundação de Amparo à Pesquisado Estado de Ramima - rArEaR e dá autra$ providências.
+"Amazônia: patrimônio dos brasileiros"
 
-Q G0\rERNjq.DQR 1)0 ESTAI)0 DE RORAl&IA : Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEIN° 2307, DE 31 DE DEZEMBRO DE 2025.
 
-janeiro de 2022. I' Fica revogadoo parágrafoüúco do art. 5o da Lei Ordinária n' 1.641, de 25 de
+Revoga o parágrafo único do art. 5º da Lei Ordinária n° 1.641, de 25 de janeiro de 2022, que institui a Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR e dá outras providências.
 
-Art. 2' Esta lei entra em vigor na data de suapublicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-2Q6$2891v2
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-hitps://sei.n'.gav.br/sei/controlador.php7acaa:dowmento.Imprimir.weü&ücao.a?peru:a or Lw$uã11zaH&id-domfnonto=221;93843&írífla.distem. !/1
+**Art. 1º** Fica revogado o parágrafo único do art. 5º da Lei Ordinária n° 1.641, de 25 de janeiro de 2022.
+
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RA, 31 de VEIGA de 2025.
+
+(assinatura eletrônica) \* ANTONIO DENARIOM, •
+
+Govemador do Estado de Roraima
+
+13101.0003464/2025.93 20652891v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_Imprimif\_weböacao\_origem=arvore\_visualizsr&id\_documento=22593843ainfra\_sistem... 1/1

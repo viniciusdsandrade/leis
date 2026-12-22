@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 356, de 06 de maio de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ yK ASSEMBLEIA l.XGISLATlvA DO ESTADO nE RORAIM:A IÍlliilRoraima
 
 LEI COMPLEMENTAR N. 356, DE 06 DE MAIO DE 2025

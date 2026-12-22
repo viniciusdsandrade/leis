@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 820, de 06 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros"
 
 LEIN° 82 0 DE 6 DE OUTUBRO DE 2011. a

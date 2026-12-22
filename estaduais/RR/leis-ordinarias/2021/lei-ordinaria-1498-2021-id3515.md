@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.498, de 08 de setembro de 2021
 
-09/09/20215:10 SEI/GRR - 2862112 - Lei Ordingria
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnaz6nia: pattim6rtio dos brasileiros"
+09/09/2021 15:10 SEI/GRR - 2862112 - Lei Ordinária
 
-LEI N ' 1.498,DE 08 DE SETEMBRO DE 2021
+Estado de Roraima
 
-Altera a Lei n' 059, de 28 de dezembro de 1993, que disp6e sabre o Sistema Tributfrio Estadual.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEjiNADOR DO ESTADO DE RORAIMA, Faso saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+LEI N° 1.498, DE 08 DE SETEMBRO DE 2021.
 
-Art. I ' rica acrescido o inciso XIX ao art. 5' da Lei n' 059, de 28 de dezembro de 1993. com a seguinte redag5o: ' '
+Altera a Lei n° 059, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual.
 
-;Art. 5' [...]
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-XIX - da estrada de mercadorias no territ6rio dente Estado. oriundas dc outras Unidades da Federagao, adquiridas por contribuintes de rK:MS localizados nests Estado, relativo a diferenga entre a aliquota intel?iac a interestadual por operag6es realizadas no territ6rio roraimense." (A(3 :g
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-'q
+**Art. 1°** Fica acrescido o inciso XIX ao art. 5º da Lei n° 059, de 28 de dezembro de 1993, com a seguinte redação:
 
-Art. 2' Este Lei intra em vigor na data de sua publicagao. H
+"Art. 5° [.]
 
-Palfcio Senador H61io Campos, 08 de setembro de 2021
+1/2
 
-(assinatura eletr6tlica) ANTONIO DENARIUM Govemador do Estado de Roraima J
+XIX - da entrada de mercadorias no território deste Estado, oriundas de outras Unidades da Federação, adquiridas por contribuintes de ICMS localizados neste Estado, relativo à diferença entre a alíquota interna e a interestadual por operações realizadas no território roraimense." (AC)
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado i8 Roraima, em08/09/2021,is 23:04,confonneArt. 5', Xlll, "b", do DecretoN' 27.971- ' E/2019
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidadedo documents pods ser conferida no enderego!!!!iZS;ZZSS!.n:gQ){:blizlaL!!e111iifai informando o c6digo verificador 2823832e o c6digo CRC 567835BC ' '
+Palácio Senador Hélio Campos, 08 de setembro de 2021.
 
-22101.003509/2021 .41 28621 12v3
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 08/09/2021, às 23:04, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2823832 e o código 2 CRC 567835BC.
+
+22101.003509/2021.41 2862112v3
+
+https://sei.r.gov.br/sel/controlacor.php? acao-documento\_imprimir\_web&acao\_origem=arvore\_visualizarid\_documento=32289848infra sistema.. 1/1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 346, de 27 de setembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEIN° 346 DE 27 DE SETEMBRO DE 2002. S

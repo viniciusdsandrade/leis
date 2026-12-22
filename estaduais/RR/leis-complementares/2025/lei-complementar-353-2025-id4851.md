@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 353, de 13 de março de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: património dos brasileiros"
 
 LEI COMPLEMENTAR N9 353, DE 13 DE MARÇO DE 2025

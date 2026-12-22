@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 583, de 27 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN583DE 27 DE MARÇO DE 2007.
 
 "Dispõe sobre a autorização de concessão de ganhos adicionais do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério - FUNDEF, em caráter excepcional aos profissionais da CS»

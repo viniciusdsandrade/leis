@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 89, de 07 de outubro de 2025
 
-yX ASSEMBLEIA LEGISLATIVA no ESTADO nE RORAiMA llii'lã !"""'-l:;..a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLAT]VON.89/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 7] Roraima Assembleia Legislativ
 
-Concede a comenda Orgulho de Roraima a Vinícius de Souza Gonçalves«
+DECRETO LEGISLATIVO N. 89/2025
 
-A ASSEMBLEIA LEGISLATIVA i)O ESTADO DE RORAIMÁ faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o :seguintedecreto legislativo:
+Concede a comenda Orgulho de Roraima a Vinícius de Souza Gonçalves.
 
-Art. I' Fica concedida a comenda Orgu]ho de Roraima, criada pe]a ]R.esolÚção n. lO, de 08 de abril de 2009, a Vinícius de Souza Gonçalves.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de sessão especial para a entrega da comenda constante no presente instrumento normatiivo.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, a Vinícius de Souza Gonçalves.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publica-;ão.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para a entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 07 de outubro de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fode(95) '+009-5500/5501 ALE-RR na intemet: bUDs://al.rr.lçg:br/
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
+
+nadual SOLDADO SAMPAIO
+
+Presidente da . mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

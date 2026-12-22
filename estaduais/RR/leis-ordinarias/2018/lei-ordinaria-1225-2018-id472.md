@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.225, de 12 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1.225 DE 12 DE JANEIRO DE 2018.
 
 "Dispõe sobre a criação do Corpo Especial de Militares Estaduais, Ativos e Inativos, para atuar em Situações Especiais e dá outras providências."

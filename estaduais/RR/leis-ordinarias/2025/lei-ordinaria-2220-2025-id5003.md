@@ -13,32 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.220, de 30 de junho de 2025
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA. Roraima AssembleiaLegislativa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.220,DE 30 DE JUNHO DE 2025
+LEI N. 2.220, DE 30 DE JUNHO DE 2025
 
-Dispõe sobre a obrigatoriedadedas Unidades lllospitalares fornecerem ao paciente o prontuário d-e atendimento médico no ato da comunicação de alta e dá outras providências.
+Dispõe sobre a obrigatoriedade das Unidades Hospitalares fornecerem ao paciente o prontuário de atendimento médico no ato da comunicação de alta dá outras providências.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR/CIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, re:sultante de veto rdeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I' Para a garantia da integridade e da incolumidade física dos pacientesque recebem cuidados médicos, ficam as unidades hospitalares públicas estaduaise particuularesobrigadas a fomecerema todos os pacientesque são submetidosa atendimentomédia;o,cópia do seu prontuário no ato da comunicação de alta.
+**Art. 1º** Para a garantia da integridade e da incolumidade física dos pacientes que recebem cuidados médicos, ficam as unidades hospitalares públicas estaduais e particulares obrigadas a fornecerem a todos os pacientes que são submetidos a atendimento médico, cópia do seu prontuário no ato da comunicação de alta.
 
-**Parágrafo único.** O prontuário médico que trata o caput do artigo I', deve ser emitido em fomla de relatório pelas unidades médicas hospitalares, por intermédio dos seus
+**Parágrafo único.** O prontuário médico que trata o caput do artigo 1°, deve ser emitido em forma de relatório pelas unidades médicas hospitalares, por intermédio dos seus representantes legais.
 
-representanteslegais.
+**Art. 2°** A cópia do prontuário médico a que se refere a presente norma deverá conter todos os medicamentos destinados ao paciente, bem como a informação precisa de todos os procedimentos a que foi submetido.
 
-Art. 2' A cópia do prontuário médico a que se refere a presente nomla deverá conter todos os medicamentos destinados ao paciente, bem comoa informação precisade todosos procedimentos a que foi submetido.
+**Art. 3º** O prontuário de atendimento médico a que se refere o caput do artigo anterior deverá ser fornecido pela unidade hospitalar ao profissional médico no ato da comunicação de alta e este, por sua vez, ao paciente, familiar ou responsável que mediante recibo receberá o documento.
 
-Art. 3' O prontuário de atendimento médico a que se refere o caput do artig:o anterior deverá ser fornecido pela unidade hospitalar ao profissional médico no ato da comunicação de alta e este,por sua vez, ao paciente,familiar ou responsávelque medianter-acabo receberáo documento.
+**Art. 4°** Fica expressamente proibida a cobrança de qualquer quantia para a emissão de cópia do prontuário de atendimento médico de que trata o art. 1°.
 
-Art. 4' Fica expressamenteproibida a cobrança de qualquer quantia para a emissão de cópia do prontuário de atendimento médico de que trata o art. I'.
+**Art. 5°** Sem prejuízo das demais sanções cabíveis, em caso de descumprimento da presente Lei, ficam, ainda, as instituições particulares passíveis de multa no valor de 100 UFERRs a serem revertidas para o Fundo Estadual de Saúde de Roraima.
 
-Art. 5' Sem prejuízo das demais sançõescabíveis, em caso de descumprimento da presente Lei, ficam, ainda,as instituiçõesparticularespassíveisde multa no valor de 100 UFERRs a serem revertidas para o Fundo Estadual de Saúde de Roraima.
+**Art. 6°** Esta Lei entrará em vigor 60 dias após a data de sua publicação.
 
-Art. 6' Esta Lei entrará em vigor 60 dias após a data de sua publicação.
+Palácio Antônio Augusto Martins, 30 de junho de 2025.
 
-Palácio Antânio Augusto Martins, 30 de junho de 2025
+Deputado Estaqual SOLDADO SAMPAIO
 
-Deputado Está á SOLDADO SAMPA10 Presidente da Asse .eiaLegislativa do Estado de Roraimal
+Presidente da Assemi leia Legislativa do Estado de Roraima
 
-i=380 -- Boa Vista Roraima -- Brasil. Fonc (9.5) 4009-5500/5501 ALE-Rk na intemet: !!gpg;/Zal:11:!ça,l2d.
+Praça do Centro Cívico, 202 - Centro - CEP 19301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

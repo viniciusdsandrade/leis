@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.655, de 10 de março de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 11/03/202209:26 SEI/GRR - 4329947 - Lei Ordinária
 
 Estado de R© u! a "Amazânia: patrimõrtio das brasileiros"

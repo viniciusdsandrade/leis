@@ -13,40 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.894, de 12 de dezembro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.894, DE 12 DE DEZEMBRODE 2023.
+Estado de Roraima
 
-Alteraa Lei nP59, de 28 de dezembrode 1993,que "dispõe sobre o Sistema Iributárío Estadual e dá outras providências", para autorizar o parcelamento do Imposto sobre a transmissão Causa Mortis e Doação de Quaisquer Bensou Direitos - ITCD,e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.894, DE 12 DE DEZEMBRO DE 2023.
 
-Art. l9 O art. 82 da Leí n9 59, de 28 de dezembrode 1993, passa a víger acrescido dos seguintes $$ 1g e 2g
+Altera a Lei n° 59, de 28 de dezembro de 1993, que "dispõe sobre o Sistema Tributário Estadual e dá outras providências", para autorizar o parcelamento do Imposto sobre a Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos - ITCD, e dá outras providências.
 
-AÜ.82
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 19 O imposto poderá ser pago em até 24 (vinte e quatro) parcelas mensais e consecutivas,nos termos do regulamento.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2g Ficao Poder Executivo autorizado a conceder desconto de até 10%.(dez por cento) nos casos em que o imposto for recolhido em cota única,conforme definidono regulamento, desde que atendidas as disposições do art. 14 da Lei Complementar nQ101, de 4 de maio de 2000. (NR)
+**Art. 1º** O art. 82 da Lei nº 59, de 28 de dezembro de 1993, passa a viger acrescido dos seguintes $$ 1º e 2º :
 
-Art. 2e A Lei nQ59, de 28 de dezembrode 1993,passaa viger acrescida do seguinte art. 92-A: ' '
+**Art. 82.** L...]
 
-**Art. 92-A.** A prova de pagamento do imposto, quando parcelada, para fins do disposto nos ares. 91 e 92 desta Lei. configura-se mediante comprovação da quitação de todas as parcelas. (NR)
+I..]
 
-Art.3eyETADO
+**§ 19** O imposto poderá ser pago em até 24 (vinte e quatro) parcelas mensais e consecutivas, nos termos do regulamento.
 
-Art. 4e Esta Lei entra em vigor na data de sua publicação
+**§ 2º** Fica o Poder Executivo autorizado a conceder desconto
 
-Palácio Senador Hélio Campos/RR, 12 de dezembro de 2023
+conforme definido
 
-Lei Ordinária CASA CIVIUOATL/LEGl$LATlyO 1 108190q SEl1310].00C35G1/2023.00/pg.l
+regulamento, desde que atendidas as disposições do art. 14 da Lei Complementar n° 101, de 4 de maio de 2000.
 
-l.assinatura eietrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** A Lei n° 59, de 28 de dezembro de 1993, passa a viger acrescida do seguinte art. 92-A:
 
-assinado eletronicamente por Antonio eles n;m 8 Documento Denarium, Governador do Estado de Roraima, em 12/12/2023, às 19:31, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/201g.
+**Art. 92-A.** A prova de pagamento do imposto, quando parcelado, para fins do disposto nos arts. 91 e 92 desta Le configura-se mediante comprovação da quitação de todas as parcelas. (NR)
 
-W :A autenticidade do documento pode ser conferida no endereço informando o código verificador 10938227 e o código CRC 39DBFODF.
+**Art. 3º** VETADO.
 
-13101.0003501/2023.00 ].1081901v2
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-L©lC>rdlnáfiaCASA CIVIL/DATL/LEGISLATIVO] qg8] 9G3 $El13101.00Q3501/2023.QO/ Pg.2
+Palácio Senador Hélio Campos/RR, 12 de dezembro de 2023.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11081901 SEI 13101.0003501/2023.00/ pg. 1
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 12/12/2023, às eletronica
+
+19:31, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código pli verificador 10938227 e o código CRC 39DBFODF.
+
+13101.0003501/2023.00 11081901v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11081901 SEI 13101.0003501/2023.00/ pg. 2

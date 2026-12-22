@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 162, de 02 de janeiro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \_ --JS?
 
 LiDü fí.\* V- GÁO DO LEIN0 162 de 02 de janeiro de 1997. 1 D\AJi3 ozj 196^

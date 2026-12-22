@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 267, de 02 de maio de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 267 DE 02 DE AIO DE 2018.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Poder Judiciário do Estado de Roraima e dá outras providências.

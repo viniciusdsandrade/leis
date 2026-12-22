@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.347, de 04 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVEliNO DE RORAThTA Amozõnia: Pablmótttados Bíasiloiras
 
 LEIN' \.2;üi\ DE d\ DE NOVXMBRo1)E2019

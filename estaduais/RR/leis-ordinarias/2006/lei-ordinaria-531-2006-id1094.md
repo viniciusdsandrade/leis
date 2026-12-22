@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 531, de 22 de fevereiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N°531 DE 22 DE FEVEREIRO DE 2006.
 
 "Altera o Padrão e a Referência do vencimento básico dos Médicos com jornada de 40 horas, prevista na Lei 392,14 de agosto de 2003; cria e fixa o Padrão e a Referência do vencimento básico para jornada reduzida de 20(vinte) horas para os Médicos; institui a C5E»

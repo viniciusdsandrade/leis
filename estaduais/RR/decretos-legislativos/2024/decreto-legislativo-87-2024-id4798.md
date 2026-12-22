@@ -13,22 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 87, de 18 de dezembro de 2024
 
-@ 9i ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA IEj$jweima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.087/2024
+ASSEMELEIA LEGISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Lepisiativa
+
+DECRETO LEGISLATIVO N. 087/2024
 
 Declara de utilidade pública a Associação Cultural Harmonia e Ritmo.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fa2: saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seglüintedecreto legislativo: Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração,a AssociaçãoCultural Harmonia e Ritmo, inscrita no CNPJ n. 09.327.033/0001-1 5, associação sem Hlnslucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Parágrafoúnico. A Associação Cultural Harmonia e Ritmo a que se infere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Cultural Harmonia e Ritmo, inscrita no CNPJ n. 09.327.033/0001-15, associação sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicaçã-o.
+**Parágrafo único.** À Associação Cultural Harmonia e Ritmo a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-PalácioAntõnio Augusto Martins, 18 de de2=embro de 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO L Assinadodeforma DOS SANTOS é digital por FRANCiSCO
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-SAMPAI0:6837 =ãgâi:ls83n7õ4200
+FRANCISCO Assinado de forma
 
-DeputadoestadualSOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+DOS SANTOS digital por FRANCISCO AMPAIO:6837 005 SANTO SAMPAIO:68371764200
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 365, de 14 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 365 DE 14 DE Janeiro DE 2003.
 
 " Dispõe sobre a criação de Curso Preparatório ao Exame Vestibular, destinado aos estudantes carentes oriundos da rede oficial de ensino e dá outras providências ".

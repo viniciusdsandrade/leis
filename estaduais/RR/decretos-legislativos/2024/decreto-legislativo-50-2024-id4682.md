@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 50, de 13 de agosto de 2024
 
-@ 91 ASSEMBI,EIA I.EGISI.ATAVA OO ESTADODE ROliAIMA. H1181 ==!cima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.050/2024
+-il Roraima
 
-Declara de utilidade pública o instituto de PesquisaVavá de Oliveira -- IPVO, situado em Boa Vista - ]iR.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativ
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMz\ faz saberque o Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 050/2024
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração,o Instituto de PesquisaVavá de i)liveira -- IPVO, inscrito no CNPJn'. 30.937.576/0001-40, instituto sem fins lucrativos.
+Declara de utilidade pública o Instituto de Pesquisa Vavá de Oliveira - IPVO, situado em Boa Vista - RR
 
-**Parágrafo único.** Ao Instituto a que se refere o caput deste artigo sêcoasseguradosos direitos e vantagensda legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto de Pesquisa Vavá de Oliveira - IPVO, inscrito no CNPJ n°. 30.937.576/0001-40, instituto sem fins lucrativos.
 
-Palácio Antânio Augusto Martins, 13 de agosto de 2024
+**Parágrafo único.** Ao Instituto a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista-- Roraima Brasil. Fine(95;) 4009-5500/5501 ALE-RR na internet: httost//êl:g: lçe:b!/.
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 13 de agosto de 2024.
+
+Deputado Estado SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

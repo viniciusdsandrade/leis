@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2, de 26 de abril de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI NO 002 DE 26 DE ABRIL DE 1991
@@ -25,11 +27,11 @@ CRÉDITOS ADICIONAIS ATÉ O LIMI TE DE CR$ 2.376.181.000,00 ( DOIS BILHÕES, TRE
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a Assembléia Legislativa aprovou, e eu sanciono a seguinte Lei:
 
-Art. 1Q - Pica o Poder Executivo autorizado a abrir créditos suplementares ao orçamento do Estado de Roraima, até o limite de Cr$ 280.000.000,00 (DUZENTOS E OITENTA MILHÕES DE CRUZEI ROS), para atender à programação constante do Anexo I, nos valo res ali' indicados. (Vetado a destinação de Cr$ 150.000.000,00, â Agricultura, Anexo I).
+Art. 1º - Pica o Poder Executivo autorizado a abrir créditos suplementares ao orçamento do Estado de Roraima, até o limite de Cr$ 280.000.000,00 (DUZENTOS E OITENTA MILHÕES DE CRUZEI ROS), para atender à programação constante do Anexo I, nos valo res ali' indicados. (Vetado a destinação de Cr$ 150.000.000,00, â Agricultura, Anexo I).
 
 lC Art. 2Q - Fica o P$>£e\*r Executivo autorizado a abrir créditos especiais ao orçamento do Estado de Roraima até o 'limita de Cr$ 2.096.181,00 (DOIS MILHÕJ2S NOVENTA E SEIS MIL, CENTO E OI TENTA E UM CRUZEIROS), para atender à programação constante do Aenxo II, nos valores ali indicados. (Vetado a destinação de Cr$ 50.000.000-,00, (ao Gabinete do Vice-Governador, Anexo II).
 
-**Art. 30** - Os recursos necessários ao atendimento do disposto nos artigos anteriores decorrerão do cancelamento de dotações constantes do orçamento conforme o Anexo III, nos valores ali indicados. y 1
+**Art. 3º** - Os recursos necessários ao atendimento do disposto nos artigos anteriores decorrerão do cancelamento de dotações constantes do orçamento conforme o Anexo III, nos valores ali indicados. y 1
 
 ^> » l ^ ^
 

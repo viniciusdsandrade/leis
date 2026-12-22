@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 140, de 25 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO 0£ RORAiam GOVERNO DO ESTADO DE RORAIMA ASSE?4eL LE6ÍSL ATIVA
 
 000791 JUl96 25 25è5 LEIN\* 140 de 25 de Julho de 1996. PROTOCOLO GERAL

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 338, de 28 de junho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /•
 
 •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"

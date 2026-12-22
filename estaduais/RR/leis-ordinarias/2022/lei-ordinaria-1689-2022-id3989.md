@@ -13,22 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.689, de 15 de junho de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1689, DE 15 DE JUNHO DE 2022
+LEI N° 1689, DE 15 DE JUNHO DE 2022.
 
 Dispõe sobre a Carteira de Identidade Funcional dos Servidores da Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH/RR e dá outras providências.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Fica assegurado aos servidores públicos ocupantes do Cargo de Analista/FiscalAmbiental, efetivo da Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH/RR, conforme o art. ll da Lei na 537, de 24 de março de 2006, que institui o Plano de Carreira dos Cargos Efetivos dos Servidores Público.s da Fundação Estadua[ de Meio Ambiente, Ciência e ]ecno]ogia de Roraima :::l FEMACT/RR e dá outras providências, o uso de Carteira de Identidade Funcional. conforme modelo a ser aprovado pela Presidência da FEMARH/RR. b
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 1a A Presidência da FEMARH/RR poderá, facukativamente e por ato próprio, instituir Comissão Especial,composta por 2 (dois) servidores ocupantes do Cargo de Analista/FiscalAmbiental efetivo, para tratar da criação do modelo dâ Carteira de Identidade Funcional de que trata esta lei. :
+**Art. 1º** Fica assegurado aos servidores públicos ocupantes do Cargo de Analista/Fiscal Ambiental, efetivo da Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH/RR, conforme o art. 11 da Lei nº 537, de 24 de março de 2006, que institui o Plano de Carreira dos Cargos Efetivos dos Servidores Públicos da Fundação Estadual de Meio Ambiente, Ciência e Tecnologia de Roraima : FEMACT/RR e dá outras providências, o uso de Carteira de Identidade Funcional, conforme modelo a ser aprovado pela Presidência da FEMARH/RR.
 
-$ 2Q A FEMARH/RR poderá celebrar convênio com órgãos do podéil Executivo estadual, para emissão da Carteira de Identidade Funcionalde que tratjái esta Lei
+**§ 1º** A Presidência da FEMARH/RR poderá, facultativamente e por ato próprio, instituir Comissão Especial, composta por 2 (dois) servidores ocupantes do Cargo de Analista/Fiscal Ambiental efetivo, para tratar da criação do modelo da Carteira de Identidade Funcional de que trata esta lei.
 
-Art. 2e Aplica-se à Carteira de Identidade Funcional de que trata esta lei, no que couber, o disposto na Lei Federalng 7.116, de 29 de agosto de 1983, que assegura validade nacional às carteiras de identidade, regula sua expedição e dá outras providências, bem como o prescrito no Decreto Federaln9 9.278, de 5 de fevereiro de 2018.
+**§ 2º** A FEMARH/RR poderá celebrar convênio com órgãos do Poder Executivo estadual, para emissão da Carteira de Identidade Funcional de que trata esta LeI.
 
-Art. 3Q As despesas decorrentes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento da Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH/RR.
+**Art. 2º** Aplica-se à Carteira de Identidade Funcional de que trata esta lei, no que couber, o disposto na Lei Federal nº 7.116, de 29 de agosto de 1983, que assegura validade nacional às carteiras de identidade, regula sua expedição e dá outras providências, bem como o prescrito no Decreto Federal nº 9.278, de 5 de fevereiro de 2018.
 
-Art. 4QEsta Lei entra em vigor na data de sua publicação. f"\rfq;f\,-;s)«;,:l fnÃe=eR #""'$v':: /$""tf\"l': fÍ {=f'l=i<=: Â "i"!vÍ"''$ g='>"7ã(liR'7 {=r=} 'Í 'Q'! Í14 Ílf"\Í'1'2KPÊ/'lÍ'\'l'$ qH / }.«,fx 4
+**Art. 3º** As despesas decorrentes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento da Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH/RR.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+cE/ 12101 A002520m091 56ina 4
+
+Palácio Senador Hélio Campos/RR, 15 de junho de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 15/06/2022, às eletrónica
+
+12:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+4 endereço https://sei.rr.gov.br/autenticar informando o código verificador 5150640 e o código CRC 88E5B80C.
+
+13101.0003586/2021.56 5276967V2
+
+lei Arga PAC MATHE CATIVA 5376057 S1121011826089031 66ena2

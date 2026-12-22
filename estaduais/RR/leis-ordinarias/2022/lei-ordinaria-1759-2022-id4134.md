@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.759, de 27 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazõnia: património dos brasileiros
 
 LEI N9 1.759, DE 27 DE DEZEMBRO DE 2022

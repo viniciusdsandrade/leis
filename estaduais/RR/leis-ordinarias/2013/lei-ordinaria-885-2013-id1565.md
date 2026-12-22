@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 885, de 08 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DL RORAIMA "Amu/onui l';ilrniu>nio do> Brusiliririni
 
 A Força do Povo

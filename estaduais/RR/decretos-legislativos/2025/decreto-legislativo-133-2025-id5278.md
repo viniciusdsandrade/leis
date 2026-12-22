@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 133, de 18 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @$81@gl ASSEMBLEIA LEGisLATIvA DO ESTADO OE XORAiMA ÍlüiM El?raj=.a
 
 DEC[tETO LEGISLATIVO N. ]33/2025

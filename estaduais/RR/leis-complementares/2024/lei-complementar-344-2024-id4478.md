@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 344, de 03 de janeiro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima "Amazõnia: património dos brasileiros"
 
 LEI COMPLEMENTAR Ne 344, DE 3 DE JANEIRO DE 2024.

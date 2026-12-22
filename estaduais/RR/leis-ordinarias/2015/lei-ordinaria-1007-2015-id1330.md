@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.007, de 26 de agosto de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 XÚ &£MKS .7:83 002378 11
 
 ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"

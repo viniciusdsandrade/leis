@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 223, de 27 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 siflTiufl / mm 8-jbh»m w.% 000139 \n
 
 LEI COMPLEMENTAR N° 223 DE 27 DE JANEIRO DE 2014.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 768, de 30 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° 768 DE 30 DE MARÇO DE 2010. I «S

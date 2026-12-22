@@ -13,92 +13,129 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.147, de 27 de dezembro de 2016
 
-ESTADO DE BaRAlHA "Âmazõnia: Patrimânia das 8rasiteifos"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NO11[47DE 27 DE DEZEMBRO DE 2016
+LEI N° 1147 DE 27 DE DEZEMBRO DE 2016.
 
-Autorizao Podem' Executivoa abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Educação e Desporto - CEEI), Crédito Suplementar no valor global de R$12.704.379,03(doze milhões, setecentose quatro mil, trezentos e setenta e nove reais e três centavos),para reforçode dotaçõesconstanteda Lei Orçamentária vigente.
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Educação e Desporto - SEED, Crédito Suplementar no valor global de R$12.704.379,03(doze milhões, setecentos e quatro mil, trezentos e setenta e nove reais e três centavos, para reforço de dotações constante da Lei Orçamentária vigente.
 
-A GOVERNADORADO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei
+A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. I'Fica o Poder Executivo autorizado a at)rir ao OrçamentoFiscal do Estado(Lei oo 1031,de 21 de janeiro de 2016), em favor da Secretariade Estadoda Educaçãoe Desporto- SEED,Crédito Suplementar no valor global de R$ 12.704.379,03 (doze milhões, setecentose quatro mil, trezentos e setenta e nove reais e três centavos),para reforço de dotações constante da Lei Orçamentária vigente, tendo por objcto o atendimento da programação constante do Anexo l desta Lei
+**Art. 1°** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1031, de 21 de janeiro de 2016), em favor da Secretaria de Estado da Educação e Desporto - SEED, Crédito Suplementar no valor global de R$ 12.704.379,03 (doze milhões, setecentos e quatro mil, trezentos e setenta e nove reais e três centavos), para reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo I desta Lei.
 
-**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Art. I' cstabe[ecerá o deta]hamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
+**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Art. 1° estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
 
-Art. 2' Os recursos necessáriosà execução do disposto no Art. I' decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 145 - Transferência Constitucionais para a Educação, no valor de R$ 12.704.379,03 (doze milhões, setecentose quatro mil, trezentos e setentae nove reais e três centavos),conforme Anexo ]], destaLei, nos termos do inciso ]] do Art. 43 da Lei 4.320/64.
+**Art. 2°** Os recursos necessários à execução do disposto no Art. 1º decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 145 - Transferência Constitucionais para a Educação, no valor de R$ 12.704.379,03 (doze milhões, setecentos e quatro mil, trezentos e setenta e nove reais e três centavos), conforme Anexo II, desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
 
-Art. 3" Esta Lei entra em vigor na data de sua Publicação
+**Art. 3°** Esta Lei entra em vigor na data de sua Publicação.
 
-Palácio Senador Hélio Campos, 27 de dezembroLgZ:2016
+Palácio Senador Hélio Campos, 27 de dezembro de 2016.
 
-StFEI.Y.G.A'MÃOS Governadora do Estado de Ror;cima
+SUELY CAMPOS
 
-Pal:ócio Senador Hélio Campos Praçadn Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabincte@gatJgov.rr.gov.br Fonc/Fax:(95) 2]2] 7930/ 21217932
+Governadora do Estado de Roraima
 
-ESTADO DE RORAIMÂ Âmaz6nia: Património dos Brasileiros
+Palácio Senador Hélio Campos
 
-ANEXO l DA LEI N' 1147DE 27 DE DEZEMBRO DE 2016
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17101SECRETAliIA DE ESTADODA EDUCAÇÃO E DESPORTO FONTE:145 TRANSFERÊNCIASCONSTITUCIONAIS PARA A EDUCAÇÃO RS 1,00
+ANEXO I DA LEI N° 1147 DE 27 DE DEZEMBRO DE 2016
 
-## ANEXOS
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
-PROGRAMA DE TRABALHO - (SUPLEMENTAÇAO)
+FONTE: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO R$ 1,00
 
-CÓDIGO ESPECifiCAçÃO FTEIPROJETOI ATiVIDADE TOTAL
+## ANEXO I
 
-11.886.735,11 11.886.735,11
+PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
 
-ENSINO FUNDAMENTAL 11.886.735,11 l i1.886.735,11
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO ATIVIDADE | TOTAL |
+|---|---|---|---|
+|  | EDUCAÇÃO |  |  |
+|  |  | - 11.886.735,11 11.886.735,11 |  |
+|  | ENSINO FUNDAMENTAL |  |  |
+|  |  | - 11.886.735,11 11.886.735,11 |  |
+|  | DESENVOLVIMENTO DA EDUCAÇÃO |  |  |
+|  | BÁSICA | - 11.886.735,11 11.886.735,11 |  |
 
-DESENVOLVIMENTODAEDUCAÇÃO BÁSICA 11.886.735,11 f 11.886.735,11 DESENVOLVER EFORTALECERO
+DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DE QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES.
 
-QUALIDADE NOS DIVERSOS NÍVEIS E
+MANUTENÇÃO E FORTALECIMENTO DA 12.361.080.2194 EDUCAÇÃO BÁSICA E ASSISTÊNCIA AO
 
-MANUTENÇÃO E FORTALECIMENTO DA 12.361.080.2194 ÊEDUCAÇÃO BÁSICA E ASSISTÊNCIA AO EDUCANDO DESPESASCORRENTES 145 11.886.735,11 l í1.886.735,11 339039 - OUTROS SERVIÇOS DE 145 TERCEIROS - PESSOA JURÍDICA 11.886.735,11 l 11.886.735,11
+EDUCANDO
 
-354.015,92 554.0]5,92
+DESPESAS CORRENTES 11.886.735,11 11.886.735,11
 
-ENSINO MÉDIO 554.015,92 554.015,92
+339039 - OUTROS SERVIÇOS DE
 
-OESENVOI.VIMENTODAEOUCAÇÃO BÁSICA 554.015,92 554.015,92
+| TERCEIROS - PESSOA JURÍDICA |  | 11.886.735,11 11.886.735,11 |
+|---|---|---|
+| EDUCAÇAO |  |  |
+|  | 554.015,92 | 554.015,92 |
+| ENSINO MÉDIO |  |  |
+|  | 554.015,92 | 554.015,92 |
+| DESENVOLVIMENTO DA EDUCAÇÃO |  |  |
+| BÁSICA | 554.015,92 | 554.015,92 |
 
-DESENVOLVER EFORTALECER O
+DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DE QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES.
 
-QUALIDADE NOS DIVERSOS NiVEtSE
+MANUTENÇÃO E FORTALECIMENTO DO 12.362.080.2202
 
-í2.3õ2.080.2202 11::NuTl:NÇAO E FORTALECIMENTO oo DESPESASCORRENTES 145 554.015,92 554.015,92 339039 - OUTROS SERVIÇOS DE 145 TERCEIROS - PESSOA JURÍDICA 554.015,92 554.015,92
+ENSINO MÉDIO
 
-Palácio Senador Hélio Campos }'raça clo Cerltro Cívico s/n" - CEP: 69.301 -380 -Boa Vista-liR Brasil E-mail.:gabinete(@gabgov.rr.gov.br Fine/Fax:(95) 2 J217930/ 2121 7932
+| DESPESAS CORRENTES | 145 |  |  |
+|---|---|---|---|
+|  |  | 554.015,92 | 554.015,92 |
+| 339039 - OUTROS SERVIÇOS DE |  |  |  |
+| TERCEIROS - PESSOA JURÍDICA | 145- | / 554.015,92 | / 554.015,92 |
 
-\
+Palácio Senador Hélio Campos
 
-@ ESTADO DE &O&AIMA Àmaz6nia: PaÊrim8niodas aras;loiros
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-EDUCAÇAOESPECIAL
+E-mail:gabinete@gabgov.rr.gov.br
 
-DESENVOLVIMENTODAEDUCAÇAO BÁSICA
+| EDUCAÇÃO | - | 263.628,00 | 263.628,00 |
+|---|---|---|---|
+| EDUCAÇÃO ESPECIAL |  |  |  |
+|  |  | 263.628,00 | 263.628,00 |
+| DESENVOLVIMENTO DA EDUCAÇÃO |  |  |  |
+| BASICA | - | 263.628,00 | 263.628,00 |
 
-DESENVOLVER E FORTALECER O
+DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DE QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES.
 
-QUALIDADENOS DIVERSOS NíVEiS E
+MANUTENÇÃO E FORTALECIMENTO DA 12.367.080.2205
 
--"'".« HEE=ÊH:onT"":"""- DESPESASCORRENTES 339039 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA
+EDUCAÇÃO ESPECIAL
 
-TOTAL
+| DESPESAS CORRENTES | 145 |  |  |
+|---|---|---|---|
+|  |  | 263.628,00 | 263.628,00 |
+| 339039 - OUTROS SERVIÇOS DE |  |  |  |
+| TERCEIROS - PESSOA JURÍDICA | 145 | 263.628,00 | 263.628,00 |
+| TOTAL |  |  | 12.704.379,03 12.704.379,03 |
 
-ANEXO ll DA LEI N' 1147 DE 27 DE DEZEMBRO DE 2016
+ANEXO II DA LEI N° 1147 DE 27 DE DEZEMBRO DE 2016
 
-17SECRETARIA DE ESTADODA EDUCAÇÃO E DESPORTO
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
 17101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
-ANEXOll QUADRODE RECEITA
+## ANEXO II
 
-FONTE:145 TRANSFERÊNCIAS CONSTITUCIONAIS PARA A E.DIJÍ' Ar i n
+QUADRO DE RECEITA
 
-CÓDIGO ESPECIFICAÇÃO VALOR (R$1,00) 1000.00.00 Receitas Correntes 12.704.37q Õ3 lloo.oo.oo Receitas Tributária
+FONTE: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
 
-1110.00.00 Impostos
+| CÓDIGO | ESPECIFICAÇÃO | VALOR (R$ 1,00) |
+|---|---|---|
+| 1000.00.00 | Receitas Correntes | 12.704.379,03 |
+| 1100.00.00 | Receitas Tributária |  |
+|  |  | 12.704.379,03 |
+| 1110.00.00 | Impostos |  |
+|  |  | 12.704.379,03 |
+|  |  | Total 12.704.379,03 |
 
-Palácio Senador' Hélio Campos Praça do Centro Cívico s/no - CEI': 69.301 -380 -Boa Vista-RR Brasil E-lnai] .:gabincte@gatagov.rr.gov.br Fome/Fax:(95) 2121 7930/ 21217932
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil

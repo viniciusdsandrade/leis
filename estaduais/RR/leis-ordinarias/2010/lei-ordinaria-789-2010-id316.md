@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 789, de 16 de setembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA s "Amazônia: Patrimônio dos Brasileiros" 5
 
 LEI N° 789 DL 16 DL SETEMBRO DE 2010. ^ cr

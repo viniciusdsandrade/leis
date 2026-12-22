@@ -13,34 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.273, de 24 de outubro de 2025
 
-24/10/2025,16:36 SEI/GRR - 19847740 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: patrimõllio dos brasileiros"
+24/10/2025, 16:36 SEI/GRR - 19847740 - Lei Ordinária
 
-LEI N' 2.273, DE 24 DE OUTUBRO DE 2025
+Estado de Roraima
 
-Altera o artigo 6' da Lei n' 2.249, de 5 de setembro de 2025, que institui a Programa de Recuperaçãode Créditos não Tributários do Tribunal de Contas do Estado de Roraima(Reüls-TCERR). " ' ""''
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+LEI N° 2.273, DE 24 DE OUTUBRO DE 2025.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguiulte Lei
+Altera o artigo 6º da Lei n° 2.249, de 5 de setembro de 2025, que institui o Programa de Recuperação de Créditos não Tributários do Tribunal de Contas do Estado de Roraima (Refis-TCERR).
 
-seguinteredação: I' O artigo 6' da Lei n' 2.249, de 5 de setembro de 2025, pas:saa vigorar com a
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-"Art. 6' O prazo para o pedido de adesãoao benefíc:ioprevisto nestaLei será do dia I' dejunho de 2025 até 3 1 de março de 2026." (NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta Lei entra em vigor na data de suapublicação
+**Art. 1º** O artigo 6º da Lei n° 2.249, de 5 de setembro de 2025, passa a vigorar com a seguinte redação:
 
-Palácio SenadorHélio Campos/RR, 24 de outubro de 2025
+"Art. 6º O prazo para o pedido de adesão ao beneficio previsto nesta Lei será do dia 1° de junho de 2025 até 31 de março de 2026." (NR)
 
-jassinatu« elet,única) ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do E.atadode Koraima, em 24/10/2025, às 09:01, confomie Art. 5', Xlll, «b", do Decreto ){o 27.97 1.E/20 lg.
+Palácio Senador Hélio Campos/RR, 24 de outubro de 2025.
 
-A autenticidade do documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-:ladereç82A06B ge)l:brZallle!!!!çar informando o código verificador 19829152 e o código
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/10/2025, às 09:01, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rı.gov.br/autenticar informando o código verificador 19829152 e o código CRC 1182A06B.
 
 13101.0002925/2025.19 19847740v2
 
-https ://sei. rr.gov. br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocument0=2 1731 €326&infrasístem . 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21731626&infra\_sistem... 1/1

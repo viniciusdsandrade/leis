@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 41, de 25 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ÜOVEH\'0 UO ESTADO DE IIOÜA1MA
 
 LEI NO 041 DE 25 DE MAIO DE 1993.
@@ -29,11 +31,11 @@ f-, /'«í o
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembleia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** - O Art. 40, da Lei NO 11, de 21 de outubro de 1991, passa a vigorar acrescido de parágrafo único, com a seguinte re dação:
+**Art. 1º** - O Art. 40, da Lei NO 11, de 21 de outubro de 1991, passa a vigorar acrescido de parágrafo único, com a seguinte re dação:
 
 Parágrafo Onico - É criado o Cargo de Procurador Geral de Justiça, nos termos do art. 89, da Constituição do Estado de Rorai ma.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi cação, com efeito retroativo à data da promulgação da Constituição Es tadual.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação, com efeito retroativo à data da promulgação da Constituição Es tadual.
 
 **Art. 3o** - Revogam-se as disposições em contrário.
 

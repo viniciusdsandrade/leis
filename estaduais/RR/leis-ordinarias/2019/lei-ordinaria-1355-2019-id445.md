@@ -13,126 +13,166 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.355, de 25 de novembro de 2019
 
-@ GOVERNO DE ROltAI»IA Amez6nia: PatrimónioelosBmsffeíms
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N$ \.2:Fçã DE L\ DE NOVENIBRODE2019.
+"Amazônia: Património dos Brasileiros"
 
-Institui o Fundo Estaduttl de Segurança Pública do Estado dç Roraima(FE.SP/RR) e dá outras providências.
+LEIN° 1.355 DE 25 DE NOVEMBRO DE 2019.
 
-0 GOXTERNADORDO ESI'ADO DE RORAlbIA, Faço saber que a Assembleia Legislativa do Estado de Roraüna aprovou c cu sanciona a seguinteLeí:
+Institui o Fundo Estadual de Segurança Pública do Estado de Roraima (FESP/RR) e dá outras providências.
 
-Art. I' Figa instituído, na Sccrctariade Estado de SegurançaPública, o Fundo Estadi$1 de Segurança Pública do EsUdo de Roraima -- FESP/RR. $
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** O Fundo a que $e refere este artigo terá por ob.activoproporcíoi@r recursose meios para financiare apoiar as atividadesc programasde modemizaçãoe aprimoiamei8) dosórgãos componentesdo sistentü de SegurançaPública e Defesa social do Estado de Roraijna$1
+**Art. 1°** Fica instituído, na Secretaria de Estado de Segurança Pública, o Fundo Estadual de Segurança Pública do Estado de Roraima - FESP/RR.
 
-Art 2o Constituem receitas do Fundo: 1 - dotações orçainentárias própüas; H IT - recursos repassados na modalidade fundo-a-Rindo Oriundos da União; E
+**Parágrafo único.** O Fundo a que se refere este artigo terá por objetivo proporcionar recursos e meios para financiar e apoiar as atividades e programas de modernização e aprimoramento dos Órgãos componentes do Sistema de Segurança Pública e Defesa Social do Estado de Roraima
 
-111- recursos provenientesde convénios, contratos, bordos, contratos dc repassa, tenln®; de parceria e outros instrumentoscongéneresfumados com a união, Estados, Distrito Feder'ale/ãi
+**Art. 2º** Constituem receitas do Fundo:
 
-Municípios;
+1 - dotações orçamentárias próprias:
 
-IV - repasses de qualquer natureza promovidos por Entidades, Instituições ou Organizações da iniciativa privada e não governmnental; nacionais ou estrangeiras;
+Il - recursos repassados na modalidade fundo-a-fundo oriundos da União;
 
-V - recursos decorrentes da alienação de bens móveis, que constituem o ac.erva patrimonial da Seçretwia de Estado da Segurança Pública;
+III - recursos provenientes de convênios, contratos, acordos, contratos de repasse, termas de parceria e outros instrumentos congêneres firmados com a União, Estados, Distrito Federal e/ou Municípios;
 
-VI - resumos decorrentes dcjuros, inversões e rendimentos de aplicações ãnancciras; VTT - tnultas ejwos previstos em controlos no âmbito da Sccretaüa Estadual da Segurança
+IV - repasses de qualquer natureza promovidos por Entidades, Instituições ou Organizações da iniciativa privada e não governamental; nacionais ou estrangeiras;
 
-Vlll - outros regamos que Ihe forem destinados
+V - recursos decorrentes da alienação de bens móveis, que constituem o acervo patrimonial da Secretaria de Estado da Segurança Pública;
 
-IV - empréstimos contraídos junto a legislaçãovigente
+VI - recursos decorrentes de juros, inversões e rendimentos de aplicações financeiras;
 
-IPalácioSenador llélío Campos PraçadoCenso Cívico$ n' - CEP; 69.301-380 -BoaVista-RR- Brasa E-mail.=güínctc @gabgov.n.gov.br FonefFax; (9S)2]217930/21217932
+VII - multas e juros previstos em contratos no âmbito da Secretaria Estadual da Segurança Pública;
 
-GOVERNO i)E mOitAchIA Amazõnia: Pa&lmõittodas Brasileiras
+VIII - outros recursos que lhe forem destinados. TV - empréstimos contraídos junto a organismos nacionais e internacionais, obscrvada a legislação vigente.
 
-$ 1' O l;ando teia conbbilidade própria, çom escrituraçãogeral, independenLejnente de qualquer outro areão dele integrantc $ 2' Os ncursos financeiros a que se wEere este artigo serão movimentados por tneio de contas espwiais vinculadas a serem abertas em instituição bancária oficial e seus saldos ünancciras positivos, apurados em balanço anual, serão transferidos pam o exercício seguinte, a crédito do próprio Fundo. g 3' Não constituem receitas do FESP/RR, os recursos pmvistos no Fundo de Modcrnizaçãa, Manutenção e Desenvolvimento da Polícia Civil do Estado dc Roraima (FUNDESPOL), Fundo de Reaparelhainentoe Aperíêiçoamento da Polícia Militar de Raraima (FREI/PM), Fundo de Reequipamentodo Corpo dc Bombeiros Militar de Raraima(FREBObl) e do FundoPenitenciárioEstadual(FUNPEN).
+Palácio Senador Hélio Campos
 
-Art. 3" Os recursos do Fundo senão clesLinados a
+Praça do Centro Civico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-1 - execução de obras c ampliações, bem como em melhorias e adaptações lus áreas lisicas das instituições que integram o Sistema de Segurança Pública e Defesa Soc.ial do Estado de Roraiüa; 11 - programas c prQjetos de trabâjho relacionados çom o apmelhuncnto e reaparelhamento adminisüativo e operacional, bcm como com a ampliação da capacidade instalada; 111 - aquisição de materiais, de equipamentos e de veículos imprescindíveis ao flmcionamento da segurança pública;
+E-mail.:gahinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-IV - tecnologia e sistemas de informações e de esUtísticas de segurança pública;
+§ 1" O Fundo terá contabilidade própria, com escrituração geral, independentemente de qualquer outro Órgão dele integrante.
 
-V - inteligência, investigação, períçi% policiamento, combate a incêndios, pKvenção contra incêndio e pânico e ações de defesa civil;
+**§ 2°** Os recursos financeiros a que se refere este artigo serão movimentados por meio de contas especiais vinculadas a serem abertas em instituição bancária oficial e seus saldos financeiros positivos, apurados em balanço anual, serão transferidos para o exercício seguinte, a crédito do próprio Fundo.
 
-VI - progimnas e pmjetos de prevenção ao delito, à violência e resistência às drogas incluídos também os programas de polícia comunitária e de perícia móvel;
+**§ 3º** Não constituem recitas do FESP/RR, os recursos previstos no Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil do Estado de Roraima (FUNDESPOL), Fundo de Reaparelhamento e Aperfeiçoamento da Polícia Militar de Roraima (FREA/PM), Fundo de Reequipamento do Corpo de Bombeiros Militar de Roraima (FREBOM) e do Fundo Penitenciário Estadual (FUNPEN).
 
-Vll - fomução, habilitação, aper6ciçoamcnto,especialização e çapaçitação de proâssionais da segurança pública e agentes de proLeção e defesa civil;
+**Art. 3°** Os recursos do Fundo serão destinados a:
 
-Vlll - integração de sistejnas, inteligência, base de dados, pesquisa, monitoramcnto c avaliação de programas de segurança pública;
+I - execução de obras e ampliações, bem como em melhorias e adaptações nas áreas fisicas das instituições que integram o Sistema de Segurança Pública e Defesa Social do Estado de Roraima;
 
-IX - atívidades preventiva destinadas à redução dos índices dc criminalidade;
+II - programas e projetos de trabalho relacionados com o aparelhamento e reaparelhamento administrativo e operacional, bem como com a ampliação da capacidade instalada:
 
-X - scwiço de recebintento de denúncias, com garantia de sigilil29iãõã;ãi%i
+III - aquisição de materiais, de equipamentos e de veículos imprescindíveis ao funcionamento da segurança pública;
 
-Palácio Senador llélfo Campos Praçado Centro Cívico s/no- CLIP: 69.301-380 Visto-RR- Brnsil E.mdl-:gabinete @gabgov-rr.gov.br
+IV - tecnologia e sistemas de informações e de estatísticas de segurança pública;
 
-l-'one/Fm:(9S} 21217930 /21217932
+V - inteligência, investigação, perícia, policiamento, combate a incêndios, prevenção contra incêndio e pânico e ações de defesa civil;
 
-GOVERNO DE ]tOJ{AIMA Ama:anta; Património das Brasileiras
+VI - programas e projetos de prevenção ao delito, à violência e resistência às drogas, incluídos também os programas de polícia comunitária e de perícia móvel;
 
-XI - premiação em dinheiro por infomiações que auxiliem na elucidação de crimes, a ser regulamentada em ato do Poder Executivo Estadual;
+VII - formação, habilitação, aperfeiçoamento, especialização e capacitação de profissionais da segurança pública e agentes de proteção e defesa civil;
 
-Xll - apoio a programas de desenvolvimento institucional, de treinainento e aperfeiçoamento dc pessoas, de racionalização e modernização dc rotinas e procedimentos e de outt'as
+VIII - integração de sistemas, inteligência, base de dados, pesquisa, monitoramento e avaliação de programas de segurança pública;
 
-melhoria na administração,bem caído 6nianciamcnto de pesqüsas no âmbitodo Sistemade SegurançaPública e Defesa Social do Estado dc Roraima;
+IX - atividades preventivas destinadas à redução dos índices de criminalidade;
 
-Xlll - programas habitacionais em benefício dos proâlssionais da segurança pública;
+X - serviço de recebimento de denúncias, com garantia de sigilo para o usuário;
 
-XIV - programas de melhoria (h qualidade de vida dos profissionais da segurança pübjiçu;
+Palácio Senador Hélio Campos
 
-XV - açõcs de custeio relacionadas çojn programas de segurança pública contemplado)s no PINO Plurianual; e
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-XVI - outras despesas conentes ou de capital que, especificamente, atendam aos interessese oUctivos institucionais. g I' Os recuno$ do FESP/RR não podem ser contingenciados, cm fitnção de serejn swtentáçulos na pnstação de sen aços dc pronto atendimento e de emergência, visando à salvagumda urgenteda vida e do património de cidadãos do Estado dc Romima; $ 2" A msponsabilídadepela execução dos ncursos c pelo alcance dos objetivos do FESP/RR é comum à$ instituições que integram o Sistema de Segurança Pública e Defesa Social do Estadode Roraima; $ 3' As instituiçõesque integram o Sistema de Segurança Púb]ica c Defesa Social do Estado de Roraíma zelarão pela consistênciatécnica dos prdetos, das atividades e dw ações e estabelecerão regime de acompanhamento da execução com vista a viabilizar a prestação dc contas aos órgãos competentes.
+E-mail.:gabineto @gabgov.rr.gov.br
 
-Ê 4' É vedada a aplic.ação dos recursos:
+XI - premiação em dinheiro por informações que auxiliem na elucidação de crimes, a ser regulamentada em ato do Poder Executivo Estadual;
 
-1 - çÜa receita de capital derivada da alienação dc bens e direitos que integram o patritnõnio público para o financiamento de despesa çarrente; 11- em despesasçom pessoal, que constituemvencimentospelo exe]cicio funcional do respectivo cargo público, com cxceção das vantagens estabelecidas em lei; 111- em unidadesde órgãos e de entidadesdestinadasexclwiH ã :anãode atividades administrativas
+XII - apoio a programas de desenvolvimento institucional, de treinamento e aperfeiçoamento de pessoas, de racionalização e modernização de rotinas e procedimentos e de outras melhorias na administração, bem como financiamento de pesquisas no âmbito do Sistema de Segurança Pública e Defesa Social do Estado de Roraima;
 
-Palácio Senador llélio Campos Prtlçtl dDCentroC[\ ico s/n'- CEP: 69.301 .380 -11oaVista-]iR-- Brüsi] E-moí].:gabinete .!8gübgov.rr.gov.br FonüTm:(95) 21217930/21217932
+XIII - programas habitacionais em benefício dos profissionais da segurança pública;
 
-GOVERNO DE RORAIMA AmozõniB: Patdmõnia das Bnsileiras
+XIV - programas de melhoria da qualidade de vida dos profissionais da segurança pública;
 
-Ar't. 4e O FESP/RR é gerido por Conselho Gestor presidido pelo Secretário de Estado da SegurançaPública e composto pelo Comandante-Gemi da Polícia Militar, Comandante-(icral do Corpo de Bombeiros Militar e De]egado-Geral da Po]ícía Civil $l' Os membros titulares do Conselho Gestor serão substituídos, nos impedimentos legais e eventuais, pelos respectivos suplentes. designadospreviamente, pelo Secwtário dc Estado da SegurançaPública, medímte indicação do titular dc cada Instituição $2' Os integrantes do Conselho Gestor e respectivos substitutos não fazem jus a remuneração pela participação no Conselho, que é considerada de alevante interesse público
+XV - ações de custeio relacionadas com programas de segurança pública contemplados no Plano Plurianual; e
 
-Art. 5' Compete ao Conselho Gestor do FESP/RR: 1- aprova a programação Hinanccira 11 - expedir normas e procedimentos destinados a adequar a opcracionaliãaçãodo ['ESP/RR às exigências decorrentes da ]egis]ação ap]icávc] à matéria; 111- manter arquivo, çom informaçõesclaras e específicas, dm anões,dos programasc dos pmjetos dewilvolvidos, conservando cm boa guarda os documentos correspondentes;
+XVI - outras despesas correntes ou de capital que, especificamente, atendam aos interesses e objetivos institucionais.
 
-IV - manter organizados os demonstrativos de contabilidade c escrituração do Fundo;
+**§ 1°** Os recursos do FESP/RR não podem ser contingenciados, em função de serem sustentáculos na prestação de serviços de pronto atendimento e de emergência, visando à salvaguarda urgente da vida e do patrimônio de cidadãos do Estado de Roraima;
 
-V - analisar os praUctos recebidos visando verificar seu alinhamento com as díí8tHzes do Plano de Segurança Pública do Estado de Roraima;
+**§ 2°** A responsabilidade pela execução dos recursos e pelo alcance dos objetivos do FESP/RR é comum às instituições que integram o Sistema de Segurança Pública e Defesa Social do Estado de Roraima;
 
-VI - ííscdizar ü carreta aplicação dos recursosdo FESP/RR destinadosaos pmüctos,às aiividadcs c às ações na ána de segurança pública; VTI - apreçim o relatório de gestão dos recursos aplicados pelo FESP/RR;
+**§ 3°** As instituições que integram o Sistema de Segurança Pública e Defesa Social do Estado de Roraima zelarão pela consistência técnica dos projetos, das atividades e das ações e estabelecerão regime de acompanhamento da execução com vistas a viabilizar a prestação de contas aos Órgãos competentes.
 
-Vlll -- prestar contas da arrecadação e aplicação de recursos destinados tlo F[SP/RR nos termos da legislação vigente.
+**§ 4°** É vedada a aplicação dos recursos:
 
-**Parágrafo único.** O Conselho Gestor pode instituir comissão pua analisar c monitoras a prestação de contas dos recursos utilizados
+I - cuja receita de capital derivada da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente;
 
-Art. 6' O Secretário de Estado da Segurança Pública poderá designar ordenadoKS de despesas, delegando-lhes competência para, gerirem os recursos a serem aplicados cm custeio das Kspcctivas forças de seguranç.a
+II - em despesas com pessoal, que constituem vencimentos pelo exercício funcional do respectivo cargo público, com exceção das vantagens estabelecidas em lei;
 
-**Parágrafo único.** Para o desenvolvimento dessas atívidades, os oidenadorgg. mesas terão estrutura e apoio dos seus respectivos Órgãos de exercício.
+III - em unidades de órgãos e de entidades destinadas exclusivamente à realização de atividades administrativas.
 
-Palácio Senador llélio Campos ['raça do Censo Cívico gn' - CEP; 69.301-380 -Boa Vista.RR - ]]asi] E-tnail.:gabinae @gabgav.n.gov-br pane/Fax:(9S) 2jZt7930 / 21217932 +
+Palácio Senador Hélio Campos
 
-CO\'ERMO DE RORAIMA Amazõnia; Património dos Brasileiros
+Praça do Centro Cívico s/o\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-Art. 7' Os ordenadores de despesas, mencionados no artigo anterior, submeter-se-ão, mluajmente,à apreciaçãodo Conselllo Gestor do F'ESP/RR, relatório dw atividadesdcscnvolvidw instruído com a competente pKstação de Ganiu dos alas de sua gestão, scm prejuízo da comprovação peranteo Tribunal de Contas do Estado.
+E-mail.:gabinete@gabgov.rr.gov.br
 
-Ar't. 8' O FESP/RR terá sua estrutura administrativa no âmbito dü Seçretwia de Estado
+**Art. 4°** O FESP/RR é gerido por Conselho Gestor presidido pelo Secretário de Estado da Segurança Pública e composto pelo Comandante-Geral da Polícia Militar, Comandante-Geral do Corpo de Bombeiros Militar e Delegado-Geral da Polícia Civil.
 
-da Segurmça Pública pam articulação técnica e implementação das medidas deterntinadas pelo Conselho Gestor.
+**§1°** Os membros titulares do Conselho Gestor serão substituídos, nos impedimentos legais e eventuais, pelos respectivos suplentes, designados previamente, pelo Secretário de Estado da Segurança Pública, mediante indicação do titular de cada Instituição.
 
-AN. 9' O FESP/RR contará com um Secretário Executivo designado pelo Conselho (restar, que o escolherá dente os proãssionais dc scgumnça pública, allemando-se ü escolha entre as instituiçõesquecompõemo fundo,limitando-scno prazode 01(um) alo, impronogável
+§2" Os integrantes do Conselho Gestor e respectivos substitutos não fazem jus a remuneração pela participação no Conselho, que é considerada de relevante interesse público.
 
-Parágrafo Único. Compete ao Secretário Executivo consolidar anuajJnenteos dados necessáriospara a elaboraçãodo relatóHo de gestão dos recursos aplicados polo FESP/RR a sêr àprmiadopelo ConselhoGestor.
+**Art. 5°** Compete ao Conselho Gestor do FESP/RR:
 
-**Art. 10.** 0 Regimento Interno do FESP/RR será clabomdo pelo Conselho Gestor, no prazo de 30(trinta) dias, improrrogáveis, e aprovado pelo Governador dü Estada, estabelecendo suas nomlas de organização e funcionamento
+I - aprovar a programação financeira;
 
-Art. ll. Os bens adquiridos com recursos do FESP/RR serão transferidos e incorporados ao patrifnânio das respectivas instituições beneficiadas, confomie sua natureza
+II - expedir normas e procedimentos destinados a adequar a operacionalização do FESP/RR às exigências decorrentes da legislação aplicável à matéria;
 
-**Art. 12.** Esta Lei entra em vigor na data de sua publicação
+III - manter arquivo, com informações claras e especificas, das ações, dos programas e dos projetos desenvolvidos, conservando em boa guarda os documentos correspondentes;
 
-Palácio Senador Hélio Campos, h'5 denovembrode 2019
+IV - manter organizados os demonstrativos de contabilidade e escrituração do Fundo;
 
-Govemador do Estado de Roraima
+V - analisar os projetos recebidos visando verificar seu alinhamento com as diretrizes do Plano de Segurança Pública do Estado de Roraima;
 
-Palácio Senador Hélio Ca mpos Peça do Cento Cívico s/n' - CEP: 69.301-380-Boa Vista-Ri{ - Bms E.mail:gabinete @gabgov-n.gQV.br Fonc.'Fxx:(95) 21217930/212] 7932
+VI - fiscalizar a correta aplicação dos recursos do FESP/RR destinados aos projetos, às atividades e às ações na área de segurança pública;
+
+VII - apreciar o relatório de gestão dos recursos aplicados pelo FESP/RR;
+
+VIII - prestar contas da arrecadação e aplicação de recursos destinados ao FESP/RR nos termos da legislação vigente.
+
+**Parágrafo único.** O Conselho Gestor pode instituir comissão para analisar e monitorar a prestação de contas dos recursos utilizados.
+
+**Art. 6°** O Secretário de Estado da Segurança Pública poderá designar ordenadores de despesas, delegando-lhes competência para, gerirem os recursos a serem aplicados em custeio das respectivas forças de segurança.
+
+**Parágrafo único.** Para o desenvolvimento dessas atividades, os ordenadores de despesas terão estrutura e apoio dos seus respectivos Órgãos de exercício.
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br
+
+**Art. 7°** Os ordenadores de despesas, mencionados no artigo anterior, submeter-se-ão, anualmente, à apreciação do Conselho Gestor do FESP/RR, relatório das atividades desenvolvidas instruído com a competente prestação de contas dos atos de sua gestão, sem prejuízo da comprovação perante o Tribunal de Contas do Estado.
+
+**Art. 8°** O FESP/RR terá sua estrutura administrativa no âmbito da Secretaria de Estado da Segurança Pública para articulação técnica e implementação das medidas determinadas pelo Conselho Gestor.
+
+**Art. 9°** O FESP/RR contará com um Secretário Executivo designado pelo Conselho Gestor, que o escolherá dentre os profissionais de segurança pública, alterando-se a escolha entre as instituições que compõem o fundo, limitando-se no prazo de 01 (um) ano, improrrogável.
+
+**Parágrafo único.** Compete ao Secretário Executivo consolidar anualmente os dados necessários para a elaboração do relatório de gestão dos recursos aplicados pelo FESP/RR a ser apreciado pelo Conselho Gestor.
+
+**Art. 10.** O Regimento Interno do FESP/RR será elaborado pelo Conselho Gestor, no prazo de 30 (trinta) dias, improrrogáveis, e aprovado pelo Governador do Estado, estabelecendo suas normas de organização e funcionamento.
+
+**Art. 11.** Os bens adquiridos com recursos do FESP/RR serão transferidos e incorporados ao patrimônio das respectivas instituições beneficiadas, conforme sua natureza.
+
+**Art. 12.** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 25 de novembro de 2019.
+
+ANTONIO DENARIUM-
+
+Governador do Estado de Roraima
+
+Praça do Centro Cívico Palácio s/n° - Senador -CEP: 6930 Hélio - an-Boa Campos Vista-R - Brasil
+
+mail gabinete @gabgov.r.gov. Fone/Fax: (95) 21217930/21217932

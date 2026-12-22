@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 139, de 26 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 13 9 DE 2 6 DE JUNHO DE 2008.
 
 "Altera e acresce dispositivos à Lei Complementar n° 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 101, de 26 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @$lBBg ASSEMBLEIA LEGiSLATivA no CSTAOO DE RORAimA IÍlii':ÍÍI :::=:elrlla
 
 EMENDA À CONSTITUIÇÃO N. 101, DE 26 DE AGOSTO Dl= 2025

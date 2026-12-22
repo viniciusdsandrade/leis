@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.390, de 30 de junho de 2026
 
-Ê
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-© @llBgK.ASSEMBLEIA LEGiSLAtivA oo ESTADO nE RORAiMA HI.:'iÜ Rorairna
+LEI N° 2.390, DE 30 DE JUNHO DE 2026
 
-LEI N' 2.390, DE 30 DE JUNHO DE 2026 Altera a Lei Estadualn' 3:Z3,de 31 de dezembro de 200], que dis;põe sobre a contratação de pessoal por tempo determinado, para atender il necessidade temporária de excepcional interesse público, nos termos do inciso IX do Art. 37 da Constituição Federal, e dá outras providências.
+Altera a Lei Estadual n° 323, de 31 de dezembro de 2001, que dispõe sobre a contratação de pessoal por tempo determinado, para atender à necessidade temporária de excepcional interesse público, nos termos do inciso IX do Art. 37 da Constituição Federal, e dá outras providências.
 
-O Presidente da ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA promulga, nos tempos do $ 8' do art.- 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art: 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I' Altera a Lei Estadual n' 323, de 31 de dezembro de 2001, que dispõe sobre a contratação de pessoal por tempo determinado, para atender à necessidadel:emporária de excepcional interesse público, nos termos do inciso IX do art. 37 da Constituição Federal, e dá outrasprovidências.
+**Art. 1°** Altera a Lei Estadual n° 323, de 31 de dezembro de 2001, que dispõe sobre a contratação de pessoal por tempo determinado, para atender à necessidade temporária de excepcional interesse público, nos termos do inciso IX do art. 37 da Constituição Federal, e dá outras providências.
 
-Art. 2' Fica revogado o art. 6' da Lei Estadual n' 323, de 2001.
+**Art. 2°** Fica revogado o art. 6º da Lei Estadual n° 323, de 2001.
 
-Art. 3' O inciso ll do art. 8' da Lei Estadualn' 323, de 2001, passaa vigorar com a seguinte redação: "Art. 8' Ao pessoal contratado nos termos desta
+**Art. 3º** O inciso II do art. 8º da Lei Estadual n° 323, de 2001, passa a vigorar com a seguinte redação:
+
+"Art. 8º Ao pessoal contratado nos termos desta
 
 Lei será vedado:
 
-[...] 11- ser nomeadoou designado,ainda que a título precário ou em substituição, para o exercício de cargos que não se enquadrem nas hipóteses de acumulação constitucional previsilas no art. 37, incisa XVI, da Constituição Federal.
+L.]
 
-[...]" (NR)
+II - ser nomeado ou designado, ainda que a título precário ou em substituição, para o exercício de cargos que não se enquadrem nas hipóteses de acumulação constitucional previstas no art. 37, inciso XVI, da Constituição Federal.
 
-Art. 4' Aplica-se o disposto nesta lei às contratações vigentes
+[..]" (NR)
 
-Art. 5' Esta lei entra em vigor na data de sua publicação
+**Art. 4°** Aplica-se o disposto nesta lei às contratações vigentes.
 
-Palácio Antânio Martíns, 30 de junho de 2026
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasi Site: h.ups://al.rr.leg.br
+Palácio Antônio Martins, 30 de junho de 2026.
+
+• .
+
+Depara Estadual JORGE EVERTON
+
+Presidente em exer Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

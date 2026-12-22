@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 153, de 21 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N°153 DE 21 DE DEZEMBRO DE 2009.
 
 "Acrescenta e modifica dispositivos da Lei ; Complementar n° 007, de 26 de agosto de 1994, que ="t Institui o Código de Proteção ao Meio Ambiente para a Administração da Qualidade Ambiental, g Proteção, Controle e Desenvolvimento do Meio!! Ambiente e uso adequado dos Recursos Naturais, '2 do Estado de Roraima, para declarar de interesse=2 social e de utilidade pública as atividades que'', especifica, e dá outras providências". lV 4=,

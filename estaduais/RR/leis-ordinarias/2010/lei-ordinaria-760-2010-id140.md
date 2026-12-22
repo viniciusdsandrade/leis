@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 760, de 15 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \_>.3s -
 
 Puüücada no Diãwo Oficiai do Estado n- 1.224, de 15 de janeiro oe 2010. http://www. imprensaoficial.rr. gov. br/diarios/doe-20 100115. pdf

@@ -13,42 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.320, de 12 de janeiro de 2026
 
-12/01/2026,18:17 SEI/GRR - 207851 62 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazónia: património dos brasileiros"
+Estado de Roraima
 
-LEI N' 2.320,DE 12 DE JANEIRO DE 2026 Institui a Política Estadual de Incentivos às Bandas e Faníà'ras
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODE ROjiAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.320, DE 12 DE JANEIRO DE 2026.
 
-Art. I' Fica instituída a Política Estadual de Incentivo às Bandase Fatnfarrasno âmbito do estado de Roraima.
+Institui a Política Estadual de Incentivos às Bandas e Fanfarras.
 
-Ait. 2' São diretrizes da Política Estadual de Incentivos às Bandas e Fatnfarras
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - promover a visibilidade das bandas e fanfarras estaduais por meio de mídia, redes sociais eeventos de divulgação;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11 - incentivar a participação de grupos de diferentes idades:,origens étnicas e socioeconómicas, promovendo a inclusão e a diversidade nas bandas e fanfarras; 111- fomentar o desenvolvimento das potencialidadesjuvenis;
+**Art. 1º** Fica instituída a Política Estadual de Incentivo às Bandas e Fanfarras no âmbito do estado de Roraima.
 
-IV - estabelecerparcerias entre as bandas e fanfarras e escolas, organi;:açõescomunitárias e empresaslocais para promover o engajamento da comunidade e garantir o apoio contínuo;
+**Art. 2º** São diretrizes da Política Estadual de Incentivos às Bandas e Fanfarras:
 
-V - valorizar a importância das bandas e fanfarras na cultura local e estadual, incentivando a preservaçãodas tradiçõesmusicais.
+I - promover a visibilidade das bandas e fanfarras estaduais por meio de mídia, redes sociais e eventos de divulgação;
 
-Art. 3' As escolas públicas são incentivadas a estabelecerem e manterí3m bandas e fanfarras coIRo parte de suas atividades extracurriculares.
+II - incentivar a participação de grupos de diferentes idades, origens étnicas socioeconômicas, promovendo a inclusão e a diversidade nas bandas e fanfarras;
 
-Parágrafoúnico. As escolasque optarempor participardo Programade Incentivoàs Bandas e Fanfarras nas Escolas poderão receber apoio financeiro e recursos para aquis;içãode instrumentos musicais, unifomies e outros equipamentos necessários para o funcionamento dessasbandas e fanfarras.
+III - fomentar o desenvolvimento das potencialidades juvenis;
 
-Art. 4' Será fomentada a realização de concursos, festivais e eventos culturais que envolvam as bandas e fanfarras das escolas, visando a reconhecer e premiar talentos.
+TV - estabelecer parcerias entre as bandas e fanfarras e escolas, organizações comunitárias e empresas locais para promover o engajamento da comunidade e garantir o apoio contínuo;
 
-Art. 5' Esta Lei entra em vigor na data de suapublicação
+V - valorizar a importância das bandas e fanfarras na cultura local e estadual, incentivando a preservação das tradições musicais.
 
-Palácio Senador Hélio Campos/]iR, 12 de janeiro de 2026
+**Art. 3º** As escolas públicas são incentivadas a estabelecerem e manterem bandas e fanfarras como parte de suas atividades extracurriculares.
 
-(assinctturct eletrõnica) EDILSON DAMIAO Governador do Estado de Roraima - em exercício
+**Parágrafo único.** As escolas que optarem por participar do Programa de Incentivo às Bandas e Fanfarras nas Escolas poderão receber apoio financeiro e recursos para aquisição de instrumentos musicais, uniformes e outros equipamentos necessários para o funcionamento dessas bandas e fanfarras.
 
-Documento assinadoeletronicamente por Edilson Damião Lama, Governador do Estado de Roraima em Exercício, em 12/01/2026, às 18:07, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+**Art. 4º** Será fomentada a realização de concursos, festivais e eventos culturais que envolvam as bandas e fanfarras das escolas, visando a reconhecer e premiar talentos.
 
-12/01/2026. 18:17 SEI/GRR - 20785162 - Lei Ordinária
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço]3Uizs:Zljsg!:rr:gav:!2da111Êll!!car informando o código veriâicador 20763265 e o código CRC7ACEF5F5.
+Palácio Senador Hélio Campos/RR, 12 de janeiro de 2026.
 
-L3101.0003459/2025.81 20785162v2
+(assinatura eletrônica) EDILSON DAMIÃO
+
+Governador do Estado de Roraima - em exercício
+
+sei. Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
+
+Roraima em Exercício, em 12/01/2026, às 18:07, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20763265 e o código CRC TACEF5E5.
+
+13101.0003459/2025.81 20785162v2
+
+https://sei.rr.aov.br/sei/controlador.nhn?acan=dncumentn imnrimir wehlanan nrinem=arvnre dorumentn=20741Annlinfra cictam

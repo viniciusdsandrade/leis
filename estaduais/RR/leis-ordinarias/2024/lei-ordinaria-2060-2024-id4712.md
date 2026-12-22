@@ -13,52 +13,80 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.060, de 01 de outubro de 2024
 
-Estado de Roraima "Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.060, DE l9 DE OUTUBRO DE 202zl
+Estado de Roraima
 
-Cria o Selo Estadual Empresa Pela Mulher destinado a estimular boas práticas empresariais para coibir e prevenir a violência doméstica e familiar contra a mulher. bem como fomentar liderança corporativa de alto nível para a igualdade de gênero.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.060, DE 1º DE OUTUBRO DE 2024.
 
-Art. le Cria o Selo Estadual Empresa PelaMulher desl:inado a estimular boas práticas empresariaispara coibir e prevenir a violência doméstica e familiar ra a mulher, bem como fomentar liderança corporativa de alto n&el para a igualdade de gênero.
+Cria o Selo Estadual Empresa Pela Mulher destinado a estimular boas práticas empresariais para coibir e prevenir a violência doméstica e familiar contra a mulher, bem como fomentar liderança corporativa de alto nível para a igualdade de gênero.
 
-**Parágrafo único.** O Selo será concedido pela Assembleia Legislativa do Estado de Roraima e se aplica a empresas privadas com faturarF"lentoanual bruto superior a R$ 360.000,00 (trezentos e sessenta mil reais), considerando-se matriz e filiais, caso haja, e que tenham sede, filial ou representação no territc5rio estadual.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e terão direito ao Selo de que trata esta Lei as pessoas jurhicas que atendam aos seguintes requisitos: '
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-. 1 - implementemprogramas de acolhimentoe protclçãoàs mulheres em situação de violência doméstica e familiar;
+**Art. 1º** Cria o Selo Estadual Empresa Pela Mulher destinado a estimular boas práticas empresariais para coibir e prevenir a violência doméstica e familiar contra a mulher, bem como fomentar liderança corporativa de alto nível para a igualdade de gênero.
 
-11- incluam no quadro de empregadas mulheres em situação de violência doméstica e familiar; ' '''
+**Parágrafo único.** O Selo será concedido pela Assembleia Legislativa do Estado de Roraima e se aplica a empresas privadas com faturamento anual bruto superior a R$ 360.000,00 (trezentos e sessenta mil reais), considerando-se matriz e filiais, caso haja, e que tenham sede, filial ou representação no território estadual.
 
-- promovam
+**Art. 2º** Terão direito ao Selo de que trata esta Lei as pessoas jurídicas que atendam aos seguintes requisitos:
 
-a) com periodicidade mínima semestral. campanhais educativas de prevenção da violência doméstica e familiar contra a mulher, voltadas aos seus empregados e à sociedade em geral;
+1 - implementem programas de acolhimento e proteção às mulheres em situação de violência doméstica e familiar;
 
-b) p.rogramaseducacionaisque disseminemvalores éticos de irrestrito respeito à dignidade da pessoa humana com a perspectiva de gênero e raça; #""'tP.«! i"""'/\ G' A r' g}/!} J'f'} B\"'rg Í} =:?''!<DI F\ '~i""i\ /;'""\ ': .'ê(="?.{ 'i ?C'' i=C:$ 'i ')'i e"\:'$ f"!f"}0i'QQ"'P')/"'lÍhhi'"}
+"- incluam no quadro de empregadas mulheres em situação de violência doméstica e familiar;
 
-IV - estimulem e pratiquem a contratação de mulheres para ' cargos ' '= de ' direção e chefia, especialmente de mulheres negras, sem distinção -deremuneração;
+Ill - promovam:
 
-V - monitorem o respeito aos direitos da mulher nz] cadeia produtiva vinculada à empresa; ''
+a) com periodicidade mínima semestral, campanhas educativas de prevenção da violência doméstica e familiar contra a mulher, voltadas aos seus empregados e à sociedade em geral;
 
-VI adotem práticas de promoção da igualdadede género e raça
+b) programas educacionais que disseminem valores éticos de irrestrito respeito à dignidade da pessoa humana com a perspectiva de gênero e raça;
 
-Vll observem o disposto no art. 4Qdesta Lei
+CE 10111 00007979 19
 
-$ 1e Para fins do disposto neste artigo, considera-se violência doméstica e familiar contra a mulher as ações ou omissões previstas no art 5e da Lei Federal ne 11.340, de 7 de agosto de 2006.
+IV - estimulem e pratiquem a contratação de mulheres para cargos de direção e chefia, especialmente de mulheres negras, sem distinção de remuneração;
 
-$.2Q Serão sigilosos os dados relativos às empregadas a que se refere o inciso ll docapuf deste artigo, ressalvado a prestação das informações obrigatórias ao Poder Público. ' '
+V - monitorem o respeito aos direitos da mulher na cadeia produtiva vinculada à empresa;
 
-$ 3Q As campanhas de que trata o inciso 111do c.3putdeste artigo poderão incluir mecanismos de educação, de conscientização e de treínamento. tais como cursos, palestras e avaliações de aprendizagem, para quc} seus dirigentes, empregados, colaboradores, distribuidores, parceiros comerciais e terceros conheçam os valores, as normas e as políticas da empresa e coniheçamseu papel pardo sucesso dos programas. ' ''
+VI - adotem práticas de promoção da igualdade de gênero e raça;
 
-'-.'. ..-. - 4QAs empresas que se habilitem para o recebimenlEodo Selo de que trata esta Lei deverão prestar contas semestralmentequanto ao atendmento dos requisitos nela previstos.
+VII - observem o disposto no art. 4º desta Lei.
 
-Art. 3QCaberá às empresas com o Selo Estadual Empresa Pela Mulher combater a discrimin.açãode gênero e raça nas relações de trabalho e promover a valorização e o respeito da diversidade em suas áreas e hierarquias, com ênfase em:
+**§ 1º** Para fins do disposto neste artigo, considera-se violência doméstica e familiar contra a mulher as ações ou omissões previstas no art. 5º da Lei Federal nº 11.340, de 7 de agosto de 2006.
 
-...... 1 - resguardar a igualdade de salários e de beneftios para cargos e funçoes.com atribuições semelhantes, independentementede crkério de gênero e orientação sexual; '
+3 2º Serão sigilosos os dados relativos às empregadas a que se refere o inciso II do caput deste artigo, ressalvada a prestação das informações obrigatórias ao Poder Público.
 
-ll -adotar políticas de metas percentuais crescentes de preenchimento de vagas e de promoção hierárquica para essas pessoas, contempladas a diversidade e a pluralidade, ainda que para o preenchimento dessas vagas seja necessário proporcionar cursos e treinamentos específicos;
+**§ 3º** As campanhas de que trata o inciso III do caput deste artigo poderão incluir mecanismos de educação, de conscientização e de treinamento, tais como cursos, palestras e avaliações de aprendizagem, para que seus dirigentes, empregados, colaboradores, distribuidores, parceiros comerciais e terceiros conheçam os valores, as normas e as políticas da empresa e conheçam seu papel para o sucesso dos programas.
 
-111- respeitar e promover os direitos das mulheres;para sua plena cidadania, empregabilidade e ascensão hierárquica; ' '
+**§ 4º** As empresas que se habilitem para o recebimento do Selo de que trata esta Lei deverão prestar contas semestralmente quanto ao atendimento dos requisitos nela previstos.
 
-lv buscar a erradicaçãode todas as formas de!desigualdade
+**Art. 3** - Caberá às empresas com o Selo Estadual Empresa Pela Mulher combater a discriminação de gênero e raça nas relações de trabalho e promover a valorização e o respeito da diversidade em suas áreas e hierarquias, com ênfase em:
+
+1 - resguardar a igualdade de salários e de benefícios para cargos e funções com atribuições semelhantes, independentemente de critério de gênero e orientação sexual;
+
+- adotar políticas de metas percentuais crescentes de preenchimento de vagas e de promoção hierárquica para essas pessoas, contempladas a diversidade e a pluralidade, ainda que para o preenchimento dessas vagas seja necessário proporcionar cursos e treinamentos específicos;
+
+III - respeitar e promover os direitos das mulheres para sua plena cidadania, empregabilidade e ascensão hierárquica;
+
+IV - buscar a erradicação de todas as formas de desigualdade e
+
+- nomina CACAPITA CRIAT 14676170 • discriminação.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 1º de outubro de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 01/10/2024, às assinatura eletrónica 10:50, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14523671 e o código CRC BCAЗA302.
+
+13101.0002372/2024.13 14671176v2
+
+IMAR MACA AMAM CACI AR

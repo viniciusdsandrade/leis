@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 53, de 13 de agosto de 2024
 
-@ 9K ASSEMBI.EiA i,EGiSI.ATAVA DO ESTADO DE RORAiMA li1181=WiUU
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.053/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (-] Roraima Assembleia ai ave
 
-Declara de utilidade pública a Associaçãode Esportes Equestres e Promoçlío Agropecuária Sul de Roraima -- Agrosul.
+DECRETO LEGISLATIVO N. 053/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM/\ faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Declara de utilidade pública a Associação de Esportes Equestres e Promoção Agropecuária Sul de Roraima - Agrosul.
 
-Art. I' Fica declarada de utilidade pública, nos temposda Lei Estadual n. 050, de 12 novembro de 1993 e sua alteração, a Associação de Esportes Equesllres e Promoção Agropecuária Sul de Roraima, inscrita no CNPJ n. 49.393.376/0001-00, as!;ociação sem ülns lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A associaçãoa que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 novembro de 1993 e sua alteração, a Associação de Esportes Equestres e Promoção Agropecuária Sul de Roraima, inscrita no CNPJ n. 49.393.376/0001-00, associação sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua public.ação.
+**Parágrafo único.** À associação a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 13 de agosto de 2024
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro- CEP69301-380 BoaVista Roraima Brasil. Fode(95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg:br/.
+Palácio Antônio Augusto Martins, 13 de agosto de 2024.
+
+Deputado Estadual lual SOLDADO SAMPAIO Presidente da Assemb Presidente a Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

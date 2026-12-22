@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.983, de 06 de maio de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ @ 9K ASSEMBLEIA LEGISLATIVA no ESTADO DE RORAIMA filial Roraima
 
 LEI N. 1.983,DE 06 DE MAIO DE 2024

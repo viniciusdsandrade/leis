@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 258, de 28 de abril de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembléia Legislativo vi\* do Estado de Roraima Protocolado em CÁ 106 IQ&\_. As , 1,6 ,hs.^Sè>" min
 
 "AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"

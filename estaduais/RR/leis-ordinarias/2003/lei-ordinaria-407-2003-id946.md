@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 407, de 18 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 407 DE 18 DE NOVEMBRO DE 2003
 
 Dispõe sobre as normas para concessão de assistência judiciária, pelo Estado, aos necessitados e dá outras providências.

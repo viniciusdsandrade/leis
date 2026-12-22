@@ -13,26 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 99, de 26 de agosto de 2025
 
-ig ASSEMBLEIA LEGisLAnvA DO ESTADO DE RORAiMA l@:81 =::=!=êrna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA l Roraima Assembleia Legislativa - o forter drino
 
 EMENDA À CONSTITUIÇÃO N. 099, DE 26 DE AGOSTO DE 2025
 
-Altera e acrescentadispositivosà Constituiçãodo Estado de Roraima.
+Altera e acrescenta dispositivos à Constituição do Estado de Roraima.
 
-A MESA DIRETORA DA ASSEMBLEIALEGISLATIVA DO ESTADO DE ROjiAIMA, nos termos do $ 3' do art. 39 da Constituição Estadual, promulga a seguinte emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 3º do art. 39 da Constituição Estadual, promulga a seguinte emenda ao texto constitucional:
 
-'.. Art.I' O art. 5' da Constituição do Estado de Roraima passaa vigorar acrescido da seguinte
+**Art. 1°** O art. 5º da Constituição do Estado de Roraima passa a vigorar acrescido da seguinte redação:
 
-"Art. 5' São direitos sociais: a educação, a saúde. o trabalho, o lazer, a conectivídadt3, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, ao meio ambiente ecologicamente equílibratdo e à segurança climática na forma da ConstituiçãoFederal e desta Constituição." (NR)
+"Art. 5º São direitos sociais: a educação, a saúde, o trabalho, o lazer, a conectividade, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, ao meio ambiente ecologicamente equilibrado e à segurança climática na forma da Constituição Federal e desta Constituição." (NR)
 
-**Art. 2** A Constituição do Estado de Roraima passaa vigorar acrescidado ínciso Vlll, no $ 1',
+**Art. 2º** A Constituição do Estado de Roraima passa a vigorar acrescida do inciso VIII, no § 1°, do Art. 166, com a seguinte redação:
 
-'Art. 166. [...] $ 1' Para assegurar a efetividade delise direito, incube ao PoderPúblico: [ ]
+"Art. 166. [..]
 
-Vlll - adotar ações de mitigaçlío às mudanças climáticas, e adaptação aos seus e:feitos adversos." (NR)
+**§ 1°** Para assegurar a efetividade desse direito, incube ao Poder Público:
 
-Art. 3' Esta emenda constitucional entra em vigor na data de sua publicação.
+L..J
 
-Palácio Antânio Augusto Martins, 26 de agosto de 2025
+VIII - adotar ações de mitigação às mudanças climáticas, e adaptação aos seus efeitos adversos." (NR)
 
-Praça do Centro Cívico, 2 CF[P69309-380 Boa Vista -- Roraima -- Brasíl - ALE na Intemet: ]l11BCl!!:g!:11:!Êg:la
+**Art. 3º** Esta emenda constitucional entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 26 de agosto de 2025.
+
+Deputado Estar ual SOLDADO SAMPAIO
+
+Presidente da Assem ia Legislativa do Estado de.Roraima
+
+Cal flui
+
+Deputado Estadual RENATO SILVA 1° Secretário da Assembleia Legislativa do Estado de Roraima
+
+Deputada Estadual AU REI ERA MEDEIROS 2ª Secretária da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

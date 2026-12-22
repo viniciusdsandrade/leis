@@ -13,64 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.466, de 20 de abril de 2021
 
-SEI/GRR - 1795684 - Lei Ordinária 20/04/2021
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Aittazânia: patrimõtlio dos brasileiros"
+Estado de Roraima
 
-L EIN'1.466,DE20DE ABRIL DE2021.
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre penalidades a serem aplicadas pelo :naoacumprimento da ordemade/vucl:illau,i de grupos prioritários, de acordo com a imunização contra a Covid-19
+LEI N° 1.466, DE 20 DE ABRIL DE 2021.
 
-O GOVERNADORDO ESTADODE RORAIMA) Faço saberque a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinte L'e
+Dispõe sobre penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no plano nacional e/ou estadual de imunização contra a Covid-19.
 
-Art. I' Esta lei disciplina as penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos priorltari }s, de acordo com a fase cronológica definida no plano nacional e/ou estadualde imunização contra a Covid-
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Paiágrafo único. São passíveis de penalização:
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-caso 1 - o agente público responsávelpela aplicação da vacina, bem como seus superiores hierárquicos, comprovada a ordem ou consentimento;
+**Art. 1°** Esta lei disciplina as penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no plano nacional e/ou estadual de imunização contra a Covid-
 
-al 11- a pessoa imunizada ou seu representante leg
+**Parágrafo único.** São passíveis de penalização:
 
-rocess administrativo i strat] nos termos i'mo da or meio de processo
+I - o agente público responsável pela aplicação da vacina, bem como seus superiores hierárquicos, caso comprovada a ordem ou consentimento;
 
-Art. 2' As sançõesprevistas nesta lei serão impostas p legislação vigente, assegurando-seo contraditório e a ampla defesa. n regra único no incisa l do parágrafo do artigo I' $ 1' Comprovada a inflação do agente público, conforme previst( será aplicada multa de até 850 Unidades Fiscais do Estado de Roraima - UFERRs.
+II - a pessoa imunizada ou seu representante legal.
 
-o ICI incisa ll $ 2' Comprovadaa inflação da pessoaimunizada ou seu representantelegal, confomie previsto n do parágrafo único do artigo I', será aplicada multa de até 1.700 Unidades Fiscais do Estado de Roraima - UFERRs.
+**Art. 2°** As sanções previstas nesta lei serão impostas por meio de processo administrativo, nos termos da legislação vigente, assegurando-se o contraditório e a ampla defesa.
 
-$ 3' Se o imunizado for agente público, a multa será o dobro da prevista no $ 2' deste artigo.
+**§ 1°** Comprovada a infração do agente público, conforme previsto no inciso 1 do parágrafo único do artigo 1°, será aplicada multa de até 850 Unidades Fiscais do Estado de Roraima - UFERRs.
 
-fa...Hn 'lP lâq 'filncões. oodendo ao erá ser a $4' Nas hipótesesprevistasnos $$1' e 3', o agente público dev término do p rocesso administrativo ter seu contrato rescindido ou ser exonerado.
+**§ 2º** Comprovada a infração da pessoa imunizada ou seu representante legal, conforme previsto no inciso Il do parágrafo único do artigo 1º, será aplicada multa de até 1.700 Unidades Fiscais do Estado de Roraima - UFERRs
 
-$ 5' Nas hipótesesprevistas n.os$$1' e 3', sendoo agentepúblico detentor de mandatoeletivo, poderáeste sta ser afastado observados os ritos previstos na legislação.
+**§ 3º** Se o imunizado for agente público, a multa será o dobro da prevista no § 2° deste artigo.
 
-estasna $ 6' A aplicação das sançõesprevistas nesta lei não prqudicará a aplicação das demais sançõesprev
+**§4°** Nas hipóteses previstas nos §$1° e 3°, o agente público deverá ser afastado de suas funções, podendo ao término do processo administrativo ter seu contrato rescindido ou ser exonerado.
 
-legislação em vigor. raia dncumento=2043450&infrasistema:1 00 httns://sei.rr.aov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem;arvore.vlsu
+**§ 5º** Nas hipóteses previstas nos §§1° e 3°, sendo o agente público detentor de mandato eletivo, poderá este ser afastado observados os ritos previstos na legislação.
 
-HCiTllCÜLC! LEGISUT!\Et.narH 2Ü-®i:-2m! IBiÊÜ Ü:
+**§ 6º** A aplicação das sanções previstas nesta lei não prejudicará a aplicação das demais sanções previstas na legislação em vigor.
 
-20/04/2021 SEI/GRR - 1795684 - Lei Ordinária
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2043450&infra\_sistema=100...
 
-Art. 3' As penalidades previstas nesta lei não se aplicam em casos devidamente justificados, nos quais a ordem de prioridade da vacinação não foi observadapara evitar o desperdício de dosesda vacina.
+PROTOCOLO LEGISLATIVO/RR 20-0BR-2021 18:60 00453B
 
-Art. 4' Os valores decorrentesdas multas deverão ser recolhidos ao Fundo Estadual de Saúde - FUNDES.
+**Art. 3°** As penalidades previstas nesta lei não se aplicam em casos devidamente justificados, nos quais a ordem de prioridade da vacinação não foi observada para evitar o desperdício de doses da vacina.
 
-Art. 5' Devem ser veiculadas campanhas infonnativas e de conscientizaçãoacerca da importância da vacinação e do respeito à ordem de prioridade estabelecida nos planos nacional e/ou estadual de imunização contra a Covid-19
+**Art. 4°** Os valores decorrentes das multas deverão ser recolhidos ao Fundo Estadual de Saúde - FUNDES.
 
-Art. 6' O Poder Executivo regulamentará esta lei, no que Ihe couber.
+**Art. 5°** Devem ser veiculadas campanhas informativas e de conscientização acerca da importância da vacinação e do respeito à ordem de prioridade estabelecida nos planos nacional e/ou estadual de imunização contra a Covid-19.
 
-Art. 7' As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas,se necessário.
+**Art. 6°** O Poder Executivo regulamentará esta lei, no que lhe couber.
 
-Art. 8' Esta lei entra em vigor na data de sua publicação.
+**Art. 7º** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.
 
-Palácio Senador Hélio Campos/RR, 20 de abril de 202 1.
+**Art. 8°** Esta lei entra em vigor na data de sua publicação.
 
-tassiKatura etetrânicaÕ ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 20 de abril de 2021.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 20/04/2021, às 18:56, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço ]iU12s;#sgj:ngçlx:bdaul9111jgainformando o código veriHicador 1795684 e o código CRC A5391 F49.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 20/04/2021, às assinatura 18:56, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1795684 e o código CRC A5391F49.
 
 13101.0001349/2021.51 1795684v8
 
-2/ https://sei.rr.gov. b r/sei/controlador. php?acao:documenta.imprimi r.web&acao.origem=a rvo re.visuallzar&iddocumento=2043450&infrasistema=1 00 .
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2043450&infra\_sistema=100... 2/:

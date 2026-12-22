@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 775, de 11 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV URINO l)K- RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 LEI N'775 DE 11 DE MAIO DE 2010.

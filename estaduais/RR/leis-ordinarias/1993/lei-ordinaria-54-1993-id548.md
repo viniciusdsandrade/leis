@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 54, de 09 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Jé\*.
 
 ESTADO .DE PQRASvSA ASSE-VT?. 'r"\ : . ••; ATIVA
@@ -41,13 +43,13 @@ A -» » «•- \*•
 
 **Parágrafo único** - A critério médico e de acordo com o caso avaliado, poderão ser realizados outros exames no aluno bem como a prescrição de medicamentos.
 
-**Art. 42** - Em caso de detecção de doença, o médico encami nhara o aluno para o ambulatório, da rede pública, adequado ao devido tratamento.
+**Art. 4º** - Em caso de detecção de doença, o médico encami nhara o aluno para o ambulatório, da rede pública, adequado ao devido tratamento.
 
-**Art. 52** - Somente nos casos de doenças infecto-contagiosas o aluno será afastado de suas atividades, ficando desde já abona das as suas faltas até que se complete o tratamento.
+**Art. 5º** - Somente nos casos de doenças infecto-contagiosas o aluno será afastado de suas atividades, ficando desde já abona das as suas faltas até que se complete o tratamento.
 
-**Art. 62** - Nos casos em que. haja necessidade de internação o Estado através do seu Distrito Sanitário competente dará ao aluno o apoio terapêutico e psíquico social necessários.
+**Art. 6º** - Nos casos em que. haja necessidade de internação o Estado através do seu Distrito Sanitário competente dará ao aluno o apoio terapêutico e psíquico social necessários.
 
-**Art. 72** - Após a entrevista, que o profissional de saúde realizar com o aluno, deverá ser encaminhado à sua família um formulário de pesquisa sócio-econômica.
+**Art. 7º** - Após a entrevista, que o profissional de saúde realizar com o aluno, deverá ser encaminhado à sua família um formulário de pesquisa sócio-econômica.
 
 Parágrafo Único - Os dados coletados na pesquisa, servirão de subsídio, para que a Secretaria de Planejamento defina ações prioritárias para a comunidade e as encaminhe aos órgãos compe tentes.
 

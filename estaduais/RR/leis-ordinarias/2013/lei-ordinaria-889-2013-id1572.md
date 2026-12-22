@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 889, de 14 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lUfl / RORRIKfl 19-FPJ-2813 11:15 808288 1/3
 
 'Amazônia: Patrimônio dos Brasileiros"

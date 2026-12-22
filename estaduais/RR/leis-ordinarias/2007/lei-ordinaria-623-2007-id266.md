@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 623, de 21 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r\-\*^\*-A-
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

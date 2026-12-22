@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 707, de 30 de março de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dos Brasileiros" <g LEIN° 707 DE 30 DE MARÇO DE 2009. | "Dispõe sobre alteração de Programas •\* constantes no Plano Plurianual - PPA para g quadrienio 2008 - 2011" §
 
 O GOVERNADOR DO ESTADO DE RORAIMA: § Faço saber que a Assembléia Legislativa aprovou eeu Sanciono aseguinte Lei: S S5?

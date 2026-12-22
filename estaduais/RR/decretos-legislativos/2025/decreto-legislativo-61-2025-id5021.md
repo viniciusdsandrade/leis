@@ -13,22 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 61, de 12 de agosto de 2025
 
-@ igK ASSEMBI.EIA LEGISI.ATAVA DO ESTADO DE RORAiMA lil:ÊI j:ora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON'061/2025
+• ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa → O Poster di Fino
 
-Concede o título de Cidadão IBenemérito do estado de Roraima às pessoasque indica, e dá outras providências.
+DECRETO LEGISLATIVO N° 061/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA :Caz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede o título de Cidadão Benemérito do estado de Roraima às pessoas que indica, e dá outras providências.
 
-Art. I' Fica concedido o título de Cidadão Benemérito do estado de Roraima. nos termos da Lei Estadual n. 061, de 13 de janeiro de 1994, aos pesquisadoresabaixo listados, pelos relevantes serviços prestados ao Estado nas ações desenvolvidasjulato à Empresa Brasileira de Pesquisa Agropecuária de Roraima: 1 - Antânio Carlos Centeno Cordeiro; 11 - Daniel Gianluppi; [[[ - Otonie] Ribeiro Duarte; e
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-IV - Vigente Gianluppi.
+**Art. 1°** Fica concedido o título de Cidadão Benemérito do estado de Roraima, nos termos da Lei Estadual n. 061, de 13 de janeiro de 1994, aos pesquisadores abaixo listados, pelos relevantes serviços prestados ao Estado nas ações desenvolvidas junto à Empresa Brasileira de Pesquisa Agropecuária de Roraima:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realiz.açãode sessão especial para entrega da homenagem constante do presente instrumento nomiat:ivo.
+I - Antônio Carlos Centeno Cordeiro;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçãc.
+II - Daniel Gianluppi;
 
-Palácio Antõnio Augusto Martins, 12 de agosto de 2025
+IIII - Otoniel Ribeiro Duarte; e
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4Cl09-5500/5501 ALE-RR na intemet: bUps://al.n-.lcg.br/.
+IV - Vicente Gianluppi.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da homenagem constante do presente instrumento normativo.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 12 de agosto de 2025.
+
+HAual SOLDADO SAMPAIO
+
+Deputado E
+
+Presidente da A 9 nolela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

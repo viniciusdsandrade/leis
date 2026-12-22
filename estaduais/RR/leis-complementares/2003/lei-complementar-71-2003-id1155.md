@@ -13,119 +13,127 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 71, de 18 de dezembro de 2003
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazoniu: Patrimanio dos Brasdei•os
-
-A Forca do Pove
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR N° 071 DE 18 DE DEZEMBRO DE 2003.
 
-Parte vetada pelo Governador do Estado e derrubada pela Assembleia Legislativa do Estado no Projeto de Lei Complementar n° 013/03 que "Instituiu a Lei Organica da Procuradoria-Geral do Estado de Roraima, dispoe sobre o regime juridico da carreira de Procurador do Estado e da outras providencias".
+Parte vetada pelo Governador do Estado e derrubada pela Assembleia Legislativa do Estado no Projeto de Lei Complementar n° 013/03 que "Instituiu a Lei Orgânica da Procuradoria-Geral do Estado de Roraima, dispõe sobre o regime jurídico da carreira de Procurador do Estado e dá outras providências".
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO FRANCISCO DE SALES GUERRA NETO: Faco saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO FRANCISCO DE SALES GUERRA NETO:
 
-**§8°** do art. 43 da Constituicao Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo a seguinte parte da Lei Complementar n° 071, de 18 de dezembro de 2003, vetada pelo Governador do Estado e derrubada pela Assembleia Legislativa.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do
 
-CAPiTULO X DO REGIME DISCIPLINAR
+**§8°** do art. 43 da Constituição Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo a seguinte parte da Lei Complementar n° 071, de 18 de dezembro de 2003, vetada pelo
 
-SEcA0 II Das Proibicoes
+Governador do Estado e derrubada pela Assembleia Legislativa.
 
-**Art. 37.** [...] [...]
+#### CAPÍTULO X DO REGIME DISCIPLINAR
 
-VI — exercer a advocacia particular.
+##### SEÇÃO II Das Proibições
 
-Palacio Antonio Martins, 08 de agosto de 2012.
+**Art. 37.** [...]
 
-Deputado FRAN CO DE SALES GUERRA NETO Presidente
+L.-]
 
-PALACIO ANTONIO AUGUSTO MARTINS Praca do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
+VI - exercer a advocacia particular.
 
-"AMAZON1A: PATRIMONIO DOS BRASILEIROS"
+Palácio Antônio Martins, 08 de agosto de 2012.
 
-LEI CO1VIPLEMENTAR N" 071 DE 18 DE DEZEMBRO DE 2003.
+> es
 
-Institui a Lei Organica da Procuradoria-Geral do Estado de Roraima, dispoe sobre o regime juridico da carreira de Procurador do Estado e da outras providencias.
+Deputado FRANCISCO DE SALES GUERRA NETO
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+Presidente
 
-TITULO I DAS DISPOSICOES PRELIMINARES
+PALÁCIO ANTÔNIO AUGUSTO MARTINS
 
-Art. 1" Esta Lei Complementar dispoe sobre a organizacao, a estrutura e o funcionamento da Procuradoria-Geral do Estado de Roraima e sobre o regime juridico da carreira dos Procuradores do Estado.
+Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500
 
-CAPITULO I DAS FUNCOES INSTITUCIONAIS, DA ESTRUTURA ORGANIZACIONAL E DA COMPOSICAO
+CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
-SECAO I Das Funcoes Institucionais
+LEI COMPLEMENTAR N° 071 DE 18 DE DEZEMBRO DE 2003.
 
-Art. 2" A Procuradoria-Geral do Estado de Roraima e orgao permanente da estrutura da administracao publica direta, incumbindo-lhe institucionalmente:
+Institui a Lei Orgânica da Procuradoria-Geral do Estado de Roraima, dispõe sobre o regime jurídico da carreira de Procurador do Estado e dá outras providências.
 
-I- representar judicial e extrajudicialmente o Estado de Roraima;
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-II - preparar as informacoes e pecas processuais a serem prestadas por autoridades da administracao publica direta do Estado, nas medidas judiciais impugnadoras de ato ou omissao, relativas as funcOes do seu cargo, preservado o interesse publico;
+### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-III - preparar as pecas processuais de interesse do Governador do Estado de Roraima, nas acOes relativas ao controle concentrado de constitucionalidade;
+**Art. 1°** Esta Lei Complementar dispõe sobre a organização, a estrutura e o funcionamento da Procuradoria-Geral do Estado de Roraima e sobre o regime jurídico da carreira dos Procuradores do Estado.
 
-IV - exercer as funcoes de consultoria juridica da administracao direta do Estado,
+#### CAPÍTULO I DAS FUNÇÕES INSTITUCIONAIS, DA ESTRUTURA ORGANIZACIONAL E DA COMPOSIÇÃO
 
-V - zelar pela manutencao do Estado de direito e pela obediencia ao,s ditames da Constituicao Federal, leis federais, Constituicao Estadual e leis estaduais;
+##### SEÇÃO I Das Funções Institucionais
+
+**Art. 2°** A Procuradoria-Geral do Estado de Roraima é órgão permanente da estrutura da administração pública direta, incumbindo-lhe institucionalmente:
+
+I - representar judicial e extrajudicialmente o Estado de Roraima;
+
+II - preparar as informações e peças processuais a serem prestadas por autoridades da administração pública direta do Estado, nas medidas judiciais impugnadoras de ato ou omissão, relativas às funções do seu cargo, preservado o interesse público;
+
+III - preparar as peças processuais de interesse do Governador do Estado de Roraima, nas ações relativas ao controle concentrado de constitucionalidade;
+
+IV - exercer as funções de consultoria jurídica da administração direta do Estado;
+
+V - zelar pela manutenção do Estado de direito e pela obediência aos ditames da Constituição Federal, leis federais, Constituição Estadual e leis estaduais;
 
 VI - promover, dentre outras:
 
-Pakicio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-GOVERNO DE RORAMA
+Ldr - 2- 17/12/03 12:05:14 Cuidando de rocê
 
-Ciddando de COCe
+a) ações civis públicas para a proteção do patrimônio público e social, do meio ambiente, das finanças públicas, do consumidor e de outros interesses difusos e coletivos;
 
-a) acoes civis publicas para a protecao do patrimonio pubiico e social, do meio ambiente, das financas publicas, do consumidor e de outros interesses difusos e coletivos;
+b) ações de improbidade administrativa;
 
-b) acoes de improbidade administrativa;
+c) habilitação do Estado como litisconsorte, assistente ou interveniente de qualquer ação de seu interesse;
 
-c) habilitacao do Estado como litisconsorte, assistente ou interveniente de qualquer acao de seu interesse;
+d) ações de reparação de danos causados ao patrimônio público;
 
-d) acOes de reparacao de danos causados ao patrimanio pUblico;
+e) privativamente, a inscrição e cobrança judicial da dívida ativa do Estado;
 
-e) privativamente, a inscricao e cobranca judicial da divida ativa do Estado;
+f) ações regressivas.
 
-f) acOes regressivas.
+VII - resolver, definitivamente, os conflitos entre órgãos e instituições da Administração Pública Direta e Indireta do Estado de Roraima que tenham por objeto a interpretação ou aplicação de norma jurídica, na forma do Regimento Interno;
 
-VII - resolver, definitivamente, os conflitos entre orgaos e instituicoes da Administracao PUblica Direta e Indireta do Estado de Roraima que tenham por objeto a interpretacao ou aplicacao de norma juridica, na forma do Regimento Interno;
+VIII - analisar, quando solicitado, a legalidade e constitucionalidade dos projetos de emenda à Constituição Estadual, leis, decretos ou de quaisquer outros atos normativos de interesse da administração direta ou indireta do Estado;
 
-VIII - analisar, quando solicitado, a legalidade e constitucionalidade dos projetos de emenda Constituicao Estadual, leis, decretos ou de quaisquer outros atos normativos de interesse da administracao direta ou indireta do Estado;
+IX - analisar, quando solicitado, minutas de contratos, convênios, termos ou qualquer outro ato ou negócio jurídico a ser celebrado em nome do Estado; e
 
-IX - analisar, quando solicitado, minutas de contratos, convenios, termos ou qualquer outro ato ou negocio juridico a ser celebrado em nome do Estado; e
+X - exercer outras funções compatíveis com a sua natureza e finalidade institucional que lhe forem conferidas por Lei.
 
-X - exercer outras funcOes compativeis com a sua natureza e finalidade institucional que lhe forem conferidas por Lei.
+**§ 1°** São princípios específicos da Procuradoria-Geral do Estado a Unidade, a Indivisibilidade e a Autonomia administrativa.
 
-**§ 1°** Sao principios especificos da Procuradoria-Geral do Estado a Unidade, a Indivisibilidade e a Autonomia administrativa.
+**§ 2°** Para o fiel e bom desempenho de suas atribuições, as autoridades e servidores da administração pública direta e indireta do Estado ficam obrigados a atender, com prioridade sobre qualquer outro, e no prazo especificado, requisições de certidões, informações, documentos, pessoas ou qualquer outra diligência formulada pelos membros da Procuradoria-Geral do Estado, sob pena de responsabilidade administrativa, civil e criminal.
 
-**§ 2°** Para o fiel e bom desempenho de suas atribuicOes, as autoridades e servidores da administracao pb1ica direta e indireta do Estado ficam obrigados a atender, com prioridade sobre qualquer outro, e no prazo especificado, requisicoes de certidoes, informacOes, documentos, pessoas ou qualquer outra diligencia formulada pelos membros da Procuradoria-Geral do Estado, sob pena de responsabilidade administrativa, civil e criminal.
+**§ 3°** Os pareceres emitidos pelo Procurador-Geral do Estado vinculam os órgãos da Procuradoria-Geral do Estado e, quando aprovados pelo Governador, terão caráter normativo e serão vinculantes para todas as autoridades da administração pública direta, autarquias e fundações públicas do Estado.
 
-**§ 3°** Os pareceres emitidos pelo Procurador-Geral do Estado vinculam os orgaos da Procuradoria-Geral do Estado e, quando aprovados pelo Governador, terao carater normativo e serao vinculantes para todas as autoridades da administracao publica direta, autarquias e fundacoes publicas do Estado.
+**§ 4º** A Procuradoria-Geral do Estado terá o prazo de vinte dias úteis para se manifestar, administrativamente, sobre qualquer matéria de sua competência, observado o disposto no § 2º deste artigo.
 
-**§ 4°** A Procuradoria-Geral do Estado tera o prazo de vinte dias uteis para se manifestar, administrativamente, sobre qualquer materia de sua competencia, observado o disposto no § 22- deste artigo.
+**§ 5º** Com exceção das ações de execução fiscal e de outras previstas no Regimento Interno, todas as demais ações só poderão ser propostas em nome do Estado por autorização expressa do Procurador-Geral do Estado.
 
-**§ 5°** Com excecao das acOes de execucao fiscal e de outras previstas no Regimento Interno, todas as demais acoes so poderao ser propostas em nome do Estado por autorizacao expressa do Procurador-Geral do Estado.
+##### SEÇÃO II Da Estrutura Organizacional
 
-SEcA0 II Da Estrutura Organizacional
+**Art. 3°** A estrutura organizacional da Procuradoria-Geral do Estado de Roraima compreende:
 
-Art. 3" A estrutura organizacional da Procuradoria-Geral do Estado de Roraima compreende:
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+Ldrv - 2. 17/12/03 12:05:14 Cuidando de rocê
 
-Citidandiu vo«F
+I - órgãos de direção superior:
 
-I- orgaos de direcao superior:
-
-a) Procurador-Geral,
+a) Procurador-Geral;
 
 b) Procurador-Geral Adjunto;
 
 c) Conselho de Procuradores.
 
-II - orgaos de execucao:
+Il - órgãos de execução:
 
 a) Coordenadorias.
 
-III - orgaos auxiliares:
+Ill - órgãos auxiliares:
 
 a) Gabinete da Procuradoria-Geral;
 
@@ -133,800 +141,871 @@ b) Assessoria Especial;
 
 c) Centro de Estudos;
 
-d) Controle Interno, e
+d) Controle Interno; e
 
 e) Corregedoria.
 
-**§ 1°** Subordinam-se diretamente ao Procurador-Geral do Estado, alem do seu Gabinete, a Assessoria Especial e as Coordenadorias.
+**§ 1°** Subordinam-se diretamente ao Procurador-Geral do Estado, além do seu Gabinete, a Assessoria Especial e as Coordenadorias
 
-**§ 2°** O Organograma da Procuradoria-Geral do Estado encontra-se no Anexo I, parte integrante desta Lei Complementar.
+**§ 2°** O Organograma da Procuradoria-Geral do Estado encontra-se no Anexo 1, parte integrante desta Lei Complementar.
 
 **§ 3°** O quadro de cargos comissionados da Procuradoria-Geral do Estado de Roraima encontra-se no Anexo II, parte integrante desta Lei Complementar.
 
-SEcA0 111 Da Composicao
+##### SEÇÃO III Da Composição
 
-**Art. 4°** A Procuradoria-Geral do Estado de Roraima tem por titular o Procurador-Geral do Estado, de livre nomeacao pelo Governador, dentre cidadaos maiores de trinta e cinco anos de idade, de notavel saber juridico e ilibada reputacao, com mais de dez anos de efetiva atividade profissional. Paragrafo unico. O Procurador-Geral do Estado tera, alem do contido nesta Lei Complementar, as mesmas prerrogativas, subsidio e obrigacOes de Secretario de Estado.
+**Art. 4°** A Procuradoria-Geral do Estado de Roraima tem por titular o Procurador-Geral do Estado, de livre nomeação pelo Governador, dentre cidadãos maiores de trinta e cinco anos de idade, de notável saber jurídico e ilibada reputação, com mais de dez anos de efetiva atividade profissional.
 
-Art. 5" O cargo em comissao de Procurador-Geral Adjunto sera de livre nomeacao pelo Governador, e tera por titular bacharel em Direito, com mais de cinco anos de atividade profissional e devidamente inscrito no quadro da Ordem dos Advogados do Brasil, Seccional de Roraima.
+**Parágrafo único.** O Procurador-Geral do Estado terá, além do contido nesta Lei Complementar, as mesmas prerrogativas, subsídio e obrigações de Secretário de Estado.
 
-**§ 1°** O Procurador-Geral Adjunto tera as prerrogativas, subsidio e obrigacoes de Secretario de Estado Adjunto.
+**Art. 5°** O cargo em comissão de Procurador-Geral Adjunto será de livre nomeação pelo Governador, e terá por titular bacharel em Direito, com mais de cinco anos de atividade profissional e devidamente inscrito no quadro da Ordem dos Advogados do Brasil, Seccional de Roraima
 
-**§ 2°** O cargo de Corregedor sera ocupado por um membro efetivo da Procuradoria-Geral do Estado, escolhido pelo Conselho de Procuradores, na forma do Regimento Interno da Procuradoria- Geral do Estado, pelo periodo de dois anos, sendo vedada a reconducao para o bienio imediato.
+**§ 1°** O Procurador-Geral Adjunto terá as prerrogativas, subsídio e obrigações de Secretário de Estado Adjunto.
 
-**§ 3°** O cargo de Coordenador de Planejamento, Administracao e Financas sera de livre nomeacao e exoneracao do Procurador-Geral do Estado, dentre detentores de curso superior completo, com comprovada experiencia nas areas de economia, direito, administracao ou contabilidade, ha pelo menos cinco anos.
+**§ 2°** O cargo de Corregedor será ocupado por um membro efetivo da Procuradoria-Geral do Estado, escolhido pelo Conselho de Procuradores, na forma do Regimento Interno da Procuradoria-Geral do Estado, pelo período de dois anos, sendo vedada a recondução para o biênio imediato.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+**§ 3º** O cargo de Coordenador de Planejamento, Administração e Finanças será de livre nomeação e exoneração do Procurador-Geral do Estado, dentre detentores de curso superior completo, com comprovada experiência nas áreas de economia, direito, administração ou contabilidade, há pelo menos cinco anos.
 
-Idrv - 2- 17/12/03 12:05:14
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**§ 4°** Os demais cargos de Coordenador serao de livre nomeacao e exoneracao do Procurador-Geral do Estado, dentre os membros efetivos da Procuradoria-Geral.
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de rocê
 
-**§ 5°** Os cargos de Chefe de Gabinete e de Assessor Especial serao de livre nomeacao e exoneracao do Procurador-Geral do Estado, o primeiro entre portadores de nivel superior e o segundo entre bachareis em Direito com mais de dois anos de atividade profissional e devidamente inscrito no quadro da Ordem dos Advogados do Brasil, Seccional de Roraima.
+**§ 4º** Os demais cargos de Coordenador serão de livre nomeação e exoneração do Procurador-Geral do Estado, dentre os membros efetivos da Procuradoria-Geral.
 
-**§ 6°** O demonstrativo do quadro de pessoal administrativo da Procuradoria-Geral do Estado e o previsto no Plano de Cargos e Salarios do Estado de Roraima.
+**§ 5º** Os cargos de Chefe de Gabinete e de Assessor Especial serão de livre nomeação e exoneração do Procurador-Geral do Estado, o primeiro entre portadores de nível superior e o segundo entre bacharéis em Direito com mais de dois anos de atividade profissional e devidamente inscrito no quadro da Ordem dos Advogados do Brasil, Seccional de Roraima
 
-Art. 6" O Conselho de Procuradores sera composto pelo Procurador-Geral do Estado, que o presidira, pelo Procurador-Geral Adjunto, que funcionara como Secretario, pelos Coordenadores, sendo estes membros permanentes do Conselho, e por mais cinco Conselheiros temporarios, integrantes da carreira de Procurador do Estado.
+**§ 6°** O demonstrativo do quadro de pessoal administrativo da Procuradoria-Geral do Estado é o previsto no Plano de Cargos e Salários do Estado de Roraima.
 
-**§ 1°** O mandato dos Conselheiros temporarios sera de dois anos, sendo vedada a reconducao para o bienio imediato.
+**Art. 6°** O Conselho de Procuradores será composto pelo Procurador-Geral do Estado, que o presidirá, pelo Procurador-Geral Adjunto, que funcionará como Secretário, pelos Coordenadores, sendo estes membros permanentes do Conselho, e por mais cinco Conselheiros temporários, integrantes da carreira de Procurador do Estado.
 
-**§ 2°** Cada Conselheiro temporario tera um Conselheiro suplente para os casos de impedimento, suspeicao, afastamento, ferias, faltas ou ausencia do Conselheiro titular.
+§ 1°0 mandato dos Conselheiros temporários será de dois anos, sendo vedada a recondução para o biênio imediato.
 
-**§ 3°** A eleicao dos Conselheiros temporarios e suplentes sera regulada pelo Regimento lnterno do Conselho.
+$ 2 Cada Conselheiro temporário terá um Conselheiro suplente para os casos de impedimento, suspeição, afastamento, férias, faltas ou ausência do Conselheiro titular.
 
-CAPiTULO II DA COMPETENCIA E DO FUNCIONAMENTO
+**§ 3º** A eleição dos Conselheiros temporários e suplentes será regulada pelo Regimento Interno do Conselho.
+
+#### CAPÍTULO II DA COMPETÊNCIA E DO FUNCIONAMENTO
 
 **Art. 7°** Compete ao Procurador-Geral do Estado:
 
-I - dirigir a Procuradoria-Geral do Estado, superintender e coordenar suas atividades e orientar-lhe a atuaca.o, representando-a judicial e extrajudicialmente; 11 - representar o Estado, judicial e extrajudicialmente;
+I - dirigir a Procuradoria-Geral do Estado, superintender e coordenar suas atividades e orientar-lhe a atuação, representando-a judicial e extrajudicialmente;
 
-III - defender o Estado de Roraima em qualquer juizo ou instancia, nas causas em que o mesmo for reu, assistente, opoente ou, de qualquer forma, interessado;
+II - representar o Estado, judicial e extrajudicialmente;
 
-IV - receber citacoes, intimacoes e notificacoes nas acoes propostas contra o Estado de Roraima;
+III - defender o Estado de Roraima em qualquer juízo ou instância, nas causas em que o mesmo for réu, assistente, opoente ou, de qualquer forma, interessado;
 
-V - subscrever as informacoes a serem prestadas pelo Governador, Secretarios e demais autoridades maximas da Administracao Direta, relativas a medidas judiciais impugnadoras de ato ou omissao, em decorrencia do exercicio de suas funcOes, respeitado o superior interesse publico;
+IV - receber citações, intimações e notificações nas ações propostas contra o Estado de
 
-VI - desistir, transigir, acordar e firmar compromisso nas acoes de interesse do Estado, nos termos da legislacao vigente, ou por determinacao ou autorizacao especifica do Governador;
+V - subscrever as informações a serem prestadas pelo Governador, Secretários e demais autoridades máximas da Administração Direta, relativas a medidas judiciais impugnadoras de ato ou omissão, em decorrência do exercício de suas funções, respeitado o superior interesse público;
 
-VII - assessorar o Governador, os Secretarios de Estado e demais dirigentes maximos dos orgaos da administracao direta em assuntos de natureza juridica, elaborando pareceres e estudos ou propondo a edicao ou alteracao de normas, medidas e diretrizes;
+VI - desistir, transigir, acordar e firmar compromisso nas ações de interesse do Estado, nos termos da legislação vigente, ou por determinação ou autorização específica do Governador;
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+VII - assessorar o Governador, os Secretários de Estado e demais dirigentes máximos dos órgãos da administração direta em assuntos de natureza jurídica, elaborando pareceres e estudos ou propondo a edição ou alteração de normas, medidas e diretrizes;
 
-VIII - encaminhar ao Governador do Estado. ao Procurador-Geral da Republica e ao Procurador-Geral de Justica do Estado proposta de representacao de inconstitucionalidade de leis ou atos normativos estaduais e municipais;
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-IX - assistir o Governador e seus Secretarios no controle interno da legalidade dos atos da Administracao;
+Ldr - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-X - sugerir ao Governador medidas de carater juriclico reclamadas pelo interesse pb1ico;
+VIII - encaminhar ao Governador do Estado, ao Procurador-Geral da República e ao Procurador-Geral de Justiça do Estado proposta de representação de inconstitucionalidade de leis ou atos normativos estaduais e municipais;
 
-XI - coordenar e exercer orientac-a.o normativa e supervisao tecnica quanto aos orgaos juridicos das entidades a que alude o § 3° do art. 2° desta I,ei Complementar;
+IX - assistir o Governador e seus Secretários no controle interno da legalidade dos atos da Administração;
+
+X - sugerir ao Governador medidas de caráter jurídico reclamadas pelo interesse público;
+
+XI - coordenar e exercer orientação normativa e supervisão técnica quanto aos órgãos jurídicos das entidades a que alude o § 3° do art. 2° desta Lei Complementar;
 
 XII - elaborar o Regimento Interno da Procuradoria-Geral do Estado, a ser aprovado pelo Governador do Estado e o do Conselho de Procuradores a ser por este aprovado;
 
-XIII - propor ao Governador as alteracoes a esta Lei Complementar;
+XIII - propor ao Governador as alterações a esta Lei Complementar;
 
-XIV - avocar a defesa do interesse do Estado em qualquer acao e processo judicial ou administrativo, bem como, atribui-la a Procurador de Estado designado;
+XIV - avocar a defesa do interesse do Estado em qualquer ação e processo judicial ou administrativo, bem como, atribuí-la a Procurador de Estado designado;
 
-XV - indicar nomes de integrantes da Procuradoria-Geral do Estado para presidirem ou integrarem comissoes de processos administrativos e sindicancias de interesse da Administracao
+XV - indicar nomes de integrantes da Procuradoria-Geral do Estado para presidirem ou integrarem comissões de processos administrativos e sindicâncias de interesse da Administração Pública;
 
-XVI - estabelecer metas gerais de desempenho a serem atingidas pelos orgaos da Procuradoria-Geral do Estado e Procuradores do Estado;
+XVI - estabelecer metas gerais de desempenho a serem atingidas pelos órgãos da Procuradoria-Geral do Estado e Procuradores do Estado;
 
-XVII - editar atos normativos internos necessarios ao bom e fiel desempenho das funcoes institucionais da Procuradoria-Geral do Estado;
+XVII - editar atos normativos internos necessários ao bom e fiel desempenho das funções institucionais da Procuradoria-Geral do Estado;
 
-XVIII - estabelecer tarefas especificas, dentro das atribuicOes institucionais, aos integrantes da Procuradoria-Geral do Estado;
+XVIII - estabelecer tarefas especificas, dentro das atribuições institucionais, aos integrantes da Procuradoria-Geral do Estado;
 
-XIX - cumprir e fazer cumprir outras atribuicOes estabelecidas pelo Governador do Estado, dentro das atribuicoes institucionais da Procuradoria-Geral do Estado;
+XIX - cumprir e fazer cumprir outras atribuições estabelecidas pelo Governador do Estado, dentro das atribuições institucionais da Procuradoria-Geral do Estado; pelo Governador Estado
 
-XX - preparar as pecas processuais nas acoes de controle de constitucionalidade de competencia do Governador do Estado;
+XX - preparar as peças processuais nas ações de controle de constitucionalidade de competência do Governador do Estado;
 
-XXI - decidir incidentes de suspeicao, impedimento ou incompetencia entre os integrantes e orgaos da Procuradoria-Geral do Estado, promovendo a imediata atualizacao do Regimento Interno;
+XXI - decidir incidentes de suspeição, impedimento ou incompetência entre os integrantes e órgãos da Procuradoria-Geral do Estado, promovendo a imediata atualização do Regimento Interno;
 
-XXII - prover, por delegacao do Governador, os cargos dos membros e dos servicos auxiliares da Procuradoria-Geral do Estado;
+XXII - prover, por delegação do Governador, os cargos dos membros e dos serviços auxiliares da Procuradoria-Geral do Estado;
 
-XXIII - presidir o Conselho de Procuradores e executar as suas resolucOes; e
+XXIII - presidir o Conselho de Procuradores e executar as suas resoluções; e
 
-XXIV - analisar pedidos de dispensa de interposicao de recursos que os Procuradores do Estado, tempestiva e motivadamente, fizerem na forma do Regimento Interno.
+XXIV - analisar pedidos de dispensa de interposição de recursos que os Procuradores do Estado, tempestiva e motivadamente, fizerem na forma do Regimento Interno.
 
-**§ 1°** Compete ao Procurador-Geral do Estado, apos manifestacao do Conselho de Procuradores:
+**§ 1°** Compete ao Procurador-Geral do Estado, após manifestação do Conselho de Procuradores:
 
-I - decidir sobre a oportunidade e conveniencia da realizacao de concursos publicos para o ingresso na carreira de Procurador do Estado e sobre a cessao de Procuradores do Estado para ocupar cargos em comissao de que trata o §2°, inciso VIII, do art. 14;
+I - decidir sobre a oportunidade e conveniência da realização de concursos públicos para o ingresso na carreira de Procurador do Estado e sobre a cessão de Procuradores do Estado para ocupar cargos em comissão de que trata o §2°, inciso VIII, do art. 14;
 
-II - homologar os concursos publicos de Procurador do Estado;
+II - homologar os concursos públicos de Procurador do Estado;
 
-III - decidir sobre a lotacao, distribuicao e remocao dos membros da Procuradoria-Geral do Estado;
+III - decidir sobre a lotação, distribuição e remoção dos membros da Procuradoria-Geral do Estado;
 
-C1 Paldcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-GOVERNO IDE RORAIMA Ldrv - 2- 17/12/03 12:21:09 4 411 I , •t'
+Ldr-2. 17/12/03 12:21:09 Cuidando de cocé
 
-IV - fixar a interpretacao da Constituicao Federal e Estadual, das leis, dos convenios e demais atos normativos, a ser uniformemente seguida pelos orgaos e entidades da Administracao Estadual; ✓ - unificar a interpretacao de natureza administrativa, garantir a correta aplicacao das leis, prevenir e dirimir as controversias juridicas entre entidades e Orgaos da Administracao PUblica Estadual
+IV - fixar a interpretação da Constituição Federal e Estadual, das leis, dos convênios e demais atos normativos, a ser uniformemente seguida pelos órgãos e entidades da Administração Estadual;
 
-VI - efetivar a progressao funcional dos membros da carreira de Procurador do Estado; e VII editar enunciados de sUmulas administrativas.
+V - unificar a interpretação de natureza administrativa, garantir a correta aplicação das leis, prevenir e dirimir as controvérsias jurídicas entre entidades e órgãos da Administração Pública Estadual;
 
-**§ 2°** Nao poderao ser delegadas as atribuicoes previstas no § 1° do art. 7° e dos incisos VIII, IX, X, XII, XIII e XXII do mesmo artigo.
+VI - efetivar a progressão funcional dos membros da carreira de Procurador do Estado; e
+
+VII - editar enunciados de súmulas administrativas.
+
+**§ 2°** Não poderão ser delegadas as atribuições previstas no § 1° do art. 7° e dos incisos VIII, IX, X, XII, XIII e XXII do mesmo artigo.
 
 **Art. 8°** Compete ao Procurador-Geral Adjunto:
 
-I - substituir o Procurador-Geral do Estado nas suas ausencias, impedimentos, afastamentos, licencas, ferias, dentre outras situacoes previstas em regulamento;
+I - substituir o Procurador-Geral do Estado nas suas ausências, impedimentos, afastamentos, licenças, férias, dentre outras situações previstas em regulamento;
 
-II - despachar o expediente da sua competencia,
+II - despachar o expediente da sua competência;
 
-III - cumprir e fazer cumprir as determinacOes do Procurador-Geral do Estado ou as previstas no Regimento Interno;
+III - cumprir e fazer cumprir as determinações do Procurador-Geral do Estado ou as previstas no Regimento Interno;
 
-IV - funcionar como Secretario do Conselho de Procuradores, na forma do seu Regimento Interno; e ✓ - superintender e coordenar por delegacao do Procurador-Geral do Estado as atividades meio e fim da instituicao, orientando a efetiva atuacao de seus argaos.
+IV - funcionar como Secretário do Conselho de Procuradores, na forma do seu Regimento Interno; e
 
-**Art. 9°** Compete ao Conselho de Procuradores, alem do contido no § 1° do art. 7°, na forma do seu Regimento Interno:
+V - superintender e coordenar por delegação do Procurador-Geral do Estado as atividades meio e fim da instituição, orientando a efetiva atuação de seus órgãos.
 
-I - aplicar punicao aos membros da Procuradoria, salvo a de demissao, apos parecer conclusivo do Corregedor;
+**Art. 9°** Compete ao Conselho de Procuradores, além do contido no § 1° do art. 7°, na forma do seu Regimento Interno:
 
-II - determinar o encaminhamento de processo administrativo disciplinar ao Governador do Estado, quando houver sugestao de pena de demissao de membro da Procuradoria-Geral do Estado;
+I - aplicar punição aos membros da Procuradoria, salvo a de demissão, após parecer conclusivo do Corregedor;
 
-III - avaliar o estagio probatorio dos membros da carreira de Procurador do Estado, apos parecer conclusivo do Corregedor;
+Il - determinar o encaminhamento de processo administrativo disciplinar ao Governador do Estado, quando houver sugestão de pena de demissão de membro da Procuradoria-Geral do Estado;
 
-IV - conceder licenca para qualificacao profissional dos membros da Procuradoria-Geral do Estado, nos termos da regulamentacao propria, ✓ - decidir sobre outras materias de interesse da Procuradoria-Geral do Estado e dos Procuradores do Estado, na forma e hipoteses do Regimento Interno;
+III - avaliar o estágio probatório dos membros da carreira de Procurador do Estado, após parecer conclusivo do Corregedor;
 
-VI - aprovar o edital do Concurso PUblico de Procurador do Estado, determinando as materias e o respectivo conteUdo programatico das provas;
+IV - conceder licença para qualificação profissional dos membros da Procuradoria-Geral do Estado, nos termos da regulamentação própria;
 
-VII - organizar a composicao de banca examinadora para o concurso de Procurador do Estado;
+V - decidir sobre outras matérias de interesse da Procuradoria-Geral do Estado e dos Procuradores do Estado, na forma e hipóteses do Regimento Interno;
 
-VIII - elaborar, aprovar e alterar o seu proprio Regimento Interno, por maioria absoluta de seus membros; e
+VI - aprovar o edital do Concurso Público de Procurador do Estado, determinando as matérias e o respectivo conteúdo programático das provas;
 
-c,
+VII - organizar a composição de banca examinadora para o concurso de Procurador do Estado;
 
-GAB1NETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 Ldrv - 2- 1 7/1 2/03 1 2:05:1 4
+VIII - elaborar, aprovar e alterar o seu próprio Regimento Interno, por maioria absoluta de seus membros; e
 
-"AlvtAZONIA: PATRIMONIO DOS BRASILEIROS"
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-IX - analisar e julgar os pedidos de revisao.
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de rocê
 
-**§ 1°** As resolucOes do Conselho serao tomadas por maioria simples, estando presente a maioria absoluta, sendo que o Procurador-Geral do Estado, alem do seu voto como membro nato, proferira o voto de qualidade, para que ocorra o desempate.
+IX - analisar e julgar os pedidos de revisão.
 
-**§ 2°** O Conselho se reunira, nas hipoteses, formas e datas determinadas em seu Regimento Interno, ordinariamente, uma vez por mes, ou, extraordinariamente, por determinacao do Procurador-Geral do Estado ou por solicitacao de pelo menos quatro Conselheiros.
+**§ 1°** As resoluções do Conselho serão tomadas por maioria simples, estando presente a maioria absoluta, sendo que o Procurador-Geral do Estado, além do seu voto como membro nato, proferirá o voto de qualidade, para que ocorra o desempate.
 
-**§ 3°** Todas as materias submetidas ao Conselho serao instruidas pelo Secretario, devendo a pauta de julgamento ser distribuida entre os Conselheiros com antecedencia de pelo menos dois dias uteis.
+**§ 2º** O Conselho se reunirá, nas hipóteses, formas e datas determinadas em seu Regimento Interno, ordinariamente, uma vez por mês, ou, extraordinariamente, por determinação do Procurador-Geral do Estado ou por solicitação de pelo menos quatro Conselheiros.
 
-**§ 4°** A escolha do relator sera feita por sorteio, na forma do Regimento Interno.
+**§ 3º** Todas as matérias submetidas ao Conselho serão instruídas pelo Secretário, devendo a pauta de julgamento ser distribuída entre os Conselheiros com antecedência de pelo menos dois dias úteis.
 
-**§ 5°** O Procurador-Geral do Estado e o Procurador-Geral Adjunto nao fbncionarao como relatores.
+**§ 4°** A escolha do relator será feita por sorteio, na forma do Regimento Interno.
 
-**§ 6°** Nao podera participar do Conselho membro da Procuradoria-Geral do Estado que tenha figurado no processo submetido a julgamento como parte, presidente ou membro de Comissao de Sindicancia ou de Processo Administrativo Disciplinar, ou que seja, de qualquer forma, interessado no feito.
+**§ 5º** O Procurador-Geral do Estado e o Procurador-Geral Adjunto não funcionarão como relatores.
 
-**§ 7°** A flincao de Conselheiro nao sera remunerada.
+**§ 6°** Não poderá participar do Conselho membro da Procuradoria-Geral do Estado que tenha figurado no processo submetido a julgamento como parte, presidente ou membro de Comissão de Sindicância ou de Processo Administrativo Disciplinar, ou que seja, de qualquer forma, interessado no feito.
+
+**§ 7°** A função de Conselheiro não será remunerada.
 
 **Art. 10.** A Corregedoria compete:
 
 I - fiscalizar as atividades funcionais dos membros e servidores da Procuradoria-Geral do Estado;
 
-II - promover correicao nos argaos juridicos da Procuradoria-Geral do Estado, visando a verificacao da regularidade, eficacia e eficiencia dos servicos, bem como, a proposicao de medidas e providencias necessarias ao seu aprimoramento;
+II - promover correição nos órgãos jurídicos da Procuradoria-Geral do Estado, visando à verificação da regularidade, eficácia e eficiência dos serviços, bem como, à proposição de medidas e providências necessárias ao seu aprimoramento;
 
-III - apreciar as representacoes relativas a atuacao funcional dos servidores e membros da Procuradoria-Geral do Estado, na forma do Regimento Interno,
+III - apreciar as representações relativas à atuação funcional dos servidores e membros da Procuradoria-Geral do Estado, na forma do Regimento Interno;
 
-IV - coordenar o estagio probatorio dos membros e servicos auxiliares da Procuradoria- Geral do Estado;
+IV - coordenar o estágio probatório dos membros e serviços auxiliares da Procuradoria-Geral do Estado;
 
-V - emitir parecer sobre o desempenho dos membros e servidores da Procuradoria-Geral do Estado, submetidos ao estagio probatorio, opinando, fundamentadamente, quando for o caso, pela sua confirmacao ou nao no cargo;
+V - emitir parecer sobre o desempenho dos membros e servidores da Procuradoria-Geral do Estado, submetidos ao estágio probatório, opinando, fundamentadamente, quando for o caso, pela sua confirmação ou não no cargo;
 
-VI - instaurar, de oficio ou por determinacao do Conselho de Procuradores, Sindicancia ou Processo Administrativo Disciplinar contra os membros da Procuradoria-Geral do Estado;
+VI - instaurar, de oficio ou por determinação do Conselho de Procuradores, Sindicância ou Processo Administrativo Disciplinar contra os membros da Procuradoria-Geral do Estado;
 
-VII - instaurar, de oficio ou por delegacao do Procurador-Geral do Estado, sindicancias ou processo administrativo disciplinar contra servidores da Procuradoria-Geral do Estado;
+VII - instaurar, de ofício ou por delegação do Procurador-Geral do Estado, sindicâncias ou processo administrativo disciplinar contra servidores da Procuradoria-Geral do Estado;
 
-VIII - supervisionar e promover correicoes aos Orgaos vinculados a Procuradoria-Geral do Estado;
+VIII - supervisionar e promover correições aos órgãos vinculados à Procuradoria-Geral do Estado;
 
-IX - emitir parecer fundamentado, com sugestao de aplicacao de penalidade, nos inqueritos e processos administrativos de sua competencia; ri)
+IX - emitir parecer fundamentado, com sugestão de aplicação de penalidade, nos inquéritos e processos administrativos de sua competência;
 
-COP Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE, RORAIMA
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-"AivIAZONIA: PATRIMONIO DOS BRASILEIROS"
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-X - promover a correicao sobre as atividades desenvolvidas pelas assessorias ou departamentos juridicos da administracao publica direta e indireta, sugerindo, quando for o caso, a instauracao, pela autoridade competente, de inquerito ou processo administrativo disciplinar;
+X - promover a correição sobre as atividades desenvolvidas pelas assessorias ou departamentos jurídicos da administração pública direta e indireta, sugerindo, quando for o caso, a instauração, pela autoridade competente, de inquérito ou processo administrativo disciplinar;
 
-XI - apresentar relatorio mensal das suas atividades, em expediente sigiloso, ao Conselho de Procuradores; e
+XI - apresentar relatório mensal das suas atividades, em expediente sigiloso, ao Conselho de Procuradores; e
 
-XII - exercer outras atribuicoes correlatas.
+XII - exercer outras atribuições correlatas.
 
-Parigrafo unico. A Corregedoria da Procuradoria-Geral do Estado devera, no exercicio da competencia de que trata o inciso IX do "caput", dar conhecimento imediato ao Secretario ou autoridade maxima da pasta respectiva, propondo as medidas necessarias a correcao do ato irregular.
+**Parágrafo único.** A Corregedoria da Procuradoria-Geral do Estado deverá, no exercício da competência de que trata o inciso IX do "capul", dar conhecimento imediato ao Secretário ou autoridade máxima da pasta respectiva, propondo as medidas necessárias à correção do ato irregular.
 
-**Art. 11.** O Centro de Estudos da Procuradoria-Geral do Estado de Roraima — CEPROGE, sera chefiado pelo Procurador-Geral Adjunto e tera por atribuicao:
+**Art. 11.** O Centro de Estudos da Procuradoria-Geral do Estado de Roraima - CEPROGE, será chefiado pelo Procurador-Geral Adjunto e terá por atribuição:
 
-I- promover o aprimoramento tecnico dos membros e servidores da Procuradoria-Geral do Estado;
+I - promover o aprimoramento técnico dos membros e servidores da Procuradoria-Geral do Estado;
 
-II - organizar cursos, seminarios e palestras de atualizacao e aperfeicoamento dos trabalhos desenvolvidos na Procuradoria-Geral do Estado;
+II - organizar cursos, seminários e palestras de atualização e aperfeiçoamento dos trabalhos desenvolvidos na Procuradoria-Geral do Estado;
 
-III - promover a atualizacao e o aprimoramento funcional da biblioteca da Procuradoria- Geral do Estado;
+III - promover a atualização e o aprimoramento funcional da biblioteca da Procuradoria-Geral do Estado;
 
-IV - recrutar estagiarios, na forma do Regimento Interno; e
+IV - recrutar estagiários, na forma do Regimento Interno; e
 
 V - desempenhar outras atividades correlatas.
 
-**Art. 12.** Os orgaos internos da Procuradoria-Geral do Estado terao a sua competencia e funcionamento disciplinados no Regimento Interno, nos termos desta Lei Complementar.
+**Art. 12.** Os órgãos internos da Procuradoria-Geral do Estado terão a sua competência e funcionamento disciplinados no Regimento Interno, nos termos desta Lei Complementar.
 
-TITULO 11 DA CARREIRA DE PROCURADOR DO ESTADO DE RORAIMA
+### TÍTULO II DA CARREIRA DE PROCURADOR DO ESTADO DE RORAIMA
 
-CAPITULO I DA ESTRUTURA
+#### CAPÍTULO I DA ESTRUTURA
 
-**Art. 13.** Os cargos de Procurador do Estado estao organizados em carreira, com quadro especial, com a seguinte estrutura:
+**Art. 13.** Os cargos de Procurador do Estado estão organizados em carreira, com quadro especial, com a seguinte estrutura:
 
-I- Procurador do Estado de categoria especial;
+I - Procurador do Estado de categoria especial;
 
-II - Procurador do Estado de categoria intermediaria; e
+II - Procurador do Estado de categoria intermediária; e
 
-III - Procurador do Estado de categoria inicial.
+IIII - Procurador do Estado de categoria inicial.
 
-**§ 1°** O quantitativo dos cargos efetivos de Procurador do Estado encontra-se previsto no
+**§ 1°** O quantitativo dos cargos efetivos de Procurador do Estado encontra-se previsto no Anexo IV desta Lei Complementar e poderá ser alterado por meio de Lei Ordinária.
 
-Anexo IV desta Lei Complementar e podera ser alterado por meio de Lei Ordinaria.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldw - 2- 17/12/03 12:05:14 Cuidando de rocê
 
-Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+**§ 2°** Haverá uma Representação da Procuradoria-Geral do Estado - REPROGE, com, pelo menos, um Procurador do Estado para cada Secretaria ou grupo de Secretarias de Estado, a juízo do Procurador-Geral do Estado, que deverá levar em conta a demanda de trabalho requerida.
 
-Ceidatulo., de roc10
+**§ 3°** Caberá à Secretaria de lotação atender às necessidades de pessoal auxiliar e material da REPROGE, para o perfeito desempenho da missão da Procuradoria-Geral do Estado.
 
-**§ 2°** Havera uma Representacao da Procuradoria-Geral do Estado - REPROGE, com, pelo menos, um Procurador do Estado para cada Secretaria ou grupo de Secretarias de Estado, a juizo do Procurador-Geral do Estado, que devera levar em conta a demanda de trabalho requerida.
+#### CAPÍTULO II DAS ATRIBUIÇÕES DO CARGO
 
-**§ 3°** Cabera a Secretaria de lotacao atender as necessidades de pessoal auxiliar e material da REPROGE, para o perfeito desempenho da missao da Procuradoria-Geral do Estado.
-
-CAP1TULO 11 DAS ATRIBUICOES DO CARGO
-
-**Art. 14.** Sao atribuicOes do cargo de Procurador do Estado:
+**Art. 14.** São atribuições do cargo de Procurador do Estado:
 
 I - representar judicialmente o Estado de Roraima;
 
-II - exercer, na forma do Regimento Interno da Procuradoria-Geral do Estado, as funcOes de consultoria juridica da administracao direta do Estado;
+II - exercer, na forma do Regimento Interno da Procuradoria-Geral do Estado, as funções de consultoria jurídica da administração direta do Estado;
 
-III - exercer, na forma do Regimento Interno da Procuradoria-Geral do Estado, a orientacao normativa e tecnica quanto aos Orgaos juridicos das entidades a que alude o § 3° do art. 3° desta I,ei Complementar;
+III - exercer, na forma do Regimento Interno da Procuradoria-Geral do Estado, a orientação normativa e técnica quanto aos órgãos jurídicos das entidades a que alude o § 3° do art. 3° desta Lei Complementar;
 
-IV - auxiliar, na forma do Regimento Interno, a Administracao PUblica Direta na elaboracao de atos normativos;
+IV - auxiliar, na forma do Regimento Interno, a Administração Pública Direta na elaboração de atos normativos;
 
-V - inscrever e executar a cobranca judicial da divida ativa do Estado;
+V - inscrever e executar a cobrança judicial da dívida ativa do Estado;
 
 VI - integrar o Conselho de Procuradores, na forma do seu Regimento Interno;
 
 VII - exercer o cargo de Corregedor, na forma do Regimento Interno da Procuradoria-Geral do Estado; e
 
-VIII - compor comissOes de sindicancias e de processos administrativos disciplinares, para apuracao de responsabilidade de membros e servidores da Procuradoria-Geral do Estado ou de orgao da Administracao PUblica Direta do Estado de Roraima.
+VIII - compor comissões de sindicâncias e de processos administrativos disciplinares, para apuração de responsabilidade de membros e servidores da Procuradoria-Geral do Estado ou de órgão da Administração Pública Direta do Estado de Roraima.
 
-**§ 1°** Sera vedada a atribuicao de funcoes aos Procuradores do Estado que extrapolem as pertinentes ao cargo ocupado, salvo se por lei, dentro das atribuicoes institucionais da Procuradoria- Geral do Estado.
+**§ 1°** Será vedada a atribuição de funções aos Procuradores do Estado que extrapolem as pertinentes ao cargo ocupado, salvo se por lei, dentro das atribuições institucionais da Procuradoria-Geral do Estado.
 
-**§ 2°** A cessao de Procuradores do Estado para orgaos ou entidades que nao integrem a estrutura da Procuradoria-Geral do Estado somente sera admitida por conveniencia da administracao da Procuradoria-Geral do Estado, para cargo em comissao de livre nomeacao e exoneracao, e nao podera exceder a quinze por cento do quadro respectivo.
+**§ 2º** A cessão de Procuradores do Estado para órgãos ou entidades que não integrem a estrutura da Procuradoria-Geral do Estado somente será admitida por conveniência da administração da Procuradoria-Geral do Estado, para cargo em comissão de livre nomeação e exoneração, e não poderá exceder a quinze por cento do quadro respectivo.
 
-**§ 3°** Sao assegurados aos Procuradores do Estado, alem de outros direitos e prerrogativas previstas na Lei 8.904/94, Estatuto da Advocacia e da OAB:
+**§ 3°** São assegurados aos Procuradores do Estado, além de outros direitos e prerrogativas previstas na Lei 8.904/94, Estatuto da Advocacia e da OAB:
 
-I - livre acesso as reparticoes e predios piklicos da Administracao Publica Direta e Indireta;
+I - livre acesso às repartições e prédios públicos da Administração Pública Direta e Indireta;
 
-II - prioridade no atendimento pela administracao publica direta e indireta do Estado de Roraima;
+Il - prioridade no atendimento pela administração pública direta e indireta do Estado de Roraima;
 
-III - identificacao funcional especifica, conforme ato do Procurador-Geral do Estado; e
+III - identificação funcional específica, conforme ato do Procurador-Geral do Estado; e
 
-IV - manifestacao em processos judiciais, independentemente de procuracao.
+IV - manifestação em processos judiciais, independentemente de procuração.
 
-PalPcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-ttlidandu vocii
+Ldr - 2- 17/12/03 12:05:14 Cuidando de rocê
 
-**§ 4°** E vedada a delegacao, a atribuicao ou a pratica de qualquer ato por qualquer servidor da Administracao PUblica Direta, cuja competencia esteja prevista nesta Lei Complementar aos membros efetivos da Procuradoria-Geral do Estado.
+**§ 4°** É vedada a delegação, a atribuição ou a prática de qualquer ato por qualquer servidor da Administração Pública Direta, cuja competência esteja prevista nesta Lei Complementar aos membros efetivos da Procuradoria-Geral do Estado.
 
-CAPiTULO III DO INGRESSO NA CARREIRA E DO CONCURSO
+#### CAPÍTULO III DO INGRESSO NA CARREIRA E DO CONCURSO
 
-**Art. 15.** O ingresso na Carreira dar-se-a no cargo efetivo de Procurador do Estado de categoria inicial, na forma do Anexo IV, no ultimo nivel, por meio de concurso publico de provas e titulos, dentre bachareis em Direito, com a participacao da Ordem dos Advogados do Brasil, Secao Roraima, em todas as suas fases.
+**Art. 15.** O ingresso na Carreira dar-se-á no cargo efetivo de Procurador do Estado de categoria inicial, na forma do Anexo IV, no último nível, por meio de concurso público de provas e
 
-**Art. 16.** O concurso publico para provimento de cargo efetivo de Procurador do Estado sera feito por entidade especializada de reconhecida capacidade tecnica e de ilibada reputacao, a ser contratada na forma da legislacao em vigor.
+títulos, dentre bacharéis em Direito, com a participação da Ordem dos Advogados do Brasil, Seção Roraima, em todas as suas fases.
 
-**Art.17.** O concurso sera dirigido por uma banca examinadora composta pelo Procurador- Geral do Estado, que a presidira, e por mais cinco membros por ele indicados e aprovados pelo Conselho de Procuradores, dentre profissionais da area de notorio conhecimento academico das disciplinas constantes do respectivo programa e pelo representante da OAB.
+**Art. 16.** O concurso público para provimento de cargo efetivo de Procurador do Estado será feito por entidade especializada de reconhecida capacidade técnica e de ilibada reputação, a ser contratada na forma da legislação em vigor.
 
-**§ 1°** Podera o Procurador-Geral do Estado solicitar a indicacao de membros da banca examinadora as autoridadcs maximas dos seguintes argaos:
+**Art. 17.** O concurso será dirigido por uma banca examinadora composta pelo Procurador-Geral do Estado, que a presidirá, e por mais cinco membros por ele indicados e aprovados pelo Conselho de Procuradores, dentre profissionais da área de notório conhecimento acadêmico das disciplinas constantes do respectivo programa e pelo representante da OAB.
 
-I - Tribunal de Justica do Estado de Roraima;
+**§ 1º** Poderá o Procurador-Geral do Estado solicitar a indicação de membros da banca examinadora às autoridades máximas dos seguintes órgãos:
 
-II - Ministerio Publico Estadual e/ou Federal;
+I - Tribunal de Justiça do Estado de Roraima;
 
-III - Advocacia Geral da Uniao e/ou Defensoria Publica Estadual,
+II - Ministério Público Estadual e/ou Federal;
+
+III - Advocacia Geral da União e/ou Defensoria Pública Estadual;
 
 IV - Faculdade de Direito da Universidade Federal de Roraima;
 
-V - Justica Federal e/ou Eleitoral; e
+V - Justiça Federal e/ou Eleitoral; e
 
-VI - Ordem dos Advogados do Brasil, Secao Roraima.
+VI - Ordem dos Advogados do Brasil, Seção Roraima.
 
-**§ 2°** O Procurador-Geral do Estado podera delegar para um dos membros da Procuradoria- Geral do Estado a presidencia da banca examinadora do Concurso de Procurador.
+**§ 2°** O Procurador-Geral do Estado poderá delegar para um dos membros da Procuradoria-Geral do Estado a presidência da banca examinadora do Concurso de Procurador.
 
-**§ 3°** Nao poderao figurar como membros da banca examinadora os candidatos inscritos no concurso e aqueles que tenham grau de parentesco, ate o 4° Grau, com candidatos inscritos.
+**§ 3°** Não poderão figurar como membros da banca examinadora os candidatos inscritos no concurso e aqueles que tenham grau de parentesco, até o 4° Grau, com candidatos inscritos
 
-**§ 4°** O Procurador-Geral do Estado podera determinar a substituicao dos membros da banca examinadora, por determinacao do Conselho de Procuradores e nos casos previstos em regulamento, ressalvada a representacao da Ordem dos Advogados do Brasil, Secao Roraima.
+**§ 4º** O Procurador-Geral do Estado poderá determinar a substituição dos membros da banca examinadora, por determinação do Conselho de Procuradores e nos casos previstos em regulamento, ressalvada a representação da Ordem dos Advogados do Brasil, Seção Roraima.
 
-**Art. 18.** O concurso sera dividido em tres fases, sendo a primeira constante de uma prova objetiva, a segunda de uma prova subjetiva e a terceira de uma prova de titulos.
+**Art. 18.** O concurso será dividido em três fases, sendo a primeira constante de uma prova objetiva, a segunda de uma prova subjetiva e a terceira de uma prova de títulos.
 
-**§ 1°** O edital do concurso estabelecera o peso conferido aos titulos dos candidatos, bem como, as demais condicoes e exigencias relacionadas com os exames de selecao, tais como, a
+**§ 1°** O edital do concurso estabelecerá o peso conferido aos títulos dos candidatos, bem como, as demais condições e exigências relacionadas com os exames de seleção, tais como, a
 
-Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-10 cie voce
+Ldw - 2- 17/12/03 12:05:14 Cuidando de você quantidade de questões das provas objetiva e subjetiva, o conteúdo programático, dentre outras previstas no regulamento do concurso.
 
-quantidade de questoes das provas objetiva e subjetiva, o conteudo programatico, dentre outras previstas no regulamento do concurso.
+**§ 2°** O concurso terá validade de até dois anos, prorrogável uma vez, por igual período.
 
-**§ 2°** O concurso tera validade de ate dois anos, prorrogavel uma vez, por igual periodo.
+**§ 3°** À pessoa portadora de deficiência será assegurado o direito de se inscrever no concurso público para provimento de cargos de Procurador do Estado, cujas atribuições sejam compatíveis com a deficiência de que é portadora, assegurando-lhe dez por cento das vagas oferecidas.
 
-**§ 3°** A pessoa portadora de deficiencia sera assegurado o direito de se inscrever no concurso publico para provimento de cargos de Procurador do Estado, cujas atribuicoes sejam compativeis com a deficiencia de que e portadora, assegurando-lhe dez por cento das vagas oferecidas.
+**§ 4°** A primeira e a segunda fase do concurso terão caráter eliminatório, sendo que a prova de títulos será apenas classificatória.
 
-**§ 4°** A primeira e a segunda fase do concurso terao carater eliminatorio, sendo que a prova de titulos sera apenas classificatoria.
+**Art. 19.** Na inscrição provisória, o candidato deverá comprovar os documentos exigidos pelo edital.
 
-**Art. 19.** Na inscricao provisoria, o candidato devera comprovar os documentos exigidos pelo edital.
+**Art. 20.** Os candidatos aprovados na primeira e segunda fase do concurso serão convocados para requererem a inscrição definitiva no Concurso de Procurador do Estado, devendo:
 
-**Art. 20.** Os candidatos aprovados na primeira e segunda fase do concurso serao convocados para requererem a inscricao definitiva no Concurso de Procurador do Estado, devendo:
-
-I — comprovar:
+I - comprovar:
 
 a) ser brasileiro;
 
-b) possuir curso superior de bacharel em Direito, com inscricao na Ordem dos Advogados do Brasil — OAB, Secao Roraima;
+b) possuir curso superior de bacharel em Direito, com inscrição na Ordem dos Advogados do Brasil - OAB, Seção Roraima;
 
-c) estar em gozo dos direitos politicos;
+c) estar em gozo dos direitos políticos;
 
-d) quitacao com o servico militar, se homem;
+d) quitação com o serviço militar, se homem;
 
-e) quitacao com a Justica Eleitoral;
+e) quitação com a Justiça Eleitoral;
 
-II — apresentar mediante documentos autenticados:
+II - apresentar mediante documentos autenticados:
 
-a) os antecedentes criminais, mediante certidao emitida pela Policia Civil e pela Justica Estadual, onde residiu o candidato nos Ultimos cinco anos;
+a) os antecedentes criminais, mediante certidão emitida pela Polícia Civil e pela Justiça Estadual, onde residiu o candidato nos últimos cinco anos;
 
-b) os antecedentes criminais, mediante certidao emitida pela Policia Federal e pela Justica Federal; e
+b) os antecedentes criminais, mediante certidão emitida pela Polícia Federal e pela Justiça Federal; e
 
-c) duas fotos 3/4 (tres por quatro) recentes e datadas.
+c) duas fotos 3/4 (três por quatro) recentes e datadas.
 
-**§ 1°** O documento de que trata o inciso II podera ser apresentado ate o prazo de tres meses apos a posse, caso impossibilitado de faze-lo na data aprazada, mediante requerimento justificado ao Presidente da banca examinadora.
+**§ 1°** O documento de que trata o inciso II poderá ser apresentado até o prazo de três meses após a posse, caso impossibilitado de fazê-lo na data aprazada, mediante requerimento justificado ao Presidente da banca examinadora.
 
-**§ 2°** Os documentos de que trata o "caput" deverao acompanhar o pedido de inscricao definitiva, enderecado ao Presidente da banca examinadora.
+**§ 2º** Os documentos de que trata o "caput" deverão acompanhar o pedido de inscrição definitiva, endereçado ao Presidente da banca examinadora.
 
-**Art. 21.** Juntamente com a inscricao definitiva, devera o candidato apresentar os titulos.
+**Art. 21.** Juntamente com a inscrição definitiva, deverá o candidato apresentar os títulos.
 
-Paragrafo unico. O Presidente da banca examinadora fara publicar, no prazo maximo de sessenta dias, a contar do encerramento do prazo de apresentacao dos titulos, a relacao dos candidatos que requereram a inscricao definitiva e a respectiva pontuacao obtida na prova de titulos.
+**Parágrafo único.** O Presidente da banca examinadora fará publicar, no prazo máximo de sessenta dias, a contar do encerramento do prazo de apresentação dos títulos, a relação dos candidatos que requereram a inscrição definitiva e a respectiva pontuação obtida na prova de títulos.
 
-**Art. 22.** Decidida a pontuacao dos titulos, o Presidente da banca examinadora fara publicar edital com a respectiva nota de cada candidato, obtida em todas as provas.
+**Art. 22.** Decidida a pontuação dos títulos, o Presidente da banca examinadora fará publicar edital com a respectiva nota de cada candidato, obtida em todas as provas.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1 41 0 - Fax: (095) 623-24 1 0
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/ 623-1410-Fax (095) 623-2410 GOVERNO DE RORAIMA
 
-Ldrv - 2- 17/12/03 13:06:08
+Ldrv - 2- 17/12/03 13:06:08 Cuidando de rocê
 
-"AlV■ AZONIA: PATRIMONIO DOS BRASILEIROS"
+**Art. 23.** Os candidatos aprovados serão convocados para exame de sanidade fisica e mental, a ser executado pelo serviço médico oficial ou, na sua impossibilidade, por instituição particular escolhida pelo Procurador-Geral do Estado.
 
-**Art. 23.** Os candidatos aprovados serao convocados para exame de sanidade fisica e mental, a ser executado pelo servico medico oficial ou, na sua impossibilidade, por instituicao particular escolhida pelo Procurador-Geral do Estado.
+**Parágrafo único.** A aprovação no exame de sanidade fisica e mental é pré-requisito para a posse e exercício no cargo de Procurador do Estado.
 
-Paragrafo unico. A aprovacao no exame de sanidade fisica e mental e pre-requisito para a posse e exercicio no cargo de Procurador do Estado.
+#### CAPÍTULO IV DA NOMEAÇÃO E DA POSSE
 
-CAPITULO IV DA NOMEACAO E DA POSSE
+**Art. 24.** Homologado o concurso, os candidatos aprovados no processo seletivo e no exame de sanidade fisica e mental serão nomeados segundo a ordem classificatória final, conforme a conveniência do serviço público, dentro do prazo de validade do concurso, para tomar posse no prazo de trinta dias.
 
-**Art. 24.** Homologado o concurso, os candidatos aprovados no processo seletivo e no exame de sanidade fisica e mental serao nomeados segundo a ordem classificatoria final, conforme a conveniencia do servico publico, dentro do prazo de validade do concurso, para tomar posse no prazo de trinta dias.
+**Parágrafo único.** Se a posse não se verificar no prazo estabelecido, decai automaticamente o direito de posse ao nomeado, devendo ser convocado o candidato imediatamente melhor classificado no concurso.
 
-Paragrafo unico. Se a posse nao se verificar no prazo estabelecido, decai automaticamente o direito de posse ao nomeado, devendo ser convocado o candidato imediatamente melhor classificado no concurso.
+**Art. 25.** A posse dar-se-á perante o Governador do Estado ou, por delegação deste, perante o Procurador-Geral do Estado, mediante assinatura do termo de posse em livro próprio, devendo constar suas atribuições, deveres, responsabilidades e direitos inerentes ao cargo.
 
-**Art. 25.** A posse dar-se-a perante o Governador do Estado ou, por delegacao deste, perante o Procurador-Geral do Estado, mediante assinatura do termo de posse em livro proprio, devendo constar suas atribuicOes, deveres, responsabilidades e direitos inerentes ao cargo.
+**Parágrafo único.** Na data da posse, o candidato deverá apresentar, além dos documentos necessários ao seu assentamento funcional:
 
-Paragrafo unico. Na data da posse, o candidato devera apresentar, alem dos documentos necessarios ao seu assentamento funcional: I declaracao de bens proprios e de seu conjuge, se for casado; e 11 - declaracao de nao-acumulacao de cargo, emprego ou funcao pitblica ou de que os cargos acumulados sao autorizados pela Constituicao Federal.
+I - declaração de bens próprios e de seu cônjuge, se for casado; e
 
-CAPITULO V DO EXERCICIO
+II - declaração de não-acumulação de cargo, emprego ou função pública ou de que os cargos acumulados são autorizados pela Constituição Federal.
 
-**Art. 26.** Uma vez empossado, o Procurador do Estado devera entrar em exercicio no prazo improrrogavel de quinze dias, sob pena de ser tornado sem efeito o ato de sua nomeacao.
+#### CAPÍTULO V DO EXERCÍCIO
 
-**Art. 27.** A progressao e a promocao nao interrompem o exercicio.
+**Art. 26.** Uma vez empossado, o Procurador do Estado deverá entrar em exercício no prazo improrrogável de quinze dias, sob pena de ser tornado sem efeito o ato de sua nomeação.
 
-Palcicio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380
+**Art. 27.** A progressão e a promoção não interrompem o exercício.
 
-CAPITULO VI DO ESTAGIO PROBATORIO
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**Art. 28.** Durante o estagio probatorio, que sera de tres anos, o Procurador do Estado sera submetido a avaliacao, visando apurar os seguintes requisitos:
+Ldnv - 2. 17/12/03 12:05:14
+
+#### CAPÍTULO VI DO ESTÁGIO PROBATÓRIO
+
+**Art. 28.** Durante o estágio probatório, que será de três anos, o Procurador do Estado será submetido à avaliação, visando apurar os seguintes requisitos:
 
 I - idoneidade moral;
 
-II - disciplina;
+II - disciplina:
 
-III - eficiencia; e
+III - eficiência; e
 
-IV - assiduidade.
+IV - assiduidade
 
-Paragrafo unico. A exigencia do estagio probatorio alcanca a todos os Procuradores do Estado, dele nao se eximindo nem mesmo os que ja o tenham cumprido em outro cargo da Administracao PUblica.
+**Parágrafo único.** A exigência do estágio probatório alcança a todos os Procuradores do Estado, dele não se eximindo nem mesmo os que já o tenham cumprido em outro cargo da Administração Pública.
 
-**Art. 29.** Nos ultimos cento e vinte dias do estagio probatorio, o Corregedor apresentara ao Conselho de Procuradores relatorio circunstanciado sobre as atividades do Procurador do Estado, avaliando o preenchimento dos requisitos de que trata o art. 34, opinando pela sua aprovacao ou nao no estagio probatorio.
+**Art. 29.** Nos últimos cento e vinte dias do estágio probatório, o Corregedor apresentará ao Conselho de Procuradores relatório circunstanciado sobre as atividades do Procurador do Estado, avaliando o preenchimento dos requisitos de que trata o art. 34, opinando pela sua aprovação ou não no estágio probatório.
 
-**§ 1°** Caso o relatorio seja desfavoravel ao Procurador do Estado, dele sera dado ciencia ao interessado, que podera oferecer alegacOes, produzir provas e apresentar defesa no prazo de quinze dias.
+**§ 1°** Caso o relatório seja desfavorável ao Procurador do Estado, dele será dado ciência ao interessado, que poderá oferecer alegações, produzir provas e apresentar defesa no prazo de quinze dias.
 
-**§ 2°** Cabera ao Conselho de Procuradores decidir pela confirmacao ou nao do Procurador do Estado no cargo, o que se fara de forma fundamentada.
+**§ 2°** Caberá ao Conselho de Procuradores decidir pela confirmação ou não do Procurador do Estado no cargo, o que se fará de forma fundamentada.
 
-**§ 3°** Se a decisao for pela nao-confirmacao do Procurador do Estado no cargo, sera este exonerado, mediante ato do Governador.
+**§ 3º** Se a decisão for pela não-confirmação do Procurador do Estado no cargo, será este exonerado, mediante ato do Governador.
 
-**§ 4°** Ao Procurador do Estado aprovado no estagio probatorio sera assegurada a estabilidade, uma vez completados tres anos de efetivo exercicio na carreira.
+**§ 4º** Ao Procurador do Estado aprovado no estágio probatório será assegurada a estabilidade, uma vez completados três anos de efetivo exercício na carreira.
 
-**§ 5°** Cabera ao Conselho de Procuradores regular, no seu Regimento Interno, o estagio probatorio dos Procuradores do Estado, atentando-se para o disposto nesta Lei Complementar.
+**§ 5º** Caberá ao Conselho de Procuradores regular, no seu Regimento Interno, o estágio probatório dos Procuradores do Estado, atentando-se para o disposto nesta Lei Complementar.
 
-CAPITULO VII DA PROGRESSA0 E DA PROMOcA.0
+#### CAPÍTULO VII DA PROGRESSÃO E DA PROMOÇÃO
 
-**Art. 30.** As promocoes nas carreiras de Procurador do Estado serao entre as categorias, e as progressoes entre os niveis, na forma do Anexo IV, para as vagas disponiveis na categoria e no nivel superior, respectivamente.
+**Art. 30.** As promoções nas carreiras de Procurador do Estado serão entre as categorias, e as progressões entre os níveis, na forma do Anexo IV, para as vagas disponíveis na categoria e no nível superior, respectivamente
 
-**§ 1°** As progressoes e as promocOes podem ser ordinarias ou extraordinarias.
+**§ 1°** As progressões e as promoções podem ser ordinárias ou extraordinárias.
 
-**§ 2°** A progressa.o ordinaria dar-se-a apos o intersticio de um ano de efetivo exercicio do Procurador do Estado no mesmo nivel, vedada a sua ocorrencia durante o estagio probatorio.
+**§ 2°** A progressão ordinária dar-se-á após o interstício de um ano de efetivo exercício do Procurador do Estado no mesmo nível, vedada a sua ocorrência durante o estágio probatório.
 
-**§ 3°** A promocao ordinaria dar-se-a apos o prazo de um ano, no nivel final da categoria precedente. -71')
+**§ 3º** A promoção ordinária dar-se-á após o prazo de um ano, no nível final da categoria precedente.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-GOVERNO DE RORAJNIA
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de coce
 
-**§ 4°** As progressoes e promocoes extraordinarias far-se-ao por meio de Lei, no interesse pblico, desde que existam vagas disponiveis, bem como, previsao orcamentaria.
+**§ 4º** As progressões e promoções extraordinárias far-se-ão por meio de Lei, no interesse público, desde que existam vagas disponíveis, bem como, previsão orçamentária.
 
-**§ 5°** As promocoes e progressoes dar-se-ao por criterios de antiguidade e por merecimento, alternadamente, na forma de regulamento proprio aprovado pelo Conselho de Procuradores.
+**§ 5º** As promoções e progressões dar-se-ão por critérios de antiguidade e por merecimento, alternadamente, na forma de regulamento próprio aprovado pelo Conselho de Procuradores.
 
-**§ 6°** Serao considerados, na antiguidade, os seguintes requisitos, nesta ordem:
+**§ 6°** Serão considerados, na antigüidade, os seguintes requisitos, nesta ordem:
 
-I - ordem de classificacao no concurso publico;
+I - ordem de classificação no concurso público;
 
-II - o Procurador do Estado com mais tempo de servico publico estadual, e, se houver empate, servico publico em geral; e
+Il - o Procurador do Estado com mais tempo de serviço público estadual, e, se houver empate, serviço público em geral; e
 
 III - o Procurador do Estado com maior idade.
 
-**§ 7°** Serao considerados para a promocao por merecimento os seguintes requisitos, nesta ordem:
+**§ 7°** Serão considerados para a promoção por merecimento os seguintes requisitos, nesta ordem:
 
 I - produtividade, a ser aferida na forma do regulamento de que trata o § 5° do caput;
 
-II - aproveitamento nos cursos de aprimoramento promovidos pela Procuradoria-Geral do Estado ou por esta autorizada,
+II - aproveitamento nos cursos de aprimoramento promovidos pela Procuradoria-Geral do Estado ou por esta autorizada;
 
-III - aproveitamento em cursos de doutorado, mestrado ou pOs-graduacao latu-sensu;
+III - aproveitamento em cursos de doutorado, mestrado ou pós-graduação latu-sensu;
 
-IV - publicacao de livros, pareceres ou artigos doutrinarios em revistas especializadas, conforme pontuacao prevista no regulamento de que trata o § 5° do capu1; e
+IV - publicação de livros, pareceres ou artigos doutrinários em revistas especializadas, conforme pontuação prevista no regulamento de que trata o § 5° do caput; e
 
-V - nao ter sofrido qualquer punicao na carreira ou no servico publico.
+V - não ter sofrido qualquer punição na carreira ou no serviço público.
 
-**§ 8°** Nao recebera promocao por merecimento, o Procurador do Estado que nao tenha efetivo exercicio no cargo, no periodo aferido, salvo se nao houver outro Procurador do Estado habilitado a concorrer.
+**§ 8°** Não receberá promoção por merecimento, o Procurador do Estado que não tenha efetivo exercício no cargo, no período aferido, salvo se não houver outro Procurador do Estado habilitado a concorrer.
 
-**§ 9°** Da lista dos concorrentes a promocao ou progressao, cabera recurso para o Conselho de Procuradores, na forma do regulamento de que trata o § , do caput.
+**§ 9°** Da lista dos concorrentes à promoção ou progressão, caberá recurso para o Conselho de Procuradores, na forma do regulamento de que trata o § 5°, do caput.
 
-**§ 10.** As promocOes e progressoes serao feitas por meio de regulamento aprovado por Resolucao do Conselho de Procuradores.
+**§ 10.** As promoções e progressões serão feitas por meio de regulamento aprovado por Resolução do Conselho de Procuradores.
 
-**§ 11.** As promocOes serao de competencia do Governador do Estado.
+**§ 11.** As promoções serão de competência do Governador do Estado.
 
-CAPITULO VIII DOS DIREITOS E VANTAGENS
+#### CAPÍTULO VIII DOS DIREITOS E VANTAGENS
 
-SECAO I Da Remuneracao
+##### SEÇÃO I Da Remuneração
 
-**Art. 31.** A remuneracao dos Procuradores do Estado sera feita por meio de subsidio e dependera do nivel e da categoria em que o Procurador do Estado estiver na carreira, na forma do
+**Art. 31.** A remuneração dos Procuradores do Estado será feita por meio de subsídio e dependerá do nível e da categoria em que o Procurador do Estado estiver na carreira, na forma do
 
-Anexo IV.
+**§ 1°** É devida a remuneração aos membros da Procuradoria-Geral do Estado pelo exercício de Função Comissionada (FDAS), cumulativamente ao do seu cargo efetivo ou, mediante opção, pela remuneração exclusiva do cargo em comissão, na forma dos Anexos II e III, parte integrante desta Lei Complementar.
 
-**§ 1°** E devida a remuneracao aos membros da Procuradoria-Geral do Estado pelo exercicio de Funcao Comissionada (FDAS), cumulativamente ao do seu cargo efetivo ou, mediante opcao, pela remuneracao exclusiva do cargo em comissao, na forma dos Anexos II e III, parte inte rante desta Lei Complementar.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA Ld - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-Palthcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-141 0 Fax: (095) 623-241 0
+**§ 2°** Em nenhuma hipótese poderá a remuneração dos membros da Procuradoria-Geral do Estado ultrapassar o limite previsto na Constituição Federal.
 
-**§ 2°** Em nenhuma hipotese podera a remuneracao dos membros da Procuradoria-Geral do Estado ultrapassar o limite previsto na Constituicao Federal.
+#### CAPÍTULO IX DOS IMPEDIMENTOS E DA SUSPEIÇÃO
 
-CAPITULO IX DOS IMPEDIMENTOS E DA SUSPEICAO
+**Art. 32.** Aplicam-se aos Procuradores do Estado os mesmos casos de impedimento e suspeição previstos na legislação processual civil, no desempenho de suas funções, em processos ou procedimentos administrativos e judiciais.
 
-**Art. 32.** Aplicam-se aos Procuradores do Estado os mesmos casos de impedimento e suspeicao previstos na legislacao processual civil, no desempenho de suas funcoes, em processos ou procedimentos administrativos e judiciais.
+**Art. 33.** Na hipótese de suspeição por motivo íntimo, o membro da Procuradoria-Geral do Estado comunicará ao Procurador-Geral do Estado, em expediente reservado, os motivos da sua suspeição.
 
-**Art. 33.** Na hipotese de suspeicao por motivo intimo, o membro da Procuradoria-Geral do Estado comunicara ao Procurador-Geral do Estado, em expediente reservado, os motivos da sua suspeicao.
+**§ 1°** Caso haja dúvida acerca da legitimidade do motivo justificador da suspeição, caberá ao Procurador-Geral do Estado, em procedimento sigiloso, propor a análise do motivo pelo Conselho de Procuradores, o qual poderá, se for o caso, determinar a atuação do Procurador do Estado no feito ou reconhecer como legítima a suspeição.
 
-**§ 1°** Caso haja duvida acerca da legitimidade do motivo justificador da suspeicao, cabera ao Procurador-Geral do Estado, em procedimento sigiioso, propor a analise do motivo pelo Conselho de Procuradores, o qual podera, se for o caso, determinar a atuacao do Procurador do Estado no feito ou reconhecer como legitima a suspeicao.
+**§ 2°** Caso o Procurador do Estado se negue ainda a atuar no feito, poderá o Procurador-Geral do Estado determinar a abertura de processo administrativo disciplinar para apurar a devida responsabilidade.
 
-**§ 2°** Caso o Procurador do Estado se negue ainda a atuar no feito, podera o Procurador-Geral do Estado determinar a abertura de processo administrativo disciplinar para apurar a devida responsabilidade.
+**Art. 34.** Nos casos de impedimento e de suspeição, caberá ao Procurador-Geral do Estado determinar um novo Procurador do Estado para atuar no feito.
 
-**Art. 34.** Nos casos de impedimento e de suspeica,o, cabera ao Procurador-Geral do Estado determinar um novo Procurador do Estado para atuar no feito.
+#### CAPÍTULO X DO REGIME DISCIPLINAR
 
-CAP1TULO X DO REGIME DISC1PLINAR
+##### SEÇÃO I Dos Deveres
 
-SEcA0 I Dos Deveres
+**Art. 35.** Os Procuradores do Estado devem ter irrepreensível procedimento na vida pública e particular, pugnando pelo prestígio da Administração Pública e da Justiça, bem como, pela dignidade de suas funções.
 
-**Art. 35.** Os Procuradores do Estado devem ter irrepreensivel procedimento na vida publica e particular, pugnando pelo prestigio da Administracao Publica e da Justica, bem como, pela dignidade de suas funcoes.
+**Art. 36.** São deveres dos Procuradores do Estado, além de outros previstos na legislação estadual e federal, relativa aos demais servidores públicos e aos advogados privados:
 
-**Art. 36.** Sao deveres dos Procuradores do Estado, alem de outros previstos na legislacao estadual e federal, relativa aos demais servidores publicos e aos advogados privados:
+I - desincumbir-se de seus encargos funcionais, no foro ou repartição, pugnando pela qualidade técnica de sua atuação;
 
-I - desincumbir-se de seus encargos funcionais, no foro ou reparticao, pugnando pela qualidade tecnica de sua atuacao;
-
-II - desempenhar com zelo e presteza, dentro dos prazos, os servicos inerentes a seu cargo e os que lhe forem atribuldos pelos superiores hierarquicos;
+II - desempenhar com zelo e presteza, dentro dos prazos, os serviços inerentes a seu cargo e os que lhe forem atribuídos pelos superiores hierárquicos;
 
 III - zelar pela regularidade dos feitos em que funcionar;
 
-ci GABINETE DO GOVERNADOR Paldcio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-GOVERNO DE RORAtMA
-
-enCe
+Ldnv - 2- 17/12/03 12:05:14 Cuidando de rocé
 
 IV - observar sigilo funcional quanto aos procedimentos em que atuar;
 
-V - velar pela boa utilizacao dos bens confiados a sua guarda;
+V - velar pela boa utilização dos bens confiados à sua guarda;
 
-VI - representar ao Procurador-Geral do Estado ou a autoridade competente, sobre as irregularidades de que tenha conhecimento;
+VI - representar ao Procurador-Geral do Estado ou à autoridade competente, sobre as irregularidades de que tenha conhecimento;
 
-VII - sugerir ao chefe imediato providencias cabiveis a melhoria dos servicos no ambito de sua atuacao;
+VII - sugerir ao chefe imediato providências cabíveis à melhoria dos serviços no âmbito de sua atuação;
 
-VIII - prestar as informacOes solicitadas pelos seus superiores hierarquicos, quando solicitadas;
+VIII - prestar as informações solicitadas pelos seus superiores hierárquicos, quando solicitadas;
 
-IX - sugerir a imediata manifestacao do Conselho de Procuradores sobre a adocao de orientacao tecnico-juridica a ser seguida;
+IX - sugerir a imediata manifestação do Conselho de Procuradores sobre a adoção de orientação técnico-jurídica a ser seguida;
 
-X - peticionar e arrazoar, esgotando os fundamentos da acao ou do recurso;
+X - peticionar e arrazoar, esgotando os fundamentos da ação ou do recurso;
 
-XI - interpor os recursos e incidentes necessarios a eficiente defesa do Estado, observado o disposto no inciso XXIV do art. 7°; e XII tratar com urbanidade os demais servidores publicos estaduais.
+XI - interpor os recursos e incidentes necessários à eficiente defesa do Estado, observado o disposto no inciso XXIV do art. 7°; e
 
-SEcA011 Das Proibicoes
+XII - tratar com urbanidade os demais servidores públicos estaduais.
 
-**Art. 37.** E proibido ao membro da Procuradoria-Geral do Estado:
+##### SEÇÃO II Das Proibições
 
-I - exercer funcoes ou atividades, no ambito da Administracao PUblica, que extrapolem os limites legais do seu cargo;
+**Art. 37.** É proibido ao membro da Procuradoria-Geral do Estado:
 
-II - ter exercicio fora dos argaos da Procuradoria-Geral do Estado, ressalvada a nomeacao para cargo em comissao;
+I - exercer funções ou atividades, no âmbito da Administração Pública, que extrapolem os limites legais do seu cargo;
 
-III - exercer atividades politico-partidarias ou de interesse privado, no ambito da Procuradoria-Geral do Estado, ou em funcao do seu cargo;
+II - ter exercício fora dos órgãos da Procuradoria-Geral do Estado, ressalvada a nomeação para cargo em comissão;
 
-IV - negar-se a proceder a defesa do Estado, salvo nos casos de impedimento e de suspeicao, bem como, seguir a orientacao tecnico-juridica firmada pelo Conselho de Procuradores,
+III - exercer atividades político-partidárias ou de interesse privado, no âmbito da Procuradoria-Geral do Estado, ou em função do seu cargo;
 
-V - contestar por negacao geral; e
+IV - negar-se a proceder à defesa do Estado, salvo nos casos de impedimento e de suspeição; bem como, seguir a orientação técnico-jurídica firmada pelo Conselho de Procuradores;
+
+V - contestar por negação geral; e
 
 VI - (VETADO)
 
-SEcA0 111 Das Responsabilidades
+##### SEÇÃO III Das Responsabilidades
 
-**Art. 38.** Os membros da Procuradoria-Geral do Estado serao administrativa, civil e penalmente responsabilizados quando, no exercicio de suas funcoes, procederem irregularmente, com dolo ou culpa.
+**Art. 38.** Os membros da Procuradoria-Geral do Estado serão administrativa, civil e penalmente responsabilizados quando, no exercício de suas funções, procederem irregularmente, com dolo ou culpa.
 
-**Art. 39.** A responsabilidade administrativa dos membros efetivos da Procuradoria-Geral do Estado, dar-se-a sempre por meio de processo administrativo disciplinar.
+**Art. 39.** A responsabilidade administrativa dos membros efetivos da Procuradoria-Geral do Estado, dar-se-á sempre por meio de processo administrativo disciplinar.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-4,11,,/,
+Ld - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-**Art. 40.** Sao aplicaveis aos Procuradores do Estado as seguintes penalidades:
+**Art. 40.** São aplicáveis aos Procuradores do Estado as seguintes penalidades:
 
-I - advertencia;
+I - advertência;
 
-II - censura;
+Il - censura;
 
-III - suspensao;
+III - suspensão;
 
 IV - multa, conforme disposto no Regimento Interno;
 
-V - demissao; e
+V - demissão; e
 
-VI - cassacao da aposentadoria ou da disponibilidade.
+VI - cassação da aposentadoria ou da disponibilidade.
 
-Paragrafo unico. A decisao que impuser sancao disciplinar sera sempre motivada e levara em conta a natureza, as circunstancias, a gravidade e as consequencias patrimoniais e morais da falta, bem como, os antecedentes funcionais do faltoso.
+**Parágrafo único.** A decisão que impuser sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as consequências patrimoniais e morais da falta, bem como, os antecedentes funcionais do faltoso.
 
-**Art. 41.** A pena de advertencia sera aplicada por escrito, nos casos de negligencia no exercicio das IlmcOes e no descumprimento dos deveres do Procurador do Estado, previstos nesta
+**Art. 41.** A pena de advertência será aplicada por escrito, nos casos de negligência no exercício das funções e no descumprimento dos deveres do Procurador do Estado, previstos nesta
 
 Lei Complementar.
 
-**Art. 42.** A pena de censura sera aplicada por escrito, nos casos de reincidencia em falta pela qual ja tenha sido o Procurador do Estado punido com pena de advertencia, e constara dos assentamentos funcionais do Procurador do Estado.
+**Art. 42.** A pena de censura será aplicada por escrito, nos casos de reincidência em falta pela qual já tenha sido o Procurador do Estado punido com pena de advertência, e constará dos assentamentos funcionais do Procurador do Estado.
 
-**Art. 43.** A pena de suspensao sera aplicada nos seguintes casos:
+**Art. 43.** A pena de suspensão será aplicada nos seguintes casos:
 
-I- violacao das proibicOes de que trata o art. 37; e
+I - violação das proibições de que trata o art. 37; e
 
-II - reincidencia em falta punivel com censura.
+II - reincidência em falta punível com censura.
 
-**§ 1°** A suspensao nao excedera a noventa dias e acarretara a perda da remuneracao relativamente ao periodo da suspensao, nao podendo ter inicio durante o periodo de ferias ou de licenca.
+**§ 1º** A suspensão não excederá a noventa dias e acarretará a perda da remuneração relativamente ao período da suspensão, não podendo ter início durante o período de férias ou de licença.
 
-**§ 2°** Quando houver conveniencia para o orgao, o Procurador-Geral do Estado podera converter a suspensao em multa diaria equivalente a cinquenta por cento do subsidio, permanecendo o membro da Procuradoria-Geral do Estado no exercicio de suas funcoes.
+**§ 2°** Quando houver conveniência para o órgão, o Procurador-Geral do Estado poderá converter a suspensão em multa diária equivalente a cinqüenta por cento do subsídio, permanecendo o membro da Procuradoria-Geral do Estado no exercício de suas funções.
 
-**Art. 44.** Aplicar-se-a pena de demissao nos casos de:
+**Art. 44.** Aplicar-se-á pena de demissão nos casos de:
 
-I- abandono do cargo, pela interrupcao injustificada do exercicio das funcOes por mais de trinta dias consecutivos ou sessenta intercalados, durante o periodo de doze meses;
+I - abandono do cargo, pela interrupção injustificada do exercício das funções por mais de trinta dias consecutivos ou sessenta intercalados, durante o período de doze meses;
 
 II - improbidade administrativa;
 
-III - reincidencia, no periodo de dois anos, em falta administrativa punida com pena de suspensao;
+III - reincidência, no período de dois anos, em falta administrativa punida com pena de suspensão;
 
-IV - pratica reiterada das proibicoes previstas no art. 37;
+IV - prática reiterada das proibições previstas no art. 37;
 
-V- valer-se da qualidade de Procurador do Estado para obter vantagem indevida, ainda que no desempenho de atividades de seu cargo; e
+V - valer-se da qualidade de Procurador do Estado para obter vantagem indevida, ainda que no desempenho de atividades de seu cargo; e
 
-VI - pratica de fato definido como infracao penal, que tenha perfinencia com as funcOes do cargo.
+VI - prática de fato definido como infração penal, que tenha pertinência com as funções do cargo.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69. 01-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**Art. 45.** A cassacao da aposentadoria ou da disponibilidade ocorrera, se ficar comprovada a pratica, quando ainda no exercicio do cargo, de falta suscetivel de determinar a demissao.
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de você
 
-SECAO 1V Da Sindicancia
+**Art. 45.** A cassação da aposentadoria ou da disponibilidade ocorrerá, se ficar comprovada a prática, quando ainda no exercício do cargo, de falta suscetível de determinar a demissão.
 
-**Art. 46.** A sindicancia sera instaurada pelo Corregedor, de oficio, a pedido do Procurador- Geral do Estado, ou por determinacao do Conselho de Procuradores para apuracao de faltas dos membros da Procuradoria-Geral do Estado, nos seguintes casos: I como preliminar do processo administrativo disciplinar; e
+##### SEÇÃO IV Da Sindicância
 
-II - para apuracao de falta funcional punivel com as penas de advertencia, censura ou multa.
+**Art. 46.** A sindicância será instaurada pelo Corregedor, de ofício, a pedido do Procurador-Geral do Estado, ou por determinação do Conselho de Procuradores para apuração de faltas dos membros da Procuradoria-Geral do Estado, nos seguintes casos:
 
-**Art. 47.** A sindicancia sera promovida por uma Comissao de tres Procuradores do Estado, designados pelo Corregedor, a qual devera ouvir as pessoas que tenham conhecimento ou que possam prestar esclarecimentos a respeito do fato que estiver sendo apurado, bem como, preceder a todas as diligencias que julgar conveniente a sua elucidacao.
+I - como preliminar do processo administrativo disciplinar; e
 
-**Art. 48.** Ressalvada a hipotese de processo administrativo disciplinar, concluida a produc,ao de provas, o sindicado sera intimado para, no prazo de tres dias, oferecer defesa escrita, pessoalmente ou por procurador.
+II - para apuração de falta funcional punível com as penas de advertência, censura ou multa.
 
-Paragrafo unico. O sindicado tera vistas dos autos, por igual prazo, na dependencia onde estiver funcionando a Comissao.
+**Art. 47.** A sindicância será promovida por uma Comissão de três Procuradores do Estado, designados pelo Corregedor, a qual deverá ouvir as pessoas que tenham conhecimento ou que possam prestar esclarecimentos a respeito do fato que estiver sendo apurado, bem como, preceder a todas as diligências que julgar conveniente à sua elucidação.
 
-**Art. 49.** A sindicancia devera ser concluida no prazo de trinta dias, apos a sua instauracao, prorrogavel por igual periodo, a criterio do Corregedor.
+**Art. 48.** Ressalvada a hipótese de processo administrativo disciplinar, concluída a produção de provas, o sindicado será intimado para, no prazo de três dias, oferecer defesa escrita, pessoalmente ou por procurador.
 
-**Art. 50.** Encerrada a sindicancia, os autos serao encaminhados ao Corregedor, com relatorio conclusivo. § I° Recebida a sindicancia, cabera ao Corregedor manifestar-se sobre o relatorio conclusivo da Comissao de Inquerito, submetendo-o a analise do Conselho de Procuradores.
+**Parágrafo único.** O sindicado terá vistas dos autos, por igual prazo, na dependência onde estiver funcionando a Comissão.
 
-**§ 2°** Cabera ao interessado encaminhar os pedidos de abertura de sindicancia ao Conselho de Procuradores, caso o Corregedor nao o faca no prazo de ate tres dias.
+**Art. 49.** A sindicância deverá ser concluída no prazo de trinta dias, após a sua instauração, prorrogável por igual período, a critério do Corregedor.
 
-SECAO V Do Processo Administrativo Disciplinar
+**Art. 50.** Encerrada a sindicância, os autos serão encaminhados ao Corregedor, com relatório conclusivo.
 
-**Art. 51.** Compete ao Corregedor, de oficio, por solicitacao do Procurador-Geral do Estado ou por determinacao do Conselho de Procuradores, determinar a instauracao do processo administrativo para apuracao de falta de membro da Procuradoria-Geral do Estado, passive de aplicacao de pena de suspensao, demissao ou cassacao de aposentadoria.
+**§ 1°** Recebida a sindicância, caberá ao Corregedor manifestar-se sobre o relatório conclusivo da Comissão de Inquérito, submetendo-o à análise do Conselho de Procuradores.
 
-PalOcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69. 01-380 Tels.: (095) 623-1663/ 623-1979/ 623-14 10 Fax: (095) 623-24 1 0 GOVERNO DE ROR1UMA
+**§ 2°** Caberá ao interessado encaminhar os pedidos de abertura de sindicância ao Conselho de Procuradores, caso o Corregedor não o faça no prazo de até três dias.
 
-( de
+##### SEÇÃO V Do Processo Administrativo Disciplinar
 
-**§ 1°** Sera observado o sigilo do procedimento, desde que nao importe em prejuizo a realizacao dos seus objetivos.
+**Art. 51.** Compete ao Corregedor, de ofício, por solicitação do Procurador-Geral do Estado ou por determinação do Conselho de Procuradores, determinar a instauração do processo administrativo para apuração de falta de membro da Procuradoria-Geral do Estado, passivel de aplicação de pena de suspensão, demissão ou cassação de aposentadoria.
 
-**§ 2°** Cabera ao interessado encaminhar os pedidos de abertura de processo administrativo disciplinar ao Conselho de Procuradores, caso o Corregedor nao o faca no prazo de ate tres dias.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**Art. 52.** O processo administrativo disciplinar sera promovido por uma Comissao, designada pelo Corregedor, composta por tres Procuradores do Estado, todos de nivel mais elevado ou igual que o do indiciado.
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de você
 
-Paragrafo unico. O Presidente da Comissao escolhera, dentre seus membros um secretario.
+**§ 1°** Será observado o sigilo do procedimento, desde que não importe em prejuízo à realização dos seus objetivos.
 
-**Art. 53.** A Comissao procedera a todas as diligencias necessarias, devendo concluir o processo administrativo no prazo de sessenta dias, contados da data do ato que determinar a sua instauracao.
+**§ 2°** Caberá ao interessado encaminhar os pedidos de abertura de processo administrativo disciplinar ao Conselho de Procuradores, caso o Corregedor não o faça no prazo de até três dias.
 
-Paragrafo unico. O prazo de que trata este artigo podera ser prorrogado por igual periodo, a juizo do Corregedor.
+**Art. 52.** O processo administrativo disciplinar será promovido por uma Comissão, designada pelo Corregedor, composta por três Procuradores do Estado, todos de nível mais elevado ou igual que o do indiciado.
 
-**Art. 54.** O Procurador do Estado indiciado em processo administrativo sera citado para interrogatorio, em dia, hora e local previamente designados.
+**Parágrafo único.** O Presidente da Comissão escolherá, dentre seus membros um secretário.
 
-**§ 1°** Achando-se o indiciado em lugar incerto, a citacao far-se-a por edital publicado no orgao oficial, por tres vezes, com prazo de trinta dias.
+**Art. 53.** A Comissão procederá a todas as diligências necessárias, devendo concluir o processo administrativo no prazo de sessenta dias, contados da data do ato que determinar a sua instauração.
 
-**§ 2°** No edital de citacao far-se-a mencao sumaria do fato ao indiciado, bem como, ao numero do processo.
+**Parágrafo único.** O prazo de que trata este artigo poderá ser prorrogado por igual período, a juízo do Corregedor.
 
-**Art. 55.** Ao indiciado revel sera concedido defensor dativo, dentre os membros efetivos da carreira de Procurador do Estado, designado pelo Corregedor, por solicitacao do Presidente da comissao de processo administrativo disciplinar.
+**Art. 54.** O Procurador do Estado indiciado em processo administrativo será citado para interrogatório, em dia, hora e local previamente designados.
 
-**Art. 56.** Concluido o interrogatorio, ou apos a data marcada para a sua realizacao, em caso de revelia, o indiciado, ou seu defensor dativo, podera oferecer defesa preliminar, no prazo de dez dias, sendo-lhe facultada vista ao processo durante todo esse prazo, na dependencia onde funcione a Comissao.
+**§ 1°** Achando-se o indiciado em lugar incerto, a citação far-se-á por edital publicado no órgão oficial, por três vezes, com prazo de trinta dias.
 
-**§ 1°** No mesmo prazo de que trata o caput, podera o indiciado apresentar documentos e arrolar testemunhas, ate o total de cinco.
+**§ 2°** No edital de citação far-se-á menção sumária do fato ao indiciado, bem como, ao número do processo.
 
-**§ 2°** O indiciado revel podera, ha qualquer momento, retomar a sua defesa, devendo-se alcancar o processo na fase em que se encontra.
+**Art. 55.** Ao indiciado revel será concedido defensor dativo, dentre os membros efetivos da carreira de Procurador do Estado, designado pelo Corregedor, por solicitação do Presidente da comissão de processo administrativo disciplinar.
 
-**Art. 57.** Finda a instrucao, o indiciado podera oferecer razOes finais de defesa, no prazo de dez dias.
+**Art. 56.** Concluído o interrogatório, ou após a data marcada para a sua realização, em caso de revelia, o indiciado, ou seu defensor dativo, poderá oferecer defesa preliminar, no prazo de dez dias, sendo-lhe facultada vista ao processo durante todo esse prazo, na dependência onde funcione a Comissão.
 
-PalPcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brosil - CEP 69.301-380
+**§ 1°** No mesmo prazo de que trata o caput, poderá o indiciado apresentar documentos e arrolar testemunhas, até o total de cinco.
 
-**Art.58.** A intimacao do indiciado para os atos do processo, posteriores ao interrogatorio, far-se-a pessoalmente ou, sendo revel, na pessoa de seu defensor.
+**§ 2°** O indiciado revel poderá, , há qualquer momento, retomar a sua defesa, devendo-se alcançar o processo na fase em que se encontra.
 
-**Art. 59.** A comissao elaborara relatorio conclusivo, aduzindo toda a materia do fato e indicando as disposicoes legais que entender transgredidas, recomendando a pena aplicavel, se for o caso, e remetendo o processo, em seguida, ao Corregedor.
+**Art. 57.** Finda a instrução, o indiciado poderá oferecer razões finais de defesa, no prazo de dez dias.
 
-**§ 1°** Do relatorio de que trata o caput, podera o indiciado se manifestar, alegando toda a materia de defesa, no prazo de dez dias.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldr - 2- 17/12/03 12:05:14 Cuidando de você
 
-**§ 2°** Nao se admitira recurso das manifestacOes da Comissao de Processo Disciplinar.
+"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
-**Art. 60.** Recebido o processo, o Corregedor se manifestara conclusivamente sobre o relatorio da comissao e a defesa do indiciado, sugerindo a pena aplicavel, a absolvicao ou a anulacao do processo administrativo.
+**Art. 58.** A intimação do indiciado para os atos do processo, posteriores ao interrogatório, far-se-á pessoalmente ou, sendo revel, na pessoa de seu defensor.
 
-**Art. 61.** O processo administrativo disciplinar sera encaminhado ao Conselho de Procuradores, sendo distribuido a um de seus integrantes, que funcionara como relator.
+**Art. 59.** A comissão elaborará relatório conclusivo, aduzindo toda a matéria do fato e indicando as disposições legais que entender transgredidas, recomendando a pena aplicável, se for o caso, e remetendo o processo, em seguida, ao Corregedor.
 
-**Art. 62.** O relator analisara o processo administrativo disciplinar, no prazo maximo de dez dias, e pedira a sua inclusao na pauta imediata.
+**§ 1°** Do relatório de que trata o caput, poderá o indiciado se manifestar, alegando toda a matéria de defesa, no prazo de dez dias.
 
-**§ 1°** Apos a leitura do relatOrio, em sessao, sera aberta a oportunidade do indiciado em se manifestar oralmente pelo prazo de quinze minutos.
+**§ 2°** Não se admitirá recurso das manifestações da Comissão de Processo Disciplinar.
 
-**§ 2°** Apos o prazo de que trata o § o relator emitira o seu voto.
+**Art. 60.** Recebido o processo, o Corregedor se manifestará conclusivamente sobre o relatório da comissão e a defesa do indiciado, sugerindo a pena aplicável, a absolvição ou a anulação do processo administrativo.
 
-**§ 3°** ApOs o voto do rclator, os dcmais membros do Consclho cmitirao o scu voto, scguindo- se a ordem de antiguidade.
+**Art. 61.** O processo administrativo disciplinar será encaminhado ao Conselho de Procuradores, sendo distribuído a um de seus integrantes, que funcionará como relator.
 
-**§ 4°** Sera assegurado o pedido de vistas pelos membros do Conselho, o que se fara conjuntamente, devendo o processo retornar a julgamento na sessao ordinaria seguinte, salvo a hipotese de prescricao, quando entao sera convocada sessao extraordinaria.
+**Art. 62.** O relator analisará o processo administrativo disciplinar, no prazo máximo de dez dias, e pedirá a sua inclusão na pauta imediata.
 
-**§ 5°** Da decisao do Conselho de Procuradores, cabera recurso para o Governador do Estado.
+**§ 1°** Após a leitura do relatório, em sessão, será aberta a oportunidade do indiciado em se manifestar oralmente pelo prazo de quinze minutos
 
-**Art. 63.** Ao determinar a instauracao do processo disciplinar, ou no curso deste, o Corregedor podera solicitar ao Procurador-Geral do Estado o afastamento do preventivo de suas funcoes.
+**§ 2°** Após o prazo de que trata o § 1º, o relator emitirá o seu voto.
 
-**§ 1°** O afastamento sera determinado pelo prazo de sessenta dias, prorrogavel, no maximo, por mais sessenta.
+**§ 3°** Após o voto do relator, os demais membros do Conselho emitirão o seu voto, seguindo-se a ordem de antiguidade.
 
-**§ 2°** O afastamento dar-se-a sem prejuizo dos direitos e vantagens do indiciado, constituindo medida acauteladora, sem carater de sancao.
+**§ 4°** Será assegurado o pedido de vistas pelos membros do Conselho, o que se fará conjuntamente, devendo o processo retornar a julgamento na sessão ordinária seguinte, salvo a hipótese de prescrição, quando então será convocada sessão extraordinária.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380
+**§ 5º** Da decisão do Conselho de Procuradores, caberá recurso para o Governador do Estado.
 
-Caniando l7C cocv
+**Art. 63.** Ao determinar a instauração do processo disciplinar, ou no curso deste, o Corregedor poderá solicitar ao Procurador-Geral do Estado o afastamento do preventivo de suas funções.
 
-GOVERNO DE RORA1MA
+**§ 1°** O afastamento será determinado pelo prazo de sessenta dias, prorrogável, no máximo, por mais sessenta.
 
-SEcA0 VI Da Revisao do Processo Administrativo
+**§ 2°** O afastamento dar-se-á sem prejuízo dos direitos e vantagens do indiciado, constituindo medida acauteladora, sem caráter de sanção.
 
-**Art. 64.** Admitir-se-a, no prazo maximo de cinco anos, o pedido de revisao do processo administrativo que tenha resultado imposicao de sancao, sempre que forem alegados vicios insanaveis no processo ou fatos novos e provas, ainda nao apreciadas, que possam justificar nova decisao.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**§ 1°** Nao constitui fundamento para a revisao a simples alegacao de injustica da penalidade imposta.
+Ldr - 2- 17/12/03 12:05:14 Cuidando de você •
 
-**§ 2°** Nao sera admitida a renovacao do pedido de revisao pelo mesmo motivo.
+GOVERNO DE RORAIMA
 
-**Art. 65.** A revisao podera ser pleiteada pelo servidor apenado ou, em caso de sua morte ou desaparecimento, pelo conjuge, companheiro, filhos, pais ou irmaos, nesta ordem.
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-**Art. 66.** O pedido de revisao sera dirigido diretamente ao Conselho de Procuradores, que determinara, caso julgar admitido o pedido, a constituicao de nova comissao, devendo o processo de revisao acompanhar os autos originais.
+##### SEÇÃO VI Da Revisão do Processo Administrativo
 
-Paragrafo unico. A peticao sera instruida com as provas de que o requerente dispuser e indicara as que pretende sejam produzidas.
+**Art. 64.** Admitir-se-á, no prazo máximo de cinco anos, o pedido de revisão do processo administrativo que tenha resultado imposição de sanção, sempre que forem alegados vícios insanáveis no processo ou fatos novos e provas, ainda não apreciadas, que possam justificar nova decisão.
 
-**Art. 67.** Julgada procedente, a revisao podera ser cancelada, ou modificada a pena imposta, ou anulado o processo.
+**§ 1°** Não constitui fundamento para a revisão a simples alegação de injustiça da penalidade imposta.
 
-**§ 1°** Se a pena cancelada for a de demissao, o requerente sera reintegrado, apos ato do Governador do Estado.
+**§ 2°** Não será admitida a renovação do pedido de revisão pelo mesmo motivo.
 
-**§ 2°** Procedente a revisao, o requerente sera ressarcido dos prejuizos que tiver sofrido e tera restabelecidos todos os direitos atingidos pela sancao imposta, a contar da data do pedido de revisao.
+**Art. 65.** A revisão poderá ser pleiteada pelo servidor apenado ou, em caso de sua morte ou desaparecimento, pelo cônjuge, companheiro, filhos, pais ou irmãos, nesta ordem.
 
-**Art. 68.** O membro da Procuradoria-Geral do Estado que houver sido punido com pena de advertencia ou censura podera requerer ao Procurador-Geral do Estado o cancelamento das respectivas notas em seus assentamentos, decorridos tres anos da decisao final que as aplicou. O cancelamento sera deferido se o procedimento do requerente, no trienio que antecedeu ao pedido, autorizar a conviccao de que nao reincidira na falta.
+**Art. 66.** O pedido de revisão será dirigido diretamente ao Conselho de Procuradores, que determinará, caso julgar admitido o pedido, a constituição de nova comissão, devendo o processo de revisão acompanhar os autos originais.
 
-TITULO III DAS DISPOSIOES FINAIS E TRANSITORIAS
+**Parágrafo único.** A petição será instruída com as provas de que o requerente dispuser e indicará as que pretende sejam produzidas.
 
-**Art. 69.** Aplica-se supletivamente ao contido nesta Lei Complementar o Regime Juridico dos servidores publicos estaduais.
+**Art. 67.** Julgada procedente, a revisão poderá ser cancelada, ou modificada a pena imposta, ou anulado o processo.
 
-C75.1 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+**§ 1°** Se a pena cancelada for a de demissão, o requerente será reintegrado, após ato do Governador do Estado.
 
-GOVERNO DE RORAINIA
+**§ 2°** Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta, a contar da data do pedido de revisão.
 
-Cuidarulo dc roce
+**Art. 68.** O membro da Procuradoria-Geral do Estado que houver sido punido com pena de advertência ou censura poderá requerer ao Procurador-Geral do Estado o cancelamento das respectivas notas em seus assentamentos, decorridos três anos da decisão final que as aplicou. O cancelamento será deferido se o procedimento do requerente, no triênio que antecedeu ao pedido, autorizar a convicção de que não reincidirá na falta.
 
-**Art. 70.** O regime previdenciario dos membros da Procuradoria-Geral do Estado sera o vigente para os demais servidores pUblicos estaduais.
+### TÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 71.** Os cargos efetivos da atividade meio da Procuradoria-Geral do Estado serao criados por lei.
+**Art. 69.** Aplica-se supletivamente ao contido nesta Lei Complementar o Regime Jurídico dos servidores públicos estaduais.
 
-**Art. 72.** Ate que ocorra o primeiro concurso publico para o ingresso dos membros efetivos da Procuradoria-Geral do Estado de Roraima, cabe ao Procurador-Geral do Estado disciplinar, por ato proprio, a regulamentacao da representacao dos atuais Assessores Juridicos do Estado, incluindo a delegacao dos poderes de representacao judicial.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**Art. 73.** Ate que seja instalado o Conselho de Procuradores e seja provido o cargo de Corregedor, cabera ao Procurador-Geral do Estado executar e disciplinar as atribuicoes previstas nesta Lei Complementar para este orgao, de forma provisOria.
+Ldr - 2- 17/12/03 12:05:14 Cuidando de você
 
-**Art. 74.** Os honorarios advocaticios fixados em favor da Procuradoria-Geral do Estado ou de seus membros, em face da legislacao processual civil e estatuto prOprio, constituirao um fundo especifico a ser administrado por meio de resoluca.o do Conselho de Procuradores, com a finalidade de custear as atividades do centro de estudos, nas hipoteses e forma previstas no Regimento 1nterno, sendo vedada a sua utilizacao como remuneracao dos membros da Procuradoria-Geral do Estado.
+**Art. 70.** O regime previdenciário dos membros da Procuradoria-Geral do Estado será o vigente para os demais servidores públicos estaduais.
 
-**Art. 75.** Os atuais cargos em comissao da Procuradoria-Geral do Estado de que trata a Lei Delegada n° 19, de 13 de fevereiro de 2003, e qualquer outro cargo de assessoramento juridico da Administracao Direta, serao considerados extintos com a entrada em exercicio dos membros efetivos da Procuradoria-Geral do Estado.
+**Art. 71.** Os cargos efetivos da atividade meio da Procuradoria-Geral do Estado serão criados por lei.
 
-**Art. 76.** Ate a efetiva estruturacao e funcionamento da Procuradoria-Geral do Estado e o preenchimento dos cargos de Procurador do Estado, bem como, os dos orgaos de direcao superior, de execucao e auxiliar, o Procurador-Geral do Estado disciplinara, por meio de Portaria, e decidira todas as questOes decorrentes da vigencia e execucao da presente lei complementar.
+**Art. 72.** Até que ocorra o primeiro concurso público para o ingresso dos membros efetivos da Procuradoria-Geral do Estado de Roraima, cabe ao Procurador-Geral do Estado disciplinar, por ato próprio, a regulamentação da representação dos atuais Assessores Jurídicos do Estado, incluindo a delegação dos poderes de representação judicial.
 
-Paragrafo unico. Ficam ratificados os atos praticados em decorrencia do contido na Lei n2 001, de 26 de janeiro de 1991, e na Lei-Delegada n° 19 de 13 de fevereiro de 2003.
+**Art. 73.** Até que seja instalado o Conselho de Procuradores e seja provido o cargo de Corregedor, caberá ao Procurador-Geral do Estado executar e disciplinar as atribuições previstas nesta Lei Complementar para este órgão, de forma provisória.
 
-**Art. 77.** A Corregedoria e o Conselho de Procuradores serao instalados no prazo de ate 90 (noventa) dias, apOs a posse dos concursados.
+**Art. 74.** Os honorários advocatícios fixados em favor da Procuradoria-Geral do Estado ou de seus membros, em face da legislação processual civil e estatuto próprio, constituirão um fundo específico a ser administrado por meio de resolução do Conselho de Procuradores, com a finalidade de custear as atividades do centro de estudos, nas hipóteses e forma previstas no Regimento Interno, sendo vedada a sua utilização como remuneração dos membros da Procuradoria-Geral do Estado.
 
-Paragrafo unico. Enquanto nao ocorrer a instalacao dos orgaos de que trata o presente artigo, as suas atribuicoes serao exercidas pelo Procurador-Geral do Estado.
+**Art. 75.** Os atuais cargos em comissão da Procuradoria-Geral do Estado de que trata a Lei Delegada n° 19, de 13 de fevereiro de 2003, e qualquer outro cargo de assessoramento jurídico da Administração Direta, serão considerados extintos com a entrada em exercício dos membros efetivos da Procuradoria-Geral do Estado.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380
+**Art. 76.** Até a efetiva estruturação e funcionamento da Procuradoria-Geral do Estado e o preenchimento dos cargos de Procurador do Estado, bem como, os dos órgãos de direção superior, de execução e auxiliar, o Procurador-Geral do Estado disciplinará, por meio de Portaria, e decidirá todas as questões decorrentes da vigência e execução da presente lei complementar.
 
-"AMAZON1A: PATRIMONIO DOS BRASILEIROS"
+**Parágrafo único.** Ficam ratificados os atos praticados em decorrência do contido na Lei n° 001, de 26 de janeiro de 1991, e na Lei-Delegada n° 19 de 13 de fevereiro de 2003.
 
-**Art. 78.** Para os cargos em comissao de que trata esta Lei Complementar nao poderao ser nomeados parentes, consangiiineos ou afins, sejam estes derivados de casamento ou uniao estavel, em linha reta ou colateral, ate o 3° grau, inclusive, do Procurador-Geral do Estado, do Procurador- Geral Adjunto ou de qualquer dos membros da carreira.
+**Art. 77.** A Corregedoria e o Conselho de Procuradores serão instalados no prazo de até 90 (noventa) dias, após a posse dos concursados.
 
-**Art. 79.** O Regimento Interno da Procuradoria-Geral do Estado sera aprovado por ato do chefe do Poder Executivo, no prazo de 180 (cento e oitenta) dias, a contar da data da publicacao da presente Lei Complementar.
+**Parágrafo único.** Enquanto não ocorrer a instalação dos órgãos de que trata o presente artigo, as suas atribuições serão exercidas pelo Procurador-Geral do Estado.
 
-**Art. 80.** As despesas desta Lei Complementar correrao por conta de dotacoes orcamentarias do Poder Executivo.
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-**Art. 81.** Esta Lei Complementar entra em vigor na data de sua publicacao.
+Ldrv - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-Palacio Senador Helio Campos - RR, 18 de dezembro de 2003.
+**Art. 78.** Para os cargos em comissão de que trata esta Lei Complementar não poderão ser nomeados parentes, consangüíneos ou afins, sejam estes derivados de casamento ou união estável, em linha reta ou colateral, até o 3° grau, inclusive, do Procurador-Geral do Estado, do Procurador-Geral Adjunto ou de qualquer dos membros da carreira.
 
-FRANCISCO FLAIVIARI N PORTELA Governador do Estado de Roraima
+**Art. 79.** O Regimento Interno da Procuradoria-Geral do Estado será aprovado por ato do chefe do Poder Executivo, no prazo de 180 (cento e oitenta) dias, a contar da data da publicação da presente Lei Complementar.
 
-C, GOVERNO DE RORAMIA
+**Art. 80.** As despesas desta Lei Complementar correrão por conta de dotações orçamentárias do Poder Executivo.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+**Art. 81.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-CsehlatI410 COat
+Palácio Senador Hélio Campos - RR, 18 de dezembro de 2003.
 
-ANEXO I ORGANOGRAMA DAPROCURADORIA GERAL DO ESTADO DE RORAIMA
+FRANCISCO FLAMARION PORTELA
 
-CONSE1.10 DE PROCURADORGERAL FROCURACORES DO ESTADO PROCIRADORGERAL ADJUNTO
+Governador do Estado de Roraima
 
-CORPEGEGORIet
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldnv - 2. 17/12/03 12:05:14 Cuidando de cocé •
 
-ASSESSORIAESPECIAL GABINETE
+GOVERNO DE RORAIMA
 
-CONTROLE NTERIO CENTROCE ESTUDOS
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-COORDDADORADE CCO RDGIADDRIA COOR C6NADCR CCORDENA CO RIA PlANEKIE ifq t■ A DMINISTRATINA JIDCIPL DEBRffl LLIA ADMN IR AC AOE F►NANCAS
+ANEXOI
 
-DIVBAODE PROCLRADOR A PROCURADORIA R.ANEJAMENTO IMOBLIARIA JUC(CIALCOM.JM
+ORGANOGRAMA DA PROCURADORIA GERAL DO ESTADO DE RORAIMA
 
-PROCUFR DCRIA PROCURADORIA RSCAL ADMRSTRATIVA
+CONSELHO DE PROCURADOR GERAL PROCURADORES DO ESTADO
 
-DVIg ODE PROCURA DOR1A ADMNISTRAcA0 TRPEIAIHIStA
+PROCURADOR GERAL ADJUNTO
 
-DMISAOCE CU R30 S OS
+CORREGEDORIA
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Ronsimo - Brusil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 0 GOVIENO DE RORAIAIIA
+ASS ESS ORIA ESPECIAL GABINETE
 
-C■ aardo roof
+CONTROLE NTERNO CENTRO DE ESTUDOS
 
-LE1 COMPLEMENTAR N° 071 DE 18 DE DEZEMBRO DE 2003.
+| COORDENADORIADE | COORDENADO RIA | COORDENADORIA | COORDENA DO RIA |
+|---|---|---|---|
+| PLANEJAME Q | ADMINIS RATA | JUDICIAL | DE BRASILIA |
+| ADMNIS TRAÇÃOE FINANÇAS |  |  |  |
+| DIVISÃO DE | PROCURADORA | PROCURADORIA |  |
+| PLANEJAMENTO | IMOB LIARIA | JUDI CALCOMUM |  |
+| OVISA ODE |  | PROCURA DORIA |  |
+| ORÇAMENT O | PROCURADORIA | FISCAL |  |
+| ERINAN ÇAS | ADMINISTRA TVA |  |  |
+| DVISA ODE |  | PROCURA DORIA |  |
+| ADMNISTRAÇÃO |  | TRABALHISTA |  |
 
-ANEXO II QUADRO DE CARGOS COMISSIONADOS . VALOR DO CODIGO DENOMINACAO DO CARGO QUANTIDADE VENCIMENTO TOTAL (RS) BASICO (RS) Procurador-Geral do Estado 01 7.807,79 7.807,79 Procurador-Geral Adjunto 01 6.246,07 6.246,07 Coordenador de Planejamento, Administracao 4.286,52 4.286,52 CNES- I 01 e Financas CNES-II Assessor Especial 01 3.000,00 3.000,00 CNES-III Chefe de Gabinete 01 2.000,00 2.000,00 CDS-I Chefe de Divisao 04 1.500,00 6.000,00 TOTAL 09 29.340,38
+DIVISA ODE RE CURSO S HUM AN OS
 
-ANEXO III QUADRO DE REMUNERACAO DAS FUNCOES DE DIRECAO E ASSESSORAMENTO SUPERIOR DA PROCURADORIA-GERAL
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - EP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
-VALOR DA DENOMINACAO DA CODIGO QUANTIDADE GRATIFICACA.0 TOTAL (RS) FUNCAO DA FUNCAO (RS) FDAS-I Procurador-Geral do Estado 01 1.500,00 1.500,00
+Ldw - 2- 17/12/03 12:05:14 Cuidando de cocê
 
-FDAS-II Corregedor 01 1.200.00 1.200,00 FDAS-III Coordenador 03 900,00 2.700,00 FDAS-IV Chefe de Procuradoria 05 600.00 3.000,(X) TOTAL I0 8.400,00
+LEI COMPLEMENTAR N° 071 DE 18 DE DEZEMBRO DE 2003.
 
-Palacio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Visto - Romima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+## ANEXO II
 
-Ldrv - 2- 1 7/12/03 12:05:14 Gulando rood
+QUADRO DE CARGOS COMISSIONADOS
 
-ANEXO IV QUADRO DA CARREIRA DE PROCURADOR DO ESTADO
+VALOR DO
 
-CARGO QUANTIDADE NIVEL SUBSIDIO (RS) I 7.500,00 Procurador do Estado de categoria especial 1() II 7.300,00 III 7.100,00 I 6.800,00 Procurador do Estado de categoria intermediaria 15 6.600,00 III 6.400,00
+| CÓDIGO | DENOMINAÇÃO DO CARGO | QUANTIDADE | VENCIMENTO | TOTAL (RS) |
+|---|---|---|---|---|
+|  |  |  | BÁSICO (RS) |  |
+|  | Procurador-Geral do Estado | 01 | 7.807,79 | 7.807,79 |
+|  | Procurador-Geral Adjunto | 01 | 6.246,07 | 6.246,07 |
+| CNES- I | Coordenador de Planejamento, Administração 01 |  | 4.286,52 | 4.286,52 |
+|  | e Finanças |  |  |  |
+| CNES-II | Assessor Especial | 01 | 3.000,00 | 3.000,00 |
+| CNES-III | Chefe de Gabinete | 01 | 2.000,00 | 2.000,00 |
+| CDS-I | Chefe de Divisão | 04 | 1.500,00 | 6.000,00 |
+| TOTAL |  | 09 |  | 29.340,38 |
 
-I 6.100,00 II 5.800,00 Procurador do Estado de categoria inicial 38 III 5.400,00 IV 5.000,00 TOTAL 63
+## ANEXO III
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+QUADRO DE REMUNERAÇÃO DAS FUNÇÕES DE DIREÇÃO E ASSESSORAMENTO SUPERIOR DA
 
-Ldrv - 2- 18/12/03 09:04:32 Ceidanio ofx-i;
+PROCURADORIA-GERAL
+
+VALOR DA
+
+| CÓDIGO | DENOMINAÇÃO DA | QUANTIDADE | GRATIFICAÇÃO | TOTAL (RS) |
+|---|---|---|---|---|
+|  | FUNÇÃO |  | DA FUNÇÃO (RS) |  |
+| FDAS-I | Procurador-Geral do Estado | 01 | 1.500,00 | 1.500,00 |
+| FDAS-II | Corregedor | 01 | 1.200,00 | 1.200,00 |
+| FDAS-III | Coordenador | 03 | 900,00 | 2.700,00 |
+| FDAS-IV | Chefe de Procuradoria | 05 | 600,00 | 3.000,00 |
+| TOTAL |  | 10 |  | 8.400,00 |
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldnv - 2- 17/12/03 12:05:14 Cuidando de rocê ....
+
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+
+## ANEXO IV
+
+QUADRO DA CARREIRA DE PROCURADOR DO ESTADO
+
+| CARGO | QUANTIDADE | NÍVEL | SUBSÍDIO (RS) |
+|---|---|---|---|
+|  |  |  | 7.500,00 |
+| Procurador do Estado de categoria especial | 10 | II | 7.300,00 |
+|  |  |  | 7.100,00 |
+|  |  |  | 6.800,00 |
+|  |  | Il |  |
+| Procurador do Estado de categoria intermediária | 15 |  | 6.600,00 |
+|  |  | III | 6.400,00 |
+|  |  | I | 6.100,00 |
+|  |  |  | 5.800,00 |
+| Procurador do Estado de categoria inicial | 38 |  |  |
+|  |  | III | 5.400,00 |
+|  |  | IV | 5.000,00 |
+| TOTAL | 63 |  |  |
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
+
+Ldr - 2- 18/12/03 09:04:32 Cuidando de coce

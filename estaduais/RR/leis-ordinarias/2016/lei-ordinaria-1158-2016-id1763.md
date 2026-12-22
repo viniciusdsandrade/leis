@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.158, de 29 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA LiA mazõnia: Patrimônio dos Brasileiros”
 
 LEI N.° 1158 DE 29DEZEMBRO DE 2016.

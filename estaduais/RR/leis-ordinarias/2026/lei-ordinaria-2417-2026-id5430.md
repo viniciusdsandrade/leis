@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.417, de 08 de outubro de 2026
 
-Estado de Roraima "Amazâni.a: patrimânío dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.417, DE 8 DE OUTUBRO DE 2026
+Estado de Roraima
 
-Altera dispositivo da Lei. n9 ;1.4].5,de 27 de julho de 2026, que dispõe sobre as di.retrizes para a elaboração e execução da Lei. Orçamentária Anual para o exercíci.o financei.ro de 2027 e dá out ras providênci.as.
+"Amazônia: patrimônio dos brasileiros"
 
-') O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e çu sanciono a seguinte Lei :!! Art. lg 0 caput do art. 23 da Lei ng 2.415, de 27 dle julho de 2026, passa vigorar com a seguinte redução
+LEI Nº 2.417, DE 8 DE OUTUBRO DE 2026.
 
-"Art. 23. Os Poderes Legislativo e Judo.ciáf].o, o Tri.bunal de Contas, o Ministério Públi.co, a Defensora.aPública e o MinisteÍrio Público de Contas terão comoparâmetros,para fins de elaboração de suas propostas orçamentárias no exercício de 2027, o montam:ede crédiitos estabeleci.dos na Lei. Orçamentári.a Anual de 2õ26 - Lei. ne 2.331, de ll de fevereiro de 2ó:26, corri.gi.do no mínimo pelo inda.ce Nacional.Hde Preços ao Consumidor Amplo (IPC/\), acumuladaãno período de julho de 2025a junho de 2026." (Nk)
+Altera dispositivo da Lei n° 2.415, de 27 de julho de 2026, que dispõe sobre as diretrizes elaboração execução da Lei
 
-Art 2e Esta Lei entra rá em vagor na data de sua publicação
+Orçamentária Anual para o exercício financeiro de 2027 e dá outras providências.
 
-Paláci.o Senador Hélio Campos/RR, 8 de outubro de 2026
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-(assinatura eLetrõnica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+Faço saber que a Assembleia Legislativa aprovou e sanciono a seguinte Lei:
 
-Documentoassinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraim.a, em 08/10/2026, às 16:55, conforme Art. 5e, Xlll, ''b'', do
+**Art. 1º** O caput do art. 23 da Lei n° 2.415, de 27 de julho de 2026, passa vigorar com a seguinte redação:
 
-Decreto Ne 27.971-E/2019
+"Art. 23. Os Poderes Legislativo e Judiciar d
 
-A autenticidade do documentopodeser conferida no
+• Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas terão como parâmetros, para fins de elaboração de suas propostas orçamentárias no exercício de 2027, montante de créditos estabelecidos na Lei Orçamentária Anual de 2026 - Lei n° 2.331, de 1l de fevereiro de 2026, corrigido no mínimo pelo Índice Nacionalide Preços ao Consumidor Amplo (IPCA), acumulado no período de julho de 2025 a junho de 2026." (NR)
 
-W endereço código verificador
+**Art. 2º** Esta lei entrará em vigor na data de sua publicação
 
-13101.0002929 /2026.70 24571861 e o código informando CRC 0DC5B665. o
+Palácio Senador Hélio Campos/RR, 8 de outubro de 2026.
 
-24573736v2
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO
+
+Governador do Estado de Roraima - Interino
+
+Documento assinado eletronicamente por Francisco dos sei Santos Sampaio, Governador do Estado de Roraima, em ss natur letrônle 08/10/2026, às 16:55, conforme Art. 5°, XIII, "b" , do
+
+Decreto Nº 27.971-E/2019.
+
+4A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 24571861 e o código CRC ODC5B665.
+
+13101.0002929/2026.70 24573736v2

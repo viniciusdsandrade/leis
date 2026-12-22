@@ -13,24 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 78, de 18 de dezembro de 2024
 
-@ @ 9K ASSEMBLEIA LEGiSI.ATWA DO ESTADO DE RORAiMA IÍj:jj===lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEG]SLATIVON.078/2024
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA (F] Roraima
+
+DECRETO LEGISLATIVO N. 078/2024
 
 Declara de utilidade pública a Associação Cultural Capoeira Blinda Vidas.
 
-A ASSElvIBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ülz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seê;uintedecreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração,a AssociaçãoCultural Capoeira Blinda 'Vidas, inscrita no CNPJ n. 25.204.725/000 1-22, associação privada e sem fins lucrativos.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Cultural Capoeira Blinda Vidas, inscrita no CNPJ n. 25.204.725/0001-22, associação privada e sem fins lucrativos.
 
-**Parágrafo único.** À entidadea que se refere o caput desteartigo são asseguradosos direitos e vantagens da legislação vigente.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 18 de dez-ombrode 2024
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-FRANCISCO DOS l Assinadodeforma SANTOS Ã:,digital por FRANCISCO SAMPAI0:68371 764:2 DOS SANTOS 00 ., ,;:j' SAMPAI0:68371 764200
+FRANCISCO DOS Assinado de forr SANTOS digital pur FRANCISCO SAMPAIO:683717642 DOS SANTOS SAMPAIO:68371764200
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Deputado Estadual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 Centro -- CEP 6930 1-380 -- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: !!UDs;Z/gj:rt:leg:br/.
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

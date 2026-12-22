@@ -13,36 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.844, de 19 de julho de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.844, DE 19 DE JULHO DE 2023
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.844, DE 19 DE JULHO DE 2023.
 
 Dispõe sobre a obrigatoriedade das empresas prestadoras de serviços e concessionárias de água, luz, telefone e internet a inserir nas faturas de consumo mensagem de incentivo à doação de sangue.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Ficam obrigadas as empresas prestadoras de serviços e concessionáriasde serviço de água, luz, telefone e internet a inserir nas faturas de consumo mensagem de incentivo à Doação de Sangue.
+Faço saber que a seguinte Lei: a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único** A mensagem de que trata o caput deste artigo deverá conter:
+**Art. 1º** Ficam obrigadas as empresas prestadoras de serviços e concessionárias de serviço de água, luz, telefone e internet a inserir nas faturas de consumo mensagem de incentivo à Doação de Sangue.
 
-1- a frase: Doe Sangue,DoeVida
+**Parágrafo único.** A mensagem de que trata o caput deste artigo deverá conter:
 
-11- o sítio eletrõnico do HEMORAIMA;
+1 - a frase: Doe Sangue, Doe Vida;
 
-o número do telefone para informações, disponibilizado pelo HEMORAIMA.
+Il - o sítio eletrônico do HEMORAIMA;
 
-**Art. 2o** Esta Lei entra em vigor na data de sua publicação
+Ii - o número do telefone para informações, disponibilizado pelo HEMORAIMA.
 
-PalácioSenador HélioCampos/RR, 19 de julho de 2023
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 19 de julho de 2023.
 
-seio8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/07/2023, às :@S$3n:ÜtiiÍ® e$eí:rãlú 13:45, conforme Art. 5e, Xlll, ''b'', do Decreto NQ27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Le[ Oreii:gíriaCÂSP;CIVIL/DÂ"r]/LEGiSLATiVo 94] {}396 $EI l:\lol .QC02012/2o23.22/ P:j
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço informando o código verificador 9309476 e o código CRC823885A3.
+sei! 8 Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 19/07/2023, às assinatura eletronica
+
+13:45, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9410396 SEI 13101.0002012/2023.22/ pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9309476 e o código CRC 823885A3.
 
 13101.0002012/2023.22 9410396v3
 
-Lei G{'€3ii3éfía CASA CIVIL/DATL/LEGl$LÂTÍV<) g410396 $E:1 131{)1 .0002012/2023.22/ }lg, 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9410396 SEI 13101.0002012/2023.221 pg. 2

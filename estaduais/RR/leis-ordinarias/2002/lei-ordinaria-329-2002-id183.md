@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 329, de 17 de abril de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '"c^ixà "ky^
 
 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"

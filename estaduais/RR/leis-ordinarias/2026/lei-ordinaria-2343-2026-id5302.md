@@ -13,42 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.343, de 05 de março de 2026
 
-Estado de Roraima 'An,tazõrtla: patrin'Lõrlio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.343,DE 5 DE MARÇO DE 2026
+LEI N° 2.343, DE 5 DE MARÇO DE 2026.
 
 Institui a Política Estadual de Incentivo à Avicultura, no âmbito do estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+**Art. 1°** Fica instituída a Política Estadual de Incentivo à Avicultura, no estado de Roraima.
 
-Art. I' Fica instituída a Política Estadual de Incentivo à Avicultura, no estadode RoraiHa 1.
+**Art. 2°** São diretrizes para a efetivação da Política Estadual de Incentivo a Avicultura:
 
-Art. 2' São diretrizes para a efetivação da Política Estadual de Incentivo à Avicultura: "
+1 - fortalecer a cadeia produtiva do setor de produção e o abate de aves em todo o território de Roraima;
 
-1 - fortalecer a cadeia produtiva do setor de produção e o abate de aves;em todo o terrÍbrio de Rorainla; "1''
+II - contribuir para a expansão e modernização da avicultura;
 
-contribuir pala a expansão e modernização da avicultura;
+III - promover o desenvolvimento e a divulgação de tecnologias sustentáveis aplicáveis à avicultura;
 
-promover o desenvolvimento e a divulgação de tecnologias sustentáveis aplicáveis à avicultura;
+IV - promover o desenvolvimento e a divulgação de técnicas inovadoras na avicultura; e
 
-IV - promover o desenvolvimento e a divulgação de técnicas inovadora!; na avicultura: e
+V - estimular as boas práticas de produção.
 
-V - estimular as boaspráticas de produção. $ ã
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação. y
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
 
-F.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+Governador do Estado de Roraima
 
-(asse«tu.'a elet.'â«ica) ANTONIO DENA]UUM Governador do Estado de Roraima
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/03/2026, às 16:41, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/201g.
+Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no
-
-endereçoEBEA9A ga)í:l2rzlalilie!!!!Êat informando o código veri6lcador 21378195 e o código
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21378195 e o código CRC FDEBEA9A.
 
 13101.0000342/2026.26 21426609v2

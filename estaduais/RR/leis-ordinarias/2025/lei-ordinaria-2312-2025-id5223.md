@@ -13,44 +13,94 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.312, de 31 de dezembro de 2025
 
-Estado de Roraima "Amazõnia: patdmõnio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-i,XI N' .;lS3.t , DX 3i nE DEZEMBRO DX 20;!s.
+Estado de Roraima
 
-Altera a Lei Estadualn'. }.032,de 08 de.janeirode 2016que dispõe sobre o Plano de Cargos, Cam:iras e Remunerações- PCCR dos Sewidores Públicos Efetivos do Quadro Geral da Poder Executiva do Estado de Rol'alma, e adora outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-Q GOVERNADOR DO ESTADO DE RORAll\'IA Faço saber q\!e a Assembleia Legislativa aprovou e eu sanciona a seguinte Leí:
+LEIN° 2312 , DE31 DE DEZEMBRO DE 2025.
 
-Art. I' A Lei Estadual n' 1-032, de 08 dejaneiro de 2016, paga a vigorar com a sega:iateredução
+Altera a Lei Estadual n°. 1.032, de 08 de janeiro de 2016 que dispõe sobre o Plano de Cargos, Carreiras e Remunerações - PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo do Estado de Roraima, e adota outras providências.
 
-"Art. 6' [-.] [ .] 111- Cargos de Nível Médio: Agente de Comunicação Social, Agente Sócio Geríátríco, Agente Sócio Educativo, Almaxarifé, Artesão, ' Assistente Administrativo, Desenhista, Programador de Microcomputador, Técnica em Contabilidade, Técnico em Inüaestmtura de Tecnologiiade Informação, Técnico em Secretariadoe Técnico em Turismo;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-An. 7' [.-]
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-lll - O$ Agentes Socioeducativos, cotados nas Unid;odes Socioeducatívas de Internação ou Selniliberdade do Estado de Roraima, al:uarãosclb a escala de 24 horasde trabalhopor 96 horasdc descanso,com o acréscimode {!m apoio mensal, nãa remunerado pelo período de }0 horas, (lue serão cumpridos em cursos ou apoio nas Unidades, tendo por alto o adequadocumprimento de 40 horas semanais de trabalho." (NR)
+**Art. 1°** A Lei Estadual n° 1.032, de 08 de janeiro de 2016, passa a vigorar com a seguinte redação:
 
-.Agente SociGeducütho
+"Art. 6° [...]
 
-[...]
+L.]
 
-Anexo ll Ta bela il AGENTESOCIOEDUCATIVO CLASSE/REF ! A-] NÍVEL CNM Requisitos owa {n r $$o 8$COLFijgjD.#ME l Ensino Nlédio Completo CURSOESPEC}F}C0 ATNBUiçOES GENENCAS Execui:ar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e a atividades-ftm do órgão de lotação, entre elas a atenção socíoeducativa, respeitada a formação e os regulamentos do serviço.
+III - Cargos de Nível Médio: Agente de Comunicação Social, Agente Sócio Geriátrico, Agente Sócio Educativo, Almoxarife, Artesão, Assistente Administrativo, Desenhista, Programador de Microcomputador, Técnico em Contabilidade, Técnico em Infraestrutura de Tecnologia de Informação, Técnico em Secretariado e Técnico em Turismo;
 
-.Anexo lll
+**Art. 7°** L...] [..]
 
-T:4BELA FINA\NCEIRADE ESCALONÀB{ENT0 NÍVEL MÉDIO 11-C REFE}WNCIÂ NÍVEL CLASSE { 2 3 4 5 $ 7 A 3.121,38 3.2i5,02 3.31{.47 3.4]0,82 3.513,14 3.6}8,53 3.727,0g B 3.838,89 3,954,06 4.072,68 4.t94.8$ 4.320.71 4.450.33 4,583.84 C 4.721,35 4.862.99 $.00g.88 5.159,1S 5.3]3:92 5.473,34 5.637,54 SOCIOEDUCA D 5.806,67 5.980,87 6.160,30 ã.345.30 6.535.4$ 6.73Í.52 $.933.47 TIVE E 7.141,47 7.355,72 7.576,39 7.803,68 8.037,79 8.278,92 8.527.29
+III - Os Agentes Socioeducativos, lotados nas Unidades Socioeducativas de Internação ou Semiliberdade do Estado de Roraima, atuarão sob a escala de 24 horas de trabalho por 96 horas de descanso, com o acréscimo de um apoio mensal, não remunerado pelo período de 10 horas, que serão cumpridos em cursos ou apoio nas Unidades, tendo por fito o adequado cumprimento de 40 horas semanais de trabalho." (NR) [..]
 
-"(NR)
+"Anexo I Tabela II
 
-Ai't. 2' Com a mudançade nomenclamradas Gagosde Agente Sócio Instrutor e Agente Sócia Orientador ãcam preservadosos adicionais e gratificações concedidos à caneca, assim como os direitos previdenciários, de progressão, promoção filncionai dos servidores e a tempo de serviço.
+| CARGO | CLASSE | REF. | REF. | G.O. | QUANT. | QUANT.OCUP. |
+|---|---|---|---|---|---|---|
+|  |  | INICIAL | FINAL |  |  |  |
+|  | A |  |  |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+| Agente | C | 1 | 7 | SBE/ | 618 |  |
+| Socioeducativo |  |  |  | TCP |  |  |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
 
-Art. 3' Ficam revogadas as infonnações das tabelas do Anexo 1,Tabela ll com os quantitativos dos ca'gos c discriminações referentesaos cargos de Agente Sócio Instrutor e Agente Sócia Orientador.
+I.]
 
-An. 4' Ficam mvogadas as informações das tabelas do Anexa 11,Tabela ll com os requisitos de ingresso, ah'ibuiçãH e dcscrimhações referentesaos ca'gos de Agente Sócio instmtor e Agente Sócio Orientador.
+Anexo II Tabela II
 
-Art. 5' Ficam re\ogadas m infomtaçõcs das tabelas do Anexo 111,Tabela ]]] com as informações ãinanceims e descriminações referentes aos cargos de Agente Sócio Instrutor e Agente Sócio Orientador.
+| CARGO | AGENTE SOCIOEDUCATIVO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NIVEL | CNM |
+|  |  | Requisitos para Ingresso |  |
+| ESCOLARIDADE |  | Ensino Médio Completo |  |
 
-Art. 6' Esta lei entMrá em vigor na data de sua publicação
+CURSO ESPECIFICO
 
-Palácic} Senador Flélio Campos/RR,3 .L de dezembro de 2025
+ATRIBUIÇÕES GENÉRICAS
 
-{assínauraçlen'õnl(ü) . \* J\NTONiODRNÀKIUb{ Govemador do Estado d© R.anima
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, entre elas a atenção socioeducativa, respeitada a formação e os regulamentos do serviço.
+
+1 1
+
+L.]
+
+Anexo III Tabela III
+
+TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C REFERÊNCIA
+
+| NÍVEL CARGO CLASSE |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| A |  |  | 3.121,38 3.215,02 3.311,47 3.410,82 3.513,14 3.618,53 3.727,09 |  |  |  |
+| B |  |  | 3.838,89 3.954,06 4.072,68 4.194,86 4.320,71 4.450,33 4.583,84 |  |  |  |
+| AGENTE |  |  | 4.721,35 4.862,99 S.008.88 5.159.15 5.313,92 5.473,34 5.637,54 |  |  |  |
+| MÉDIO SOCIOEDUCA D |  |  | 5.806,67 5.980,87 6.160,30 6.345,30 6.535,46 6.731,52 6.933.47 |  |  |  |
+| TIVO |  |  |  |  |  |  |
+| E |  |  | 7.141,47 7.355,72 7.576,39 7.803,68 8.037,79 8.278,92 8.527,29 |  |  |  |
+
+" (NR)
+
+**Art. 2º** Com a mudança de nomenclatura dos cargos de Agente Sócio Instrutor e Agente Sócio Orientador ficam preservados os adicionais e gratificações concedidos à carreira, assim como os direitos previdenciários, de progressão, promoção funcional dos servidores e o tempo de serviço
+
+**Art. 3º** Ficam revogadas as informações das tabelas do Anexo I, Tabela Il com os quantitativos dos cargos e descriminações referentes aos cargos de Agente Sócio Instrutor e Agente Sócio Orientador.
+
+**Art. 4º** Ficam revogadas as informações das tabelas do Anexo II, Tabela II com os requisitos de ingresso, atribuições e descriminações referentes aos cargos de Agente Sócio Instrutor e Agente Sócio Orientador.
+
+**Art. 5º** Ficam revogadas as informações das tabelas do Anexo III, Tabela III com as informações financeiras e descriminações referentes aos cargos de Agente Sócio Instrutor e Agente Sócio Orientador.
+
+**Art. 6°** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 31 de dezembro de 2025.
+
+(assinatura eletrônica)
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 239, de 12 de novembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 roíí-í.^a • TI «/-A
 
 GO 1521 BF7 99 2\* E»0 50 GABINETE DO GOVERNADOR

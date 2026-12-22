@@ -13,30 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.552, de 23 de novembro de 2021
 
-Roraima Assembleia Legislativa Q Poder do Pwo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.552,DE 23 DE NOVEMBRO DE 2021 Institui o programa Censo de Inclusão do Autismo.
+LEI N° 1.552, DE 23 DE NOVEMBRO DE 2021
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+Institui o programa Censo de Inclusão do Autismo.
 
-Art. I' Fica instituído o programaCensode Inclusão do Autismo, com os seguintesobjetivos: 1 - identificar e quantiütcar o pernil socioeconómico das pessoascom Transtorno do Espectro Autista (TEA);
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-11- criar o mapeamento dos casos; 111- desenvolver e oferecer políticas públicas voltadas às áreas de interesse;
+**Art. 1º** Fica instituído o programa Censo de Inclusão do Autismo, com os seguintes objetivos:
 
-IV - aprimorar e efetivar o atendimento clínico-psicológico das pessoascom Transtomo do Espectro Autista (TEA).
+I - identificar e quantificar o perfil socioeconômico das pessoas com Transtorno do Espectro Autista (TEA);
 
-Art. 2' Para a consecuçãodos objetivos do programa criado por esta lei, serãorealizados censos para a obtenção e organizaçãode dados como grau de TEA, a quantificação, a qualificação e a localização das pessoas com autismo.
+Il - criar o mapeamento dos casos;
 
-Art. 3' Considera-secomo pessoacom Transtorno do Espectro Autista aquelasque apresentamos seguintesquadros clínicos:
+III - desenvolver e oferecer políticas públicas voltadas às áreas de interesse;
 
-seu nível de desenvolvimento; atividades, manifestados por 11- padrõesrestritivos e repetitivos de comportamentos,interessese sensoriais incomuns; comportamentos motores ou verbais estereotipados ou por comportamentos .Au:+A n n 4qxr An
+IV - aprimorar e efetivar o atendimento clínico-psicológico das pessoas com Transtorno do Espectro Autista (TEA).
 
-excessiva aderência a rotinas e padrões de comportamento ritualizados; interesses restritos e fixos.
+**Art. 2º** Para a consecução dos objetivos do programa criado por esta lei, serão realizados censos para a obtenção e organização de dados como grau de TEA, a quantificação, a qualificação e a localização das pessoas com autismo.
 
-Art. 4' Com os dadosobtidos por meio do programacriado por esta lei, será elaboradoo Cadastro de Inclusão.
+**Art. 3º** Considera-se como pessoa com Transtorno do Espectro Autista aquelas que apresentam os seguintes quadros clínicos:
 
-Art. 5' Esta lei entra em vigor na data de sua publicação.
+1 - deficiência persistente e clinicamente significativa da comunicação e da interação sociais, manifestada por deficiência marcada de comunicação verbal e não verbal usada para interação social; ausência de reciprocidade social; falência em desenvolver e manter relações apropriadas a0 seu nível de desenvolvimento;
 
-Palácio Antânio Martins, 23 de novembro de 2021
+Il - padrões restritivos e repetitivos de comportamentos, interesses e atividades, manifestados por comportamentos motores ou verbais estereotipados ou por comportamentos sensoriais incomuns; excessiva aderência a rotinas e padrões de comportamento ritualizados; interesses restritos e fixos.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301 -380 -- Boa Vista Roraima -- Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: !!!!pg;ZZ31:!:::!çg:bd
+**Art. 4°** Com os dados obtidos por meio do programa criado por esta lei, será elaborado o Cadastro de Inclusão.
+
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 23 de novembro de 2021.
+
+Deputado EstadiASOL DADO SAMPAIO Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

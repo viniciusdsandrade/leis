@@ -13,32 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.550, de 22 de novembro de 2021
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.550, DE 22 DE NOVEMBRO DE 2021
+Estado de Roraima
 
-Instituio Dia Estadualde Combatee Prevenção da Violência contra a Pessoa Idosa, o Mês do Junho Violeta e dispõe sobre a realização anual de ações relacionadas à conscientização da violência contra o Idoso.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.550, DE 22 DE NOVEMBRO DE 2021
 
-Art. le Fica instituído o Dia Estadual de Conscientização da Violência contra a Pessoa Idosa, na data de 15 de Junho da cada ano, bem como o mês denominado Junho Violeta no mês de junho de cada ano. .=J
+Institui o Dia Estadual de Combate e Prevenção da Violência contra a Pessoa Idosa, o Mês do Junho Violeta e dispõe sobre a realização anual de ações relacionadas à conscientização da violência contra o Idoso.
 
-]')
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Em todo o Estado serão realizadas. anualmente. no mês Üle junho, o chamadoJunho Violeta,campanhascom objetivo de abordar medidaspata prevenir e identificar situações de violência, negligência e abuso contra a pesgZ)a idosa
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Parágrafoúnico. Mediantea participaçãodireta e de acordo com :ps parâmetros dos gestores, serão desenvolvidas ações de modo integrado coma)s Poderes Executivo, Legislativo e Judiciário e, fundamentalmente, com entidades' e instituições do movimento social organizado, organismos internacionais, órgêg)s governamentais e o parlamentobrasileiro,como forma de contribuirpareia conscientização sobre a violência contra a pessoa idosa.
+**Art. 1º** Fica instituído o Dia Estadual de Conscientização da Violência contra a Pessoa Idosa, na data de 15 de Junho da cada ano, bem como o mês denominado Junho Violeta no mês de junho de cada ano.
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Em todo o Estado serão realizadas, anualmente, no mês de junho, o chamado Junho Violeta, campanhas com objetivo de abordar medidas para prevenir e identificar situações de violência, negligência e abuso contra a pessoa idosa.
 
-PalácioSenador HélioCampos, 22 de novembro de 2021
+**Parágrafo único.** Mediante a participação direta e de acordo com os parâmetros dos gestores, serão desenvolvidas ações de modo integrado com os Poderes Executivo, Legislativo e Judiciário e, fundamentalmente, com entidades e instituições do movimento social organizado, organismos internacionais, órgãos governamentais e o parlamento brasileiro, como forma de contribuir para a conscientização sobre a violência contra a pessoa idosa.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima,em 22/11/2021,às eÊelfãnlca 11:09, conforme Art. 5e, Xlll, ''b'', do Decreto Ng 27.971-E/2019. r ]": /: Gr:! Q! À "Í"i\
+Palácio Senador Hélio Campos, 22 de novembro de 2021.
 
-W A autenticidade do documento pode ser conferida no endereço httos:#seLrr.aov.br/autenticar informando o código veríficador 3357665 e o código CRCOIB8EOE2. 1=.11.-C= .: \-s#=i-'f-}
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.000422 4/2021.82 3436654v2
+Governador do Estado de Roraima
 
-{"/\(=À /''~ivii/Í')Â"l'} /i {=Í'l:!€1:i/\ "Í"ivr"\ ':{,4'?Í;G«.4 {=
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 22/11/2021, às eletrónica
+
+11:09, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+242666A
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3357665 e o código CRC 01B8E0E2.
+
+13101.0004224/2021.82 3436654v2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 916, de 02 de julho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros'
 
 LEIN0 916 DE 02 DE JULHO DE 2013. jg Hg >n

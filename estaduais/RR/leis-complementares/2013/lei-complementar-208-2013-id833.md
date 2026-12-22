@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 208, de 01 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IA LE6ISU™ / RORAIHA 8HEV-2813 15:47 809133 2/2
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

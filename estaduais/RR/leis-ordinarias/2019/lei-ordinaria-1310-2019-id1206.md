@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.310, de 30 de abril de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ ESTADO DE RORAIMA Àt:lla:aria: Patri nõt io dos 13rasileit'os
 
 LEI NO1.310DE 30 DE ABRIL DE 2019

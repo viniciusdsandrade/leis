@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 22, de 25 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI NO 22 DE 25 DE NOVEMBRO DE 1992
@@ -21,7 +23,7 @@ DISPÕE SOBRE A REALIZAÇÃO DE EXAMES DE VISÃO E AUDIÇÃO PARA OS ALUNOS DA R
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam assegurados aos alunos matriculados no primeiro grau da rede de ensino público exames de visão e audição.
+**Art. 1º** - Ficam assegurados aos alunos matriculados no primeiro grau da rede de ensino público exames de visão e audição.
 
 Parágrafo Onico - O Poder Executivo regulamentará so bre a realização desses exames, que deverão ser realizados durante o primeiro semestre letivo.
 

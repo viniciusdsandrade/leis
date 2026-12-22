@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 237, de 01 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 00150 7 DP-99 1/ \* J0 3O GABINETE DO GOVERNADA"' üvCtí? G£RAi.
 
 LEIN0 237 de 01 de dezembro de 1999.

@@ -13,34 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.995, de 01 de julho de 2024
 
-Estado de Roraima "Amazõnia: patrímânio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.995, DE l9 DE JULHO DE 2024
+Estado de Roraima
 
-Dispõe sobre a transparência acerca da quantidade de nitrato presente na água potável ofert.adaà populaçãode Roraima,e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sancione a seguinte Lei:
+LEI Nº 1.995, DE 1º DE JULHO DE 2024.
 
-Art. IP A empresaconcessionária do serviçode tratamentoe abastecimento de água potávelno estadode Roraimafica obrigadaa dar transparência acercada quantidadede nitrato presentena águaofertadaà população.
+Dispõe sobre a transparência acerca da quantidade de nitrato presente na água potável ofertada à população de Roraima, e dá outras providências.
 
-$ 1g A publicidade deve contemplar os níveis medidos no mês vigente, sendo que os dados referentes aos meses anteriores devem permanclcer públicos no endereço da concessionária na rede mundial de computadores para fins de controle.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2g A divulgação deve ser realizada de maneira auditável, de modo a permitir que os órgãos públicos de controle e de gestão ambiental po!;samverificar a autenticidade dos dados.
+**Art. 1º** A empresa concessionária do serviço de tratamento e abastecimento de água potável no estado de Roraima fica obrigada a dar transparência acerca da quantidade de nitrato presente na água ofertada à população.
 
-Art. 2e A partir da data de publicação desta Lei, a empresa concessionária do serviço de tratamento e abastecimento de áç;ua potável de Roraima tem o prazo de 90 dias para se adequar às suas determinações.
+**§ 1º** A publicidade deve contemplar os níveis medidos no mês vigente, sendo que os dados referentes aos meses anteriores devem permanecer públicos no endereço da concessionária na rede mundial de computadores para fins de controle.
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**§ 2º** A divulgação deve ser realizada de maneira auditável, de modo a permitir que os órgãos públicos de controle e de gestão ambiental possam verificar a autenticidade dos dados.
 
-PalácioSenador Hélio Campos/RR, le de julho de 2024
+**Art. 2º** A partir da data de publicação desta Lei, a empresa concessionária do serviço de tratamento e abastecimento de água potável de Roraima tem o prazo de 90 dias para se adequar às suas determinações.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-© Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01Jr07/2024, às 20:17, conforme Art. 5e, Xlll, ''b'', do Decreto Ng 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 
-Lei C[rd[nària C,\$P: CIVIL/D.QTL/LEGISLATIVO ] 3478(}73 $E[ j:3]0g .QÕC)1460/2(}24,90/Pg
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W A autenticidade do documento pode ser conferida no endereço informando o códiçlo verificador 13374245 e o código CRC B47COECO.
+Governador do Estado de Roraima
 
-13101.000146 0/2024.gO 13478073v2
+Documento assinado eletronicamente por Antonio sei.
 
-Le[ Ordinária CASA CiVi[/DÀTL/í.EG]$LÂTiVO ] 13478073 SEI 13101 .CIC)01460/2024.91)/!)g. 2
+Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletronica
+
+20:17, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478073 SEI 13101.0001460/2024,90/ pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código i verificador 13374245 e o código CRC B47C0ECO.
+
+13101.0001460/2024.90 13478073v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478073 SEI 13101.0001460/2024.90/ pg.2

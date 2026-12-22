@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.247, de 01 de setembro de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.247, DE I' DE SETEMBRO DE 2025
+Estado de Roraima
 
-Dispõesobre a prorrogaçãoe a convaliclaçãoda isenç-ãode ICMS nas operações internas e interestaduais com pira.rucu e tambaqui criados em cativeiros.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.247, DE 1º DE SETEMBRO DE 2025.
 
-Art. ]e Fica prorrogada, até 3]. de julho de 2027, nos termosllüo Convênio ICES ne 03. de 9 de janeiro de 2025, que revigora, prorroga, altera e convalida disposições do Convênio [CMS nQ 76, de ].8 de setembro de 199ê:Êa isenção do ICES incidente sobre as operações internas e Interestaduais com pirarucu e tambaqui criados em cativeiro, prevista no inciso LXXVlll-A do art. lg do Anexo l do Regulamento do ICMS do Estado de Roraima, aprovado pelo DecrelEo Estadual ne 4.335-E, de 3 de agosto de 2001
+Dispõe sobre a prorrogação e a convalidação da isenção de ICMS nas operações internas e interestaduais com pirarucu e tambaqui criados em cativeiros.
 
-Art. 2e Ficaconvalidada fruição do benefíciofiscal (ie que trata o artigo anterior, no periódo de le de janeiro de 2025 até a data de publicaçãoda ratificação nacional do Convênio ICMSne 03, de 9 de janeiro de 2025.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3Q O disposto nesta Lei não autoriza a restituiçãoou compensação de valores já recolhidos salvo em caso de pagamento ern duplicidade.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei: 1E
 
-Art. 4e Esta Lei entra em vigor na data de sua publicaçlão,produzindo efekos retroativos a partir da publicaçãoda ratificação nacional do Convênio ICES ne 03, de 9 dejaneiro de 2025.
+**Art. 1º** Fica prorrogada, até 31 de julho de 2027, nos termos do Convênio ICMS n° 03, de 9 de janeiro de 2025, que revigora, prorroga, altera e convalida disposições do Convênio ICMS nº 76, de 18 de setembro de 1998, a isenção do ICMS incidente sobre as operações internas e interestaduais com pirarucu e tambaqui criados em cativeiro, prevista no inciso LXXVIII-A do art. 1º do Anexo I do Regulamento do ICMS do Estado de Roraima, aprovado pelo Decreto Estadual n° 4.335-E, de 3 de agosto de 2001.
 
-Palácio Senador Hélio Campos/RR, I' de setembro de 2Ci25
+**Art. 2º** Fica convalidada a fruição do benefício fiscal de que trata o artigo anterior, no período de 1º de janeiro de 2025 até a data de publicação da ratificação nacional do Convênio ICMS nº 03, de 9 de janeiro de 2025.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** O disposto nesta •Lei não autoriza a restituição ou compensação de valores já recolhidos, salvo em caso de pagamento em duplicidade.
 
-a Documento assinado eletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 01/09/2025 as
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos retroativos a partir da publicação da ratificação nacional do Convênio ICMS n° 03, de 9 de janeiro de 2025.
+
+Palácio Senador Hélio Campos/RR, 1° de setembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio aceinatia Denarium, Governador do Estado de Roraima, em 01/09/2025, às 1 eletrónica J 19:58, conforme Art. 5º, XIII, "b" '", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18849857 e 0 código CRC 386E5DOE.
+
+22101.000398/2025.45 19059297V2

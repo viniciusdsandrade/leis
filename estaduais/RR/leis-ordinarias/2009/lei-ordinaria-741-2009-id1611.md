@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 741, de 22 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 o^-^yí-l
 
 LEI N° 741 DE 22 DE SETEMBRO DE 2009. os

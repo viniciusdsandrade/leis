@@ -13,56 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.990, de 10 de junho de 2024
 
-@g$gx. ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA lãi11121=::=i:e!::E'"'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.990, DE 10 DE JUNHO DE 2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mall Roraima Assembleia Legislativ o poder de
 
-Dispõe sobre a política estadual do exercício da telemedicina, como fonna de serviços médicos mediados por itecnologias de comunicação.
+LEIN. 1.990, DE 10 DE JUNHO DE 2024
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.4-IMA promulga, nos termos do g 8' do art. 43 da Constituição Estadual a seguinte lei, resulltante de prometo vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento est:adual:
+Dispõe sobre a política estadual do exercício da telemedicina, como forma de serviços médicos mediados por tecnologias de comunicação.
 
-Art. I' Esta Lei institui a política estadual de modemização do sistemapúblico de saúdee tem como objetivo a implantaçãode tecnologiasdigitais para prática da medicinana assistência, educação, pesquisa, prevenção de doenças e lesões, gestão c promoção de a saúde
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-Art. 2' Entende-sepor telemedicinaa prestaçãoremota de serviçosmédicosde saúdepor meio de recursos tecno1(5gicose de telecomunicações, em conformidade com.as disposições constantesna Resolução n' 2.3 14, de 20 de abril de 2022, do Conselho Fedeml de Medicina.
+**Art. 1°** Esta Lei institui a política estadual de modernização do sistema público de saúde e tem como objetivo a implantação de tecnologias digitais para prática da medicina na assistência, educação, pesquisa, prevenção de doenças e lesões, gestão e promoção de saúde.
 
-Art. 3' A Política Estadualde Modemizaçãodo Sistema Público de Saúdeterá como diretrizes :
+**Art. 2°** Entende-se por telemedicina a prestação remota de serviços médicos de saúde por meio de recursos tecnológicos e de telecomunicações, em conformidade com as disposições constantes na Resolução n° 2.314, de 20 de abril de 2022, do Conselho Federal de Medicina.
+
+**Art. 3º** A Política Estadual de Modernização do Sistema Público de Saúde terá como diretrizes:
 
 1 - ampliação do acesso à saúde por meio do uso de tecnologias de informação e comunicação;
 
-11 - realização de teleatendimentos nas modalidades dispostas na Resoluçêion' 2.314, de 2022, do Conselho Federal de Medicina;
+II - realização de teleatendimentos nas modalidades dispostas na Resolução n° 2.314, de 2022, do Conselho Federal de Medicina;
 
-111- aprimoramentoda qualidadee eficiência dos serviçosde saúdepor meio do uso de tecnologias de informação e comunicação;
+III - aprimoramento da qualidade e eficiência dos serviços de saúde por meio do uso de tecnologias de informação e comunicação;
 
-IV - promover a interação e a cooperação entre as instituições de saúdedo e:atado,por meio da troca de informações e compartilhamento de recursos tecnológicos;
+IV - promover a interação e a cooperação entre as instituições de saúde do estado, por meio da troca de informações e compartilhamento de recursos tecnológicos;
 
-V - garantir a segurança e privacidade dos dados pessoais e de saúde dos usuários dos serviços de telemedicina, em conformidade com a Lei n' 13.709, de 14 de aÊlostode 2018
+V - garantir a segurança e privacidade dos dados pessoais e de saúde dos usuários dos serviços de telemedicina, em conformidade com a Lei n° 13.709, de 14 de agosto de 2018 -
 
-Lei Geral de Proteçãode Dados Pessoais(LGPD), e Lei n' 12.965,de abril de 2014 -- Marco Civil da Internet.
+Lei Geral de Proteção de Dados Pessoais (LGPD), e Lei n° 12.965, de abril de 2014 - Marco Civil da Internet.
 
-Art. 4' Para cumprimento e implementação da Política Estadual de Modemização do Sistema Público de Saúde, serão adotadas as seguintes medidas:
+**Art. 4º** Para cumprimento e implementação da Política Estadual de Modernização do Sistema Público de Saúde, serão adotadas as seguintes medidas:
 
-1 - desenvolvimento de estratégias para ampliar o acessoaos serviços de telemedicina em áreas remotas do estado, de forma a priorizar a pemlanência do munícipe em sua localidade, requerendo seu deslocamento quando impossível ou necessáriasua vinda até a unidade desaúde;
+1 - desenvolvimento de estratégias para ampliar o acesso aos serviços de telemedicina em áreas remotas do estado, de forma a priorizar a permanência do munícipe em sua localidade, requerendo seu deslocamento quando impossível ou necessária sua vinda até a unidade de saúde;
 
-11 - estabelecimentode parcerias com instituições públicas e privadas para a oferta de serviços de telemedicina;
+II - estabelecimento de parcerias com instituições públicas e privadas para a oferta de serviços de telemedicina;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
+ASSEMBLEIA LEGISLAIVA DO ESTADO DE RORAM MAIl Roraima Roraima Assembleia Legislativ
 
-@ gK. ASSEMBLEIA LEGisi.ATavA no ESTADO nE RORAiMA Íil.;iÍI !::=EU:rna
-
-111- desenvolver mecanismos técnicos e estratégiasorganizacionais de qualiHlcaçãoda força de trabalho para prática da telemedicina, estimular e viabilizar a fclmlação, educação permanente e continuada dos profissionais;
+III - desenvolver mecanismos técnicos e estratégias organizacionais de qualificação da força de trabalho para prática da telemedicina, estimular e viabilizar a formação, educação permanente e continuada dos profissionais;
 
 IV - implantação de protocolos clínicos para a prestação dos serviços de telemedicina, estabelecendo o fluxograma adequado para os atendimentos;
 
-V - apoiar e estimular a adição da telemedicina como estratégia de expansão, consolidação e qualificação da Atenção Básica;
+V - apoiar e estimular a adoção da telemedicina como estratégia de expansão, consolidação e qualificação da Atenção Básica;
 
-VI - estabelecermecanismos de autoavaliação, controle, regulação e acompanhamento dos resultados alcançados pelas ações da telemedicina na Atenção Básica;
+VI - estabelecer mecanismos de autoavaliação, controle, regulação e acompanhamento dos resultados alcançados pelas ações da telemedicina na Atenção Básica;
 
-Vll - estabelecimentode normas e padrões técnicos para implementaç;ãode serviços de telemedicina;
+VII - estabelecimento de normas e padrões técnicos para implementação de serviços de telemedicina;
 
-Vlll - disponibilização de campanhas informativas para conscientização e divulgação dos serviços de telemedicina disponibilizados.
+VIII - disponibilização de campanhas informativas para conscientização e divulgação dos serviços de telemedicina disponibilizados.
 
-Art. 5' Esta lei entra em vigor após decorrido 60 (sessenta)dias da data de sua publicação oficial..
+**Art. 5º** Esta lei entra em vigor após decorrido 60 (sessenta) dias da data de sua publicação oficial..
 
-Palácio Antõnio Augusto Martins, ll 0 de junho de 2024
+Palácio Antônio Augusto Martins, 10 de junho de 2024.
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. Fonc(ç}5) 4009-5500/5501 ALE-RR na internet: https;//a].rr.leg.br/.
+Deputado Estaca SOLDADO SAMPAIO
+
+Presidente da Assemo ia Legislativa do Estado de Roraima

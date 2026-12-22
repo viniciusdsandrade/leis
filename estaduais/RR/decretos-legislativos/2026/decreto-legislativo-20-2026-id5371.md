@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 20, de 09 de junho de 2026
 
-ASSTMBI,EiA LEGiSLAnvA DO ESTADO DE nORAIMA Êjjljnoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.020/2026
+Roraima Astembleia Legislativa
 
-Concede a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, a Luiz Aimberê Soares de Freit:as.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo
+DECRETO LEGISLATIVO N. 020/2026
 
-Art. I' Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao senhor Luiz Aimberê Soares de Frestas, nos termos do Decreto LeÍgislativo n' 019: de 25 de agosto de 2009.
+Concede a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, a Luiz Aimberê Soares de Freitas.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao senhor Luiz Aimberê Soares de Freitas, nos termos do Decreto Legislativo n° 019, de 25 de agosto de 2009.
 
-Palácio Antõnio Augusto Martins, 09 de junho de 2026
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
 
-Praçado Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista -- Roraim: Brasil. Fine(95) z}009-5500/5501 ALE-RR na internet: https:/7al.rr.leg.br/
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
+
+Deputado Estadual JORGE EVERTON
+
+Presidente em e da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

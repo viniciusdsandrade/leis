@@ -13,26 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 107, de 21 de outubro de 2025
 
-9K ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA 1111181 ==wlma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.107/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (2 Roraima Assembleia Legislativa → O pados da Pare
+
+DECRETO LEGISLATIVO N. 107/2025
 
 Concede a comenda Orgulho de Roraima às terapeutas ocupacionais e fisioterapeutas do estado de Roraima, e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o sí3guinteDecreto Legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Flesolução n. 10, de 08 de abril de 2009 às terapeutas ocupacionais e âlsioterapeutas do estado -cieRoraima, em reconhecimento aos relevantes serviços prestados à sociedade roraimense, a seguir descritas:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Bruna do Socono Dourado Garcia -- terapeuta ocupacional; 11- Elisia Sampaio Aguiar -- terapeuta ocupacional;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009 às terapeutas ocupacionais e fisioterapeutas do estado de Roraima, em reconhecimento aos relevantes serviços prestados à sociedade roraimense, a seguir descritas:
 
-111- Tuyany Vasconcelos -- terapeuta ocupacional;
+1 - Bruna do Socorro Dourado Garcia - terapeuta ocupacional;
 
-IV - Dayanne Farias -- Êlsioterapeuta; e
+II - Elisia Sampaio Aguiar - terapeuta ocupacional;
 
-V - Deisilene Bruto de Figueiredo -- Êlsioterapeuta
+II - Tuyany Vasconcelos - terapeuta ocupacional;
 
-Art. 2' Este decreto legislativo entra em vigor na data de suapublicaçiio
+IV - Dayanne Farias - fisioterapeuta; e
 
-Palácio Antânio Augusto Martins, 21 de outubro de 2025
+V - Deisilene Brito de Figueiredo - fisioterapeuta.
 
-Praçado CentroCívico, 202-- Centro-- CEP69301-380 -- Boa Vista-- Roraima-- Brasil. Fone (95) 4009-5500/550
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-ALE-RR na internet: !UDs://al.rr.lcg.br/.
+Palácio Antônio Augusto Martins, 21 de outubro de 2025.
+
+Deputado Estonal SOLDADO SAMPAIO
+
+Presidente da Ass ›leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/

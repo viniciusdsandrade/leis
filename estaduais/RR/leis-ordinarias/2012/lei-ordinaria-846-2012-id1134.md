@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 846, de 18 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 846 DE 18 DE JANEIRO DE 2012.

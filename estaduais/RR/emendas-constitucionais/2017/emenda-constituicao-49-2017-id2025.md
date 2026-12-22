@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 49, de 06 de abril de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \ 1 .\ /1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE R( )RAfMA ,W •' 1, .\lnazIiia Patrimônio dos Bi'asileiiis A,SFMRI FIA
 
 EMENDA CONSTITUCIONAL N° 049/17.

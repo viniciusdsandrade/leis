@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 259, de 14 de abril de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembléia Legislativo do Estado de Roraima tf Protocolado em OálOé jOO As-/,6.Ji8. $JT min
 
 GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"

@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.186, de 28 de abril de 2025
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM[A n LEIN.2.186,DE28DE ABRIL DE2025
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Disciplina o fornecimento de medicamentos à base de canabidiol (CBD) às pessoas com Transtorno de Espectro Autista - TE.4., pelo sistema público de saúde.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] Roraima Assembleia Legislativa
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADODE ROjiAIMA promulga,nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de prometovetado pelo Governador do Estado de Roraima e veto rdeitado pelo parlamento estadual:
+LEI N. 2.186, DE 28 DE ABRIL DE 2025
 
-Art. I' Torna obrigatório o fomecimento de medicamentos à base de substância ativa canabidiol (CBD) para as pessoascom Transtorno do Espectro Autista, no âmbito do sistema público desaúde.
+fornecimento de
 
-Art. 2' O medicamento deverá ser prescrito por médico devidamente habilitado nos termos das normas da Agência Nacional de Vigilância Sanitária (ANVISA) e do Conselho Federal de Medicina (CFM).
+medicamentos à base de canabidiol (CBD) às pessoas com • Transtorno de Espectro Autista - TEA, pelo sistema público de saúde.
 
-Art. 3' Os procedimentos administrativos para acessoaos medicamentos serão deÊlnidospela Secretariade Estado de Saúdeno prazo máximo de 180 dias apósa publicaç.ãodestaLei.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8° do art. 43 da Constituição Estadual a seguinte Lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual
 
-Art. 4' Esta Lei entra em vigor na data de sua publiclação
+**Art. 1º** Torna obrigatório o fornecimento de medicamentos à base de substância ativa canabidiol (CBD) para as pessoas com Transtorno do Espectro Autista, no âmbito do sistema público de saúde.
 
-Palácio Antânio Augusto Martins, 28 de abril de 2025
+**Art. 2°** O medicamento deverá ser prescrito por médico devidamente habilitado nos termos das normas da Agência Nacional de Vigilância Sanitária (ANVISA) e do Conselho Federal de Medicina (CFM).
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.
+**Art. 3°** Os procedimentos administrativos para acesso aos medicamentos serão definidos pela Secretaria de Estado de Saúde no prazo máximo de 180 dias após a publicação desta Lei.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+dual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

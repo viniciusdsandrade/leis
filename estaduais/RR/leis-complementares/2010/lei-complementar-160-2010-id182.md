@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 160, de 04 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE ROR/UMA "Amazónia: Patrimônio dos Brasileiros"
 
 09:133 851512818 : 8385 IISSOKEIR LEIISIRTIVNINIE

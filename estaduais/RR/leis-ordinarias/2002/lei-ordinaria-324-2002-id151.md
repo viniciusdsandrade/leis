@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 324, de 18 de janeiro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEIN0 «3247-F de 18 de janeiro de2002.

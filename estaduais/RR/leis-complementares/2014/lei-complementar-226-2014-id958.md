@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 226, de 04 de abril de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 BSSEIfiLElP lEBiSLRTiUA / RORPIHfl \*4-fi8R-2814 11:38 889573 2/2
 
 "Amazona: Patrimônio dos BrasBcmos"
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 Art. Io O inciso I, do §2°, do artigo 12 da Lei Complementar n° 81, de 10 de novembro de 2004, passa a vigorar com a seguinte redação:
 
-**Art. 12.** [...]:
+**Art. 1º.** [...]:
 
 § 2o O Estado-Maior-Geral será assim organizado:
 

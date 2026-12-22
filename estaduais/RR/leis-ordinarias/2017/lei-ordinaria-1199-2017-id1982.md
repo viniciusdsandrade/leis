@@ -13,86 +13,155 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.199, de 24 de julho de 2017
 
-GOVERNODERORAIMA 'Amazõnia: Patfimânio dos Boas eiras"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.199 DE 24 DE .JULHO DE 2017
+0be ores h
 
-Fixa o Eíetivo da Polícia Militar do Estado de Roraima e dá outras providências.
+GOVERNO DE RORAIMA
 
-A GOVERNAM)ORADO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+"Amazônia: Patrimônio dos Brasileiros"
 
-Art. I' O Efetivo da PolíciaMilitar do Estadode Roraimapassaa serfixado em 3.500 (três mil e quinhentos) homens e mulheres, distribuídos entre seus respectivos Quadros, de acordo com a Lei Complementar n' 194, de 13 de f'evereiro de 2012.
+LEI N° 1.199 DE 24 DE JULHO DE 2017
 
-$ 1' - Incluem-se na contagem do número fixado no caput deste artigo, os policiais militares do Estado de Rotaima e os policiais militares do Ex-Territól'io Federal de Roraima por força de dispositivo constitucional.
+Fixa o Efetivo da Polícia Militar do Estado de Roraima e dá outras providências.
 
-$ 2' - O Quadro de Distribuição de Efetivo - QDE será disposto conforme segueno
+A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Anexo União desta Lei.
+**Art. 1°** O Efetivo da Polícia Militar do Estado de Roraima passa a ser fixado em 3.500 (três mil e quinhentos) homens e mulheres, distribuídos entre seus respectivos Quadros, de acordo com a Lei Complementar n° 194, de 13 de fevereiro de 2012.
 
-Art. 2' Serão obedecidas nos casos de promoções, os interstícios e demais critérios e condições estabelecidasna legislação especíâca de promoção de Oficias e Praças da Polícia Militar do Estado de Roraima.
+$ 1° - Incluem-se na contagem do número fixado no caput deste artigo, os policial: militares do Estado de Roraima e os policiais militares do Ex-Território Federal de Roraima por força de dispositivo constitucional.
 
-Parágrafo União - Nas pronaoções no âmbito /n/e//zacorporís,participarãoem igualdade de condições no picençhimento do QDE, obedecidas os requisitos c 'demais normas legais, os policiais militares do Estadode Roraima e os policiais militares do Ex-Território Federal de Roraima. (NR)
+**§ 2º** - O Quadro de Distribuição de Efetivo - QDE será disposto conforme segue no Anexo Unico desta Lei.
 
-Art. 3" -- O preenchimento dos cargos na carteira inicial na PolíciaMilitamdê Rorailna PMRR, se dará conforme regra Estatutária da Corporação.
+**Art. 2º** Serão obedecidos nos casos de promoções, os interstícios e demais critérios e condições estabelecidas na legislação específica de promoção de Oficias e Praças da Polícia Militar do Estado de Roraima.
 
-Art. 4' -- Fica autorizado o ingresso anua]nlente de no mínimo ] 00 (cem) SoldadÉiji PM na Polícia Militar de Roraima - PMRR, observadoo limite de vagas e a capacidadeeconâiniéê e $mançeirado Estado de Roraima.
+Parágrafo Único - Nas promoções no âmbito interna corporis, participarão em igualdade de condições no preenchimento do QDE, obedecidos os requisitos e demais normas legais, os policiais militares do Estado de Roraima e os policiais militares do Ex-Território Federal de Roraima. (NR)
 
-Art. 5' - As despesas cona a execução desta Lei correrão por conta das dotaçi:içs próprias consignadasno orçamento da Polícia Militar do Estado de Roraima.
+**Art. 3°** - O preenchimento dos cargos na carreira inicial na Polícia Militar de Roraima - PMRR, se dará conforme regra Estatutária da Corporação.
 
-J
+**Art. 4°** - Fica autorizado o ingresso anualmente de no mínimo 100 (cem) Soldados PM na Polícia Militar de Roraima - PMRR, observado o limite de vagas e a capacidade econômica e financeira do Estado de Roraima.
 
-E.XI
+**Art. 5º** - As despesas com a execução desta Lei correrão por conta das dotações próprias consignadas no orçamento da Polícia Militar do Estado de Roraima.
 
-Palácio Senador Hélio Can i)os I'raça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vigia-RR -- Bi asil 1:1''Í
+Praça do Centro CiPielsin CaP: 6H60 - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-E-mail.: gabinete {@gabgox/.rr.gov.br à, Pane/Fax: (95) 2121 7930/ 2121 7932
+:-mail.: gabinete @gabgov.rr.gov.bi Fone/Fax: (95) 21217930 / 2121793:
 
-GOVERNO DE RORAIMA "Âmaz6nia: Património dü$ 8rasii iras"
+3024 a00
 
-Art. 6' -- Revogam-se as Leis anteriores que disptlnham sobre as distribuições dos Quadros de Efetivos da Polícia Militar de Roraima, tais quais: Lei n' 345, de 27 de setembrode 2002; Lei n' 904, de 23 de maio de 2013 e Lei 969, de 04 de abri] de 20]4.
+GOVERNO DE RORAIMA
 
-a 30 de junho de 201 7. (NR) Lei entra em vigor na data de sua publicação, retroagindo seus efeitos
+"Amazônia: Patrimônio dos Brasileiros"
 
-Palácio Senador l-hélio Campos/RR, 24 de julho de 2017
+**Art. 6°** - Revogam-se as Leis anteriores que dispunham sobre as distribuições dos Quadros de Efetivos da Polícia Militar de Roraima, tais quais: Lei n° 345, de 27 de setembro de 2002; Lei n° 904, de 23 de maio de 2013 e Lei 969, de 04 de abril de 2014.
 
-SUELY CAMPOS Govemadora do Estado de Roraima
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 30 de junho de 2017. (NR)
 
-Pa:ócio Senador Hélio Catnpos Praça do Cciltto Cívico s/no - CEP: 69.30 1-380 -'Boa Vista-fiR Bi'anil E-mail.: gabincte@gabgov.rr.gov.br Pane/Fax: (95)2 1217930/21217932
+Palácio Senador Hélio Campos/RR, 24 de julho de 2017.
 
-GOVERNO DE RORAIMA Amazõnia: Património dos 8rasiieiras
+Sampaos
 
-ANEXOUNICO QUADRODEDISTRIBUIÇÃODO EFETIVO DA POLICIA MILITAR DO ESTADO DE liORAIMA EFETIVO DE 3.500(TRÊSMIL E QUINHETOS) POLICIAIS MILITARES
+SUELY CAMPOS
 
-NOVAOISTRIBUIÇÃO TETA,APOR t-QUADK00Z POSto DIVAGAS QUADRO 0:FÍ:CIÁÍS CMTietRÃt CORONELOOCPM 10
+Governadora do Estado de Roraima
 
-a) QUAL)RO i)E TENENTE CORONEL 18 OFICIAIS QOCPm COM BATENTES MAJORQOCPM 22 POLICIAIS CAPiTÃOQOCpm 30 MILITARES - QOC I' TENENTE QOC PM 40 PM 2" TENENTE QOC PM
+Palácio Senador Hélio Campos
 
-b)QUAnKO CORONELQCOPM 02 COM ELEMENTAR DE TENENTE CORONEL OFICIAISPOLICIAIS iCOPM MILITARES-QOC MAJORQCOPM 14 PM ÇA?!TÃOQcoP»i 20 1" TENENTE OCO PM 30 !=..!BHÇNJK QCO PM 34
+Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-c)QUADRODE CORONELQOSPM 01 OFICIAISDESAÜDE TENENTECORONEL 0] POLICIAIS QosPm 30 MILITARES-Qos NIAJOROOSPM 04 PM CAPITÃO OOS PM 06 I' TENENTE OOSPM 08 2:..!yNENTE QOS PbI 10
+E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-ó)QUAOKonE TENENTE CÕkÓN:EL 01 OFICIAISMÜSICOS pOMPa POLICIAIS .M4JOKQowpw Q2 21 MILITARES - QOM CAPiVÃOQOMPNI 04 PM !" TENENTE QOM PM 06 ;: TENENTE QOM PM Q8
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-e)QUAL)RO cÀÉifÃÕÕÊlã'FM' 4 ESPECIAL DE l"TENENTEOEOPM 15 OFICIAISPOLICIAIS Z'TKUEnTEQKopu 25 44 MiLiTAKKS-QEO PM
+ANEXO ÚNICO QUADRO DE DISTRIBUIÇÃO DO
 
-DQUADRODE OFICIAIS CAPELÃES 2. TENENTE QOCap PM 2
+EFETIVO DA POLICIA MILITAR DO ESTADO DE RORAIMA EFETIVO DE 3.500 (TRÊS MIL E QUINHETOS) POLICIAIS MILITARES
 
-MILITARES - QQCa
+|  |  | NOVA DISTRIBUIÇÃO | TOTAL POR |
+|---|---|---|---|
+| 1 - QUADRO DE | POSTO | DE VAGAS | QUADRO |
+| OFICIAIS |  | CMT GERAL |  |
+|  | CORONEL QOC PM | 10 |  |
+| a) QUADRO DE | TENENTE CORONEL | 18 |  |
+| OFICIAIS | QOC PM |  |  |
+| COMBATENTES | MAJOR QOC PM | 22 | 161 |
+| POLICIAIS | CAPITÃO QOC PM | 30 |  |
+| MILITARES - QOC | 1° TENENTE QOC PM | 40 |  |
+| PM | 2° TENENTE QOC PM | 41 |  |
+| b) QUADRO | CORONEL QCO PM | 02 |  |
+| COMPLEMENTAR DE | TENENTE CORONEL | 10 |  |
+| OFICIAIS POLICIAIS | ICO PM |  | 110 |
+| MILITARES - QOC | MAJOR QCO PM | 14 |  |
+| PM | CAPITÃO OCO PM | 20 |  |
+|  | 1° TENENTE QCO PM | 30 |  |
+|  | 2° TENENTE OCO PM | 34 |  |
+| c) QUADRO DE | CORONEL QOS PM | 01 |  |
+| OFICIAIS DE SAÚDE | TENENTE CORONEL | 01 |  |
+| POLICIAIS | QOS PM |  | 30 |
+| MILITARES - QOS | MAJOR QOS PM | 04 |  |
+| PM | CAPITÃO QOS PM | 06 |  |
+|  | 1° TENENTE QOS PM | 08 |  |
+|  | 2° TENENTE QOS PM | 10 |  |
+| d) QUADRO DE | TENENTE CORONEL | 01 |  |
+| OFICIAIS MÚSICOS | 0OM PM |  |  |
+| POLICIAIS | MAJOR QOM PM | 02 | 21 |
+| MILITARES - QOM | CAPITÃO QOM PM | 04 |  |
+|  | 1° TENENTE QOM PM | 06 |  |
+|  | 2° TENENTE QOM PM | 08 |  |
+| e) QUADRO | CAPITÃO QEO PM |  |  |
+| ESPECIAL DE | 1° TENENTE QEO PM |  |  |
+| OFICIAIS POLICIAIS | 2° TENENTE QEO PM | 25 |  |
 
-Palácio Set adot' l-hélio Campos Praçado Ccntío Cívico s/n' - CEP:69.301-380 - Boa Vista-ltR -- Brasil E-mail.: gabinete (@gabgov.rr.gov.br cone/Fttx:(95} 21217930/2]217932
+MILITARES - QEO
 
-GOVERNODERORAIMA Amazõnia: Património dos Brasileiros
+PM
 
-ií :QUAL)KO; Dli PRAÇAS GRADUAÇÃO NOVA OISTRIBUIÇÃO
+1) QUADRO DE OFICIAIS CAPELÃES POLICIAIS 2° TENENTE QOCap PM 2 2 MILITARES - QOCap
 
-CMT GERi#Ü SUBTENENTE OPC PM 70 a)QUADRODE i"SAKCENTOOPCPM 90 PRAÇAS 2"SARGENTOOPCPM 110 COMBATENTES 3'SARGENTOQPCPM !60 2.115 POLICIAIS 163 Ç4BOQPCPM MILITARES - QPC SOLDADO QPC PM I\* 1522 PM CLASSE
+Palácio Senador Hélio Campos
 
-b)QUAOK00E SUBTENENTE OPS PM 02 PRAÇASDESAÜDE I' SARGENTO 0PS PM 03 POLICIAIS 2"SARGENTOQPSPM 05 30 MILITARES - QPS PM 3'SARÇENTOQPSPM 20
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-c)QUADRODE SUBTENENTE QPM PM 08 PRAÇAS MÚSICOS POLICIAIS MILITARES - QPM PM I' SARGENTO QPM PM ]2 102 2' SARGENTO QPM PM 13
+E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
-3' SARGENTO QPM PM 14 CABO QPM PM 16 soLnAnoQPMPMi' 39 CLASSE
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-ó)QUAnKO SUBTENENTE QEP PIU 45 ESPECIALDE I'SARGENTOQEPPM 90 PRAÇASPOLICIAIS 885 2" SARGENTO QEP PM 180 MILITARES - QEP PM 3' SARGENTOQEPPM 270 CABO EP PM 300 EFETIVOTOTAL 3.500
+II - QUADRO DE
 
-Palácio Senltdo!' l-hélioC:ami)os í'raça do Centro Cívico s/na- CEP: 69.301-380 - 'Boa Vista-RR Brasal E-mail. : gzlbinete@gabgov.rr.gov.br Fode/Fax:(95) 2t2] 7930/ 212: 7932
+| PRAÇAS | GRADUAÇÃO | NOVA DISTRIBUIÇÃO |  |
+|---|---|---|---|
+|  |  | DE VAGAS |  |
+|  |  | CMT GERAL |  |
+|  | SUBTENENTE QPC PM | 70 |  |
+| a) QUADRO DE | 1° SARGENTO QPC PM | 90 |  |
+| PRAÇAS | 2° SARGENTO QPC PM | 110 |  |
+| COMBATENTES | 3° SARGENTO QPC PM | 160 | 2.115 |
+| POLICIAIS | CABO QPC PM | 163 |  |
+| MILITARES - QPC | SOLDADO QPC PM 1" | 1522 |  |
+| PM | CLASSE |  |  |
+| b) QUADRO DE | SUBTENENTE QPS PM | 02 |  |
+| PRAÇAS DE SAÚDE | 1° SARGENTO QPS PM | 03 |  |
+| POLICIAIS | 2° SARGENTO QPS PM | 05 | 30 |
+| MILITARES - QPS PM | 3° SARGENTO QPS PM | 20 |  |
+| c) QUADRO DE | SUBTENENTE QPM PM | 08 |  |
+| PRAÇAS MÚSICOS |  |  |  |
+| POLICIAIS |  |  |  |
+| MILITARES - QPM |  |  |  |
+| PM |  |  |  |
+|  | 1" SARGENTO QPM PM | 12 | 102 |
+|  | 2° SARGENTO QPM PM | 13 |  |
+|  | 3° SARGENTO QPM PM | 14 |  |
+|  | CABO QPM PM | 16 |  |
+|  | SOLDADO QPM PM 1ª | 39 |  |
+|  | CLASSE |  |  |
+| d) QUADRO | SUBTENENTE QEP PM | 45 |  |
+| ESPECIAL DE | 1" SARGENTO QEP PM | 90 |  |
+| PRAÇAS POLICIAIS | 2° SARGENTO QEP PM | 180 | 885 |
+| MILITARES - QEP |  |  |  |
+| PM | 3° SARGENTO QEP PM | 270 |  |
+|  | CABO QEP PM | 300 |  |
+|  | EFETIVO TOTAL |  | 3.500 |
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil :-mail.: gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793

@@ -13,27 +13,33 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 16, de 29 de abril de 2025
 
-©$lBigX ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA IÍlliii !=i=ie1lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.016/2025
+ASEMBLEIA LECILATIVA DO ESTADO DE RORAMA II Roraima Roraima
 
-Concedea Comenda Orgulhto de Roraima as pessoas queindica.
+DECRETO LEGISLATIVO N. 016/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMIA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo ci seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima as pessoas que indica.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n 10, de 08 de abril de 2009, aosjomalistas atuantesno estado de Roraima, listados a seguir:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Alexssandra Vaneza Ribeiro Targino (ín mamar/an); 11- Cyneida Menezes Correia; 111- Etiene Travassos Barbosa;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos jornalistas atuantes no estado de Roraima, listados a seguir:
 
-IV - lara Regina Bednarczurk;
+I - Alexssandra Vaneza Ribeiro Targino (in memorian);
 
-V - lsabela Schwarz Mainardi;
+Il - Cyneida Menezes Correia;
+
+II - Etiene Travassos Barbosa;
+
+IV - Iara Regina Bednarczurk;
+
+V - Isabela Schwarz Mainardi;
 
 VI - José Gilvan Costa;
 
-Vll - Luciano Cunha de Abreu Rodrigues;
+VII - Luciano Cunha de Abreu Rodrigues;
 
-Vlll - Mana Gardênia Barros;
+VIII - Marta Gardênia Barros;
 
 IX - Sheneville Cunha de Araújo;
 
@@ -41,14 +47,16 @@ X - Vanderleia Ferreira;
 
 XI - Gabriela Vital do Nascimento;
 
-Xll - Luiza Moura de Faria Oliveira.
+XII - Luiza Maura de Faria Oliveira.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo .
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 21)de abril de 2025
+Palácio Antônio Augusto Martins, 29 de abril de 2025.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima Brasil.Fone(95)4009-5500/550
+Deputado Esta nal SOLDADO SAMPAIO
 
-ALE-RR na internet: httos://al.rr: leg:br/.
+Presidente da Assempleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

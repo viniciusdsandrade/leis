@@ -13,28 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.437, de 24 de novembro de 2020
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 24/11/2020 SEI/GRR - 0989233 - Lei Ordinária
 
-Estado de Roraima 'Amazõtüa: património dos brasileiros"
+Estado de Roraima
 
-LEI N' /. +.3+ DE Z4 DE NOVEMBRO DE 2020
+"Amazônia: patrimônio dos brasileiros"
 
-Altera o capiif do artigo 55 e seu $ 1' da Lei Estadual n' 925, de 13 de setembrode 2013, do Quadro de Pessoaldo Ministério Público de Contas do Estado dc Roraima.
+LEIN° j•437 DE 24 DE NOVEMBRO DE 2020.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lci
+Altera o caput do artigo 55 e seu § 1° da Lei Estadual n° 925, de 13 de setembro de 2013, do Quadro de Pessoal do Ministério Público de Contas do Estado de Roraima.
 
-Art. I' Fica alterada a redação do captar do artigo 55 e seu $ 1' da Lei Estadual n' 925, de 13 de setembro de 2013, conforme abaixo:
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-**Art. 55.** O Ministério Público de Contas do Estado de Roraima pagará aos servidores ativos, efetivos, comissionados, cedidos e aos que prestam serviços de segurança, estabelecidos mediante convénio, auxílio-alimefjtbçãa correspondentea até 10% (dez por cento) sobre o valor do subsídb do Procurador de Contas, com caráter indenizatório e em pecúnia, para chateio de despesas com alimentação, desde que efetivamente no exercício do 8àrgo, e de 10% (dez por cento) sobre o valor do subsídio para os Procurad(JTTSde Contas. $ 1' Os percentuais do auxílio-alimentação dos servidores em atividadélêerão fixados por meio de Portaria. .Qqo r l
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação W ê Palácio Senador Hélio Campos/RR94de novembro de 2020. H J
+**Art. 1°** Fica alterada a redação do caput do artigo 55 e seu § 1° da Lei Estadual n° 925, de 13 de setembro de 2013, conforme abaixo:
 
-Çassitlclttlra etetrõrticah g ANTONIO DENARIUM ê Govemador do Estado de Roraima
+**Art. 55.** O Ministério Público de Contas do Estado de Roraima pagará aos servidores ativos, efetivos, comissionados, cedidos e aos que prestam serviços de segurança, estabelecidos mediante convênio, auxílio-alimentação correspondente a até 10% (dez por cento) sobre o valor do subsídio do Procurador de Contas, com caráter indenizatório e em pecúnia, para custeio de despesas com alimentação, desde que efetivamente no exercício do cargo, e de 10% (dez por cento) sobre o valor do subsídio para os Procuradores de
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, ejn 23/11/2020, às 22:52, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+**§ 1°** Os percentuais do auxílio-alimentação dos servidores em atividade serão fixados por meio de Portaria. 82°[.]
 
-A autenticidade do documento pode ser conferida no endereço !WiZg:ZZ$ç!:Ugex:blZalllgl31iÊn infon-nando o código veriHicador0989233 e o código CRC 5586A69F
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-13 101.005 170/2020.46 0989233v4
+Palácio Senador Hélio Campos/RR,24 de novembro de 2020.
 
-https://sei.rr. gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualiza r&id.documento=11 34878&ínfrasistema 1/1
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sel! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 23/11/2020, às 22:52, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0989233 e o código CRC 5586A69F.
+
+13101.005170/2020.46 0989233v4
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1134878&infra\_sistema... 1/1

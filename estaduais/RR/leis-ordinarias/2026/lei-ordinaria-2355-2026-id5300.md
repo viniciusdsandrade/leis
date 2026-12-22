@@ -13,46 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.355, de 05 de março de 2026
 
-Estado de Roraima 'Antazârtia: património dos brctsiLeiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.355, DE 5 DE MARÇO DE 2026
+LEI N° 2.355, DE 5 DE MARÇO DE 2026.
 
-Dispõe sobre a obrigatoriedade de estabcle:cimentos farmacêuticos 6omecerein orçamentos de medicamentos de alto custo para instrução dc açõesjudiciais no prazo de 48 horas, preferencialmlentepor meio eletrânico, no âmbito do Estado de Roraima.
+Dispõe sobre a obrigatoriedade de estabelecimentos farmacêuticos fornecerem orçamentos de medicamentos de alto custo para instrução de ações judiciais no prazo de 48 horas, preferencialmente por meio eletrônico, no âmbito do Estado de Roraima.
 
-O GOVEjiNADOR DO ESTADO DE RORAIMA
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-'-1 Art. I' Esta lei estabelecemornas para garantir a celeridade na obtençÊtode orçament(g de medicamentos prescritos para o tratamento de doenças e síndromes raras, visando instruir' açõesjudiciaighue demandem a aquisição desses medicamentos pelo poder público. ' ' g
+**Art. 1°** Esta lei estabelece normas para garantir a celeridade na obtenção de orçamentos de medicamentos prescritos para o tratamento de doenças e síndromes raras, visando instruir ações judiciais que demandem a aquisição desses medicamentos pelo poder público.
 
-Art. 2' Fica obrigatória a emissão de orçamentos, no prazo máximo de 48 (quarenta e ;eito) horas, por .parte de estabelecimentos famlacêuticos comerciais 'localizados no estadc. de Roraima, :jãara medicamentos de alto custo prescritos em receitas médicas.
+**Art. 2°** Fica obrigatória a emissão de orçamentos, no prazo máximo de 48 (quarenta e oito) horas, por parte de estabelecimentos farmacêuticos comerciais localizados no estado de Roraima, para medicamentos de alto custo prescritos em receitas médicas.
 
-j I' O prazo de 48 (quarenta e oito) horas começará a contar a partir do momento em que o estabelecimento farmacêutico receber a solicitação fonnal do orçamento, sela ela presencial ou por meio eletrõnico. ' ' '
+§ 1°0 prazo de 48 (quarenta e oito) horas começará a contar a partir do momento em que o estabelecimento farmacêutico receber a solicitação formal do orçamento, seja ela presencial ou por meio eletrônico.
 
-$ 2' O orçamento deverá conter
+§ 2°0 orçamento deverá conter:
 
-1 - a identificação completa do estabelecimento, incluindo nome, CNPJ e endereço; 11 - a identiHlcação do medicamento solicitado, com nome come:rcial ou genéi'ico, apresentação(dose e quantidade), e valor unitário e total; ' ' " '
+I - a identificação completa do estabelecimento, incluindo nome, CNPJ e endereço;
 
-111- a data de emissão do orçamento e a validade do mesmo;
+II - a identificação do medicamento solicitado, com nome comercial ou genérico, apresentação (dose e quantidade), e valor unitário e total;
 
-IV - assinaturaeletrânica ou física do responsável pela emissão do documento. $ 3' O orçamento deverá ser fomecido em formato digital (PDF) caso o sojicitante ante nor essa modalidade, de fomla a viabilizar a entrega remota. ' ' ' ""'' 'r'' r-'
+III - a data de emissão do orçamento e a validade do mesmo;
 
-Art. 3' O descumprimento das disposições desta lei sujeitará o estabele:cimentoinfrator às seguintes penalidades:
+IV - assinatura eletrônica ou física do responsável pela emissão do documento.
 
-1 - advertência na primeira infração;
+**§ 3°** O orçamento deverá ser fornecido em formato digital (PDF) caso o solicitante opte por essa modalidade, de forma a viabilizar a entrega remota.
 
-ll-VETADO; llT - viva nn
+**Art. 3º** O descumprimento das disposições desta lei sujeitará o estabelecimento infrator às seguintes penalidades:
 
-Art. 4' Reserva-se ao Poder Executivo regulamentar esta ]ei, estabelecendo os procedimentos necessários para sua implementação. ' ' ' ' "' ''''-----
+I - advertência na primeira infração;
 
-Art. 5' Esta lei entra em vigor na data de sua publicação
+II - VETADO;
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+III - VETADO.
 
-(assinatura eletlõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** Reserva-se ao Poder Executivo regulamentar esta lei, estabelecendo os procedimentos necessários para sua implementação.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/03/2026, às 21 :42, conforme An. 5', Xlll, "b'', do Decretc.N' 27.971-E/2019
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço]lÜI)slZZsÊ!:u:g031:bdallleliLlcz informando o código veriHicador 21z127749e o código CRC OB93971F
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 21:42, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21427749 e o código 9 CRC 0B93971F
 
 13101.0000374/2026.21 21428450v2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.609, de 03 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: património dos brasileiros
 
 LEI Ne 1.609, DE 03 DE JANEIRO DE 2022
@@ -63,7 +65,7 @@ $ 2Q Asseguram-se aos atuais servidores ocupantes dos cargos
 
 1996
 
-Art. 6Q Cria, no Quadro de Provimento Efetivo do MinistérioPúblico Estadual de Roraima:
+Art. 6º Cria, no Quadro de Provimento Efetivo do MinistérioPúblico Estadual de Roraima:
 
 ?"\frg'fT':; l";.:x {"' !(\ e= il\ e/''' i\ sri{ /Í'") ;a.. "l"! j'i ii.=f"::. l ?:i=1: i 1%,"Í"Ík #'i'''''\ ':}."l?"";'./} 'Í í=:i;.4 1:. Í:l
 

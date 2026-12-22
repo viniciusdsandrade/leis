@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.027, de 15 de janeiro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1027 DE 15 DE JANEIRO DE 2016.
 
 "Dispõe sobre o Plano Phirianual - PPA, para o quadriênio 2016-2019."

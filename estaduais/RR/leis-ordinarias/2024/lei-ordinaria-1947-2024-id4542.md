@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.947, de 01 de março de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ig ASSEMBLEIA LZGISLAnvA DO ESTAOO DE RORAiMA lil:ãl ='"""!:'''.n
 
 LE[ N' ].947, DE ]' DE MARÇO DE 2024

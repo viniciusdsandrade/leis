@@ -13,186 +13,216 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 83, de 17 de dezembro de 2004
 
-Do )3(5- /)-/(9`-(
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazonia: PatrimOnio dos Brasileiros"
+D.O 235
+
+21/12/04
+
+GOVERNO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 83 DE 17 DE DEZEMBRO DE 2004.
 
-"Define as infracoes e penalidades a serem aplicadas no caso de descumprimento das normas referentes a seguranca contra incendio e panico no ambito do Estado de Roraima e da outras providencias."
+"Define as infrações e penalidades a serem aplicadas no caso de descumprimento das normas referentes à segurança contra incêndio e pânico no âmbito do Estado de Roraima e dá outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Ficam definidas as infracOes e as penalidades a serem aplicadas nos casos de descumprimento das normas referentes a seguranca contra incendio e panico, no ambito do Estado de Roraima.
+**Art. 1°** Ficam definidas as infrações e as penalidades a serem aplicadas nos casos de descumprimento das normas referentes à segurança contra incêndio e pânico, no âmbito do Estado de Roraima.
 
-**Art. 2°** A infracao as normas de seguranca contra incendio e panico caracteriza-se pela acao ou omissao praticada por pessoa fisica ou juridica que ponha em risco a incolumidade pnblica ou privada, individual ou coletiva, devido a inobservancia do Codigo Estadual de Protecao Contra Incendio e Emergencia de Roraima, das normas da Associacao Brasileira de Normas Tecnicas e demais normas tecnicas adotadas pelo Corpo de Bombeiros Militar de Roraima.
+**Art. 2°** A infração às normas de segurança contra incêndio e pânico caracteriza-se pela ação ou omissão praticada por pessoa fisica ou jurídica que ponha em risco a incolumidade pública ou privada, individual ou coletiva, devido à inobservância do Código Estadual de Proteção Contra Incêndio e Emergência de Roraima, das normas da Associação Brasileira de Normas Técnicas e demais normas técnicas adotadas pelo Corpo de Bombeiros Militar de Roraima.
 
-**Art. 3°** Constituem infracOes:
+**Art. 3°** Constituem infrações:
 
-I — nao manter em perfeitas condicOes de uso os equipamentos de seguranca contra incendio e panico;
+1 - não manter em perfeitas condições de uso os equipamentos de segurança
 
-II — inutilizar ou restringir o uso de equipamentos de seguranca contra incendio e panico, quer por obstrucao, enclausuramento, retirada de componentes ou quaisquer outras acOes que impecam o seu emprego;
+contra incêndio e pânico;
 
-III — utilizar equipamentos de seguranca contra incendio e panico para qualquer outro fim diverso da sua finalidade,
+II - inutilizar ou restringir o uso de equipamentos de segurança contra incêndio e
 
-IV — instalar sistemas de protecao contra incendio ico em desacordo com as normas vigentes;
+pânico, quer por obstrução, enclausuramento, retirada de componentes ou quaisquer outras
 
-V — comercializar, fabricar ou instalar prod d seguranca contra incendio e panico sem o devido credenciamento junto ao CBMRR;
+ações que impeçam o seu emprego;
 
-"AmazOnia: Patrimonio dos Brasileiros"
+III - utilizar equipamentos de segurança contra incêndio e pânico para qualquer
 
-VI — fabricar equipamentos de seguranca contra incendio e panico usando produtos nao reconhecidos ou na,o certificados pelo Orgao competente;
+outro fim diverso da sua finalidade;
 
-VII — deixar de utilizar equipamentos de protecao contra incendio e panico, quando obrigatorio;
+IV - instalar sistemas de proteção contra incêndio e pânico em desacordo com as
 
-VIII — permitir a entrada ou participacao, em eventos, de pessoas em numero maior que o autorizado pelo CBMRR; e
+normas vigentes;
 
-IX — Deixar o imovel habitado ou estabelecimento em funcionamento de possuir o Laudo de Vistoria, aprovando as instalacOes quanto as normas de protecao contra incendio e panico;
+V - comercializar, fabricar ou instalar produtos de segurança contra incêndio e
 
-**Art. 4°** A pratica de qualquer ato enquadrado nos termos do artigo anterior sujeita os infratores as seguintes penalidades administrativas, sem prejuizo das de natureza civil e penal:
+pânico sem o devido credenciamento junto ao CBMRR;
 
-I — multa;
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
-II — apreensao de equipamentos e produtos relacionados a protecao contra incendio e panico;
+VI - fabricar equipamentos de segurança contra incêndio e pânico usando produtos
 
-III — embargo; e
+não reconhecidos ou não certificados pelo órgão competente;
 
-IV — interdicao.
+VII - deixar de utilizar equipamentos de proteção contra incêndio e pânico, quando
 
-Paragrafo Unico. As sancOes previstas nesta Lei poderao ser aplicadas cumulativamente.
+obrigatório;
 
-**Art. 5°** As infracOes e as penalidades, ao serem aplicadas, serao registradas em Auto de Infracao.
+VIII - permitir a entrada ou participação, em eventos, de pessoas em número maior que o autorizado pelo CBMRR; e
 
-**Art. 6°** 0 Auto de Infracao, alem de registrar as infracoes e penalidades de que trata esta Lei, e o documento inicial do processo administrativo, e contera obrigatoriamente:
+IX - Deixar o imóvel habitado ou estabelecimento em funcionamento de possuir o Laudo de Vistoria, aprovando as instalações quanto às normas de proteção contra incêndio e pânico;
 
-I— identificacao do agente fiscalizador;
+**Art. 4°** A prática de qualquer ato enquadrado nos termos do artigo anterior sujeita os infratores às seguintes penalidades administrativas, sem prejuízo das de natureza civil e penal:
 
-II — identificacao do infrator;
+1- multa;
 
-III — local, data e hora da verificaca•da in acao,
+Il - apreensão de equipamentos e produtos relacionados à proteção contra incêndio e pânico;
 
-IV — detalhamento da(s) infi-acao(O contrada(s) e penalidade(s); e
+III - embargo; e
 
-V — data limite para o pagamento ulta;
+IV - interdição.
 
-"Amazonia: PatrimOnlo dos Brasileiros"
+**Parágrafo único.** As sanções previstas nesta Lei poderão ser aplicadas cumulativamente.
 
-**Art. 7°** Entende-se por notificacao o documento especifico onde o proprietario, ocupante ou responsavel pelo estabelecimento e instado a corrigir as irregularidades encontradas no momento da fiscalizacao, em prazo determinado, ressalvado o disposto no art. I 4.
+**Art. 5°** As infrações e as penalidades, ao serem aplicadas, serão registradas em Auto de Infração.
 
-**§ 1°** O prazo para correcao das irregularidades de que trata o caput sera fixado entre 05 (cinco) a 30 (trinta) dias, podendo ser prorrogado por igual periodo, a criterio do CBMRR, desde que requerido e o motivo considerado justificavel pela Diretoria de Prevencao e Servicos Tecnicos do CBMRR.
+**Art. 6°** O Auto de Infração, além de registrar as infrações e penalidades de que trata esta Lei, é o documento inicial do processo administrativo, e conterá obrigatoriamente:
 
-**§ 2°** Findo o prazo definido na notificacao, caso as irregularidades persistam, o agente fiscalizador aplicara, no que couber, as penalidades de que trata esta Lei.
+1 - identificação do agente fiscalizador;
 
-**Art. 8°** Alem das penalidades a serem aplicadas no caso das infracOes previstas no art. 3°, serao aplicadas multas para os seguintes casos:
+Il - identificação do infrator;
 
-I— descumprimento do termo de notificacao,
+III - local, data e hora da verificação da infração;
 
-II — desacato ao agente fiscalizador;
+IV - detalhamento da(s) infração(ões) encontrada(s) e penalidade(s); e
 
-III — descumprimento da interdicao ou do embargo.
+V - data limite para o pagamento da pulta;
 
-**Art. 9°** As multas serao aplicadas na seguinte graduacao:
+**Art. 7°** Entende-se por notificação o documento especifico onde o proprietário, ocupante ou responsável pelo estabelecimento é instado a corrigir as irregularidades encontradas no momento da fiscalização, em prazo determinado, ressalvado o disposto no art. 14.
 
-I— 0,1687 UFERR, se enquadrado no art. 3°, inciso I, para cada equipamento irregular;
+**§ 1°** O prazo para correção das irregularidades de que trata o caput será fixado entre 05 (cinco) a 30 (trinta) dias, podendo ser prorrogado por igual período, a critério do CBMRR, desde que requerido e o motivo considerado justificável pela Diretoria de Prevenção e Serviços Técnicos do CBMRR
 
-II — 0,3711 UFERR, se enquadrado no art. 3°, inciso III, ou no art. 8°, inciso I;
+**§ 2°** Findo o prazo definido na notificação, caso as irregularidades persistam, o agente fiscalizador aplicará, no que couber, as penalidades de que trata esta Lei.
 
-III — 0,7423 UFERR, se enquadrado no art. 3°, incisos II ou VII, para cada equipamento, ou no art. 8°, inciso II;
+**Art. 8°** Além das penalidades a serem aplicadas no caso das infrações previstas no art. 3°. , serão aplicadas multas para os seguintes casos:
 
-IV — 1,4846 UFERR, se enquadrado no art.3°, inciso IX;
+I - descumprimento do termo de notificação;
 
-V— 2,9693, se enquadrado no art. 3°, incisos IV ou V;
+II - desacato ao agente fiscalizador;
 
-VI — 6,7485 UFERR, se enquadrado no art. 3°, inciso VI, ou no art. 8°, inciso III.
+III - descumprimento da interdição ou do embargo.
 
-VII — o valor equivalente ao cobrado pelo ingresso, por pessoa excedente ao numero autorizado, quando em eventos com fins economicos e R$ 2,00 (dois reais) por pessoa excedente quando em eventos beneficentes, se enquadrados no inciso VIII do art. 3°.
+**Art. 9°** As multas serão aplicadas na seguinte graduação:
 
-**§ 1°** A multa sera recolhida o maximo de trinta dias corridos.
+1 - 0,1687 UFERR, se enquadrado no art. 3° , inciso I, para cada equipamento
 
-**§ 2°** O nao pagamento da no prazo sujeita o infrator a:
+irregular;
 
-I— juros de mora de 1% ( or cento) ao mes, e
+II - 0,3711 UFERR, se enquadrado no art. 3°, inciso III, ou no art. 8°, inciso I;
 
-II — multa de 2% (dois por to).
+III - 0,7423 UFERR, se enquadrado no art. 3°, incisos II ou VII, para cada
 
-"Amazonia: Patrimonio dos Brasileiros"
+equipamento, ou no art. 8°, inciso II;
 
-**Art. 10.** O pagamento da multa nao exonera o infrator da obrigacao de corrigir as irregularidades apontadas.
+IV - 1,4846 UFERR, se enquadrado no art.3°, inciso IX;
 
-**Art. 11.** A receita alcancada com as multas sera destinada ao Corpo de Bombeiros Militar de Roraima, atraves do seu Fundo de Reequipamento (FREBOM).
+V - 2,9693, se enquadrado no art. 3°, incisos IV ou V;
 
-**Art. 12.** As multas poderao ser impostas em dobro ou em forma cumulativa, em caso de reincidencia ou de persistencia da causa que deu origem a Ultima autuacao.
+VI - 6,7485 UFERR, se enquadrado no art. 3°, inciso VI, ou no art. 8°, inciso III.
 
-**Art. 13.** Apos trinta dias da aplicacao da multa, nao tendo sido sanada a irregularidade, o agente fiscalizador podera aplicar as penalidades previstas nos incisos II, III e IV do art. desta Lei.
+VII - o valor equivalente ao cobrado pelo ingresso, por pessoa excedente ao número autorizado, quando em eventos com fins econômicos e R$ 2,00 (dois reais) por pessoa excedente quando em eventos beneficentes, se enquadrados no inciso VIII do art. 3°.
 
-**Art. 14.** Nos casos em que seja verificado perigo iminente ou risco potencial, o agente fiscalizador podera fazer a autuacao sumaria, com a devida justificativa.
+**§ 1°** A multa será recolhida no prazo máximo de trinta dias corridos.
 
-**Art. 15.** No caso das construcoes que utilizem, nos sistemas de protecao contra incendio e panico, produtos ou equipamentos nao aceitos pela normatizacao vigente, a obra sera embargada e os responsaveis terao um prazo de ate 60 (sessenta), dias para sanar as falhas verificadas, observado o Codigo Estadual de Protecao Contra Incendios.
+**§ 2°** O não pagamento da multa no prazo sujeita o infrator a:
 
-**Art. 16.** Quando ocorrer interdicao ou embargo, a Prefeitura Municipal, a Policia Civil e a Policia Militar serao comunicados, visando garantir o exercicio do poder de policia e demais procedimentos administrativos e criminais.
+1 - juros de mora de 1% (um por cento) ao mês; e
 
-**Art. 17.** Cessado o motivo que deu causa a interdicao ou ao embargo, sera lavrado termo de desinterdicao ou desembargo, num prazo maximo de tres dias.
+II - multa de 2% (dois porcento).
 
-**Art. 18.** Caso haja descumprimento do embargo ou da interdicao, o fato devera ser comunicado a autoridade judicial competente, a fim de instruir processo criminal cabivel, alem das penalidades ja previstas nesta Lei.
+**Art. 10.** O pagamento da multa não exonera o infrator da obrigação de corrigir as irregularidades apontadas.
 
-**Art. 19.** Apos a notificacao, sera realizada a apreensao sumaria de equipamentos de protecao contra incendio e panico, quando sua comercializacao for feita por empresa nao credenciada junto ao CBMRR.
+**Art. 11.** A receita alcançada com as multas será destinada ao Corpo de Bombeiros Militar de Roraima, através do seu Fundo de Reequipamento (FREBOM)
 
-**§ 1°** A apreensao sera registrada em Auto de Apreensao, que contera, entre outras, as seguintes informacOes:
+**Art. 12.** As multas poderão ser impostas em dobro ou em forma cumulativa, em caso de reincidência ou de persistência da causa que deu origem à última autuação.
 
-I - nome do proprietario, quando ado;
+**Art. 13.** Após trinta dias da aplicação da multa, não tendo sido sanada a irregularidade, o agente fiscalizador poderá aplicar as penalidades previstas nos incisos II, III e IV do art. 4° desta Lei.
 
-II - local, data e hora da apreen
+**Art. 14.** Nos casos em que seja verificado perigo iminente ou risco potencial, o agente fiscalizador poderá fazer a autuação sumária, com a devida justificativa.
 
-III — endereco, para onde serao vidos os equipamentos apreendidos;
+**Art. 15.** No caso das construções que utilizem, nos sistemas de proteção contra incêndio e pânico, produtos ou equipamentos não aceitos pela normatização vigente, a obra será embargada e os responsáveis terão um prazo de até 60 (sessenta), dias para sanar as falhas verificadas, observado o Código Estadual de Proteção Contra Incêndios.
 
-IV - prazo e condicOes para s clamado pelo proprietario;
+**Art. 16.** Quando ocorrer interdição ou embargo, a Prefeitura Municipal, a Polícia Civil e a Polícia Militar serão comunicados, visando garantir o exercício do poder de polícia e demais procedimentos administrativos e criminais.
 
-"Amazonia: PatrimOnio dos Brasileiros"
+**Art. 17.** Cessado o motivo que deu causa à interdição ou ao embargo, será lavrado termo de desinterdição ou desembargo, num prazo máximo de três dias.
 
-V - relacao detalhada dos materiais apreendidos especificados individualmente.
+**Art. 18.** Caso haja descumprimento do embargo ou da interdição, o fato deverá ser comunicado à autoridade judicial competente, a fim de instruir processo criminal cabível, além das penalidades já previstas nesta Lei.
 
-**§ 2°** A devolucao de equipamentos apreendidos, condiciona-se:
+**Art. 19.** Após a notificação, será realizada a apreensão sumária de equipamentos de proteção contra incêndio e pânico, quando sua comercialização for feita por empresa não credenciada junto ao CBMRR.
 
-I — a comprovacao de propriedade;
+**§ 1°** A apreensão será registrada em Auto de Apreensão, que conterá, entre outras, as seguintes informações:
 
-II — ao pagamento das despesas relativas a apreensao e ao deposito do equipamento;
+I - nome do proprietário, quando identificado;
 
-**§ 3°** O valor referente as despesas com a apreensao sera de R$ 6,00 (seis reais) por cada equipamento apreendido.
+Il - local, data e hora da apreensão;
 
-**§ 4°** O valor referente a permanencia em deposito de que trata o § 2°, inciso II, deste artigo, sera de R$ 4,00 (quatro reais) por dia ou fracao, cobrado sobre cada equipamento apreendido.
+III - endereço, para onde serão removidos os equipamentos apreendidos;
 
-**§ 5°** Devera ser publicada no Diario Oficial do Estado de Roraima a relacao de equipamentos apreendidos, com as informacOes referidas no § 1° deste artigo.
+IV - prazo e condições para ser reclamado pelo proprietário;
 
-**§ 6°** A solicitacao para devolucao dos equipamentos apreendidos, nos termos desta Lei, devera, ser realizada pelo responsavel no prazo maximo de 90 (noventa) dias, contados da publicacao a que se refere o paragrafo anterior.
+V - relação detalhada dos materiais apreendidos especificados individualmente.
 
-**§ 7** Os materiais ou equipamentos apreendidos e removidos ao deposito que nao sejam reclamados no prazo estabelecido no paragrafo anterior, serao declarados abandonados, desde que o fato tenha sido devidamente publicado.
+**§ 2º** A devolução de equipamentos apreendidos, condiciona-se:
 
-**§ 8°** Os equipamentos apreendidos e nao reclamados serao utilizados pelo Corpo de Bombeiros Militar de Roraima para reequipamento de suas unidades, viaturas e instrucao de alunos.
+1 - à comprovação de propriedade;
 
-**§ 9°** Os equipamentos permanentes deverao ser incorporados, na forma da Lei, ao patrimonio do Corpo de Bombeiros Militar de Roraima.
+Il - ao pagamento das despesas relativas à apreensão e ao depósito do equipamento;
 
-**Art. 20.** As penalidades de que trata esta Lei cabera recurso ao Diretor de Prevencao e Servicos Tecnicos do CBMRR e, e tima instancia, ao Comandante-Geral do CBMRR, na forma da regulamentacao.
+**§ 3°** O valor referente às despesas com a apreensão será de R$ 6,00 (seis reais) por cada equipamento apreendido.
 
-**§ 1°** Os prazos para recurso s
+**§ 4°** O valor referente à permanência em depósito de que trata o § 2°, inciso II, deste artigo, será de R$ 4,00 (quatro reais) por dia ou fração, cobrado sobre cada equipamento apreendido.
 
-1 — dez dias uteis, a contar d ata de autuacao, para apresentacao de recurso ao Diretor de Prevencao e Servicos Tecnicos CBMRR; e
+**§ 5º** Deverá ser publicada no Diário Oficial do Estado de Roraima a relação de equipamentos apreendidos, com as informações referidas no § 1° deste artigo.
 
-"Amazonia: Patrimanio dos Brasileiros"
+**§ 6°** A solicitação para devolução dos equipamentos apreendidos, nos termos desta Lei, deverá ser realizada pelo responsável no prazo máximo de 90 (noventa) dias, contados da publicação a que se refere o parágrafo anterior.
 
-II — cinco dias uteis, a contar da data de comunicacao ao requerente da decisao sobre o recurso de que trata o inciso anterior.
+**§ 7°** Os materiais ou equipamentos apreendidos e removidos ao depósito que não sejam reclamados no prazo estabelecido no parágrafo anterior, serão declarados abandonados, desde que o fato tenha sido devidamente publicado.
 
-**§ 2°** O prazo para ser proferida decisao sobre os recursos de que trata o caput sera de, no maximo, trinta dias.
+**§ 8º** Os equipamentos apreendidos e não reclamados serão utilizados pelo Corpo de Bombeiros Militar de Roraima para reequipamento de suas unidades, viaturas e instrução de alunos.
 
-**§ 3°** O recurso nao tem efeito suspensivo.
+**§ 9°** Os equipamentos permanentes deverão ser incorporados, na forma da Lei, ao patrimônio do Corpo de Bombeiros Militar de Roraima.
 
-**Art. 21.** O recolhimento das multas e demais valores de que trata esta Lei serao realizados mediante Documento de Arrecadacao — DAR, nas casas lotericas e rede bancaria, devidamente credenciadas.
+**Art. 20.** Às penalidades de que trata esta Lei caberá recurso ao Diretor de Prevenção e Serviços Técnicos do CBMRR e, em última instância, ao Comandante-Geral do CBMRR, na forma da regulamentação.
 
-**Art. 22.** O Poder Executivo regulamentara a presente Lei no prazo de sessenta dias, a contar da data de sua publicacao.
+**§ 1°** Os prazos para recurso serão de:
+
+1 - dez dias úteis, a contar da data de autuação, para apresentação de recurso ao
+
+Diretor de Prevenção e Serviços Técnicos do CBMRR; e
+
+• •
+
+GOVERNO DE RORAIMA
+
+'Amazônia: Patrimônio dos Brasileiros'
+
+II - cinco dias úteis, a contar da data de comunicação ao requerente da decisão
+
+sobre o recurso de que trata o inciso anterior.
+
+**§ 2°** O prazo para ser proferida decisão sobre os recursos de que trata o caput será de, no máximo, trinta dias.
+
+**§ 3°** O recurso não tem efeito suspensivo.
+
+**Art. 21.** O recolhimento das multas e demais valores de que trata esta Lei serão realizados mediante Documento de Arrecadação - DAR, nas casas lotéricas e rede bancária, devidamente credenciadas
+
+**Art. 22.** O Poder Executivo regulamentará a presente Lei no prazo de sessenta dias, a contar da data de sua publicação.
 
 **Art. 23.** Vetado.
 
-**Art. 24.** Revogam-se as disposicOes em contrario.
+**Art. 24.** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos/RR, 17 de De zembro de 2004.
+Palácio Senador Hélio Campos/RR, 17 de Dezembro de 2004.
 
-OTTOMAR DE SOUS • PINTO Governador do Estado d Roraima
+OTTOMAR DE SOUSA/PINTO Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil

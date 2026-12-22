@@ -13,28 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.467, de 20 de abril de 2021
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 20/04/2021 SEI/GRR - 1806369 - Lei Ordinária
 
-Estado de Roraima ".4mazõtlia: património dos brasileiros''
+Estado de Roraima
 
-LET N' 1.467,DE 20 DE ABRIL DE 2021 Fica reconhecidaa essencialidadedas atividadesreligiosasrealizadasno templo e fora dele, em qualquer tempo, no âmbito do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Raraima aprovou e eu sanciono a seguinte Lei
+LEI N° 1.467, DE 20 DE ABRIL DE 2021.
 
-Art. I' Fica reconhecida a essencialidadedas atividades religiosas realizadas nos templos e fora deles, assegurando-seaos fiéis o livre exercício de culto e o atendimento pessoa!em qualquer tempo, ainda que em situaçõesde calamidade pública, de emergência, de epidemia ou de pandemia, no âmbito do Estado de Roraima.
+Fica reconhecida a essencialidade das atividades religiosas realizadas no templo e fora dele, em qualquer tempo, no âmbito do Estado de Roraima.
 
-**Parágrafo único.** Para fins desta Lei, as atividades religiosas de que trata o caput deste artigo são aquelas desenvolvidas pelas igrdas e templos de qualquer culto.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 2' As restrições ao direito de reunião ou ao exercício de outras atividades religiosas determinadas pelo Poder Público nas situações excepcionais referidas no art. I' devem fundar-se nas normas sanitárias ou de segurança pública aplicáveis e são precedidas de decisão administrativa fundamentada da autoridade competente, a qual deve expressamente indicar a extensão, os motivos e os critérios cientíHlcos e técnicos que embasam as medidas impostas
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta Lei entra em vigor na data da sua publicação
+**Art. 1°** Fica reconhecida a essencialidade das atividades religiosas realizadas nos templos e fora deles, assegurando-se aos fiéis o livre exercício de culto e o atendimento pessoal em qualquer tempo, ainda que em situações de calamidade pública, de emergência, de epidemia ou de pandemia, no âmbito do Estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 20 de abril de 202 1
+**Parágrafo único.** Para fins desta Lei, as atividades religiosas de que trata o caput deste artigo são aquelas desenvolvidas pelas igrejas e templos de qualquer culto.
 
-(assinattlta eletrõnica) ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 2°** As restrições ao direito de reunião ou ao exercício de outras atividades religiosas determinadas pelo Poder Público nas situações excepcionais referidas no art. 1° devem fundar-se nas normas sanitárias ou de segurança pública aplicáveis e são precedidas de decisão administrativa fundamentada da autoridade competente, a qual deve expressamente indicar a extensão, os motivos e os critérios científicos e técnicos que embasam as medidas impostas.
 
-as Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 20/04/2021 18:56, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019. e etrõni<a
+**Art. 3°** Esta Lei entra em vigor na data da sua publicação.
 
-1806369v5 13101.0001371/2021.09
+Palácio Senador Hélio Campos/RR, 20 de abril de 2021.
 
-1/ https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=a rvore.visualizar&iddocumento=2055386&i nfrasistema:1 00 . FROTQCU.ü LEÉISLÃTltj&'W 2Ü'-©R-2©! iÜ:ÕI'ÜG4$3?i ní
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 20/04/2021, às assinatura 18:56, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+CELESTES
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1806369 e o código CRC C1CF2315.
+
+13101.0001371/2021.09 1806369-5
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2055386&infra\_sistema=100... 1/
+
+PROTOCOLO LEGISLATIVO/RR 20-PBR-2021 18:01 004539 12

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.035, de 07 de agosto de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;;M\i
 
 @9 ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA llLi;'l$ !::=:eli:=u

@@ -13,64 +13,78 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.212, de 13 de maio de 2025
 
-13/05/25.18:53 SEI/GRR - 17475871 - Leí Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Hmazónía. paü/mónío dos órasf/eira.ç "
+Estado de Roraima
 
-LEI N' 2.212,DE 13DE MAIO DE 2025.
+"Amazônia: patrimônio dos brasileiros"
 
-Institui o PassaporteEquestre para trânsito de equinos esportivos.
+LEI N° 2.212, DE 13 DE MAIO DE 2025.
 
-O GOVEJiNADOR DO ESTAI)O i)E RORAIMA:
+Institui o Passaporte Equestre para trânsito de equinos esportivos.
+
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
 Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Fica instituído o Passaporte Equestre para pemlitir o livre trânsito de equídeos.
+**Art. 1°** Fica instituído o Passaporte Equestre para permitir o livre trânsito de equídeos.
 
-.. .. $2'OPassaporte Equestre nãopoderáserutilizado Rara transno-'- :-''-....' . . . iesulo ao Hvre trânsito entre os municípios do estado de Roraima "'-pv-". ü"çiçstauual, estando
+**§ 1°** O passaporte será emitido para participação em cavalgadas, desfile, vaquejadas, leilões, treinamento, concursos, provas ou qualquer outra atividade ou evento de natureza cultural, desportiva ou de lazer e ainda para o exercício de atividades equestres de turismo, trabalho rural, policiamento ou de auxílio terapêutico.
 
-H":a. .,.;.l,i::=:::;n==%=:=i=.:':Eã=i='ã.f=:=';H :%%: $ 2' O Passaporte Equestre só poderá ser emitido para equídeos procedentes de estabelecimento ou proprietários cadastrados na Aderi e que cumpram a legislação sanitári.a vigente.
+**§ 2°** O Passaporte Equestre não poderá ser utilizado para transporte interestadual, estando restrito ao livre trânsito entre os municípios do estado de Roraima.
 
-::=!::.;, ..âÍ;3=::n:m::==nlU:=\: ã!::n=g=tH:vH: outros estadosda FedemçãossaporteEquestre não substitui a GTA, na hipótese de trânsito do animal para
+**Art. 2º** Para os fins dispostos nesta lei, considera-se Passaporte Equestre o documento oficial que, regularmente expedido e com registros sanitários válidos, equivale à Guia de Transporte Animal - GTA e substitui qualquer outro documento para fins de trânsito e regularidade fiscal do animal nos limites territoriais do estado de Roraima.
 
-ao animal, quais se an.i: O PassaporteEquestre deve ser individual e conter todas as iiúomiações referentes
+**§ 1°** Todas as informações constantes no Passaporte Equestre serão prestadas por médico veterinário cadastrado como responsável técnico perante a Agência de Defesa Agropecuária de Roraima -
 
-tipo e raça; 1- a identiülcação do animal através da resenha gráfica e descritiva, indicando a pelagem,
+**§ 2°** O Passaporte Equestre só poderá ser emitido para equídeos procedentes de estabelecimento ou proprietários cadastrados na Aderr e que cumpram a legislação sanitária vigente.
 
-11- registro genealógico da respectiva associação de criadores de cavalo, se houver; 111- a identificação do proprietário e a procedência do animal=
+**§ 3º** O Passaporte Equestre é uma opção facilitadora e facultativa ao proprietário e usuário dos equídeos, o qual poderá optar pelo atual procedimento de emissão da Guia de Transporte Animal - GTA e nota fiscal.
 
-de Defesa SanitaIV â oiatestado de exame clínico feito por médico veterinário cadastrado perante autoridade deíêsa sanitária animal; aauai, no prõpno corpo do documento, como documento único para âms de
+**§ 4°** O Passaporte Equestre não substitui a GTA, na hipótese de trânsito do animal para outros estados da Federação.
 
-V - foto da dente da cabeça,da garupae dos dois lados do coiro inteiro da animal;
+**Art. 3°** O Passaporte Equestre deve ser individual e conter todas as informações referentes ao animal, quais sejam:
 
-https:usei. rr.gov.br7sei/controlador.php?acao=documento.imprimir.web&acao.origem=a rvore.visualizar&iddocumento=1 91 82392&infrasistem . 1/2
+1 - a identificação do animal através da resenha gráfica e descritiva, indicando a pelagem, tipo e raça;
 
-13/05/25, 18:53 SEI/GRR- 17475871 - Lei Ordinária
+II - registro genealógico da respectiva associação de criadores de cavalo, se houver;
 
-VI - todos os atestados clínicos, laboratoriais e exames exigidos pe]a ]egis]ação estadua], dentro do período de validade, como documentos anexos. ' '
+III - a identificação do proprietário e a procedência do animal;
 
-Art. 4' O PassaporteEquestre deve conter as infomlações atualii;adas,sob pena de aplicação de penalidades administrativas, tipiHlcadas na legislação estadual e defesa sanitélrias animal
+IV - o atestado de exame clínico feito por médico veterinário cadastrado perante autoridade de Defesa Sanitária Animal Estadual, no próprio corpo do documento, como documento único para fins de defesa sanitária animal;
 
-Art. 5' Para üms de rastreabilidade, como comia de controle de defesa sanitária animal. deverão ser informados à autoridade de Defesa Sanitária Estadual ou locais de circ:ulação''doscavalos transportadospor veículos.
+V - foto da frente da cabeça, da garupa e dos dois lados do corpo inteiro do animal;
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182392&infra\_sistem... 1/2
+
+VI - todos os atestados clínicos, laboratoriais e exames exigidos pela legislação estadual, dentro do período de validade, como documentos anexos.
+
+**Art. 4º** O Passaporte Equestre deve conter as informações atualizadas, sob pena de aplicação de penalidades administrativas, tipificadas na legislação estadual e defesa sanitárias animal.
+
+**Art. 5º** Para fins de rastreabilidade, como forma de controle de defesa sanitária animal, deverão ser informados à autoridade de Defesa Sanitária Estadual ou locais de circulação dos cavalos transportados por veículos.
 
 **Parágrafo único.** A comunicação prevista no caput será feita por médico veterinário cadastrado como responsável técnico perante a unidade sanitária de defesa animal.
 
-Art. 6' O PassaporteEquestre terá validade 06 (seis) meses,podendo ser renovado pelo mesmo período, sempre que preenchido os requisitos desta lei.
+**Art. 6°** O Passaporte Equestre terá validade 06 (seis) meses, podendo ser renovado pelo mesmo período, sempre que preenchido os requisitos desta lei.
 
-$ 1' A regularidade do PassaporteEquestre será vinculada à validade das vacinas. aos exames, aos atestados clínicos e laboratoriais obrigatórios aos equídeos, conforme esta Lei. $ 2' O período total do trânsito deve estar dentro do período de validade dos exames negativos para Anemia Infecciosa Equina -- AIE e para o Mormo, devendo ser emitido por laboratório oficial ou credenciadojunto àAderr.
+**§ 1º** A regularidade do Passaporte Equestre será vinculada à validade das vacinas, aos exames, aos atestados clínicos e laboratoriais obrigatórios aos equídeos, conforme esta Lei.
 
-Art. 7' Os exames para Anemia infecciosa Equina AIE e para o ]l4omio passar a ter validade de 180(cento e oitenta) dias. ' ' '
+**§ 2º** O período total do trânsito deve estar dentro do período de validade dos exames negativos para Anemia Infecciosa Equina - ALE e para o Mormo, devendo ser emitido por laboratório oficial ou credenciado junto à Aderr.
 
-Art. 8' Esta Lei entra em vigor na data de suapublicação
+**Art. 7º** Os exames para Anemia Infecciosa Equina - ALE e para o Mormo passar a ter validade de 180 (cento e oitenta) dias. '
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2025
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
-(assim«tu« eletrânica) ANTONIO DENARIUM Govemadordo Estadode Roraima
+Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 
-assinado eleüonicamente por Antonio Denarium, Governador do Estado de em 13/05/2025, às 18:21, conforme A=rt.5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço hlçi29;ZZ$9j:!LgQ)c:!2r/a111e!!!!ÊZ infomlando o código veriíícador 174i52319 e o código CRC4057FA78. '
+Governador do Estado de Roraima
+
+sejl 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. Eletronica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17462319 e o código 9 CRC 4057FA78.
 
 13101.0001167/2025.11 17475871v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acaa.origem=arvore.visualizar&iddocument0=191 (}2392&infra distem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182392&infra\_sistem... 2/2

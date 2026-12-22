@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.058, de 26 de setembro de 2024
 
-Estado de Roraima Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.058, DE 26 DE SETEMBRO DE 2024
+Estado de Roraima
 
-Dispõesobre a fbvisão GeralAnual, no Exercíciode 2024, para as remunerações, salários, subsídios, proventos e pensões dos servidores, civis e militares, ativos, inativos e pensionistas da Administração Direta, Autárquica e Fundacional do Poder Executivo do EstêEdode Roraima, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.058, DE 26 DE SETEMBRO DE 2024.
 
-Art. le Emcumprimento ao art. 37, incisoX, da iConstituição da República,e do art. 20-C da Constituiçãodo Estado,fica concedidaa revisãogeral anual, para o Exercício de 2024, no percentual de 4,62% (quatro vírgula sessenta é dois por cento) aplicávelàs remunerações, salários, subsídios, proventos e pensões dos servidores civise militares, ativose inativose pensionistas, no âmbitodê Administração Direta, Autárquica e Fundacionaldo Poder Executivc. do Estado de Roraima.
+Dispõe sobre a Revisão Geral Anual, no Exercício de 2024, para as remunerações, salários, subsídios, proventos e pensões dos servidores, civis e militares, ativos, inativos e pensionistas da Administração Direta, Autárquica Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
 
-**Parágrafo único.** O disposto no capot deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança. ]i]
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2g As despesas resultantes da aplicação desta Lei correrão ià conta das dotações próprias das Unidades Orçamentárias, consignadas rlb Orçamento do Poder Executivo da Administração PúblicaEstadual Direta e Indireta.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Esta Lei entra em vigor na data de sua publicaç:ão,com efeitos financeiros a partir de IQ de setembro de 2024.
+**Art. 1º** Em cumprimento ao art. 37, inciso X, da Constituição da República, e do art. 20-C da Constituição do Estado, fica concedida a revisão geral anual, para o Exercício de 2024, no percentual de 4,62% (quatro vírgula sessenta e dois por cento) aplicável às remunerações, salários, subsídios, proventos e pensões dos servidores civis e militares, ativos e inativos e pensionistas, no âmbito da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 26 de setembro de 21024
+**Parágrafo único.** O disposto no caput deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** As despesas resultantes da aplicação desta Lei correrão à conta das dotações próprias das Unidades Orçamentárias, consignadas no Orçamento do Poder Executivo da Administração Pública Estadual Direta e Indireta.
 
-Documento assinado eletronicamente por Antonio $e Denarium, Governador do Estado de Roraima, em 26/09/2024,às
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de setembro de 2024.
 
-Lel Ofdiflària CASA; Civil/DÂTL/LEGISLATIVO 1462üi$39 $81 ]310q ,0i)024S13/2i)24.13/Pg. q
+Palácio Senador Hélio Campos/RR, 26 de setembro de 2024.
 
-l ;iãRÃH i 12:18, conforme Art. 5e, Xlll, ''b", do Decreto NQ 27.971-EJr2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereçohttDs://sei.rr.aov.br/autenticar informando o código verificador 14606280 e o código CRCC47556A4.
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio SelL a Denarium. Governador do Estado de Roraima, em 26/09/2024, as
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14620339 SE: 13101.0002453/2024.13/ pg. 1 -
+
+I eletrônica 12:18, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14606280 e o código CRC C47556A4.
 
 13101.0002453/2024.13 14620339v2
 
-Lei C>rdlnàriaCASA CIVIL/DATL/LEGISLATIVO 14620:33g SE$13]01.00024$3/2D24.]3/ Pg.2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14620339 SEI 13101.0002453/2024.13/ pg. 2

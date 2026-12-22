@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 928, de 18 de setembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \ /• ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA f "Amu/ónia: Patrimônio dos Brasileiros A'".5.íMM I l-M ( (. 1s: \*í j. •
 
 A Força do hovo

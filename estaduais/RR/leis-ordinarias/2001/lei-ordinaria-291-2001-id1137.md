@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 291, de 06 de julho de 2001
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 291 DE 06 DE JULHO DE 2001.
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
+
+LEIN° 291 DE 06 DE JULHO DE 2001.
 
 "Acrescenta inciso ao Artigo 100 da Lei n° 059, de 28 de dezembro de 1993."
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica acrescido o inciso IV ao art. 100 da Lei n° 059, de 28 de dezembro de 1993, corq a seguinte redação:
+**Art. 1º** Fica acrescido o inciso IV ao art. 100 da Lei n° 059, de 28 de dezembro de 1993, com a seguinte redação:
 
-'Art. 100
+"Art. 100
 
-IV - 1% (um por cento) para veículos destinados à locação, de propriedade de empresas locadoras oucuja posse detenham, mediante contrato de arrendamento mercantil."
+IV - 1% (um por cento) para veículos destinados à locação, de propriedade de empresas locadoras ou cuja posse detenham, mediante contrato de arrendamento mercantil."
 
-**Art. 2o** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3o** Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Palácio Senador Hélio Campos^ltRT 06 ^\ de Julho de 2001.
+Palácio Senador Hélio Campos RR, 06 de Julho de 2001.
 
-vernador dqfesiadõ de Roraima
+NEUDO RIBEIRO GAMROS
 
-Kkkn GOVERNO GABINETE DO GOVERNADOR Policio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O /Sj&ar ê atfuí
+xiii GABINETE DO GOVERNADOR GOVERNO alácio Senador Hélio Campos - Praça do Centro Círico. Centro - Boa Vista • Roraima - Brasil - CEP 69.301-38 DE RORAIMA cls.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 O futicro o aquel

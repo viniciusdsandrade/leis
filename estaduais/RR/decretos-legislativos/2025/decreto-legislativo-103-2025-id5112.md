@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 103, de 21 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 © igXI ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA 0 el) «Vlã lin'"
 
 DECRETOLEGISLATIVON.103/2025

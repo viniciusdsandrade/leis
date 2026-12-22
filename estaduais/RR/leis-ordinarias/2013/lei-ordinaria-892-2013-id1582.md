@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 892, de 25 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 892 DE 25 DE JANEIRO DE 2013
 
 "Dispõe sobre a criação do Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima (PCCREB), e dá outras providências."

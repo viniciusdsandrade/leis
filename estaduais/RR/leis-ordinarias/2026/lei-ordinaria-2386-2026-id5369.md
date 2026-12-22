@@ -13,48 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.386, de 11 de junho de 2026
 
-11/06/2026,20:36 SEI/GRR - 22869946 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado d© Roraima Ama:õllict: pcltt' itn(3tlio elos taTQsilclt'os'' LE] N' 2.386,DE ll DE JUNHO DE 2026
+-
 
-Institui a Política Estadual de Prevenção às Qu:i11tldas tios Períodos clc Estiagem e cláoutras providências.
+Estado de Roraima
 
-OGOVERNADORDOESTADODERORAIXIA Faço saber que a Assembleia Legislativa aprovou e eu saitciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica instituída a Política Estadualde Prevençãoàs Queima(iaslias Períodosde Estiagemno Estadode Rotaima, com o objetivo dc reduzir os riscos e impactosdas queimadasdurantelos períodos de estiítgcnl.
+LEIN" 2.386, DE 11 DE JUNHO DE 2026.
 
-,\lt. 2' A Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem, :que poderá ser april-noraclaeib progran-tasjá existentes, Leráas seguintes diretrizes: 1 - aperfeiçoamento ou criação de um sistema estadual de inonitorainento e alerta preê$ce pala identificar e prever condiçõesde risco elevado para queimadas,caiu a utilizaçã.ode tecnologiasde satélite e sensores climáticos;
+Institui a Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem e dá outras providências.
 
-11- estabelecimento de protocolos de prevenção e resposta a queimadas, incluindo:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-a) treinainento e capacitaçãode brigadas de incêndio e equipes de resposta rápida em áreas propensas a queimadas; e
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-b) desen't'olvimento e atualização de planos de emergência para a rá.pida mobilização:lde recursos en] caso de incêndios de vegetação nativa
+**Art. 1°** Fica instituída a Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem no Estado de Roraima, com o objetivo de reduzir os riscos e impactos das queimadas durante os períodos de estiagem.
 
-llT - iinplemeiltação de projetos de t-ecomposição e mallejo sustejltável das áreasfl:lde vegetaçãonativa parti reduzir a probabilidade e a inteJLsidadede queimadas;
+**Art. 2º** A Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem, que poderá ser aprimorada em programas já existentes, terá as seguintes diretrizes:
 
-IV - criação de incentivos para práticas agrícolas e de uso da tema que ininiinizem os riscos de queimadas, incluindo a protnoção de técnicas de manejo de resíduos agrícolas e a utilização de sistetnas de cultivo que reduzatn a inflamabilidade; e
+1 - aperfeiçoamento ou criação de um sistema estadual de monitoramento e alerta precoce para identificar e prever condições de risco elevado para queimadas, com a utilização de tecnologias de satélite e sensores climáticos;
 
-V - estabelecimento de parcerias com organizações não governamentais, instituições de pesquisa e empresas privadas para o desenvolvimento e execução de proJetos e ações de .prevenção e controle dc queimadas.
+II - estabelecimento de protocolos de prevenção e resposta a queimadas, incluindo:
 
-Art. 3' Para garantir a efetiva implementaçãoe monitorainento da Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem, poderá o Govenlo do Estado de; Roiailna adorar os seguintes illecanismos, instruções e direcionanlentos:
+a) treinamento e capacitação de brigadas de incêndio e equipes de resposta rápida em áreas propensas a queimadas; e
 
-1 - implementação de sistemasde avaliação e certificação para instituiçties e inulticípios que aclotell] práticas cxenlplaies de prevenção e combate a queimadas, garantindo às instituições e municípios certificados, incerltivos financehos e apoio técnico ttdicional para fortalecer suas estratég:landeprevenção; 11- desenvolvimento de uin plano de capacitaçãoe fonnação continua-:íapara profissionais envolvidos ]la prevenção e combate às quein3adas.inc luindo treinamei-Lhos iegulaies e siiviulações práticas;
+b) desenvolvimento e atualização de planos de emergência para a rápida mobilização de recursos em caso de incêndios de vegetação nativa.
 
-11/06/2026. 20:36 SEI/GRR 22869946 - Lei Ordinária
+III - implementação de projetos de recomposição e manejo sustentável das áreas de vegetação nativa para reduzir a probabilidade e a intensidade de queimadas;
 
-111- uso de drones e imagens de satélites para monltoramcnto em tempo real das áreas de fisco e identificação precoce de focos de incêndio, bem como o estabelecimento de uma central de controle que integre os dados obtidos por essastecnologias para otimização das operações de resposta e gestão de qucinladas; TV - criação de programas de ação comunitária e voluntariado pat-a engajar a população local na prevenção de queimadas e na manutenção das áreas de vegetação nativa; e
+IV - criação de incentivos para práticas agrícolas e de uso da terra que minimizem os riscos de queimadas, incluindo a promoção de técnicas de manejo de resíduos agrícolas e a utilização de sistemas de cultivo que reduzam a inflamabilidade; e
 
-V - criação de programas de incentiç'o à pesquisa e inovação para o desenvolvimento de novas tecnologias e métodos de prevenção e combate a queimadas.
+V - estabelecimento de parcerias com organizações não governamentais, instituições de pesquisa e empresas privadas para o desenvolvimento e execução de projetos e ações de prevenção e controle de queimadas.
 
-Ait. 4' Esta lei entra em vigor na data de sua publicação
+**Art. 3º** Para garantir a efetiva implementação e monitoramento da Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem, poderá o Governo do Estado de Roraima adotar os seguintes mecanismos, instruções e direcionamentos:
 
-Palácio Senador Hélio Campos/RR, 11 de junho de 2026
+I - implementação de sistemas de avaliação e certificação para instituições e municípios que adotem práticas exemplares de prevenção e combate a queimadas, garantindo às instituições e municípios certificados, incentivos financeiros e apoio técnico adicional para fortalecer suas estratégias de prevenção;
 
-(ctssinatu} a eletrõtlicci) FRANCl$CODOSSANTOSSA]WPAiO Governador do Estado de Roraima - Interino
+II - desenvolvimento de um plano de capacitação e formação continuada para profissionais envolvidos na prevenção e combate às queimadas, incluindo treinamentos regulares e simulações práticas;
 
-Documentoassinadoeletronicamentepor Francisco dos SantosSampaio, Governador do Estado de Roraima, em 11/06/2026, às 15:40, conforme Art. 5', Xlll, ''b'', do Decreto N' eeq::r&n.ãe:# 41;k:;ISÚdigio 27.971-E/2019
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24993374&infra sistem... 1/2
 
-A autenticidade do documento pode ser conferida no endereço]lUPS;1l1lSei.:ages::l2dalJlelxljcal informando o código verificador 22643987 e o código CRC 700BE559.
+III- uso de drones e imagens de satélites para monitoramento em tempo real das áreas de risco e identificação precoce de focos de incêndio, bem como o estabelecimento de uma central de controle que integre os dados obtidos por essas tecnologias para otimização das operações de resposta e gestão de queimadas;
 
-E3101.00o1475/2026.10 22869946v2
+IV - criação de programas de ação comunitária e voluntariado para engajar a população local na prevenção de queimadas e na manutenção das áreas de vegetação nativa; e
+
+V - criação de programas de incentivo à pesquisa e inovação para o desenvolvimento de novas tecnologias e métodos de prevenção e combate a queimadas.
+
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 11 de junho de 2026.
+
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+
+el. Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
+
+Estado de Roraima, em 11/06/2026, às 15:40, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletronicz 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 22643987 e o código CRC 700BE559.
+
+13101.0001475/2026.10 22869946v2
+
+https://sei.rr.aov.br/sei/controlador.php?acao=documento imprimir weh&acan nrinem=arvore visualizarkid documentn=24993374&infra sistem 212

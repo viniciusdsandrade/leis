@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.073, de 16 de dezembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 16/'t2/24,19:08 SEI/GRR - 15654472 - Lei Ordinária
 
 Estado de Roraima 'Antcizânia: patritnõnio dos brasileiros"

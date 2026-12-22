@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.317, de 24 de junho de 2019
 
-ASS[NnlLE]/\ ] .F](;]SL.p\']']\f/\ [x l FS ]'A] )i ) ])]! ]<{ )1{.:-uh,];\ \
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 1.317, DE 24 DE .JUNHO 1)1: 21)19
+LEI N" 1.317, DE 24 DE JUNHO DE 2019
 
-Dispõe sobre medidas clc prevenção e combate ao abuso sexual dc mulheres nos meios de transporte coletivu dti Estado de Roraima e dá outras proa'itlências.
+Dispõe sobre medidas de prevenção e combate ao abuso sexual de mulheres nos meios de transporte coletivo do Estado de Roraima e dá outras providências.
 
-O PRESIDENTE DA ASSEhIBI.,EIA LEGISLAR'lVA 1)0 ESTADO DE R(')RAINHA P fora UIÍ{ }]
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-:\rt. I" Os scrv'içar de transporte colcti\o dc passageiros prestados no âmbito do Estado de Roraiiila deverão a(]ot&FaÇÕesafirmativas, educativtlse preventivas ao abuso sexual e violência contra a mulher sofridas no interior dos tnulsporles CQleti\-'as. g [" O disp)sto no capzurdeverá conter também o nÜmeFOda Policia N4i]itar(] 90) e da Centraldc Atcndimenlo à Mulher(180). $ 2' Os cartazes dcxcrão advir as vitimas a guardarem) iníilmações ptu'a a idcntificaçãa do agressor, tais como: horário: linha {lo õnibus: roupa quc o agressor estava usando e, se possível, característiciis ÍTsicasdeste.
+**Art. 1°** Os serviços de transporte coletivo de passageiros prestados no âmbito do Estado de Roraima deverão adotar ações afirmativas, educativas e preventivas ao abuso sexual e violência contra a mulher sofridas no interior dos transportes coletivos.
 
-Art. 2" O não cumprijnento do disposto na presenteLei acan-Claraà empresa infratara multa no valor dc RS 1.000 (1iFERR - Unidade l?iscasdo Estado de Roraima), que será aplicada em (cobroem caso dc reincidência.
+§ 1" O disposto no caput deverá conter também o número da Policia Militar (190) e da Central de Atendimento à Mulher (180).
 
-Art. 3' Esta Lei entra cm vigor na data de sua publicação
+**§ 2°** Os cartazes deverão aduzir as vítimas a guardarem informações para identificação do agressor, lais como: horário, linha do ônibus, roupa que o agressor estava usando e, se possível. características fisicas deste.
 
-Palácio Antõnio Augusto N,lartins,24 de junho de 2(}19
+**Art. 2º** O não cumprimento do disposto na presente Lei acarretará à empresa infratora multa no valor de R$ 1.000 (UFERR - Unidade Fiscal do Estado de Roraima), que será aplicada em dobro em caso de reincidência.
 
-I'alça du Ccntm Ci\ ico, 2(J2 -- Ccntr nne (95) 3623- 1395 - Tclcíltx: (9S} 36J23-3(i23 CEP: fi9.30(J-UlIJ-- tina \fislíí - Jitirai Brnsil -- .ÀLE-Rl{ nü intcmct: wxtw,gl.{Ll!!!::b
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 24 de junho de 2019.
+
+Deputado Estadual JALSER RENIER
+
+Presidente da Assembleia Legislatiya do Estado de Roraima
+
+Praça da Centro Civico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.ad.cr.gov.br

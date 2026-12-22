@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 60, de 29 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 VMA -iA %-y-- ••> '• /•»
 
 GOVERNO DO ESTADO DE RORjÇJMA - -.,- •-•—i wnL

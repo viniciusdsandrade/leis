@@ -13,130 +13,173 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.374, de 08 de abril de 2026
 
-q
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amctzõnia: pcttrimõtLio dos brasiteit'os" LEIN'2.374,DE08DEABRILDE2026 J
+LEI N° 2.374, DE 08 DE ABRIL DE 2026.
 
-Í
+Institui a Política Estadual de Segurança contra Incêndios, no estado de Roraima, e dá outras providências.
 
-Institui a Política Estadual de Segurançacontra Incêndios, no estado de Roraima, e dá outras providências.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segtlinte Lei
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' A Política Estadual de Segurança Contra Incêndios terá como finalidade:lo conjunto de atividades exercidas pelo poder público e pela iniciativa privada, que v-:nhain a beneâciiar direta ou indiretamente o setor de serviços de prevenção e extinção de incêndios, de busca e de salvamento, a prevenção de acidentese o atendimento às vítimas de acidentes.
+**Art. 1º** A Política Estadual de Segurança Contra Incêndios terá como finalidade o conjunto de atividades exercidas pelo poder público e pela iniciativa privada, que venham a beneficiar direta ou indiretamente o setor de serviços de prevenção e extinção de incêndios, de busca e de salvamento, a prevenção de acidentes e o atendimento às vítimas de acidentes.
 
-Art. 2' A Política Estadualde SegurançaContra Incêndiostem por objetivo a preservação da vida, do meio ambiente e do património, atendidos os seguintesprincípios: 1 - criação dos Programas de SegurançaContra Incêndios; 11- ação de inclusão do estudo de educaçãosocial de segurançacontra.incêndios, visando a exposição e difusão entre crianças e adolescentes,no âmbito da rede oficial de: ensino, de forma extracunicular; 111- divulgação das políticas governamentais para o setor;
+**Art. 2º** A Política Estadual de Segurança Contra Incêndios tem por objetivo a preservação da vida, do meio ambiente e do patrimônio, atendidos os seguintes princípios:
+
+1 - criação dos Programas de Segurança Contra Incêndios;
+
+II - ação de inclusão do estudo de educação social de segurança contra incêndios, visando a exposição e difusão entre crianças e adolescentes, no âmbito da rede oficial de ensino, de forma extracurricular;
+
+Ill - divulgação das políticas governamentais para o setor;
 
 IV - promoção da capacitação dos cidadãos das comunidades em geral visando a prevenção da morbimortalidade provocada por incêndios e acidentes;
 
-V - celebração de convênios com os municípios para criação e manute:nção dos corpos de bombeiros municipais e voluntários em cumprimento às legislações existentes;
+V - celebração de convenios com os municipios para criação e manutenção dos corpos de bombeiros municipais e voluntários em cumprimento às legislações existentes;
 
 VI - criação das brigadas de incêndios comunitárias;
 
-Vll - controle e fiscalização das atividades de bombeiro profissional c:ivil no estado; Vlll - ação governamental para o desenvolvimento técnico-cientíHlco em segurança contra incêndios;
+VII - controle e fiscalização das atividades de bombeiro profissional civil no estado;
+
+VIII - ação governamental para o desenvolvimento técnico-científico em segurança contra incêndios;
 
 IX - autorização do poder público para celebração de convênios com a iniciativa privada para manutenção e criação de corpos de bombeiros municipais e voluntários.
 
-Art. 3' O sistema estadual de ensino incentivará a educaçãopública de segurança contra incêndios por meio de:
+**Art. 3º** O sistema estadual de ensino incentivará a educação pública de segurança contra incêndios por meio de:
 
-1 - desenvolvimento da cultura de prevenção; 11- fomento ao programa de segurançacontra incêndios; 111- práticas pedagógicas com fins de prevenção;
+1 - desenvolvimento da cultura de prevenção;
 
-IV - utilização dos estabelecimentos públicos estaduais de ensino pelo's órgãos públicos e privados, para Hns de difusão dos programas de segurança;
+II - fomento ao programa de segurança contra incêndios;
 
-V - inserções da educação de segurança contra incêndios nos proUetospolítico- pedagógico das escolas estaduais;
+III - práticas pedagógicas com fins de prevenção;
 
-VI - criação, pela rede oHlcial de ensino, dos cursos de especialização e técnico em segurançacontra incêndios.
+IV - utilização dos estabelecimentos públicos estaduais de ensino pelos órgãos públicos e privados, para fins de difusão dos programas de segurança;
 
-**Parágrafo único.** A educação pública de segurança contra incêndios é um componente essencial e permanente da Política Estadual de Segurança Contra Incêndios, devendo estar presente, de ronda articulada, em todos os níveis e modalidades do processo educativo, em caráter fom\al e não-formal.
+V - inserções da educação de segurança contra incêndios nos projetos político-pedagógico das escolas estaduais;
 
-Art. 4' Fica instituída a Semanade SegurançaContra Incêndios na rede de ensino oficial no âmbito do estado,sendorealizadana semanado dia 2 de julho, com a realizaçãode eventoscom o objetivo de divulgar o tema e incentivar a participação dos alunos, funcionários e da comunidade em geral.
+VI - criação, pela rede oficial de ensino, dos cursos de especialização e técnico em segurança contra incêndios.
+
+**Parágrafo único.** A educação pública de segurança contra incêndios é um componente essencial e permanente da Política Estadual de Segurança Contra Incêndios, devendo estar presente, de forma articulada, em todos os níveis e modalidades do processo educativo, em caráter formal e não-formal.
+
+**Art. 4º** Fica instituída a Semana de Segurança Contra Incêndios na rede de ensino oficial no âmbito do estado, sendo realizada na semana do dia 2 de julho, com a realização de eventos com o objetivo de divulgar o tema e incentivar a participação dos alunos, funcionários e da comunidade em geral.
 
 **Parágrafo único.** As empresas estabelecidas no âmbito do Estado também deverão atender ao dispositivo deste artigo.
 
-Art. 5' O poder público estadual, quando necessário para exercer suas atribuições, üca autorizado a celebrar com os municípios, inclusive o da capital, convênios sobre serviços de prevenção e extinção de incêndios, de busca e salvamento, prevenção em balneários, atendimentos de vítimas e prevenção de acidentes,visando à agilização da prestaçãodo serviço.
+**Art. 5º** O poder público estadual, quando necessário para exercer suas atribuições, fica autorizado a celebrar com os municípios, inclusive o da capital, convênios sobre serviços de prevenção e extinção de incêndios, de busca e salvamento, prevenção em balneários, atendimentos de vítimas e prevenção de acidentes, visando à agilização da prestação do serviço.
 
-Ait. 6' Para os ülns previstos nesta lei, aplicam-se as medidas e as definições contidas nas legislações em vigor.
+**Art. 6°** Para os fins previstos nesta lei, aplicam-se as medidas e as definições contidas nas legislações em vigor.
 
-Art. 7' As difetrizes da Política Estadual de SegurançaContra Incêndios serão formuladas em nomlas e planos destinados a orientar a ação dos órgãos envolvidos, no que relacionar com a proteção contra incêndios, observadosos princípios do artigo 2' desta lei.
+**Art. 7º** As diretrizes da Política Estadual de Segurança Contra Incêndios serão formuladas em normas e planos destinados a orientar a ação dos órgãos envolvidos, no que relacionar con i proteção contra incêndios, observados os princípios do artigo 2º desta lei
 
-**Parágrafo único.** As atiVidades empresariais públicas ou privadas serão exercidas em consonânciacom as diretrizes da Política Estadual de SegurançaContra Incêndios, naquilo em que as legislações específicas forem omiásas.
+**Parágrafo único.** As atividades empresariais públicas ou privadas serão exercidas em consonância com as diretrizes da Política Estadual de Segurança Contra Incêndios, naquilo em que as legislações específicas forem omissas.
 
-An.8'VETADO
+**Art. 8°** VETADO.
 
-AÜ.9'VETADO
+**Art. 9°** VETADO.
 
-**Art. 10.** São instrumentos da Política Estadual de SegurançaContra Incêndios 1 - o estabelecimentodos padrõesdos serviços dos Copos de Bombeiros; 11 - os incentivos à manutenção e instalação de corpos de bombeiros voluntários e municipais para melhoria da qualidade de atendimentos às emergênciasnos municípios que não possuem quartéis do Corpo de Bombeiros da Polícia Militar; 111- o sistema estadual de informações sobre a segurança contra incêndios; e
+**Art. 10.** São instrumentos da Política Estadual de Segurança Contra Incêndios:
+
+1 - o estabelecimento dos padrões dos serviços dos Corpos de Bombeiros;
+
+Il - os incentivos à manutenção e instalação de corpos de bombeiros voluntários e municipais para melhoria da qualidade de atendimentos às emergências nos municípios que não possuem quartéis do Corpo de Bombeiros da Polícia Militar;
+
+III - o sistema estadual de informações sobre a segurança contra incêndios; e
 
 IV - o cadastro de todos os bombeiros profissionais civis em atividade no âmbito do estado junto ao Corpo de Bombeiros.
 
-**Art. 11.** 0 Poder Executivo incentivará as atividades voltadas para a segurança contra incêndios,visando: 1 - o desenvolvimento no estado de pesquisas e processos tecnológicos voltados para a segurança contra incêndios;
+**Art. 11.** O Poder Executivo incentivará as atividades voltadas para a segurança contra incêndios, visando:
 
-ll-VETADO; 111- a outras iniciativas que propiciam a segurançacontra incêndios
+1 - o desenvolvimento no estado de pesquisas e processos tecnológicos voltados para a segurança contra incêndios;
 
-**Parágrafo único.** VETADO
+II - VETADO;
 
-Ad.12.VETADO.
+III - a outras iniciativas que propiciem a segurança contra incêndios.
 
-**Art. 13.** O Poder Executivo, por meio do Corpo de Bombeiros da Polícia Militar do estado, será o órgão máximo fiscalizador das atividades dos bombeiros municipais e vc.luntários, cabendo- Ihe as seguintesatribuições: 1 - incentivar a criação dos bombeiros voluntários e municipais; 11 - coordenar os programas de formação e instrução continuada dos bombeiros voluntários e tnunicipais;
+**Parágrafo único.** VETADO.
 
-111- nos casos em que for solicitado contribuir para a organização, coordenação e manutençãodos serviços de bombeiros voluntários e municipais. instituindo assim, os Cocos de Bombeiros mistos;
+**Art. 12.** VETADO.
+
+**Art. 13.** O Poder Executivo, por meio do Corpo de Bombeiros da Polícia Militar do estado, será o órgão máximo fiscalizador das atividades dos bombeiros municipais e voluntários, cabendo- The as seguintes atribuições:
+
+I - incentivar a criação dos bombeiros voluntários e municipais;
+
+II - coordenar os programas de formação e instrução continuada dos bombeiros voluntários e municipais;
+
+II! - nos casos em que for solicitado contribuir para a organização, coordenação e manutenção dos serviços de bombeiros voluntários e municipais. Instituindo assim, os Corpos de Bombeiros mistos;
 
 IV - fiscalizar os padrões de serviços executados com emissão de parecer para propostas de adequação;
 
-V - doar veículos e equipamentosusados para os municípios que necessitem para iniciar as atividades de bombeiros voluntários e municipais; '
+V - doar veículos e equipamentos usados para os municípios que necessitem para iniciar as atividades de bombeiros voluntários e municipais;
 
-VI - disponibilizar profissionaispara auxiliar na instalaçãodos Corpos de Bombeiros voluntários e municipais quando solicitado;
+VI - disponibilizar profissionais para auxiliar na instalação dos Corpos de Bombeiros voluntários e municipais quando solicitado;
 
-Vll - criar as diretrizesoperacionais para os Corposde Bombo:aros voluntáriose municipais.
+VII - criar as diretrizes operacionais para os Corpos de Bombeiros voluntários e municipais.
 
-AÜ.14.VETADO
+**Art. 14.** VETADO.
 
-Art. 15.VETADO
+**Art. 15.** VETADO.
 
 **Art. 16.** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/]iR, 08 de abril de 2026
+Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
 
-(assinaturaeletrõnica) EDILSONDAMIÃO LIMO Govemador do Estado de Roraima
+(assinatura eletrônica)
 
-Documentoassinadoeletronicamente por Edilson Damião Lima, Governador do Estado de Roraima, em 08/04/2026, às 18:32, conforme Art. 5', Xlll, ''b'', do Decreto N' 27.971- E/2019
+EDILSON DAMIÃO LIMA
 
-A autenticidade do documento pode ser conferida no endereço!!1112S:ZZssj:lLge3(:!z!)la;llle!!!!gar informando o código verifícador 21707824 e o código CRCDF7BC6EO. '
+Governador do Estado de Roraima
 
-13101.00007 17/2026.5 8 2 ] 937071 v3
+| sei. | Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de |
+|---|---|
+| assinatura | Roraima, em 08/04/2026, às 18:32, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- |
+| eletronica | E/2019. |
 
-.151hU @ ASSEUnLEIA LEGÍSLATWA no ESVAOO DE ROnAIMA ll:iiilRam11:a CONSIDERANDO que o veto parcial apostoà Lei n. 2.374,de 08 de abril de 2026, foi rejeitado na sessão ordinária de 09 de junho de 2026, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21707824 e o código CRC DF7BC6E0.
 
-LE[ N. 2.374, 1)E 08 DE ABRIL DE 2026
+13101.0000717/2026.58 21937071v3
 
-Partesvetadasda Lei n. 2.374,de 08 de abril de 2026, que institui a Política Estadual de Segurançacontra Incêndios, no estado de Roraima, e dá outras providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -Il Roraima Assembleia Legislativa — Ustador da fase
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODICRORAIMA, nos teimas do $ 8' do art. 43 da Constituição Estadual, promulga:
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.374, de 08 de abril de 2026, foi rejeitado na sessão ordinária de 09 de junho de 2026, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Art. I' O inciso ll e o parágrafoúnico do art. ll da Lei n. 2.374, de 08 de abril de 2026, passama vigorar com a seguinte redução: Art.ll.
+LEI N. 2.374, DE 08 DE ABRIL DE 2026
 
-JI - a fabricação de equipamentos para prevenção e extinção de incêndios;
+Partes vetadas da Lei n. 2.374, de 08 de abril de 2026, que institui a Política Estadual de Segurança contra Incêndios, no estado de Roraima, e dá outras providências.
 
-**Parágrafo único.** Os órgãos, entidades e programas do poder público, destinadosao incentivo das pesquisascientíficas e tecnológicas, considerarão, entre suas metas prioritárias, o apoio aos projetos que visem adquirir e desenvolver conhecimentos básicos e aplicáveis na áreada segurançacontra incêndios.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. 2' O artigo 12 da Lei n. 2.374, de 08 de abril de 2026, passa a vigorar com a seguinte redação:
+**Art. 1º** O inciso II e o parágrafo único do art. 11 da Lei n. 2.374, de 08 de abril de 2026, passam a vigorar com a seguinte redação:
 
-**Art. 12.** A niscalízaçãoe controle das atividadesdos bombeiros profissionais civis no estado se dará pelo Corpo de Bombeiros da Polícia Militar, que exigirá no ato da vistoria documentosque comprovem a existência dos profissionais d-e acordo com legislaçõesexistentesou, na sua falta, em consonânciacom as normas técnicas oficiais.
+Art. 11.
+
+[..]
+
+II - a fabricação de equipamentos para prevenção e extinção de incêndios;
+
+**Parágrafo único.** Os órgãos, entidades e programas do poder público, destinados ao incentivo das pesquisas científicas e tecnológicas, considerarão, entre suas metas prioritárias, o apoio aos projetos que visem adquirir e desenvolver conhecimentos básicos e aplicáveis na área da segurança contra incêndios.
+
+**Art. 2°** O artigo 12 da Lei n. 2.374, de 08 de abril de 2026, passa a vigorar com a seguinte redação:
+
+**Art. 12.** A fiscalização e controle das atividades dos bombeiros profissionais civis no estado se dará pelo Corpo de Bombeiros da Polícia Militar, que exigirá no ato da vistoria documentos que comprovem a existência dos profissionais de acordo com legislações existentes ou, na sua falta, em consonância com as normas técnicas oficiais.
 
 **Parágrafo único.** O Corpo de Bombeiros realizará o credenciamento dos bombeiros profissionais civis em atividades no Estado.
 
-Art. 3' Os artigos 14 e 15 da Lei n. 2.374, de 08 de abril de 2026, passam a vigorar com a
+**Art. 13.** Os artigos 14 e 15 da Lei n. 2.374, de 08 de abril de 2026, passam a vigorar com a
 
-1.Fome (95) 4009-5500/5501 ALE-RR na internet: !!!!p$;ZZa!:!!Jgg:blZ.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA l$:@l Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1l Roraima
 
-seguinte vedação
+seguinte redação:
 
-**Art. 14.** As despesasdecorrentes da execução dest.a lei correrão à conta de dotaçõesorçamentárias próprias,suF-lementadas se necessário.
+**Art. 14.** As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 15.** O Poder Executivo regulamentaráa presenteleí no prazo de 90 (noventa) dias.
+**Art. 15.** O Poder Executivo regulamentará a presente lei no prazo de 90 (noventa) dias.
 
-PalácioAntânio Augusto Martins, 26 dejunho de 2026
+Palácio Antônio Augusto Martins, 26 de junho de 2026.
 
-Boa Vista -- Roraima -- Brasil. Fone(95) '+009-5500/5501 ALE-RR na internet: hçlps://al.rr.leg,bd
+adual JORGE EVERTON
+
+Presidente em exercici issembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

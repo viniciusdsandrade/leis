@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.037, de 30 de março de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1037 DE 30 DE MARÇO DE 2016
 
 Dispõe sobre a adequação de provas de concursos públicos às pessoas com deficiência visual, nas situações que menciona.

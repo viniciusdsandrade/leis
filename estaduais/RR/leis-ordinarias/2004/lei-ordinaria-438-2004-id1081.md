@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 438, de 01 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 438 DE 01 DE Junho DE 2004.
 
 Dispõe sobre a regulamentação e fiscalização de transportes de cargas nas estradas estaduais e dá outras providências.

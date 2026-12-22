@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.724, de 02 de agosto de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 a Roraima Assembleia Legislativa 0 Poda do Povo
 
 LEIN'1.724,DE2DEAGOSTO DE2022

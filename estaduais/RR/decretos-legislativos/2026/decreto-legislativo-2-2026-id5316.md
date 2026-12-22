@@ -13,22 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 2, de 10 de março de 2026
 
-@$ggl ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA ü'MEI)raima H
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.002/2026
+ASSEMBLEIA ECISLATIVA DO ESTADO DE RORAIMA /7) ROraima
 
-Concedea comendaOrgulho de Roraima à pessoa que indica e dá outras providências.
+DECRETO LEGISLATIVO N. 002/2026
 
-A ASSE&IBLETA LEGISLATIVA DO ESTADO DE RORAIMA elz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o segluintedecreto legislativo:
+Concede a comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n' 10, de 08 de abril de 2009, à delegadaJarra Farias, em reconhecimento à suarelevante trajetória e aos serviços prestadosà segurançapública.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessãopara entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n° 10, de 08 de abril de 2009, à delegada Jaira Farias, em reconhecimento à sua relevante trajetória e aos serviços prestados à segurança pública.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 10 de rrlarço de 2026
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-SOLDADO SAMPAIO Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 10 de março de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Fine (95) 40i09-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Ass mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

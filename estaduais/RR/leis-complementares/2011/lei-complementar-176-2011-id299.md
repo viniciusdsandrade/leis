@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 176, de 05 de maio de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 17 6 DE 5 DE MAIO - DE 2011
 
 "Altera dispositivos da Lei Complementar nf. 165, de 07 de julho de 2010, concede 5% d revisão dos vencimentos dos servidores dcr-: Poder Judiciário, e dá outras providências." Et

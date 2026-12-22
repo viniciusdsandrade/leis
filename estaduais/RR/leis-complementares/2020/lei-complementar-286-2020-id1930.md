@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 286, de 07 de janeiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros"
 
 LEI COMPLEMENTAR N' a Kb DE aN DE JANEIRO DE 2020

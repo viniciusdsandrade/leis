@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 790, de 20 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V ...A. fl£ . •
 
 r'-y ASSEMBLÉIA LEGISLATIVADO ESTADO DE RORAIMA ASSEMBLÉIA LEGISLATIVA - • •• •: l •;-.. - I : I Sàí\*»"»!\*.; "Amazônia: Patrimônio dos Brasileiros A Força do Povo

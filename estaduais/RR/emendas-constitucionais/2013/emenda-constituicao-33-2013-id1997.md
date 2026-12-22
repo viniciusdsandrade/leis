@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 33, de 20 de agosto de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSL\113LÉIA LEGISLATIVA DO ESTADO RORAIMA ASSEMBLÉIA LEGISLATIVA ..o.pét;;t 'Amazónia: Patrimônio dos Brasileiros
 
 EMENDA CONSTITUCIONAL N° 033, DE 20 DE AGOSTO DE 2013.

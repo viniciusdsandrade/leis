@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 92, de 20 de setembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTACO DE RORAIMA ^r'^r.::L.i.'zor'..ativa GOVERNO DO ESTADO DE ROFÍaÔía5 2 0 ÍTT 95 2u ? 0T) 45
 
 FKOTCCOLO GERAL

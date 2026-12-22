@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.633, de 18 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnla: património dos brasileiros"
 
 LEI N9 1.633, DE 18 DE JANEIRO DE 2022.
@@ -113,7 +115,7 @@ Art. 6e Fica alterada a vinculação administrativa do Chefe da Seção de Engen
 
 Anexo X da Lei ne 853/2012, que passa a ficar vinculado à Divisão de Engenhariae Arquitetura e alterada sua nomenclatura para Chefe da Seção de Fiscalizaçãode Obras e Manutenção Predial.
 
-Art. 7Q Ficam alteradas as vinculações administrativas do Chefe da
+Art. 7º Ficam alteradas as vinculações administrativas do Chefe da
 
 Seção de Atendimento ao Assistido e do Chefe da Seção de Cartório e Protocolo Judicial,constantes no Anexo X da Lei ne 853/2012, que passam a ficar vinculados à Chefia da Defensoria Pública da Capital.
 

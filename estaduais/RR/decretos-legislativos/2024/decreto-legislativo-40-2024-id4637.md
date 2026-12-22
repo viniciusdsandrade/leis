@@ -13,22 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 40, de 25 de junho de 2024
 
-@ 91 ASSEMBLEIA LEGISI.AVIVA DO ESTADO DE RORAIM.4 Hl81 ==!1IIIIa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.040/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E II Roraima
 
-Concede a Comenda Orgulho de Roraima ao senhor Cláudio Nunes Vieilra.
+DECRETO LEGISLATIVO N. 040/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAITaA faz saber que o Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede a Comenda Orgulho de Roraima ao senhor Cláudio Nunes Vieira.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, ao Senhor Cláudio Nunes Vieira. ' "'"' ' ' -'
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento nomlativo.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao Senhor Cláudio Nunes Vieira.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Mastins, 25;de junho de 2024
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Praçado CentroCívico, 202 -- Centro CEP 6930] -380-- BoaVista -- Roraima-- Brasil. Fone(95) 4009-5500/550
+Palácio Antônio Augusto Martins, 25 de junho de 2024.
 
-ALE-RR na intemet: httDS://al.rr:l$g:br/.
+Presidente da Assemoleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

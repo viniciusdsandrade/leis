@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.620, de 14 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa ---- O Poder do Pa\fo
 
 LEI N' 1.620, DE 14 DE JANEIRO DE 2022

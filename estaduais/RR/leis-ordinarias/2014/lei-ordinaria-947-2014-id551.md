@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 947, de 08 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IA LESISLÍITIUí) / RORfllfífl 89-JAH-2814 18:39 068065 1/2
 
 "Amazônia: Patrimônio dos Brasileiros"

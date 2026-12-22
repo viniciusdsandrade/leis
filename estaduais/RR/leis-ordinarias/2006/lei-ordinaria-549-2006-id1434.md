@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 549, de 27 de junho de 2006
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-s
+1. O 365
+
+30.06.06
+
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 549 DE 27 DE JUNHO DE 2006.
 
-"Institui no calendário oficial do Estado de s UJ
+"Institui no calendário oficial do Estado de Roraima o dia da Maçonaria."
 
-Roraima o dia da Maçonaria." é
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-cs» «33
+Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a AssembléiaLegislativaaprovou e eu sanciono a seguinte Lei:
+**Art. 1°** Fica instituído e incluído no Calendário Oficial do Estado de Roraima o P
 
-Art Io Fica instituído e incluido no Calendário Oficial do Estado de Roraima o :"
+Dia da Maçonaria.
 
-Dia da Maçonaría.
+**Art. 2°** O dia da Maçonaria será comemorado, anualmente, no dia 20 de Agosto.
 
-**Art. 2o** O dia da Maçonaría será comemorado, anualmente, no dia 20 de Agosto.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3o** Esta Lei entra em vigor na data de sua publicação.
-
-**Art. 4o** Revogam-se as disposições em contrário.
+**Art. 4°** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 27 de junho de 2006.
 
-OTTOMAR DE SOUSA PINTO Governador do Estadodeitoraima ido de lio
+OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
 
-.. / 'y Palácio Senador HélioCampos / \* \* Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
+Palácio Senador Héllo Campos raça do Centro Cívico s/no • CEP: 69.301-380 • Boa Vista-RR - Bras RORAIMA PABX: 0°(95) 623-1410 - Fax: 0(95) 623-2344/623-9945

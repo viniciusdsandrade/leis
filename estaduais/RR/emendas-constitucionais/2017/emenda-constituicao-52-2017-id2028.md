@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 52, de 23 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Ama zôma Pa inniOni o doa Rra si loiros IF) ASSI\_MHL LIA LEGISLATIVA DE RORAIMA
 
 EMENDA CONSTITUCIONAL N° 052/2017.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.373, de 01 de abril de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõni.a: património dos brasileiros
 
 LEI N9 2.373, DE IQ DE ABRIL DE 2026

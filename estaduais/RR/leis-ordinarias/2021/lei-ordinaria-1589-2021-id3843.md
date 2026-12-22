@@ -13,34 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.589, de 23 de dezembro de 2021
 
-23/12/2021,22:34 SEI/GRR - 37 18699 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atltazõttia: patritltânio dos brasileiros"
+23/12/2021, 22:34 SEDGKK • 1118099 - 3718699 - Lei Ordinária
 
-LE[ N' ].589, DE 23 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Define o dia 14 dc dezembro para homenagear policial i-Hortoem combate, no cumprimento do dever legal ou em razãoda atividade policial.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 1.589, DE 23 DE DEZEMBRO DE 2021
 
-Art. I' Esta lei tem por objetivo instituir dataanual parahomenagearpoliciais do Estadodc Roraima mortos em combate, no cumprimento do dever legal ou em razão da atividade policial, sendo esta atividade compreendida nos ternos do artigo 144 da Constihiição Federal.
+Define o dia 14 de dezembro para homenagear policial morto em combate, no cumprimento do dever legal ou em razão da atividade policial.
 
-Art. 2' Fica instituído o dia ]4 de dezembro como o Dia Estadual do Policial MQíto em Combate,junto com a colocação da Bandeira Nacional e do Estado a meio mastro nas instituições públBas.
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-AÜ. 3' Esta lei entra em vigor na data de sua publicação.
+**Art. 1°** Esta lei tem por objetivo instituir data anual para homenagear policiais do Estado de Roraima mortos em combate, no cumprimento do dever legal ou em razão da atividade policial, sendo esta atividade compreendida nos termos do artigo 144 da Constituição Federal.
 
-Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021 [H
+**Art. 2°** Fica instituído o dia 14 de dezembro como o Dia Estadual do Policial Morto em Combate, junto com a colocação da Bandeira Nacional e do Estado a meio mastro nas instituições públicas.
 
-'P
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-i:'-l
+Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021.
 
-tcíssittatLU'a elehâllica) ANTONIO DENARIUM Governador do Estado de Roraima b.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado {ik Roraima, em 23/12/2021, às 22:20, conforme Art. 5', XTll, "b", do Decreto N' 27.971-E@.019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço1laiZg;ZZSei:ngQ)::b!:1lil!!!Ê!!11çí11 informando o código verificador 3699616 e o código CRC2D5CAB4E. '
+seil B Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletronica Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-EB2019.
 
-13101.0004839/2021.17 37]8699v2
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3699616 e o código CRC 2D5CAB4E.
 
-https://sei.rr.gov.br/sei/controlador.php'?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=4 171298&infiasistema= 100000100&,infr 1/
+13101.0004839/2021.17 3718699v2
+
+https://sei.r.gov.br/sei/controlador.php? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171298&infra\_sistema=100000100&infr... 1/

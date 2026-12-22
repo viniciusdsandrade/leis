@@ -13,72 +13,92 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.295, de 24 de dezembro de 2025
 
-26/12/2025, 08:45 SEI/GRR - 20654982 - Leí Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Ainazânia: património dos brasileiros"
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-LEI N' 2.295,DE 24 DE DEZEMBRO DE 2025
+LEI N° 2.295, DE 24 DE DEZEMBRO DE 2025.
 
-Altera a Lei n. 367, de 28 dc janeiro de 2003, que dispõe sobrea criaçãoda Programade Incentivo à Apicultura e à Meliponicultura do estadode Rol'aima e dá outras providências.
+Altera a Lei n. 367, de 28 de janeiro de 2003, que dispõe sobre a criação do
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segui:nteLei
+Programa de Incentivo à Apicultura à Meliponicultura do estado de Roraima
 
-Art. I' A ementada Lei n. 367, de 28 de janeiro de 2003, passaa vigorar com a guinte vedação:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-'Cria o Programa de Incentivo à Apicultura e à Meliponicultura do estado de Roraima e dá outras providências." (NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' A Lei n. 367, de 2003, passa a vigorar com as seguintes altel'açõ-:s
+**Art. 1º** A ementa da Lei n. 367, de 28 de janeiro de 2003, passa a vigorar com a guinte redação:
 
-"Art. I' Fica criado, no âmbitodo estadode Roraima,o Programade Incentivo à Apicultura e a Meliponicultura
+"Cria o Programa de Incentivo à Apicultura e à Meliponicultura do estado de Roraima e dá outras providências." (NR)
 
-Art. 2' A abeha e a flora melífera, como riqueza natural, serão objetos de proteção e preservação no estado, que deverá impor medidas preventivas para promover a sua manutenção.
+**Art. 2º** A Lei n. 367, de 2003, passa a vigorar com as seguintes alterações:
 
-Art. 3' [...] [...]
+"Art. 1º Fica criado, no âmbito do estado de Roraima, o Programa de Incentivo à Apicultura e a Meliponicultura.
 
-l - [...] IT - criar uin cadastro de apicultores e ineliponicultores do estado, pol' ideia da Secretaria de Desenvolvimento, Agricultura e Inovação - Seadi, em conjunta com as entidades de classe ligadas ao setor, que estejam devidamente constituídas e registradas no Programa; 111 [ ]
+**Art. 2°** A abelha e a flora melífera, como riqueza natural, serão objetos de proteção e preservação no estado, que deverá impor medidas preventivas para promover a sua manutenção.
 
-IV - registrar e Htscalizar,por meio da Agência de DefesaAgropecuária da Estado de Roraima - Aderi, as unidades de beneHlciainento de mel e de outros produtos apícolas;
+**Art. 3°** [.]
 
-V - incentivar a apicultura e meliponicultura por meio da organizaçãoda produção e de associações devidamente constituídas, registradas e em dia com suasobrigaçõesestatutárias;
+L]
 
-VI - promover coisos, seminários, palestras e intercÉimbio tecnológico, com a objetivo de proHissionaiizar os atores da cadeia produtiva;
+I-L]
 
-Vll-REVOGADO; vni - [...]
+Il - criar um cadastro de apicultores e meliponicultores do estado, por meio da Secretaria de Desenvolvimento, Agricultura e Inovação - Seadi, em conjunto com as entidades de classe ligadas ao setor, que estejam devidamente constituídas e registradas no Programa;
 
-IX-REVOGADO;
+III -L]
 
-X - estimular o consumo do mel e de seus subprodutospor meio de eventos Junto à população rorailnense, bem como a inclusão do mel na merenda escalar em toda fede de ensino;
+IV - registrar e fiscalizar, por meio da Agência de Defesa Agropecuária do Estado de Roraima - Ader, as unidades de beneficiamento de mel e de outro: produtos apícolas
 
-26/12/2025, 08:45 SEI/GRR - 20654982 - Lei Ordinária
+V - incentivar a apicultura e meliponicultura por meio da organização da produção e de associações devidamente constituídas, registradas e em dia com suas obrigações estatutárias;
+
+VI - promover cursos, seminários, palestras e intercâmbio tecnológico, com o objetivo de profissionalizar os atores da cadeia produtiva;
+
+VII - REVOGADO;
+
+VIII - [-]
+
+IX - REVOGADO; \* - estimular o consumo do mel e de seus subprodutos por meio de eventos junto à população roraimense, bem como a inclusão do mel na merenda escolar em toda rede de ensino;
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22596089&infra\_sistem... 1/2
 
 XI - celebrar convênios e termos de cooperação com entidades públicas e privadas ligadas ao setor, visando o desenvolvimento da atividade apícola no estado;
 
-XIT - buscare promover incentivos creditícios e fiscais que estimulem a desenvolvimento da atividade,dotandoos agentesfinanceirosde linha de crédito especifica para a atividade apícola;
+XII - buscar e promover incentivos creditícios e fiscais que estimulem o desenvolvimento da atividade, dotando os agentes financeiros de linha de crédito especifica para a atividade apícola;
 
-Xlll-REVOGADO;
+XIII - REVOGADO;
 
-XIV-REVOGADO;
+XIV - REVOGADO;
 
-XV-REVOGADO; XVI XVIT - instituir incentivo fiscal junto às empresas de reflorestamento, cultivos com Manejo Integradode Pragas- MIP, cultivosorgânicose áreasde preservação permanente do estado, para o desenvolvimento da atividade apícola em parceria com as entidades de apicultores e meliponicultores.
+XV - REVOGADO;
 
-Art. 4' Deâlnc-se como coordenador do Programa cle Incentivo à Apicultura e à Meliponicultura a Secretaria de Agricultura, Desenvolvimento e Inovação - Seadi.
+XVI - [.]
 
-**Parágrafo único.** REVOGADO AN.5'REVOGADO.
+XVII - instituir incentivo fiscal junto às empresas de reflorestamento, cultivos com Manejo Integrado de Pragas - MIP, cultivos orgânicos e áreas de preservação permanente do estado, para o desenvolvimento da atividade
 
-Art. 6' O PoderExecutivoregulamentará estalei no prazode 180(centoe oitenta) dias, a contar da data de sua publicação." (bJR)
+**Art. 4°** Define-se como coordenador do Programa de Incentivo à Apicultura e à Meliponicultura a Secretaria de Agricultura, Desenvolvimento e Inovação -
 
-Art. 3' Ficam revogados os incisos Vll, IX, Xlll, XIV e XV do art. 3', o parágrafo único do artigo 4' e o artigo 5', todos da Lei n' 367, de 2003.
+**Parágrafo único.** REVOGADO.
 
-Art. 4' Esta lei entrará em vigor na data de sua publicação
+**Art. 5º** REVOGADO.
 
-Alt. 5' Revogam-se as disposições em contrário
+**Art. 6º** O Poder Executivo regulamentará esta lei no prazo de 180 (cento e oitenta) dias, a contar da data de sua publicação." (NR)
 
-Palácio Senador Hélio Cal-npos/RR, 24 de dezetnbro de 2025
+**Art. 3º** Ficam revogados os incisos VII, IX, XIII, XIV e XV do art. 3°, o parágrafo único do artigo 4º e o artigo 5°, todos da Lei n° 367, de 2003.
 
-(assim«tara elet,única) ANTONIO DENARIUM Govcmador do Estado dc Roraima
+**Art. 4°** Esta lei entrará em vigor na data de sua publicação.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governadolr do Estado de Roraima, em 24/12/2025, às 15:58, conforme Art. 5', Xlll, "b", do Decreto N' 27.97 1-E/2019
+**Art. 5°** Revogam-se as disposições em contrário.
 
-A autenticidade do documento pode ser conferida no endereço!iUils;1l1lSg!:lESa){:!zlZa111el31ilça. infomlando o código verifícador 206i51503e o código CRC F6125564. '
+Palácio Senador Hélio Campos/RR, 24 de dezembro de 2025.
 
-18]01.003450/2023.86 20654982v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/12/2025, às 15:58, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 20651503 e o código CRC F6125564.
+
+18101.003450/2023.86 20654982v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documento=22596089&infra sistem 210

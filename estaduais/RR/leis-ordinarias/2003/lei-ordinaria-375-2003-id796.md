@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 375, de 28 de maio de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -y&m&l'
 
 GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
@@ -27,7 +29,7 @@ Faço saber que aAssembléia Legislativa aprovou eeu sanciono aseguinte 1.
 
 Art. 1£ As Delegacias de Polícia do Estado de Roraima ficam obrigada, registrar ocorrências quando as vítimas alegarem casos de racismo.
 
-**Art. 22** Os trâmites para apuração do fato serão idênticos aos das ou! :r,
+**Art. 2º** Os trâmites para apuração do fato serão idênticos aos das ou! :r,
 
 ocorrências policiais que, também, constituem-se como crime, na forma prevista no Cód Penal e em Leis e Decretos Complementara, jh
 

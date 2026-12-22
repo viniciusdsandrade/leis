@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 857, de 18 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 857 DE 18 DE JULHO DE 2012.
 
 "Dispõe sobre a organização, a estrutura e a criação de cargos comissionados na Secretaria de Estado da Fazenda - SEFAZ; altera a Lei n° 68, de 18 abril de 1994, e a Lei n° 495, de 10 de junho de 2005; e dá outras providências".

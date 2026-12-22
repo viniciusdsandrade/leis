@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 27, de 09 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA M )i:lM j3oraima
 
 DECRETOLEGISLATIVON.027/2026

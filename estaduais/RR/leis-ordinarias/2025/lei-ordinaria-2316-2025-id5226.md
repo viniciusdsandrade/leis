@@ -13,24 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.316, de 31 de dezembro de 2025
 
-30/$2/2$,19:16 $EI/GRR - 2ü702792 - LeÊCrdinêí$a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima liu pqg'h\6n o dü$ bra {ieit'üs" nE'3t DEDEZEJ\tBRODE202s.
+30/12125, 19:16 SEI/GRR - 20702792 - Lei Ordinária
 
-Acresce dispositivos à ].ei Do ],475, de 18 de alado de 2021 , que dispõe sobre o Plano de Carõaos,Carreiras e Rem:uneraçõçs(PCCR) dos servidores, pro$ssioaats e uj:abaíhadoresde saúde da Estada de Roraima. e dá auü'asprovidências.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE ROltAIMA Faço saberque a Assembleia Legislativa aprovou e eu sanciona a seguinte Lci
+"Amazônia: patrimônio dos brastleiros\*
 
-Art. I' Cria a Seçãoll} "Do Adicional de Interiorização"ao CapítuloV e acresceo art. 32-A à Lei n' } .475, de 18 de maio de 202 1, que co11Íeráa seguinte redução:
+LEI N° 2516, DE 3- DE DEZEMBRO DE 2025.
 
-SeÇãoill Da Adicional de ]nteharização
+Acresce dispositivos à Lei n° 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos servidores, profissionais e trabalhadores de saúde do Estado de Roraima, e dá outras providências.
 
-**Art. 32-A.** O servidor da quadro efetivo abranglidopor esta Lei, quando }oudo e em efetívo excmícioem tlnidadesde saúdelocalizadasem municípios do interiordo Estado de Roraima, fuá jus a adicional de interiorização, devida mensalmente, çajçulado saibro o vencimento básico. no$ seguintespucenÊnais: 1 - 10% (dez par Génio), para os servidores em exercício em municípios }oca[izados atê ]QO]m {celn {luílõmeüos) da capital do Estado; U - IS% (quinze por cento), para os servicíores em exercício em municípios localizados entre 101 km (cento e un] quílâmetros) o 20ü km (duzentos quilómetros) da capiü} do Estado; e
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-li1 - 20% (vinte por cento), para os sewidares em wercício em municípios lacaJizadüsa mais de 2Q0km (duzentos quilómetros) da çapiul do Estado. g !' O adiciona! de interiorização de que gratao çaput não se incolpom à remuneração,não serve de base de cálculo pam quaisqueroutras vantagens, não possui naüreza previdenciária e cessa automaticanlenie quando a servidor deixar de preencher as requisitos que {hc deram causa g 2' No casodo criaçãode UQVQS municípios,a.piscar-se-á, parafins do adiciona] de interÍoüzação,a mesmopercentual previsto para Q município de origem üté que h4a deãnição legal diversa $ 3' O pagünlcnto da adicional de interiorização cessaráquando o servidor íor removida, redistribuído au colocada em exercício no m\lMcípio de Boa
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-[.-]" (NR}
+Ar. 1° Cria a Seção III "Do Adicional de Interiorização" ao Capítulo Ve acresce o art. 32-A à Lei n° 1.475, de 18 de maio de 2021, que conterá a seguinte redação:
 
-Art. 2' Esta Lci entra em vigor na data de sua publicação
+"(.J
 
-Güvetlwior.ãi} Es ado de R
+##### Seção III Do Adicional de Interiorização
+
+**Art. 32-A.** O servidor do quadro efetivo abrangido por esta Lei, quando lotado e em efetivo exercício em unidades de saúde localizadas em
+
+interiorização, devido mensalmente, calculado sobre o vencimento básico.
+
+nos seguintes percentuais:
+
+I - 10% (dez por cento), para os servidores em exercício em municipios localizados até 100 km (cem quilômetros) da capital do Estado;
+
+II - 15% (quinze por cento), para os servidores em exercício em municípios localizados entre 101 km (cento e um quilômetros) e 200 km (duzentos quilômetros) da capital do Estado; e
+
+III - 20% (vinte por cento), para os servidores em exercício em municípios localizados a mais de 200 km (duzentos quilômetros) da capital do Estado.
+
+**§ 1°** O adicional de interiorização de que trata o caput não se incorpora à remuneração, não serve de base de cálculo para quaisquer outras vantagens, não possui natureza previdenciária e cessa automaticamente quando o servidor deixar de preencher os requisitos que lhe deram causa.
+
+**§ 2°** No caso de criação de novos municipios, aplicar-se-á, para fins do adicional de interiorização, o mesmo percentual previsto para o município de origem até que haja definição legal diversa.
+
+**§ 3°** O pagamento do adicional de interiorização cessará quando o servidor for removido, redistribuído ou colocado em exercício no município de Boa Vista. |J" (NR)
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR. 3L1 de dezembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado dé Roraima
+
+https://sei.rr.gov.br/seilcontrolsdor.php?acansdocumento\_imprimir\_web&acao\_origem=arvore\_visuallzar&id\_documento=22648417&infra\_sistem. 1/2

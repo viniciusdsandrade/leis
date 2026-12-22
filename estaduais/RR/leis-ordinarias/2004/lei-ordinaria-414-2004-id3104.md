@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 414, de 08 de janeiro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 414, DE 08 DE JANEIRO DE 2004. j Dispõe sobre o Flano Plurianual - PPA Z para o quadriênio 2004/2007, nos termos j dos arts. 112 e 113 da Constituição do £ CO Estado de Roraima e Lei Complementar n <3D
 
 066, de 23 de abril de 2003.

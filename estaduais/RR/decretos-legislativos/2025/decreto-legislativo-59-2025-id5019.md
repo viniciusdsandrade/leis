@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 59, de 12 de agosto de 2025
 
-<58h @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE R0]tAIMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.059/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA i Roraima Assembleia regina
 
-Concede a comenda Ordeira do Mérito Legislativo de Roraima, na categoria Grande Mérito, ao senhor Edilson Damião Lama, e dá outras providêncials.
+DECRETO LEGISLATIVO N. 059/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o se:guinteDecreto Legislativo :
+Concede a comenda Ordem do Mérito Legislativo de Roraima, na categoria Grande Mérito, ao senhor Edilson Damião Lima, e dá outras providências.
 
-Art. I' Fica concedida a comenda Ordem do Mérito Legislativo, na czttegoriaGrande Mérito, ao senhor Edilson Damião Lima, pelos relevantes serviços prestados ao Estado nas ações desenvolvidasjunto à Vice-Governadoria e à Secretariade Estado de Infraestrutura. nos termos do Decreto Legislativo n. 05, de 14 dejunho de 2006, e suas alterações. Art. 2' A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Palácio Antânio Augusto Martins, 12 de agosto de 2025
+**Art. 1°** Fica concedida a comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao senhor Edilson Damião Lima, pelos relevantes serviços prestados ao Estado nas ações desenvolvidas junto à Vice-Governadoria e à Secretaria de Estado de Infraestrutura, nos termos do Decreto Legislativo n. 05, de 14 de junho de 2006, e suas alterações.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: 1lUDs://al.n.leg.br/.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 12 de agosto de 2025.
+
+Deputado Emadual SOLDADO SAMPAIO mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/

@@ -13,26 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 88, de 26 de dezembro de 2024
 
-@ ASSEMBI.EiA i.XGisi.Alva no ESTADO DE RORAiMA liliãl===11m l$glf$yK
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.088/2024
+ASSEMBLEIA LEÇISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [/] Roraima
+
+DECRETO LEGISLATIVO N. 088/2024
 
 Declara de Utilidade Pública a Associação Desportiva Hubertus.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Desportiva Hubertus, inscrita no CNPJ n. 05.608.153/0002- 10, sem fins lucrativos.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Desportiva Hubertus, inscrita no CNPJ n. 05.608.153/0002-10, sem fins lucrativos.
 
-Parágrafoúnico. A entidadea que se refere o caput desteartigo são ass:egurados os direitos e vantagens da legislação vigente.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 26 de dezembro de 2024
+Palácio Antônio Augusto Martins, 26 de dezembro de 2024.
 
-FRANCISCO DOS Assinado de forma SANTOS Ê digital por FRANCfSCO
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO
 
-SAM PAIO:683 7 1 ::lã::io:õn371 7õ420 764200 /,.f; o
+DOS SANTOS
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+SAMPAIO:68371 SAMPAIO:6837176420 764200
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/550 1 ALE-RRna intemet:1l!!ns;#a!:r!.:lea:br/. ~ '
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

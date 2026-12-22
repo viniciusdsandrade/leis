@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.134, de 08 de março de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.134, DE 8 DE MARÇO DE 2025
+Estado de Roraima
 
-Autoriza as empresas concessionáriasde serviços de energia, água e telefonia, no estado de Roraima,#a emitirem documentos acessíveis a pes:boas com deficiênjé:ia visual e/ou analfabetas, através do di!;positivo tecnológ:içlo QR Code, para que os dados dos usuários sejam lidos dor audiodescrição.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.134, DE 8 DE MARÇO DE 2025.
 
-Art. IQ Ficamas empresasconcessionáriasde serviços de energiaé água, bem como as empresas de telefonia que atuem no estado de Roraima, autorizadas a emitirem, gratuitamente e mediante solicitação, contas, boletos, recibos e extratos com o sistema virtual de leitura de código de barra conhecidocomo Qk Code, dando acesso à leitura por audiodescrição, para que atravéls de fonemas, pessoas usuárias com deficiência visual e/ou analfabetos, tenha acesso aos seus débitos
+222 ...
 
-Parágrafo Único. Considerar-se-á pessoa com deficiência visual aquela que apresenta baixa visão ou cegueira, nos termos do Decreto Federal n. 3.298, de 20 de dezembro de 1999, ou outro que vier a substitui:lo; e pessclas analfabetos, seguindo os critérios do Ministério da Educação.
+Autoriza as empresas concessionárias de serviços de energia, água e telefonia, no estado de Roraima, ca emitirem documentos acessíveis a pessoas com deficiência visual e/ou analfabetas, através do dispositivo tecnológico OR Code, para que os dados dos usuários sejam lidos por audiodescrição.
 
-Art. 2e As pessoas com deficiência visual e/ou analfabetas que desejarem a emissão dos documentos em QR Code com audi.odescriçãopor inteligência artificial, deverão solicitar às empresas concessionárias mencionadas no caput deste artigo, mediante cadastro feito pela internet, telefonc} ou solicitação escrita enviada pelo correio, em que conste laudo médico atestando a deficiênciaou uma declaração simples de analfabetismo escrita por um representant:e
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e Esta lei entra em vigor após sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 8 de março de 2025
+**Art. 1º** Ficam as empresas concessionárias de serviços de energia e água, bem como as empresas de telefonia que atuem no estado de Roraima, autorizadas a emitirem, gratuitamente e mediante solicitação, contas, boletos, recibos e extratos com o sistema virtual de leitura de código de barra conhecido como QR Code, dando acesso à leitura por audiodescrição, para que através de fonemas, pessoas usuárias com deficiência visual e/ou analfabetas, tenha acesso aos seus débitos.
 
-(assinatura eletrâníca) ANTONIO DENARIUM Governador do Estado de Roraima
+Parágrafo Unico. Considerar-se-á pessoa com deficiência visual aquela que apresenta baixa visão ou cegueira, nos termos do Decreto Federal n. 3.298, de 20 de dezembro de 1999, ou outro que vier a substituí-lo; e pessoas analfabetas, seguindo os critérios do Ministério da Educação.
 
-Lei Clrdlnãrla CASA CIVIL/BÀTL/LEGISLATIVA ] G$96369 $E&]310],ÜÜ00413/2o2$.18 4
+**Art. 2º** As pessoas com deficiência visual e/ou analfabetas que desejarem a emissão dos documentos em QR Code com audiodescrição por inteligência artificial, deverão solicitar às empresas concessionárias mencionadas no caput deste artigo, mediante cadastro feito pela internet, telefone ou solicitação escrita enviada pelo correio, em que conste laudo médico atestando a deficiência ou uma declaração simples de analfabetismo escrita por um representante.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/03/2025.às 00:50, conforme Art. 5Q,Xlll, ''b'', do Decreto Ne 27.971-E./2019.
+**Art. 3º** Esta lei entra em vigor após sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço informando o cód go verificador 16582789 e o código CRC 8EF4BOFF
+Palácio Senador Hélio Campos/RR, 8 de março de 2025.
 
-13101.0000413/2025.18 16596369v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Lei C>rd[nãriaC,Q$À C]Vi]/DÂTL/LEGISLATIVO ] 8596359 $E! 131G1.000Ü413/2o25.18/ Pg. 2
+Governador do Estado de Roraima
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16596369 SEI 13101.0000413/2025.18/ pg. 1 sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 08/03/2025, às assinatura eletrônica
+
+00:50, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16582789 e o código CRC 8EF4BOFF.
+
+13101.0000413/2025.18 16596369V2
+
+Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 16596369 SEI 13101.0000413/2025.18/ pg. 2

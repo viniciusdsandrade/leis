@@ -13,28 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.037, de 02 de setembro de 2024
 
-Estado de Ro raima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.037, DE 2 DE SETEMBRO DE 2024
+Estado de Roraima
 
-Institui a Política Estadual de Valoriza.;ãoda Mulher do Campo.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.037, DE 2 DE SETEMBRO DE 2024.
 
-Art. le Fica instituída a Política de Valorização da Mulher cio Campo
+Institui Política Estadual de Valorização da Mulher do Campo.
 
-Art. 2g A polÊica ora instituída é destinada a estabelecer as diretrizes, as normas gerais e os critérios básicos para fomentar a atividaderural das mulheres, sua inclusão qualificada na atividade agriêola, o desenvolvimento de ações que resultem no respeito a sua capacidade produtiva e suas potencialidade:sprofissionais, bem como a garantia a sua plenitudeemocional,física e psíquica.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e São diretrizes de implementação e execução da política ora instituída
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1 - impulsionar a inclusão qualificada da mulher trabalham:forarural com a promoçãode eventosvoltadosà capacitação, à profissionalizar;ão e ao seu fortalecimento no labor rural;
+**Art. 1º** Fica instituída a Política de Valorização da Mulher do Campo.
 
-11- garantir à mulher do campo acesso à educação e promover a oferta de escolarização adequada às especificidades territoriais e ao trabalho exercido por ela;
+**Art. 2º** A política ora instituída é destinada a estabelecer as diretrizes, as normas gerais e os critérios básicos para fomentar a atividade rural das mulheres, sua inclusão qualificada na atividade agrícola, o desenvolvimento de ações que resultem no respeito a sua capacidade produtiva e suas potencialidades profissionais, bem como a garantia a sua plenitude emocional, física e psíquica.
 
-111- priorizar à mulher, chefe de estabelecimentorural, o acesso a recursos, subsídios e políticas públicas voltadas à agricultura no estado de Roraima;
+**Art. 3º** São diretrizes de implementação e execução da política ora instituída:
 
-IV - proporcionar o desenvolvimento económico e soc:ial sustentável dos estabelecimentos rurais chefiados por mulheres, com a melhoria cla qualidade de vida das famílias e a redução das desigualdades de gênero;
+1 - impulsionar a inclusão qualificada da mulher trabalhadora rural com a promoção de eventos voltados à capacitação, à profissionalização e ao seu fortalecimento no labor rural;
 
-V - fomentar ações preventivas e de combate à viol($nciacontra a mulher do campo e garantir o acesso às informações sobre seus direitos;
+Il - garantir à mulher do campo acesso à educação e promover a oferta de escolarização adequada às especificidades territoriais e ao trabalho exercido por ela;
 
-L;eíO}($1nâria CASA CIVIL/DÂT{./LEGl$LÂTIV<) 14297924 SEI }3101.00020cR2/21);14.61/ í)g. l
+III - priorizar à mulher, chefe de estabelecimento rural, o acesso a recursos, subsídios e políticas públicas voltadas à agricultura no estado de Roraima;
+
+IV - proporcionar o desenvolvimento econômico e social sustentável dos estabelecimentos rurais chefiados por mulheres, com a melhoria da qualidade de vida das famílias e a redução das desigualdades de gênero;
+
+V - fomentar ações preventivas e de combate à violência contra a mulher do campo e garantir o acesso às informações sobre seus direitos;
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297924 SEI 13101.0002082/2024.61 / pq. 1
+
+VI - garantir o acesso da mulher do campo ao sistema de justiça e de segurança pública;
+
+VII - garantir às mulheres assistência psicossocial, assegurando-lhes plenitude emocional em seu trabalho, em sua capacidade produtiva, em seus sentimentos, em suas potencialidades mentais e físicas e em seu ofício profissional e familiar como produtoras rurais;
+
+VIII - realizar estudos e pesquisas de diagnóstico e atualização de dados sobre a realidade das mulheres no meio rural;
+
+IX - incentivar a produção de alimentos saudáveis por meio de práticas agrícolas sustentáveis.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 2 de setembro de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/09/2024, às assinatura eletrônica
+
+23:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14240772 e o código CRC B7A1743A.
+
+13101.0002082/2024.61 14297924v2
+
+Lei Ordinaria CASA CIVIL DATU/LEGISLATIVO 14297924 SEI 13101.0002082/2024.61/ pg. 2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 546, de 20 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \^^^Jt--[
 
 "AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"

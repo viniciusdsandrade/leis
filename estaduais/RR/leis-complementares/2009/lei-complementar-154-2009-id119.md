@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 154, de 30 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 154 DE 30 DE DEZEMBRO DE 2009.
 
 "Altera os artigos 31 e 41 da Lei Complementar= n° 002, de 22 de setembro de 1993, e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.422, de 29 de julho de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SEI/GRR - 0414609 - Lei Ordinária
 
 Estado de Roraima ".4tttazõnia:patrimõtlio dos brasileiros"

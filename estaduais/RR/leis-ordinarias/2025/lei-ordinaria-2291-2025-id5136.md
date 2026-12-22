@@ -13,39 +13,49 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.291, de 09 de dezembro de 2025
 
-09/12/2025,22:19 SEI/GRR- 20448227 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: patrimõYtio dos brasileiros"
+09/12/2025, 22:19 SEI/GRR - 20448227 - Lei Ordinária
 
-LEI N' 2.291, DE 9 DE DEZEMBRO DE 2025
+Estado de Roraima
 
-Toma obrigatório às indústrias e às übricas situadasno tenitório do estadode Roraima infomlarem em seus produtos colocadospara o comércio e a consumoem geral, a informaçãopor meio de etiquetasou outrafobia assemelhada, que os produtos são industrializados e/ou fabricados no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinteLei
+LEI N° 2.291, DE 9 DE DEZEMBRO DE 2025.
 
-Art. I' Todas as indústrias e fábricas situadas no território do estado de:Roraima deverão pâr a infonnação de que os seus produtos são fabricados neste Estado.
+Torna obrigatório às indústrias e às fábricas situadas no território do estado de Roraima informarem em seus produtos colocados para o comercio e o consumo em geral, a informação por meio de etiquetas ou outra forma assemelhada, que os produtos são industrializados e/ou fabricados no estado de Roraima.
 
-g I' Esta informação se dará por meio de etiquetas ou outra forma semelhante que atinjam o objetivo destaLei. As indústrias e as fábricas situadasno tenitório roraimenseterão o p:vazode um ano, a contar da publicação desta Lei, para se adequarem.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-g 2' Para os produtos destinados à exportação, deverão constar, na etiqu-3ta ou outra fomla semelhante,os dizeres.Azadoí/z Roraima/Brasil ou a traduçãopara o idioma do país destilriatáriodo produto exportado.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 3' Produtos embalados em caixas ou assemelhadosestarão sujeitos à mesma obrigatoriedade.
+**Art. 1°** Todas as indústrias e fábricas situadas no território do estado de Roraima deverão pôr a informação de que os seus produtos são fabricados neste Estado.
 
-Art. 2' A disponibilização desta infomiação será obrigatória em todos os produtos indusüializados ou fabricados no estado de Roraima.
+**§ 1°** Esta informação se dará por meio de etiquetas ou outra forma semelhante que atinjam o objetivo desta Lei. As indústrias e as fábricas situadas no território roraimense terão o prazo de um ano, a contar da publicação desta Lei, para se adequarem.
 
-An. 3' '\ATADO
+**§ 2°** Para os produtos destinados à exportação, deverão constar, na etiqueta ou outra forma semelhante, os dizeres Made in Roraima/Brasil ou a tradução para o idioma do país destinatário do produto exportado.
 
-Art. 4' Esta Lei entra em vigor na data da sua publicação
+**§ 3º** Produtos embalados em caixas ou assemelhados estarão sujeitos à mesma obrigatoriedade.
 
-Palácio Senador Hélio Campos/RR, 9 de dezembro de 2025
+**Art. 2°** A disponibilização desta informação será obrigatória em todos os produtos industrializados ou fabricados no estado de Roraima.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3°** VETADO.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/12/2025, às 21 :33, conforme A].t. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 4°** Esta Lei entra em vigor na data da sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço]!g12s;Z/$g!:!Lgel!:bdallle1111gar informando o código veriHlcador 20271)009e o código CRC2ABDB137.
+Palácio Senador Hélio Campos/RR, 9 de dezembro de 2025. :
 
-https://sei.rr.gov.br/seí/controlador.php?acao=documenta.imprimir-web&acao.origem=arvore.vísualizar&iddocumento=2237E;695&infra sistem. 1/2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de asinatur Roraima, em 09/12/2025, às 21:33, conforme Art. 5°, XIII, "b'", do Decreto N° 27.971-E/2019. letrônio
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20279009 e o código CRC 2ABDB137.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375695&infra\_sistem.. 1/2
+
+Roraima Assembleia Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.291, de 09 de dezembro de 2025, foi rejeitado na sessão ordinária de 10 de março de 2026, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
@@ -55,12 +65,22 @@ Partes vetadas da Lei n. 2.291, de 09 de dezembro de 2025, que torna obrigatóri
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-**Art. 1º** O artigo 3º da Lei n. 2.291, de 09 de dezembro de 2025, passa a vigorar com a seguinte redação:
+**Art. 1°** O artigo 3° da Lei n. 2.291, de 09 de dezembro de 2025, passa a vigorar com a seguinte redação:
 
 **Art. 3º** O Poder Executivo baixará atos que se fizerem necessários à divulgação e regulamentação da presente lei, determinando as formas de fiscalização do seu cumprimento e as eventuais penalidades.
 
 Palácio Antônio Augusto Martins, 16 de março de 2026.
 
-FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS SANTOS SANTOS SAMPAIO:683717 SAMPAIO:68371764200 Dados: 2026.03.17 64200 11:54:32 -04'00' Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de forma digital
 
-Praça do Centro Cívico, 202 – Centro – CEP 69301-380 – Boa Vista – Roraima – Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+por FRANCISCO DOS
+
+SANTOS SANTOS SAMPAIO:683717 SAMPAI 68371764202
+
+Dados: 202603.17 11:54:32-04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

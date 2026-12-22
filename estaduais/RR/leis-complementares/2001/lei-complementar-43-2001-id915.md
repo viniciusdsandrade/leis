@@ -13,124 +13,137 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 43, de 30 de agosto de 2001
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 043 DE 30 DE AGOSTO DE 2001.
 
-"Autoriza o Poder Executivo a instituir a Fundacao de Educacao Superior de Roraima, e di outras providencias."
+"Autoriza o Poder Executivo a instituir a Fundação de Educação Superior de Roraima, e dá outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Fica o Poder Executivo autorizado a instituir, sob a denominacao de Fundacao de Educacao Superior de Roraima, uma Fundacao que se regera por estatuto aprovado por decreto do Governador.
+**Art. 1°** Fica o Poder Executivo autorizado a instituir, sob a denominação de Fundação de Educação Superior de Roraima, uma Fundação que se regerá por estatuto aprovado por decreto do Governador.
 
-**Art. 2°** A Fundacao sera uma entidade autonoma e adquirira personalidade juridica a partir da inscricao, no Registro Civil das Pessoas Juridicas, do seu ato constitutivo, com o qual serao apresentados os Estatutos e o Decreto que os aprovar.
+**Art. 2°** A Fundação será uma entidade autônoma e adquirirá personalidade jurídica a partir da inscrição, no Registro Civil das Pessoas Jurídicas, do seu ato constitutivo, com o qual serão apresentados os Estatutos e o Decreto que os aprovar.
 
-**Art. 3°** A Fundacao tera por objetivo criar e manter o Instituto Superior de Educacao de Roraima, instituicao de ensino de natureza profissional que tem por finalidade a formacao inicial, continuada e complementar para o magisterio da educacao basica, e outros que venha criar, atendendo ao interesse pUblico.
+**Art. 3º** A Fundação terá por objetivo criar e manter o Instituto Superior de Educação de Roraima, instituição de ensino de natureza profissional que tem por finalidade a formação inicial, continuada e complementar para o magistério da educação básica, e outros que venha criar, atendendo ao interesse público.
 
-**Art. 4°** O Patrimonio da Fundacao sera constituido:
+**Art. 4°** O Patrimônio da Fundação será constituído:
 
-I - pela dotacao de R$ 1.500.000,00 (um milhao e quinhentos mil reais) a que se refere o art. 15;
+I - pela dotação de R$ 1.500.000,00 (um milhão e quinhentos mil reais) a que se refere o art. 15;
 
-II — pela estrutura fisica e material presentemente usada pelo Centro de Formacao e Aperfeicoamento do Magisterio - CEFAM;
+Il - pela estrutura fisica e material presentemente usada pelo Centro de Formação e Aperfeiçoamento do Magistério - CEFAM;
 
-III - pela estrutura fisica e material presentemente utilizada pela Escola de Formacao de Professores;
+III - pela estrutura fisica e material presentemente utilizada pela Escola de Formação de Professores;
 
-IV — pela estrutura fisica e material presentemente utilizada pelo Estadio e Complexo Aquatico Flamarion Vasconcelos (Canarinho);
+IV - pela estrutura fisica e material presentemente utilizada pelo Estádio e Complexo Aquático Flamarion Vasconcelos (Canarinho);
 
-V — pela estrutura fisica e material presentemente utilizada pelo Ginasio Poliesportivo Helio da Costa Campos;
+V - pela estrutura fisica e material presentemente utilizada pelo Ginásio Poliesportivo Hélio da Costa Campos;
 
-VI — pela estrutura fisica e material presentemente utilizada pelo Centro Regional Antonio Carlos Lacerda Gago, situado em Rorainapolis;
+VI - pela estrutura fisica e material presentemente utilizada pelo Centro Regional Antônio Carlos Lacerda Gago, situado em Rorainópolis;
 
-VII - pelas doacOes e subvencOes que lhe venham a ser feitas ou concedidas fi pelaiao, pelo
+VII - pelas doações e subvenções que lhe venham a ser feitas ou concedidas pela União, pelo
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fu1 6 aquz Fhds
+iiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38
 
-"A/v1AZONIA: PATRIMONIO DOS BRASILEIROS"
+els.: (095) 623-1663/623-1979/623-1410-Fac(095) 623-2410 DE RORAIMA fiteto 6 aquel Fhds
 
-Governo do Estado e por entidades publicas ou particulares.
+Governo do Estado e por entidades públicas ou particulares.
 
-**§ 1°** Os bens e direitos da Fundacao serao utilizados ou aplicados exclusivamente para a consecucao de seus objetivos, podendo para tal fim ser alienados.
+**§ 1°** Os bens e direitos da Fundação serão utilizados ou aplicados exclusivamente para a consecução de seus objetivos, podendo para tal fim ser alienados.
 
-**§ 2°** No caso de extinguir-se a Fundacao, seus bens e direitos serao incorporados ao Patrimonio do Estado de Roraima.
+**§ 2°** No caso de extinguir-se a Fundação, seus bens e direitos serão incorporados ao Patrimônio do Estado de Roraima.
 
-**Art. 5°** O Governador de Roraima designara, por decreto, o representante do Estado nos atos de instituicao da Fundacao.
+**Art. 5º** O Governador de Roraima designará, por decreto, o representante do Estado nos atos de instituição da Fundação.
 
-Paragrafo anico. Esses atos compreenderao os que se tornarem necessarios a integracao no Patrimonio da Fundacao dos bens e direitos a que se referem os incisos I e II do art. 4° e a respectiva avaliacao.
+**Parágrafo único.** Esses atos compreenderão os que se tornarem necessários à integração no Patrimônio da Fundação dos bens e direitos a que se referem os incisos I e II do art. 4° e a respectiva avaliação.
 
-**Art. 6°** Para manutencao da Fundaca,o, o Orcamento Estadual consignara, anualmente, recursos, sob a forma de dotacao global.
+**Art. 6°** Para manutenção da Fundação, o Orçamento Estadual consignará, anualmente, recursos, sob a forma de dotação global.
 
-**Art. 7°** A Fundacao sera administrada por um Conselho Diretor, composto por seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputacao e notoria competencia, com titulacao igual ou superior a exigida para o corpo docente, e se renovara, a cada dois anos, na sua metade.
+**Art. 7°** A Fundação será administrada por um Conselho Diretor, composto por seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputação e notória competência, com titulação igual ou superior à exigida para o corpo docente, e se renovará, a cada dois anos, na sua metade.
 
-**§ 1°** O Conselho Diretor elegera o seu Presidente.
+**§ 1°** O Conselho Diretor elegerá o seu Presidente.
 
-**§ 2°** O Presidente do Conselho Diretor exercera as funcOes de Presidente da Fundacao e tera o titulo de Diretor do Instituto Superior de Educacao de Roraima.
+**§ 2°** O Presidente do Conselho Diretor exercerá as funções de Presidente da Fundação e terá o título de Diretor do Instituto Superior de Educação de Roraima.
 
-**Art. 8°** Os membros do Conselho Diretor exercerao mandato por quatro anos, podendo ser reconduzidos.
+**Art. 8º** Os membros do Conselho Diretor exercerão mandato por quatro anos, podendo ser reconduzidos.
 
-**§ 1°** Os membros do primeiro Conselho Diretor serao designados por livre escolha do Governador, sendo a metade para periodo de quatro anos e a outra metade para periodo de dois anos.
+**§ 1°** Os membros do primeiro Conselho Diretor serão designados por livre escolha do Governador, sendo a metade para período de quatro anos e a outra metade para período de dois anos.
 
-**§ 2°** A renovacao do Conselho far-se-a por escolha e nomeacao do Governador, entre os nomes de uma lista triplice apresentada, para cada vaga, pelo Conselho Diretor.
+**§ 2º** A renovação do Conselho far-se-á por escolha e nomeação do Governador, entre os nomes de uma lista tríplice apresentada, para cada vaga, pelo Conselho Diretor.
 
-**§ 3°** O Presidente exercera mandato por dois anos, podendo ser reconduzido.
+**§ 3°** O Presidente exercerá mandato por dois anos, podendo ser reconduzido.
 
-**Art. 9°** O Instituto Superior de Educacao de Roraima, de carater profissional, visara a formacao inicial, continuada e complementar para o magisterio da educacao basica, podendo incluir os seguintes cursos e programas:
+**Art. 9º** O Instituto Superior de Educação de Roraima, de caráter profissional, visará à formação inicial, continuada e complementar para o magistério da educação básica, podendo incluir os seguintes cursos e programas:
 
-GOVERNO Palecio Senador Helio Campos - Pracci do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE R0Riumik Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 e aqut Fhds
+xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praca do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
-I - curso normal superior, para licenciatura de profissionais em educacao infantil e de professores para os anos iniciais do ensino fundamental;
+Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O futiono 6 aqui Fhds
 
-II - cursos de licenciatura destinados a formacao de docentes dos anos finais do ensino fundamental e do ensino medio;
+I - curso normal superior, para licenciatura de profissionais em educação infantil e de professores para os anos iniciais do ensino fundamental;
 
-III - programas de formacao continuada, destinados a atualizacao de profissionais da educacao basica nos diversos niveis,
+II - cursos de licenciatura destinados à formação de docentes dos anos finais do ensino fundamental e do ensino médio;
 
-IV - programas especiais de formacao pedagogica, destinados a portadores de diploma de nivel superior que desejem ensinar nos anos finais do ensino fundamental ou no ensino medio, em areas de conhecimento ou disciplinas de sua especialidade, nos termos da Resolucao do Conselho Nacional de Educacao n° 2/97;
+III - programas de formação continuada, destinados à atualização de profissionais da educação básica nos diversos níveis;
 
-V - formacao pos-graduada, de carater profissional, voltada para a atuacao na educacao basica.
+IV - programas especiais de formação pedagógica, destinados a portadores de diploma de nível superior que desejem ensinar nos anos finais do ensino fundamental ou no ensino médio, em áreas de conhecimento ou disciplinas de sua especialidade, nos termos da Resolução do Conselho Nacional de Educação n° 2/97;
 
-**§ 1°** Os cursos e programas do Instituto Superior de Educacao de Roraima observarao, na formacao de seus alunos:
+V - formação pós-graduada, de caráter profissional, voltada para a atuação na educação básica.
 
-I - a articulacao entre teoria e pratica, valorizando o exercicio da docencia,
+**§ 1º** Os cursos e programas do Instituto Superior de Educação de Roraima observarão, na formação de seus alunos:
 
-II - a articulacao entre areas do conhecimento ou disciplinas;
+I - a articulação entre teoria e prática, valorizando o exercício da docência;
 
-III - o aproveitamento da formacao e experiencias anteriores em instituicoes de ensino e na pratica profissional;
+II - a articulação entre áreas do conhecimento ou disciplinas;
 
-IV - a ampliacao dos horizontes culturais e o desenvolvimento da sensibilidade para as transformacOes do mundo contemporaneo.
+III - o aproveitamento da formação e experiências anteriores em instituições de ensino e na prática profissional;
 
-**§ 2°** Observado o disposto no paragrafo 1° deste artigo, o curso normal superior, os cursos de licenciatura e os programas especiais de formacao pedagogica do Instituto Superior de Educacao de Roraima serao organizados e atuarao de modo a capacitar profissionais aptos a:
+IV - a ampliação dos horizontes culturais e o desenvolvimento da sensibilidade para as transformações do mundo contemporâneo
 
-I — conhecer e dominar os conteUdos basicos relacionados as areas de conhecimento que serao objeto de sua atividade docente, adequando-os as necessidades dos alunos;
+**§ 2°** Observado o disposto no parágrafo 1° deste artigo, o curso normal superior, os cursos de licenciatura e os programas especiais de formação pedagógica do Instituto Superior de Educação de Roraima serão organizados e atuarão de modo a capacitar profissionais aptos a:
 
-II - compreender e atuar sobre o processo de ensino-aprendizagem na escola e nas suas relacoes com o contexto no qual se inserem as instituicoes de ensino;
+I - conhecer e dominar os conteúdos básicos relacionados às áreas de conhecimento que serão objeto de sua atividade docente, adequando-os às necessidades dos alunos;
 
-III - resolver problemas concretos da pratica docente e da dinamica escolar, zelando pela aprendizagem dos alunos;
+Il - compreender e atuar sobre o processo de ensino-aprendizagem na escola e nas suas relações com o contexto no qual se inserem as instituições de ensino;
 
-IV - considerar, na formacao dos alunos da educacao basica, suas caracteristicas sOcio-culturais e psicopedagogicas;
+III - resolver problemas concretos da prática docente e da dinâmica escolar, zelando pela aprendizagem dos alunos;
 
-ifk GOVERNO it GABINETE DO GOVERNADOR Palacio Senador Helio Campos Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 e aq,d, Fhds
+IV - considerar, na formação dos alunos da educação básica, suas características sócio-culturais e psicopedagógicas;
 
-V - sistematizar e socializar a reflexao sobre a pratica docente.
+xii\* GABINETE DO GOVERNADOR
 
-**Art. 10.** Visando a assegurar a especificidade e o carater organico do processo de formacao profissional, o Instituto Superior de Educacao de Roraima tera projeto institucional proprio de formacao de professores, que articule os projetos pedagogicos dos cursos e integre:
+Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fitino 6 aqui
 
-I — as diferentes areas de fundamentos da educacao basica;
+V - sistematizar e socializar a reflexão sobre a prática docente.
 
-II — os contedos curriculares da educacao basica;
+**Art. 10.** Visando a assegurar a especificidade e o caráter orgânico do processo de formação profissional, o Instituto Superior de Educação de Roraima terá projeto institucional próprio de formação de professores, que articule os projetos pedagógicos dos cursos e integre:
 
-III — as caracteristicas da sociedade de comunicacao e informacao.
+I - as diferentes áreas de fundamentos da educação básica;
 
-**Art. 11.** A estrutura do Instituto Superior de Educacao de Roraima sera organizada e definida em Regimento Geral a ser elaborado pelo Conselho Diretor e aprovado por decreto do Governador.
+Il - os conteúdos curriculares da educação básica;
 
-**Art. 12.** O Conselho Diretor elegera livremente o Vice-Diretor, para periodo de dois anos, o qual tera funcOes administrativas e pedagogicas, definidas Regimento Geral do Instituto Superior de Educacao de Roraima, devendo sua escolha recair em pessoa de ilibada reputacao e notoria competencia.
+III - as características da sociedade de comunicação e informação.
 
-**Art. 13.** A lei dispora sobre o Plano de Carreira e Remuneracao da Fundacao de Educacao Superior de Roraima, observando, quanto a. contratacao de pessoal, processo seletivo.
+**Art. 11.** A estrutura do Instituto Superior de Educação de Roraima será organizada e definida em Regimento Geral a ser elaborado pelo Conselho Diretor e aprovado por decreto do Governador.
 
-**Art. 14.** Os contratos do pessoal docente, tecnico e administrativo da Fundacao de Educac'ao Superior de Roraima reger-se-ao pela Legislacao do Trabalho, podendo, tambem, ser para ela solicitado pessoal do servico publico e das autarquias.
+**Art. 12.** O Conselho Diretor elegerá livremente o Vice-Diretor, para período de dois anos, o qual terá funções administrativas e pedagógicas, definidas Regimento Geral do Instituto Superior de Educação de Roraima, devendo sua escolha recair em pessoa de ilibada reputação e notória competência.
 
-**Art. 15.** Fica aberto a Secretaria de Estado da Educacao, Cultura e Desportos o credito especial de R$ 1.500.000,00 (um milhao e quinhentos mil reais), destinado a custear a adequacao das instalacOes e equipamentos correntemente utilizados pelo CEFAM ao funcionamento do Instituto Superior de Educacao de Roraima.
+**Art. 13.** A lei disporá sobre o Plano de Carreira e Remuneração da Fundação de Educação Superior de Roraima, observando, quanto à contratação de pessoal, processo seletivo.
 
-**Art. 16.** Esta Lei Complementar entrara em vigor na data de sua publicacao.
+**Art. 14.** Os contratos do pessoal docente, técnico e administrativo da Fundação de Educação Superior de Roraima reger-se-ão pela Legislação do Trabalho, podendo, também, ser para ela solicitado pessoal do serviço público e das autarquias.
 
-Palacio Senador Helio Campos — RR, 30 agosto de 2001.
+**Art. 15.** Fica aberto à Secretaria de Estado da Educação, Cultura e Desportos o crédito especial de R$ 1.500.000,00 (um milhão e quinhentos mil reais), destinado a custear a adequação das instalações e equipamentos correntemente utilizados pelo CEFAM ao funcionamento do Instituto Superior de Educação de Roraima.
 
-overna or d•tado de Roraima
+**Art. 16.** Esta Lei Complementar entrará em vigor na data de sua publicação.
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 o car. e Fhds
+Palácio Senador Hélio Campos - RR, 30 de agosto de 2001.
+
+lah
+
+NEÚDO RIBEIRO CAMPOS Governador do Estado de Roraima
+
+xxii GABINETE DO GOVERNADOR
+
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 |
+|---|---|
+| DE RORAIMA | els: (095) 623-1663/ 623-1979/ 623.1410 - Fox. (095) 623.2410 |
+| O futioso 6 aqui | Fhds |

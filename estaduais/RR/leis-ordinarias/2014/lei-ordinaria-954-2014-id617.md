@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 954, de 22 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t) I9.RTIUA / NlRfltlp 23-111-21114 18+18 890116 1/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

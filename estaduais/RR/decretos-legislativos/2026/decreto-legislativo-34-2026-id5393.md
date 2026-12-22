@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 34, de 23 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 yK ASSEMBLEIA LEGisLATivA DO ESTADO OE RORAiMA lt«liEoraima
 
 DECRETOLEGISLATIVON.34/2026

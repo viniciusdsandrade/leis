@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 40, de 11 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - Ama/tinia: Pzurimõnio dos Brasileiros
 
 EMENDA CONSTITUCIONAL N° 040, DE 11 DE DEZEMBRO DE 2014.

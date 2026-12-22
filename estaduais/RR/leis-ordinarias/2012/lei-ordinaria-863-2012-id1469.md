@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 863, de 31 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IA LEGISLATIVA / RORAIRfl ei-flSO-2912 13:14 086338 3/3
 
 "Amazônia: Patrimônio dos Brasileiros'

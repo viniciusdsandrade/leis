@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 68, de 07 de julho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 e'
 
 "AMAZONIA: PATRIMoN10 DOS BRASILEIROS"
@@ -25,19 +27,19 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprov
 
 Lei Complementar:
 
-**Art. 12** O Governo do Estado de Roraima, atraves da Secretaria de Estado da Educacao, Cultura e Desporto, institui o Programa de Bolsa de Estudo para alunos regularmente matriculados em curso superior ofertado em instituicao de ensino superior devidamente credenciada junto aos orgaos competentes, que obedecera aos criterios minimos estabelecidos nesta Lei.
+**Art. 1º** O Governo do Estado de Roraima, atraves da Secretaria de Estado da Educacao, Cultura e Desporto, institui o Programa de Bolsa de Estudo para alunos regularmente matriculados em curso superior ofertado em instituicao de ensino superior devidamente credenciada junto aos orgaos competentes, que obedecera aos criterios minimos estabelecidos nesta Lei.
 
 Paragrafo anico. A Bolsa de Estudo e uma prestacao pecuniaria concedida pelo Estado de Roraima, de valor fixo, para compartilhamento nos encargos referente a frequencia a curso de ensino superior de Graduacao ou de Pos-Graduacao, que visa contribuir para custear, entre outras, as despesas de alojamento, alimentacao, transporte e material escolar.
 
-**Art. 22** A Bolsa de Estudo, sera destinada aos estudantes de baixa renda, domiciliados no Estado de Roraima, regularmente matriculados em cursos de Graduacao ou de Pos-Graduacao, nao ofertados, por instituicOes de ensino superior no ambito do Estado de Roraima.
+**Art. 2º** A Bolsa de Estudo, sera destinada aos estudantes de baixa renda, domiciliados no Estado de Roraima, regularmente matriculados em cursos de Graduacao ou de Pos-Graduacao, nao ofertados, por instituicOes de ensino superior no ambito do Estado de Roraima.
 
 Paragrafo unico. Para os efeitos do disposto no caput, entende-se por estudante de baixa renda aquele que, de acordo com o estabelecido pelo art. 16, inciso IV, nao tiver condicOes de arcar com os custos descritos no paragrafo unico do art. 12.
 
-**Art. 32** A Bolsa de Estudo sera concedida por meio de concurso seletivo no semestre ou ano letivo, de acordo com o art. 19.
+**Art. 3º** A Bolsa de Estudo sera concedida por meio de concurso seletivo no semestre ou ano letivo, de acordo com o art. 19.
 
 j
 
-**Art. 42** O candidato, beneficiado com a Bolsa de Estudo, responsa p ilizar- se-a pela veracidade dos dados informados no ato da inscricao.
+**Art. 4º** O candidato, beneficiado com a Bolsa de Estudo, responsa p ilizar- se-a pela veracidade dos dados informados no ato da inscricao.
 
 Palacio Senador Helio Campos - Pn3ca do Centro Civico - Centro - Boa Vista - Roraima - B - EP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fcnc (095) 623-2410
 
@@ -47,13 +49,13 @@ Cuidando
 
 Paragrafo unico. Qualquer divergencia entre as informacoes apresentadas acarretara na desclassificacao do candidato.
 
-**Art. 52** O candidato selecionado para a Bolsa de Estudo podera inscrever-se para o programa de Financiamento Estudantil (FIES), ou programa de Credito Educativo do Ministerio da Educacao-MEC, mantidos pelo Governo Federal, ou instituicoes financeiras.
+**Art. 5º** O candidato selecionado para a Bolsa de Estudo podera inscrever-se para o programa de Financiamento Estudantil (FIES), ou programa de Credito Educativo do Ministerio da Educacao-MEC, mantidos pelo Governo Federal, ou instituicoes financeiras.
 
-Art. 60— O candidato regularmente matriculado em mais de um curso superior de Graduacao ou de Pos-Graduacao, oferecido em instituicao de ensino superior devidamente credenciada, concorrera a concessao de Bolsa de Estudo por apenas um deles.
+Art. 6º— O candidato regularmente matriculado em mais de um curso superior de Graduacao ou de Pos-Graduacao, oferecido em instituicao de ensino superior devidamente credenciada, concorrera a concessao de Bolsa de Estudo por apenas um deles.
 
-Art. 70— O candidato selecionado para a concessao de Bolsa de Estudo devera procurar a DivisAo de Apoio ao Educando da Secretaria de EducacAo, Cultura e Desporto imediatamente apos a divulgacao da Listagem dos Selecionados, para formalizacao da concessao do beneficio.
+Art. 7º— O candidato selecionado para a concessao de Bolsa de Estudo devera procurar a DivisAo de Apoio ao Educando da Secretaria de EducacAo, Cultura e Desporto imediatamente apos a divulgacao da Listagem dos Selecionados, para formalizacao da concessao do beneficio.
 
-**Art. 82** A listagem dos candidatos selecionados para obtencAo de Bolsa de Estudos, sera publicada semestralmente no D.O.E, imediatamente apos a conclusao dos trabalhos da Comissao de Selecao, nomeada pelo titular da Pasta exclusivamente para este fim.
+**Art. 8º** A listagem dos candidatos selecionados para obtencAo de Bolsa de Estudos, sera publicada semestralmente no D.O.E, imediatamente apos a conclusao dos trabalhos da Comissao de Selecao, nomeada pelo titular da Pasta exclusivamente para este fim.
 
 Art. 9A vaga resultante de cancelamento de Bolsa de Estudo sera ocupada pelo proximo candidato da listagem, segundo ordem de classificacao.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 744, de 22 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°744 DE 22 DE OUTUBRO DE 2009.
 
 2 "Disciplina as atividades de lan houses, 3 cybercafé, cyber offíces e estabelecimentos sã congêneres, no âmbito do Estado de Roraima, e % dá outras providências."

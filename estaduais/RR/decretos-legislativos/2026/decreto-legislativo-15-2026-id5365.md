@@ -13,24 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 15, de 19 de maio de 2026
 
-:e: nM 3.;
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-q
+ASSEMBLEIA LECISLATIVA DO STADO DE RANA DE Roraima Roraima
 
-@ igK ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAiMA @llgl :""'""lma
+DECRETO LEGISLATIVO N. 015/2026
 
-DECRETO LEG[SLAT[VO N. O]5/2026
+Declara de Utilidade Pública a Associação dos Moradores do Bairro Cidade Satélite e Residencial Vila Jardim.
 
-Declara de Utilidade Públic=a a Associação dos Moradores do Bairro Cidade Satélite e Residencial Vila Jardim.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM/L faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o !;eguinte Decreto Legislativo:
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 50, de 12 de novembro de 1993, a Associação dos Moradores do Bairro Cidade Satélite e Residencial Vila Jardim - A.M.C.S.R.V.J., inscrita no CNPJ sob o n. 50.937.667/0001-93, com sede no município de Boa Vista-RR.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadua] n. 50, de ]2 de novembro de 1993, a Associação dos Moradores do Bairro Cidade Satélite e Residencial Vila Jardim -- A.M.C.S.R.V.J., inscrita no CNPJ sob o n. 50.937.667/0001-93,com sede no município de Boa Vista-RR.
+**Parágrafo único.** À entidade a que se refere o art. 1º deste Decreto Legislativo aplicam-se os direitos, vantagens e obrigações constantes da legislação vigente..
 
-Parágrafoúnico. A entidade a que se refere o art. I' deste Dec;rotoLegislativo aplicam-se os direitos, vantagens e obrigações constantes da legislação vigente.
+**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação.
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Palácio Antânio Augusto Martins, 19 (!e maio de 2026
+o Estadual JORGE EVERTON
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380-- Boa Vista Roraima-- Brasil. Fine (95) '+009-5500/5501 ALE-RR na internet: llUlls://al.i-r. !eg.br/
+Presidente em Exercicio assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

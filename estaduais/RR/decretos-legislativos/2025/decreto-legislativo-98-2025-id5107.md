@@ -13,76 +13,94 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 98, de 14 de outubro de 2025
 
-8@ @®gK ASSEMBLEIALEGiSLATivA no ESTADOnE RORAiMA ll:'iã Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.098/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 2 Roraima Assembleia Legislativr
 
-Concede a comenda Orgulho de Roraima aos profissionais de ceFiHIOHial do estado de Roraima, e dá outras providências.
+DECRETO LEGISLATIVO N. 098/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORA]MJt faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima aos profissionais de cerimonial do estado de Roraima, e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela IResoluçãon. lO, de 08 de abril de 2009, aos profissionais de cerimonial público e social do estado de Roraima, em homenagem ao Dia Nacional do Cerimonialista, comemorado em 29 de outubro e criado pela Lei n. 12.092, de 16 de novembro de 2009:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Ae«on Batista de Araújo;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos profissionais de cerimonial público e social do estado de Roraima, em homenagem ao Dia Nacional do Cerimonialista, comemorado em 29 de outubro e criado pela Lei n. 12.092, de 16 de novembro de 2009:
 
-11- Ana Luiza Lacerda de Oliveira; 111- Ana Pauta Gondim;
+I - Aerton Batista de Araújo;
 
-IV - Benedita Elida Loureto Gomos;
+II - Ana Luiza Lacerda de Oliveira;
+
+III - Ana Paula Gondim;
+
+IV - Benedita Elida Loureto Gomes;
 
 V - Bruna Sack Nogueira;
 
 VI - Beatriz Alves Araújo;
 
-Vll - Catarina Mandes Batista Rosa;
+VII - Catarina Mendes Batista Rosa;
 
-VIVI - Débora Paula Eloy;
+VIII - Débora Paula Eloy;
 
 IX - Emanuele Cristina Pasqualotto;
 
-X - Fábio Gledson Rodrigues da Salva;
+X - Fábio Gledson Rodrigues da Silva;
 
 XI - Flávio Rogério de Almeida Filho;
 
-Xll - Francisco Iron de Andrade Filho;
+XII - Francisco Iron de Andrade Filho;
 
-Xlll - Hemilly Natalia Costa Araújo Chaves;
+XIII - Hemilly Natalia Costa Araújo Chaves;
 
-XIV - Híldete de Souza Albuquerque;
+XIV - Hildete de Souza Albuquerque;
 
-XV - Jéssica dos Santos Cruz;
+XV - Jéssica dos Santos Cruz:,
 
 XVI - Jozyanne Chrystinne de Souza Marinho;
 
-XVli - Katchucia Hayka Epifânio Gouvêa; - Keila Poliana de Souza Nunes;
+- XVII - Katchucia Hayka Epifânio Gouvêa;
 
-XIX - Kethellem Bruto Femandes; - Laiana Rocha da Salva;
+XVIII - Keila Poliana de Souza Nunes;
 
-Lilian CortezBrito; Praçado Centro Cívico, 202 - Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.lea.br/.
+XIX - Kethellem Brito Fernandes;
 
-gK ASSEMBLEIA LEGiSLATivA no ESTADO nE ROltAiMA ÍRli18 Eoraima
+XX - Laiana Rocha da Silva;
 
-XXTI - Lisa Elka Melville Jekir; XXlll - Major BM Monic Soares Silva;
+XXI - Lilian Cortez Brito; Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima
+
+XXII - Lisa Elka Melville Jekir;
+
+XXIII - Major BM Monic Soares Silva;
 
 XXIV - Mallyn Nunes Leite;
 
-XXV - Mana Aurilena de Lama Fagundes;
+XXV - Maria Aurilena de Lima Fagundes;
 
-XXVI - Mana do Perpetuo Socorro Barbosa Marques;
+XXVI - Maria do Perpetuo Socorro Barbosa Marques;
 
-XXVll - Mana Jaime Laranjeira Menezes; XXVll] - Renato Santos Barbosa;
+XXVII - Maria Jaime Laranjeira Menezes;
 
-XXIX - Siloany Lama Neves Aparo;
+XXVIII - Renato Santos Barbosa;
 
-XXX - Uilma Sobres Vidal;
+XXIX - Siloany Lima Neves Amaro;
+
+XXX - Vilma Soares Vidal;
 
 XXXI - Tony Elohym Costa;
 
-XXXll - Vivian Silvano; XXXlll - Wandersson Carvalho Guerra; XXXIV - Wellerson Caio carreto Guimarães.
+XXXII - Vivian Silvano;
 
-Art. 2' A Mesa Díretora adotará as providências necessáriasà realiizaçãode sessão especial para a entrega da comenda constante do presente instrumento normativo
+XXXIII - Wandersson Carvalho Guerra;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçãc..
+XXXIV - Wellerson Caio Barreto Guimarães.
 
-Palácio Antânio Augusto Martins, 14 de outubro de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para a entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 - Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httos://al:rr.leg:b!/.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 14 de outubro de 2025.
+
+dual SOLDADO SAMPAIO bleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

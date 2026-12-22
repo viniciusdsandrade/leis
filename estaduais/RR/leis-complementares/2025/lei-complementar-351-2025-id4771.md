@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 351, de 06 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI COMPLEMENTAR N9 351, DE 6 DE JANEIRO DE .2025
@@ -137,7 +139,7 @@ $ 3Q O Conselho de Procuradores poderá ser convocado extraordinariamente, pelo 
 
 ##### Seção lll Da Corregedoria da Procuradoria-Geral
 
-Art 7Q À Corregedoria da Procuradoria da Assembleia Legislativa compete
+Art 7º À Corregedoria da Procuradoria da Assembleia Legislativa compete
 
 1- fiscalizar e controlar as atividades dos órgãos da Procuradoria-Geral da Assembleia Legis lativa;
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.123, de 17 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ItAmazônia: Patrimônio dos Brasileiros”
 
 LEI N° 1123 DE 17 DE NOVEMBRO DE 2016.

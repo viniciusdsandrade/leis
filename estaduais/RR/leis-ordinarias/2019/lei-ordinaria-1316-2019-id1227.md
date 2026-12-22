@@ -13,36 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.316, de 21 de junho de 2019
 
-Amazõnia; Património dos Brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.316DE 21DE JUNHO DE 2019
+LEI N° 1.316 DE 21 DE JUNHO DE 2019.
 
-Autoriza o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei n' 9.496. de ll de setembro de 1997. e na Medida Provisória n' 2.192-70,de 24 de agostode 2001, relacionados com as modificações no Programa de Reestruturação e de Ajuste Fiscal -- PAF previstas nos ans. 8' e 9' da Lei Complementar Federal n' 148. de 25 de novembro de 2014, e nos ans. 8' a 10 da Lei ComplementarFederal n' 156, de 28 de dezembro de 2016.
+Autoriza o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei n° 9.496, de 11 de setembro de 1997, e na Medida Provisória n° 2.192-70, de 24 de agosto de 2001, relacionados com as modificações no Programa de Reestruturação e de Ajuste Fiscal - PAF previstas nos arts. 8° e 9° da Lei Complementar Federal n° 148, de 25 de novembro de 2014, e nos arts. 8° a 10 da Lei Complementar Federal n° 156, de 28 de dezembro de 2016.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, g g Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei g Art.I' Fica o Poder Executivo autorizado a celebrar termos aditivos aos contratos firmados com a União, com base na Lei n' 9.496, de ll de setembro de 1997, na Medida Provisória n' 2.192 70, de 24 de agosto de 2001, relacionados à:
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1- modiHlcaçãono Programa de Reestruturaçãoe de Ajuste Fiscal de que tratam (8 artigos 8' e 9' da Lei Complementar Federal n' 148, de 25 de novembro de 2014; $
+**Art. 1°** Fica o Poder Executivo autorizado a celebrar termos aditivos aos contratos:
 
-11- modinçação no Programa de Reestruturação e de Ajuste Fiscal de que traiam l# artigos 8' a 10 da Lei Complementar Federal n' 156, de 28 de dezembro de 2016. g
+firmados com a União, com base na Lei n° 9.496, de 11 de setembro de 1997, na Medida Provisória
 
-**Parágrafo único.** A partir da celebração de termos aditivos aos contratos firmados c(!ãi a União, ocorrendo a necessidade de realizar empréstimo, o Poder Executivo deverá enviar proposição à Assembleia Legislativa para apreciação e aprovação, por tratar-se de matéria de competênciaexclusiva do Poder Legislativo.
+n° 2.192-70, de 24 de agosto de 2001, relacionados à:
 
-Art. 2' A autorização prevista nesta lei não impede, desde que observada, adicionalmente, a Lei Complementar Federaln' 101,de 4 de maiode 2000(Lei de ResponsabilidadeFiscal): 1 - a concessão de reposição salarial, reajustes ou adequação de rei:!!Dg de
+I - modificação no Programa de Reestruturação e de Ajuste Fiscal de que tratam os
 
-membros, servidores e empregados públicos, civis e militares, de Poder ou dg 11- a concessão de promoções e progressão funcional; e,,,/''".::=;;;;;;;;;ilill:11B' /
+artigos 8º e 9° da Lei Complementar Federal n° 148, de 25 de novembro de 2014;
 
-Praça do Centro Cívico s/n' - CEP: 69.301 -380 -Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.rr.gov.br cone/Fax:(95)21217930/21217932
+II - modificação no Programa de Reestruturação e de Ajuste Fiscal de que tratam gs artigos 8° a 10 da Lei Complementar Federal n° 156, de 28 de dezembro de 2016.
 
-Amazõnia: Patrimóniodos Brasileiros
+**Parágrafo único.** A partir da celebração de termos aditivos aos contratos firmados com
 
-111- a realização de concursos públicos e admissão de servidores, civis e militares, e empregados públicos.
+a União, ocorrendo a necessidade de realizar empréstimo, o Poder Executivo deverá enviar proposição à Assembleia Legislativa para apreciação e aprovação, por tratar-se de matéria de
 
-**Parágrafo único.** Ficam preservados, observado o capta/deste artigo, todos os direitos e vantagensde ordem pecuniária, tais como adicional por tempo de serviço, licença-prêmio, adicional de insalubridade, adicional de periculosidade, horas extras, lérias, entre outros previstos na legislação em vigor.
+competência exclusiva do Poder Legislativo.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** A autorização prevista nesta lei não impede, desde que observada,
 
-Palácio Senador Hélio Campos, 21 dejunho de 2019
+adicionalmente, a Lei Complementar Federal n° 101, de 4 de maio de 2000 (Lei de
 
-ANTONIO DENARIUM Governadordo Estadode Roraima
+Responsabilidade Fiscal):
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasa E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932
+I - a concessão de reposição salarial, reajustes ou adequação de remuneração de
+
+membros, servidores e empregados públicos, civis e militares, de Poder ou de Orgão;
+
+II - a concessão de promoções e progressão funcional; e
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.r.gov.br
+
+GOVERNO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+III - a realização de concursos públicos e admissão de servidores, civis e militares, e
+
+empregados públicos.
+
+**Parágrafo único.** Ficam preservados, observado o caput deste artigo, todos os direitos e
+
+vantagens de ordem pecuniária, tais como adicional por tempo de serviço, licença-prêmio, adicional
+
+de insalubridade, adicional de periculosidade, horas extras, férias, entre outros previstos na
+
+legislação em vigor.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 21 de junho de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete@gabgov.rr.gov.br

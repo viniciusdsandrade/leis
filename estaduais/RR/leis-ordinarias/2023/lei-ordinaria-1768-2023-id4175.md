@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.768, de 30 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima "Amazânia: património dos brasileiros"
 
 LEI Ng 1.768, DE 30 DE DEZEMBRO DE 2022
@@ -29,7 +31,7 @@ $ 1e O Serviço de Inspeção Estadual - SIE/RR de que trata esta Lei abrange os
 
 5 2a Compete à Agência de Defesa Agropecuária do Estado de Roraima - ADERRa normatização, coordenação, execução e gestão do SIE/RR,por meio da Gerência de Inspeção de Produtos de Origem Animal - GPOA, em consonância com o disposto na legislação federal.
 
-Art. 2Q Ficam sujeitos à inspeção, à reinspeção e à fiscalização previstas nesta Lei, os estabelecimentosde produtos de origem animal que realizem comércio intermunicipal, classificados em: Lel Ordifiárla C,Q$A CIVIL/OÂTL/LEGISLATIVO 73q2274 SE1 18:}02.001553/2(.)21 ,8:! / Í)Ç]. l
+Art. 2º Ficam sujeitos à inspeção, à reinspeção e à fiscalização previstas nesta Lei, os estabelecimentosde produtos de origem animal que realizem comércio intermunicipal, classificados em: Lel Ordifiárla C,Q$A CIVIL/OÂTL/LEGISLATIVO 73q2274 SE1 18:}02.001553/2(.)21 ,8:! / Í)Ç]. l
 
 1- carnes e derivados;
 
@@ -93,7 +95,7 @@ c) a realização do julgamento, condenação e doctinar-3n Y-- em conformidade 
 
 d) a suspensão temporária do abate, sob a justificativa de qualquer situação de risco sanitário imediato, na ausência da documentação sanitária obrigatória ou na inobservância do bem-estar animal, devendo comunicar à ADERR para que, se necessário, sejam adotadas medidas fiscalizatórias pertinentes.
 
-Art. 5Q A fiscalização e inspeção em todo e qualquer estabelecimento registrado no SIE/RR será realizada exclusivamente por fiscais agropecuários com formação em medicina veterinária e técnicos em fiscalização agropecuária do serviço oficial da ADERRcom poder de polícia administrativa.
+Art. 5º A fiscalização e inspeção em todo e qualquer estabelecimento registrado no SIE/RR será realizada exclusivamente por fiscais agropecuários com formação em medicina veterinária e técnicos em fiscalização agropecuária do serviço oficial da ADERRcom poder de polícia administrativa.
 
 Art. 6QOs estabelecimentos industriais de armazenagem e os entrepostos de produtos e subprodutos de origem animal em todo o Estado de Roraima só poderão funcionar na forma da legislação vigente e mediante prévio registro em órgão competente
 
@@ -107,7 +109,7 @@ Art. 7QA ADERRpoderá contratar ou celebrar convênios ou acordos de cooperaçã
 
 referentes aos produtos e subprodutos de origem animal para subsidiar a fiscalização dos estabelecimentos registrados junto ao SIE/RR.
 
-Art. 8Q Os estabelecimentos registrados deverão realizar análises periódicasa fim de manter uma rotina de controle dos insumos, água, produtos e subprodutos, devendo estas serem custeadas pelos mesmos.
+Art. 8º Os estabelecimentos registrados deverão realizar análises periódicasa fim de manter uma rotina de controle dos insumos, água, produtos e subprodutos, devendo estas serem custeadas pelos mesmos.
 
 **Parágrafo único.** Os requisitos para credenciamento e habilitação de laboratórios, bem como as normas de cometa,periodicidade e demais particularidades. serão normatízadas pela ADERR.
 

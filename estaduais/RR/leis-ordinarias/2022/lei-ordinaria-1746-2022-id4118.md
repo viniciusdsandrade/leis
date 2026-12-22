@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.746, de 14 de dezembro de 2022
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAINIA 'Antazõnia: Patr&nõnio dos Binsileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-a
+LEI N° 1.746, DE 14 DE DEZEMBRO DE 2022
 
-LEI N' 1.746,DE 14 DE DEZEMBRO DE 2022
+Dispõe sobre a prioridade de exames de mamografia em mulheres de 40 a 70 anos e com histórico familiar de câncer de mama e/ou nódulos em toda rede de saúde pública ou privada no âmbito do estado de Roraima.
 
-Dispõesobrea prioridadede examesde mamografia em mulheres de 40 a 70 anos e com histórico familiar de câncer de mama e/ou nódulos em toda rede de saúde pública ou privada no âmbito do estado de Roraima.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual, sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8° do mesmo artigo, promulgo a seguinte lei:
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Govemador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual, sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos tempos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+**Art. 1°** Fica priorizada a realização de exames de mamografia em mulheres de 40 a 70 anos e com histórico familiar de câncer de mama e/ou nódulos, conforme diagnóstico médico, em toda rede de saúde pública ou privada no âmbito do estado de Roraima.
 
-Art. I' Fica priorizada a realização de exames de mamograíía em mulheres de 40 a 70 anos e com histórico familiar de câncer de mama e/ou nódulos, conforme diagnóstico médico, em toda rede de saúde pública ou privada no âmbito do estado de Roraima.
+**Art. 2º** Aplica-se o disposto do artigo anterior também às mulheres que necessitam de avaliações periódicas na mama, às que realizam tratamento oncológico mamário e às que necessitam de urgência do exame, conforme determinação médica.
 
-Art. 2' Aplica-se o disposto do artigo anterior também às mulheres que necessitamde avaliações periódicas na mama, às que realizam tratamento oncológico mamário e às que necessitam de urgência do exame, confomae determinação médica.
+**Parágrafo único.** As mulheres que necessitam de avaliações periódicas na mama, mesmo sem o diagnóstico oncológico, devem comprovar com prescrição médica ou comprovar que realizam o exame de mamografia de forma sazonal, com documentos, exames e laudos.
 
-**Parágrafo único.** As mulheres que necessitam de avaliações periódicas na mama, mesmo sem o diagnóstico oncológico, devem comprovar com prescrição tnédica ou comprovar que realizam o exame de mamografia de comia sazonal, com documentos, exames e laudos.
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+Palácio Antônio Martins, 14 de dezembro de 2022.
 
-Palácio Antânio Martins, 14 de dezembro de 2022
+Deputado Estadual ÓLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista - Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na internet: httpsl//ê!:n:lçg:blr.
+Presidente da Assemblera 1 orislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.n.leg.br/.

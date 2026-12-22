@@ -13,48 +13,86 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.146, de 27 de dezembro de 2016
 
-LEI N' 1146 DE 27 DE DEZEMBRO DE 2016
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, Crédito Suplementar no valor global de RS 13.000.000,00 (treze milhões de reais), para reforçode dotaçõesconstanteda Lei Orçamentária vigente.
+LEI N° 1146 DE 27 DE DEZEMBRO DE 2016.
 
-A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, Crédito Suplementar no valor global de R$ 13.000.000,00 (treze milhões de reais), para reforço de dotações constante da Lei Orçamentária vigente.
 
--';'.":''uT;:E;=iE.p==:iL:\a:::=::::B::=:===t :l:}.::
+A GOVERNADORA DO ESTADO DE RORAIMA
 
-Art. 3' Esta Lei entra em vigor na data de sua Publicação.
+Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Palácio SenadorHélio Campos.27 de dg 2016
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1031, de 21 de janeiro de 2016), em favor do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, Crédito Suplementar no valor global de R$ 13.000.000,00 (treze milhões de reais), para reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo I
 
-<.....P .étü SUKl:V-eÃIWPOS Governadora do Estado de R(y'cima
+**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Art. 1° estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
 
-Palácio Senador l-hélio Campos Praça clo Centro Cívico s/no - CEP: 69.301 -380 . Boa Vista.RR Brasíl E-mail.:gabinctc@gal)gov.rr.gov.br Fonc/Fax:(95) 2 1217930/ 21217932
+**Art. 2°** Os recursos necessários à execução do disposto no Art. 1º decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 134 - Transferência de Recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, no valor de R$ 13.000.000,00 (treze milhões de reais), conforme Anexo II, desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
 
-ESTADO DE ROliAIMA "Amazõnia: Patrimõnia dos Brasileiras"
+**Art. 3º** Esta Lei entra em vigor na data de sua Publicação.
 
-ANEXO l DA LEI N' 1146DE 27 DE DEZENIBRO DE 20]6
+Palácio Senador Hélio Campos, 27 de dezembro dè 2016.
 
-17 SERRE'l'AltlA DE ESI'ADo DA EI)tÍCAÇÃO E DESPolt'l'o
+сииз
 
-1760i Ft;NDODE$1ANtITENÇÃ0E DESENvoLvl$1ENTODAE»tJCAçÃo BÁsIcA E Dl: VAI,OltlZAÇÃO Dos PROFIssIoNAis DA Entrc \çÂo - FUNDEI
+SUELY CAMPOS
 
-FONTE: t34 - TR.\NSl;'ERENCI/\ l)E RECllltSOS [)0 F'UNTO ])E &'] \NUT]:NÇ.\O E Dl;SENVOLVll\tEN'l'{) l).\ EDllCAÇÃ0 Bp\SIC.A E DE xf,tLOKiz.x(l:Ãonos PiiOi?íSSiON.ils D.xnl)tiCAÇAO- PUNK)EB -- ''' '' ' --
+Governadora do Estado de Roraima
 
-'l'l:!iClCI RoS - P!!SSOA JUltll)l(:A
+Palácio Senador Hélio Campos
 
-1)1iSSOAJUlill)ICA
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-ANEXOll DA LEI N'1146DE27DEDEZEMBRODE2016
+ESTADO DE RORAIMA
 
-17 SECRETARIA OE ESTADO DA EDucAÇÃo E Dispor'ro
+"Amazônia: Patrimônio dos Brasileiros"
 
-' '60i FUM)o DinWANu'rinvçÃo E DESENvoi.virçiEN'ro D,\ EDucAÇÃo BÁsicA E OEVALoiiiz.\çÃo Dos
+ANEXO I DA LEI N° 1146 DE 27 DE DEZEMBRO DE 2016
 
-1;ANTE:134- TR.XNSFERENCIADE ltECUliSOS 1)0 Fi-rn'DOi)E bIANUTENÇÃO i; l)ESl:NVOI .'vl»l l.NTO DA EI)irc4 r"i n B'\SACA E l)E VALORIZ.\ÇÃO DOS PROFISSIONAIS DA l;DLICAÇÃ0 - FUGI)EB --'- - vvnv'-"
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17601 FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB
 
-CÓDIGO l i.:SP[Cli;iCAÇÃo lobo.oo.oo 13.00{).000.0o 1700.{)O.OQ 13.000.000.0{] 1720.Ü0.0o ['ra nstbrêílcias in rt-rPn\ ] n11 1t] p«t";- l .j.l)UtJ.(JUt).[)o 1724.00.0o 13.000.000.00
+DISEDE 109 - BEORDFERENCIA DE KECURSOS DO FUNDO DE MANUTENCÃO E DESENVOLVIMENTO DA EDUCACÃO MÁSICA EN ALORIZAÇÃO NOS PROFISSIONAIS DA EDUCAÇÃO - FUNDE R$ 1.00
 
-1724.00.01 l Translcrêucia dc liccusros dt) Fundo dc f\'lanntcnç$o e l)eseuvolvimcnto dn IEducação li:ísica e de VRloriz:lção dns Proflssiounjs dn Educação - FL;NBEB E3.000.000.00
+ANEXO I PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
 
-Fatal 13.000.000.oo
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO | ATIVIDADE | TOTAL |
+|---|---|---|---|---|
+| EDUCAÇÃO |  |  | 7.800.000,00 | 7.800.000,00 |
+| ENSINO FUNDAMENTAL. |  |  | 7.800.000,00 | 7.800.000.00 |
+|  | DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA |  | 7.800.000,00 | 7.800.000,00 |
+|  | 12.361.080.2319 MANUTENÇÃO E FORTALECIMENTO DO ENSINO FUNDAMENTAL. |  |  |  |
+|  | DESPESAS CORRENTES |  | 7.800.000,00 | 7.800.000.00 |
+|  | 739039 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURİDICA |  | 7.800.000,00 | 7.800.000,00 |
+| EDUCAÇÃO |  |  | 5.200.000,00 | 5.200.000,00 |
+| ENSINO MÉDIO |  |  | 5.200.000.00 | 5.200.000.00 |
+|  | DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA |  | 5.200.000,00 | 5.200.000.00 |
+| 12.362.080.2320 FORTALECIMENTO DO ENSINO MÉDIO |  |  |  |  |
+|  | DESPESAS CORRENTES |  | 5200000000 | 5.200.000.00 |
+|  | 339039 - OUTROS SERVIÇOS DE TERCEIROS • PESSOA JURÍDICA |  | 5.200.000,00 | 5.200.000,00 |
+|  |  | TOTAL | 13.000.000.00 | 13.000.000,00 |
 
-Paliício Scn:odor Hélio Ca rnpos I'raça tln Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gal)inctc@gabgov.rr.gov.br Foílc/Fax:(95) 21217930/ 212] 7932
+ANEXO II DA LEI N° 1146 DE 27 DE DEZEMBRO DE 2016.
+
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
+
+17601 FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB
+
+## ANEXO II
+
+QUADRO DE RECEITA
+
+FONTE: 134 - TRANSFERÊNCIA DE RECURSOS DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB
+
+| CÓDIGO | ESPECIFICAÇÃO | VALOR (R$ 1,00) |
+|---|---|---|
+| 1000.00.00 Receitas Correntes |  | 13.000.000,00 |
+| 1700.00.00 | Transferências Correntes | 13.000.000,00 |
+| 1720.00.00 | Transferências Intergovrnamentais | 13.000.000,00 |
+| 1724.00.00 | Transferências Multigovernamentais | 13.000.000,00 |
+|  | ransferencia de Recusros do Fundo de Manutenção e Desenvolvimento da |  |
+| 1724.00.01 | educação Básica e de Valorização dos Profissionais da Educação - FUNBEE | 13.000.000,00 |
+|  |  | Total 13.000.000,00 |
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil

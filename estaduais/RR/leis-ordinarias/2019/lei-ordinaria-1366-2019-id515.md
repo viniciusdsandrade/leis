@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.366, de 23 de dezembro de 2019
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' \3bk DE 63 DE DEZEMBRO DE 2019
+GOVERNO DE RORAIMA
 
-Fixa o índice de revisãogeral anual, preceituado no art. 37, X, da CF/88, exercício 2019, para as remunerações, proventos e pensões dos servidores ativos,inativose pensionistasda Defensoria Pública do Estado de Roraima.
+"Amazônia: Patrimônio dos Brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saberque a Assembleia Legislativa aprovoue eu sanciono a seguinteLei
+LEIN° 1366 DE 23 DE DEZEMBRO DE 2019.
 
-Art. I' Fixa o índice de revisão geral anual, exercício 2019, previsto no art. 37, inciso X, da CF/88 e art. 20-C da ConstituiçãoEstadual,combinadocom art. 26 da Lei n' 853/2012,no percentualde 3% (três por cento), para remunerações,proventos e pensõesdos servidores de cargos efetivos, comissionados e função de conülança da Defensoria Pública do.. Estado de Roraima, a partir de I' de janeiro de 20 19. L
+Fixa o índice de revisão geral anual, preceituado no art. 37, X, da CF/88, exercício 2019, para as remunerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima.
 
-Art. 2' As despesas decorrentes da execução desta Lei correrão à conta dose recursos consignados no orçamento da Defensoria Pública do Estado de Roraima. l=
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação,com financeiros a contar de I' dejaneiro de 2019.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos, %3 de dezembro de 2019.
+**Art. 1º** Fixa o índice de revisão geral anual, exercício 2019, previsto no art. 37, inciso X, da CF/88 e art. 20-C da Constituição Estadual, combinado com art. 26 da Lei n° 853/2012, no percentual de 3% (três por cento), para remunerações, proventos e pensões dos servidores de cargos efetivos, comissionados e função de confiança da Defensoria Pública do Estado de Roraima, a partir de 1° de janeiro de 2019.
 
-ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** As despesas decorrentes da execução desta Lei correrão à conta dose recursos consignados no orçamento da Defensoria Pública do Estado de Roraima.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, com efeitos. financeiros a contar de 1º de janeiro de 2019.
+
+Palácio Senador Hélio Campos, 23 de dezembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Praça do Centro Palácio Cico sin Senador CEP: 6301-80-Boa Hélio Campos Vista-R - Brasil
+
+E-mail. gabinete@gabgov.rr.gov.bi Fone/Fax: (95) 21217930/21217932

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.259, de 14 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 2.259, DE 14 DE OUTUBRO DE 2025
@@ -47,7 +49,7 @@ Ln[ Qrd[ áíi CASACIVIL/DÂTL/LEG[$LÃTiVC} ] 97Q$873 $E: 13]C].gÜQ254$/2Ü25.
 
 vagas reservadas $ 2Q Em caso de desistência de candidato aprovado em vaga reservada, a vacância será preenchida pelo candidato posteriormente classificado para a respectiva cota. $ 3e Na hipótese de ausência de número suficiente de candidatos cotistas aprovados para ocupar as vagas reservadas, as vagas remanescentes serão revertidas para a ampla concorrência e serão preenchidas pelos demai:s candidatos aprovados, observada a ordem de classificaçãoe o disposto no art. 39 d-essalei.
 
-**Art. 69** É assegurada a ampla concorrência de no mínimo cinquenta por cento do total das vagas ofertadas.
+**Art. 6º** É assegurada a ampla concorrência de no mínimo cinquenta por cento do total das vagas ofertadas.
 
 Art.7QVETADO
 

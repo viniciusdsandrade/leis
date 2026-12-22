@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.188, de 22 de junho de 2017
 
-ASS[EN/í]]iLE].A].]]tt:i]$LA']]T[VA 11)(1} ESTAR)(1')1)E }tOR.'\]MA \JltitZOtll:l: J.iHtt'tt\lülllo {lti)s }3i'itsi lctt'tt)s' ASxSí:Mt'il.f:lA LEGISLIVl\6 DEPARA)MA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 1.188,DE 22 DE JUNHO l)E 2017
+LEI N° 1.188, DE 22 DE JUNHO DE 2017
 
-Institui no Estado de Roraima o "Programa Doador' Solidário do Amanhã.
+Institui no Estado de Roraima o "Programa Doador Solidário do Amanhã.
 
-O PRESll)ENTE DA ASSEN'lBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Reilicr Partilha, nos termos do $8' do art. 43 da Constituição Estadual, promulga a seguinte Lei
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
-Art. I' Institui no âmbito do Estadode Roraimao "Programa Doador'Solidário do Amarülã", com a finalidade de conscientizar os alunos do ensino fundamental e médio da rede pública e privada de ensino, sobre: 1 -- a doação voluntária de sangue e medula óssea.
+**Art. 1°** Institui no âmbito do Estado de Roraima o "Programa Doador Solidário do Amanhã" , com a finalidade de conscientizar os alunos do ensino fundamental e médio da rede pública e privada de ensino, sobre:
 
-Art. 2' Para a consecuçãodo "Programa Doador Solidário cloAmanhã'', os Orgãos competentesdo I'odes Executivo poderão capacitar servidores públicos para ministrarem palestrassobre os temas a que se repeleo inciso do artigo anterior, bem como convidei especialistas na matéria, podendo ainda firmar parcerias ou convênios com entidades públicas e privadas.
+1 - a doação voluntária de sangue e medula óssea.
 
-Art. 3' As despesascom a execução desta Lei correrão por conta das dotações próprias consignadas no orçamento, suplemelltadas se necessário.
+**Art. 2°** Para a consecução do "Programa Doador Solidário do Amanhã", os Órgãos competentes do Poder Executivo poderão capacitar servidores públicos para ministrarem palestras sobre os temas a que se refere o inciso do artigo anterior, bem como convidar especialistas na matéria, podendo ainda firmar parcerias ou convênios com entidades públicas e privadas.
 
-At't. 4' Esta Lei entra em vigor na data de sua publicação
+**Art. 3º** As despesas com a execução desta Lei correrão por conta das dotações próprias consignadas no orçamento, suplementadas se necessário.
 
-Palácio dejunho de 2017
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Deputado Presidenteda Assembleia
+Palácio Antônio Augusto Martins, 21 de junho de 2017.
 
-CEP69.309-380 Boa Vista . Roialma - Brasil - ALE na Intemet: )à(}õo3(:i!!:!r:!ça:b.
+Deputado Estadual JATSER/RENIER
+
+Presidente da Assembleia legislativa plo Estado de Roraima
+
+Praça do Centro Cívico n° 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69.309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

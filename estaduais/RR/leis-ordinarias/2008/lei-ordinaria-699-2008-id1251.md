@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 699, de 31 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 4 X
 
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dosBrasileiros" 5 LEIN°699 DE31 DE DEZEMBRO DE 2008. «\*•

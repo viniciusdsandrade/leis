@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 19, de 30 de setembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO .m nCPMAjk
 
 • 0 1 Sí?2 W9? °\* SM\*'
@@ -29,9 +31,9 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a As\_ sembléia Legislativa do
 
 Art. IO - Fica o Poder Executivo autorizado a abrir crê ditos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei no 014, de 31.12.91) até o limite de Cr$ 128.321.078.000,00 (CENTO E VINTE OITO BILHÕES, TREZENTOS E VINTE E UM MILHÕES E SETENTA E OITO MIL CRUZEIROS) para atender a programação constante do ANEXO I, nos valores ali indicados.
 
-Art. 2Q - Os recursos necessários ao atendimento do créditos autorizados nos artigos anteriores correrão a conta do previsto no Art. 43, II e III da Lei nQ 4.320, de 17.03.64.
+Art. 2º - Os recursos necessários ao atendimento do créditos autorizados nos artigos anteriores correrão a conta do previsto no Art. 43, II e III da Lei nQ 4.320, de 17.03.64.
 
-Art. 3Q - Fica o Poder Executivo autorizado a abrir cré ditos suplementares no decorrer do exercício financeiro, até o limite de 25% (VINTE E CINCO POR CENTO) da despesa fixada nesta Lei, fazendo uso dos recursos previstos no Art. 43, II e III, da Lei nQ 4.320, de 17.03.64. a fim de promover ajustamentos e correções.
+Art. 3º - Fica o Poder Executivo autorizado a abrir cré ditos suplementares no decorrer do exercício financeiro, até o limite de 25% (VINTE E CINCO POR CENTO) da despesa fixada nesta Lei, fazendo uso dos recursos previstos no Art. 43, II e III, da Lei nQ 4.320, de 17.03.64. a fim de promover ajustamentos e correções.
 
 Parágrafo Onico - É assegurado aos Poderes Legislati vo e Judiciário o disposto contido no caput deste artigo, obedecidas as proporcionalidades constantes -dos anexos desta Lei.
 
@@ -41,7 +43,7 @@ mc;: H'.\!
 
 / J\* »
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publi cação.
+Art. 4º - Esta Lei entra em vigor na data de sua publi cação.
 
 Palácio Senador Hélio Canqpos, 30 de setembro de 1992.
 

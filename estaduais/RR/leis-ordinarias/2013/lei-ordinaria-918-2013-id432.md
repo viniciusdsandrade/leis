@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 918, de 23 de julho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 / MAM 24-11:313 OU 001815 22
 
 FSTADO DR RORAIMA "Amazônia: Pabránlo doa Brassielme

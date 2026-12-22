@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.971, de 15 de abril de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ 9X ASSEMBLEIA i,EGisLAnvA DO ESTADO nE RORAIMA n""'- Roraima
 
 LEI N. 1.971,DE 15 DE ABRIL DE 2024

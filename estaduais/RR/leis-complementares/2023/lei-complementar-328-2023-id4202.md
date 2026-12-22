@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 328, de 18 de janeiro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 a ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.MMA ;'Amazõnia: Patrhiõnio dos Bmsileiros'
 
 LEI COMPLEMENTAR N' 328, DE 18 DE JANEIRO DE 2023

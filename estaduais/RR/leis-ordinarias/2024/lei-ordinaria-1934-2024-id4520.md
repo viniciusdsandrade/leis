@@ -13,24 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.934, de 28 de fevereiro de 2024
 
-Estado de Ro raima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.934, DE 28 DE FEVEREIRO DE 2024.
+Estado de Roraima "'Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre a alteraçãoda Lei Estadualn. 952, de 22 de janeirode 2014,que institui o Fundode Modernização e Aparelhamentodo MinistérioPúblicode Contasdo Estado de Roraima - FMAMPC/RR e dá outras providências.
+LEI Nº 1.934, DE 28 DE FEVEREIRO DE 2024.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+Dispõe sobre a alteração da Lei Estadual n. 952, de 22 de janeiro de 2014, que institui o Fundo de Modernização e Aparelhamento do Ministério Público de Contas do Estado de Roraima - FMAMPC/RR e dá outras providências.
 
-Art. le Ficamalteradas as disposições da Lei Estadual n 952, de 22 de janeiro de 2014, conforme segue:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O FMAMPC/RRtem por finalidade complementar os recursos financeiros indispensáveis ao aparelhamento técnico-administrativo, à defesa institucional do Órgão e ao aperfeiçoamento profissional de membros e servidores, mediante o fomento à inovação, à pesquisa, à tecnologia e: NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-VI - ressarcimento de despesas de transporte, hospedagem e alimentação para membros e servidores em viagens relacionadas a atividades de aperfeiçoamento, de visitas técnicas ou institucionais, bem como para pesquisadoresou especialistas convidados para eventos e pesquisas de interesse do órgão no Estado de Roraima; (NR)
+**Art. 1º** Ficam alteradas as disposições da Lei Estadual n. 952, de 22 de janeiro de 2014, conforme segue:
 
-IX - estabelecer parcerias e colaborações com instituições acadêmicas, cientHcas e tecnológicas, com o objetivo de promover a troca de conhecimentos, a realização de pesquisas conjuntas e o desenvolvimento de soluções inovadoras aplicáveis às atividades fins do Ministério Público de Contas do Estado de Roraima;(AC)
+**Art. 2º** O FMAMPC/RR tem por finalidade complementar os recursos financeiros indispensáveis ao aparelhamento técnico-administrativo, à defesa institucional do Orgão e ao aperfeiçoamento profissional de membros e servidores, mediante o fomento à inovação, à pesquisa, à tecnologia e: (NR)
 
-X - executar as despesas necessárias ao aparelhamento e à manutenção dos Laboratórios de Engenharia e de Farmácia do Ministério Público de Contas do Estado de Roraima; (AC)
+de despesas de transporte,
 
-XI - realizar as despesas voltadas a defesa das prerrogativas de seus membros e da autonom ia institucional do órgão;(AC)
+hospedagem e alimentação para membros e servidores em viagens relacionadas a atividades de aperfeiçoamento, de visitas técnicas ou institucionais, pesquisadores ou especialistas convidados para eventos e pesquisas de interesse do órgão no Estado de Roraima;
 
-Xll - executar as demais despesas de caráter urgente e excepcionais, devidamente declarada e justificada pelo gestor, necessárias à continuidade das atividades fins e meio do órgão.(AC)
+[...]
+
+IX - estabelecer parcerias e colaborações com instituições acadêmicas, científicas e tecnológicas, com o objetivo de promover a troca de conhecimentos, a realização de pesquisas conjuntas e o desenvolvimento de soluções inovadoras aplicáveis às atividades fins do Ministério Público de Contas do Estado de Roraima; (AC)
+
+X- executar as despesas necessárias ao aparelhamento e à manutenção dos Laboratórios de Engenharia e de Farmácia do Ministério Público de Contas do Estado de Roraima; (AC)
+
+XI - realizar as despesas voltadas à defesa das prerrogativas de seus membros e da autonomia institucional do órgão; (AC)
+
+XII - executar as demais despesas de caráter urgente e excepcionais, devidamente declarada e justificada pelo gestor, necessárias à continuidade das atividades fins e meio do órgão. (AC)
+
+loiRinona /6940:361 S00776 1427684A CE 12101 A000002004 na 1
+
+-
+
+Art. 3°[...] L..]
+
+XVII - descentralização de recursos do orçamento do Estado de Roraima e de outros entes, assim como, recursos decorrentes de emendas parlamentares estaduais e federais. (AC)
+
+**Art. 2º** Esta Lei entra em vigor na dada de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Benne de de rama em 2802/2024, as ass natura eletrônica
+
+20:21, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código BasE verticador 11764504 e o código CRC FOCD23BB.
+
+13101.0000293/2024.60 11876315v3

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.382, de 13 de abril de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DC)EST/y)O ])E RORA]MA Antazõnia: Patliniânio dos Brasileiros' r LE[ N' 1.382, DE ]3 DE ABRIL DE 2020
 
 Estabelece mensagens educativas sobre o uso indevido de álcool e drogas em shows, eventos culturais e esportivos voltados ao público infanto-juvenil, e nos respectivos ingressos.

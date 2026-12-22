@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 396, de 30 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 396 DE 30 DE SETEMBRO DE 2003
 
 Institui tarifa social de água destinada a aposentados, idosos e portadores de deficiência, nas condições que especifica, e dá outras providências.

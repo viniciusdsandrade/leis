@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 104, de 30 de novembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 ÕiO# DE 30 DE NOVEMBRO DE 1995
 
 "Dispõe sobre a transformação da Cachoeira do Bem-Querer em área pública de lazer e dá outras providências".

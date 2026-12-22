@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 52, de 28 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 052 de 28 de De z e mb r o de 2001.
 
 "Disp'oe sobre a Lei Organica do Corpo de Bombeiros Militar do Estado de Roraima."

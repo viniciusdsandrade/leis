@@ -13,52 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.211, de 13 de maio de 2025
 
-13/05/25.18:52 SEI/GRR - 17475863 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de R raima 'Amazõnia: panimânio dos brasileiros"
+13/05/25, 18:52 SEI/GRR - 17475863 - Lei Ordinária
 
-LEI N' 2.211,DE 13DE ]\lAIa DE 2025
+Estado de Roraima
 
-Institui calendário de visitas diferenciado para portadoresde Transtomo do Espectro Autista(TEA) nos estabelecimentos prisi-orais no âmbito do Estado de Roraima, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEliNADOR DO ESTADOl)E ROR,MMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.211, DE 13 DE MAIO DE 2025.
 
-diferenciado para crianças e adolescentes s ou responsáveisprivados de liberdade em
+Institui calendário de visitas diferenciado para portadores de Transtorno do Espectro Autista (TEA) nos estabelecimentos prisionais no âmbito do Estado de Roraima, e dá outras providências.
 
-:n:u 3iil Ü 31:E=:==un.:== â.M: AI't qoVOTAnn
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-!===«ã=â;n=,;lHi;i= ,Z =.:==,==:=:::=
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 5' Esta Lei entra em vigor na data de suapublicação
+**Art. 1º** Fica instituído calendário de visitas diferenciado para crianças e adolescentes portadores de Transtorno do Espectro Autista (TEA) aos seus pais ou responsáveis privados de liberdade em estabelecimentos prisionais no estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2025
+**Art. 2°** As visitas previstas nesta Lei deverão ser organizadas em dias e horários diferenciados dos destinados ao público geral, com o objetivo de garantir um ambiente mais adequado e menos estressante para as crianças e adolescentes portadores de TEA.
 
-jassinatura eletrõnica) ANTONIO DENARIUM: Governador do Estado de Roralma
+**Art. 3°** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do E.atado de Koraima, em 13/05/2025, às 18:21, confomie Art. 5', Xlll, «bl', do Decreto ]Vn27.971.E/201g.
+**Art. 4º** As visitas para crianças e adolescentes portadores de TEA ocorrerão em dias previamente estabelecidos pela administração penitenciária de forma a garantir que O encontro entre a criança e seu genitor ou responsável ocorra de maneira segura e tranquila.
 
-A autenticidade do documento pode ser conferida no
+Att. 5° Esta Lei entra em vigor na data de sua publicação.
 
-endereço643DF gO)z'blZa111e1111çar infomaando o código veriâlcador 174(1i9836e o código
+Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 
-t3ioi.oooii72nÓij.ig 17475863v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-https:usei.rr.gov.br/seí/controlador.php?acao=documento.imprimir:web&acao.origem=a rvore.vísualizar&iddocumento=1 9182383&ínfrasistem. 1/1
+Governador do Estado de Roraima
 
-@ IE6ãlwu ASSEMBLEIA LECiSLATrvAoo ESTADO oe ROaA]MA lill11il Raraim:
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de asinatur Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronte
 
-CONSIDERANDO que o veto parcial apostoà Lei n. 2.211, de 13 de maio de 2025, foi rdeitado na sessãoordinária de 10 de junho de 2025, PUBLIQUEM-SEIos dispositivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17409836 e o código CRC 19F643DF
 
-LEI N. 2.211,DE 13 DE MAIO DE 2025
+13101.0001172/2025.16 17475863v2
 
-Partes vetadas da Lei n. ;1.211,de 13 de maio de 2025, que institull calendário de visitas diferenciado para portadores de Transtorno do Espectro Autista (TEA) nos estabelecimentos prisic-naif no âmbito do Estado de Roraima, e dá outras providências.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182383&infra\_sistem... 1/1
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO ]DE RORAIMA, nos tempos do $ 8' do art. 43 da Constituição Estadual, promulga:
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mal Roraima Assembleia Legislativa
 
-Art. I' O artigo 3' da Lei n. 2.211, de 13 de maio de 2025, passaa vigorar com a seguinte redação:
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.211, de 13 de maio de 2025, foi rejeitado na sessão ordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Art. 3' Os estabelecimentosprisionais deverão providenciar um ambiente adaptado para receber as crianças e adolescentesportadores .:ieTEA durante as visitas, com espaço adequado para minimizar estínalulossensoriais excessivose garantir o conforto da criança e do adolescente.
+LEI N. 2.211, DE 13 DE MAIO DE 2025
 
-Palácio Antõnio Augusto Marfins, 30 =lejunho de 2025
+Partes vetadas da Lei n. 2.211, de 13 de maio de 2025, que institui calendário de visitas diferenciado para portadores de Transtorno do Espectro Autista (TEA) nos estabelecimentos prisionais no âmbito do Estado de Roraima, e dá outras providências.
 
-9301-380 - Boa Vista Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: !!tçps://a].rr,]eg:bd.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1°** O artigo 3° da Lei n. 2.211, de 13 de maio de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 3º** Os estabelecimentos prisionais deverão providenciar um ambiente adaptado para receber as crianças e adolescentes portadores de TEA durante as visitas, com espaço adequado para minimizar estímulos sensoriais excessivos e garantir o conforto da criança e do adolescente.
+
+Palácio Antônio Augusto Martins, 30 de junho de 2025.
+
+Deputado #tadual SOLDADO SAMPAIO mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 876, de 12 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SUfflHI / RORftlMfl 13-DEZ-2812 83:57 601022 1/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 341, de 19 de dezembro de 2023
 
-Estado de Roraima "Amazõnía: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTARN9 341, DE 19 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Altera a Lei Complementar Re227, de 4 de agosto de 2014, para conceder a Gratificação de Atividade Judiciária - GAJ aos ocupantes dos cargos efetlvos de Auxiliarjudlciário.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 341, DE 19 DE DEZEMBRO DE 2023.
 
-Art. le A Lei Complementar ng 227 de 4 de agosto de 2014, passa a vigorar com a seguinte redução:
+Altera a Lei Complementar nº 227, de 4 de agosto de 2014, para conceder a Gratificação de Atividade Judiciária - GAJ aos ocupantes dos cargos efetivos de Auxiliar Judiciário.
 
-**Art. 21.** Poderá ser concedida a Gratificação de Atividade Judiciária - GAI aos ocupantes dos cargos efetívos de Analista Judiciário, de técnico Judiciário e Auxiliar Judiciário, em exercício na atividade fim e não ocupantes de cargo em comissão ou função de confiança, conforme critérios estabelecidos em Resolução do tribunal Pleno, no limite de 30% (trinta por cento) do vencimento inicial dos cargos da carreira 'T]/NM.(NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2QAs despesas decorrentes da aplicação desta Lei Complementar correrão por conta de dotações orçamentárias próprias consignadas no Orçamento do Estado para o Poderjudiciário.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** A Lei Complementar nº 227, de 4 de agosto de 2014, passa a vigorar com a seguinte redação:
 
-PalácioSenador HélioCampos/RR, 19 de dezembro de 2023
+**Art. 21.** Poderá ser concedida a Gratificação de Atividade Judiciária - GAJ aos ocupantes dos cargos efetivos de Analista Judiciário, de Técnico Judiciário e Auxiliar Judiciário, em exercício na atividade fim e não ocupantes de cargo em comissão ou função de confiança, conforme critérios estabelecidos em Resolução do Tribunal Pleno, no limite de 30% (trinta por cento) do vencimento inicial dos cargos da carreira T/NM. (NR)
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** As despesas decorrentes da aplicação desta Lei Complementar correrão por conta de dotações orçamentárias próprias consignadas no Orçamento do Estado para o Poder Judiciário.
 
-@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/12/2023,às 20:36, conforme Art. 59, Xlll, ''b'', do Decreto NQ27.971-E/2019.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Lel ConlpieKlü Ê r CÂ$,Q CIVIL/DÂTL/i.EGl$LÀTlyo 1 1 1 706136 SEI 13101 .0003695.r2023.33 / Pg. l
+Palácio Senador Hélio Campos/RR, 19 de dezembro de 2023.
 
-A autenticidade do documento pode ser conferida no endereço informando o código verificador 11062585 e o código CRC 9EEBA045.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 19/12/2023, às assinațura eletrônica 20:36, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170636 SEI 13101.0003695/2023.35 / pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11062585 e o código CRC 9EEBA045.
 
 13101.0003695/2023.35 11170636v2
 
-Le[ C013}piemenÍar CASA CIVIL/DÂTL/LEG]$LATiVC} 13] 7G636 $EÊ1310{.OQ03695/2ü23.3$/pg.2
+Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170636 SEI 13101.0003695/2023.35 pg.2

@@ -13,44 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.592, de 23 de dezembro de 2021
 
-23/12/2021,22:38 SEI/GRR - 37 18706 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Antazânia: patrintâtlio dos b)'asileitos"
+23/12/2021, 22:38 SEI/GRR - 3718706 - Lei Ordinária
 
-LEI N' 1.592,DE 23 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Torna obrigatória a disponibilização de cadeiras de rodas nas agências bancárias do estado de Roraima, para atendimento às pessoas com deficiência, idosos ou com mobilidade reduzida dc caráter permanente ou tríulsitório.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 1.592, DE 23 DE DEZEMBRO DE 2021
 
-Art. I' As agências bancárias do estado de Roraima ficam obrigadas a disponibilizar, no mínimo, 2 (duas) cadeiras de rodas para atendimento às pessoascom dcHiciência, idosas ou com mobilidade reduzida de caráter pemlanente ou transitório.
+Torna obrigatória a disponibilização de cadeiras de rodas nas agências bancárias do estado de Roraima, para atendimento às pessoas com deficiência, idosos ou com mobilidade reduzida de caráter permanente ou transitório.
 
-g ]' As agências bancárias de que trata a presente lei aflxarão, em suas dependências mtemas, inclusive nas garagens,cartazesou placas indicando os locais em que as cadeirasserão retiradas e devolvidas.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-g 2' As cadeiras deverão ser alojadas em local acessível às pessoasde que trata g capa// deste artigo.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-g 3' A utilização das cadeirasde rodas ülca restrita à área da agência bancáriaj# qual compete.
+**Art. 1º** As agências bancárias do estado de Roraima ficam obrigadas a disponibilizar, no mínimo, 2 (duas) cadeiras de rodas para atendimento às pessoas com deficiência, idosas ou com mobilidade reduzida de caráter permanente ou transitório.
 
-**Art. 2** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias de cada agência. ' '
+**§ 1º** As agências bancárias de que trata a presente lei afixarão, em suas dependências internas, inclusive nas garagens, cartazes ou placas indicando os locais em que as cadeiras serão retiradas e devolvidas.
 
-@
+8 2° As cadeiras deverão ser alocadas em local acessível às pessoas de que trata o caput deste artigo.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação. H
+83° 1 viação das casairas cés rena fica restria à irea da agência bancária a qual compete.
 
-Palácio Senador Hélio Campos, 23 de dezembro de 2021
+**Art. 2º** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias de cada agência.
 
-B
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-l.assittattu a elegi' õll icci ) ANTONIO DENA]UUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos, 23 de dezembro de 2021.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/12/2021, às 22:20, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/20 19.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=417 1306&infrasistema= 100000 100&infi. . . l/l
+Governador do Estado de Roraima
 
-23/12/2021,22:38 SET/GRR - 37 18706 - Lei Ordinária
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço!!Ulz8:Z1l6c!:rr:ga)í:bli/aillç1111çilr informando o código verificador 3705322 e o código CRC1439C3FF
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171306&infra\_sistema=100000100&infr... 1/:
 
-13]01.0004820/2021.62 3718706v2
+23/12/2021,22:38 SEI/GRR - 3718706 - Lei Ordinária
 
-https://sei.rr.gov.bi/sei/controlador.php?acao=docurnento.imprimir.web&acao.origem=arvole.visualizar&iddocumento=4 17 ] 306&inú'asistema= 100000100&infi 2/.
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3705322 e o código CRC 1439C3FF.
+
+13101.0004820/2021.62 3718706v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171306&infra\_sistema=100000100&infr... 2/:

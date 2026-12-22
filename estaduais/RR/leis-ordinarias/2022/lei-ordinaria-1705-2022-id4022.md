@@ -21,7 +21,7 @@ LEI N° 1.705, DE 20 DE JULHO DE 2022. Institui o dia 12 de janeiro como Dia Est
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 19** Fica instituído, no Estado de Roraima, o Dia Estadual do Bombeiro Civil, a ser comemorado anualmente no dia 12 de janeiro, para a valorização desse profissional que exerce sua capacitação e habilitação em ações preventivas que resguardam e primam pela segurança e pela vida.
+**Art. 1º** Fica instituído, no Estado de Roraima, o Dia Estadual do Bombeiro Civil, a ser comemorado anualmente no dia 12 de janeiro, para a valorização desse profissional que exerce sua capacitação e habilitação em ações preventivas que resguardam e primam pela segurança e pela vida.
 
 **Art. 2°** O Poder Executivo incluirá em seu calendário de eventos a respectiva alusão à data como forma de reconhecimento aos bombeiros civis.
 

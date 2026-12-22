@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 130, de 21 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTARN° 130 DE 21 DE DEZEMBRO DE 2007. i ^Institui Regiões Metropolitanas no Estado e dá outras providências."

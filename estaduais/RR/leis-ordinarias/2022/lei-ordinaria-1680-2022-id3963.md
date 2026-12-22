@@ -13,54 +13,66 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.680, de 13 de maio de 2022
 
-Roraima Assembleia Legislar;va CJ Ç'a.l
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE[ N' 1.680,DE ]3 DE MA]O DE 2022
+Mall
+
+Roraima Assembleia Legislativa
+
+- O fracter do Ponti
+
+LEINº 1.680, DE 13 DE MAIO DE 2022
 
 Dispõe sobre a entrada de consumidor portando alimentos e bebidas nos estabelecimentos e locais que especifica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. ]' Ficam os estabelecimentosque promovem atividades de caráter cultural, esportivo ou de lazer obrigados a permitir a entrada, em suas dependências,de consumidor portando alimentos e bebidas adquiridos em outros estabelecimentos.
+**Art. 1°** Ficam os estabelecimentos que promovem atividades de caráter cultural, esportivo ou de lazer obrigados a permitir a entrada, em suas dependências, de consumidor portando alimentos e bebidas adquiridos em outros estabelecimentos.
 
-g I' Sem prquízo do disposto no caput, Htcamos estabelecimentosde que trata esta lei autorizados a impedir o ingresso dos seguintes produtos:
+**§ 1°** Sem prejuízo do disposto no caput, ficam os estabelecimentos de que trata esta lei autorizados a impedir o ingresso dos seguintes produtos:
 
-1 - destinados à revenda dentro do estabelecimento por parte de consumidores; 11- em embalagensde vidro, lata ou outras apresentações que ofereçamrisco à saúdeou à segurança dos consumidores; ] ll - inflamáveis e explosíveis;
+I - destinados à revenda dentro do estabelecimento por parte de consumidores;
+
+Il - em embalagens de vidro, lata ou outras apresentações que ofereçam risco à saúde ou à segurança dos consumidores;
+
+III - inflamáveis e explosíveis;
 
 IV - bebidas alcoólicas;
 
-g 2' A presente Lei não se aplica a eventos e estabelecimentoscomerciais que se dedicam única e exclusivamente a venda e comércio de alimentos e bebidas, tendo esta como a sua finalidade principal.
+**§ 2º** A presente Lei não se aplica a eventos e estabelecimentos comerciais que se dedicam única e exclusivamente a venda e comércio de alimentos e bebidas, tendo esta como a sua finalidade principal.
 
-Art. 2' Por estabelecimentosque promovem atividades de caráter cultural, esportivo ou de lazer compreende-se: 1 - cinemas;
+**Art. 2°** Por estabelecimentos que promovem atividades de caráter cultural, esportivo ou de lazer compreende-se:
 
-11- teatros; 111- parques de diversão;
+1 - cinemas;
 
-IV - casasde show;
+II - teatros;
+
+III - parques de diversão;
+
+IV - casas de show;
 
 V - estádios;
 
 VI - ginásios;
 
-Vll - locais de evento público ou privado;
+VII - locais de evento público ou privado;
 
-Art.j O descumprimento da presente lei sujeitará o estabelecimento infrator, sem prquízo das
+**Art. 3°** O descumprimento da presente lei sujeitará o estabelecimento infrator, sem prejuízo das demais sanções cabíveis, à aplicação de multa no valor de R$ 1.000,00 (hum mil reais) a R$ 5.000,00 (cinco mil reais), considerando a gravidade da infração e a capacidade econômica do infrator, aplicada em dobro em caso de reincidência.
 
-lslii:U='=1;,?=zs j:#=,=.r=:S.2JfÚlilÜi2:L ! infrator, aplicada em dobro em caso de reincidência
+**§ 1°** Os valores das multas serão anualmente corrigidos pela variação do Índice de Preços ao Consumidor Amplo Especial - IPCA-E, ou, em caso de sua extinção, pela variação do índice que o venha substituir.
 
-$ 1' Os valores das multas serão anualmente coligidos pela variação do Índice de Preços ao Consumidor Amplo .Especial -- IPCA-E, ou, em caso de sua extinção, pela variação do índice que o venha substituir. ' '' '''"'
+**§ 2°** Os recursos financeiros provenientes da arrecadação com as multas aplicadas serão destinados ao Fundo Estadual de Defesa do Consumidor (FEDC), criado pela Lei n° 1193, de 10/07/2017.
 
-dcstio.J.- -- os nlnanceiros provenientes da anecadação com as multas aplicadas serão l0/07/2017 o c,staauai cle Defesa clo Consumidor (FEDC), criado pela Lei n' 1193, de
+Roraima Assembleia Legislativa
 
-Praça do Centro Cívico, 202 Centro CEP6930]-380 BoaVista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: !!np8;ZZaLrr:!çg:bd.
+"› serie de povo
 
-Ü R oraima Assembleia Legislativa C; Pç'}(iel (J('}Privo
+**§ 3°** Cabe ao Programa de Proteção e Orientação ao Consumidor do Estado de Roraima (PROCON/RR) a fiscalização para o cumprimento desta lei e a aplicação da penalidade de multa prevista no caput deste artigo.
 
-$ 3' Cabe ao Programa de Proteção e Orientação ao Consumidor do Estado de Roraima (PROCON/RR)a fiscalizaçãopala o cumprimentodesta lei e a aplicaçãoda penalidadede multa prevista no caput deste artigo.
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação.
+Palácio Antônio Martins, 13 de maio de 2022.
 
-Palácio Antõnio Marfins, 13 de maio de 2022
+Deputado Estady SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraima Brasil.Fone(95)4009-5500/550
-
-ALE-RR na internet: 1]U]29:ZZgLrt,leg.br/.
+Presidente da Assembleta egislativa do Estado de Roraima

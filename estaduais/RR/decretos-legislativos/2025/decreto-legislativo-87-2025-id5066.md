@@ -13,62 +13,78 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 87, de 30 de setembro de 2025
 
-@ 18H?$$!gxi ASSEMBI,EIA LEGÍSI.ATAVA no ESTADO nE nORAIMA 18111@e!:1lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.087/2025
+\* Roraima
 
-Concede a comenda honoríflica Deputados Constituintes da Assembleia Legislativa do Estado de Roraima e dá outras providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA desembi logis
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA :Eaz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 087/2025
 
-Art. I' Fica concedida comenda honoríHlca Deputados Constituintes, criada pelo
+Concede a comenda honorífica Deputados Constituintes da Assembleia Legislativa do Estado de Roraima e dá outras providências.
 
-Decreto Legislativo n. 086/2025, aos parlamentaresque integraram a Assembleia Estadual Constituinte, em reconhecimento às relevantes contribuições na elaboração da Constituição Estadual e aos serviços prestadosem prol do desenvolvimento político, social -: económico de Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Airton Antonio Soligo (PTB); 11- Antõnio Evangelista Sobrinho (PTB); 111- Almir Morais Sá (PRN);
+**Art. 1º** Fica concedida comenda honorífica Deputados Constituintes, criada pelo Decreto Legislativo n. 086/2025, aos parlamentares que integraram a Assembleia Estadual Constituinte, em reconhecimento às relevantes contribuições na elaboração da Constituição Estadual e aos serviços prestados em prol do desenvolvimento político, social e econômico de Roraima:
 
-IV- Evânio Pinheiro de Menezes (PSDB);
+1 - Airton Antonio Soligo (PTB);
+
+II - Antônio Evangelista Sobrinho (PTB);
+
+III - Almir Morais Sá (PRN);
+
+IV- Evônio Pinheiro de Menezes (PSDB);
 
 V - Célio Rodrigues Wanderley (PL);
 
 VI - Edio Vieira Lopes (PL);
 
-Vll - Eulina Gonçalves Vieira (PSC) -- in memoriam,
+VII - Eulina Gonçalves Vieira (PSC) - in memoriam;
 
-Vlll - Flávio dos Santos Chaves (PFL);
+VIII - Flávio dos Santos Chaves (PFL);
 
-IX - Francisco de Safes Guerra Neto (PRN);
+IX - Francisco de Sales Guerra Neto (PRN);
 
-X - Herbson Jarro Ribeiro Bantim (PFL);
+X - Herbson Jairo Ribeiro Bantim (PFL);
 
 XI - Iradilson Sampaio de Souza (PDS);
 
-Xll - Jeil Valério (PTB); Xlll - Jogo Alves de Oliveira (PTB) -- in memoriam
+XII - Jeil Valério (PTB);
 
-XIV - José Mana Gomes Carneiro (PTB);
+XIII - João Alves de Oliveira (PTB) - in memoriam;
 
-XV - Luiz Afonso Faccio (PTR) -- in memoriam,
+XIV - José Maria Gomes Carneiro (PTB);
 
-XVI - Noêmia Bastou Amazonas (PFL) -- in memoriam
+XV - Luiz Afonso Faccio (PTR) - in memoriam;
 
-XVll - Odete Irene Domingues (PTB); XVlll - Otoniel Ferreiro de Souza (PFL);
+XVI - Noêmia Bastos Amazonas (PFL) — in memoriam;
 
-XIX - Paulo Sérvio Ferreira Mota (PSDB); Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) z[009-5500/5501 ALE-RR na internet: httos://al.rr.leg.br/.
+XVII - Odete Irene Domingues (P1B);
 
-© gX ASSEMBI.EIA LEGisLATivA DO ESTADO nE ROitAIMA !jjjÊje=:!iua
+XVIII - Otoniel Ferreira de Souza (PFL);
 
-XX - Ramiro José Teixeira e Salva (PL);
+XIX - Paulo Sérgio Ferreira Mota (PSDB); Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAMA E Roraima Roraima
+
+XX - Ramiro José Teixeira e Silva (PL);
 
 XXI - Renan Bekel Pacheco (PL);
 
-XXll - Rodolfo de Oliveira Briga (PFL); XXlll - Rosa de Almeida Rodrigues (PSDB);
+XXII - Rodolfo de Oliveira Braga (PFL);
 
-XXIV - Verá Regina Guedes da Silveira (PL).
+XXIII - Rosa de Almeida Rodrigues (PSDB);
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão especial para entrega da comenda constante do presente instrumento nomtativo.
+XXIV - Vera Regina Guedes da Silveira (PL).
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçã.o.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 30 de setembro de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leq.br/.
+Palácio Antônio Augusto Martins, 30 de setembro de 2025.
+
+Deputado F adual SOLDADO SAMPAIO
+
+Presidente da As mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.891, de 07 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ @ 9K ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA lã.:ÊI Eoraima
 
 LEI N' 1.891, DE 7 DE DEZEMBRO DE 2023

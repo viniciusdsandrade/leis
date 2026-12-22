@@ -13,40 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.987, de 06 de maio de 2024
 
-9K ASSEMBLEIA i,EGiSI.ATAVA DO ESTADO nE RORAIMA ÍillÊI jloraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.987,DE 06 DE MIAIO DE 2024
+ASSEMBLETA LEGISLATIVA DO ESTADO DE RORAIMA (2] Roraima
 
-Assegura à mulher vítima de violência doméstica, familiar e ocorrências semelhantes, que tenha como resultado a retenção, subtração, destruição parcial ou total de s;eus documentos pessoais ou de seus dependentes pelo agressor, prioridade imediata no atendimentopara emissão de novos documentos.
+LEI N. 1.987, DE 06 DE MAIO DE 2024
 
-O Presidente da ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA promulga,nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometovetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
+Assegura à mulher vítima de violência doméstica, familiar e ocorrências semelhantes, que tenha como resultado a retenção, subtração, destruição parcial ou total de seus documentos pessoais ou de seus dependentes pelo agressor prioridade imediata no atendimento para emissão de novos documentos.
 
-Art. ]' E assegurada,nos órgãos estaduais,no âmbito do Estado de Roraima, a prioridade de atendimentoàs mulheresvítimas de violência domésticae familiar e ocorrênciassemelhantes,para fins de emissãode Carteira de Identidade e Carteira de Trabalho (CTPS), independ-entede marcação
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual
 
-previa
+**Art. 1º** É assegurada, nos órgãos estaduais, no âmbito do Estado de Roraima, a prioridade de atendimento às mulheres vítimas de violência doméstica e familiar e ocorrências semelhantes, para fins de emissão de Carteira de Identidade e Carteira de Trabalho (CTPS), independente de marcação
 
-$ 1' Para os fins desta Lei, considera-se violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que Ihe cause morte, lesão, sofrimento físico, sexual ou psicológico
+prévia.
 
-bem como dano moral ou patrimonial.
+**§ 1º** Para os fins desta Lei, considera-se violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico, bem como dano moral ou patrimonial.
 
-sistema infc r atiza S matizado, deverá $ 2' Para fins de emissão da Carteira de Trabalho (CTPS) por meio de conter mecanismo que permita marcação de tramitação por prioridade.
+**§ 2°** Para fins de emissão da Carteira de Trabalho (CTPS) por meio de sistema informatizado, deverá
 
-Art. 2' A prioridade de atendimento se dará mediante a apresentaçãode um dos seguintes documentos:
+conter mecanismo que permita marcação de tramitação por prioridade.
+
+**Art. 2°** A prioridade de atendimento se dará mediante a apresentação de um dos seguintes documentos:
 
 1 - termo de encaminhamento de unidade da rede estadual de proteção e atendimento às mulheres em
 
 situação de violência doméstica e familiar;
 
-11- cópia do Boletim de Ocorrência emitido por órgão competente, preferencialmente, pela Delegada Especializada de Atendimento à Mulher; e
+II - cópia do Boletim de Ocorrência emitido por órgão competente, preferencialmente, pela Delegacia
 
-111- termo de Medida Protetiva expedidapelo Juiz da Comarca.
+Especializada de Atendimento à Mulher; e
 
-Art. 3' Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessáriospara
+III - termo de Medida Protetiva expedida pelo Juiz da Comarca.
+
+**Art. 3º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para
 
 a sua efetiva aplicação, no prazo de 60 dias.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 06 de maio de 2024
+Palácio Antônio Augusto Martins, 06 de maio de 2024.
 
-Deputado Estadug,$(ÚLDADO SAMPAIO Presidente da AsseiDJ>llja Legislativa do Estado de Roraima 380 -- Boa Vista Roraima -- Brasíl. Fine (915)4009-5500/5501 ALE-RR nuaintcmet: !!!!p$;#a!:!i:!çg:j21Z.
+SÓLDADO SAMPATO
+
+Deputado Estadu
+
+Presidente da Assembara Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

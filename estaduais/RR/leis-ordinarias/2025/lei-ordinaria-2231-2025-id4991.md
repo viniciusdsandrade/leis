@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.231, de 02 de julho de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.231, DE 2 DE JULHO DE 2025
+Estado de Roraima
 
-Confere ao Município de Canta o 'Htulo de Capital Roraimense da Festa do Abacaxi.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.231, DE 2 DE JULHO DE 2025.
 
-Art. IQ Fica conferido ao Município de Canta o título de Capital Roraimense da Festa do Abacaxl.
+Confere ao Município de Cantá o Título de Capital Roraimense da Festa do Abacaxi.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicaçêio
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2025
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Fica conferido ao Município de Cantá o título de Capital Roraimense da Festa do Abacaxi.
 
-@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima. em 02/07/2025 as 17:56, conforme Art. 5e, Xlll, ''b", do Decreto Ne 27.971-E./2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidadedo documento pode ser conferida no
+Palácio Senador Hélio Campos/RR, 2 de julho de 2025.
 
-W endereço informando o código vertflcador 18091648 e o código CRC 02F4193E.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.0001704/2025.15 18194892v3
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+B Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura eletronica
+
+17:56, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18091648 e o código CRC 02F4193E.
+
+13101.0001704/2025.15 18194892V3

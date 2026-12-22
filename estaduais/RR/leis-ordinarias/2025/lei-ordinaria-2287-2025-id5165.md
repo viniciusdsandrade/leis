@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.287, de 01 de dezembro de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA m
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2287,DE I' DE DEZEMBRO DE 2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA \* 1l Roraima Assembleia Legislativa
 
-Dispõe sobre o parcelamento de taxas praticadas pelo DETRAN -- RR, para a prestação de serviços referentes à emissãoda I' carteira nacional de habilitação.
+LEI N. 2287, DE 1º DE DEZEMBRO DE 2025
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAlIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
+Dispõe sobre o parcelamento de taxas praticadas pelo DETRAN - RR, para a prestação de serviços referentes à emissão da 1 carteira nacional de habilitação.
 
-Art. I' Fica instituído o parcelamento administrativo de taxas referentes à emissão da I' CarteiraNacional de Habilitação emitida pelo DepartamentoEstadualde Trai)sito do Estado de Roraima / Detran - RR, para todos aqueles que necessitemdo beneHcio.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. 2' O parcelamento será lavrado em termo específico a ser levado a efeito pelo Detran - RR, ao qual estão incumbidos a concessão,controle e administraçãodo parcelamento, bem como as adequações sistêmicas que forem necessárias.
+**Art. 1°** Fica instituído o parcelamento administrativo de taxas referentes à emissão da 1ª Carteira Nacional de Habilitação emitida pelo Departamento Estadual de Trânsito do Estado de Roraima / Detran - RR, para todos aqueles que necessitem do benefício.
 
-Art. 3' As taxas referidas no caput do artigo anterior poderão ser parceladasem até 04 (quatro) parcelas iguais e consecutivas.
+**Art. 2°** O parcelamento será lavrado em termo específico a ser levado a efeito pelo Detran - RR, ao qual estão incumbidos a concessão, controle e administração do parcelamento, bem como as adequações sistêmicas que forem necessárias.
 
-Art. 4' O parcelamento das taxas de trânsito, referente à I' carteira de habilitação poderá ser requerido, junto ao órgão competente. $ 1' Todas as taxas ou serviços referentes à I' Carteira de Habilitaçlío poderão ser parcelados. $ 2' Excetuam-sedas disposições do capzír as taxas que não tenham relação com a emissão da I' Carteira de Habilitação.
+**Art. 3°** As taxas referidas no caput do artigo anterior poderão ser parceladas em até 04 (quatro) parcelas iguais e consecutivas.
 
-Art. 5' O beneÊlciário terá que comprovar sua residência no território do estado de Roraima.
+**Art. 4°** O parcelamento das taxas de trânsito, referente à 1ª carteira de habilitação poderá ser requerido, junto ao órgão competente.
 
-Art. 6' Esta lei entrará em vigor na data da sua publicação.
+**§ 1º** Todas as taxas ou serviços referentes à 1ª Carteira de Habilitação poderão parcelados.
 
-Palácio Antânio Augusto Martins, I' de dezembro de 2025
+**§ 2°** Excetuam-se das disposições do caput as taxas que não tenham relação com a emissão da 1ª Carteira de Habilitação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasi]. Fine(95) 4009-5500/5501 ALE-RR na intemet: 1lgj2S;#al:n:lçg.br/.
+**Art. 5°** O beneficiário terá que comprovar sua residência no território do estado de Roraima.
+
+**Art. 6°** Esta lei entrará em vigor na data da sua publicação.
+
+Palácio Antônio Augusto Martins, 1° de dezembro de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assemb ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

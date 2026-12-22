@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 902, de 21 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Lfií\—íStsr^&ljl
 
 Mm s> \© CD 1-1 CD O GOVERNO DE RORAIMA S5 "Amazônia: Patrimônio dos Brasileiros"

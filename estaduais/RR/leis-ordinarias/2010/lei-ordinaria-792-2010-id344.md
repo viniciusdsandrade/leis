@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 792, de 19 de novembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 792 DE 19 DE NOVEMBRO DE 2010.
 
 "Autoriza o Poder Executivo a criar o Conselho Estadual da Juventude do Estado de Roraima - CONJUR."

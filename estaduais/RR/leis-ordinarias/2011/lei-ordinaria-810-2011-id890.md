@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 810, de 06 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 810 DE 6 DE JULHO DE 2011.
 
 "Dispõe sobre a reorganização dos Conselhos Escolares do Sistema Estadual de Ensino e dá outras providências."

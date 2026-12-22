@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 72, de 05 de janeiro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Al■ AAZONIA: PATRIMONIO DOS BRASILEIROS-
 
 LEI COMPLEMENTAR N° 7 2 DE 05 DE JANEIRO DE 2004.

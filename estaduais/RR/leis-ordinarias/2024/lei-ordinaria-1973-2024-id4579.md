@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.973, de 15 de abril de 2024
 
-@ 11 ASSEMBLEIA i.EGiSLATivA DO ESTADO nE RORAiMA IÍl:ile:=i:e;rna LEIN'1.973,DE15DE ABRILDE2024
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Autoriza o Poder Executivo a fornecer adesivos para carros com a identificação da pessoa com TEA - Transtorno do Espectro Autista, bem como promover campanha de conscientização no trânsito no Estado de Roraima.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima sembleia Legislat d todo do
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometo vetado pelo Govemador do Estado de Roraima e rejeitado pelo parlamento estadual:
+LEI N° 1.973, DE 15 DE ABRIL DE 2024.
 
-Art. I' Fica autorizado o Poder Executivo a fomecer adesivos para carros, no âmbito do Estado de Roraima, com a identiÊlcaçãoda pessoacom TEA - Transtomo do Espectro Autista. Parágrafo tónico. O material adesivo tem por Êlnalidadeidentificar o veículo que transporta indivíduo com TEA.
+Autoriza o Poder Executivo a fornecer adesivos para carros com a identificação d pessoa com TEA - Transtorno do Espectro Autista, bem como promover campanha de conscientização no trânsito no Estado de
 
-Art. 2' Os motoristas devem ser instruídos para, ao ver algum veículo com o referido adesivo,
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, vetado nos termos pelo do Governador § 8° do art. Estado 43 da Roraima Constituição Estadual rejeitado a seguinte pelo parlamento lei, resultante estadual: de projeto
 
-evitar provocar ruídos sonoros como: buzinas, alto volume de caixas de som, escapamento
+**Art. 1°** Fica autorizado o Poder Executivo a fornecer adesivos para carros, no âmbito do Estado de Roraima, com a identificação da pessoa com TEA - Transtorno do Espectro Autista.
 
-adulterado, apitos, dentre outros que possam provocar mal estar nas pessoas com TEA.
+Parágrafo Único. O material adesivo tem por finalidade identificar o veículo que transporta indivíduo com TEA.
 
-Art. 3' O material adesivo, bem como a orientação aos motoristas, deverão ser fornecidos pela Prefeitura local.
+**Art. 2°** Os motoristas devem ser instruídos para, ao ver algum veículo com o referido adesivo, evitar provocar ruídos sonoros como: buzinas, alto volume de caixas de som, escapamento adulterado, apitos, dentre outros que possam provocar mal estar nas pessoas com TEA.
 
-Art. 4' O Poder Executivo, através dos órgãos competentes, regulamentará esta Lei.
+**Art. 3°** O material adesivo, bem como a orientação aos motoristas, deverão ser fornecidos pela Prefeitura local.
 
-Art. 5' As despesasdecorrentesda execuçãodestaLeí correrãoà conta de dotaçõespróprias consignadas no orçamento vigente.
+**Art. 4°** O Poder Executivo, através dos órgãos competentes, regulamentará esta Lei.
 
-Art. 6' Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** As despesas decorrentes da execução desta Lei correrão à conta de dotações próprias consignadas no orçamento vigente.
 
-Palácio Antânio Martins, 15 de abril de 2024
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Mastins Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: https://al.rr.leg.br
+Palácio Antônio Martins, 15 de abril de 2024.
+
+UM SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

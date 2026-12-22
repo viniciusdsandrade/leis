@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 783, de 15 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVKRNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEIN° 783 DE 15 DE JULHO DE 2010.

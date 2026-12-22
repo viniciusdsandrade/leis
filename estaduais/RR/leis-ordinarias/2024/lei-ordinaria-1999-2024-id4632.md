@@ -13,54 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.999, de 02 de julho de 2024
 
-02/07/2024,23:08 SEI/GRR - 13496853 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Anularia: património dos brasileiros"
+Estado de Roraima
 
-LEIN'1.999,DE2DEJULllODE2024
+"Amazônia: patrimônio dos brasileiros"
 
-Proíbe a fabricação, a comercialização e o uso d-: coleiras antilatido com impulso eletrõnico(coleiras de choque) no estadode Roraima e dá outras providências.
+LEI N° 1.999, DE 2 DE JULHO DE 2024.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Proíbe a fabricação, a comercialização e o uso de coleiras antilatido com impulso eletrônico (coleiras de choque) no estado de Roraima e dá outras providências.
 
-Art. I' Ficam proibidos a fabricação, a comercialização e o uso de coleiras antilatido com impulso eletrânico (coleiras de choque) no estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-**Parágrafo único.** A proibição de comercializaçãose aplica a qualquer modalidade de comércio,físico ou digital.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O uso de coleiras antilatido com impulso eletrânico conâi.aura maus-tratos e acarretará ao tutor do animal a imposição das seguintes sanções, cumulativamente:
+**Art. 1°** Ficam proibidos a fabricação, a comercialização e o uso de coleiras antilatido com impulso eletrônico (coleiras de choque) no estado de Roraima.
 
-1 - perda da guarda do animal e proibição de obter guarda de outros animais pelo prazo de 5 (cinco) anos, nos termos do artigo 32 da Lei Federal n' 9.605, de 12 de fevereiro 1998, com alteração da Lei n' 14.064, de 29 de setembro de 2020; e
+**Parágrafo único.** A proibição de comercialização se aplica a qualquer modalidade de comércio, físico ou digital.
 
-11- multa entre 15 (quinze) e 30 (trinta) vezes o valor da Unidade Fiscal Estadualde Referência de Roraima -- UFERR, a ser graduada de acordo com a gravidade da. inâação, o porte económico do inõator, a conduta e o resultado produzido.
+**Art. 2°** O uso de coleiras antilatido com impulso eletrônico configura maus-tratos e acarretará ao tutor do animal a imposição das seguintes sanções, cumulativamente:
 
-Art. 3' A fabricaçãoou a comercializaçãode coleiras antilatido com impulso eletrânico acarretaráao fabricante ou vendedor a imposição das seguintessanções,cumulativamente:
+1 - perda da guarda do animal e proibição de obter guarda de outros animais pelo prazo de 5 (cinco) anos, nos termos do artigo 32 da Lei Federal n° 9.605, de 12 de fevereiro 1998, com alteração da Lei n° 14.064, de 29 de setembro de 2020; e
 
-l-apreensão do produtor
+II - multa entre 15 (quinze) e 30 (trinta) vezes o valor da Unidade Fiscal Estadual de Referência de Roraima - UFERR, a ser graduada de acordo com a gravidade da infração, o porte econômico do infrator, a conduta e o resultado produzido.
 
-11- VETADO; e
+**Art. 3º** A fabricação ou a comercialização de coleiras antilatido com impulso eletrônico acarretará ao fabricante ou vendedor a imposição das seguintes sanções, cumulativamente:
 
-111- multa entre 15 (quinze) e 30 (trinta) vezes o valor da Unidade Fiscal Estadual de Referência de Roraima -- UFERR, a ser graduada de acordo com a gravidade da infração, o porte económico do inâator, a conduta e o resultado produzido.
+1 - apreensão do produto;
 
-Art. 4' As sançõesprevistas nesta lei serão aplicadas sem prquízo das demais sanções de natureza civil, penal e administrativa previstas na legislação federal, estadual e municipa.l.
+II - VETADO; e
 
-AÜ.5''vET:ADO https://sei. rr.gov.br/sei/controlador.php?acao=documento.imprimir-web&acao.origem=a rvo re.visualizar&iddocumento=14t}751 23&infrasistem . 1/2
+III - multa entre 15 (quinze) e 30 (trinta) vezes o valor da Unidade Fiscal Estadual de Referência de Roraima - UFERR, a ser graduada de acordo com a gravidade da infração, o porte econômico do infrator, a conduta e o resultado produzido.
 
-02/07/2024,23:08 SEI/GRR- 13496853 - Lei Ordinária
+**Art. 4°** As sanções previstas nesta lei serão aplicadas sem prejuízo das demais sanções de natureza civil, penal e administrativa previstas na legislação federal, estadual e municipal.
 
-AÜ.6' '\ATADO
+**Art. 5°** VETADO.
 
-Art. 7' O Poder Executivo regulamentará a presentelei
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875123&infra\_sistem.. 1/2
 
-Art. 8' Esta Lei entra em vigor na data de suapublicação
+**Art. 6°** VETADO.
 
-Palácio Senador Hélio Campos/RR, 2 dejulho de 2024
+**Art. 7°** O Poder Executivo regulamentará a presente lei.
 
-(assinatu« eletrânica) ANTONIO DENARIUM Governadordo Estadode Roraima
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governadlor do Estado de Roraima, em 02/07/2024, às 22:08, confomie Art. 5', Xlll, "b", do Decreto N' 27.971- 2019
+Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
-A autenticidade do documento pode ser conferida no endereço.!!!!pa;ZZsej:nge)í:bl/a111Ê1111cu infomiando o código veriõícador 1=3454115 e o código CRC4BOB5947. '
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13454115 e o código CRC 4B0B5947.
 
 13101.0001485/2024.93 13496853v4
 
-https://seí.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=14ê}751 23&infra sistem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875123&infra\_sistem... 2/2

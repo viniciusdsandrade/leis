@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 527, de 22 de fevereiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 527 DE 22 DE FEVEREIRO DE 2006.
 
 "Cria a Universidade Virtual de Roraima - UNIVTRR, como Unidade Administrativa Desconcentrada da Secretaria de Estado da Educação, CO

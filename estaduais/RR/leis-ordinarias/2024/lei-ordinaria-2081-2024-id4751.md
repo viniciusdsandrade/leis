@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.081, de 16 de dezembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 16/12/24,19:11 SEI/GRR - 15660768 - Lei Ordinária
 
 Estado de Roraima 'Atltazõnia: patritnõnio dos brasileiros"

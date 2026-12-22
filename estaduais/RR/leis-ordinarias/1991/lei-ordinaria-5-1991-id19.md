@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5, de 18 de junho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI NO 005 DE 18 DE JUNHO DE 1991
@@ -21,7 +23,7 @@ Autoriza o Poder Executivo a criar uma Escola Agrotécnica na Vila Novo Paraí s
 
 O GOVERNADOR EM EXERCÍCIO DO ESTADO DE RORAIMA, faz sa ber que a Assembléia Legislativa do Estado aprovou, e eu sanciono a seguinte LEI:
 
-**Art. 10** - Fica o Poder Executivo autorizado a criar uma Escola Agrotécnica na Vila Novo Paraíso, no Município de Caracaraí.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar uma Escola Agrotécnica na Vila Novo Paraíso, no Município de Caracaraí.
 
 **Art. 20** - A Escola de que trata o artigo anterior, des tina-se à formação, em nível de 2Q Grau, de Técnicos em Agricultura e Pecuária.
 

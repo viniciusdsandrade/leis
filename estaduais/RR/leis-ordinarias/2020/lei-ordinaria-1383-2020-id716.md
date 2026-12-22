@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.383, de 13 de abril de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIMA Anlazânia: Património dos Brasileiros: ASSEMBLE IA LEG}SLAri\A. De RORAlli4A
 
 LEI N' 1.383, DE 13 DE ABRIL DE 2020

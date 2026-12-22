@@ -13,68 +13,91 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 310, de 19 de dezembro de 2001
 
-GOVERNO DE RORAIMA s "Amazônia: Patrimônio dos Brasileiros" § REPUBLICAÇAO DA LEIN° 310, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO 1 DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR 1 INCORREÇÕES. £
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Altera dispositivos da Lei n° 302, de 31 CO
+"Amazônia: Património dos Brasileiros" REPUBLICAÇÃO DA LEIN° 310, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
 
-Legislativa aprovou e eu sanciono a seguinteLei:
+"Altera dispositivos da Lei n° 302, de 31 de outubro de 2001."
 
-Art. Io O § Io do art. 2o da Lei n° 302, de 31 de outubro de 2001 passa a vigorar com a
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia e Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art 2o § Io As dimensões da faixa prevista neste artigo se aplicam, inclusive,
+**Art. 1°** O § 1° do art. 2° da Lei n° 302, de 31 de outubro de 2001 passa a vigorar com a
 
-**Art. 2o** Esta Lei entra em vigor na data de sua publicação.
+seguinte redação:
 
-**Art. 3°** Revogam-se as disposições em contrário.
+Art. 2°
+
+**§ 1º** As dimensões da faixa prevista neste artigo se aplicam, inclusive, quando a rodovia estiver localizada no território de apenas um Município.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3º** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos - RR, 21 de Novembro de 2002.
 
-FRANCISCO FLAMÁRION PORTELA Governador ao Estado de Roraima
+FRANCISCO FLAN MARION PORTELA
 
-^BABIIUA GABINETE DO GOVERNADOR PalácioSenadorHélio Campos • Praça do Centro Cívico • Centro • Boa Vista • Roraima - Brasil • CEP 69.301 -360 IfigSiWifl Tefa.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+Governador do Estado de Roraima
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+GABINETE DO GOVERNADOR alácio Senador Hélio Compos - Praça do Cantro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-31 alo.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241
 
-de 19 de de 2001. LEIN0 310 DEZEMBRO
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+
+LEI N° 310 de 19 de DEZEMBRO de 2001.
 
 "Altera dispositivos da Lei n° 302 de 31 de outubro de 2001."
 
-) OGOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: Art, Io O § Io do Art. 2o da Lei n° 302 de 31 de outubro de 2001 passa avigorar com a
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-'Art. 2o
+**Art. 1°** O § 1º do Art. 2º da Lei n° 302 de 31 de outubro de 2001 passa a vigorar com a seguinte redação:
 
-§ Io As dimensões da faixa prevista neste artigo se aplicam, inclusive, quando arodoyia esteja localizada no território de apenas um Município.
+"Art. 2°
 
-**Art. 2o** Esta Lei entrará em vigor na data de sua publicação
+**§ 1°** As dimensões da faixa prevista neste artigo se aplicam, inclusive, quando a rodovia esteja localizada no território de apenas um Município.
 
-**Art. 3o** Revogam-se as disposições em contrário. de DEZEMBRO de 2001. 0 Palácio Senador Hélio Campos -
+..".
 
-NEUDO íõvernadõr doJustado de Roraima.
+**Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 
-ÀÃÀÀ fiOVEBMO
+**Art. 3º** Revogam-se as disposições em contrário.
 
-falàào Sonodof Hélio Compôs •Praça do Centro Civico -Cenlro -Boa Vljto -Roraima -Brasil -CEP 69.301 -380 D£ TORA1MA Tet».: (095) 623-1663/ 623-1979/ 623-1410 - Foic p95) 623-2410 O ku\*~éc\*,<\* Idiv-24.10.01
+) Palácio Senador Hélio Campos - RB -19 de DEZEMBRO de 2001.
 
-"Amazônia: Patrimônio dos Brasileiros" REPUBLICAÇAO DA LEIN0 310, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
+e/Ch
 
-ca
+NEUDO RIBERO CAMPOS Governador do Estado de Roraima. •
 
-"Altera dispositivos da Lei n° 302, de 31 ca
+iiii GABINETE DO GOVERNADOR
 
-o.»
+| GOVERNO | Palácio Sonador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 |
+|---|---|
+| DE RORAIMA | Tels.: (095) 623-1663/ 623.1979/ 623-1410 - Fox: (095) 623-2410 |
+| А Колка в сорто | Ldw-24.10.01 |
 
-Legislativa aprovou e eu sanciono a seguinte Lei:
+«Amazônia: Patrimônio dos Brasileiros" REPUBLICAÇÃO DA LEI N° 310, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
 
-Art. Io O§ Io do art. 2o da Lei n° 302, de 31 de outubro de 2001 passa avigorar com a
+"Altera dispositivos da Lei n° 302, de 31 de outubro de 2001."
 
-Art 2o ; ;•- §l°As dimensões da faixa prevista neste artigo se aplicam, inclusive,
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 2o** Esta Lei entraemvigor na datade sua publicação.
+**Art. 1°** O § 1º do art. 2º da Lei n° 302, de 31 de outubro de 2001 passa a vigorar com a
 
-**Art. 3o** Revogam-se as disposições emcontrário.
+seguinte redação:
 
-Palácio Senador Hélio Campos-RR, 21 de Novembro de 2002. ãP\*
+Art. 2°
 
-FRANCISCO FLAMA; RTELA Governador d Roraima
+**§ 1°** As dimensões da faixa prevista neste artigo se aplicam, inclusive, quando a rodovia estiver localizada no território de apenas um Município.
 
-Palácio Senador Hélio Campos - Preço doCeirtro CMeo - Centro - Boa Visto - Roíalma - Brasil - CEP «9.301 -380 Tolo.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 tx^rtf&m
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3º** Revogam-se as disposições em contrário.
+
+Palácio Senador Hélio Campos - RR, 21 de Novembro de 2002.
+
+FRANCISCO FLAMARION PORTELA
+
+Governador do Estado de/ Roraima
+
+-
+
+GABINETE DO GOVERNADOR Tol: (0551 628-663 63-1979 823 410 - Fax: 95) 62392 Vot - Roraima- Bral - Brail - CEP 69.301-380

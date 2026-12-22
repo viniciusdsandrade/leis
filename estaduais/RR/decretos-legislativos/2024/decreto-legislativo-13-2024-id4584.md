@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 13, de 30 de abril de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 l$89Pi!$X @ ASSEMBI.EIA i.EGísi,ATavA mo ESTADO DE RORAiM:A l11:gl.=T:!1luu

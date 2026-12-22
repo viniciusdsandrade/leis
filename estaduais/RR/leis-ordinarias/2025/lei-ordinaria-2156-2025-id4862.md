@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.156, de 07 de abril de 2025
 
-Estado de Roraima Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.156, DE 07 DE ABRIL DE 2025
+Estado de Roraima
 
-Institui o Dia Estadual do Policial Penal e! da PolicialPenal
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.156, DE 07 DE ABRIL DE 2025.
 
-Art. IQ Fica instituído o Dia Estadual do PolicialPenal e cla PolicialPenal no âmbito do estado de Roraima,a ser celebrado anualmenteno dia 06 de fevereiro.
+Institui o Dia Estadual do Policial Penal e da Policial Penal.
 
-**Parágrafo único.** O dia que trata o cal)ut deste artigo f)essa a integral o Calendário Oficial do Estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Ficarevogadaa Lei Ordináriane 1.166, de 16 de janeiro de 2017
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Esta Lel entra em vigor na data de sua publicaçÊio
+**Art. 1º** Fica instituído o Dia Estadual do Policial Penal e da Policial Pena, no âmbito do estado de Roraima, a ser celebrado anualmente no dia 06 de fevereiro.
 
-Palácio Senador Hélio Campos/RR, 07 de abril de 2025
+**Parágrafo único.** O dia que trata o caput deste artigo passa a integrar
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+o Calendário Oficial do Estado de Roraima.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 07/04/2025, às eê,ei:f m:lw 17:20, conforme Art. 5e. Xlll, ''b'', do Decreto NQ 27.971-E./2019.
+**Art. 2º** Fica revogada a Lei Ordinária n° 1.166, de 16 de janeiro de 2017.
 
-A autenticidade do documento pode ser conferida no
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-W endereço informando o código verificador 16806573 e o código CRC 6E6B081C.
+Palácio Senador Hélio Campos/RR, 07 de abril de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei! 8 Denarium, Governador do Estado de Roraima, em 07/04/2025, às assinatura eletrónica 17:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16806573 e o código CRC 6E6B081C.
 
 13101.0000860/2025.69 17033019v5
+
+I oi Ardinário PAGA PAI NATIA CICIANO 17020010 CE121050A4088A000r 20 :an

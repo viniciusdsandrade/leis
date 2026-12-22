@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 48, de 06 de agosto de 2024
 
-a 9K ASSEMBLEIA LEGiSLATivA DO ESTADODE RORAiMA $:ilH l11)raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjiETOLEGISLATIVON.048/2024
+SEMELIN RATA DORSTANO DE MORA E POin
 
-Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outrasi providências.
+DECRETO LEGISLATIVO N. 048/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo : Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela.Resolução n. lO, de 08 de abril de 2009, in /ne/morían de Mana Antonieta da Paixão Monteiro.
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normatllvo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, in memorian de Maria Antonieta da Paixão Monteiro.
 
-Palácio Antânio Augusto Martins, 06 agosto de 2024
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone (915)4009-5500/5501 ALE-RR na internet: llttps://al.n.leg.br/.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 06 agosto de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

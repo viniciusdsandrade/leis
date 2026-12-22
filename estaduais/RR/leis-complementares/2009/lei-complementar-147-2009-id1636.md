@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 147, de 15 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 E
 
 LEI COMPLEMENTAR N° 147 DE 15 DE JULHO DE 2009.

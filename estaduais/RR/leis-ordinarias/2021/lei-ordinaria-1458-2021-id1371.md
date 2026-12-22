@@ -13,132 +13,136 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.458, de 29 de março de 2021
 
-29/03/2021 SEI/GRR - 1587158 - Lei Ordiniria
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Aluaz6nia:patrim6Fliodosbrasiteiros"
+Estado de Roraima
 
-LEI N' 1.458DE 29 MARGO DE 2021
+"Amazônia: patrimônio dos brasileiros"
 
-Disp6e sabre a criagao de incentive tl'ibut&rio a estabelecimentosindustriais localizados no Estado de Roraima
+LEI N° 1.458 DE 29 MARÇO DE 2021.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faso saberque a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+Dispõe sobre a criação de incentivo tributário a estabelecimentos industriais localizados no Estado de Roraima.
 
-Art. I ' Fifa o ConselhoDiretor do Funds de DesenvolvimentoIndustrial do Estadode Roraima CDI autorizado a concederincentivo tributfrio a estabelecimentosindustriais localizados no estadode Roraima e puja atividade principalseja:
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-1- fabricagao de 61eosvegetais;
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-11- fabricagao de biocombustiveis
+**Art. 1°** Fica o Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI autorizado a conceder incentivo tributário a estabelecimentos industriais localizados no estado de Roraima e cuja atividade principal seja:
 
-Paragrafo Qnico. O regulanaento definiri quais estabelecimentos nio serif alcangados pelo ih:centivo tributfrio
+I - fabricação de óleos vegetais;
 
-#
+II - fabricação de biocombustíveis.
 
-Art. 2' O incentive tributfrio de que trata esta Lei consiste na outorga de cr6dito presumido de at6 85% (oitenta e cinco por cento) do valor:
+**Parágrafo único.** O regulamento definirá quais estabelecimentos não serão alcançados pelo incentivo tributário.
 
-1 - do ICMS devido por estabelecimentos industriais dispensados de apresentagao de prqcto; R
+**Art. 2°** O incentivo tributário de que trata esta Lei consiste na outorga de crédito presumido de até 85% (oitenta e cinco por cento) do valor:
 
-B 11- do ICMS debitado no periodo, no casa de projeto de implantagao; i:H.J
+1 - do ICMS devido por estabelecimentos industriais dispensados de apresentação de projeto;
 
-;3 111- da parcela do ICMS a recolher, incrementada no pert odo cm fungal do projeto, no casa de amps:iagaoou modemizagao.
+II - do ICMS debitado no período, no caso de projeto de implantação; 1957
 
-$ 1' Ao estabelecimentoindustrial referido no inciso I denteartigo 6 vedado o aproveitamentode outros cr6ditos relatives a entrada de mercadorias, bens ou servigos, inclusive os concedidos por Lei de Incentivo Fiscal.
+III - da parcela do ICMS a recolher, incrementada no período em função do projeto, no caso de ampliação ou modernização.
 
-$ 2' E vedadaa apropriag5ode qualqueroutro cr6dito fiscal ao beneHlcifriodo incentivo tributgrio na hip6tese do inciso ll deste artigo, exceto aquele admitido na legislagao tributaria, decorrente da aquisigao de maquinas e equipamentos industriais para composigao do ativo imobilizado e o referente a devolugao de venda de produto industrializado ao estabelecimento, constants no proleto aprovado polo CDI
+**§ 1°** Ao estabelecimento industrial referido no inciso I deste artigo é vedado o aproveitamento de outros créditos relativos à entrada de mercadorias, bens ou serviços, inclusive os concedidos por Lei de Incentivo Fiscal.
 
-$ 3' A apropriagao do cr6dito fiscal referente a devolugao de venda de produto industrializado de que trata o $ 2' micalimitada a diferenga do valor do imposto destacadona nota fiscal e o percentualdo cr6dito presumido conccdido na respectiva operagao de venda.
+**§ 2°** É vedada a apropriação de qualquer outro crédito fiscal ao beneficiário do incentivo tributário na hipótese do inciso II deste artigo, exceto aquele admitido na legislação tributária, decorrente da aquisição de máquinas e equipamentos industriais para composição do ativo imobilizado e o referente à devolução de venda de produto industrializado ao estabelecimento, constante no projeto aprovado pelo CDI.
 
-https://sei.rr.gov. for/sei/controlado r.php?acai:documents.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1810263&infrasistema=100 1/
+**§ 3°** A apropriação do crédito fiscal referente à devolução de venda de produto industrializado de que trata o § 2° fica limitada à diferença do valor do imposto destacado na nota fiscal e o percentual do crédito presumido concedido na respectiva operação de venda.
 
-29/03/2021 SEI/GRR - 1587158 - Lei Ordindria
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 1/
 
-W4' Na hip6tesedo inciso 11,o cr6dito pt-esumidonio serf utilizado quandoo total de d6bitosdo ICMS no periods de apuragaofor igual ou inferior aosvalores dos cr6ditosflscais existentes,relativos a aquisigaode ativo imobilizado e a devolug:io de .vendade produto industrializado ao estabelecimento de que trata o $ 2' deste artigo.
+**§ 4°** Na hipótese do inciso II, o crédito presumido não será utilizado quando o total de débitos do ICMS no período de apuração for igual ou inferior aos valores dos créditos fiscais existentes, relativos à aquisição de ativo imobilizado e à devolução de venda de produto industrializado ao estabelecimento de que trata o § 2° deste artigo.
 
-$ 5' A basede cflculo para aplicagaodo percentual do cr6dito presumidoconcedido,na hip6tesedo inciso ll, serf o faldo devedor resultanteda diferenga entry o total de d6bitos do ICMS no periods e o valor do cr6dito fiscal existente, relative a aquisigaode ativo imobilizado e devolugaode venda de produto industrializado ao estabelecimentode que trata o $ 2' deste artigo.
+**§ 5º** A base de cálculo para aplicação do percentual do crédito presumido concedido, na hipótese do inciso II, será o saldo devedor resultante da diferença entre o total de débitos do ICMS no período e o valor do crédito fiscal existente, relativo à aquisição de ativo imobilizado e devolução de venda de produto industrializado ao estabelecimento de que trata o § 2º deste artigo.
 
-$ 6' A fomla de aferigao do valor da parcela do imposto a recolher incrementadano periods, previsto no inciso 111deste artigo, sera disciplinada em regulamento.
+**§ 6°** A forma de aferição do valor da parcela do imposto a recolher incrementada no período, previsto no inciso III deste artigo, será disciplinada em regulamento.
 
-$ 7' Os crit6riosparadeterminag:iodo percentualde cr6dito presumidodo impostoserif estabelecidosem regulamento.
+**§ 7°** Os critérios para determinação do percentual de crédito presumido do imposto serão estabelecidos em regulamento.
 
-$ 8' As empresasdesenquadradas do Simpler Nacional que aderirem ao Programade Incentivo Tributfrio previsto nestsartigo deverao,obrigatoriamente,ser enquadradasna modalidade de implantagaoprevista no inciso ll do capzrf, na forma prevista no regulamento.
+**§ 8°** As empresas desenquadradas do Simples Nacional que aderirem ao Programa de Incentivo Tributário previsto neste artigo deverão, obrigatoriamente, ser enquadradas na modalidade de implantação prevista no inciso II do caput, na forma prevista no regulamento.
 
-Art. 3' A ftuigao do incentivo tributfrio de que trata astaLei condiciona-sea que o contribuinte
+**Art. 3°** A fruição do incentivo tributário de que trata esta Lei condiciona-se a que o contribuinte:
 
-l nio possua nenhum d6bito vencido e nio pago relative a tributes administrados polo Departamento da Receita - DEPAR
+I - não possua nenhum débito vencido e não pago relativo a tributos administrados pelo Departamento da Receita - DEPAR;
 
-11- sqa indicado em ato concess6rio do Conselho Diretor do Funds de Desenvolvimento Industrial do Estado de Roraima CDl;
+II - seja indicado em ato concessório do Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI;
 
-111- recolha mensalmente 7,5% (sate inteiros e cinco d6cimos por canto) do valor do incentivo concedido para o Fundo de Desenvolvimento Industrial do Estado de Roraima FDl;
+III - recolha mensalmente 7,5% (sete inteiros e cinco décimos por cento) do valor do incentivo concedido para o Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI;
 
-lv cumpra os termos delta Leie de seu regulamento
+IV - cumpra os termos desta Lei e de seu regulamento.
 
-Art. 4' A contribuigao prevista no inciso 111,do artigo 3' serf recolhida na forma e no puzo estabelecidosein regulamento
+**Art. 4°** A contribuição prevista no inciso III, do artigo 3° será recolhida na forma e no prazo estabelecidos em regulamento.
 
-Art. 5' Os valores relativos is contribuig6es apurados, para efeito de atualizagao monetaria, serif convertidos ein quantidade de Unidade Fiscal do Estado de Roraima UFERR, na data do vencimento da contribuigao, fazendo-se a reconversio em moeda corrente peso valor daquele indexador na data do efetivo pagamento.
+**Art. 5°** Os valores relativos às contribuições apurados, para efeito de atualização monetária, serão convertidos em quantidade de Unidade Fiscal do Estado de Roraima - UFERR, na data do vencimento da contribuição, fazendo-se a reconversão em moeda corrente pelo valor daquele indexador na data do efetivo pagamento.
 
-Art. 6' O d6bito relative a contribuigao nio page at6 o dia flxado pda legislagao, ap6s atualizado monetariamente nos termos do artigo 5', serf acrescido de juros de mora de 1% (um por cents) ao m&s ou fragao, calculados a partir do dia seguinte ao do vencimento, sem prquizo da atualizagao inonetfria e das penalidades cabiveis.
+**Art. 6°** O débito relativo à contribuição não pago até o dia fixado pela legislação, após atualizad nonetariamente nos termos do artigo 5°, será acrescido de juros de mora de 1% (um por cento) ao mês ou fração, calculados partir do dia seguinte ao do vencimento, sem prejuízo da atualização monetária e das penalidades cabíveis.
 
-Art. 7' O d6bito relativo a contribuig5o, quando nio recolhido no puzo Hixadopda legislagao, Hlcasujeito a multa morat6ria de 0,33% (trinta e tr6s cent6simospor cents) ao dia, limitada a 20% (vinte por cents), sobre o valor da contribuigao atualizado monetariamente.
+**Art. 7º** O debito relativo à contribuição, quando não recolhido no prazo fixado pela legislação, fica sujeito multa moratória de 0,33% (trinta e três centésimos por cento) ao dia, limitada a 20% (vinte por cento), sobre o valor d contribuição atualizado monetariamente.
 
-Art. 8' O descumprimento de qualquer disposigao desta Lei por estabelecimento industrial contemplado polo incentivo tributfrio previsto no inciso I do artigo 2' acarretarf:
+**Art. 8°** O descumprimento de qualquer disposição desta Lei por estabelecimento industrial contemplado pelo incentivo tributário previsto no inciso I do artigo 2º acarretará:
 
-https://sei.rr.gov.for/sei/controlado r.php?acao=documento.imprimir.web&acao.origem=a rvore.visualiza r&iddocumento=1810263&infra.sistema=100 2/.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100.. 2/
 
-29/03/2021 SEI/GRR - 1587158 - Lei Ordindria
+cumprimento desta perda imediata do incentivo para as operações realizadas a parir da data em que ocorer o
 
-1 - a perda imediata do incentivo para as operag6esrealizadasa partir da data em que ocorrer o descumprimento delta Len
+II - a exigência do imposto em sua totalidade em relação às operações realizadas após o descumprimento desta Lei; e
 
-a exig6ncia do imposto em sua totalidade em relagao is operag6esrealizadas apes o descumprimento delta Lei; e
+Ill - a vedação de nova concessão do incentivo até o último dia do mês subsequente àquele em que ocorreu o descumprimento desta Lei.
 
-111- a vedagao de nova concessio do incentivo at6 o Oltimo dia do m6s subsequente aquele em que ocorreu o descumprinlento desta Lei.
+**Art. 9°** O descumprimento de qualquer disposição desta Lei por estabelecimento industrial contemplado pelo incentivo tributário previsto nos incisos Il ou III do artigo 2° acarretará:
 
-Art. 9' O descumprimento de qualquer disposigao desta Lei por estabelecimentoindustrial contemplado polo incentive tributfrio previsto nos incisos ll ou 111do artigo 2' acarretarf:
+I - a suspensão do incentivo até sua regularização, no caso de o beneficiário deixar de cumprir as obrigações decorrentes desta Lei ou de seu regulamento;
 
-1 - a suspens:io do incentivo at6 sua regularizagao, no casa de o beneficifrio deixar de cumprir as obrigag6es dccorrcntes desta Leiou de seu rcgulamento;
+II - o cancelamento do incentivo, nos seguintes casos:
 
-11- o cancelamento do incentivo, nos seguintes castes
+a) não regularização, no prazo previsto na notificação, das irregularidades que ensejaram a suspensão;
 
-a) n5o regularizagio, no puzo previsto na notificagao, das irregularidades que ensejaram a suspensao
+b) constatação, a qualquer momento da prática de dolo, fraude ou simulação, sem as quais o beneficiário não obteria o incentivo tributário ou obteria numa escala menor;
 
-b) constatagao, a qualquer momento da prftica de dole, ftaude ou simulagao, sem as quais o beneficifrio n&o obteria o incentivo tributfrio ou obteria numa escalamenor;
+c) constatação de que, com a alteração do quadro societário, operação de cisão, fusão, incorporação ou qualquer outra forma de assimilação, deixe de atender aos objetivos desta Leis
 
-c) constatagaode que, com a alterag5o do quadra societario, operagaode cisco, fusao, incorporagao ou qualquer outra forma de assimilag5o,deixe de atender aos objetivos desta Lei;
+d) usar o crédito presumido em desacordo com a Legislação do Incentivo Tributário.
 
-d) usar o cr6dito pl'esumido em desacordo com a Legislagao do Incentivo Tributfrio
+**§ 1°** O prazo para regularização da situação prevista no inciso I do artigo 9° não será inferior a 30 (trinta) dias, de acordo com o que dispuser a notificação do Departamento da Receita - DEPAR.
 
-$ 1' O puzo para regularizag5o da situagao prevista no inciso I do artigo 9' n6o sera inferior a 30 (trinta) dias, de acordo com o que dispuser a notiHlcag5odo Departamento da Receita - DEPAR.
+**§ 2°** Enquanto durar a suspensão, o beneficiário não poderá utilizar o crédito presumido, que será considerado inidôneo caso utilizado, exceto nos casos disciplinados pelo regulamento desta Lei.
 
-$ 2' Enquanto durar a suspensao, o beneficigrio nio podera utilizar o cr6dito presumido que serf considerado inid6neo casoutilizado, excetonos casondisciplinados pele regulamentodelta Lei.
+**§ 3°** Na hipótese prevista na alínea "C" do inciso II deste artigo, o cancelamento do incentivo recairá sobre a empresa incorporadora, assimiladora ou sobre aquela que resultar da fusão.
 
-$ 3' Na hip6tese prevista na alinea "c " do inciso ll deste artigo, o cancelamcnto do incentivo recairf sobre a empress incorporadora, assimiladora ou sobre aquela que resultar da fusgo.
+**Art. 10.** O crédito presumido utilizado em desacordo com esta Lei ou seu regulamento será considerado inidôneo, sendo o seu valor exigido, pelo DEPAR, nos termos da legislação do ICMS, sem prejuízo das penalidades cabíveis.
 
-**Art. 10.** 0 cr6dito presumido utilizado em desacordo coin esta Lei ou seu regulamento serf considerado inid6neo, sendoo seuvalor exigido, polo DEPAR, nos temposda legislag5odo ICMS, sem preJuizodaspenalidadescabiveis.
+**Parágrafo único.** Constatada qualquer infração à legislação tributária, durante o acompanhamento dos empreendimentos beneficiários do incentivo tributário, o DEPAR apurará as irregularidades, propondo as penalidades cabíveis.
 
-Paragrafo Qnico. Constatadaqualquer inftagao a legislagao tributaria, durante o acompanhamentodos empreendimentosbeneficigriosdo incentive tributario, o DEPAR apuraraas irregularidades,propondo as penalldadescabiveis.
+**Art. 11.** Fica o CDI autorizado a conceder o beneficio fiscal criado por esta Lei aos empreendimentos contemplados por outras Leis de Incentivo Fiscal, inclusive os que se encontram suspensos ou cancelados por imposição de penalidade, exceto aqueles cancelados definitivamente por ato do CDI.
 
-**Art. 11.** Fifa o CDI autorizado a conceder o beneficio fiscal criado por esta Lei aos empreendimentos contempladospor outras Leis de Incentive Fiscal, inclusive os que se encontramsuspensosou canceladospor imposigao de penalidade, exceto aqueles canceladosdeflnitivanlente por ato do CDI.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 3/+
 
-https://sei.rr.gov.for/sei/controlador. php?acai:documents.imprimir-web&acao.origem=arvore.visualizar&iddocumento=1810263&infrasistema=100 3/
+**Parágrafo único.** Na concessão do incentivo tributário previsto no caput, será considerado o mesmo percentual de crédito presumido concedido anteriormente pelo CDI, observado o limite estabelecido no artigo 2°.
 
-29/03/2021 SEI/GRR - 1587158 - Lei Ordingria
+**Art. 12.** Além do benefício previsto nos incisos II e III do art. 2° desta Lei, as empresas contempladas pelo incentivo tributário gozarão, cumulativamente, da redução da base de cálculo de 50% (cinquenta por cento) do ICMS, nos seguintes casos:
 
-Paragrafo Qnico. Na concessio do incentive tributirio previsto no caplzr, serf considerado o mesmo percentual de cr6dito presumido concedido anteriomlente pele CDI, observado o limite estabelecido no artigo 2'
+I - para as empresas em implantação, sobre as aquisições de energia elétrica e nas prestações de serviços de transporte interestadual e intermunicipal, e de comunicação em que forem tomadoras; e
 
-**Art. 12.** A16mdo bene6icioprevisto nos incisos ]] e 111do art. 2' desta Lei, as empresascontempladaspolo incentive tributfrio gozarao, cumulativamente, da redugao da base de c&lculo de 50% (cinquenta por canto) do TCMS, nos segulntes cason:
+II - para as empresas em ampliação ou modernização, nas prestações de serviços de transporte interestadual e intermunicipal em que forem tomadoras.
 
-1 - para as cmpresas em implantagao, sabre as aquisig6es de energia e16trica e nas prestag6es de servigos de transporte interestadual e intermunicipal, e de comunicagao em que forum tomadoras; e
+**Parágrafo único.** A redução da base de cálculo prevista no caput deste artigo fica condicionada a que o fornecedor deduza do valor da mercadoria ou do serviço o valor do ICMS dispensado.
 
-11- para as empresas em ampliagao ou modemizagao nas prestag6es de servigos de transporte interestadual e intemlunicipal em que forum tomadoras.
+**Art. 13.** A presente Lei será regulamentada por Decreto do Poder Executivo, que aprovará o regulamento de incentivo tributário estabelecendo, entre outras normas que se fizerem necessárias, a forma e as condições para obtenção e manutenção do benefício.
 
-Paragrafo Qnico. A redugao da base de cflculo prevista no capzz/ deste artigo Hick condicionada a que o fomecedor deduza do valor da mercadoria ou do servigo o valor do ICMS dispensado.
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 13.** A presenteLei serf regulamentada por Decreto do Poder Executivo, que aprovara o regulamento de incentive tributfrio estabelecendo,entre outras nomias que se fizerem necess6rias,a forma e as condig6es para obtengaoe manutengao do beneflcio
+Palácio Senador Hélio Campos/RR, 29 de março de 2021.
 
-Art. ]4. Esta Lei entra em vigor na data de sua publicagao
+ANTONIO DENARIUM
 
-Palfcio Senador H61ioCampos/RR, 29 de margo de 2021
+Governador do Estado de Roraima
 
-ANTONIO DENARIUM Govemadordo Estado de Roraima
+sei Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 29/03/2021, às assinatura 10:01, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 1587158 e o código CRC 058E1330.
 
 18101.000034/2021.64 1587158v16
 
-https://sei.rr.gov.for/sei/controlador.php?acao=documento.imprimir.web&acao.origem=a rvore.visualizar&id.documento=1810263&infrasistema=100 4/
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 4%-

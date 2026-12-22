@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 982, de 20 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CD
 
 £ ESTADO DE RORAIMA ^ "Amazônia: Patrimônio dos Brasileiros" S 53 LEIN° 982 DE 20 DE NOVEMBRO DE 2014

@@ -13,44 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.270, de 22 de outubro de 2025
 
-© ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N. 2.270, DE 22 DE OUTUBRO DE 2025
 
 Institui a Política Estadual de Proteção aos Conselheiros Tutelares do estado de Roraima.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM/\ promulga, nos termos do $ 8' do art. 43 da Constituição Estaduala seguinte Lei, resultant.3de projeto vetado pelo Govemador do Estado de Roraima e veto rqeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, os termos do § 8 do art. 43 da Constituição Estadual a seguinte Lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica instituída a política estadual de proteção aos Conselheiros Tutelares no âmbit 0 do estado de Roraima.
+**Art. 1º** Fica instituída a política estadual de proteção aos Conselheiros Tutelares no âmbito do estado de Roraima.
 
-Art. 2' A política instituída tem como objetivo diagnosticare sugerir açõesej:nrelação à segurança pessoal dos Conselheiros Tutelares.
+**Art. 2º** A política instituída tem como objetivo diagnosticar e sugerir ações em relação à segurança pessoal dos Conselheiros Tutelares.
 
 **Parágrafo único.** São objetivos específicos desta política:
 
-1 - diagnosticar e sugerir soluções para melhorar a segurança pessoal dos C:onselheiros
+I - diagnosticar e sugerir soluções para melhorar a segurança pessoal dos Conselheiros Tutelares;
 
-Tutelares;
+Il - promover políticas públicas de debate e fornecimento de informação à sociedade acerca dos relevantes serviços desempenhados pelos Conselheiros Tutelares;
 
-11- promover políticas públicas de debate e fornecimento de informação à sociedadeacerca dos relevantes serviços desempenhadospelos Conselheiros Tutelares;
+III - fomentar junto aos órgãos da Segurança Pública medidas que visem dar auxílio material as atividades dos Conselheiros Tutelares;
 
-111- fomentar junto aos órgãos da Segurança Pública medidas que visem dar auxílio material às atividades dos Conselheiros Tutelares;
+IV - planejar junto aos órgãos da Segurança Pública um modelo de gestão para que possa haver acompanhamento dos Conselheiros Tutelares, quando da realização de seus serviços;
 
-IV - planejar junto aos órgãos da Segurança Pública um modelo de gestão para que possa
+V - criar o botão do pânico para os Conselheiros Tutelares, quando em exercício de suas funções;
 
-haver acompanhamentodos Conselheiros Tutelares, quando da realização de seus serviços;
+VI - estabelecer uma política de valorização dos Conselheiros Tutelares, dando-lhes melhores condições para o exercício de suas funções.
 
-V - criar o botão do pânico para os Conselheiros Tutelares, quando em exercilcio de suas Rtnções;
+**Art. 3°** O Poder Executivo Estadual regulamentará esta Lei.
 
-VI - estabeleceruma política de valorização dos Conselheiros Tutelares, dando-lhes melhores condições para o exercício de suas funções.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3' O Poder Executivo Estadual regulamentará esta Lei.
+Palácio Antônio Augusto Martins, 22 de outubro de 2025.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS
 
-Palácio Antânio Augusto Martins, 22 de outubro de 2025
+SANTOS SANTOS SAMPAIO:683717 SAMPAIO:68371764200 Dados: 2025.11.11
 
-FRANCISCO[)OS Assinadodeforma digital por FRANCISCODOS SANTOS IIANTOS
+64200 09:34:45-04'00' Deputado Estadual SOLDADO SAMPAIO
 
-SAM PAIO:6837 1 7 SAMPAI0:68371764200 Dador:2025.11.11 64200 09:34:45 -04'00 DeputadoEstadualSOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praçado Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemeE: httos://a].rr.]ea.br/.
+Presidente da Assembleia Legislativa do Estado de Roraima Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

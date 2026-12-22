@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 908, de 03 de junho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEGISLATIVA / ROKAIfífl %-M-Ml 18:48 801293 1/3
 
 • '. LEI N° 908 DE 3 DE JUNHO DE 2013,

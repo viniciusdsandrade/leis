@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 922, de 08 de agosto de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • J: l'airtoos, Affiathli■ dr, nrxalcina.
 
 AFo, rrdo

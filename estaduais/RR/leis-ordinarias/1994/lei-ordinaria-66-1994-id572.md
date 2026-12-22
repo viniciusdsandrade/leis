@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 66, de 15 de março de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Mi I.I.M.IJJJ. Assembléia Legislativa
 
 LEI N9 066/ 15 DE MARÇO DE 1994
@@ -21,7 +23,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO AÍRTON A
 
 Integra no currículo das escolas de 18 e 28 graus da rede estadual de Ensino as disciplinas que especifica e dá outras providências.
 
-Art. 1Q - Ficam os estabelecimentos de Ensino da Rede Oficial do Estado obrigados a inserir no conteúdo curricular obrigatório de 12 e 28 graus as disciplinas: Educação Ambiental - Planejamento Familiar - Educação Antí-Drogas - Educação Sexual.
+Art. 1º - Ficam os estabelecimentos de Ensino da Rede Oficial do Estado obrigados a inserir no conteúdo curricular obrigatório de 12 e 28 graus as disciplinas: Educação Ambiental - Planejamento Familiar - Educação Antí-Drogas - Educação Sexual.
 
 **§ 18** - Educação Ambiental, com o objetivo de:
 
@@ -49,17 +51,17 @@ a) - noções básicas sobre o uso indevido e as conseqüência trazidas pelas d
 
 b) - noções específicas para participação no controle e na fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos.
 
-Art. 2Q - 0 ensino a que se refere o artigo anterior deverá ser ministrados na matéria Ciências a nível de 5â a 8â séries do 18 grau, Biologia e Programa de Saúde a nível de 28 grau abrangendo pelo menos 10% da carga horária total prevista para a matéria.
+Art. 2º - 0 ensino a que se refere o artigo anterior deverá ser ministrados na matéria Ciências a nível de 5â a 8â séries do 18 grau, Biologia e Programa de Saúde a nível de 28 grau abrangendo pelo menos 10% da carga horária total prevista para a matéria.
 
-**Art. 39** - As disciplinas constantes do artigo 18 desta lei, farão parte obrigatória da habilitação básica nos cursos de formação de professores, sendo incluídas na matéria Ciências em cada série com as respectivas denominações.
+**Art. 3º** - As disciplinas constantes do artigo 18 desta lei, farão parte obrigatória da habilitação básica nos cursos de formação de professores, sendo incluídas na matéria Ciências em cada série com as respectivas denominações.
 
-**Art. 49** - 0 Poder Executivo Estadual regulamentará a presente
+**Art. 4º** - 0 Poder Executivo Estadual regulamentará a presente
 
 Lei até 45 dias após sua publicação.
 
-**Art. 59** - Esta Lei entrará em vigor a partir do primeiro ano letivo após sua publicação.
+**Art. 5º** - Esta Lei entrará em vigor a partir do primeiro ano letivo após sua publicação.
 
-Art. 6Q - revogam-se as disposições em contrário.
+Art. 6º - revogam-se as disposições em contrário.
 
 Palácio Antônio Martins, em 15 de março de 1994
 

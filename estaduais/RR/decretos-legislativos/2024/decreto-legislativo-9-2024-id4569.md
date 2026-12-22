@@ -14,38 +14,96 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 9, de 16 de abril de 2024
 
-> Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-@ $X. ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA liliil$ !==il1lma
+ASSEMBIEIA LEGISLATIVA DO ESTADO DE HOMENA () Roraima Roraima
 
-DECRETOLEGISLATIVO N.09/2024
+DECRETO LEGISLATIVO N. 09/2024
 
-Concede a Comenda Orgulho de Roraima a servidores da Agência de Defesa Agropecuária do Estado de Roraima ADERR, e dá outras providências.
+Concede a Comenda Orgulho de Roraima a servidores da Agência de Defesa Agropecuária do Estado de Roraima - ADERR, e dá outras providências.
 
-A ASSEMBLEIA LEGISLATlyA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo : Art. I' Fica concedida a comenda Orgulho de Roraima a servidores públicos da ADERR abaixo relacionados, pelos relevantes serviços prestados por meio dessa autarquia, nesses 15 anos de existência. 1 - Francilene Frestas e Silvo Vieira 11 - Leidiane Santos Araújo; 111 - Marcos Antânio Lima Batista;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-IV - Marlon Comes de Moura; V - Rosiclede Lobo; VI - Vanuza Xavier da Silvo; Vll - Willeymar Paulino de Limo; Vlll - Lulas Dias Rodrigues; IX - Alex Ricarte Linhares de Sá; X - Gustavo Menezes Domingues; Xr - Vanusio Ricarte Bezerra;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima a servidores públicos da ADERR abaixo relacionados, pelos relevantes serviços prestados por meio dessa autarquia, nesses 15 anos de existência.
 
-Xll - Hugo Falkyner Bandeira; Xlll - Rafael Souza Meio;
+I - Francilene Freitas e Silva Vieira;
 
-XIV- Sotero da Sirva Cardoso Neto;
+II - Leidiane Santos Araújo;
 
-XV- Luan Frestas de Souza Nogueira; XVI - Erika Paracat Santiago; XVll - Ingrid Kathryn Mota Corrêa de Meio; XVll] - Marcondes Dias Tavares;
+III - Marcos Antônio Lima Batista;
 
-XIX - Pewha Ainorim Gandra; XX - Eloá Inocencio do Nascimento; XXI - Marnio Santos Ferreiro Lima; XXIT - Letierre de Souza Toneyas; XXlll - Jarro Bravo Estevas; XXIV - Daniele Duarte da Silva;
+IV - Marlon Gomes de Moura;
 
-Praga do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: !!11i29;#ê!:11::!Êg:bd @ gK ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA Rii,iH Eoraima
+V - Rosiclede Lôbo;
 
-XXV - Antânio Etelvino Almeida;
+VI - Vanuza Xavier da Silva;
 
-XXVI - Aline de Souza Lima; XXVll - Adriana Oliveira da Salva;
+VII - Willeymar Paulino de Lima;
 
-XXVlll - Sérvio Gimenez Arado; XX]X - José de Souza Ferreira;
+VIII - Lucas Dias Rodrigues;
 
-XXX - Antânio Jorre da Costa Júnior; XXXI - Daniel Barroco Januário; XXXll - Clara Konrad;
+IX - Alex Ricarte Linhares de Sá;
 
-XXXlll - Marcos Oliveira Evangelista; XXXIV - Arlei Marion. Art. 2' A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+X - Gustavo Menezes Domingues;
 
-Palácio Antânio Augusto Martins, 16 de abril de 2024
+XI - Vanusio Ricarte Bezerra;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: !!gps://al.rr.lea.br/.
+XII - Hugo Falkyner Bandeira;
+
+XIII - Rafael Souza Melo;
+
+XIV - Sotero da Silva Cardoso Neto;
+
+XV - Luan Freitas de Souza Nogueira;
+
+XVI - Erika Paracat Santiago;
+
+XVII - Ingrid Kathryn Mota Corrêa de Melo;
+
+XVIII - Marcondes Dias Tavares;
+
+XIX - Pewha Amorim Gandra;
+
+XX - Eloá Inocencio do Nascimento;
+
+XXI - Marnio Santos Ferreira Lima;
+
+XXII - Letierre de Souza Torreyas;
+
+XXIII - Jairo Bravo Esteves;
+
+XXIV - Daniele Duarte da Silva; Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+
+ASSEMBLEIA LECISIATIVA DO ESTADO DE RORAIMA // Roraima
+
+XXV - Antônio Etelvino Almeida;
+
+XXVI - Aline de Souza Lima;
+
+XXVII - Adriana Oliveira da Silva;
+
+XXVIII - Sérgio Gimenez Araújo;
+
+XXIX - José de Souza Ferreira;
+
+XXX - Antônio Jorge da Costa Júnior;
+
+XXXI - Daniel Barroso Januário;
+
+XXXII - Clara Konrad;
+
+XXXIII - Marcos Oliveira Evangelista;
+
+XXXIV - Arlei Marion.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de abril de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

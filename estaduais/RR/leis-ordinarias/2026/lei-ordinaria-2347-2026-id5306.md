@@ -13,80 +13,98 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.347, de 05 de março de 2026
 
-Estado de Roraima 'Anlazânia: patrimõtlio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.347,DE 5 DE MARÇO DE 2026
+Estado de Roraima
 
-Institui, no âmbito do estado de Roraima, a Semana Estadual de Educação Midiática: Cidadania Digital e Pensamento Crítico nas Escolas, e dá ouü'as providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanclono a seguinte Lei
+Institui, no âmbito do estado de Roraima, a Semana Estadual de Educação Midiática: Cidadania Digital e Pensamento Crítico nas Escolas, e dá outras providências.
 
-Art. I' Fica instituída, no âmbito do estado de Roraima, a Semana E;stadual de EducÊtção Mediática: Cidadania Digital e PensamentoCrítico nas Escolas, a ser realizada, anualmente, na última semana do mês de outubro.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' A SemanaEstadualde EducaçãoMidiática tem comoobjetivos:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-educaçãobásica; l ' promover a reflexão crítica sobre o uso consciente das mídias digitais entre estudant($ da
+**Art. 1°** Fica instituída, no âmbito do estado de Roraima, a Semana Estadual de Educação Midiática: Cidadania Digital e Pensamento Crítico nas Escolas, a ser realizada, anualmente, na última semana do mês de outubro.
 
-11- incentivar a análise crítica de conteúdos jornalísticos, publicitários e de redes sociais; 111- combater as fakes news e todos os demais tipos de ação de desinfotmlação,por meio da educação;
+**Art. 2º** A Semana Estadual de Educação Midiática tem como objetivos:
 
-IV - estimular o desenvolvimento de competências digitais, éticas e cidadãs entre crianç14se adolescente;
+I - promover a reflexão crítica sobre o uso consciente das mídias digitais entre estudantes da educação básica;
 
-infomlação e pensamentoicríaco.ralação de educadores em temas relacionados à cidadã.nia digital, éticãjda
+II - incentivar a análise crítica de conteúdos jornalísticos, publicitários e de redes sociais;
 
-Art. 3' As escolas de Ensino Fundamental ll e Ensino Médio que compõem a rede pública estadual podem ampliar as ações da semana comemorativa por meio das seguintes propostas:
+III - combater as fakes news e todos os demais tipos de ação de desinformação, por meio da educação;
 
-111- elaborar planos de aula que adicionam a camada de educação m:ldiática ao objetivo curricular de maneira intencional, especialmentedurante a semana comemorativa,proporcionando a
+IV - estimular o desenvolvimento de competências digitais, éticas e cidadãs entre crianças e adolescente;
 
-construção de um espaço crítico e refllexivo de conhecimento e de participação colaborativa dos alunos;
+V - apoiar a formação de educadores em temas relacionados à cidadania digital, ética da informação e pensamento crítico.
 
-IV - incentivar o uso de ferramentas digitais pelo educando por meio da realização de pesquisas na internet ou exploração de materiais impressos, apropriação de platafomlas eletrânicas e virtuais de aprendizagem,consulta às bibliotecas das escolase curadoria de conteúdos;
+**Art. 3º** As escolas de Ensino Fundamental II e Ensino Médio que compõem a rede pública estadual podem ampliar as ações da semana comemorativa por meio das seguintes propostas:
 
-V - realizar debates e palestras com especialistas nas áreas de educação mediática, educomunicação e letramento digital;
+1 - desenvolver concursos culturais, especialmente dirigidos aos alunos do Ensino Fundamental II e Ensino Médio, e outras iniciativas durante o ano visando à criação de materiais educativos por meio das mídias digitais ou tradicionais relacionadas ao tema da desinformação (cartaz, banner, folder, e-
 
-VI - promover movimentos ou campanhasde informação sobre igualdade cultural, étnica e de gênero, diversidade e pluralismo, tolerância, combate ao ódio, desenvolvimento sustentável, diálogo intercultural e inter-religioso, acessoou direito à infomtação, liberdade de expressãoe de imprensa, privacidade e outros telhas;
+em quadrinhos), que possam ser amplamente divuigados durante a semana comemorativa, inclusive, quando
 
-Vll - propiciar a participação dos estudantes no desenvolvimento de projetos de intervenção social para o combate as fake news e desinfomaação nas comunidades;
+pontos culturais, turísticos e esportivos, parques tecnológicos e outros de referência do estado;
 
-Vlll - integrar os proletos de Educomunicação existentes à Semana Estadual de Educação Midiática;
+II - a Secretaria Estadual de Educação poderá promover todos os anos um concurso cultural com a finalidade exclusiva de criação de uma identidade visual (selo ou logomarca) para a Semana Estadual de Educação Midiática, estimulando a divulgação da programação com antecedência por meio do seu sítio eletrônico ou de uma plataforma digital desenvolvida especificamente para celebrar a semana. Os professores também podem incentivar a criação de hashtag em sala de aula com a finalidade de divulgação da semana comemorativa pelos alunos em redes sociais, de maneira a atrair a atenção de toda a sociedade;
 
-IX - estimular os alunos a redigiram cartas, e-maiasou mensagensde mídias sociais dirigidas aos meios de comunicação local (rádio, TVI portais de internet, jomal impresso), bibliotecas públicas, ONGs, organizações de jovens e gestores públicos (incluindo o govemador do estado e os prefeitos municipais) solicitando que todos os atores se mobilizem na promoção da SemanaE:;tadual de Educação Mediática;
+III - elaborar planos de aula que adicionem a camada de educação midiática ao objetivo curricular de maneira intencional, especialmente durante a semana comemorativa, proporcionando a construção de um espaço crítico e reflexivo de conhecimento e de participação colaborativa dos alunos;
 
-X - incentivar o protagonismo juvenil. Envolver os grêmios estudantis das escolas na tarefa de engajamento cívico dos jovens com a Hlnalidadede capacitá-los e toma-los promotores ativos da educação
+IV - incentivar o uso de ferramentas digitais pelo educando por meio da realização de pesquisas na internet ou exploração de materiais impressos, apropriação de plataformas eletrônicas e virtuais de aprendizagem, consulta às bibliotecas das escolas e curadoria de conteúdos;
 
-XI - estimular a apresentaçãoe exposição de trabalhos dos alunos de acordo com os
+V - realizar debates e palestras com especialistas nas áreas de educação midiática, educomunicação e letramento digital;
 
-f redes estadual e privada de ensino. ultativa a adesão da referida semana comemorativa às escolas das
+VI - promover movimentos ou campanhas de informação sobre igualdade cultural, étnica e de gênero, diversidade e pluralismo, tolerância, combate ao ódio, desenvolvimento sustentável, diálogo intercultural e inter-religioso, acesso ou direito à informação, liberdade de expressão e de imprensa, privacidade e outros temas;
 
-Art. 4' Entre as ações sugeridas, que podem ser desenvolvidas pela sociedade em geral em espaços fomlais e informais, para celebrar a Semana Estadual de Educação Midiática, destacam-se:
+VII - propiciar a participação dos estudantes no desenvolvimento de projetos de intervenção social para o combate as fake news e desinformação nas comunidades;
 
-l : ::i':='i=== =::==,''=='::::::'=
+VIII - integrar os projetos de Educomunicação existentes à Semana Estadual de Educação Midiatica;
 
-E:lil=$d'=$=T R W:T:Ull:Hall
+IX - estimular os alunos a redigirem cartas, e-mails ou mensagens de mídias sociais dirigidas aos meios de comunicação local (rádio, TV, portais de internet, jornal impresso), bibliotecas públicas, ONGs, organizações de jovens e gestores públicos (incluindo o governador do estado e os prefeitos municipais) solicitando que todos os atores se mobilizem na promoção da Semana Estadual de Educação Midiática;
 
-IV - usar a mídia social e as tecnologias para aumentar a conscientização sobre a educação mediática na sociedade civil, folmentando discussões;
+X - incentivar o protagonismo juvenil. Envolver os grêmios estudantis das escolas na tarefa de engajamento cívico dos jovens com a finalidade de capacitá-los e torná-los promotores ativos da educação midiática;
 
-V - a mídia local e regional, tanto online quanto ofnine, podem envolv.er os jovens por meio de entrevistas, atividades de extensão à comunidade para expressar sua opinião sobre desinformação e diálogo intercultural;
+XI - estimular a apresentação e exposição de trabalhos dos alunos de acordo com os recursos existentes na unidade escolar por meio da utilização de mídias online (digital) ou offline (analógica ou tradicional) visando o desenvolvimento da capacidade de comunicação e autoexpressão, a conectividade global, a cidadania plena, o engajamento cívico, o empoderamento juvenil e o fortalecimento da democracia; e
 
-VI - explorar a criação de associações,ONGs (Organizações Não-Govemamentais) e redes nacionais ou regionais de educaçãomidiática ou educomunicação, especia]mente em localidades onde ainda não tenham sido instituídas;
+XII - registrar as atividades online e offline, debates, palestras, campanhas e apresentações durante a Semana Estadual de Educação Midiática para evidenciar o envolvimento das unidades escolares com a missão da Unesco na formação de cidadãos midiaticamente educados, capazes de compreender o papel e as funções da mídia e de outros provedores de informação, de maneira a se beneficiar do novo ecossistema informacional.
 
-Vll - promover ou participar de cursos de educaçãomidiática;
+**Parágrafo único.** É facultativa a adesão da referida semana comemorativa às escolas das redes estadual e privada de ensino.
 
-VIVI - participar de debatesonline globais como temia de enriquecero conhecimentoa partir de outras iniciativas e experiências envolvendo a educação mediática.
+**Art. 4º** Entre as ações sugeridas, que podem ser desenvolvidas pela sociedade em geral em espaços formais e informais, para celebrar a Semana Estadual de Educação Midiática, destacam-se:
 
-Art. 5' O Poder Público poderá Hlrmar convênios, através de editais de chamamento público, e buscar parcerias;junto às organizaçõesdo terceiro setor para a execuçãodas açõesprevistas, incluindo suporte, por meio da Secretaria Estadual de Educação, para a formação de proíêssores em educação
+1 - organizar um Dia de Educação Midiática em sua comunidade, ou uma programação semanal mais extensa reunindo diversos atores comprometidos com a temática como Organizações Não Governamentais (ONGs), especialistas da área de educação, veículos de mídia local, governos, alunos, professores, entre outros;
 
-Art. 6' As despesasdecorrentes da aplicação da presente lei correrão por conta das dotações orçamentárlas vigentes, suplementadas se for necessário. ' '
+II - promover eventos ou atividades relevantes, considerando as programações já existentes nos calendários estaduais por meio da abordagem de temas transversais que possam trazer a educação midiática à reflexão, seja por meio de debates ou realização de campanhas e exposições, envolvendo escolas, biblioteca, museu, arquivo público, hospital estadual, estações de transporte público, hotéis, centros de convenção, etc;
 
-Art. 7' Esta lei entra em vigor na data de sua publicação
+III - articular o envolvimento das instituições de ensino superior por meio da realização de mesa redonda, palestras ou colóquios especiais para promover a Educação Midiática nas universidades públicas e privadas de ensino, com especial envolvimento dos cursos de Pedagogia, Letras e de Educomunicação;
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+IV - usar a mídia social e as tecnologias para aumentar a conscientização sobre a educação midiática na sociedade civil, fomentando discussões;
 
-(assinatura eletrârtica) ANTONIO DENARIUM Governador do Estado de Roraima
+V - a mídia local e regional, tanto online quanto offline, podem envolver os jovens por meio de entrevistas, atividades de extensão à comunidade para expressar sua opinião sobre desinformação e diálogo intercultural;
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governadolrdo Estado de Roraima, ein 05/03/2026, às 16:41, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/201g.
+VI - explorar a criação de associações, ONGs (Organizações Não-Governamentais) e redes nacionais ou regionais de educação midiática ou educomunicação, especialmente em localidades onde ainda não tenham sido instituídas;
 
-A autenticidade do documento pode ser conferida no
+VII - promover ou participar de cursos de educação midiática;
 
-CJ{C FA4BB335. gQ){:!zEZalilÊ!!!lIGar informando o código veriHicador 21423188 e o código
+VIII - participar de debates online globais como forma de enriquecer o conhecimento a partir de outras iniciativas e experiências envolvendo a educação midiática.
 
-21426869v2
+**Art. 5º** O Poder Público poderá firmar convênios, através de editais de chamamento público, e buscar parcerias junto às organizações do terceiro setor para a execução das ações previstas, incluindo suporte, por meio da Secretaria Estadual de Educação, para a formação de professores em educação midiática.
+
+**Art. 6°** As despesas decorrentes da aplicação da presente lei correrão por conta das dotações orçamentárias vigentes, suplementadas se for necessário.
+
+**Art. 7°** Esta lei entra em vigor na data de sua publicação
+
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
+
+Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21423188 e o código CRC FA4BB335.
+
+13101.0000372/2026.32 21426869v2

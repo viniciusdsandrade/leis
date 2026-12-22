@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 331, de 06 de abril de 2023
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N9 331, DE 6 DE ABRIL DE 2023
+Estado de Roraima
 
-Altera o art. 83 da Lei Complementar Rg 221, de 9 de janeiro de 2014, que dispõe sobre o Novo Código de Organização Judiciária do Estado de Roraima - COJERR.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Façosaber que a AssembleiaLegislativaprovoue eu sancionoa seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 331, DE 6 DE ABRIL DE 2023.
 
-Art. le Fica acrescido o inciso xlll ao art. 83 da Lei Complementarjha 221, de 2014, que conterá a seguinte redução:
+Altera o art. 83 da Lei Complementar nº 221, de 9 de janeiro de 2014, que dispõe sobre o Novo Codigo de Organização Judiciária do Estado de Roraima - COJERR.
 
-AÜ. 83. [...]
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Xlll - ajuda de custo para capacitação profissional,"que poderá ser concedida semestralmente. limitada em até 30%(trinta por cento) do subsídio do cargo.(AC)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. 2e Esta Lei Complementar entra em vigor na data de $1ua publicação
+Art. Ie Fia acrescido o inciso Xl ao arl 23 ra Lei Compementar ne
 
-Palácio Senador Hélio Campos../RR,6 de abril de 2023 t
+221, de 2014, que conterá a seguinte redação:
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 83.** [...] capacitação profissional, que
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 06/04/2023, às 17:35, conforme Art. 5g, Xlll, ''b'' do Decreto Ne27.971-E/2019.
+poderá ser concedida semestralmente, limitada em até 30% (trinta por cento) do subsídio do cargo. (AC)
 
-A autenticidade do documento pode ser conferida no endereço
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-W código CRC53CA5189. informandoo códigoverificador 8282331 e o
+Palácio Senador Hélio Campos/RR, 6 de abril de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador
+
+do Estado de Roraima, em 06/04/2023, às 17:35, conforme Art. 5º, XIII, "b", assinatura eletrônica do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8282331 e o código CRC 53CA5189.
 
 13101.0001069/2023.12 8282331v8
 
-f' . :Xf #'"' À <=Â f''-Ív}i/{"'Ç.i\"Í'ê .f} Í:=Íh.{e=i Â"T"iv{"'\ B.')U'ãm4'!.'3 K{ qqqÜ4 f\f'\f\4r\R(3/qf\qq4')
+loi Comnomanter POCA PODETA COI ATIVO 2929931 CE 12101 0001000/902217:0n d

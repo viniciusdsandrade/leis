@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 84, de 01 de novembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa OPoder do Povo
 
 EMENDA À CONSTITUIÇÃO N' 084, DE I' DE NOVEMBRO DE 2022

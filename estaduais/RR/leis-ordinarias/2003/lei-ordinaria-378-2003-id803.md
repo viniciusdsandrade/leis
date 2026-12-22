@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 378, de 04 de julho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.a 378 DE 04 DE JULHO DE 2003.
 
 Inclui programa e ações ao Plano Plurianual para o período 2000/2003.

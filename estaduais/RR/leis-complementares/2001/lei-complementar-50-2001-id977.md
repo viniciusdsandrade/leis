@@ -13,114 +13,132 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 50, de 28 de dezembro de 2001
 
-"Amazonia: Patrimonio dos Brasileiros” REPUBLICAcA 0 DA LEI COMPLEMENTAR N° 050, DE 28 DE DEZEMBRO DE 2001,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-11:39 92,10/2887 2N725 ASSENBUIP LISISLATIMORPIN PUBLICADA NO DIt1RIO OFICIAL DO ESTADO N° 243, DE 31 DE DEZEMBRO DE 2001, POR INCORRECoES.
+"Amazônia: Patrimônio dos Brasileiros" REPUBLICAÇÃO DA LEI COMPLEMENTAR N° 050, DE 28 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 243, DE 31 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
 
-"Altera dispositivos da Lei Complementar n° 037 de 19 de maio de 2000 que institui a Defensoria Publica do Estado de Roraima e da outras providencias".
+"Altera dispositivos da Lei Complementar n° 037 de 19 de maio de 2000 que institui a Defensoria Pública do Estado de Roraima e dá outras providências".
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 037, de 19 de maio de 2000, passam a vigorar com as seguintes redacoes:
+**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 037, de 19 de maio de 2000, passam a vigorar com as seguintes redações:
 
-"Art. 6° A Defensoria Publica tem como chefe o Defensor Publico-Geral do Estado, com prerrogativa, status e subsidio de Secretario de Estado, nomeado pelo Governador, dentre os membros da Defensoria Publica do Estado, para mandato de 02 (dois) anos, permitida uma reconducao."
+"Art. 6º A Defensoria Pública tem como chefe o Defensor Público-Geral do Estado, com prerrogativa, status e subsídio de Secretário de Estado, nomeado pelo Governador, dentre os membros da Defensoria Pública do Estado, para mandato de 02 (dois) anos, permitida uma recondução."
 
 "Art. 37.
 
-§ 1°
+§1°
 
-**§ 2°** Nos processos em que a Defensoria Publica atuar, havendo sucumbencia, os valores serao recolhidos ao Tesouro Estadual, fazendo parte do orcamento da propria instituicao."
+**§ 2°** Nos processos em que a Defensoria Pública atuar, havendo sucumbência, os valores serão recolhidos ao Tesouro Estadual, fazendo parte do orçamento da própria instituição."
 
-"Art. 39. Os subsidios dos membros da Defensoria Publica do Estado de Roraima serao os constantes do Anexo V desta Lei Complementar."
+"Art. 39. Os subsídios dos membros da Defensoria Pública do Estado de Roraima serão os constantes do Anexo V desta Lei Complementar."
 
-"Art. 48.
+"Art. 48
 
-III — receber percentagens ou custas processuais em razao de suas atribuicoes, ressalvadas os honorarios de sucumbencia, de acordo com a legislacao vigente."
+III - receber percentagens ou custas processuais em razão de suas atribuições, ressalvadas os honorários de sucumbência, de acordo com a legislação vigente."
 
-Palocio Senadorlidlio Campos - Proca do C.entro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teis.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 Idry 20/05/02 16:06:30
+GABINETE DO GOVERNADOR Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 RORAIMA Pal: 055) 23-1603 623-0-97 823- C10 - Fax: (095) 623-2410 XOVERNIC RARTICIATIMO
 
-"Amaaonia: Patrim8nio dos Brasileiros" "Art. 59.
+Idr 20/05/02 16:06:30
 
-III — ao quadro de Cargos Comissionados dos orgaos e servicos auxiliares da Defensoria Publica do Estado, conforme anexo III da Lei Complementar n° 037 de 19 de maio de 2000."
+"Amazônia: Patrimônio dos Brasileiros"
 
-"Art. 68. O Subdefensor Publico-Geral e o Corregedor-Geral da Defensoria Publica tem status de Secretario Adjunto, com prerrogativas e subsidio equivalentes."
+"Art. 59.
 
-**Art. 2°** As despesas decorrentes da aplicacao da presente Lei Complementar correrao por conta da dotacao orcamentaria do Poder Executivo Estadual.
+III - ao quadro de Cargos Comissionados dos órgãos e serviços auxiliares da Defensoria Pública do Estado, conforme anexo III da Lei Complementar n° 037 de 19 de maio de 2000."
 
-**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+"Art. 68. O Subdefensor Público-Geral e o Corregedor-Geral da Defensoria Pública têm status de Secretário Adjunto, com prerrogativas e subsídio equivalentes"
 
-**Art. 4°** Revogam-se as disposicoes em contrario.
+**Art. 2°** As despesas decorrentes da aplicação da presente Lei Complementar correrão por conta da dotação orçamentária do Poder Executivo Estadual.
 
-Palacio Senador Helio Campos — RR, de de 2002.
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-FRANCISCO FLAMA PORTELA Governadr do Est Roraima
+**Art. 4°** Revogam-se as disposições em contrário.
 
-Polacio Ssnador Hlio Compos - Proca do Centro Civico - Centro Boa Vista - Roraima Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fox: (095) 623-2410 OCNIX,C Mair."17.0 Idrv 20/05/02 16:06:30
+Palácio Senador Hélio Campos - RR, de de 2002.
 
-"Amathaia: Patrim8nio dos Brasileiros"
+FRANCISCO FLAMARION PORTELA
+
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+
+Idrv 20/05/02 16:06:30
+
+"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO V
 
-• Fkk • •
+| CATEGORIA | SUBSIDIO |
+|---|---|
+| Defensor Público de Categoria Especial | 3.025,00 |
+| Defensor Público de 1ª Categoria | 2.750,00 |
+| Defensor Público de 2ª Categoria | 2.500,00 |
 
-. .EGORMORRNEEMB EiNeW".: ... :$ ...... :::::-.2.g.!2>.,;:":::‹:. Defensor Publico de Categoria Especial 3.025,00 Defensor Nblico de P Categoria 2.750,00 Defensor Publico de 28 Categoria 2.500,00
+GABINETE DO GOVERNADOR RORAIMA Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
-Polacio Senador Hilio Compos - Proco do Centro Clvico - Centro - Boa Visto - Roroimo - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 0049,01¥111:011¥0 Id ry 20/05/02 16:06:30
+Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OVERNO MARTICRATMS
 
-"AMAZONIA: PATRIMoN10 DOS BRASILEIROS"
+Idr 20/05/02 16:06:30
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N° 050 de 28 de Dezembro de 2001.
 
-"Altera dispositivos da Lei Complementar n° 037 de 19 de maio de 2000 que institui a Defensoria Publica do Estado de Roraima e da outras providencias".
+"Altera dispositivos da Lei Complementar n° 037 de 19 de maio de 2000 que institui a Defensoria Pública do Estado de Roraima e dá outras providências".
 
-O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuicoes legais,faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 037, de 19 de maio de 2000, passam a vigorar com as seguintes redacOes:
+**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 037, de 19 de maio de 2000, passam a vigorar com as seguintes redações:
 
-"Art. 6° A Defensoria PUblica tem como chefe o Defensor PUblico-Geral do Estado, com prerrogativa, status e subsidio de Secretario de Estado, nomeado pelo Governador, dentre os membros da Defensoria Publica do Estado, para mandato de 02 (dois) anos, permitida uma reconducao."
+"Art. 6º A Defensoria Pública tem como chefe o Defensor Público-Geral do Estado, com prerrogativa, status e subsídio de Secretário de Estado, nomeado pelo Governador, dentre os membros da Defensoria Pública do Estado, para mandato de 02 (dois) anos, permitida uma recondução."
 
-"Art. 37
+"Art. 37.
 
-§ 1°
+01 8
 
-**§ 2°** Nos processos em que a Defensoria PUblica atuar, havendo sucumbencia, os valores serao recolhidos ao Tesouro Estadual, fazendo parte do orcamento da propria instituica.o."
+**§ 2°** Nos processos em que a Defensoria Pública atuar, havendo sucumbência, os valores serão recolhidos ao Tesouro Estadual, fazendo parte do orçamento da própria instituição."
 
-"Art. 39. Os subsidios dos membros da Defensoria Publica do Estado de Roraima serao os constantes do Anexo V desta Lei Complementar."
+"Art. 39. Os subsídios dos membros da Defensoria Pública do Estado de Roraima serão os constantes do Anexo V desta Lei Complementar."
 
-"Art. 48.
+"Art. 48
 
-III — receber percentagens ou custas processuais em razao de suas atribuicOes, ressalvadas os honorarios de sucumbencia, de acordo com a legislacao vigente."
+III - receber percentagens ou custas processuais em razão de suas atribuições, ressalvadas os honorários de sucumbência, de acordo com a legislação vigente."
 
-"Art. 59
+"Art. 59.
 
-III — Ao quadro de Cargos Comissionados dos orgaos e servicos auxiliares da Defensoria Publica do Estado, conforme anexo III da Lei Complementar n° 037 de 19 de maio de 2000."
+III - Ao quadro de Cargos Comissionados dos órgãos e serviços auxiliares da Defensoria Pública do Estado, conforme anexo III da Lei Complementar n° 037 de 19 de maio de 2000."
 
-GAB1NETE DO GOVERNADOR PalOcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds O liuro d aste44
+i\*i\* GABINETE DO GOVERNADOR
 
-"AMAZONIA: PATRIMONIO DOS BRASILEIROS"
+Pels: 085 62-63 62 1970 623- 40- Fax 0C5) 6 Centro - Boa Vista - Roraima - Brasil CEP 69.301-380 GOVERNO DE RORAIMA O fitiro é aque
 
-"Art. 68. 0 Subdefensor PUblico-Geral e o Corregedor-Geral da Defensoria PUblica tem status de Secretario Adjunto, com prerrogativas e subsidio equivalentes."
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-**Art. 2°** As despesas decorrentes da aplicacao da presente Lei Complementar correralo por conta da dotacao orcamentaria do Poder Executivo Estadual.
+"Art. 68. O Subdefensor Público-Geral e o Corregedor-Geral da Defensoria Pública têm status de Secretário Adjunto, com prerrogativas e subsídio equivalentes."
 
-**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+**Art. 2°** As despesas decorrentes da aplicação da presente Lei Complementar correrão por conta da dotação orçamentária do Poder Executivo Estadual.
 
-**Art. 4°** Revogam-se as , ri
+**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Palacio Senado zembro de 2001.
+**Art. 4°** Revogam-se as disposições em contrário.
 
-ado d Roraima
+Palácio Senador Hélio Campod-RR, 28 de 2001.
 
-oo 0
+NEUDO RIBEIRO CAMPOS Governador do Estado de Roraima
 
-A4A4 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA flids o aCersou, asteti,
+GABINETE DO GOVERNADOR iiii Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA O Feterra 6 aqui
 
-"Alv1AZONIA: PATRIMONIO DOS BRASILEIROS"
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO V
 
-,.. ...... .. •• •- • • .. .. ... . , , , . . . .. . . ...... ... ... ....
+| CATEGORIA | SUBSIDIO |
+|---|---|
+| Defensor Público de Categoria Especial | 3.025,00 |
+| Defensor Público de 1" Categoria | 2.750,00 |
+| Defensor Público de 2" Categoria | 2.500,00 |
 
-.D.ef.ensor Publico de Categoria Especial 3.025,00 Defensor Publico de P Categoria 2.750,00 Defensor Publico de 2a Categoria 2.500,00
+GABINETE DO GOVERNADOR iiii
 
-GAI3INETE DO GOVERNADOR Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA flids o fitrano- aq ta,
+Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro 6 aqui

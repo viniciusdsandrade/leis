@@ -13,22 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 57, de 03 de setembro de 2024
 
-@ ASSEmBI.EiA LEGisLATivA DO ESTADO DE RORAÍMA liliiii e=uli:!!'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.57/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA EI Roraima
 
-Concede a Comenda Orgulho de Roraima à pessoaque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 57/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA. faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o s;eguintedecreto legislativo:
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela li.esolução n. lO, de 08 de abril de 2009, à magistrada Sissi Marlene Dietrich Schwantes, pela sua dedicação ao próximo, à profissão,serviço público e atuaçãono estadode Roraima coHltraa comlpção eleitoral, se tomando símbolo e referência para a sociedade.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de sessãopara entrega da comenda constante do presente instrumento normativo.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, à magistrada Sissi Marlene Dietrich Schwantes, pela sua dedicação ao próximo, à profissão, serviço público e atuação no estado de Roraima contra a corrupção eleitoral, se tornando símbolo e referência para a sociedade.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaç)ão.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Mastins, 03 de selEembro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil.cone (95)4009-5500/550
+Palácio Antônio Augusto Martins, 03 de setembro de 2024.
 
-ALE-RR na intemet: !!U12$1//al.rr.leg.br/.
+Deputado Estaca SOLDADO SAMPAIO
+
+Presidente da Assen feia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

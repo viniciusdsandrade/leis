@@ -21,7 +21,7 @@ LEI N° 1.781, DE 16 DE JANEIRO DE 2023. Institui o Dia da Defensoria Pública d
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 19** Fica instituído o Dia da Defensoria Pública do Estado de Roraima, a ser celebrado anualmente, no dia 19 de maio.
+**Art. 1º** Fica instituído o Dia da Defensoria Pública do Estado de Roraima, a ser celebrado anualmente, no dia 19 de maio.
 
 **Art. 2°** Fica incluído o Dia da Defensoria Pública do Estado de Roraima no Calendário Oficial de Eventos do Estado de Roraima.
 

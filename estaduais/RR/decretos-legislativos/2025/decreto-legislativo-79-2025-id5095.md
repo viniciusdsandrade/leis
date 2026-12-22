@@ -13,184 +13,200 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 79, de 16 de setembro de 2025
 
-@ 9K ASSEMBI.EiA LEGiSLATivA DO ESTADO DE RORAiMA RllilEoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.079/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Fil Roraima Assembleia Legislativa
 
-Concede a comenda Orgulho de Roraima aos profissionais que atuam na Abordagem Técnica a Tentativas de Suicídio -- Abordagem Humanizada, e dá outras providências.
+DECRETO LEGISLATIVO N. 079/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA íàz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se.guintedecreto legislativo:
+Concede a comenda Orgulho de Roraima aos profissionais que atuam na Abordagem Técnica a Tentativas de Suicídio - Abordagem Humanizada, e : dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos profissionais que amuamna Abordagem Técnica a Tentativas de Suicídio -- Abordagem Humanizada, em reconhecimento à sua relevante contribuição na preservação da vida e na promoção de um atendimento humanizado em situaçõe:sde crise:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Corpo de Bombeiros Militar de Roraima 1 - MAJ Sandra da Salva Menezes;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos profissionais que atuam na Abordagem Técnica a Tentativas de Suicídio - Abordagem Humanizada, em reconhecimento à sua relevante contribuição na preservação da vida e na promoção de um atendimento humanizado em situações de crise:
 
-11- TC BM Alexandre Capelo Alvos; 111- TC BM Leonardo Menezes dos Santos;
+Corpo de Bombeiros Militar de Roraima 1 - MAJ Sandra da Silva Menezes;
 
-IV - TC BM Ruivan da Salva Santos;
+II - TC BM Alexandre Capelo Alves;
+
+II - TC BM Leonardo Menezes dos Santos;
+
+IV - TC BM Ruivan da Silva Santos;
 
 V - MAJ BM Jeferson Debastiani;
 
 VI - MAJ QOCBM Fábio Waisman;
 
-Vll - MAJ BM Fumando Troster Rodrigues Alves;
+VII - MAJ BM Fernando Troster Rodrigues Alves;
 
-Vlll - MAJ BM Paulo Roberto Cruz Travassos; ÍX - CAP BM Eduardo Lemos Ribeiro;
+VIII - MAJ BM Paulo Roberto Cruz Travassos;
+
+IX - CAP BM Eduardo Lemos Ribeiro;
 
 X - TEN BM Samille Oliveira dos Santos;
 
 XI - TEN Marcus Anderson da Rocha Maceió;
 
-Xll - TEN BM Rodrigo Scalabrln;
+XII - TEN BM Rodrigo Scalabrin;
 
-Xlll - TEN BM Hammyson Kennedy Rocha França;
+XIII - TEN BM Hammyson Kennedy Rocha França;
 
-XIV - TEN BM Expedito Gomos Filho;
+XIV - TEN BM Expedito Gomes Filho;
 
-XV - TEN BM Franklene Corrêa Lama;
+XV - TEN BM Franklene Corrêa Lima;
 
 XVI - TEN BM Higor Almeida Sousa;
 
-XVll - TEN BM Mauro Pacheco da Salva;
+XVII - TEN BM Mauro Pacheco da Silva;
 
-XVlll - TEN BM Humberto Alvos Nogueira
+XVIII - TEN BM Humberto Alves Nogueira;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4Ci09-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-@ 9X ASSEMBLEIA i.EGiSLATivA oo ESTADO DE RORAiMA lilãl j3oraima
+ASEM DIA LEGISLATIVA DO ESTADO DE CONSINA O LI Roraima Roraima
 
-XIX - TEN BM CardosSilva de Souza;
+XIX - TEN BM Carlos Silva de Souza;
 
-XX - TEN BM Marcell Otavío Ribeiro dos Reis;
+XX - TEN BM Marcell Otavio Ribeiro dos Reis;
 
 XXI - TEN BM Kennedy Guerra Rodrigues;
 
-XXll - TEN BM Miguel Arcanjo S. deAlbuquerque;
+XXII - TEN BM Miguel Arcanjo S. de Albuquerque;
 
-XXlll - TEN BM RenatoFelix de Lima;
+XXIII - TEN BM Renato Felix de Lima;
 
-XXIV - ST BM Emyster Vigente Handel Gala;
+XXIV - ST BM Emyster Vicente Handel Gaia;
 
 XXV - ST BM Janderson Mendes Albuquerque;
 
-XXVI - SGT BM Carlos Magalhães Uchõa Neto;
+XXVI - SGT BM Carlos Magalhães Uchôa Neto;
 
-XXVll - SGT BM Daniel Rodrigues dos SantosFilho;
+XXVII - SGT BM Daniel Rodrigues dos Santos Filho;
 
-XXVlll - SGT BM Lulas Santos de Sousa;
+XXVIII - SGT BM Lucas Santos de Sousa;
 
-XXIX - SGT QPCBM Kelly Ananda Salva Caetano;
+XXIX - SGT QPCBM Kelly Ananda Silva Caetano;
 
 XXX - SGT Rafael de Souza Pinto;
 
-XXXI - SGT BM Zona Pinheiro Pantoja;
+XXXI - SGT BM Zana Pinheiro Pantoja;
 
-XXXll - SGT BM Amannda Salva Trajano;
+XXXII - SGT BM Amannda Silva Trajano;
 
-XXXlll - SGT BM Claudemir Feitosa Salva;
+XXXIII - SGT BM Claudemir Feitosa Silva;
 
-XXXIV - SGT BM Rafael Lama de Oliveira;
+XXXIV - SGT BM Rafael Lima de Oliveira;
 
-XXXV- SGT BM Hélio Araújo Cameiro Júnior;
+XXXV- SGT BM Hélio Araújo Carneiro Júnior;
 
 XXXVI - SGT BM Anderson Lucena Peixoto;
 
-XXXVll - SGT BM Francisco dos Santos SousaJunior;
+XXXVII - SGT BM Francisco dos Santos Sousa Junior;
 
-XXXVlll- SGT BM Dyego Salva Vilanova;
+XXXVIII - SGT BM Dyego Silva Vilanova;
 
-XIXXIX - SGT BM Antânio Kennedy Araújo Pinto Farias;
+XXXIX - SGT BM Antônio Kennedy Araújo Pinto Farias;
 
-XL - SGT BM Jaqueline de Souza Salva;
+XL - SGT BM Jaqueline de Souza Silva;
 
 XLI - SGT BM Francisca Santos Vieira;
 
-XLll - SGT BM André Luís Maia dos Santos; XLlll - SGT BM Júlio Cezar de Souza Salva;
+XLII - SGT BM André Luís Maia dos Santos;
+
+XLIII - SGT BM Júlio Cezar de Souza Silva;
 
 XLIV - CB BM Clebsonvaldo Pereira Rocha;
 
-XLV - SD BM Elvis Leonardo da Silvo;
+XLV - SD BM Elvis Leonardo da Silva;
 
-XLVI - SD BM Rodrigo Domingos da Salva. Polícia Militar de Roraima
+XLVI - SD BM Rodrigo Domingos da Silva. Polícia Militar de Roraima
 
-XLVll - MAJ PM Antânio Adriano Lopes Salva;
+XLVII - MAJ PM Antônio Adriano Lopes Silva;
 
-XLVlll - MAJ PM Rodrigo Araújo de Magalhães;
+XVIII - MAJ PM Rodrigo Araújo de Magalhães;
 
 XLIX - MAJ PM Francisco Rodrigues;
 
-L - CAP PM Cristiane de SousaLevino;
+L - CAP PM Cristiane de Sousa Levino;
 
-Praça do Celltro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-gX ASSEMBLEIALEGISLATIVADO ESTADO DE RORAIMA HIII! !EII!!a
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RCIANA E Roraima Roraima
 
 LI - CAP PM Marcos Holanda Farias;
 
-Lll - CAP PM Rafael Sirva de Souza;
+LII - CAP PM Rafael Silva de Souza;
 
-Llll - TEN PM José da Concepção Salva;
+LIII - TEN PM José da Conceição Silva;
 
-LIV - SGT PM MarmeloAlexandre BerrosMaia;
+LIV - SGT PM Marcelo Alexandre Barros Maia;
 
 LV - SGT PM Ednarte dos Santos Rodrigues;
 
-LVI - SD PM Safa Cristina Macedo Campos Polícia Civil
+LVI - SD PM Sara Cristina Macedo Campos. Polícia Civil
 
-LVll - AG. PCRR Leocinir Lindiana Berros do Nascimento;
+LVII - AG. PCRR Leocinir Lindiana Barros do Nascimento;
 
-LVlll - APC Odírley Lopes Brandão. Polícia Rodoviária Federal - PRF
+LVIII - APC Odirley Lopes Brandão. Polícia Rodoviária Federal - PRF
 
-LIX - PRF Verõnica Santos de Albuquerque Cisz;
+LIX - PRF Verônica Santos de Albuquerque Cisz;
 
-LX - PROF Bruna Takako CampanerSakazaki;
+LX - PRF Bruna Takako Campaner Sakazaki;
 
 LXI - PRF Uriel Souza Sant'Ana;
 
-LXll - PRF Gabrielle Rocha da Sirva. Exército Brasileiro
+LXII - PRF Gabrielle Rocha da Silva. Exército Brasileiro
 
-LXl11 - 3' SGT EB JeanCarlos Nascimento Lopes;
+LXIII - 3° SGT EB Jean Carlos Nascimento Lopes;
 
-LXIV - SGT EB Júlio Herber Maciel
+LXIV - SGT EB Júlio Herber Maciel. Força Aérea Brasileira
 
-Força Aérea Brasileira
-
-LXV - TEN PSL FAB Adria Thaynara SantosAlmeida;
+LXV - TENPSL FAB Adria Thaynara Santos Almeida;
 
 LXVI - TEN ASS FAB Neilza dos Santos Firmino;
 
-LXVll - TEN ENF FAB Cássia Fortaleza cousa Oliveira;
+LXVII - TEN ENF FAB Cássia Fortaleza Sousa Oliveira;
 
-LXVl11 - 3' SGT FAB Augusto Rodrigues Bueno;
+LXVIII - 3° SGT FAB Augusto Rodrigues Bueno;
 
-LXIX - SGT FAB Herik dos SantosBruto. SAMU
+LXIX - SGT FAB Herik dos Santos Brito. SAMU
 
-LXX - ENF. Mõnica Thaís Macêdo do Nascimento; LXXT - ENF. YsecksonBatista de FrestasFilho; LXXl] - TÉC. ENF. Elisangela SoaresSousa ETSUS
+LXX - ENF. Mônica Thaís Macêdo do Nascimento;
 
-LXXlll - ENF. D'Angela Kotinscki;
+LXXI - ENF. Yseckson Batista de Freitas Filho;
 
-LXXIV - Dr. AlessandroLeipnitz Secretaria Municipal de SegurançaUrbana e Trânsito - SMST
+LXXII - TÉC. ENF. Elisangela Soares Sousa. ETSUS
 
-LXXV - AG. Trânsito Ney Tácio Duarte Brita;
+LXXIII - ENF. D'Angela Kotinscki;
 
-LXXVI - INSP. GCM Amarildo Gomos Santos
+LXXIV - Dr. Alessandro Leipnitz. Secretaria Municipal de Segurança Urbana e Trânsito - SMST
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. cone (95) 4009-5500/5501 ALE-RR na internet: httDs;//al.rr.leg.br/.
+LXXV - AG. Trânsito Ney Tácio Duarte Brito;
 
-@ iyX ASSEMBI.EiA LEGISLA'diva no ESTADO DE RORAiMA lilllãl !=:il1lma
+LXXVI - INSP. GCM Amarildo Gomes Santos.
 
-CAPA - Centro de Atenção Psicossocial
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-LXXVll - Dra. Mana Vualian Ferreira Brita; LXXVlll - ENF. Mauricio Caldart;
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA /=] Roraima
 
-LXXIX - TEC. ENF. Fernando de Macedo Polícia Penal
+CAPS - Centro de Atenção Psicossocial
 
-LXXX - William Henrique Nunes de Fiança.
+LXXVII - Dra. Maria Vualian Ferreira Brito;
 
-Art. 2' A Mesa Diretora adotaráas providências necessáriasà realizztçãode sessão especial para entrega da comenda constante do presente instrumento normativo.
+LXXVIII - ENF. Mauricio Caldart;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+LXXIX - TEC. ENF. Fernando de Macedo. Polícia Penal
 
-Palácio Antõnio Augusto Martins, 16 de setembro de 2025
+LXXX - William Henrique Nunes de França.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da / Ass blela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

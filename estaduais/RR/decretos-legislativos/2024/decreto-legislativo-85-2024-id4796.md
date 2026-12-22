@@ -13,20 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 85, de 18 de dezembro de 2024
 
-© @ yK ASSEMBLEIA LEGISLATIVA no ESTADO DE RORAiMA lilJ;lil 53i.----+ =,,«ü-h--9üa w
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.085/2024
+ASSEMBLEIA LEGISLATIVA
 
-Concede a Comenda Orgulho de Roraima a José Wanderley Andradle Lopes.
+ASSEMBLEIA LEGISLATIVA DORSTADO DE RORAIMA (fIl Roraima
 
-[E:]i:imT::::=::'H:=:nUâ:=::==HT'!ã.::=::;= de 08 d Arte ld F;;a concedida a (l omenda Orgulho de Roraima, criada pela Resolução n. 10,
+DECRETO LEGISLATIVO N. 085/2024
 
-Art. 2' A Mesa Diretora adotará as providênciasnecessáriasà reagi:zação de Sessão Especial para entrega da comenda constante ao presente instrumento normativo.
+Concede a Comenda Orgulho de Roraima a José Wanderley Andrade Lopes.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicas;ão
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Palácio Antânio Augusto Martins, ] 8 de dez:embro de 2024
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, a José Wanderley Andrade Lopes.
 
-DeputacH(estadual SOL$1ãeiÍI) SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-' ;;i;=-
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
+
+FRANCISCO DOS Assinado de forma
+
+digital por FRANCISCO
+
+SAMPAIO:68371764 DOS SANTOS Deputado Estadual SOLADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.840, de 10 de julho de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 protocolo - protocololegislativon@gmail.caiu - Gmail https://inai].goog]e.conymai]/u/0/#inbox/FMfcgzGtwCsLbxzC
 
 Estado d© &eraiiua 'Bma óa@;# k#nõm das br8$@#©3"

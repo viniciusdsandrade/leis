@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 48, de 25 de junho de 2025
 
-® lgil@PiigK ASSEMBI.EiA i.EGlsi,ATAVA no ESTADO DERORAin'iAll:il e !1lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.048/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Fil Roraima
 
-Declara de utilidade ])ública o Grupo Folclórico Coração Carpir;a.
+DECRETO LEGISLATIVO N. 048/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ]iORAINIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública Grupo Folclórico Coração Caipira.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Grupo Folclórico Coração (:aipira, associação privada, sem fins lucrativos, inscrita no CNPJ n. 07.175.864/0001-93.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Grupo Folclórico Coração Caipira, associação privada, sem fins lucrativos, inscrita no CNPJ n. 07.175.864/0001-93.
 
 **Parágrafo único.** Ao Grupo Folclórico Coração Caipira, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, :!5 de junho de 2025
+Palácio Antônio Augusto Martins, 25 de junho de 2025.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (1)5)4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+Deputado Esta dual SOLDADO SAMPAIO
+
+Presidente da Assemb Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

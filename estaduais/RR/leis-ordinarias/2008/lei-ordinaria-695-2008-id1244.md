@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 695, de 31 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dos Brasileiros" |§ •»» «X
 
 LEIN°695 DE 31 DE DEZEMBRODE 2008. | «^

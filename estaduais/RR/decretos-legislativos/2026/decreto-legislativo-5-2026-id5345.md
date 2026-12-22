@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 5, de 28 de abril de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima @ l$!in ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Êq$scfciblciõLeg
 
 DECRETOLEGISLATIVON'005/2026

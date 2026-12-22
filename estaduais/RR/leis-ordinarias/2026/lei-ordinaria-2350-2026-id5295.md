@@ -13,38 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.350, de 05 de março de 2026
 
-Estado de Roraima 'Amazânia: patrimõt'Lio dos brasileiros" LE] N' 2.350,DE 5 DE MARÇO DE 2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sobre a criação da Política Estadual de Inc-3ntivo à Compostagem de Resíduos Orgânicos na Agricultura Familiar e dá outras providências.
+LEI N° 2.350, DE 5 DE MARÇO DE 2026.
 
-O GOVEjiNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segui:nteLei
+Dispõe sobre a criação da Política Estadual de Incentivo à Compostagem de Resíduos Orgânicos na Agricultura Familiar e dá outras providências.
 
-Art. I' Fica instituída a Política Estadual de Incentivo à Campos;tagem de Resíduos Orgânicos na Agricultura Familiar, com o objetivo de promover a utilização sustentável dos resíduos orgânicosprovenientesdo processamentode alimentos na agricultura familiar, visando à melhoria da fertilidade do solo, redução do impacto ambiental e incremento na produção de alimentos.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Para ülns desta Lei, considera-se
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1 - Resíduos Orgânicos: Imateriaisde origem vegetal ou animal que podem ser decompostos por micro-organismos, tais como restos de alimentos, cascas de chitas, verduras, legumes, esterco animal, entre outros;
+**Art. 1°** Fica instituída a Política Estadual de Incentivo à Compostagem de Resíduos Orgânicos na Agricultura Familiar, com o objetivo de promover a utilização sustentável dos resíduos orgânicos provenientes do processamento de alimentos na agricultura familiar, visando à melhoria da fertilidade do solo, redução do impacto ambiental e incremento na produção de alimentos.
 
-11- Compostagem: processo de decomposição biológica dos resíduos orgânicos, conduzido de fomla controlada e aeróbia, visando à obtenção de composto orgânico; 111 - Agricultura Familiar: aquela desenvolvida por pequenos: produtores, flêom predominância de mão de obra fatniliar e utilização de técnicas sustentáveis de produção.
+**Art. 2°** Para fins desta Lei, considera-se:
 
-Art. 3' O Poder Executivo, por meio dos órgãos competentes,deverá:
+1 - Resíduos Orgânicos: materiais de origem vegetal ou animal que podem ser decompostos por micro-organismos, tais como restos de alimentos, cascas de frutas, verduras, legumes, esterco animal, entre outros;
 
-1 - estabelecerdiretrizes e incentivos para a implementação de sistemas de compostagem nas propriedades rurais da agricultura familiar; ' '
+II - Compostagem: processo de decomposição biológica dos resíduos orgânicos, conduzido de forma controlada e aeróbia, visando à obtenção de composto orgânico;
 
-ll-VETADO.
+Il - Agricultura Familiar: aquela desenvolvida por pequenos produtores, com predominância de mão de obra familiar e utilização de técnicas sustentáveis de produção.
 
-111- fomentar a pesquisa e o desenvolvimento de tecnologias adequada.sà compostagem de resíduos orgânicos na agricultura familiar;
+**Art. 3º** O Poder Executivo, por meio dos órgãos competentes, deverá:
 
-IV - estimular parcerias entre os órgãos públicos, organizaçõesda sociedadecivil e iniciativa privada para viabilizar a destilação e o provimento dos resíduos orgânicos.
+1 - estabelecer diretrizes e incentivos para a implementação de sistemas de compostagem nas propriedades rurais da agricultura familiar;
 
-Art. 4' Esta Lei entrará em vigor na data de sua publicação
+11 - VETADO.
 
-Palácio Senador Hélio Campos/]R.R,5 de março de 2026
+III - fomentar a pesquisa e o desenvolvimento de tecnologias adequadas à compostagem de resíduos orgânicos na agricultura familiar;
 
-(assinatura eLetrõ.rica) ANTONIO DENA]UUM Govemador do Estado de Roraima
+IV - estimular parcerias entre os órgãos públicos, organizações : da sociedade civil e iniciativa privada para viabilizar a destinação e o provimento dos resíduos orgânicos.
 
-Documentoassinadocletronicamcntepor Antonio Denarium, Governador do Estado de Roraima, em 05/03/2026, às 21 :42, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 4°** Esta Lei entrará em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço]lUtls:ZZsc!:u:ge)í:blZa111e1111cat informando o código veriHlcador 21'i10926 e o código CRCA31C42CE.
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 21:42, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21410926 e o código CRC A31C42CE
 
 13101.0000345/2026.60 21428323v3

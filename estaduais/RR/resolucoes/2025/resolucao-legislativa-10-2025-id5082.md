@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 10, de 30 de setembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ ASSEMBLEIA LEGISLATIVADO ESTADO DE RORAIMA Roraima Assembleia Legislativa
 
 RESOLUÇÃO LEGISLATIVA N. OI0/2025

@@ -13,70 +13,74 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 40, de 25 de junho de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA lEi'Íil =::=eelE=a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.040/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA \*1] Roraima Assembleia Legislativa
 
-Concedea Comenda Orgulho de Roraima à pessoa que indica e dá outras pi'ovidências.
+DECRETO LEGISLATIVO N. 040/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA ]hz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. I' Fica collcedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n.' 010, de 7 de abril de 2009, pelos relevantesserviçosprestadosao estadode l<orain'ia, a:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-T - Alba Pereira de Oliveira;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n.° 010, de 7 de abril de 2009, pelos relevantes serviços prestados ao estado de Roraima, a:
 
-11- André Faria e Pessoa;
+1 - Alba Pereira de Oliveira;
 
-111- Cada Mana Siqueíra Prudente;
+Il - André Faria e Pessoa;
 
-IV - Daiana Magalhães Lama;
+III - Carla Maria Siqueira Prudente;
+
+IV - Daiana Magalhães Lima;
 
 V - Douglas Ribeiro;
 
 VI - Eder Campos Behnck;
 
-Vll - Eduardo Amorim Lopes;
+VII - Eduardo Amorim Lopes;
 
-Vlll - Elaci Matos da Salva;
+VIII - Elaci Matos da Silva;
 
-X]X - Eneide Pereira De Matos;
+XIX - Eneide Pereira De Matos;
 
-X - Gleuber Henrique Marquei de Oliveira;
+X - Gleuber Henrique Marques de Oliveira;
 
 XI - Huillow Lopes Alves;
 
-Xll - Jerry Feneira Dantas; Xlll - Jogo Eudes de Sousa (Dão);
+XII - Jerry Ferreira Dantas;
+
+XIII - João Eudes de Sousa (Dão);
 
 XIV - José Nogueira de Morais (Nogueira);
 
 XV - Késya Ketlhem Santos Farias;
 
-XVI - Leiniz SoaremGuttier;
+XVI - Leiniz Soares Guttier;
 
-XVll - Mana Aparecida Chaves de Oliveira;
+XVII - Maria Aparecida Chaves de Oliveira;
 
-XVlll - Mana Aparecida de Lacerda (Cada Lacerda);
+XVIII - Maria Aparecida de Lacerda (Cida Lacerda);
 
 XIX - Neidiana Soares de Oliveira Castro;
 
 XX - Paula Adriana de Souza Evangelista;
 
-XXI - Paulo César Reis da Sirva;
+XXI - Paulo César Reis da Silva;
 
-XXll - Samuel Menezes de Andrade;
+XXII - Samuel Menezes de Andrade;
 
-XXlll - Sebastião Raimundo Lopes; e Praçado Centro Cívico, 202 Centro CEP 69301-380- Boa Vista Roraima Brasil. Fine(95)4009-5500/5501 ALE-RR na internet: https://al.rr:!çg:bd
+XXIII - Sebastião Raimundo Lopes; e Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-@@$$gl ASSEMBLEIA LEGisi.ATAVA DO ESTADO nE RORAiMA ÍiFi,Íil Eoraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E Roraima
 
 XXIV - Thiago Fernandes Amorim.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2º** Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçÊio.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 25 de .junho de 2026
+Palácio Antônio Augusto Martins, 25 de junho de 2026.
 
-Roraima
+Deputado Estadual JORGE EVERTON ON ATATATATIA ITTA A Assembleia Legislativa do Estado de Roraima
 
-Praçado Centro Cívico, 202 Centro - CEP 69301 -380 Boa Vista -- Roraima -- Brasil. Fine (95) 41009-5500/5501 ALE-RR na internet: bçlpsl//al.rr.leg.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.350, de 08 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA L[:(=i[SLAT[VA r)(.) ]=ST'.'\DO DE Ro]{.A:Lixa/L \.iilazõitia : rali'iiilânio (Ins 13t'asileii'os: ASSEMBLEIA LEGISLATIVA DE ROGAI MA i'qcrtnlrr
 
 LEI N" 1.350,DE 8 DE NOVEMBRO DE 2019

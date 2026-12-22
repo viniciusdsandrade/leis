@@ -13,34 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.352, de 05 de março de 2026
 
-Estado de Roraima 'Atllazânia: patrin'tanto dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.352, DE 5 DE MARÇO DE 2026
+LEI N° 2.352, DE 5 DE MARÇO DE 2026.
 
-Dispõe sobre a fixação de cartazesexplicativos qtle demonstrema aplicação da Manobra de Heimlich em restaurantes,bares, lanchonetes,praças de alimentação de shopping centers e estabelecimento!; similares.
+Dispõe sobre a fixação de cartazes explicativos que demonstrem a aplicação da Manobra de Heimlich em restaurantes, bares, lanchonetes, praças de alimentação de shopping centers e estabelecimentos similares.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Torna-se obrigatória a afixação de cartazes explicativos em restaurantes, b4Jjes, lanchonetes, praças .de.alimentação de shopping centers e estabelecimentos similares, contendo a aplícá#ão da Manobra de Heimlich, bem como disponibilizando o número do Serviço de Atendimento MóveBde Socorro(Samu)-- 192. ' i;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 1' Entende-se como Manobra de Heimlich a técnica utilizada em casos de emergências;bor '''"''''F'' a provocada por pedaço de comida ou qualquer outro tipo de corpo estranho que dique preso nas yías respiratórias, impedindo a pessoa de respirar. ' ' '
+**Art. 1°** Torna-se obrigatória a afixação de cartazes explicativos em restaurantes, bares, lanchonetes, praças de alimentação de shopping centers e estabelecimentos similares, contendo a aplicação da Manobra de Heimlich, bem como disponibilizando o número do Serviço de Atendimento Móvel: de Socorro (Samu) - 192.
 
-aplicaçãoda Manobm desHeimlich.deverão ser aülxadosem locais visíveis, explicando o passo a passo da
+**§ 1º** Entende-se como Manobra de Heimlich a técnica utilizada em casos de emergência por asfixia provocada por pedaço de comida ou qualquer outro tipo de corpo estranho que fique preso nas vias respiratórias, impedindo a pessoa de respirar.
 
-Art. 2' A não observânciado dispostonestaLei sujeitaráo infrator às;sançõese multãg a serem regulamentadaspelo Poder Executivo. ' '
+**§ 2º** Os cartazes deverão ser afixados em locais visíveis, explicando o passo a passo da aplicação da Manobra de Heimlich.
 
-An.3'VETADO
+**Art. 2°** A não observância do disposto nesta Lei sujeitará o infrator às sanções e multas a serem regulamentadas pelo Poder Executivo.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+**Art. 3°** VETADO
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatu« eletrâ.üca) ANTONIODENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador'do Estado de Roraima, em 05/03/2026, às 21 :42, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no
+Governador do Estado de Roraima
 
-endereço54322 ga)(:!21:1lalilie111ilcar informando o código verificador 21379131 e o código
+sei Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 21:42, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica
 
-13101.0000347/2026.S9 21428366v4
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21379131 e o código CRC 77854322.
+
+13101.0000347/2026.59 21428366v4

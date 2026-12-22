@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 579, de 29 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tx^AA^ H$\dt< V-tVOb
 
 'Amazônia: Patrimônio dos Brasileiros'

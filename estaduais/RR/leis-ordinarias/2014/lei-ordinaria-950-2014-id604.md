@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 950, de 09 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fiSSBREIA LE6ISLATWR / RORfilHfl 18-JÍW-28M 89:58 006074 1/2
 
 LEIN° 950 DE 9 DE JANEIRO DE 2014

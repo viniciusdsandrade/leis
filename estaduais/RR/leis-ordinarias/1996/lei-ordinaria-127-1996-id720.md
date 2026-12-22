@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 127, de 22 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V S 000497 m\*»t9u GOVERNO DO ESTADO DE RORAIMA pr>nTr>nn, ~
 
 LEIN° 127/96 de 22 de maio de 1996.

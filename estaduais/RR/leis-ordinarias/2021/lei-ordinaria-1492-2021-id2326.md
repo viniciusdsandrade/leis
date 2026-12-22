@@ -13,90 +13,100 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.492, de 04 de agosto de 2021
 
-Estado de Roraima 'Atitazânia: patrirrtânio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.492DE4DEAGOSTODE2021
+LEI N° 1.492 DE 4 DE AGOSTO DE 2021
 
-Dispõe sobre as políticas de valorização ao serviço voluntário no âmbito do Estado de Roraima.
+Dispõe sobre as políticas de valorização ao serviço voluntário no âmbito do Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. I' Fica instituída a Política Estadual de Incentivo ao Serviço Voluntário no âmbitodo Estado de Roraima, com as seguintesfinalidades:
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-1 - promover o voluntariado de forma articulada entre o Govemo, as organizaçõesda sociedade civil e o setor privado;
+**Art. 1°** Fica instituída a Política Estadual de Incentivo ao Serviço Voluntário, no âmbito do Estado de Roraima, com as seguintes finalidades:
 
-11 incentivar o engajamento social e a pal-ticipação cidadã em ações transformadoras da sociedade;
+I - promover o voluntariado de forma articulada entre o Governo, as organizações da sociedade civil e o setor privado;
 
-111- reconheceros serviços voluntários realizados por pessoasfísicas, por meio de instituições sem fins lucrativos, com objetivo de promover açõesvalorosasde naturezacívica, cultural, educacional, científica, recreativa ou de assistênciasocial;
+II - incentivar o engajamento social e a participação cidadã em ações transformadoras da sociedade;
 
-IV - promover a integração e o desenvolvimento de uma basede dados e de estatísticasa respeito da atividade voluntária no Estado; e
+III - reconhecer os serviços voluntários realizados por pessoas físicas, por meio de instituições sem fins lucrativos, com objetivo de promover ações valorosas de natureza cívica, cultural, educacional, científica, recreativa ou de assistência social;
 
-V - dar visibilidade a projetos e a voluntários de destaqueno Estado
+IV - promover a integração e o desenvolvimento de uma base de dados e de estatísticas a respeito da atividade voluntária no Estado; e
 
-Art. 2' Pala fins do dispostonesta Lei, considera-seatividade voluntária a inciativa não remunerada de pessoasfísicas, isolada ou conjuntamente, prestada a pessoasfísicas, a órgãos ou a entidades da administraçãopública ou privada sem âlns lucrativos, com objetivo de promover ações vaporosasdc natureza cívica, cultural, educacional, científica, recreativa ou dc assistência social a pessoas, visando bencnciar, transformar a sociedade e defender os direitos humanos e dos animais.
+V - dar visibilidade a projetos e a voluntários de destaque no Estado.
 
-Art. 3' As açõesda política estadualde incentivoao serviçovoluntárioobservarãos segumtes princípios:
+**Art. 2°** Para fins do disposto nesta Lei, considera-se atividade voluntária a inciativa não remunerada de pessoas físicas, isolada ou conjuntamente, prestada a pessoas físicas, a órgãos ou a entidades da administração pública ou privada sem fins lucrativos, com objetivo de promover ações valorosas de natureza cívica, cultural, educacional, cientifica, recreativa social a pessoas, visando beneficiar, transformar a sociedade e defender os direitos humanos e dos animais.
 
-1- cidadania; ASSEMBLEIA LEGISLATIVA DE RORAiM'\ SUPF:RiNTENDÊNCIALEGISLAI'lVA 11- fratemidade
+**Art. 3º** As ações da política estadual de incentivo ao serviço voluntário observarão os seguintes princípios:
 
-111- solidariedade;
+1 - cidadania; ASSEMBLEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA
 
-IV - dignidadedapessoahumana;
+II - fraternidade; PROTOCOLO LEGISLATIVO (Recebido em 04.08:2021 às 18 10 mrs
+
+III - solidariedade;
+
+IV - dignidade da pessoa humana;
 
 V - complementaridade;
 
-VI - transparência
+VI - transparência.
 
-Art. 4' Ficam reconhecidos, no âmbito do Estado de Roraima, os trabalhos prestados por voluntários, por meio de instituições sem fins lucrativos, que visem, por ação voluntária social, prestar serviços à Sociedade Roraimense, com o Único objetivo de formar cidadãos líderes, proativos, preocupados com o próximo e com seumeio, bem como aquandoem favor dos direitos dos animais.
+**Art. 4º** Ficam reconhecidos, no âmbito do Estado de Roraima, os trabalhos prestados por voluntários, por meio de instituições sem fins lucrativos, que visem, por ação voluntária social, prestar serviços à Sociedade Roraimense, com o único objetivo de formar cidadãos líderes, proativos, preocupados com o próximo e com seu meio, bem como atuando em favor dos direitos dos animais.
 
-Art. 5' Para os Hlnsdispostos nesta Lci, considera-se instituição de serviço voluntário todas as instituições sem âns lucrativos que comprovem a execução de atividades sociais, culturais, educacionais, cientíÊlcas, recreativas, ou de assistência à pessoa ou a animais, tendo por objetivo formar cidadãos líderes, proativos, atuantes com experiências de lü-note-decisões,por meio do serviço voluntário, vedado o recebimento de qualquer remuneração.
+**Art. 5°** Para os fins dispostos nesta Lei, considera-se instituição de serviço voluntário todas as instituições sem fins lucrativos que comprovem a execução de atividades sociais, culturais, educacionais, científicas, recreativas, ou de assistência à pessoa ou a animais, tendo por objetivo formar cidadãos líderes, proativos, atuantes com experiências de limite-decisões, por meio do serviço voluntário, vedado o recebimento de qualquer remuneração.
 
-Art. 6' A Secretariado Trabalho e Bem-Estar Social - SETRABES será responsávelpor captar informações em instituições prestadorasde serviços voluntários, formando uma base de dados de instituições e voluntários que estalam efetivamente atuando por meio delas, há mais seis meses, para a criação do Cadastro Estadual de Voluntários - CEV. que será disponibilizado para consulta pública em endereço eletrõnico de fácil acesso.
+**Art. 6º** A Secretaria do Trabalho e Bem-Estar Social - SETRABES será responsável por captar informações em instituições prestadoras de serviços voluntários, formando uma base de dados de instituições e voluntários que estejam efetivamente atuando por meio delas, há mais seis meses, para a criação do Cadastro Estadual de Voluntários - CEV, que será disponibilizado para consulta pública em endereço eletrônico de fácil acesso.
 
-$ 1' Para fins de cadastrainentodas instituições no CEV. deverá ser comprovada a sua criação, por meio de apresentaçãode cópia da ata da assembleia de fundação e eleição da atual diretoria e do estatuto devidamente registrado em cartório.
+**§ 1°** Para fins de cadastramento das instituições no CEV, deverá ser comprovada a sua criação, por meio de apresentação de cópia da ata da assembleia de fundação e eleição da atual diretoria e do estatuto devidamente registrado em cartório.
 
-$ 2' Para fins de cadastramento de voluntários, deverá ser comprovada a data de admissão ou de posse como associadoà instituição, exigindo-se, para inclusão no CEV. dentre outros requisitos, que seja pessoade boa índole e esteja em plena atuação há mais de seis meses.
+**§ 2°** Para fins de cadastramento de voluntários, deverá ser comprovada a data de admissão ou de posse como associado à instituição, exigindo-se, para inclusão no CEV, dentre outros requisitos, que seja pessoa de boa índole e esteja em plena atuação há mais de seis meses.
 
-$ 3' Após a criação do banco de dados, caberá às instituições de serviços voluntários o envio de relatórios semestraispara atualizaçãodo sistema,inserindo-seos novos voluntários e se excluindo os ntativos .
+**§ 3º** Após a criação do banco de dados, caberá às instituições de serviços voluntários o envio de relatórios semestrais para atualização do sistema, inserindo-se os novos voluntários e se excluindo os inativos.
 
-Art. 7' Os voluntárioscadastradosno CEV serãoidentificadospor meio da Carteirade Identificação do Voluntário - CIV. expedida pela Secretaria do Trabalho e Bem-Estar Social - SETRABES, com prazo renovável a cada ano, a partir da data de expedição, que deverá constar as seguintes informações:
+**Art. 7°** Os voluntários cadastrados no CEV serão identificados por meio da Carteira de Identificação do Voluntário - CIV, expedida pela Secretaria do Trabalho e Bem-Estar Social - SETRABES, com prazo renovável a cada ano, a partir da data de expedição, que deverá constar as seguintes informações:
 
-1- nome completo, CPF, RG e data de nascimento;
+1 - nome completo, CPF, RG e data de nascimento;
 
-11- foto 3x4 recente;
+II - foto 3x4 recente;
 
-111- nome e CNPJ da instituição de serviço à qual o voluntário esteja vinculado;
+III - nome e CNPJ da instituição de serviço à qual o voluntário esteja vinculado;
 
-TV - data de admissão na instituição; e
+IV - data de admissão na instituição; e
 
-V data de expedição e validade da CIV.
+V - data de expedição e validade da CIV.
 
-##### Seção l Do benefício da meia-entrada no âmbito do Estadode Roraima
+##### Seção I Do benefício da meia-entrada no âmbito do Estado de Roraima
 
-Art. 8' Os voluntários devidamentecadastradosno CEV terão direito ao beneficio da meia-entrada, nos mesmos termos da Lei 12.993/13, para acesso a salas de cinema, cineclubes, teatros, cspetáculos musicais e circenses e eventos educativos, esportivos, de lazer e de entretenimento,no âmbito do Estado de Roraima, promovidos por quaisquer entidades e realizados em estabelecimentos públicos ou particulares, mediante a apresentação da CTV. no momento da aquisição do ingresso e do acessoao local de realização do evento
+**Art. 8º** Os voluntários devidamente cadastrados no CEV terão direito ao benefício da meia-entrada, nos mesmos termos da Lei 12.993/13, para acesso a salas de cinema, cineclubes, teatros, espetáculos musicais e circenses e eventos educativos, esportivos, de lazer e de entretenimento, no âmbito do Estado de Roraima, promovidos por quaisquer entidades e realizados em estabelecimentos públicos ou particulares, mediante a apresentação da CIV, no momento da aquisição do ingresso e do acesso ao local de realização do evento.
 
-##### Seção ll Da isenção do pagamento de taxas de inscrição em concursos públicos promovidos pela Administração Pública Estadual
+##### Seção II
 
-Art. 9' Serão isentos do pagamento de taxa de inscrição, em concursos públicos para provimento de cargo efetivo ou temporário, bem como em processosseletivos simplinlcadospromovidos pela Administração Pública Estadual direta e indireta, os voluntários devidamentecadastradosno CEV. mediante apresentação de CIV com prazo dc validade atualizado.
+Da isenção do pagamento de taxas de inscrição em concursos públicos promovidos pela Administração Pública Estadual
 
-##### Seção lll Da utilização do CEV como critério de desempate em concursos públicos promovidos pela Administração Pública Estadual
+**Art. 9°** Serão isentos do pagamento de taxa de inscrição, em concursos públicos para provimento de cargo efetivo ou temporário, bem como em processos seletivos simplificados promovidos pela Administração Pública Estadual direta e indireta, os voluntários devidamente cadastrados no CEV, mediante apresentação de CIV com prazo de validade atualizado.
 
-**Art. 10.** Em consonância com o disposto no artigo 18, inciso 1, do Decreto Federal n. 9.906, de 9 de julho de 2019, as horas de atividade voluntária constantes no CEV poderão ser utilizadas como critério de desempateem concursospúblicos para provimento de cargo efetivo ou temporário ou em processoseletivo simplificado promovidos pela Administração Pública Estadual direta e indireta, desde que expressamente previsto em edital.
+##### Seção III
+
+Da utilização do CEV como critério de desempate em concursos públicos promovidos pela Administração Pública Estadual
+
+**Art. 10.** Em consonância com o disposto no artigo 18, inciso I, do Decreto Federal n. 9.906, de 9 de julho de 2019, as horas de atividade voluntária constantes no CEV poderão ser utilizadas como critério de desempate em concursos públicos para provimento de cargo efetivo ou temporário ou em processo seletivo simplificado promovidos pela Administração Pública Estadual direta e indireta, desde que expressamente previsto em edital.
 
 ##### Seção IV Disposições Finais
 
-**Art. 11.** Fica instituído no Calendário OÊlcial do Estado de Roraima, o Dia do Voluntário a ser comemorado anualmente no dia 5 de dezembro.
+**Art. 11.** Fica instituído no Calendário Oficial do Estado de Roraima, o Dia do Voluntário a ser comemorado anualmente no dia 5 de dezembro.
 
-**Art. 12.** O Poder Executivo regulamentaráesta Lei no que couber, no prazo de 90 dias, a contarda data de sua publicação.
+**Art. 12.** O Poder Executivo regulamentará esta Lei no que couber, no prazo de 90 dias, a contar da data de sua publicação.
 
 **Art. 13.** Esta Lei entra em vigor na data de sua publicação, revogando-se quaisquer disposições em contrário.
 
-Palácio Senador Hélio Campos/RR, 4 de agosto de 2021
+Palácio Senador Hélio Campos/RR, 4 de agosto de 2021.
 
-(.assinatura eLetrâtücah ANTONIO DENARIUM Governadordo Estadode Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estadode Roraima, em 04/08/2021, às 13:17, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço])Ui)S:ZZSgLUga)!:bdalilenlilç© infomlando o código veriflcador 2555416e o código CRC 2A7A5480.
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 04/08/2021, às 13:17, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2555416 e o código CRC 2A7A5480.
 
 13101.0002922/2021.43 2584043v2

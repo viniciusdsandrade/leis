@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.259, de 12 de março de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1259 DE 12 DE MARÇO DE 2018.
 
 Altera os Anexos C e I da Lei Estadual n° 925, de 13 de setembro de 2013, referente à nomenclatura e às atribuições dos cargos em comissão do Quadro de Pessoal do Mini$tMo Público de Contas do Estado de Roraima.

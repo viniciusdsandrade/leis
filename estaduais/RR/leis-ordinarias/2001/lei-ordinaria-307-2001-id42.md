@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 307, de 10 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 307 de 10 de DEZEMBRO de 2001
 
 "Altera dispositivos da Lei n° 232, de 30 de setembro de 1999, que criou o Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI e o Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI e dá outras providências."

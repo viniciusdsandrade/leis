@@ -13,40 +13,46 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 83, de 18 de dezembro de 2024
 
-® @ yI ASSEMBLEIA I.EGISI.AVIVA DO ESTADO DE RORAIMA HII:II =1==Ima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjtETOLEGISLATIVO N.083/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa — O fartou do =.
 
-Concede a Comenda Orgulho dle Roraima às pessoas queindica.
+DECRETO LEGISLATIVO N. 083/2024
 
-PlenáriA,ASvE.MBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo legislativo ç çu, presidente aa Assembleia Legislativa, promulgo o seguinte decreto
+Concede a Comenda Orgulho de Roraima às pessoas que indica.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, às pessoasabaixo relacionadas, pelos relevantes serviç-osprestados no fortalecimento do Sistemade Garantia dos Direitos da Criança e do Adolescent:e,ao longo dos 31 anos de existência do Conselho Estadual dos Direitos da Criança e do /\dolescente de Roraima (CEDCAR):
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1-1vone Pinheiro Salucci;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados no fortalecimento do Sistema de Garantia dos Direitos da Criança e do Adolescente, ao longo dos 31 anos de existência do Conselho Estadual dos Direitos da Criança e do Adolescente de Roraima (CEDCAR):
 
-11- André Lulas de Souza Paz; 111- Rosé Souza e Salva;
+1 - Ivone Pinheiro Salucci;
 
-IV - Roberto Paulo da Salva Santos;
+Il - André Lucas de Souza Paz;
+
+III - Rose Souza e Silva;
+
+IV - Roberto Paulo da Silva Santos;
 
 V- Paulo Thadeu Franco das Neves;
 
-VI - lona Santos;
+VI - lana Santos;
 
-Vll - JeanFariasda Costa;
+VII - Jean Farias da Costa;
 
-Vlll - Hugo AdermesBorici Vissotto;
+VIIl - Hugo Adermes Borici Vissotto;
 
 IX - Gardenya Vieira Nascimento;
 
-X - Atener Ambrósio da Salva
+X - Atener Ambrósio da Silva.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de SessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 18 de dezembro de 2024 FRANCISCODOS l Assinado de forma SANTOS ,Ã,digita l por FRANCISCO SAMPAI0:68371 76420 ..DOS SANTOS
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024. FRANCISCO DOS Assinado de form SANTOS digital por FRANCISC SAMPAID 6837176420 00% SANTOS
 
-DeputadoEstadualSÕEWIX$Õ:gAMPAiO Presidente da Assembleia Legislativa do Estado de Roraima
+Deputado Estadual SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/550 1 .4LE-RR na intemet: !2üns;ZZa!:n, lea,br/
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

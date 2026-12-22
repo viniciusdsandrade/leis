@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.242, de 05 de março de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazônia: Patrimônio dos Brasileiros
 
 LEI N° 1242, DE 05 DE MARÇ DE 2018

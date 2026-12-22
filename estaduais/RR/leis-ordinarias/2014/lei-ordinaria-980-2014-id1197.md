@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 980, de 10 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros'
 
 Altera dispositivo da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores efetivos do Ministério Público do Estado de Roraima e dá outras providências.

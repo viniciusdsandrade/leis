@@ -13,52 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.800, de 08 de fevereiro de 2023
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima 4ê Pnlblqiêl.:eal$1Piiv
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.800,DE 08 DE FEVEREIRO DE 2023
+LEI N° 1.800, DE 08 DE FEVEREIRO DE 2023
 
-Cria o mecanismo de segurança para os motoristas de aplicativos de transporte de passageiros,no âmbito do estado de Roraima.
+Cria o mecanismo de segurança para os motoristas de aplicativos de transporte de passageiros, no âmbito do estado de Roraima.
 
-Faço saber que a ASSEMBLEIA LEG]SLAT]VA ])O ESTADO DE RORAIMIA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual, sancionou e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual, sancionou e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
-Art. I' Ficam as empresas de aplicativos de transporte de passageiros obrigadas a cadastrar seus usuários com anexação das seguintes infollnações: l Carteira de Identidade ou Habilitação emitida há menos de 5 (cinco) anos;
+**Art. 1°** Ficam as empresas de aplicativos de transporte de passageiros obrigadas a cadastrar seus usuários com anexação das seguintes informações:
 
-11 CPF, caso não haja o número nos documentos de identificação;
+1- Carteira de Identidade ou Habilitação emitida há menos de 5 (cinco) anos;
 
-111-- endereço residencial;
+II - CPF, caso não haja o número nos documentos de identificação;
 
-IV -- foto atualizada do usuário
+III - endereço residencial;
 
-$ 1' As empresas administradoras dos aplicativos deverão coloca nos cadastros a opção divergência de gênero,para que os usuários possam informar o nome social e enviar a foto atual, pa'a que não haja conflito de identificação por parte do motorista de aplicativo.
+IV - foto atualizada do usuário.
 
-$ 2' Os documentos somentepoderão ser aceitas se estiverem legíveis
+**§ 1°** As empresas administradoras dos aplicativos deverão colocar nos cadastros a opção divergência de gênero, para que os usuários possam informar o nome social e enviar a foto atual, para que não haja conflito de identificação por parte do motorista de aplicativo.
 
-$ 3' Os usuários somente poderão usar os aplicativos após o envio das infomlações previstas nos incisos l a IV deste artigo.
+**§ 2°** Os documentos somente poderão ser aceitos se estiverem legíveis.
 
-Art. 2' Os motoristas de aplicativo devem ter acessoà foto do passageirono momento em que aceitaem a comida.
+**§ 3°** Os usuários somente poderão usar os aplicativos após o envio das informações previstas nos incisos I a IV deste artigo.
 
-Art. 3' Para o devido cumprimento da Lei Federal n' 13.709/2018, que criou a Lei Geral de Proteção de Dados Pessoais,o usuário deverá pemiitir o uso da sua imagem pelo aplicativo somente para que o motorista identiHlque.
+**Art. 2°** Os motoristas de aplicativo devem ter acesso à foto do passageiro no momento em que aceitarem a corrida.
 
-Art. 4' Os motoristas de aplicativo ficam desobrigados de transportar passageiros quando o solicitante do serviço não for o passageiro identiülcado na foto.
+**Art. 3º** Para o devido cumprimento da Lei Federal n° 13.709/2018, que criou a Lei Geral de Proteção de Dados Pessoais, o usuário deverá permitir o uso da sua imagem pelo aplicativo somente para que o motorista identifique.
 
-Art. 5' Os descumprimentos acarretarão em;
+**Art. 4º** Os motoristas de aplicativo ficam desobrigados de transportar passageiros quando o solicitante do serviço não for o passageiro identificado na foto.
 
-1--advertência;
+**Art. 5º** Os descumprimentos acarretarão em;
 
-11 multa de l (um) mil UFIRs a cadareincidência;
+1- advertência;
 
-$ 1' O valor arrecadado com as multas deverá ser revertido para Fundo Estadual de Defesa do Consumidor -- FEDC.
+II - multa de 1 (um) mil UFIRs a cada reincidência;
 
-Praça do Centro Cívico, 202 Centro -- Fine (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: WWWiêllEilÊÊJ)r
+§ 1°O valor arrecadado com as multas deverá ser revertido para Fundo Estadual de Defesa do Consumidor - FEDC.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
-R] Roraima 4 $pmbigl l.pql !p lv 8 11#o tl# P9P
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
-Art. 6' O poder público regulamentará a presente lei, a âlm de possibilitar a sua devida execução.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assombiaia Leglslativa
 
-Alt. 7' Esta lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
+**Art. 6º** O poder público regulamentará a presente lei, a fim de possibilitar a sua devida execução.
 
-Palácio Antânio Augusto Martins, 08 de fevereiro de 2023
+**Art. 7°** Esta lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
 
-Praçado CentroCívico, 202 -- Centro Fine (95) 3623-1395 Telefax(95) 3224-7777 CEP 69309-380 Boa Vista Rorairna -- Brasil -- ALE na Intemet: $ãê$ili©âliil11:!êgilâil
+Palácio Antônio Augusto Martins, 08 de fevereiro de 2023.
+
+Presidente Deputado da Assembleia, Estadual egislativa do SOLDADO Estado SAMPAIO de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.m.les.br

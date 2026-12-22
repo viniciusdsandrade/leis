@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 843, de 18 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /
 
 GOVERNO DE RORAIMA \_. \_\_ ,, Trt "Amazônia: Patrimônio dos Brasileiros"

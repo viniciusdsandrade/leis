@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 46, de 24 de junho de 2025
 
-l$ããhn ASSEMBLEIA LEclsLAnvA DO ESTADO UE RORAiMA H:il ===lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.046/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE MORA DI Roraima Roraima Assembleia Legislativ
 
-Concede a Comenda Orgulho de Roraima ao professor de jiu-jítsu e agente de Polícia Civil, Elton Castro Rodei!!ues,e dá outras providências.
+DECRETO LEGISLATIVO N. 046/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAI)/IA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima ao professor de jiu-jitsu e agente de Polícia Civil, Elton Castro Rodrigues, e dá outras
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, ao professorde jiu-jítsu e agentede Polícia (l:ivil, Elton Castro Rodrigues. Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normeltivo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua public.ação.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao professor de jiu-jítsu e agente de Polícia Civil, Elton Castro Rodrigues.
 
-Palácio Antânio Augusto Martins, 2zf de junho de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraima Brasil. Fome(95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.leg.br/.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 24 de junho de 2025.
+
+Deputado lotady SOLDADO SAMPAIO
+
+Presideme da Assenta Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

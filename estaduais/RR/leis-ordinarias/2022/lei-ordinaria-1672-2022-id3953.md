@@ -13,191 +13,197 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.672, de 27 de abril de 2022
 
-A$SEbÍBLEIA LE(}i$LATIVA DO ESTADO.DERO!!ALMA ,hlüazãlâãa:: Piçlfiitiõ! âodo BHsãt8ifiM'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-g.SKamb; t: LJ gi.dativü
-
-HEIN'1.672,DE27DE ABRIL DE2022
+LEI N° 1.672, DE 27 DE ABRIL DE 2022
 
 Dispõe sobre o Plano de Cargos, Carreira e Remuneração dos Trabalhadores em Educação Básica do Estado de Roraima, e dá outras providências.
 
-A ASSEMBLEIA LEGISLATlyA DO ESTADO DE RORAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-CAPÍTULOS DAS DISPOSIÇÕESPRELIMINARES
+CAPÍTULO 1 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. I' Esta lei institui o Plano de Cargos, Carreiras e Remuneraçõesdos Trabalhadoresem Educação Básica do Estado de Roraima, e dá outras providências
+**Art. 1°** Esta lei institui o Plano de Cargos, Carreiras e Remunerações dos Trabalhadores em Educação Básica do Estado de Roraima, e dá outras providências.
 
-**Parágrafo único.** O Regime Jurídico dos Servidores de que trata o caput deste artigo é o instituído pela Lei Complementar n' 053, de 31 de dezembro de 2001.
+**Parágrafo único.** O Regime Jurídico dos Servidores de que trata o caput deste artigo é o instituído pela Lei Complementar n° 053, de 31 de dezembro de 2001.
 
-##### Seção l Dos Objetivos e Princípios
+##### Seção I Dos Objetivos e Princípios
 
-Carreiras e Remunerações dos
+**Art. 2º** São objetivos e princípios do Plano de Cargos, Carreiras e Remunerações dos Trabalhadores em Educação Básica do Estado de Roraima:
 
-Art. 2' São objetivos e princípios do Plano de Cargos, Trabalhadores em Educação Básica do Estado de Rorailna:
+1 - proporcionar o desenvolvimento profissional do servidor na carreira, com base na igualdade de oportunidades, no mérito funcional, na qualificação profissional e no esforço pessoal;
 
-1 - proporcionar o desenvolvimentoprofissional do servidor na carreira, com basena igualdade de oportunidades,no mérito funcional, na qualificação profissional e no esforço pessoal;
+Il - instituir perspectivas de mobilidade dos servidores na respectiva série de classes e referências, mediante progressão horizontal e vertical;
 
-11- instituir perspectivasde mobilidade dos servidores na respectiva série de classese ref'erências. mediante progressão horizontal e vertical;
+III - motivar o servidor à prestação de serviços públicos de excelência mediante o reconhecimento com valorização profissional e remuneratória condizente com os resultados alcançados;
 
-111 - motivar o servidor à prestaçãode serviços públicos de excelência mediante o reconhecimento com valorização profissional e remtmeratória condizente com os resultados alcançados;
+IV - possibilitar o desenvolvimento profissional do servidor, mediante processos de qualificação profissional, estimulando-o a assumir os desafios na prática de suas atribuições;
 
-IV - possibilitar o desenvolvimento profissional do servidor, mediante processos de qualificação profissional, estimulando-o a assumir os desafios na prática de suasatribuições;
+V - organizar o escalonamento dos cargos tendo em vista a complexidade das atribuições, os graus de responsabilidade e de experiências profissionais requeridos e demais condições e requisitos específicos, exigíveis para o desempenho das respectivas atribuições;
 
-V - organizar o escalonamentodos cargos tendo em vista a complexidade das atribuições, os graus de responsabilidade e de experiências profissionais requeridos e demais condições e requisitos íficos, exigíveis pala o desempenhodas respectivas atribuições;
+VI - instituir um sistema de retribuição reunindo cargos em grupos específicos, de acordo com o nível de escolaridade e o grau de complexidade das suas atribuições, por intermédio de escalas de vencimentos, compostas de classes e referências.
 
-VI - instituir um sistema de retribuição reunindo cargos em grupos específicos, de acordo com o nível de escolaridade e o grau de complexidade das suas atribuições, por intennédio de escalasde vencimentos, compostas de classese referências.
+##### Seção II Dos Conceitos
 
-##### Seção ll Dos Conceitos
+**Art. 3º** Para os fins da implantação e implementação do Plano de Cargos, Carreiras e Remunerações dos Trabalhadores em Educação Básica do Estado de Roraima, considera-se:
 
-e
+"Amazonia: Patrimônio dos Brasileiros" Roraima Assemblera Legistativa - (star 183442
 
-Art. 3' Para os fins da implantação e implementação do Plano de Calços, Carreiras Remuneraçõesdos Trabalhadores em Educação Básica do Estado de Roraima, considera-se: .orajma E-mail: superintendencialegislativarr(@hotmail.com Fone (95) 4009-5650 -- site: !!Ep$;ZZa!:!.!.:!çg:j2d
+1 - Cargo Público: conjunto de atribuições e responsabilidades acometidas a um servidor que tem como características essenciais a sua criação por lei, denominação própria e pagamento pelos cofres do Estado;
 
-ASSEh'ÍBI,EIA LEGISLATIVA DO ESTADO.DE RORAIMA A ll zàl!] : P !fi:i $ 11õ ilü BrnsÍicãlos
+II - Cargo de Provimento Efetivo: é aquele para o qual o correspondente provimento exige aprovação em concurso público de provas ou de provas e títulos, sendo escalonado em classes de mesma natureza funcional;
 
-a$&$#mbl8ç2LJe@içÍãtiV'ü B%':bCf
+III- Cargo em Extinção: o cargo de provimento efetivo pertencente a uma série de classes e referências para o qual não haverá novo ingresso;
 
-1 - Cargo Público: conjunto de atribuições e responsabilidades acometidas a um servidor que tem como característicasessenciaisa sua criação por lei, denominaçãoprópria e pagamentopelos cofres do Estado;
-
-11 - Cargo de Provimento Efetivo: é aquele para o qual o correspondenteprovimento exige aprovação em concurso público de provas ou de provas e títulos, sendo escalonado em classesde mesmanaturezafuncional;
-
-111-Cargo em Extinção: o cargo de provimento efetivo pertencentea uma série de classese referências para o qual não haverá novo ingresso;
-
-IV - Quadro de Pessoal da Rede Pública Estadual de Educação Básica do Estado de Roraima: é constituído de servidores efetivos ocupantesde cargos integrante deste PCCR, observandoos requisitos de escolaridade e experiência para o correspondente exercício;
+IV - Quadro de Pessoal da Rede Pública Estadual de Educação Básica do Estado de Roraima: é constituído de servidores efetivos ocupantes de cargos integrante deste PCCR, observando os requisitos de escolaridade e experiência para o correspondente exercício;
 
 V - Vencimento Básico: retribuição pecuniária, criada por lei, devida ao servidor público pelo efetivo exercício do cargo, em conformidade com a Tabela Financeira;
 
-VI - Série de Classes: escalonamentodentro da estrutura de carreira que agrupa cargos do mesmo grau de atribuições, responsabilidadese qualificação profissional, identificado pelasletras A, B, C,De E;
+VI - Série de Classes: escalonamento dentro da estrutura de carreira que agrupa cargos do mesmo grau de atribuições, responsabilidades e qualificação profissional, identificado pelas letras A, B, C, D e E;
 
-Vll - Referência: posição distinta na faixa de vencimento básico, dentro de cada classe, identiülcada por algarismos de l a 7, correspondente ao posicionamento horizontal em conformidade com a Tabela Financeira;
+VII - Referência: posição distinta na faixa de vencimento básico, dentro de cada classe, identificada por algarismos de 1 a 7, correspondente ao posicionamento horizontal em conformidade com a Tabela Financeira;
 
-Vlll - Sistemade Avaliação de Desempenho- SAD: o sistemageral de gestãode pessoasdo PCCR, com a finalidade de gerir e analisamos resultados aferidos nas avaliações dos servidores efetivos, no exercício de suas funções, segundo parâmetros estabelecidos em lei;
+VIII - Sistema de Avaliação de Desempenho - SAD: o sistema geral de gestão de pessoas do PCCR, com a finalidade de gerir e analisar os resultados aferidos nas avaliações dos servidores efetivos, no exercício de suas funções, segundo parâmetros estabelecidos em lei;
 
 IX - Subsistema de Avaliação Especial de Desempenho - SAED: sistema descentralizado de aplicação e de implementação da Avaliação Especial de Desempenho - AED do servidor efetivo em estágio probatório para aquisição de estabilidade, segundo parâmetros estabelecidos em lei;
 
-EU :=1'1 liüiXI G:B,IBlllã::llBi$ aquisição da mobilidade funcional, progressãohorizontal e vertical;
+X - Subsistema de Avaliação Periódica de Desempenho - SAPD: sistema descentralizado de aplicação e implementação da Avaliação Periódica de Desempenho - APD destinada a avaliar o desempenho do servidor efetivo estável no exercício de suas funções, de modo a habilitá-lo à aquisição da mobilidade funcional, progressão horizontal e vertical;
 
-XI - Progressão Horizontal: é a passagemdo servidor efetivo estável para a referência seguinte, por tempo e avaliação periódica de desempenho;
+XI - Progressão Horizontal: é a passagem do servidor efetivo estável para a referência seguinte, por tempo e avaliação periódica de desempenho;
 
-Xll - ProgressãoVertical: é a passagemdo servidor efetivo estávelparaa referênciainicial da classe' seguinte da correspondentesérie de classes, por tempo e mediante habilitação em procedimento de avaliação periódica de desempenho
+XII - Progressão Vertical: é a passagem do servidor efetivo estável para a referência inicial da classe seguinte da correspondente série de classes, por tempo e mediante habilitação em procedimento de avaliação periódica de desempenho.
 
-##### Seção lll Da Organização dos Cargos e da Jornada de Trabalho
+##### Seção III Da Organização dos Cargos e da Jornada de Trabalho
 
-Art. 4' Os cargos que integram este PCCR estão organizados conforme especificado a seguir
+**Art. 4°** Os cargos que integram este PCCR estão organizados conforme especificado a seguir:
 
-E-mail : superintendencialegislativarr@hotmail.com Fome(95) 4009-5650 site: !!!!p$!Z/aL:!.!.:!ça:bd
+/-II
 
-ASSEhjBLEIA LEGlliJ.ATAVA DO EST'liDO.DE RORAlivIA .I'.nlnzõil a: P trio õ iiü dü$ Bragãleirüs
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Ja,çwNbloú t.iBgiçáativu l)# r { Ü:J#YÓVÇ'
+"Areszónia: Património dos Brasileiros" Roraima Assembleia Legislativa
 
 1 - Cargos de Nível Superior - CNS: Analista Educacional, Assistente Social Educacional, Nutricionista Educacional e Psicólogo Educacional;
 
-11- Cargos de Nível Médio 1 - CNM-l: Secretário de Escola e Merendeiro Escolar;
+II - Cargos de Nível Médio I - CNM-I: Secretário de Escola e Merendeiro Escolar;
 
-111- Cargo de Nível Médio em Extinção - CNME: Assistente de Alunos;
+III - Cargo de Nível Médio em Extinção - CNME: Assistente de Alunos;
 
-IV - Cargos de Nível Médio ll em Extinção -- CNM - lIE: Auxiliar de Secretaria Educacional e Almoxarife Educacional;
+IV - Cargos de Nível Médio II em Extinção - CNM - IIE: Auxiliar de Secretaria Educacional e Almoxarife Educacional;
 
 V - Cargos de Nível Fundamental em Extinção - CNFE: Auxiliar Administrativo Educacional;
 
-VI - Cargos de Nível Básico em Extinção - CNBE: Artífice .Educacional. Auxiliar de Serviços àl,.l;';ã;::=..,i,'Cli:i-h.i'' Ed«i«,i. M""d'i. Ed«i«,i;
+VI - Cargos de Nível Básico em Extinção - CNBE: Artífice Educacional, Auxiliar de Serviços Gerais Educacional, Cozinheiro Educacional e Merendeiro Educacional;
 
-Vll - Cargos de Nível Básico em Extinção 1 - CNBE - 1: Motorista Educacional.
+VII - Cargos de Nível Básico em Extinção I - CNBE - I: Motorista Educacional.
 
-Art. 5' A jomada de trabalho dos titulares dos cargos que compõem o presente PCCR será de 40 (quarenta)horassemanais,sendo8 (oito) horasdiárias ou mediantehorário corrido de 6 (seis) lloras diárias; ou ainda:
+**Art. 5º** A jornada de trabalho dos titulares dos cargos que compõem o presente PCCR será de 40 (quarenta) horas semanais, sendo 8 (oito) horas diárias ou mediante horário corrido de 6 (seis) horas diárias; ou ainda:
 
 1 - organizada em regime de plantões;
 
-11-- reduzida para o mínimo de 20 (vinte) horas semanaisa requerimento do servidor.
+Il - reduzida para o mínimo de 20 (vinte) horas semanais a requerimento do servidor.
 
-cumprimento h Leria de rm n' h2.d is Ass 26 ne s soc=ls Educacionais será de 30h semanais, em
+**§1°** - A carga horária de trabalho dos Assistentes Sociais Educacionais será de 30h semanais, em cumprimento a Lei Federal n° 12.317, de 26 de agosto de 2010.
 
-$2' - O vencimento básicodos profissionais de que trata o inciso ll desteartigo é proporcional à jornada de trabalho.
+**§2°** - O vencimento básico dos profissionais de que trata o inciso II deste artigo é proporcional à jornada de trabalho.
 
-Art. 6' O servidor poderáser cedido para ter exercício em outro órgão ou entidadedos Poderes da União, dos Estados,do Distrito Federale dos Municípios, nasseguinteshipóteses:
+**Art. 6°** O servidor poderá ser cedido para ter exercício em outro órgão ou entidade dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, nas seguintes hipóteses:
 
 1 - para exercício de cargo em comissão ou função de confiança;
 
-11- em casos previstos em leis específicas.
+II - em casos previstos em leis específicas.
 
-$ 1' Na hipótese do inciso 1, sendo a cessão para órgãos ou entidades da União, dos Estados, do Distrito Federal ou dos Municípios, o ónus da remuneração será do órgão ou entidade cessionária.
+**§1°** Na hipótese do inciso 1, sendo a cessão para órgãos ou entidades da União, dos Estados, do Distrito Federal ou dos Municípios, o ônus da remuneração será do órgão ou entidade cessionária.
 
-ii$111 : EG:r:RXR $$:11EÊIHB: superior.
+**§2°** O servidor em estágio probatório poderá exercer quaisquer cargos de provimento em comissão ou função de confiança na Administração Direta e Indireta do Governo do Estado de Roraima, interrompendo-se o estágio probatório, exceto quando inclua atribuições do cargo efetivo ou superior.
 
-$3' A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado de Roraima, no qual fará constar o prazo de duração,.o cargo comissionadoou a função de confiança que será exercida e as condições em que se dará o afastamento.
+**§3°** A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado de Roraima, no qual fará constar o prazo de duração, o cargo comissionado ou a função de confiança que será exercida e as condições em que se dará o afastamento
 
-E mail: superintendencialegislativarr(@hotmail.com Fone (95) 4009-5650 -- site: !!gpg;ZZaj:iE:!çg:!zd
+Praça do Centro Cívico, 202 - Centro CEP 69309-380 - 30a Vista - Roraima
 
-ASSEhíBÍ,EIA LEGi$LATTVA !)O ESTADO DE RORAlj\'IA ".Àlus:zãlijat Palfiü;iõiljü dü$ 13rasáleifw' R Açlmmb4#lal.l8giçhHti:v'3 j-l':l$n' ltâ :j#xH;
+"Amazónia: Património dos Brasileiros" Roraima sambina Legislativa
 
 ##### Seção IV Do Enquadramento
 
-Art. 7' Os atuais ocupantes dos cargos efetivos de: Artífice, Auxiliar Administrativo, Auxiliar de Serviços Gerais, Cozinheiro, Merendeiro, Motorista, Almoxarife, Assistente Administrativo, regidos pela Lei Estadual n' 1.032/2016, poderão optar pelo enquadramento neste PCCR desde que atendam aos seguintes requisitos:
+**Art. 7°** Os atuais ocupantes dos cargos efetivos de: Artífice, Auxiliar Administrativo, Auxiliar de Serviços Gerais, Cozinheiro, Merendeiro, Motorista, Almoxarife, Assistente Administrativo, regidos pela Lei Estadual n° 1.032/2016, poderão optar pelo enquadramento neste PCCR desde que atendam aos seguintes requisitos:
 
-1- estar lotado na rede da educação básica do estado de Roraima na data de publicação desta Lei; e
+1 - estar lotado na rede da educação básica do estado de Roraima na data de publicação desta Lei;
 
-11 possuir diploma de curso técnico ou superior em áreapedagógicaou afim, conforme as normasdos Art. 61, inciso 111,e Art. 62-A da Lei Federaln' 9394 de 20 de dezembrode 1996 (Lei de Diretrizes e Basesda EducaçãoNacional) ou comprovara participaçãoem cursosde aperfeiçoamento na área de educação que somados totalizem no mínimo 200 horas nos últimos cinco anos.
+Il - possuir diploma de curso técnico ou superior em área pedagógica ou afim, conforme as normas dos Art. 61, inciso III, e Art. 62-A da Lei Federal n° 9394 de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional) ou comprovar a participação em cursos de aperfeiçoamento na área de educação que somados totalizem no mínimo 200 horas nos últimos cinco anos.
 
-**Parágrafo único.** Os servidores ocupantes dos cargos descritos neste artigo que se encontram cedidos ou licenciados, mas que na data da cedência ou licenciamento encontravam-se lotado em órgãos ou estabelecimentos da Educação Básica, poderão solicitar o enquadramento na data do retorno às atividades na educação,desde que atendam aos requisitos do inciso ]l deste artigo.
+**Parágrafo único.** Os servidores ocupantes dos cargos descritos neste artigo que se encontram cedidos ou licenciados, mas que na data da cedência ou licenciamento encontravam-se lotado em órgãos ou estabelecimentos da Educação Básica, poderão solicitar o enquadramento na data do retorno às atividades na educação, desde que atendam aos requisitos do inciso Il deste artigo.
 
-Art. 8' Os atuais ocupantesdos cargos efetivos de: Artífice, Auxiliar Administrativo, Auxiliar de Serviços Gerais, Cozinheiro, Merendeíro, Motorista, Almoxarife, Assistente Administrativo, regidos pela Lei Estadual n' 1.032/201 6, cotados na rede pública estadual da educação básica na data de publicação desta iei, que não atendamao requisito do inciso ll do art. 7' necessárioà opção, poderão, atendido o requisito, solicitar o enquadramento no prazo de 04 (quatro) anos, a contar da publicação deste PCCR.
+**Art. 8º** Os atuais ocupantes dos cargos efetivos de: Artífice, Auxiliar Administrativo, Auxiliar de Serviços Gerais, Cozinheiro, Merendeiro, Motorista, Almoxarife, Assistente Administrativo, regidos pela Lei Estadual n° 1.032/2016, lotados na rede pública estadual da educação básica na data de publicação desta lei, que não atendam ao requisito do inciso II do art. 7º necessário à opção, poderão, atendido o requisito, solicitar o enquadramento no prazo de 04 (quatro) anos, a contar da publicação deste PCCR
 
-Art. 9' Os servidores efetivos ocupantes dos cargos de Analista Educacional e Secretário de Escola, regidos pela Lei Estadual n' 1 .032, de 08 de janeiro de 2016, e os ocupantes do cargo de Assistente de Alunos, previsto no art. 53 da lei Estadual n' 321, de 31 de dezembro de 2003, poderão optar pelo enquadramento neste PCCR.
+**Art. 9º** Os servidores efetivos ocupantes dos cargos de Analista Educacional e Secretário de Escola, regidos pela Lei Estadual n° 1.032, de 08 de janeiro de 2016, e os ocupantes do cargo de Assistente de Alunos, previsto no art. 53 da lei Estadual n° 321, de 31 de dezembro de 2003, poderão optar pelo enquadramento neste PCCR.
 
-Art. ] 0. O prazo para a opção de enquadramento para este PCCR é de 90 (noventa) dias, a contar da data de publicação desta Lei e dar-se-á por ato homologatório do Chefe da Pasta da Secretaria de Estado da Educação e Desporto, ressalvado o disposto no Parágrafo único do art. 7' e art. 8' desta Lei.
+**Art. 10.** O prazo para a opção de enquadramento para este PCCR é de 90 (noventa) dias, a contar da data de publicação desta Lei e dar-se-á por ato homologatório do Chefe da Pasta da Secretaria de Estado da Educação e Desporto, ressalvado o disposto no Parágrafo único do art. 7º e art. 8° desta Lei.
 
-$l' A Secretaria de Estado da Educação e Desporto SEED instituirá Comissão de Enquadramento, sendo responsável pela aplicação do disposto neste Capítulo, e observará os seguintes critérios:
+**§1°** A Secretaria de Estado da Educação e Desporto - SEED instituirá Comissão de Enquadramento, sendo responsável pela aplicação do disposto neste Capítulo, e observará os seguintes critérios:
 
-1 - o enquadramento da nova referência sa]aria] dos cargos identificados no caput deste artigo obedeceráao tempo de serviço prestadocomo servidor do quadro efetivo, observando-seos direitos adquiridos quanto às progressões;
+1 - o enquadramento da nova referência salarial dos cargos identificados no caput deste artigo obedecerá ao tempo de serviço prestado como servidor do quadro efetivo, observando-se os direitos adquiridos quanto as progressões;
 
-11- fica asseguradaa participaçãode 03 (três) membrosdo Sindicato dos Trabalhadoresem Educação de Roraima -- SINTER, na Comissão de Enquadramento.
+I1 - fica assegurada a participação de 03 (três) membros do Sindicato dos Trabalhadores em Educação de Roraima - SINTER, na Comissão de Enquadramento.
 
-$ 2' Nenhuma redução de remuneração poderá resultar de aplicação do disposto nesta Lei, sendo assegurada,em forma de vantagempessoalnominalmenteidentificada, a parcela correspondente à diferença eventualmente obtida.
+**§ 2°** Nenhuma redução de remuneração poderá resultar de aplicação do disposto nesta Lei, sendo assegurada, em forma de vantagem pessoal nominalmente identificada, a parcela correspondente à diferença eventualmente obtida.
 
-E-mail : superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 -- site: https://al.rr,IgR:bd
+П-Д
 
-W ASSEhíBt,EIA LEGISLA'alVA DO ES']'ADO ])E RORA].avIA 'A.!üazãilia: Pü íi õliiü dü$ }3íasãieitw'
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-óê#mm&MÜ t..i©iúaEivç&
+"Amazonía: Património dos Brasileiros" Roraima Assemblera Legislativa
 
-$ 3' Na hipótese de enquadramento de que trata o caput deste artigo resultar em vencimento básico de menor valor até então percebido pelo servidor, proceder-se-á o pagamento da diferença como parcela complementar de vencimento básico, de caráter permanente.
+**§ 3°** Na hipótese de enquadramento de que trata o caput deste artigo resultar em vencimento básico e menor valor ate então percebido pelo servidor, proceder-se-a o pagamento da diferença como parcela complementar de vencimento básico, de caráter permanente.
 
-CAPITULOll DO QUADRO DE PESSOAL DOS TRABALHADORES EM EDUCAÇÃO BÁSICA DO ESTADODERORAIMA
+#### CAPÍTULO II
+
+DO QUADRO DE PESSOAL DOS TRABALHADORES EM EDUCAÇÃO BÁSICA DO ESTADO DE RORAIMA
 
 **Art. 11.** A investidura nos cargos deste PCCR dar-se-á na classe e referência iniciais, mediante concurso público de provas ou de provas e títulos, conforme dispuser o edital correspondente, observadas as disposições desta Lei e do Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima.
 
-**Parágrafo único.** Cumpre à Secretaria de Estado da Educação e Desporto propor a realização dos concursos públicos que se dizerem necessáriosao provimento dos cargos efetivos de que trata esta Lei.
+**Parágrafo único.** Cumpre à Secretaria de Estado da Educação e Desporto - SEED propor a realização dos concursos públicos que se fizerem necessários ao provimento dos cargos efetivos de que trata esta Lei.
 
-**Art. 12.** Os requisitos necessáriospara a investidura e as atribuições genéricas dos cargos são os que constam do anexo ll desta Lei.
+**Art. 12.** Os requisitos necessários para a investidura e as atribuições genéricas dos cargos são os que constam do anexo II desta Lei.
 
-**Art. 13.** Esta Lei institui as atribuições genéricas dos Cargos do Plano de Cargos, Carreiras e Remtmeraçõesdos Trabalhadores em Educação Básica do Estado de Roraima, conforme anexo
+**Art. 13.** Esta Lei institui as atribuições genéricas dos Cargos do Plano de Cargos, Carreiras e Remunerações dos Trabalhadores em Educação Básica do Estado de Roraima, conforme anexo Il.
 
-CAPITULOllÍ DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO - SAD
+#### CAPÍTULO III DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO - SAD
 
-##### Seção l Disposições gerais
+##### Seção I Disposições gerais
 
-Art. ]4. E instituído o Sistema de Avaliação de Desempenho - SAD, integrado pelo Subsistema de Avaliação Especial de Desempenho- SAED e pelo Subsistemade Avaliação Periódica de Desempenho - SAPD, gerenciado e operacionalizado pela Secretaria de Estado da Educação e Desporto -- SEED. $ 1' O servidor efetivo ocupante de cargo deste PCCR, quando nomeado para cargo de provimento em comissão, será avaliado no desempenhodas correspondentes atribuições $2' O servidor efetivo, quandocedido à Administração Direta do Governo do Estado,exercendo atribuições para ocupar cargos de natureza especial e cargos de provimento em comissão, continuará sendo avaliado, mesmo em período de estágio probatório, observando a norma do $2', do Art. 6' desta Lei.
+**Art. 14.** É instituído o Sistema de Avaliação de Desempenho - SAD, integrado pelo Subsistema de Avaliação Especial de Desempenho - SAED e pelo Subsistema de Avaliação Periódica de Desempenho - SAPD, gerenciado e operacionalizado pela Secretaria de Estado da Educação e Desporto - SEED.
 
-**Art. 15.** São elementos de constituição do SAD: 1 - a interação entre servidor, chefes mediato e imediato, e comissão especial designada para avaliação; 11- a avaliação; 111- individual do servidor;
+**§1°** O servidor efetivo ocupante de cargo deste PCCR, quando nomeado para cargo de provimento em comissão, será avaliado no desempenho das correspondentes atribuições.
+
+**§2°** O servidor efetivo, quando cedido à Administração Direta do Governo do Estado, exercendo atribuições para ocupar cargos de natureza especial e cargos de provimento em comissão, continuará sendo avaliado, mesmo em período de estágio probatório, observando a norma do §$2°, do Art. 6º desta Lei.
+
+**Art. 15.** São elementos de constituição do SAD:
+
+1 - a interação entre servidor, chefes mediato e imediato, e comissão especial designada para avaliação;
+
+II - a avaliação;
+
+III - individual do servidor;
 
 IV - especial de desempenho a cada seis meses;
 
-V - periódica de desempenhoa cada doze meses;e
+V - periódica de desempenho a cada doze meses; e
 
-VI - reconhecimento das características específicas de cada tarefa desempenhada. Art. ]6. São objetivos do SAD, alcançadospor meio do SAED e do SAPD:
+VI - reconhecimento das características específicas de cada tarefa desempenhada.
 
-E-mail : superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 -- site: !!gpg;ZZa!:!.!.:!gg:lZd
+**Art. 16.** São objetivos do SAD, alcançados por meio do SAED e do SAPD:
 
-W ASSENmLEIALEGISLAR'lVAi)O ESTADO.DE nÉ.Ju8zõiàá : p tf Õlíiü ejüs Btüs;leia'm' ROleAli\.ÍA
+Praça do Centro Cívico, 202 - Centro CEP 69309-380 — Boa Vista - Roraima
 
-aa:B&l©F-T\b4#iR i.l©9i f1';4:gn at V3 Ç:k };!
+"Amazonia: Parrimónio dos Brasileiros" Roraima Assembleia Legielativa
 
-1 - mensurar os graus de eficiência e eficácia do servidor na Rede Pública Estadual de Educação Básica do Estado de Roraima, no desempenhode suas competências e na prestaçãode serviços
+1 - mensurar os graus de eficiência e eficácia do servidor na Rede Pública Estadual de Educação Básica do Estado de Roraima, no desempenho de suas competências e na prestação de serviços públicos;
 
-t'l - identificar os fatores que tenham ascendênciasobre a qualidade do desempenhodas atribuições dos cargos; . . . 111- vincular a mobilidadefuncionale a estabilidade do servidorao resultadoapuradonas avaliações respectivas;
+Il - identificar os fatores que tenham ascendência sobre a qualidade do desempenho das atribuições dos cargos;
 
-IV - prestar informações necessáriasquanto à:
+III - vincular a mobilidade funcional e a estabilidade do servidor ao resultado apurado nas avaliações respectivas;
+
+IV - prestar informações necessárias quanto à:
 
 a) permanência do servidor no serviço público;
 
@@ -205,640 +211,911 @@ b) estabilidade e mobilidade funcional;
 
 c) implementação de ações de aperfeiçoamento, atualização e capacitação dos servidores.
 
-##### Seção ll Do Subsistemade Avaliação Especial de Desempenho- SAED
+##### Seção II Do Subsistema de Avaliação Especial de Desempenho - SAED
 
-**Art. 17.** O Subsistemade Avaliação Especial de Desempenho-- SAED será operacionalizado por comissão instituída para essafinalidade e nele serão avaliados os aspectosfuncionais de atuação do servidor:
+**Art. 17.** O Subsistema de Avaliação Especial de Desempenho - SAED será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor:
 
-1- assiduidade;
+I - assiduidade;
 
-11- disciplina;
+II - disciplina;
 
-111- responsabilidade
+III - responsabilidade;
 
-IV - eütciência
+IV - eficiência;
 
-V - capacidadede iniciativa;
+V - capacidade de iniciativa;
 
-VI - produtividade
+VI - produtividade;
 
-Vll - eficácia.
+VII - eficácia.
 
-**Art. 18.** As avaliações dar-se-ão em etapasautónomas entre si e ocorrerão a cada seis meses,até o flm do estágio probatório.
+**Art. 18.** As avaliações dar-se-ão em etapas autônomas entre si e ocorrerão a cada seis meses, até o fim do estágio probatório.
 
-$ 1' Os resultados serão apurados em pontos
+**§ 1º** Os resultados serão apurados em pontos.
 
-$ 2' O servidor que obtiver média inferior a 50% (cinquenta por cento) dos pontos em três avaliações consecutivas será considerado reprovado.
+**§ 2º** O servidor que obtiver média inferior a 50% (cinquenta por cento) dos pontos em três avaliações consecutivas será considerado reprovado.
 
-$ 3' Reprovado em conformidade com o parágrafo anterior, o servidor será submetido a processo administrativo, do qual, após ser-lhe garantidaa ampla defesa,sendo confirmada a reprovação, decorrerá asua exoneração.
+**§ 3º** Reprovado em conformidade com o parágrafo anterior, o servidor será submetido a processo administrativo, do qual, após ser-lhe garantida a ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração.
 
-##### Seção lll
+##### Seção III Do Subsistema de Avaliação Periódica de Desempenho - SAPD
 
-Do Subsistema de Avaliação Periódica de Desempenho -- SAPD
+Praça do Centro Cívico, 202 - Centro CEP 69309-380 - Boa Vista - Roraima
 
-cone (95) 4009-5650 - site: !!!!p$;Z/a!:!.!:!gg:.bd
+E-mail: superintendencialegislativarr@hotmail.com
 
-W ASSEX-íBI,EIA LEGISLATIVA DO ESTADOl)E RORAlj\'M. "Àl11szãíãia= 1)aÊíim?bliio d;)$Brn ãlein)s"
+Fone (95) 4009-5650 - site: https://al.r.leg.br/
 
-Àsm mbioia t..e%içâativu ti:;i'::l« {l# :j
+"Amazonia: Patrimônio dos Brasileiros" Roraima Assembleia Legislativa
 
-**Art. 19.** O Subsistema de Avaliação Periódica de Desempenho - SAPD obedecerá à periodicidade de 12 (doze) meses,iniciando a partir da data de estabilidadedo servidor, cujos resultadosserão apurados em pontos.
+**Art. 19.** O Subsistema de Avaliação Periódica de Desempenho - SAPD obedecerá à periodicidade de 12 (doze) meses, iniciando a partir da data de estabilidade do servidor, cujos resultados serão apurados em pontos.
 
-Parágrafoúnico. O servidor que obtiver nota inferior a 70% (setenta por cento) dos pontos na avaliação não terá direito a contabilizar o período avaliado para efeitos de progressãofuncional.
+**Parágrafo único.** O servidor que obtiver nota inferior a 70% (setenta por cento) dos pontos na avaliação não terá direito a contabilizar o período avaliado para efeitos de progressão funcional.
 
-**Art. 20.** O Subsistema de Avaliação Periódica de Desempenho - SAPD será operacionalizado por comissão instituída para essafinalidade e nele serão avaliados os aspectosfuncionais de atuação do servidor:
+**Art. 20.** O Subsistema de Avaliação Periódica de Desempenho - SAPD será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor:
 
-l -iniciativa;
+1 - iniciativa;
 
-11- comportamentoético; c
+II - comportamento ético; e
 
-111- equilíbrio emocional
+III - equilíbrio emocional.
 
-**Art. 21.** São instrumentosda Avaliação Periódicade Desempenho- APD
+**Art. 21.** São instrumentos da Avaliação Periódica de Desempenho - APD:
 
-1 - o Acompanhamento de Desempenho: caracterizado pela troca de informações entre a chefia e o servidor, visando apontar problemas de execução dos proletos e atividades ou ausência de meios que este)am interferindo na obtenção dos resultados, identiHlcando, ainda, ações corretivas a serem adotadas;
+1 - o Acompanhamento de Desempenho: caracterizado pela troca de informações entre a chefia e o servidor, visando apontar problemas de execução dos projetos e atividades ou ausência de meios que estejam interferindo na obtenção dos resultados, identificando, ainda, ações corretivas a serem adotadas;
 
-11- a Avaliação de Desempenho Individual: caracterizada pela atribuição dos pontos aos fatores preestabelecidos;
+II - a Avaliação de Desempenho Individual: caracterizada pela atribuição dos pontos aos fatores preestabelecidos;
 
-111- o Plano de Aperfeiçoamento do Servidor: caracterizadopelas recomendaçõesrelativas ao atendimento das necessidadesde melhoria de desempenhoe do desenvolvimento profissional do servidor.
+III - o Plano de Aperfeiçoamento do Servidor: caracterizado pelas recomendações relativas ao atendimento das necessidades de melhoria de desempenho e do desenvolvimento profissional do servidor.
 
-CAPÍTULOIV DODESENVOLVIMENTOFUNCIONAL
+#### CAPÍTULO IV DO DESENVOLVIMENTO FUNCIONAL
 
-##### Seção l Disposições gerais
+##### Seção I Disposições gerais
 
 **Art. 22.** O desenvolvimento funcional do servidor efetivo estável, titular de cargo que integra este PCCR, tem por objetivo:
 
-1 - incentivar a melhoria do desempenho do servidor ao executam as atribuições do cargo;
+1 - incentivar a melhoria do desempenho do servidor ao executar as atribuições do cargo;
 
-11- oferecer perspectivas de melhoria salarial e de qualidade de vida;
+II - oferecer perspectivas de melhoria salarial e de qualidade de vida;
 
-111- incentivar a qualificação profissional e o aprimoramento das técnicas e formas de exercício das atribuições dos cargos.
+III - incentivar a qualificação profissional e o aprimoramento das técnicas e formas de exercício das atribuições dos cargos.
 
 **Art. 23.** O desenvolvimento funcional dar-se-á por Progressão Horizontal e por Progressão Vertical.
 
-j E-mail: superintendencialegislativarr@hotmail.com Fine (95) 4009-5650 - site: !!!!p$;#a!:!!.:!ça:!2d
+MAil
 
-@ A$SEMBLEI/\ LEGISLATIVA l)Q ESTADO DE RORAliaA ',A..nlazãlija: palfimõ!!iõ d Bfasãleirw'
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Àçsi-Ê Hblotü t.jÊ'giiÍ#Eivu fZ:i\PTZ'Fl:f.h':a<
+"Amazónia: Patrimônio dos Brasileiros" Roraima Assembleia Legislatra
 
-**Art. 24.** A ProgressãoHorizontal e a ProgressãoVertical gelam efeitos financeiros para o servidor, a partir do cumprimento dos requisitos legais, respeitando o direito adquirido, tendo a publicação do ato administrativo que a conceder apenasefeito homologatório.
+**Art. 24.** A Progressão Horizontal e a Progressão Vertical geram efeitos financeiros para o servidor, a partir do cumprimento dos requisitos legais, respeitando o direito adquirido, tendo a publicação do ato administrativo que a conceder apenas efeito homologatório.
 
-**Art. 25.** Suspendem o interstício necessário para a progressão funcional
+**Art. 25.** Suspendem o interstício necessário para a progressão funcional:
 
-1 - as licenças pala
+1 - as licenças para:
 
 a) acompanhar cônjuge ou companheiro; e
 
-b) tratar de interesses particulares
+b) tratar de interesses particulares.
 
-V - licença para tratamento de saúde superior a 24 (vinte e quatro) meses cumulativos ao longo do tempo de serviço público prestadoao Estado;
+V - licença para tratamento de saúde superior a 24 (vinte e quatro) meses cumulativos ao longo do tempo de serviço público prestado ao Estado;
 
-VI - licença para tratamento de saúde de pessoasda família do servidor
+VI - licença para tratamento de saúde de pessoas da família do servidor;
 
-Vll - licença para atividade política;
+VII - licença para atividade política;
 
-VI l l - Obtenção de nota na avaliação de desempenhoinferior a 70% (setenta por cento) dos pontos da avaliação.
+VIII - Obtenção de nota na avaliação de desempenho inferior a 70% (setenta por cento) dos pontos da avaliação.
 
-Parágrafoúnico. O exercício de cargosde provimento em comissãono Poder Executivoe a licença para o desempenhode mandado classista não interrompem a contagem para fins do interstício necessário para a mobilidade funcional.
+**Parágrafo único.** O exercício de cargos de provimento em comissão no Poder Executivo e a licença para o desempenho de mandado classista não interrompem a contagem para fins do interstício necessário para a mobilidade funcional.
 
-Seção JI Da progressão horizontal
+##### Seção II Da progressão horizontal
 
 **Art. 26.** A primeira progressão horizontal dar-se-á imediatamente após o cumprimento do estágio probatório e as demais, a cada 02 (dois) anos de efetivo exercício, na referência em que se encontrar, mediante habilitação em procedimento de avaliação periódica de desempenho.
 
-Parágrafoúnico. A progressãode que trata este artigo correspondea 3% (três por cento) do vencimento efetivo.
+**Parágrafo único.** A progressão de que trata este artigo corresponde a 3% (três por cento) do vencimento efetivo.
 
-**Art. 27.** São critérios, cumulativos, verificados em Avaliação Periódica de Desempenhopara concessão da progressão horizontal ao servidor efetivo estável:
+**Art. 27.** São critérios, cumulativos, verificados em Avaliação Periódica de Desempenho para concessão da progressão horizontal ao servidor efetivo estável:
 
-1- ter completado02 (dois) anosde efetivo exercício na referência em que se encontrar;
+1 - ter completado 02 (dois) anos de efetivo exercício na referência em que se encontrar;
 
-11- obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho,do respectivo período aquisitivo;
+II - obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho, do respectivo período aquisitivo;
 
-111- estar em efetivo exercício das atribuições do cargo, incluídas as regras previstas no art. 95, .daLei Complementar Estadual n' 053/2001 e observado o disposto no parágrafo único do art. 25 desta Lei;
+III - estar em efetivo exercício das atribuições do cargo, incluídas as regras previstas no art. 95, da Lei Complementar Estadual n° 053/2001 e observado o disposto no parágrafo único do art. 25 desta Lei;
 
-IV - não ter mais do que lO (dez) faltas injustificadasnos24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
+IV - não ter mais do que 10 (dez) faltas injustificadas nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-V - não ter sofrido ptmição disciplinar nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
+V - não ter sofrido punição disciplinar nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-E-mail : superintendencialegislativarr(@hotmail.com Fone (95) 4009-5650 -- site: hnps://a].rr:leg:bH
-
-@ ASSE&lBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMA. '.A11Ki:zàlãi:i: Patdmõ! it} dix Bfasáleáfm'
-
-À-.gie Mblotã kj 9i@ãEivz
+"Amazônía: Patrimônio dos Brasileiros" Roraima Assembleia Legislativa
 
 VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança por motivo disciplinar nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
 
-##### Seção lll Da progressão vertical
+##### Seção III Da progressão vertical
 
 **Art. 28.** A progressão vertical será concedida ao servidor efetivo estável, mediante os critérios verificados nesta Lei, atendendo, cumulativamente, às seguintes exigências:
 
-1- ter completado, pelo menos, 05(cinco) anos de efetivo exercício na classe em quc se encontra;
+1 - ter completado, pelo menos, 05 (cinco) anos de efetivo exercício na classe em que se encontra;
 
-11- obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
+I! - obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
 
-111- estar em efetivo exercício das atribuições do cargo, incluídas as regras previstas no art. 95, da Lei ComplementamEstadual n' 053/2001 e observado o disposto no parágrafo único do art. 25 desta lei;
+III - estar em efetivo exercício das atribuições do cargo, incluídas as regras previstas no art. 95, da Lei Complementar Estadual n° 053/2001 e observado o disposto no parágrafo único do art. 25 desta lei;
 
-IV - não ter mais do que 20 (vinte) faltas injustiülcadasnos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
+IV - não ter mais do que 20 (vinte) faltas injustificadas nos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-V - não ter sofrido ptmição disciplinar nos últimos 05 (cinco) anos imediatamenteanterioresà data da homologação do respectivo resultado da APD;
+V - não ter sofrido punição disciplinar nos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança,por motivo disciplinar, nos 60 (sessenta)últimos mesesimediatamenteanterioresà data da homologação do respectivo resultado da APD.
+VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança, por motivo disciplinar, nos 60 (sessenta) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
 
 **Parágrafo único.** A progressão de que trata este artigo deverá ter seu enquadramento sempre na primeira posição da letra subsequente.
 
 ##### Seção IV Da qualificação profissional
 
-**Art. 29.** A Secretaria de Estado da Educação e Desporto -- SEED desenvolverá cursos e programas de qualificação, capacitação e formação, geral e específica, para os servidores efetivos integrantes do PCCR, e será responsável pela organização, planeamento, promoção e controle dos cursos então ofertados, buscando parcerias e convênios, se necessário, de acordo com as prioridades e necessidades,vinculando a sua realização periódica a ulla melllor funcionamento do serviço público.
+**Art. 29.** A Secretaria de Estado da Educação e Desporto - SEED desenvolverá cursos e programas de qualificação, capacitação e formação, geral e específica, para os servidores efetivos integrantes do PCCR, e será responsável pela organização, planejamento, promoção e controle dos cursos então ofertados, buscando parcerias e convênios, se necessário, de acordo com as prioridades e necessidades, vinculando a sua realização periódica a um melhor funcionamento do serviço público.
 
-**Art. 30.** A qualificação do servidor público visa o aprimoramento deste nas funções e ocorrerá por meio de participação em cursos de qualificação, capacitação e formação, geral e especlHica, aperfeiçoamento, graduação, especialização, mestrado ou doutorado, observadas as atribuições de cada cargo.
+**Art. 30.** A qualificação do servidor público visa o aprimoramento deste nas funções e ocorrerá por meio de participação em cursos de qualificação, capacitação e formação, geral e específica. aperfeiçoamento, graduação, especialização, mestrado ou doutorado, observadas as atribuições de cada cargo.
 
 ##### Seção V Do adicional de qualificação
 
-E-mail : superintendencialegislativarr(@hotmail.com Fone (95) 4009-5650 - site: !!!!pg;1lZa!:!.!.:!çs:bd
+"Amazônia: Património dos Brasileiros" Roraima Assemblea Legislativa
 
-A$SEhÍBLE}A LEGISLATIVA DO ESTADO DE ROltAiMA i\nla.zunia: Paul'i.mõE3.ieã d{)8 Brasileira' Ronima gsg®mU6tiB l..i@gi$&ãtivn (l$f;\%l'cülg
+**Art. 31.** É instituído o Adicional de Qualificação - AQ destinado aos servidores estáveis regidos pela presente Lei, em razão dos conhecimentos adicionais adquiridos, comprovados por meio de títulos, diplomas ou certificados de cursos de graduação ou pós-graduação, em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação.
 
-**Art. 31.** E instituído o Adicional de Qualificação AQ destinado aos servidores estáveis regidos pela presente Lei, eln razão dos conhecimentos adicionais adquiridos, comprovados por meio de
+**Art. 32.** O Adicional de Qualificação - AQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação lato sensu ou stricto sensu, observados os seguintes percentuais e limites:
 
-títulos, diplomas ou certificados de cursos de graduação ou p(5s-graduação,em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação.
+1 - 5% (cinco por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
 
-**Art. 32.** O Adicional de Qualificação AQ incidirá sobre vencimentoefetivo do servidor, como retribuição pela participação com aproveitamentoem curso de graduaçãoe pós-graduaçãolato sensu ou stricto sensu, observados os seguintes percentuais e limites:
+II - 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade bacharelado/licenciatura, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
 
-1 - 5% (cinco por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior,comprovadopor meio de diploma devidamentereconhecidopelo Ministério da Educação;
+III - 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em sentido amplo, com carga horária mínima de 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidamente reconhecido pelo Ministério da Educação;
 
-11 - 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade bacharelado/licenciatura, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
+IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento, pós - graduação em nível de mestrado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação;
 
-111- 15% (quinze por cento) ao servidor que concluir, com aproveitamento,curso de pós-graduação em sentido amplo, com carga horária mínima de 360 (trezentos e sessenta)horas-aula, comprovado por meio de certiHlcadodevidamente reconhecido pelo Ministério da Educação;
+V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.
 
-IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento,pós - graduaçãoem nível de mestrado, comprovadopor meio de título ou certificado devidamentereconhecidopelo Ministério da Educação;
+**§1°** Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
 
-V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de doutorado,comprovado por meio de título ou certificado devidamentereconhecido pelo Ministério da Educação.
+**§2°** Só será contado como título para efeito do Adicional de Qualificação - AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação.
 
-$l' Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
+**§3°** O Adicional de Qualificação - AQ será requerido pelo servidor, no setor de Recursos Humanos da Secretaria de Estado da Educação e Desporto - SEED, com apresentação de diploma, certificado ou título reconhecido pelo Ministério da Educação.
 
-$2' SÓserá contado como título para efeito do Adicional de Qualificação - AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação.
+**§4°** A documentação apresentada pelo servidor no setor de Recursos Humanos da Secretaria de Estado da Educação e Desporto - SEED terá o prazo de 90 (noventa) dias para análise do processo e publicação da Portaria, com efeitos retroativos a data do requerimento.
 
-93' O Adicional de Qualificação - AQ será !equerido pelo servidor, no setor de Recursos Humanos da Secretaria de Estado da Educação e Desporto SEED, com apresentação de diploma, certificado ou título reconhecidopelo Ministério da Educação.
+#### CAPÍTULO V DA REMUNERAÇÃO E VANTAGENS
 
-$4' A docujnentação apresentada pelo servidor no setor de Recursos Humanos da Secretaria de Estado da Educação e Desporto -- SEED terá o prazo de 90 (noventa) dias para análise do processo e publicação da Portaria, com efeitos retroativos a data do requerimento.
+**Art. 33.** A remuneração dos titulares de cargos do PCCR, bem como os proventos, pensões ou outra espécie remuneratória percebida, cumulativamente ou não, incluídas as vantagens pessoais
 
-CAPITULOV DAREMUNERAÇÃOEVANTAGENS
+M-l
 
-**Art. 33.** A remuneração dos titulares de cargos do PCCR, bem como os proventos, pensõesou outra espécie remunerat(áriapercebida, cumulativamente ou não, incluídas as vantagens pessoais
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-E-mail: superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 -- site: 1lttmi//al.rr.leg.1lÜ
-
-A$SENIBLEIJ\ LEGISLATIVA í)0 ESTAI)0 [)E R01{AIN[A "#4.inazãglia: P !fi.mõliiü dm Brasâteitln"
-
-: mb @ LIÊ$içhtiV'B
+"Amazonía: Patrimônio dos Brasileiros" Roraima Assembleia Legislativa • CS 183446
 
 ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, do Governador do Estado.
 
-**Art. 34.** No mínimo 20% dos cargos Comíssionadoserãoexercidosexclusivamentepor servidores ocupantes de cargos efetivos e por aqueles declarados estáveis, bem como os cargos comissionados em igual percentual, os quais se destinam apenasàs atribuições de direção, chefia e assessoramcnto,a serem regulamentadospor meio de Decreto do Chefe do Executivo.
+**Art. 34.** No mínimo 20% dos cargos Comissionados serão exercidos exclusivamente por servidores ocupantes de cargos efetivos e por aqueles declarados estáveis, bem como os cargos comissionados, em igual percentual, os quais se destinam apenas às atribuições de direção, chefia e assessoramento, a serem regulamentados por meio de Decreto do Chefe do Executivo.
 
 **Parágrafo único.** O servidor da Carreira quando designado para o exercício de cargo comissionado, perceberá o vencimento do cargo efetivo acrescido de 100% (cem por cento) do valor do cargo comissionado.
 
-**Art. 35.** O servidor da Carreira fará jus a outras vantagens pecuniárias devidas aos demais servidores do Poder Executivo, quando não conflitantes com o disposto nesta Lei.
+**Art. 35.** 0 servidor da Carreira fará jus a outras vantagens pecuniárias devidas aos demais servidores do Poder Executivo, quando não conflitantes com o disposto nesta Lei.
 
-**Art. 36.** Será concedido aos atuais servidores efetivos integrantes dos cargos de nível básico, fundajnental e médio, cotados na rede pública estadual de educação básica do Estado de Roraima na data de publicação desta lei, que concluíram o curso técnico criado para profissionais da Educação Básica, o abono Pró-Funcionário no valor mensal de R$ 542,08 (quinhentos e quarenta e dois reais e oito centavos) e para os servidores que estão cursando ou que cursaram pelo menos 50% da carga horária do curso o abono será no valor mensal de RS 271 ,04 (duzentos e setenta e um e quatro centavos).
+**Art. 36.** Será concedido aos atuais servidores efetivos integrantes dos cargos de nível básico, fundamental e médio, lotados na rede pública estadual de educação básica do Estado de Roraima na data de publicação desta lei, que concluíram o curso técnico criado para profissionais da Educação Básica, o abono Pró-Funcionário no valor mensal de R$ 542,08 (quinhentos e quarenta e dois reais e oito centavos) e para os servidores que estão cursando ou que cursaram pelo menos 50% da carga horaria do curso o abono será no valor mensal de R$ 271,04 (duzentos e setenta e um e quatro centavos).
 
-$l' Os servidores que se encontram cedidos ou licenciados, mas que na data da cedência ou licenciamento encontravam-se lotado em órgãos ou estabelecimentos da Educação Básica, terão direito ao abono a partir da data de retorno das atividades em (órgãose/ou instituições da rede pública estadual de educação básica, desde que atendam aos requisitos do caput deste artigo.
+**§1°** Os servidores que se encontram cedidos ou licenciados, mas que na data da cedência ou licenciamento encontravam-se lotado em órgãos ou estabelecimentos da Educação Básica, terão direito ao abono a partir da data de retorno das atividades em órgãos e/ou instituições da rede pública estadual de educação básica, desde que atendam aos requisitos do caput deste artigo.
 
-$2' O abono não será incorporado à remuneração do servidor para efeito de acréscimos futuros
+**§2°** O abono não será incorporado à remuneração do servidor para efeito de acréscimos futuros.
 
-$3' O abono de que trata o caput deste artigo, terá reajusteautomático e com o mesmo índice aplicado ao reajuste dos vencimentos básicos dos cargos deste PCCR.
+**§3°** O abono de que trata o caput deste artigo, terá reajuste automático e com o mesmo índice aplicado ao reajuste dos vencimentos básicos dos cargos deste PCCR.
 
-##### Seção l Adicional de interiorização
+##### Seção I Adicional de interiorização
 
-**Art. 37.** O servidor que for transferido da sede para onde fez o concurso, para localidade diversa a critério da Administração, fará jus a uma verba índenizatória mensal conforme os seguintes percentuais:
+**Art. 37.** O servidor que for transferido da sede para onde fez o concurso, para localidade diversa a critério da Administração, fará jus a uma verba indenizatória mensal conforme os seguintes percentuais:
 
-1- ] 0% (dez por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados até 100 km de distância do município de Boa Vista;
+1 - 10% (dez por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados até 100 km de distância do município de Boa Vista;
 
-11- 15% (quinze por cento) incidente sobre o vencimento básico, para os servidores que exercem suasfunções nos municípios localizados entre 101 km e 200 kln de distância do município de Boa Vista; e
+1-15% (quinze por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados entre 101 km e 200 km de distância do município de Boa Vista; e
 
-111- 20 % (vinte por cento) incidente sobre o vencimento básico, para os servidores que exercem suasfunções nos municípios localizados a mais de 200 km de distância do município de Boa Vista
+III - 20 % (vinte por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados a mais de 200 km de distância do município de Boa
 
-E-mail: superintendencialegislativarr@hotlnail.com cone (95) 4009-5650 -- site: 1l!!p$;ZZal:r!.:!çg:bd
+"Amazônia: Patrimônio dos Brasileiros" Roraima issombioa Legislativa
 
-@ ASSENmt.EIALEGISLATIVA DO [STAt)O l)E RO1IAIN[A 'Ama:zãlga: !'ata ó&!iü do Bi'8sãieiím' Rc>raima &-.$.ombloú 1.PQi. tive
+**§1°** No caso de criação de novos municípios, o servidor efetivo fará jus à verba indenizatória de interiorização no percentual do município do qual o novo se originou.
 
-$ 1' No caso de criação de novos municípios, o servidor efetivo fará jus à verba indenizatória de interiorização no percentualdo município do qual o novo se originou.
+**§2°** Os efeitos pecuniários do Adicional de Interiorização cessarão quando o servidor for removido para a capital do Estado.
 
-$2' Os efeitos pecuniários do Adicional de Interiorização cessação quando o servidor for removido para a capital do Estado.
+##### Seção II Ajuda de custo
 
-##### Seção ll Ajuda de custo
+**Art. 38.** A ajuda de custo se destina a compensar as despesas de instalação do servidor que, no interesse da Administração Pública, passar a ter exercício em nova sede, com mudança de domicilio, com permanência de, no mínimo, 12 (doze) meses, vedado o duplo pagamento ‹ indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
 
-**Art. 38.** A ajuda de custo se destina a compensar as despesasde instalação do servidor que, no interesseda AdministraçãoPública, passara ter exercício em nova sede,com mudançade domicílio, com permanênciade, no mínimo, 12 (doze) meses,vedadoo duplo pagamentode indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
+**§1°** A ajuda de custo será calculada sobre a remuneração do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 03 (três) meses.
 
-$l ' A ajuda de custo será calculada sobre a remuneração do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 03 (três) meses.
+**§2°** Caso o servidor retorne para a sede de sua lotação de origem, no interesse da administração, também fará jus ao recebimento do benefício.
 
-$2' Caso o servidor retorne para a sede de sua lotação de origetn, no interesse da administração, também falájus ao recebimento do benefício.
+#### CAPÍTULO VI DA IMPLEMENTAÇÃO
 
-CAPITULOVI DA IMPLEMENTAÇÃO
+**Art. 39.** A implementação e a gestão do Plano de Cargos, Carreiras e Remunerações dos Trabalhadores em Educação Básica do Estado de Roraima, de que trata esta Lei, compete à Secretaria de Estado da Educação e Desporto - SEED, cabendo-lhe:
 
-**Art. 39.** A implementação e a gestãodo Planode Cargos,Carreirase Remunerações dos Trabalhadoresem EducaçãoBásica do Estado de Roiaima, de que trata esta Lei, compete à Secretaria de Estado da Educação e Desporto -- SEED, cabendo-lhe:
+1 - fixar as diretrizes operacionais e implementar os programas, sistemas e subsistemas de que trata esta Lei, incluindo o detalhamento dos procedimentos da Avaliação Especial de Desempenho e da Avaliação Periódica de Desempenho;
 
-1 - fixar as diretrizes operacionais e implementar os programas, sistemas e subsistemas de que trata estaLei, incluindo o detalhamento dos procedimentos da Avaliação Especial de Desempenho e da Avaliação Periódica de Desempenho;
+II - manter atualizadas as especificações dos cargos;
 
-1[ manter atualizadas as especificações dos cargos;
-
-111- detalhar, com base no quadro quantitativo de pessoal, o planeamento e a gestão de pessoas, incluindo a alocação e lotação dos recursoshumanos, a progressão e a movimentação de pessoal;
+III - detalhar, com base no quadro quantitativo de pessoal, o planejamento e a gestão de pessoas, incluindo a alocação e lotação dos recursos humanos, a progressão e a movimentação de pessoal;
 
 IV - promover a lotação regular e sistemática dos servidores nas diversas unidades da Rede Pública Estadual de Ensino;
 
-adotar as seguintes diretrizes gerenciais
+V - adotar as seguintes diretrizes gerenciais;
 
-Recursos Humanos
+VI - implementação e operacionalização de um Cadastro Central de Recursos Humanos abrangendo toda a Rede Pública Estadual de Ensino; e
 
-VI - implementação e operacionalização de um Cadastro Central de abrangendotoda a Rede Pública Estadual de Ensino; e
+VII - estudo das propostas de criação, transformação e extinção de cargos e funções de qualquer natureza.
 
-Vll - estudo das propostas de criação, transformação e extinção de cargos e funções de qualquer' natureza.
+ГАД
 
-E-mail: superintendencialegislativarr@hotmail.com cone (95) 4009-5650 site: !!ap$;Z/ê!:!!:!ça:bd
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-ASSEXÍBLEIA LEGISLATIVA DO ESI'ADO DE ROliAIMA "A.{n .zãlúa: p !fimõiiiü d©$ Bi'asâleãí'os"
+"Amazonis: Património dos Brasileiros" Roraima Assembleia Legislativa
 
-ã !wmb tü k gigativ'ü
+#### CAPÍTULO VII DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-#### CAPÍTULO Vll DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+**Art. 40.** Ficam assegurados aos atuais servidores efetivos os direitos adquiridos, incluindo anuênio e o tempo de serviço acumulado e não computado para efeito de progressão horizontal e vertical neste PCCR.
 
-**Art. 40.** Ficam asseguradosaos atuais servidores efetivos os direitos adquiridos, incluindo anuênio e o tempo de serviço acumulado e não computado para efeito de progressão horizontal e vertical neste PCCR.
-
-**Art. 41.** Os servidores efetivos membros de Conselhos e Comissões que não têm compensação financeira terão direito à adequaçãodo horário de trabalho pala cumprimento da jornada, sendo considerada de efetivo exercício.
+**Art. 41.** Os servidores efetivos membros de Conselhos e Comissões que não têm compensação financeira terão direito à adequação do horário de trabalho para cumprimento da jornada, sendo considerada de efetivo exercício.
 
 **Parágrafo único.** Os Conselhos e Comissões de que trata o caput deste artigo são os que integram o Sistema Estadual de Educação.
 
-**Art. 42.** São anexos desta Lei
+**Art. 42.** São anexos desta Lei:
 
-1- Anexo 1: Quadro de Pessoaldos Trabalhadores em Educação Básica, assim organizado
+1 - Anexo I: Quadro de Pessoal dos Trabalhadores em Educação Básica, assim organizado:
 
-a) Tabela 1- cargos de nível superior, com as respectivas classes,referência, quantitativo de vagas e vagas ocupadas;
+a) Tabela I - cargos de nível superior, com as respectivas classes, referência, quantitativo de vagas e vagas ocupadas;
 
-b) Tabela ll - cargos de nível médio 1, com as respectivas classes,referência, quantitativo de vagas e vagasocupadas;
+b) Tabela II - cargos de nível médio 1, com as respectivas classes, referência, quantitativo de vagas e vagas ocupadas;
 
-c) Tabela 111- cargo de nível médio ein extinção, com a respectiva classe, referência, quantitativo de vagas e vagas ocupadas;
+c) Tabela III - cargo de nível médio em extinção, com a respectiva classe, referência, quantitativo de vagas e vagas ocupadas;
 
-d) Tabela IV - cargos de nível básico em extinção (CNBE) e cargos de nível básico em extinção l (CNBE-l) -- classes-- referências -- quantitativo de vagas e vagas ocupadas;
+d) Tabela IV - cargos de nível básico em extinção (CNBE) e cargos de nível básico em extinção I (CNBE-I) - classes - referências - quantitativo de vagas e vagas ocupadas;
 
-e) Tabela V - cargos de nível médio ll em extinção, com as respectivasclasses,referências, quantitativo de vagas e vagas ocupadas;
+e) Tabela V - cargos de nível médio II em extinção, com as respectivas classes, referências, quantitativo de vagas e vagas ocupadas;
 
-f) Tabela VI - cargos de nível fundamental em extinção, com as respectivas classes,referências, quantitativo de vagas e vagas ocupadas.
+f) Tabela VI - cargos de nível fundamental em extinção, com as respectivas classes, referências, quantitativo de vagas e vagas ocupadas.
 
-11- Anexo 11: requisitos necessáriospara a investidura e atribuições genéricas dos cargos da Quadro de Pessoal dos Trabalhadores em Educação Básica do Estado dc Roraima, assim nranni7ndO
+11 - Anexo I: requisitos necessários para a investidura e atribuições genéricas dos cargos do Quadro de Pessoal dos Trabalhadores em Educação Básica do Estado de Roraima, assim organizado:
 
-a) Tabela 1 - cargos de nível superior CNS
+a) Tabela I - cargos de nível superior - CNS;
 
-b) Tabela ll - cargos de nível médio l CNM 1;
+b) Tabela II - cargos de nível médio 1 - CNM - 1;
 
-T
+c) Tabela III - cargo de nível médio em extinção - CNME;
 
-d) Tabela 111- cargos nível básico em extinção CNBE;
+d) Tabela II - cargos nível básico em extinção - CNBE;
 
-e) Tabela V - cargos de nível médio ll em extinção CNM - lIE;
+e) Tabela V - cargos de nível médio II em extinção - CNM - IIE;
 
-f) Tabela VI - Galgos de nível ftlndamental em extinção CNFE
+f) Tabela VI - cargos de nível fundamental em extinção - CNFE.
 
-E-mail: superintendencialegislativarr@hotmail.com Fode (95) 4009-5650 site: !!!!pg;ZZaL!!.Jça:bd
+"Amazonía: Patrimônio dos Brasileiros" Roraima Assembleia Legistativa
 
-ASSENIBLEIA LEGISLATIVA DO ESTADO DE RORAINIA "A:çlnzã ãia })ü ã:im81íiü lias Bínsãleinw
+III - Anexo III: Tabela Financeira, composta pelos Vencimentos Básicos dos Cargos do Quadro de Pessoal dos Trabalhadores em Educação de Nível Superior (CNS);
 
-ê.çxwmWfilàk, gigattv'ü
+IV - Anexo IV: Tabela Financeira, composto pelos Vencimentos Básicos dos Cargos do Quadro de Pessoal dos Trabalhadores em Educação de Nível Médio I (CNM - I);
 
-111- Anexo 111:Tabela Financeira, composta pelos Vencimentos Básicos dos Cargos do Quadro de Pessoal dos Trabalhadores em Educação de Nível Superior (CNS);
+V - Anexo V: Tabela Financeira, composto pelos Vencimentos Básicos dos Cargos do Quadro de Pessoal dos Trabalhadores em Educação de Nível Médio em Extinção (CNME);
 
-IV - Anexo IV: Tabela Financeira, composto pelos Vencimentos Básicos dos Cargos do Quadro de Pessoaldos Trabalhadores em Educação de Nível Médio l (CNM - l);
+VI - Anexo VI - Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoal dos Trabalhadores na Educação de Nível Médio II em Extinção (CNM - lIE);
 
-V - Anexo V: Tabela Financeira, composto pelos Vencimentos Básicos dos Cargos do Quadro de Pessoaldos Trabalhadores em Educação de Nível Médio em Extinção (CNME);
+VII - Anexo VII - Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoal dos Trabalhadores na Educação de Nível Fundamental em Extinção - (CNFE);
 
-VI - Anexo VI - Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoaldos Trabalhadores na Educação de Nível Médio ll em Extinção (CNM -- lIE);
+VIII - Anexo VIII: Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoal dos Trabalhadores na Educação de Nível Básico em Extinção (CNBE);
 
-Vll - Anexo Vll - Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoal dos Trabalhadores na Educação de Nível Fundamental em Extinção (CNFE);
+IX - Anexo IX: Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoal dos Trabalhadores na Educação de Nível Básico em Extinção I (CNBE - I); e
 
-Vlll - Anexo Vlll: Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoaldos Trabalhadores na Educação de Nível Básico em Extinção (CNBE);
+X - Anexo X: Quadros de 1 a VI contendo a equivalência dos cargos para efeitos de enquadramento.
 
-IX - Anexo IX: Tabela Financeira, composta pelos vencimentos básicos dos cargos do Quadro de Pessoaldos Trabalhadores na Educação de Nível Básico em Extinção l (CNBE 1); e
+**Art. 43.** Os cargos de Artífice, Auxiliar Administrativo, Auxiliar de Serviços Gerais, Cozinheiro, Merendeiro, Motorista, Almoxarife, Assistente Administrativo, Secretário de Escola e Analista Educacional, todos regidos pela Lei Estadual n° 1.032, de 08 de janeiro de 2016, terão o número vagas transferidas para este PCCR na mesma proporção do número de servidores enquadrados no preste Plano, observando a equivalência de cargos.
 
-X - Anexo X: Quadros de l a VI contendo a equivalência dos cargos para efeitos de enquadramento.
+**Art. 44.** Ficam revogadas as disposições em contrário da Lei Estadual n° 892, de 25 de janeiro de 2013, incluindo o art. 122 e quadro 5, e demais dispositivos, no que se refere aos cargos dispostos nesta Lei.
 
-**Art. 43.** Os cargos de Artífice, Auxiliar Administrativo, Auxiliar de Serviços. Gerais: Cozinheiro, Merendeiro, Motorista, Almoxarife, Assistente Administrativo, Secretário de Escola e Analista Educacional, todos regidos pela Lei Estadual n' 1.032, de 08 de janeiro de 201 6, terão o número vagas transferidas para este PCCR na mesma proporção do número de servidores enquadrados no preste Plano, observando a equivalência de cargos.
+**Art. 45.** As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos consignados em orçamento da Secretaria de Estado da Educação e Desporto - SEED.
 
-**Art. 44.** Ficam revogadas as disposições em contrário da Lei Estadual n' 892, de 25 de janeiro de 2013, incluindo o art. 122 e quadro 5, e demais dispositivos, no que se refere aos cargos dispostos nestaLei.
+**Art. 46.** Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.
 
-**Art. 45.** As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos consignados em orçamento da Secretaria de Estado da Educação e Desporto -- SEED.
+Palácio Antônio Martins, 27 de abril de 2022.
 
-**Art. 46.** Esta Lei entra em vigor na data de sua pub] icação, revogando as disposições em contrário
+Deputado Estaduat SOLDADO SAMPAIO Presidente da Assemblela Legislativa do Estado de Roraima
 
-Palácio Antânio Martins, 27 de abril dc 2022
+"Amazonía: Património dos Brasileiros" Roraima Assemblea Legistara
 
-.oi'alma E-mail: superintendencialegislativair@hotmail.com Pane (95) 4009-5650 - site: !!!!pg;ZZa;!:!!Jgg:tzd
+## ANEXO 1
 
-ASSEX-lBLEIALEGISI,ATIÇA DO ESTAI)O DE ROGAI»ÍA ',À.{n8zõ113aP fimõi i© dü6 BFnsáleifcw'
+QUANTITATIVO DE VAGAS DO QUADRO DE PESSOAL DOS TRABALHADORES EM EDUCAÇÃO
 
-ik$ amai !..eqi@aEfv'ü
+BÁSICA DO ESTADO DE RORAIMA
 
-## ANEXOS
+TABELA 1
 
-QUANTITATIVO DE VAGAS DO QUAL)RO OE PESSOAL,DOS TRABALHADORES EM EDUCAÇÃO ' BÁSICADO ESTADODERORAINIA
+CARGOS DE NIVEL SUPERIOR (CNS) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-TABELAS
+|  |  | REF. | REF | QUANT. | QUANT. VAGAS |
+|---|---|---|---|---|---|
+| CARGO | CLASSE | INICIAL | FINAL | VAGAS | OCUP. |
+|  |  |  | 7 |  |  |
+|  | B | 1 |  |  |  |
+| Analista Educacional | C |  |  | 80 | 54 |
+|  | D |  |  |  |  |
+|  | E |  |  |  |  |
+|  |  | 1 |  |  |  |
+|  |  |  | 7 |  |  |
 
-CARGOS DE NÍVEL SUPERIOR(CNS) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGASOCUPADAS [tEF'. liED. Qual'q] CARGO CLASSE FINAL VAGAS ocuP. INICIAL A 13 7 7 80 54 Analista Educacional C [) 7
+Assistente Social
 
-E 7
+| Educacional |  |  | 20 |
+|---|---|---|---|
+|  | E |  |  |
+|  |  | 7 |  |
+|  | B | 7 |  |
+| Nutricionista Educacional | U A | 7 | 10 |
+|  |  | 7 |  |
+|  | A | 7 |  |
+| Psicólogo Educacional | C | 7 | 20 |
+|  | D |  |  |
+|  | E |  |  |
 
-A l
+TABELA II
 
-Assistente Social 7 2() C Educacional D 7
+CARGOS DE NÍVEL MÉDIO I (CNM - I) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-1: 7
+| CARGO | CLASSE | REF. INICIAL REF. FINAL | QUANT | QUANT. VAGAS |
+|---|---|---|---|---|
+|  |  |  | VAGAS | OCUP. |
+|  | A |  |  |  |
+|  | B |  |  |  |
+| Secretário de Escola | C |  | 400 | 50 |
+|  | D |  |  |  |
+|  | E |  |  |  |
 
-A B 7
+ANTA
 
-Nutricionista Educacional C l 7
-
-D l 7 l A B [ c 7
-
-:TTT:\ -;:.'-':' l D E
-
-TABELAll CARGOS DE NÍVEL NIÉDIO I(CNM - I) -CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS EVAGASOCUPADAS QUANT. QUANT.VAGAS CARGO REF.FINAL VAGAS ocUP. A 7
-
-B 7 C 7 400 D 7
-
-l 7
-
-L: B l 7
-
-Merendeiro Escolar C l 7
+B Merendeiro Escolar C 812
 
 E
 
-E-mail : superintendencialegislativarr(@hotmail.com Fone (95) 4009-5650 -- site: !!!!ps;Z/41:!!.:!ça:!2d
+"Amazônia: Parrimônio dos Brasileiros" Roraima Assembleia Legislativa - Uso sta
 
-ASSENIBLEIA LE(;lSLATIVA DO ESTAI)O DE RORAt ',Ai!) zãilia: p'ati'imõü.;o düg 3ra.sileái'w'
+TABELA III
 
-&slnmblü+a t.l©giçáãt y'3
+CARGO DE NÍVEL MÉDIO EM EXTINÇÃO (CNME) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-TABELAlll CARGO DE NÍVEL MÉDIO EM EXTINÇÃO(CNN'IE)- CLASSES- REFERÊNCIA - QUANTITATIVO DEVAGASEVAGASOCUPADAS REF. QUANT. QUANT.VAGAS CARGO REF.FINAL VAGAS ocUP. INICIAL A 7 B 7 7 6 Assistentede Alunos C D 7 E l
+| CARGO | CLASSE | REF. | REF. FINAL | QUANT. | QUANT. VAGAS |
+|---|---|---|---|---|---|
+|  |  | INICIAL |  | VAGAS | OCUP. |
+|  | A | 1 |  |  |  |
+|  | B |  |  |  |  |
+| Assistente de Alunos | C |  | 7 | 6 | 6 |
+|  | D |  |  |  |  |
+|  | E |  |  |  |  |
 
-TABELAIV
+TABELA IV
 
-CARGOS DE NÍVEL BÁSICO E[VI EXTINÇÃO (CNBE) E CARGOS DE NÍVEL. BÁSICO EM EXTINÇÃO I (CNBE-I) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGAS OCUPADAS REF [iEF'. CARGO CLASSE INICIAL FINAL QUANT.VAGAS QUANT.VAGAS ocUP. A l 7
+CARGOS DE NÍVEL BÁSICO EM EXTINÇÃO (CNBE) E CARGOS DE NÍVEL BÁSICO EM EXTINÇÃO
 
-Artífice 7 25 25 Educacional- CABE C 7 [) 7
+1 (CNBE-I) - CLASSES - REFERÊNCIA - QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-E 7
+|  |  | REF. | REF |  |  |
+|---|---|---|---|---|---|
+| CARGO | CLASSE | INICIAL | FINAL | QUANT. VAGAS | QUANT. VAGAS |
+|  |  |  |  |  | OCUP. |
+|  | A |  | 7 |  |  |
+| Artifice | B |  |  |  |  |
+| Educacional- CNBE | C |  |  | 25 | 25 |
+|  | D |  | 7 |  |  |
+|  | E |  |  |  |  |
+| Auxiliar de Serviços | A |  |  |  |  |
+| Gerais Educacional | B |  |  |  |  |
+| - CNBE | C |  |  | 380 | 380 |
+|  | D |  |  |  |  |
+|  | E |  |  |  |  |
+|  | A |  |  |  |  |
+| Cozinheiro | B |  |  |  |  |
+| Educacional - CNBE |  |  |  | 45 | 45 |
+|  | D |  | 7 |  |  |
+|  | E |  | 7 |  |  |
+|  | A |  |  |  |  |
+| Merendeiro | B |  | 7 |  |  |
+| Educacional - CNBE | C |  | 7 | 250 | 250 |
+|  | D |  | 7 |  |  |
+|  | E |  | 7 |  |  |
+|  |  |  | 7 |  |  |
+| Motorista |  |  | 7 |  |  |
+| Educacional - |  |  | 7 |  | 12 |
+| CNBE-I | D |  | 7 |  |  |
+|  | E |  | 7 |  |  |
 
-Auxiliar de Serviços A 7
+"Amazônía: Património dos Brasileiros" Roraima Acombiosa Legistativa
 
-Gerais Educacional B 7 380 380 CNBE C 7
+TABELA V
 
-D 7
+CARGOS DE NÍVEL MÉDIO II EM EXTINÇÃO (CNM - IIE) - CLASSES - REFERÊNCIA INICIAL E
 
-E 7 A 7
+FINAL, QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-Cozinheiro B 7 Educacional - CNBE 45 45 C 7
+| CARGO | CLASSE | REF. | REF. / QUANT. VAGAS | QUANT. VAGAS |
+|---|---|---|---|---|
+|  |  | INICIAL | FINAL | OCUP. |
+|  | A |  |  |  |
+| Auxiliar de Secretaria |  |  | 115 | 115 |
 
-D 7
+Educacional
 
-E 7
+| Almoxarife | 16 | 12 |
+|---|---|---|
+| Educacional D |  |  |
+| E 1 |  |  |
 
-A 7
+TABELA VI
 
-Merendeiro B 7
+CARGOS DE NÍVEL FUNDAMENTAL EM EXTINÇÃO (CNFE) - CLASSES - REFERÊNCIA -
 
-Educacional - CNBE 250 250 C 7
+QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
 
-D 7 E 7 A 7
+|  |  | REF. | REF |  |
+|---|---|---|---|---|
+| CARGO | CLASSE | INICIAL | FINAL QUANT. VAGAS | QUANT. VAGAS |
+|  |  |  |  | OCUP. |
+|  | B |  |  |  |
+| Auxiliar |  |  | 7 35 | 35 |
+| Administrativo | D |  | 7 |  |
+| Educacional | E |  |  |  |
 
-Motorista B 7 L2 12 Educacional C 7
+A
 
-CNBE-l D 7
+1-1
 
-E 7
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-E-mail: superintendencialegislativarr@hotmail.com Fome (95) 4009-5650 - site: 1l!!ps;Z/a!:n.:!çg:bd
+"Amazónia: Património dos Brasileiros" Roraima Assemblera Legislativa - grosara
 
-ASSEbmLEIALEGISLATIVA DO ESTADO])E ROK\ll\4A '.Àn18.:zàüia: palfimõliiõ ãlü$B as;leiam'
+## ANEXO II
 
-.Á--:wmbÍma LiÊ%içÍãtiV©
+REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABALHADORES EM EDUCAÇÃO BÁSICA DO ESTADO DE RORAIMA
 
-TABELAV
+TABELA I
 
-CARGOS DE NÍVEL MÉDIO ll EM EXTINÇÃO(CNM - lIE) - CLASSES - REFERÊNCIA INICIAL E FINAL, QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
+CARGOS DE NÍVEL SUPERIOR (CNS)
 
-CARGO CLASSE REF. REF QUANT.VAGAS QUANT.VAGAS [N]CIAL FINAL ocUP. A 7 B 7
+| CARGO | ANALISTA EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL, | CNS |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Educação Superior. |  |  |
+| CURSO ESPECIFICO | Todas as áreas de formação em Educação. |  |  |
 
-Auxiliar de Secretaria C 7 115 115
+ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à Educação, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-Educacional 1) 7
+ASSISTENTE SOCIAL
 
-E 7
+| CARGO | EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Educação Superior. |  |  |
+| CURSO ESPECIFICO | Graduação completa em Serviço Social e registro no órgão de classe. |  |  |
 
-A 7
+ATRIBUIÇÕES GENÉRICAS Subsidiar a elaboração de projetos pedagógicos, planos e estratégias, a partir de conhecimentos de políticas sociais, bem como do exercício e da defesa dos direitos civis, políticos e sociais da coletividade; participar da elaboração, execução e avaliação de políticas públicas voltadas à educação; contribuir no processo de ensino-aprendizagem de modo a assegurar a universalidade de acesso aos bens e serviços relativos aos programas e políticas sociais, bem como sua gestão democrática; intervir e orientar situações de dificuldades no processo de ensino-aprendizagem, evasão escolar, atendimento educacional especializado; contribuir para a qualidade de serviços do estudante infanto-juvenil, de modo a garantir o pleno desenvolvimento da criança e do adolescente como sujeitos de direitos; aprimorar a relação entre a escola, a família e a comunidade de modo a promover a eliminação de todas as formas de preconceito; favorecer o processo de inclusão e permanência do estudante com necessidades educativas especiais; atuar junto às famílias no enfrentamento das situações de ameaça, violação e não acesso aos direitos humanos e sociais; realizar assessoria técnica junto à gestão escolar, bem como participar de espaços coletivos de decisões; fortalecer o acompanhamento e o monitoramento do acesso, da permanência e do aproveitamento escolar dos beneficiários de programas de transferência de renda; contribuir na formação continuada de profissionais da rede pública de educação básica; viabilizar o acesso a programas, projetos, serviços e benefícios sociais aos estudantes e suas famílias por meio de rede intersetorial no território, fortalecendo a permanência escolar.
 
-T B 7
+| CARGO | NUTRICIONISTA EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Educação Superior. |  |  |
+| CURSO ESPECIFICO |  | Nutrição com registro no Conselho de Classe. |  |
 
-C l 7
+ATRIBUIÇÕES GENÉRICAS Realizar pesquisas sobre hábitos alimentares dos alunos da rede pública estadual de ensino, para proceder à avaliação da dieta comuna e sugerir medidas para a sua melhoria; participar da elaboração de programas de saúde pública, fazendo avaliação dos programas de nutrição; elaborar projetos e programas para a adoção de normas. padrões e métodos de educação e assistência alimentar, visando à proteção dos alunos no âmbito das escolas públicas estaduais; inspecionar os gêneros alimentícios estocados, proceder à orientação aos serviços de cozinha copa e refeitório na correta preparação de cardápios, nas unidades de educacionais da rede de educação básica do
 
-TABELAVt
+seminários e cursos para aperfciçuamento dos trabalhos na área de nutrição; elaborar relatórios e pareceres pertinentes a sua área de atuação; desenvolver outras atividades correlatas.
 
-CARGOS DE NÍVEL FUNDAMENTAL EM EXTINÇÃO(CNFE) - CLASSES REFERENCIA QUANTITATIVO DE VAGAS E VAGAS OCUPADAS
+| CARGO | PSICÓLOGO EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NIVEL | CNS |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Educação Superior. |  |  |
+| CURSO ESPECIFICO | Psicologia e registro no órgão de classe. |  |  |
 
-REF. REF. CARGO CLASSE INICIAL FINAL QUANT.VAGAS QUANT.VAGAS ocuP. A 7 13 7
+ATRIBUIÇÕES GENÉRICAS
 
-Auxiliar C 7 35 Administrativo D 7 Educacional E l 7
+"Amazónia: Patrimônio dos Brasileiros" Roraima Assembiera Legislativa
 
-E-mail: superintendencialegislativarr(@hotmail.com cone (95) 4009-5650 -- site: !!!!ps;ZZa!:n.Jçg:bd
+Planejar e executar planos e programas visando maior produtividade no trabalho e realização e satisfação pessoal, envolvendo indivíduos e grupos; orientar e encaminhar funcionários e alunos para atendimento curativo e/ou preventivo no âmbito da saúde mental; orientar pais e responsáveis sobre processos de integração em unidades sociais e programas de atendimento específicos, de crianças e adolescentes; realizar diagnósticos psicológicos em pacientes, utilizando-se de entrevistas, para fins de prevenção e/ou encaminhamento de problemas de ordem existencial, emocional e mental; atender crianças, adolescentes e adultos que necessitem de atendimento psicológico: realizar pesquisas visando à construção e ampliação do conhecimento teórico e aplicado ao campo do trabalho, educação, saúde e social; acompanhar e tratar portadores de transtorno mental leve, moderado e severo; realizar psicodiagnóstico constante, com indicativo de eliminar, tratamento para usuários que buscam e/ou sao encaminhados para o serviço; selecionar, adaptar, elaborar e validar instrumentos de mensuração psicológica. visando aprimoramento dos métodos de intervenção psicossociais: planejar e coordenar grupos operativos entre funcionários ou alunos, visando resoluções de problemas referentes ao convívio sócio- cultural; orientar familiares quanto, a sua responsabilidade no desenvolvimento da saúde mental do grupo ao qual pertencem; desempenhar outras atividades correlatas.
 
-ASSEbjBLEIA LEGISLATIVA i)0 ESTADO ])E RORJ\IMA /\.ill zã& : p tfiitlõüiü dü$ Brasãieifw Roíaima &çwmb4oí:a 1.4wi#aEtv'ü
+TABELA II
 
-ANEXOll
+CARGOS DE NÍVEL MÉDIO - 1 (CNM - I)
 
-REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABALHADORES EM EDUCAÇÃO BÁSICA DO ESTADO DE RORAINIA
+| CARGO | SECRETÁRIO DE ESCOLA | CLASSE/REF | LA-1 |
+|---|---|---|---|
+|  |  | / NÍVEL | CNM - 1 |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Ensino Médio. |  |  |
+| CURSO ESPECIFICO |  | Técnico em Secretaria Escolar |  |
 
-TABELAI CARGOSDENÍVELSUPERIOR(CNS)
+ATRIBUIÇÕES GENÉRICAS Profissional que possui habilidades para colaborar com a gestão escolar, atuando na organização de registros escolares. Operacionalizar processos de matrícula e transferência de estudantes, de organização de turmas e de registros do histórico escolar dos estudantes. Controlar e organizar os arquivos com registros da vida acadêmica processos de registro de conclusão de cursos e colação de grau. Registrar em atas as sessões e atividades acadêmicas específicas.
 
-iiÃkGO
+| CARGO | IMERENDEIRO ESCOLAR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  |  | CNM - 1 |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Ensino Médio. |  |  |
 
-REQUISITOS ESCOLARIDADE Educação Supenob CURSOKSPECiPiCO
+CURSO ESPECIFICO ATRIBUIÇÕES GENÉRICAS Profissional responsável pela manipulação dos gêneros da Alimentação Escolar: zelar pela limpeza e organização da cozinha: receber do nutricionista e da gestão escolar as instruções necessárias, para a elaboração da Alimentação Escolar dos alunos: receber os alimentos e demais materiais destinados à Alimentação Escolar; e controlar os estoques de produtos utilizados na Alimentação Escolar.
 
-hamento e controle de ativi(la(ies &amlntstrtttivas VUiLaUa> a Louça\rav] pi?" rl:=::";,U:V nanqlamenLO respeitadas ç:':a:l::l:E:: exççu'rau, a formação, n n-nH«in«nl açu---pa----a----'"v lega! e n reç,filamentos v w""v'- do Serviço. entes do Serviço.
+TABELA III
 
-ASSIS'l'EN'l'ESUCIAL CLASSE/REF A-l CARGO EDUCACIONAL
+CARGOS DE NÍVEL MÉDIO EM EXTINÇÃO (CNME)
 
-KKQUiSiTOS ESCOLARIDADE Educação Superior. CURSOESPECiFICO
+| CARGO | / ASSISTENTE DE ALUNOS | / CLASSE/REF | TA-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM - 1 |
+| REQUISITOS |  |  |  |
+| ESCOLARIDADE | Ensino Médio. |  |  |
 
-CARGO NUTRICIONISTAEDUCAC10NAL 1] 1 V DL l =1:=
+CURSO ESPECÍFICO ATRIBUIÇÕES GENÉRICAS
 
-ESCOLARIDADE CURSOESPECIFICO
+Assistir e orientar os alunos no aspecto de disciplina, lazer, segurança, saúde, pontualidade e higiene, dentro das dependências escolares e subsidiar o trabalho dos professores.
 
-f
+Praça do Centro Cívico, 202 - Centro CEP 69309-380 - Boa Vista - Roraima
 
-ertinentes a sua área de atuação;
+E-mail: superintendencialegislativarr@hotmail.com
 
-CARGO PSICOLOGOEDUCACIUNAb
+Fone (95) 4009-5650 - site: https://al.r.leg.br/
 
-REQUISITOS ESCOLARIDADE Educação Superior. êÜRSOESPECiFICO ATRIBUIÇÕESGENERICAS
+"Amazônia: Património dos Brasileiros" Roraima Assemblesa Legislativa
 
-E-mail : superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 - site: 1lüpg;1lZa!:!.!:!ga:!zlZ
+TABELA IV
 
-ASSEXÍBt,EIA LEGISLATIVA DO ESTADO DE ROliAINÍA 'A.11]zÕliãa:p ifj.ülõiíãü düs Brasãteifüs' Roraimü &ç91omb: í: LJ2'gigãtiv'B
+CARGOS DE NÍVEL BÁSICO EM EXTINÇÃO (CNBE)
 
-envolvendo indivíduos e grupos orientar e encaminharfuncionários e alunos paraatendimentocurativo e/ou preventivo no âmbito da saúde mental; orientar pais e responsáveis sobre preces.sosde integração cm unidades sociais e programas de atendimento específicos, de crianças e adolescentes; realizar diagnósticos psicológicos em pacientes: utilizando-se de entrevistas, para Rinsde prevenção e/ou encaminhamento de problemas de ordem existencial. emocional e mental= atender crianças, adolescentese adultos que necessitem de atendimento psicológico: realizar pesquisas visando à construção e ampliação do conhecimento teórico e aplicado ao campo do trabalho. educação, saúde e social; acompanhar e tratar portadores de transtomo mental leve, moderado e severo; realizar psicodiagnóstico constante, com indicativo de eliminar, tratamento para usuários que buscam e/ou são encaminhados para o serviço; selecionar, adaptar, elaborar e validar instrumentos de mensuração psicológica, visando aprimoramento dos métodos de intervenção psicossociais: planelar e coordenar grupos operativos entre funcionários ou alunos, visando resoluções de problemas referentes ao convívio sócio-cultural; orientar familiares quanto, a sua responsabilidade no desenvolvimento da saúde mental do grupo ao qual pertencem; desempenhar outras atividades correlatas.
+| CARGO | ARTÍFICE EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NIVEL | CNBE |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
 
-TABELAll CARGOS DE NÍVEL MÉDIO - l(CNn'l - l)
+CURSO ESPECIFICO
 
-CARGO SECRETA CLASSE/REF
+ATRIBUIÇÕES GENÉRICAS
 
-KKQuiSiTOS ESCOLARIDADE ilSiigÓ ESPECÍFICO ATKiBUiÇÕESGENEKiCAS Prof ssional que possui habilidades para colaborar com a gestão escolar, atuando na organização de reglstros escolares Operacionalizar processos dc matrícula e transferência de estudantes, de organização de turmas e de registros do histórico escolar dos estudantes. Controlar e organizar os arquivos com registros da vida académica, processos de registro de conclusão de cursos e colação de grau. Registrar em ates as sessõese atividades académicas específica
+máquinas, equipamentos, aparelinos, respeitados as normas técnicas e os regulamentos do Serviço.
 
-CARGO NIERENDEIROESCOLAR CLASSE/REF INIVEL lcnivi-l REQUISITOS ESCOLARIDADE CURSO ESPECIFICO ATRIBUIÇÕESG Profissional responsável peia manipulação dos géneros da Alimentação Escolar; zelar pela Itmpeza e organtzaçaa da cozinha; receber do nutricionista e da gestão escolar as instruções necessárias,para a elaboração da Alimentação Escolar dos alunos: receber os alimentos e demais materiais destinados à Alimentação Escolar; e controlar os cstoques de produtos utiliZ
+| CARGO | AUXILIAR DE SERVIÇOS | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | GERAIS EDUCACIONAL |  |  |
+|  |  | NÍVEL | 1 CNBE |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
 
-TABELAlll CARGOS DE NÍVEL. MÉDIO EM EXTINÇÃO(COME)
+CURSO ESPECIFICO
 
-CARGO ASSISTENTEDEALUNOS CLASSE/REI' A-l . \. l / \ RKQUIS / K ESCOLARIDADE / B CURSO ESSE / \ ATRIB /' \ Assistir e orientar os alunos no aspecto de disciplina, lazer, segurança, saúde, pontualidade e higiene, dentro das dependências escolare!
+ATRIBUIÇÕES GENÉRICAS
 
-.orai'na E-mail: superintendencialegislativarr@hotmail.com Forte (95) 4009-5650 site: !!Bpg;Z/a!:l!.:!çg::bd
+Auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do ser de ra tação integrante da rede da educação básica, respeitados os regulamentos do Serviço.
 
-ASSEXÍBLEIA LEGISLA'alVA DO ESTADO DE RORAli\aA p.i11azõglã ; pa fimõ!!iü düs 8 nsiieãf
+| CARGO | I COZINHEIRO EDUCACIONAL | CLASSE/REF | / A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNBE |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
+| CURSO ESPECIFICO |  |  |  |
+|  | ATRIBUIÇÕES GENÉRICAS |  |  |
+|  | Atividade culinária de acordo com as normas de higiene e do Serviço integrante da rede de educação básica. |  |  |
+| CARGO | MERENDEIRO | CLASSE/REF | A-1 |
+|  | EDUCACIONAL |  |  |
+|  |  | NÍVEL | CNBE |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
 
-&ç&fen'í\bqpi;ül.pgídatÉv'ü
+CURSO ESPECIFICO
 
-TABELAIV CARGOSDE NÍVEL BÁSICO ENIEXTINÇÃO(CNBE)
+ATRIBUIÇÕES GENÉRICAS
 
-(LARGO ARTiFICEEDtJCAC10NAL
+Atividade culinária voltada para a merenda escolar, de acordo com as normas de higiene e do regulamento do Serviço integrante da rede da educação básica.
 
-REQUlsl l us ESCOLARIDADE Alfabetizado CURSOESPECIFICO ATRIBUIÇOESC nr,Ki{,AS
+TABELA V
 
-n:;à ;;: nl i=:;11='=4:1BHliHBIKXSllXIÉ:i:31$: máquinas. equipamentos, aparejb
+CARGOS DE NÍVEL MÉDIO - II EM EXTINÇÃO (CNM - IIE)
 
-CARGO AUXILIARDESERVIÇOS (, LABDb/ ltLr GERAIS EDUCACIONAL
+| CARGO | AUXILIAR DE SECRETARIA | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | EDUCACIONAL |  |  |
+|  |  | NÍVEL | CNM - II |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Ensino Médio |  |  |
 
-REOUiSi'i'US ESCOLARIDADE Alf'abetizado. CURSOESPECIFICO ATRIBUIÇOESGEnEKI(.,Ab
+CURSO ESPECIFICO
 
-Auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do órgão de Lotação integrante da rede da educaç$
+ATRIBUIÇÕES GENÉRICAS
 
-CARGO COZINHEIROEDUCACIONAL LLAbbü/Kür l mail l)EJ REQUISI'lus ESCOLARIDADE Alfabetizado CURSO ESPECIFICO ATRIBUIÇOESGEnEKlcAD Atividade culinária dc acordo com asp
+Auxiliar na organização de registros escolares. processos de matrícula e transferência de estudantes, organização de turmas e de registros do histórico escolar dos estudantes. Auxiliar no controle e organizar dos arquivos cem registros
 
-CARGO NIERENDEIRO LLAbbn/Knr EDUCACIONAL l çilnn KEQuisi'ius ESCOLARIDADE Alíãbetizado CURSO ESPECIFICO 4TRIBUIÇOESGZnEKiUAb
+registros formais e documentais em órgãos da rede de cducação básica de Roraima, podendo ainda. exercer 2s
 
-TABELAV CARGOS OE NÍVEL MÉDIO - ll EM EXTINÇÃO(CNM - llE)
+educação básica do Estado de Roraima.
 
-ASSEb-]BLEIA LEGISLATIVA DO ESTADO DE RORA[MA A ü zãliia: P erimõniü eiiü Bmsãleirm' Rofaima dãK.w-Mbio{«a LIF@içhãtÊv©
++11
 
-CARGO ALMOXARIFE
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-ESCOLARI Ç
+"Amazónía: Património dos Brasileiros" Roraima Assembleia Legiativa
 
-Execução e controle do amtazenamento e da estocagem de materiais, do acompanhamento de dados para reposição, e demais alividades próprias integrantes da rede da educação básica, respeitados os regulamentos do Serviço.
+| CARGO | ALMOXARIFE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | EDUCACIONAL |  |  |
+|  |  | NÍVEL | CNM - II |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Ensino Médio. |  |  |
 
-TABELAVI CARGOS DE NíVEl, FUNOATVIENTAL Eh'l EXTiNçÃo(CNFE)
+CURSO ESPECÍFICO
 
-TABELAVll CARGOSDENÍVEL BÁSICOEM EXTINÇÃOl(CABE - l)
+ATRIBUIÇÕES GENÉRICAS
 
-E-mail : superintendencialegislativarr(@hotmail.com cone (95) 4009-565 0 -- site: b!!p$;Z/a!:rL:!gg:!zü
+Execução e controle do armazenamento e da estocagem de materiais, do acompanhamento de dados para reposição, e demais atividades préprias integrantes da rede da educação básica, respeitados os regulamentos do Serviço.
 
-W ASSEXÍBI..EIA LEGISLATIVA DO ESTADA DE RORAli\.ÍA 'Ain zã àia: Piltfinlõliiü dü$ Bmsileiím'
+TABELA VI
 
-Asmmblma l.Jfgi@ãtivB
+CARGOS DE NÍVEL FUNDAMENTAL EM EXTINÇÃO (CNFE)
 
-ANEXOlll
+| CARGO | AUXILIAR ADMINISTRATIVO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | EDUCACIONAL |  |  |
+|  |  | NÍVEL | CNFE |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Ensino Fundamental. |  |  |
 
-TABELA FINANCEIRA, CONIPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL.DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL SUPERIOR(CNS).
+CURSO ESPECÍFICO
 
-ANEXOIV
+ATRIBUIÇÕES GENÉRICAS
 
-TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO PE PESSOALDOS TRABAI.nAOORES NA EDUCAÇÃODE NívEL MéDiO l(CNn'i - i)
+Auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do órgão de lotação, respeitados os regulamentos do Serviço na rede de educação básica.
 
-Secretário de Escola Merendeiro Escolar
+TABELA VII
 
-ANEXOV
+CARGOS DE NÍVEL BÁSICO EM EXTINÇÃO (CNBE - I)
 
-TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO OE PESSOAL.Dos TRABALHADORES NA EDUCAÇÃO DE NívEL MÉDIO EM EXTINÇÃO(COME)
+| CARGO | MOTORISTA EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNBE-M |
+|  | REQUISITOS |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
+| CURSO ESPECIFICO | Carteira Nacional de Habilitação. |  |  |
 
-E-mail : superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 - site: !!!!ps;1l/al-:!}.:lga:bd
+ATRIBUIÇÕES GENÉRICAS
 
-ASSEhíBt,EIA LEGISLATIVA DO ESTAI)O DE RORAINÍA /Xill zõ 3a::P tfit õtdü d:ns Boas ieirc= '
+Condução de veículos automotores de acordo com a legislação, as normas técnicas e os regulamentos do Serviço vinculados à rede da educação básica.
 
-l4$swmbi#@ Llpg i©ãEívn
+"Amazónia: Parrimónio dos Brasileiros" Roraima Assombiaa Legielativa
 
-ANEXOVI
+:
 
-TABELA FINANCEIRA, CONIPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABAI,DADORES NA EDUCAÇÃO DE Nível. MEDlo u (CNM - ii).
+## ANEXO III
 
-NÍVEL CARGOS CLASSE
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO
 
-A Auxiliar de Secretaria CNM - ll Elducacíonal Almoxari6e C Educacional D
+DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL SUPERIOR (CNS).
 
-ANEXOVll
+REFERÊNCIA
 
-.FgK:':Ê:!ÇmfSTH::H?:::::m=:RWE:Ê:n:+:E?:U?KFH rNFF '
+| NÍVEL | CARGOS | CLASSE | 1 | 2 | 3 | 4 | 5 | 6 |  |
+|---|---|---|---|---|---|---|---|---|---|
+|  | Analista Educacional | A | 5.037.97 | 5.189,11 | 5.344,78 | 5.505,13 | 5.670,28 | 5.840,39 | 6.015,60 |
+|  | Assistente Social | B | 6.196.07 | 6.381.95 | 6.573,41 | 6.770,61 | 6.973,73 | 7.182,94 | 7.398,43 |
+| CNS | Educacional | C | 932,16 | 7.848,99 | 308286- | 8.327,00 | .576,8 | 8.834,11 | 9.099,13 |
+|  | Nutricionista | D |  | 9.653.27 |  | 10.241,16 | 0.548.3 | 10.864,84 11.190,79 |  |
+|  | Esicologo Educacional |  |  |  |  |  |  |  |  |
+|  |  | E |  | 11.526,51 11.872,31 | 12.228,48 12.595,33 12.973,19 |  |  | 13.362,39 13.763,26 |  |
 
-REFERENCIA NÍVEL CARGOS CLASSE 2 3
+## ANEXO IV
 
-A 1.982,77 2.042.25 2.103,52 2.166,63 2.231.63 2.298.57 2 367 53 Auxiliar B Administrativo 2.438,56 2.511,71 2.587,07 2.664,68 2.744.62 2.826.96 2.91].76 Educacional C 2.999,12 3.089,09 3.181,76 3.375.53 3.476.80 3.58].10 D 3.688,54 3.913.17 3.799,19 4.030,56 4.151.48 4.276.02 4.404.31 4.536,43l 4.672,53l 4.812,70 4.957,08 5.105,80 5.258,97 5.416,74
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO
 
-ANEXOVlll TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO OE PESSOAL oos TRABALHADORES NA EDUCAÇÃO DE NÍVEL BÁSico EM ExnNÇÃo (CABE)
+DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL MÉDIO 1 (CNM -I)
 
-NÍVEL CARGOS CLASSE 3
+REFERENCIA
 
-Artífice Educacional A [.798.44 1.852.39 1.907.96 Auxiliar de Serviços B CNBE Gerais Educacional 2.211.85 2.278.2] 2.346.56 C 2.720.30 2.801.91 2.885.97 Cozinheiro 2 972 55 1) Educacional 3.345.63 3.446.00 Merendeiro Educacional 4.496.24 4.631,13 4.770,07 4.913.17
+| NÍVEL | CARGOS | CLASSE | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+|  | Secretário de Escola | A |  | 2.672.38 2.752,55 2.835.13 |  |  |  | 2.920,18 3.007,79 3.098,02 3.190.96 |
+| CAM- | Merendeiro Escolar |  |  | 3.286.69 3.385,29 3.486,85 |  | 3.591.46 3.699,20 3.810,17 |  | 3.924.48 |
+|  |  |  |  | 4.042,21 4.163,48 4.288,39 |  |  |  | 4.417,04 4.549,55 4.686,03 4.826,62 |
+|  |  | D |  | 4.971.41 5.120,56 5.274.17 |  |  |  | 5.432,40 5.595,37 5.763,23 5.936,13 |
+|  |  | 6.114,21 | 6.297,64 | 6.486.57 |  |  |  | 6.681,16 6.881,60 7.088,05 7.300,69 |
 
-ANEXOIX
+## ANEXO V
 
-TABELA FINANCEIRA, CON'APOSTAPELOS VENCIMEN'I'OS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL Dos rRABAI,DADORES NA EDUCAÇÃO DENÍVEL BÁSICO EM EXTINÇÃO i (CABE- i)
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL MÉDIO EM EXTINÇÃO (CNME)
 
-E-mail: superintendencialegislativan(@hotmall.com Fone (95) 4009-5650 -- site: !!!!pg;ZZa!:n:kg: br/
+REFERÊNCIA
 
-ASSEhml,EIA LEGISLATIVA DO ESTADO DE ROltAIMA 'Á.11wzõ!ja: Pala'imõ11jüdü$ Bfasâleilvos'
+| NÍVEL | CARGOS CLASSE |  |  | 3 | 4 | 5 | 6 |  |
+|---|---|---|---|---|---|---|---|---|
+|  | A | 2.672.38 | 2.752,55 | 2.835,13 | 2.920,18 | 3.007,79 | 3.098,02 | 3.190.96 |
+|  |  | 3.286,69 | 3.385,29 | 3.486,85 | 3.591,46 | 3.699,20 | 3.810,17 | 3.924.48 |
+| CNME | Assistente | 4.042,21 | 4.163,48 | 4.288,39 | 4.417,04 | 4.549,55 | 4.686,03 | 4.826,62 |
+|  | de D | 4.971,41 | 5.120,56 | 5.274.17 | 5.432,40 | 5.595,37 | 5.763.23 | 5.936,13 |
+|  | Alunos |  |  |  |  |  |  |  |
+|  | E | 6.114,21 | 6.297,64 | 6.486.57 | 6.681,16 | 6.881,60 | 7.088,05 | 7.300,69 |
 
-À9$Hmbiet;R l.regi âãEivz
+"Amazónía: Património dos Brasileiros" Roraima Assembleia Legislativa
 
-E 5.700,58 5.871,60 4.9i7
+## ANEXO VI
 
-ANEXOX
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO
 
-QUADR01
+DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL MÉDIO II (CNM - II).
+
+REFERÊNCIA
+
+| NÍVEL | CARGOS | CLASSE | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|---|
+|  | Auxiliar de Secretaria | A | 2.373,00 | 2.444.19 2.517,52 2.593.04 2.670,83 2.750,96 2.833,49 |  |  |  |  |
+| CNM - II Educacional |  | B | 2.918.49 | 3.006,05 3.096,23 3.189,11 3.284.79 |  |  |  | 3.383,33 3.484,83 |
+|  | Almoxarife |  |  |  |  |  |  |  |
+|  | Educacional |  | 3.589,38 | 3.697.06 3.807.97 3.922,21 4.039,87 4.161.07 4.285,90 |  |  |  |  |
+|  |  | D | 4.414,48 | 4.546.91 4.683.32 |  | 4.823,82 4.968.54 5.117,59 5.271.12 |  |  |
+|  |  | E |  |  |  |  |  |  |
+
+5.429,25 5.592,13 5.759,89 5.932,69 6.110,67 6.293,99 6.482,811
+
+## ANEXO VII
+
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOȘ BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL FUNDAMENTAL EM EXTINÇÃO - CNFE
+
+REFERÊNCIA
+
+| NIVEL | CARGOS | CLASSE | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|---|
+|  |  | A |  | 1.982,77 2.042,25 | 2.103,52 | 2.166,63 2.231,63 |  | 2.298,57 2.367,53 |
+|  | Auxiliar |  |  | 2.438,56 2.511,71 | 2.587,07 2.664,68 2.744,62 |  |  | 2.826,96 2.911,76 |
+| CNFE | Administrativo |  |  |  |  |  |  |  |
+|  | Educacional |  |  | 2.999,12 3.089,09 3.181,76 3.277,22 3.375,53 3.476,80 |  |  |  | 3.581,10 |
+|  |  | D |  | 3.688,54 3.799,19 3.913,17 4.030,56 4.151,48 4.276,02 |  |  |  | 4.404,31 |
+|  |  | E |  | 4.536,43 4.672,53 4.812,70 4.957,08 5.105,80 5.258,97 |  |  |  | 5.416,74 |
+
+## ANEXO VIII
+
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL BÁSICO EM EXTINÇÃO (CNBE)
+
+REFERENCIA
+
+| NÍVEL | CARGOS | CLASSE | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+|  | Artifice Educacional | A 1.798,44 | 1.852,39 1.907.96 |  |  | 1.965.20 2.024,16 2.084.88 |  | 2.147,43 |
+|  | Auxiliar de Serviços |  | 2.211.85 2.278,21 2.346,56 2.416.95 2.489,46 |  |  |  | 2.564.15 | 2.641,07 |
+| CNBE | Gerais Educacional | C | 2.720,30 2.801,91 2.885.97 2.972.55 3.061,72 3.153.58 |  |  |  |  | 3.248,18 |
+|  | Cozinheiro |  |  |  |  |  |  |  |
+|  | Educacional | D | 3.345.63 3.446.00 3.549,38 3.655,86 3.765,53 3.878,50 |  |  |  |  | 3.994.85 |
+|  | Merendeiro | E |  |  |  |  |  |  |
+|  | Educacional |  | 4.114,70 4.238,14 4.365.29 4.496.24 4.631,13 4.770,07 |  |  |  |  | 4.913,17 |
+
+## ANEXO IX
+
+TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUADRO DE PESSOAL
+
+DOS TRABALHADORES NA EDUCAÇÃO DE NÍVEL BÁSICO EM EXTINÇÃO I (CNBE-I)
+
+REFERÊNCIA
+
+| NÍVEL | CARGO | CLASSE | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|---|
+|  |  | A |  |  | 2.149.27 2.213,75 2.280,16 2.348,57 2.419,02 2.491,59 |  |  | 2.566.34 |
+| CNBE-1 | Motorista Educacional | B |  |  | 2.643,33 2.722.63 2.804.31 |  | 2.888,44 2.975.09 | 3.064,35 3.156.28 |
+|  |  |  | 3.250.96 | 3.348,49 | 3.448.95 |  | 3.552.42 3.658,99 3.768.76 | 3.881,82 |
+|  |  |  | 3.998,28 4.118,22 |  |  |  | 4.369.02 4.500.09 4.635,10 | 4.774,15 |
+
+"Amazônia: Património dos Brasileiros" Roraima Assembleia Legriativa
+
+E 4.917,37 5.064,90 5.216,84 5.373.35 5.534.55 5.700,58 5.871,60
+
+## ANEXO X
+
+QUADRO 1
 
 EQUIVALÊNCIA DE CARGO DE ANALISTA EDUCACIONAL PARA ENQUADRAMENTO
 
-Analista Educacional Analista Educacional
+| Lei n° 1.032, de 08 de janeiro de 2016 | Lei n° | de | , de |
+|---|---|---|---|
+| Cargo Classe | Cargo |  | Classe |
+| A |  |  | A |
+|  |  |  | B |
+| Analista Educacional C | Analista Educacional |  | C |
+| D |  |  | D |
+| E |  |  | E |
 
-QUAmKoii EQUIVALÊNCIA DOS CARGOS DE SECRETÁRIO DE ESCOLA E ASSISTENTE DE ALUNOS PARA ENQUADRAMENTO
+QUADRO II
 
-Lei n' 1.032, de 08 de janeiro de 2016 Lein' de ,de Cai'go Classe Carão Classe A A B B
+EQUIVALÊNCIA DOS CARGOS DE SECRETÁRIO DE ESCOLA E ASSISTENTE DE ALUNOS PARA ENQUADRAMENTO
 
-Secretário de Escola C Secretário de Escola C 1) D E
+|  | Lei n° | de | , de |
+|---|---|---|---|
+| LoiR° 102, de 08 de janto de 203 | Cargo |  | Classe |
+| Cargo |  |  |  |
+| B |  |  |  |
+| Secretário de Escola C | Secretário de Escola |  |  |
+| D |  |  | D |
+| E |  |  | E |
+| Lein 321, de 3 de dezembro de 20lase | Lei n° | de | Classe |
+| Cargo em Extinção | Cargo |  |  |
+|  |  |  | A |
+|  |  |  | B |
+| Assistente de Alunos Única | Assistente de Alunos |  | C |
+|  |  |  | D |
+|  |  |  | E |
 
-Lei n' 321, de 31 de dezembro dc 2001. Lein' de , de Cargo em Extinção Classe Carão Classe A B
+QUADRO III
 
-Assistente de Alunos Unida Assistente de Alunos C D E
+EQUIVALÊNCIA DOS CARGOS DE ASSISTENTE ADMINISTRATIVO E ALMOXARIFE PARA ENQUADRAMENTO
 
-QUADKOlil
+| Lei n° 1.032 de 08 de janeiro de 2016. |  | Lei n° | de - _ de |
+|---|---|---|---|
+| CARGO | CLASSE | CARGO | CLASSE |
+|  | A |  |  |
+|  | B | Auxiliar de |  |
+| Assistente Administrativo | C | Secretaria |  |
+|  | D | Educacional | D |
+|  | E |  | E |
+|  | A |  |  |
+|  | B | Almoxarife |  |
+| Almoxarife |  | Educacional |  |
+|  | D |  |  |
+|  | E |  |  |
 
-EQUIVALÊNCIA DOS CARGOSDE ASSISTENTEADMINISTRATIVO E ALMOXARIFE PARA ENQUADRANIENTO
+-
 
-Lei n' 1.032 de 08 de janeiro de 2016. hein' de ,dc
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-CARGO CLASSE CARGO CLASSE A A B Auxiliar de B Assistente Administrativo C Secretaria C [) Educacional D E E
+"Amazônia: Patrimonio dos Brasileiros" Roraima Assambina Logicativa
 
-A A B Almoxarife B Almoxarif'e C Educacional C D D E E
+QUADRO IV
 
-E-mail: superintendencialegislativarr@hotmail.com Forte (95) 4009-5650 - site: !!Bits;Zla!:!!.:!ça:!zd
+EQUIVALÊNCIA DO CARGO DE AUXILIAR ADMINISTRATIVO
 
-A$SENÍBLEIA LEGISLATIVA DO ESTADO DE ROR.PJ;\'ÍA "Al11azà!!ã : Pütl'ittlõiã3ü dü$ Brnsiieirw'
+PARA ENQUADRAMENTO
 
-iã$Mmb;&@LJegi$ãtiw
+| Lei n° 1.032 de 08 de janeiro de 2016. |  | Lei n°_ _ de | → de |
+|---|---|---|---|
+| CARGO | CLASSE | CARGO | CLASSE |
+|  | A |  | A |
+|  |  | Auxiliar |  |
+| Auxiliar Administrativo |  | Administrativo | C |
+|  | D | Educacional | D |
+|  | E |  | E |
 
-QUADROIV KQUiVALÊNCiA DO CARGO DE AUXILIAR ADMINISTRATIVO PARA ENQUADRAMENTO
+QUADRO V
 
-Lei n' 1.032 de 08 de.janeiro de 2016 Lei n' de , de
+EQUIVALÊNCIA DOS CARGOS DE ARTÍFICE, AUXILIAR DE SERVIÇOS GERAIS, COZINHEIRO,
 
-CARGO CLASSE CARGO CLASSE A A 13 Auxiliar B Auxiliar Administrativo C Administrativo C D Educacional D E E
+MERENDEIRO E MOTORISTA PARA ENQUADRAMENTO
 
-QUADROV EQUiVALÊSCiA DOS CARGOS DE ARTÍFICE, AUXILIAR DE SERVIÇOS GERAIS, COZINHEIRO MERENDEiRO E MOTORISTA PARA ENQUADRANIENTO
-
-Auxiliar de Serviços Gerais CET
-
-Cozinheiro-- CET
-
-E-mail: superintendencialegislativarr@hotmail.com Fone (95) 4009-5650 -- site: !!aizg;1lZa!:r!.:!ç&.lzd
+| L.ei n° 1.032 de 08 de janeiro de 2016. | Lein° | de | _ de |
+|---|---|---|---|
+| CARGO CLASSE | CARGO |  | CLASSE |
+| A |  |  | < M |
+| B |  |  |  |
+| Artifice - CET C | Artifice Educacional |  | C |
+| D | - CNBE |  | D |
+| E |  |  | E |
+| A |  |  | A |
+| B |  |  | B |
+| Auxiliar de Serviços Gerais - C | Auxiliar de Serviços |  | C |
+| CET D | Gerais Educacional |  | D |
+| E | - CNBE |  | E |
+| A |  |  | A |
+| B |  |  | B |
+| Cozinheiro - CET C | Cozinheiro |  | C |
+| D | Educacional - |  | D |
+| E | CNBE |  | E |
+| A |  |  |  |
+| B |  |  |  |
+| Merendeiro - CET C | Merendeiro |  | C |
+| D |  |  | D |
+| E |  |  | E |
+| A |  |  | A |
+| B |  |  | B |
+| Motorista - CET C | Motorista |  | C |
+| D | Educacional - |  | D |
+| E | CNBE-1 |  | E |

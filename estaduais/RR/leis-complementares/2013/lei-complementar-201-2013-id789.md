@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 201, de 09 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 irusMWfl / mm m&m 11:37 088021 n
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

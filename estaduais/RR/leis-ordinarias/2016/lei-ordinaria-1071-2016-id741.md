@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.071, de 22 de julho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1071 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento de Seguridade Social do Estado, em favor do Fundo Estadual de Saúde, Crédito Suplementar no valor global de R$ 2.684.819,77(dois milhões, seiscentos e oitenta e quatro mil, oitocentos e dezenove reais e setenta e sete centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

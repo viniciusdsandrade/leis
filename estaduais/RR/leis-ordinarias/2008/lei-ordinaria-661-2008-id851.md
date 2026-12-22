@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 661, de 17 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA j "Amazônia: Patrimônio dos Brasileiros" % §
 
 LEI N° 661 DE 17 DE ABRIL DE 2008. § "Autoriza o Poder Executivo a contratar com o s£ Banco do Brasil S.A operação de crédito interna, ss para financiamento, no valor que especifica". 53 cs CS3 CS

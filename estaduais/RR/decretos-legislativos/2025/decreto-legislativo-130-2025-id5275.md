@@ -13,22 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 130, de 18 de dezembro de 2025
 
-%I589@% @ ASSEMBI,EIA LEGISLAnVA DO ESTADO DE RORAIMA Ê18: WIU
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLAT[VON.130/2025
+ER ASSEMBLEA LEGISLATIVA DO ESTADO DE RORAIMA (i] Roraima
 
-Declara de utilidade pública a Instituto Bom Samaritano Anjos de resgate IBSAR.
+DECRETO LEGISLATIVO N. 130/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Declara de utilidade pública o Instituto Bom Samaritano Anjos de Resgate - IBSAR.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de ] 993, o Instituto Bom Samaritano Anjos de Resgate - IBSAR, entidade civil, dc naturezanão govemamental,Hllantrópicae sem fins lucrativos, inscrita rlo CNPJ n. 58.252.245/0001-96.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o captar deste artigo são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, o Instituto Bom Samaritano Anjos de Resgate - IBSAR, entidade civil, de natureza não governamental, filantrópica e sem fins lucrativos, inscrita no CNPJ n. 58.252.245/0001-96.
 
-Art. 2' Este decreto entra em vigor na data de sua publicação
+**Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antârlio Augusto Marfins, 18 de dezembro de 2025
+**Art. 2°** Este decreto entra em vigor na data de sua publicação.
 
-FRANCISCO DOS Assinado de forma digital por SANTOS FRANCISCOOOSANTOS ÇAR4PAI0:68371 764200 SAM PAIO:6837 1 7642 0;dos: 2026.02.05 16=13:04 0004'00' Deputado Estadual SOLDADO $AMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 18 de dezembro de 2025.
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301 -380 -- Boa Vista Roraima -- Brasil. Fotle (95) 4009-5500/5501 ALE-RR na internet: httns://al.rr.leg.br/
+FRANCISCO DOS Assinado de forma digital po SANTOS FRANCISCO DOS SANTO SAMPAIO:68371764200
+
+SAMPAI0:683717642 0408:20260205 161304
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 -. Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

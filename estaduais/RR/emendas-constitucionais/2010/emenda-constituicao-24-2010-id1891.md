@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 24, de 05 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros fls ^ ^ UMuam do es t aoo o e \*o <t a i ma A Força do Povo
 
 EMENDA CONSTITUCIONAL N° 024, DE 05 DE MAIO DE 2010.

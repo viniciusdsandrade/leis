@@ -13,38 +13,81 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 522, de 22 de fevereiro de 2006
 
-LEI N° 5 2 2 DE 2 2 DE FEVEREIRO DE 2006.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Dispõe sobre a criação dos cargos em comissão e funções de confiança de direção, chefia e assessoramento da Assessoría de Imprensa e Comunicação - ASCOM, da Controladoria-Geral do Estado - COGER; cs
+LEI N° 522 DE 22 DE FEVEREIRO DE 2006.
 
-da Secretaria de Estado da Gestão s to
-
-Estratégica e Administração - SEGAD; e da fg Secretaria de Estado da Fazenda - SEFAZ, è e dá outras providências." §£í
+"Dispõe sobre a criação dos cargos em comissão e funções de confiança de direção, chefia e assessoramento da Assessoria de Imprensa e Comunicação - ASCOM, da Controladoria-Geral do Estado - COGER; da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD; e da Secretaria de Estado da Fazenda - SEFAZ, e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. Io Ficam criados os cargos em comissão e funções de confiança de direção, chefia e assessoramento da Assessoría de Imprensa e Comunicação - ASCOM; da Controladoria Geral do Estado - COGER; da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD; e da Secretaria de Estado da Fazenda - SEFAZ, na forma do
+**Art. 1°** Ficam criados os cargos em comissão e funções de confiança de direção,
 
-Anexo Único desta Lei.
+chefia e assessoramento da Assessoria de Imprensa e Comunicação - ASCOM; da
 
-**Art. 2o** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Poder Executivo.
+Controladoria Geral do Estado - COGER; da Secretaria de Estado da Gestão Estratégica e
 
-**Art. 3o** Esta Lei entra em vigor na data de sua publicação.
+Administração - SEGAD; e da Secretaria de Estado da Fazenda - SEFAZ, na forma do Anexo Único desta Lei.
 
-Art 4o Revogam-se as disposições em contrário.
+**Art. 2°** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações
+
+orçamentárias próprias do Poder Executivo.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2006.
 
-OTTOMAR DE SOUSA/PINTO Governador do Estado dé Roraima
+Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*(95) 623-1410 • Fax: 0\*(95) 623-2344/623-9945 •
 
-PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
+•
 
-[A\_^-^
+GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-ANEXO ÚNICO DA LEI N° 5 2 2 DE 2 2 DE FEVEREIRO DE 2006.
+ANEXO ÚNICO DA LEI N° 522 DE 22 DE FEVEREIRO DE 2006.
 
-Quadro de Cargos Comissionados e Funções de Confíanças.
+Quadro de Cargos Comissionados e Funções de Confianças.
 
-CÓD. PADRÃO CARGOS QUANT. VALOR TOTAL Da Assessoría de Imprensa e Comunicação - ASCOM Subsídio Assessor Adjunto de Imprensa e Comunicação 1 R$ 6.246,07 R$ 6.246,07 CNESIII Chefe de Gabinete 1 R$ 2.000,00 R$2.000,00 CNESIU Assessor Especial 1 R$ 2.000,00 R$ 2.000,00 CNES II Diretor de Departamento 3 R$3.000,00 R$ 9.000,00 CNESn Gestor de Atividades Meio II 1 R$ 3.000,00 R$ 3.000,00 CDSI Chefe de Divisão 6 R$ 1.500,00 R$ 9.000,00 CDSI Gerente de Núcleo 5 R$ 1.500,00 R$ 7.500,00 CDI-I Assessor Técnico 2 R$ 1.000,00 R$ 2.000,00 CDIH Gerente de Área 3 R$ 900,00 R$ 2.700,00 CDIffl Assistente de projetos de Informática 3 R$ 575,42 R$ 1.726,26 CD1111 Assistente de Programação e Clipagera 4 R$ 575,42 R$ 2.301,68 CDIffl Assistente de Produção e Mídia 5 R$ 575,42 R$2.877,10 FAin Secretária de Diretor 2 R$353,39 R$ 706,78 SUBTOTAL 37 R$ 51.057,89 Da Controladoria Geral do Estado - COGER Subsidio Controlador Adjunto 1 R$ 6.246.07 R$ 6.246.07 CNES-II Diretor de Departamento 5 R$3.000,00 R$ 15.000,00 CNES-U Gestor de Atividades Meio II 1 R$3.000,00 R$3.000,00 CNES-UI Assessor Especial 1 R$Z0OO,00 R$ 2.000,00 CNES-m Chefe de Gabinete 1 R$ 2.000,00 R$ 2.000,00 FAI-I Secretária de Gabinete 1 R$415,75 R$ 415,75 FA1-II Secretária de Diretor 6 R$ 353,39 R$ 2.120,34 SUBTOTAL 12 R$ 24.536,09 Da Secretaria de Estado da Gestão Estratégica e Administraçãc>-SEGAIt CNESü Assessor Especializado 3 R$ 3.000,00 R$ 9.000,00 CNESH Coordenador 3 R$ 3.000,00 R$ 9.000,00 CNESH Diretor do Clube do Servidor Público 1 R$3.000,00 R$ 3.000,00 SUBTOTAL 7 R$ 21.000,00 Da Secretaria de Estado da Fazenda- SEFAZ CNESH Corregedor 1 R$3.000,00 /^It$3.Ò0j),00 CNESn Coordenador de Inteligência Fiscal I R$ 3.000,00 f R$ 3.QO0,00 CDSI Chefe de Divisão 2 R$ 1.500,00 \ R$^000,00 SUBTOTAL 4 \/6$9.000,00 TOTAL GERAL / 60 H$ 105.593,98
+CÓD.
 
-PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
+| PADRÃO | CARGOS |  | QUANT. VALOR | TOTAL |
+|---|---|---|---|---|
+|  | Da Assessoria de Imprensa e Comunicação - ASCOM |  |  |  |
+| Subsídio | Assessor Adjunto de Imprensa e Comunicação |  | 1 R$ 6.246,07 | R$ 6.246,07 |
+| CNES III | Chefe de Gabinete |  | R$ 2.000,00 | R$ 2.000,00 |
+| CNES III | Assessor Especial |  | 1 R$ 2.000,00 | R$ 2.000,00 |
+| CNES II | Diretor de Departamento |  | 3 R$ 3.000,00 | R$ 9.000,00 |
+| CNES II | Gestor de Atividades Meio II |  | 1 R$ 3.000,00 | R$ 3.000,00 |
+| CDS I | Chefe de Divisão |  | 6 R$ 1.500,00 | R$ 9.000,00 |
+| CDS I | Gerente de Núcleo |  | 5 R$ 1.500,00 | R$ 7.500,00 |
+| CDI-I | Assessor Técnico |  | 2 R$ 1.000,00 | R$ 2.000,00 |
+| CDI II | Gerente de Área | 3 | R$ 900,00 | R$ 2.700,00 |
+| CDI III | Assistente de projetos de Informática | 3 | R$ 575,42 | R$ 1.726,26 |
+| CDI III | Assistente de Programação e Clipagem | 4 | R$ 575,42 | R$ 2.301,68 |
+| CDI III | Assistente de Produção e Mídia |  | R$ 575,42 | R$ 2.877,10 |
+| FAI II | Secretária de Diretor | 2 | R$ 353,39 | R$ 706,78 |
+| SUBTOTAL |  | 37 |  | R$ 51.057,89 |
+|  | Da Controladoria Geral do Estado - COGER |  |  |  |
+| Subsídio | Controlador Adjunto |  | 1 R$ 6.246.07 | R$ 6.246.07 |
+| CNES-II | Diretor de Departamento |  | R$ 3.000,00 | R$ 15.000,00 |
+| CNES-II | Gestor de Atividades Meio II |  | R$ 3.000,00 | R$ 3.000,00 |
+| CNES-III | Assessor Especial |  | R$ 2.000,00 | R$ 2.000,00 |
+| CNES-III | Chefe de Gabinete |  | R$ 2.000,00 | R$ 2.000,00 |
+| FAI-I | Secretária de Gabinete |  | R$ 415,75 | R$ 415,75 |
+| FAI-II | Secretária de Diretor | 6 | R$ 353,39 | R$ 2.120,34 |
+| SUBTOTAL |  | 12 |  | R$ 24.536,09 |
+|  | Da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD |  |  |  |
+| CNES II | Assessor Especializado |  | 3 R$ 3.000,00 | R$ 9.000,00 |
+| CNES II | Coordenador | 3 | R$ 3.000,00 | R$ 9.000,00 |
+| CNES I | Diretor do Clube do Servidor Público |  | R$ 3.000,00 | R$ 3.000,00 |
+| SUBTOTAL |  |  |  | R$ 21.000,00 |
+|  | Da Secretaria de Estado da Fazenda -SEFAZ |  |  |  |
+| CNES II | Corregedor | 1 |  | R$ 3.000,00 / R$ 3.00p,00 |
+| CNES II | Coordenador de Inteligência Fiscal |  | R$ 3.000,00 | R$ 3.000,00 |
+| CDS1 | Chefe de Divisão | 2 | R$ 1.500,00 | R$3.000,00 |
+| SUBTOTAL |  | 4 |  | R$ 9.000,00 |
+| TOTAL |  |  |  |  |
+| GERAL |  | 60 |  | R$ 105.593,98 |
+
+Palácio Senador Héllo Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 • Fax: 0\*(95) 623-2344/623-9945

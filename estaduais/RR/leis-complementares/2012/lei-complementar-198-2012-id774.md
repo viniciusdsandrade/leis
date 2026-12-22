@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 198, de 03 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fl li6ISUmWMH« 814W0-2Q12 IMO QQ0544.ÍK3 LI03 NA SESSÃO DO
 
 JLLJ21 IL "Amazônia: Patrimônio dos Brasileiros

@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.876, de 30 de outubro de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.876, DE 30 DE OUTUBRO DE 2023
+Estado de Roraima
 
-Instituino CalendárioOficialdo Estadode Roraimao Dia Estadualdas Filhas dejó.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.876, DE 30 DE OUTUBRO DE 2023.
 
-Art. le Fica incluído no Calendário Oficial do Estado de Roraima o Dia Estadualdas FilhasdeJÓ, a ser comemorado, anualmente, no dia 20 de outubro.
+Institui no Calendário Oficial do Estado de Roraima o Dia Estadual das Filhas de Jó.
 
-**Parágrafo único.** O Dia Estadual das Filhas de JÓ tem por objetivo reconhecer e homenagear esta Instituição que atumno serviço de aprimoramento de Jovensmeninas em Roraima, realizando um trabalho tão nobre e importante
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica incluído no Calendário Oficial do Estado de Roraima o Dia Estadual das Filhas de Jó, a ser comemorado, anualmente, no dia 20 de outubro.
 
-Palácio Senador Hélio Campos/RR, 30 de outubro de 2023
+**Parágrafo único.** O Dia Estadual das Filhas de Jó tem por objetivo reconhecer e homenagear esta Instituição que atua no serviço de aprimoramento de jovens meninas em Roraima, realizando um trabalho tão nobre e importante.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/10/2023 as 11:54, conforme Art. 5e, Xlll, ''b'', do Decreto Ne27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 30 de outubro de 2023.
 
-W A autenticidadedo documento pode ser conferida no endereç.o informando o código g verificador 10430234 e o código CRC B60A6F5F
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.000305 7/2023.14 10588002v3
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 30/10/2023, às assinatura eletrónica 11:54, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10430234 e o código CRC B60A6F5F.
+
+13101.0003057/2023.14 10588002V3

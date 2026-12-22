@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.111, de 24 de outubro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA Do EST:/\DO DE RORAll\4A X,Olazõília : Patiinlõnio tios 13raoleiros'
 
 LEI N' 1.111,DE 24 DE OUTUBRO DE 2016

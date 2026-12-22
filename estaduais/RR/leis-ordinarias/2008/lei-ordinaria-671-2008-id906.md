@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 671, de 06 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI 1^671 DE 6 DE JUNHO DE 2008.
 
 "Dispõe sobre o exercício de função de natureza 1 policial militar ou de interesse policial-militar ou g de bombeiro-militar, no âmbito do Estado de g Roraima e dá outras providências." 2 cg LU

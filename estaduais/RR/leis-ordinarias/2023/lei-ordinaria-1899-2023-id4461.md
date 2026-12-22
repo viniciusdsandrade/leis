@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.899, de 19 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI N9 1.899, DE 19 DE DEZEMBRO DE 2023
@@ -23,7 +25,7 @@ O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovo
 
 Art. le Institui a criação do programa Amigos da Escola, visando o incentivo da realização de parcerias de pessoas fbicas e jurídicas com escolas públicas estaduais.
 
-Art. 2Q A participação de pessoas fbicas e jurídicas no programa Amigos da Escola tem por objetivo alcançar contribuições voluntárias para a melhoria da qualidade do ensino da rede pública estadual e dar-se-á mediante as seguintes açoes
+Art. 2º A participação de pessoas fbicas e jurídicas no programa Amigos da Escola tem por objetivo alcançar contribuições voluntárias para a melhoria da qualidade do ensino da rede pública estadual e dar-se-á mediante as seguintes açoes
 
 1 - doação de recursos materiais às escolas estaduais, tais como equipamentos, insumos e livros;
 

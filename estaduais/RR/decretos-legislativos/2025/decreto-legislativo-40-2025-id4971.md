@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 40, de 17 de junho de 2025
 
-9K ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiMA IÍl:ãl ==ulm.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.040/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-] Roraima Assembleia Legislativ
 
-Concedea Comenda Orgulho de Roraima ao Senhor James da Sirva Serrad-or.
+DECRETO LEGISLATIVO N. 040/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o s:eguintedecreto legislativo:
+Concede a Comenda Orgulho de Roraima ao Senhor James da Silva Serrador.
 
-Art. I' Fica concedidaa ComendaOrgulho de Roraima ao senhorJamesda Salva Serrador, nos termos da Resolução n. 10, de 08 de abril de 2009, pelos relevantes serviços prestados ao estado de Roraima na sua atuação proHtssional.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali2=ação de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima ao senhor James da Silva Serrador, nos termos da Resolução n. 10, de 08 de abril de 2009, pelos relevantes serviços prestados ao estado de Roraima na sua atuação profissional.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 17 de junho de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fone (95) .4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 17 de junho de 2025.
+
+Deputado dal SOLDADO SAMPAIO Deputado Asadual SOLDADO SAMPAIO
+
+Presidenteda Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

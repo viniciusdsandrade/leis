@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 71, de 12 de novembro de 2024
 
-© l889$aigK ASSEMBLEIA LEGisLATIvA no ESTADO DE ROjiAiM,4. l!:ii ==::alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.071/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA l Roraima
 
-Declara de utilidade públl.ca a Federação Roraimense de Xadrez no estado de Roraima.
+DECRETO LEGISLATIVO N. 071/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Federação Roraimense de Xadrez no estado de Roraima.
 
-Art. I' Fica declarada de utilidade pública, nos tempos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, a Federação Roraimense de Xadrez, inscrita no CNPJ n' 34.797.001/0001 -20, federação de direito privado, sem 6lns lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' À federação a que se refere o art. I' deste decreto legislativo aplicam-se os direitos, vantagense obrigações constantesda legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, a Federação Roraimense de Xadrez, inscrita no CNPJ n° 34.797.001/0001-20, federação de direito privado, sem fins lucrativos.
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicação.
+**Art. 2°** À federação a que se refere o art. 1° deste decreto legislativo aplicam-se os direitos, vantagens e obrigações constantes da legislação vigente.
 
-Palácio Antânio Augusto Martins, 12 de novembro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 6930 1-380 Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httns://al:rr. leg:bl/.
+Palácio Antônio Augusto Martins, 12 de novembro de 2024.
+
+Deputado Est \*ual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

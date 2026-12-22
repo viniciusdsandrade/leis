@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.328, de 31 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSIM.BLEIA LE(.+lSLATIVA1)(:)ESTAI)(:) 1)E RoRAINÍA \iliiizãHiü: P;ltriniõnio (los Bi'nsileirc
 
 LEI N' 1.328,DE 31 DE JULHO DE 2019

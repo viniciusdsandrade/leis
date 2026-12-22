@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.419, de 07 de julho de 2020
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 08/07/2020 SEI/GRR - 0273143 - Lei Ordinária
 
-Estado de Roraima 'Amazânia: paü'imõnio dos brasileiros"
+Estado de Roraima
 
-LEI N' 1.419, DE 7 DE JULHO DE 2020
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre alteração na Lei n' 1370, de 15 de janeiro de 2020, que dispõe sobre o Plano Plurianual -- PPA para o Quadriênio 2020- 2023
+LEI N° 1.419, DE 7 DE JULHO DE 2020
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+Dispõe sobre alteração na Lei n° 1370, de 15 de janeiro de 2020, que dispõe sobre o Plano Plurianual - PPA para o Quadriênio 2020 - 2023.
 
-Art. I' Fica alteradaa Lei n' 1.370, de 15 de Janeiro de 2020, em seus Anexos ll e IV. com a inclusão de Unidade Orçamentária e inclusão de suas respectivasações, que passa a vigorar com aseguinte redação: ' ' ' ' '
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-''-1
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-1 - Fica incluída a Unidade Orçamentária 19.604, referente ao Fundo Estadualilde Segurança Pública do Estado de Roralma -- FESP/RR, criado pela Lei n' 1.355, de 25 de novembro;lde 2019, constantedo Anexo l destaLei; e ' ' ' ' B 11- Ficam incluídas as Ações 2385 -- Enfrentamento à criminalidade violenta e 2386 Valorização dos profissionais de segurançapública, constantesdo Anexo ll desta Lei. $
+**Art. 1º** Fica alterada a Lei n° 1.370, de 15 de Janeiro de 2020, em seus Anexos II e IV, com a inclusão de Unidade Orçamentária e inclusão de suas respectivas ações, que passa a vigorar com a seguinte redação:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação
+I - Fica incluída a Unidade Orçamentária 19.604, referente ao Fundo Estadual de Segurança Pública do Estado de Roraima - FESP/RR, criado pela Lei n° 1.355, de 25 de novembro de 2019, constante do Anexo I desta Lei; e
 
-Art. 3' Revogam-se as disposições em contrário
+II - Ficam incluídas as Ações 2385 - Enfrentamento à criminalidade violenta e 2386 - Valorização dos profissionais de segurança pública, constantes do Anexo II desta Lei.
 
-Palácio Senador Hélio Campos/RR, 7 de julho de 2020
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Qassinatura etetrânicaà ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima. em 07/07/2020,às 22:26, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019 '
+Palácio Senador Hélio Campos/RR, 7 de julho de 2020.
 
-A autenticidade do documento pode ser conferida no endereço ]!!!ilg;#iS!:n:gQ)!:biZa311gn11Êa infomiando códigoveriHicador 0273143 e o códigoCRC ICF2CDB2.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-https://sel.rr.gov.br/sei/controlador.php?acho:documento.imprimir.web&acaa.orlgem=arvore.visualizar&lddocumento=320877&infra sistema: 1/2
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/07/2020, às 22:26, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0273143 e o código CRC 1CF2CDB2.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=320877&infra\_sistema=... 1/2

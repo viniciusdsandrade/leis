@@ -13,104 +13,120 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.051, de 16 de setembro de 2024
 
-16/09/2024.20:12 SEI/GRR - 14478603 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima '.4lnazõFlia:patritnõnio dos brasileiros"
+16/09/2024, 20:12 SEI/GRR - 14478603 - Lei Ordinária
 
-LEI N' 2.051, DE 16 DE SETEMBRO DE 2024
+Estado de Roraima
 
-institui a Semana Estadua] de Educação, ]ntensiHlcação do Diagnóstico, Prevenção e Combate ao Preconceito contra a IHanseníaseno Calendário de Eventos do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a self;uinteLei
+LEI N° 2.051, DE 16 DE SETEMBRO DE 2024.
 
-Art. I' Fica instituída, no Calendário de Eventos do Estado de Roraima. a Semana Estadual de Conscientização, IntensiHlcaçãodo Diagnóstico, Prevenção e Combate ao Preconceito contra a Hanseníase, a ser comemorada anualmente na semana que incluir o dia 29 de julho.
+Institui a Semana Estadual de Educação, Intensificação do Diagnóstico, Prevenção e Combate ao Preconceito contra a Hanseníase no Calendário de Eventos do Estado de Roraima.
 
-**Parágrafo único.** Na semana referida no caput, poderão ser realizadas, anualmente. campanhascom o intuito de informar, esclarecer,conscientizar,envolver e mobilizar a sociedadecivil sobre a hanseníase.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Para a implementação das ações contra a hanseníase, especialmente na semana referida no art I', serão observadas as seguintes diretrizes:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
--:..:' : 1 - educaçãopreventiva, que compreendeum conjunto articulado de ações e serviços individuais e coletivos, com objetivo de facilitar o acessoà informação e à orientação:.bem como destinar espaçosao desenvolvimento integral ao cidadão, sendo responsabilidadeprecípua ]nasáreas de saúde, educação, assistência social e direitos humanos; ' ' ' '"' ''''' -- '---''
+**Art. 1º** Fica instituída, no Calendário de Eventos do Estado de Roraima, a Semana Estadual de Conscientização, Intensificação do Diagnóstico, Prevenção e Combate ao Preconceito contra a Hanseníase, a ser comemorada anualmente na semana que incluir o dia 29 de julho.
 
-toda a população ll e atado; ação do diagnóstico clínico e laboratorial através de ações voltadas para
+**Parágrafo único.** Na semana referida no caput, poderão ser realizadas, anualmente, campanhas com o intuito de informar, esclarecer, conscientizar, envolver e mobilizar a sociedade civil sobre a hanseníase.
 
-lll-VETADO
+**Art. 2º** Para a implementação das ações contra a hanseníase, especialmente na semana referida no art. 1°, serão observadas as seguintes diretrizes:
 
-' atençãointegral às pessoasatingidaspela hanseníasee seus familiares,que compreendeo conjunto de dispositivos sanitários e socioculturais, que englobam melhor qualidade de viga constituído a partir de uma visão integrada da saúde, visando a redução dos efeitos da doença e seus
+1 - educação preventiva, que compreende um conjunto articulado de ações e serviços individuais e coletivos, com objetivo de facilitar o acesso à informação e à orientação, bem como destinar espaços ao desenvolvimento integral ao cidadão, sendo responsabilidade precípua nas áreas de saúde, educação, assistência social e direitos humanos;
 
-:m=.=h8X=:H;.=1==$.:;,'u.': ul::::;': :='::=!:t:uul!.s:!-ã.:=:"::=,::=:'?:=::'iK:l: !: s:: https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprímirl.. web&acao.origem=arvore.visualizar&íd.documento=1 5937929&infra.distem. .. 1/3
+II - intensificação do diagnóstico clínico e laboratorial através de ações voltadas para toda a população do estado;
 
-16/09/2024.20:12 SEI/GRR - 14478603 - Lei Ordinária
+II - VETADO.
 
-Art. 3' O estado poderá adotar medidas complementares de apoio ao atendimento já prestado às pessoas com hanseníase, no âmbito do Sistema Único de Saúde - SUS, obi;eivados os seguintes objctivos:
+IV - atenção integral às pessoas atingidas pela hanseníase e seus familiares, que compreende o conjunto de dispositivos sanitários e socioculturais, que englobam melhor qualidade de vida, constituído a partir de uma visão integrada da saúde, visando a redução dos efeitos da doença e seus danos;
 
-1 - estimular ações preventivas, terapêuticas, reabilitadoras e legais! relacionadas com a hanseníase,com a realização de busca atava de pessoasque necessitem de acompanhamento e tratamento. inclusive com orientação familiar;
+V - contribuição ao debate sobre a conscientização e combate ao preconceito da hanseníase, que compreende na divulgação de estudos e experiências, visando à qualificação e planejamento de ações integradas de prevenção e combate ao preconceito.
 
-11 - proporcionar maior conhecimento da população sobre os riscos provenientes da hanseníase e combate ao preconceito;
+**Parágrafo único.** Para o cumprimento das diretrizes de que trata este artigo, o poder público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado, com preferência por aquelas sem fins lucrativos.
 
-111- incentivar a participação da sociedadenas iniciativas voltadas para a prevenção e fortalecimento do controle social;
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937929&infra\_sistem. 1/3 16/09/2024.20:12 SEI/GRR - 14478603 - Lei Ordinária
 
-IV - combatera desinfonnação e o preconceitojunto à sociedadee às pessoasatingidas pela hanseníasec seus familiares;
+**Art. 3º** O estado poderá adotar medidas complementares de apoio ao atendimento já prestado às pessoas com hanseníase, no âmbito do Sistema Único de Saúde - SUS, observados os seguintes objetivos:
 
-- divulgar informações científicas e éticas em defesa da cidadania da população portadora de hanseníase; ' ' '
+I - estimular ações preventivas, terapêuticas, reabilitadoras e legais relacionadas com a hanseníase, com a realização de busca ativa de pessoas que necessitem de acompanhamento e tratamento, inclusive com orientação familiar;
 
-VI - promover medidas que visem estimular a adesão ao tratamento (]a hanseníase com o objetivo de sua cura;
+II - proporcionar maior conhecimento da população sobre os riscos provenientes da hanseníase e combate ao preconceito;
 
-Vll - incentivar a capacitação e especialização de profissionais de saúde no atendimento a pessoa com hanseníase, para implementação de ações que visem identificar indivíduos com a doença, seu tratamento e cura; ' ' ;''
+III - incentivar a participação da sociedade nas iniciativas voltadas para a prevenção e fortalecimento do controle social;
 
-Vlll - promovera inserçãoda pessoacom hanseníase no mercadode trabalho com políticas ditérenciadas, dada a especiüícidade de cada caso; ""' ' '"'
+IV - combater a desinformação e o preconceito junto à sociedade e às pessoas atingidas pela hanseníase e seus familiares;
 
-:nlí%gHWã$'u=: BH ll;'\:::::;:'E"à=:i:'.::.=: ::::m::.dã=11$
+V - divulgar informações científicas e éticas em defesa da cidadania da população portadora de hanseníase;
 
-Art. 5' O Poder Executivo poderá regulamentar estaLei, no que coube:r.
+VI - promover medidas que visem estimular a adesão ao tratamento da hanseníase com o objetivo de sua cura;
 
-AÜ.6'VETADO
+VII - incentivar a capacitação e especialização de profissionais de saúde no atendimento à pessoa com hanseníase, para implementação de ações que visem identificar indivíduos com a doença, seu tratamento e cura;
 
-Art. 7' Esta Lei entra em vigor na data de sua publicação
+VIII - promover a inserção da pessoa com hanseníase no mercado de trabalho, com políticas diferenciadas, dada a especificidade de cada caso;
 
-Palácio SenadorHélio Campos/RR, 16 de setembro de 2024
+IX - fortalecer a vigilância epidemiológica no âmbito do estado de Roraima, inclusive nos interiores, para a realização de análises epidemiológicas periódicas que propiciem a implementação das políticas públicas quanto ao diagnóstico, tratamento, vigilância de contatos, prevenção de incapacidades físicas e atividades de comunicação e educação.
 
-(assinatura eletrõttica) ANTONIO DENARIUM
+**Art. 4º** A semana instituída por esta Lei será voltada a todas as classes sociais e na sua programação anual conterá palestras informativas, seminários, distribuição de folhetos, exames preventivos com consultas gratuitas aos cidadãos, dentre outras ações
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir. web&acao.origem=arvore.vísualizar&id.documento=1 5ç)37929&infrasístem . 2/3
+**Art. 5º** O Poder Executivo poderá regulamentar esta Lei, no que couber.
 
-16/09/2024,20:12 SEI/GRR - 14478603 - Leí Ordinária
+**Art. 6°** VETADO
 
-Govemador do Estado de Roraima
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 16/09/2024, às 19:56, confonne Art. 5', Xlll, "b", do Decreto N' 27.971- E/2019
+Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
-A autenticidade do documento pode ser conferida no endereço.]!Uil8:ZZsg!:u:ga)c:bela!!!ç1111çar informando o código veriHlcadori14443836e o código CRC 74A22A31. '
+(assinatura eletrônica) ANTONIO DENARIUM
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937929&infra\_sistem... 2/3
+
+| 16/09/2024, 20:12 | SEI/GRR - 14478603 - Lei Ordinária |
+|---|---|
+|  | Governador do Estado de Roraima |
+| sei. | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+|  | Roraima, em 16/09/2024, às 19:56, conforme Art. 5º, XIII, "b", do Decreto N° 27.971- |
+| assinatura |  |
+| eletrónica E/2019. |  |
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14443836 e o código 3 CRC 74A22A31.
 
 13101.0002206/2024.17 14478603v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento .imprimir: web&acao.origem=arvore.visualizar&iddocumento=1 51)37929&ínfra sistem. 3/3
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15:937929&infra\_sistem... 3/3
 
-Roraíma Assembleia Legislativa
+ill
 
-CONSIDE]R.ANDOque o veto parcial aposto à Lei n. 2.051, de 16 de setembrode 2024, foi rejeitado na sessãoordinária de 29 de outubro de 2024, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+Roraima Assembleia Legislativa
 
-LE[ N. 2.051,DE ]6 DE SETEMBRO DE 2024
+• O Fader do Povo
 
-Partes veladas da Lei n. 2.051, de 16 de setembrode 2024, que i:nstitui a semana estadual de educação,iintensinicaçãodo diagnóstico, prevenção e combate ao preconceito contra a hanseníase no calendário de eventos do estado de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.051, de 16 de setembro de 2024, foi rejeitado na sessão ordinária de 29 de outubro de 2024, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO ])ll=ROJ{AIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+LEI N. 2.051, DE 16 DE SETEMBRO DE 2024
 
-Art. ]' O incisa ]]], do art. 2' e o art. 6', da Lei n. 2.051, de 16 de setembrode 2024, passama vigorar com a seguinte redação: '
+Partes vetadas da Lei n. 2.051, de 16 de setembro de 2024, que institui a semana estadual de educação, intensificação do diagnóstico, prevenção e combate ao preconceito contra a hanseníase no calendário de eventos do estado de Roraima.
 
-Art. 2' [. . .]
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-]ll - atendimento integral aos pacientes por equipe multidisciplinar composta por médicos (de família e
+**Art. 1º** O inciso III, do art. 2º e o art. 6°, da Lei n. 2.051, de 16 de setembro de 2024, passam a vigorar com a seguinte redação:
 
-comunidade, dermatologistas, neurologistas e outros especialistas), enfermeiros, físioterapeutas, terapeutas
+I.]
 
-ocupacionais, psicólogos, assistentesse-=iais,nutricionistas,
+**Art. 2°** [...] [...]
 
-profissional da educação física, técnicos de enfermagem, agentescomunitários de saúde, entre outros que soam indicados ao diagnóstico, tratamento, prevenção de incapacidades, reabilitação e reinserção :nasociedade;
+III - atendimento integral aos pacientes por equipe multidisciplinar composta por médicos (de família e comunidade, dermatologistas, neurologistas e outros especialistas), enfermeiros, fisioterapeutas, terapeutas ocupacionais, psicólogos, assistentes sociais, nutricionistas, profissional da educação física, técnicos de enfermagem, agentes comunitários de saúde, entre outros que sejam indicados ao diagnóstico, tratamento, prevenção de incapacidades, reabilitação e reinserção na sociedade; [.]
 
-Art. 6' As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 6°** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-Palácio Antânio Augusto Marfins, 11 de novembro de 2024
+L...]
 
-Deputado Es%ldáal SOLDADO SAMPAIO Presidente da Ass$1lbleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 11 de novembro de 2024.
 
-Praça do Centro cívico, 202 ;ãi18$.5500/5501
+Deputado Esedual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro LETT 59301-380 -- Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-FR na internet: https://al.rr.leg.br/.

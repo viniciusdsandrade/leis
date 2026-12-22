@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 363, de 24 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 26/12/2025.08:39 SEI/GRR - 20654906 - Lei Complementar
 
 Estado de Roraima Ainazõnia: patrimõtlio dos brasileiros"

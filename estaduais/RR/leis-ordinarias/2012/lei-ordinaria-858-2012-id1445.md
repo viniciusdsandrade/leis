@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 858, de 18 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 858 DE 18 DE JULHO DE 2012.
 
 "Altera dispositivo da Lei n° 809, de 4 de julho de 2011, e dá outras providências."

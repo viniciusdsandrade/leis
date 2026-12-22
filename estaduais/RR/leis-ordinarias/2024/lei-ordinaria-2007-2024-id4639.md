@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.007, de 02 de julho de 2024
 
-@ 1518b8g ASSEMBLEIA LEGISLATIVA no EsTADo UE ROiuiRÍA ll.;il!!=Eelnla
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.007, D.E 02 DE JULHO DE 2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1=l Roraima Assombleía Legislativ.
 
-Dispõe sobre a Campanha Educativa Permanente, acerca da EducaçÉioFinanceira para PessoaIdosa, no âmbito do estadode Roraima, e dá outras providências.
+LEI N° 2.007, DE 02 DE JULHO DE 2024
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTAI)O DE RORAl&IA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constitulição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulga a seguinte lei
+Dispõe sobre a Campanha Educativa Permanente, acerca da Educação Financeira para Pessoa Idosa, no âmbito do estado d Roraima, e dá outras providências.
 
-Art. I' Fica instituída a Campanha Educativa Permanente,acerca da Educação Financeira para PessoaIdosa, no âmbito do estado de Roraima.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte
 
-**Parágrafo único.** A Campanha Educativa deverá ser realizada em todas as instituições inscritas no Conselho Estadual de Defesa dos Direitos dos idosos (CEDDIR), nos Centros de Referência de Assistência Social (CRÊS) e Centro de Referência do Idoso, entre outros.
+**Art. 1°** Fica instituída a Campanha Educativa Permanente, acerca da Educação Financeira para Pessoa Idosa, no âmbito do estado de Roraima.
 
-Art. 2' São objetivos desta Campanhaauxiliar os idosos a cuidarem do seu diunheirocom a finalidade de reduzir o endividamento, visando a qualidade de vida através de uma aposentadoriatranquila:
+**Parágrafo único.** A Campanha Educativa deverá ser realizada em todas as instituições inscritas no Conselho Estadual de Defesa dos Direitos dos Idosos (CEDDIR), nos Centros de Referência de Assistência Social (CRAS) e Centro de Referência do Idoso, entre outros.
 
-1 - promover a educação financeira como um direito fundamental das pessoas idosas, visando capacitar esse grupo para lidar de forma eficaz com suas finanças pessoais;
+**Art. 2º** São objetivos desta Campanha auxiliar os idosos a cuidarem do seu dinheiro com a finalidade de reduzir o endividamento, visando a qualidade de vida através de uma aposentadoria tranquila:
 
-1] - fomentar a inclusão financeira dos idosos, garantindo o acessoa informações, recursose ferramentasque lhes permitam tomar decisões conscientese informadas sobre seus recursos financeiros; e
+I - promover a educação financeira como um direito fundamental das pessoas idosas, visando capacitar esse grupo para lidar de forma eficaz com suas finanças pessoais;
 
-111- conscientizar sobre a exploração financeira e a fraude direcionadas a pessoasidosas, fornecendo orientações e conhecimentos necessáriospara identificar e evitar armadilhas financeiras.
+II - fomentar a inclusão financeira dos idosos, garantindo o acesso a informações, recursos e ferramentas que lhes permitam tomar decisões conscientes e informadas sobre seus recursos financeiros; e
 
-Art. 3' As ações de conscientizaçãoem educaçãoHlnanceirapara idosos,poderÉíoocorrer por meio de parcerias entre órgãos governamentais, entidades financeiras, organizações da sociedade civil e instituições de ensino. Essas ações incluirão palestras, oficinas, divulgação de cartilhas, cursos e atividades interativas, visando disseminar conhecimentos financeiros e habilidades práticas.
+III - conscientizar sobre a exploração financeira e a fraude direcionadas a pessoas idosas, fornecendo orientações e conhecimentos necessários para identificar e evitar armadilhas financeiras.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+**Art. 3º** As ações de conscientização em educação financeira para idosos, poderão ocorrer por meio de parcerias entre órgãos governamentais, entidades financeiras, organizações da sociedade civil e instituições de ensino. Essas ações incluirão palestras, oficinas, divulgação de cartilhas, cursos e atividades interativas, visando disseminar conhecimentos financeiros e habilidades práticas.
 
-SANTOSCO DOS:::gjí!#:jã8qB#iõ Martins, 02 de julho de 2024. SAM PAIO:68371 7 SAMPAI0:683717@200 " Dados;2024.07.15 64200 17;43:42-04'00'
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS por de agrid Martins, 02 de julho de 2024. SANTOS SAMPAIO:683717 SAMPAIO:68371764200 Dados: 2024.07.15
 
-Palácio Antõnio Martins Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: https:leal.rr.leg.br
+64200 17:43:42-04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.r.leg.br

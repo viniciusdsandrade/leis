@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 359, de 23 de setembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: patrímânio dos brasileiros"
 
 LEI COMPLEMENTAR N9 359, DE 23 DE SETEMBRO 2025.

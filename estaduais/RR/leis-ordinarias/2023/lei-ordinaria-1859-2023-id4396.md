@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.859, de 18 de setembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: património dos brasileiros
 
 LEI NQ 1.859, DE 18 DE SETEMBRO DE 2023
@@ -97,7 +99,7 @@ VI - desporto social: voltado para o atendimento social por meio do esporte, com
 
 **Parágrafo único.** É vedado o pagamento de remuneração aos dirigentes de entidades desportivas e afins, com recursos decorrentes do incentivo previsto nesta Lei.
 
-Art. 8Q Ao contribuinte do ICES que apoiar financeiramente projeto esportivo aprovado pelo GTAP EXPORTE, será concedido crédito outorgado do ICMS no valor equivalente a 100% (cem por cento) dos recursos aplicados no prometo.
+Art. 8º Ao contribuinte do ICES que apoiar financeiramente projeto esportivo aprovado pelo GTAP EXPORTE, será concedido crédito outorgado do ICMS no valor equivalente a 100% (cem por cento) dos recursos aplicados no prometo.
 
 Parágrafoúnico. O crédito outorgado será concedido após o efetivo repasse dos recursos ao proponente, na forma e nos limites estabelecidos em regulamento
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.931, de 28 de fevereiro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima 'An,tazõttia: patritnâltio dos brasileiros
 
 LEI N' 1.931, DE 28 DE FEVEREIRO DE 2024. Institui o Plano Estadual de Juventude e Sucessão Rural e dá outras providências.

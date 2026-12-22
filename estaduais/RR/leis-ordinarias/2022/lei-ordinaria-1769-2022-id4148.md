@@ -13,34 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.769, de 30 de dezembro de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.769, DE 30 DE DEZEMBRO DE 2022
+Estado de Roraima
 
-Incorpora à legislação tributária estadual o Convênio ICES NQ199, de 22 de dezembro de 2022. celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ e altera a Lei nQ59, de 28 de dezembro de 1993, que dispõe sobre o Sistema tributário Estadual e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.769, DE 30 DE DEZEMBRO DE 2022.
 
-Art. IQ Fica incorporado à legislação tributária estadual o Convêm($- ICMSNe 199, de 22 de dezembro de 2022, que dispõe sobre o regime de tributação. monofásica do ICES a ser aplicado nas operações com combustíveis nos termos dp:
+Incorpora à legislação tributária estadual o Convênio ICMS Nº 199, de 22 de dezembro de 2022, celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ e altera a Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre Sistema Tributário Estadual providências.
 
-Lei Complementar ne 192, de ll de março de 2022, e estabelece procedimentos para: o controle, apuração, repasse e dedução do imposto.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Fica o Poder Executivo autorizado a editar normas complementares que se fizerem necessárias para a fiel execução das disposições previstas no Convênio ICES NQ199/22 e suas alterações posteriores.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Ficaacrescentadoo art. 32-A à Lei ne 59, de 28 de dezembro de 1993, com a seguinte redação:
+**Art. 1º** Fica incorporado à legislação tributária estadual o Convênio ICMS Nº 199, de 22 de dezembro de 2022, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com combustíveis nos termos da Lei Complementar nº 192, de 11 de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto.
 
-**Art. 32-A.** Ficafacultada a utilização de alíquotas uniformes para o ICES monofásico, nos termos da Emenda Constitucional ne 33, de ll de dezembro de 2001, para os combustíveis dispostos no art. 2e da Lei Complementar ne 192, de ll de março de 2022
+**Art. 2º** Fica o Poder Executivo autorizado a editar normas complementares que se fizerem necessárias para a fiel execução das disposições previstas no Convênio ICMS Nº 199/22 e suas alterações posteriores.
 
-**Parágrafo único.** A disciplina das alíquotas uniformes de que trata o capot deste artigo caberá ao Conselho Nacional de Política Fazendária - CONFAZ, por meio de Convênio ICES, o qual se considerará automaticamente incorporado à legislação estadual deste Estado, em caso de ratificação nacional.
+**Art. 3º** Fica acrescentado o art. 32-A à Lei nº 59, de 28 de dezembro de 1993, com a seguinte redação:
 
-Art. 4a Esta Lei entra em vigor na data de sua publicaçãono Diário Oficial do Estado, produzindo efeitos a partir de I' de abril de 2023 e enquanto vigorarem as disposições da Lei Complementar ng 192/22 e do Convénio ICES Ne 199/22 e suas alterações posteriores. Lel Orçii ári CASA CIVIL/OÀTL/LEGISLATly0 7312$03 SEI 22101.01 :3é24/'2{)22.6é}/ Í)g. l
+**Art. 32-A.** Fica facultada a utilização de alíquotas uniformes para o ICMS monofásico, nos termos da Emenda Constitucional nº 33, de 11 de dezembro de 2001, para os combustíveis dispostos no art. 2º da Lei Complementar nº 192, de 11 de março de 2022.
 
-PalácioSenador HélioCampos/RR, 30 de dezembro de 2022
+**Parágrafo único.** A disciplina das alíquotas uniformes de que trata o caput deste artigo caberá ao Conselho Nacional de Política Fazendária - CONFAZ, por meio de Convênio ICMS, o qual se considerará automaticamente incorporado à legislação estadual deste Estado, em caso de ratificação nacional.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação no Diário Oficial do Estado, produzindo efeitos a partir de 1º de abril de 2023 e enquanto vigorarem as disposições da Lei Complementar n° 192/22 e do Convênio ICMS Nº 199/22 e suas alterações posteriores.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/12/2022. às 11:20 conforme Art. 5Q,Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7312503 SEI 22101.013824/2022.68 / pg. 1
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 7294256 e o código CRC 4E1891A8.
+Palácio Senador Hélio Campos/RR, 30 de dezembro de 2022.
 
-Lei Ordinárl?iCASA CIVIL/DATL/LEGISLATiy0 7312503 SE1 22101 .01 3é324/2o22.6é}/ Pg. 2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium,
+
+Governador do Estado de Roraima, em 30/12/2022, às 11:20, assinatura eletronica
+
+conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço
+
+bet https://sei.rr.gov.br/autenticar informando o código verificador 7294256 e Ei o código CRC 4E1891A8.
+
+22101.013824/2022.68 7312503v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7312503 SEI 22101.013824/2022.68 / pg. 2

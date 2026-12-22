@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 30, de 30 de junho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N" 030/99 de 30 de junho de 1999.
 
 "Dispõe sobre o Regime Próprio de Previdência Social do Estado de Roraima e sobre o Instituto de Previdência do Estado de Roraima - IPER, criado, em 31 de dezembro de 1991, pelo Art. 2° do Ato das Disposições Constitucionais Transitórias da Constituição do Estado de Roraima, e dá outras providências."

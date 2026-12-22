@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1, de 11 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DE 8ORAIMA
 
 IA LEGISLATIVA COMDIEWEDIMLW 001, DE 11.0432 nova\* a a /toa DD HOUR
@@ -25,11 +27,11 @@ art. 43 da Constituição do Estado, promulga a seguinte Lei:
 
 Disp8e sobre a criação, a incorporação., a fusão e o desmembramento de Municípios e dá outras providências.
 
-**Art. 10** - A criação, a incorporação a fusão' e o desmembramento de Municípios preservarão a continuidade e a unidade histórico-cultural dg ambiente urbano, obedecidos os requisitos previstos nesta Lei: 12 - Criação de Município é a emancipação de parte da área do território municipal, com sUa elevação à categoria de pessoa jurídica de direita público interno, através da outorga de autonomia por lei estadual. g 22 - Incorporação é a reunião de um Município a outro, perdendo um deles a personalidade, que se integra no território incorporado.
+**Art. 1º** - A criação, a incorporação a fusão' e o desmembramento de Municípios preservarão a continuidade e a unidade histórico-cultural dg ambiente urbano, obedecidos os requisitos previstos nesta Lei: 12 - Criação de Município é a emancipação de parte da área do território municipal, com sUa elevação à categoria de pessoa jurídica de direita público interno, através da outorga de autonomia por lei estadual. g 22 - Incorporação é a reunião de um Município a outro, perdendo um deles a personalidade, que se integra no território incorporado.
 
 **§ 32** - Entende-se por fusão a reunião de dois ou Anais Municípios, que perdem, todos eles, '\ a sua primitiva personalidade, surgindo um novo Município. \ • 42 - Entende-se por desmembramento a separação de parte de um Município, para se anexar a outrb ou constituir um novo Município.
 
-**Art. 22** - Nenhum Município será criado sem a verificação da existência, na respectiva 'área emancipanda, dps seguintes requisitos:
+**Art. 2º** - Nenhum Município será criado sem a verificação da existência, na respectiva 'área emancipanda, dps seguintes requisitos:
 
 I - população estimada nunca inferior a 17. (um por cento) da população do Estado;
 
@@ -49,7 +51,7 @@ of,
 
 ..81‘)App DE RORAIMA liSSEMELÉIA LEGISLATIVA
 
-**Art. 32** - As informações concernentes aos requisitas enumerados nos incisos I a IV do artigo anterior serão fornecidas, mediante solicitação através da Assembléia Legislativa, no prazo de ate 30 (trinta) dias, a contar do recebimento do pedido, pelos seguintes órgãos: - pelo Instituto Brasileiro de Geografia e Estatística - IBGE ou outro órgão público que disponha dos dados em questão;
+**Art. 3º** - As informações concernentes aos requisitas enumerados nos incisos I a IV do artigo anterior serão fornecidas, mediante solicitação através da Assembléia Legislativa, no prazo de ate 30 (trinta) dias, a contar do recebimento do pedido, pelos seguintes órgãos: - pelo Instituto Brasileiro de Geografia e Estatística - IBGE ou outro órgão público que disponha dos dados em questão;
 
 II - pela Justiça Eleitoral;
 
@@ -57,9 +59,9 @@ III - pela Prefeitura do Município de origem ou. outra prova idEnea (CER, CRER 
 
 IV - pela Secretaria de Estado de Planejamento, Indústria e Comércio, através de levantamento sócio-econamico da área emancipanda.
 
-**Art. 42** - Comissão Emancipacionista será composta por Presidente, Vice-Presidente, Secretário, Tesoureiro e (02) dois membros e representará os interesses da população das áreas emancipandas.
+**Art. 4º** - Comissão Emancipacionista será composta por Presidente, Vice-Presidente, Secretário, Tesoureiro e (02) dois membros e representará os interesses da população das áreas emancipandas.
 
-**Art. 52** - O processo de criação de Município iniciar-se-á mediante requerimento dirigido ao Presidente da Assembléia Legislativa, instruido com as seguintes exigEncias: 1 - Documento com endosso de 100 (cem) eleitores, devidamente comprovados, residentes e domiciliados na área emancipanda;
+**Art. 5º** - O processo de criação de Município iniciar-se-á mediante requerimento dirigido ao Presidente da Assembléia Legislativa, instruido com as seguintes exigEncias: 1 - Documento com endosso de 100 (cem) eleitores, devidamente comprovados, residentes e domiciliados na área emancipanda;
 
 II - cópia da Ata que elegeu a Comissão Emancipacionista;
 
@@ -71,7 +73,7 @@ V - inventário patrimonial dos bens móveis e imóveis municipais localizados n
 
 VI - relação discriminada dos funcionários lotados na área emancipanda.
 
-**Art. 62** - A Assembléia Legislativa, após recebido o pedido e constatado o cumprimento dos requisitos constantes dos arts. 29 e 52 desta Lei, expedirá credencial á Comissão Emancipacionista, em caráter pessoal e intransferível.
+**Art. 6º** - A Assembléia Legislativa, após recebido o pedido e constatado o cumprimento dos requisitos constantes dos arts. 29 e 52 desta Lei, expedirá credencial á Comissão Emancipacionista, em caráter pessoal e intransferível.
 
 **Parágrafo único** O Presidente da Assembléia Legislativa, nesta fase, dará conhecimento, de UI , ao Prefeito e Vereadores dos municípios envolvidos, da formalização da Comissão Emancipacionista e da existência do processo em tramitação.
 
@@ -191,7 +193,7 @@ Dispo° nobre a uriaglo fuelo, incorporação e desmembramento de Municípios.
 
 O GoVEREADOR DO ESTADO DE MOSAINA, faço saber que a Assembléia Legislativa do Estado promulgou e eu sansiono a seguiu te Lei Complementar.
 
-**Art. 10.** A criação, a incorporação, a fusão e o das to de Municípios preservarão a continuidade territorial nnidade.bistãrico cultural do ambiente urbano, tar-se são r Lr1 Estadual, obedecidos os requisitos previstos nesta Lei Com plementar, e dependerá° de consulta 'prévia, mediante plebiecitO, ás gopulaçóeè diretamente interessadas. E 19. O processo de criação de Município iniciar-se-e mediante representação assinada, no mloimospor 100 (cem) eleito rea demidilka4okeleitoralmente na área emancipanda Irã pelo menos 1 NO ano, canis e respectivas firmas reconhecidas. g
+**Art. 1º.** A criação, a incorporação, a fusão e o das to de Municípios preservarão a continuidade territorial nnidade.bistãrico cultural do ambiente urbano, tar-se são r Lr1 Estadual, obedecidos os requisitos previstos nesta Lei Com plementar, e dependerá° de consulta 'prévia, mediante plebiecitO, ás gopulaçóeè diretamente interessadas. E 19. O processo de criação de Município iniciar-se-e mediante representação assinada, no mloimospor 100 (cem) eleito rea demidilka4okeleitoralmente na área emancipanda Irã pelo menos 1 NO ano, canis e respectivas firmas reconhecidas. g
 
 I - os signatários da representação elegerão entre ?51....Ietcmass4 -emancipação composta de Presidente, Vice -ProMádente, flimprotAx10, 1sigrfiro.e . de mais três membros que' encaminharão a • raslWtaCacó gsmblélaLegisletiva, acompanhado dos seguintes do • cupept • .a) a representação de 100 (cem) eleitores, devida , tecColaprova e .residentes e domiciliados na ires emanoiPandal to •12) cOPia da Ata que elegeu a Comissão EmanCipacio —
 

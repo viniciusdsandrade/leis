@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.113, de 24 de fevereiro de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.113, DE 24 DE FEVEREIRO DE 2025
+Estado de Roraima
 
-Assegura às mulheres com mama densa o direito de fazer o exame de ressonâncianuclear magnética associadaà mamografia nas unidades públicas; de saúde ou conveniadas integrantes do Sistema lJníco de Saúde - SUS, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.113, DE 24 DE FEVEREIRO DE 2025.
 
-Art. le Fica assegurado às mulheres com mama densa que, apos avaliação.e solicitação médica, poderão se dirigir às unidades pública:; de saúde ou conven,fadasintegrantes do Sistema Único de Saúde - SUS, para realizar o exame de ressonância nuclear magnética e fazer a prevenção recomendada do câncer de ma
+Assegura às mulheres com mama densa o direito de fazer o exame de ressonância nuclear magnética associada à mamografia nas unidades públicas de saúde ou conveniadas integrantes do Sistema Único de Saúde - SUS, e dá outras providências.
 
-Art. 2e São consideradas mama densa para o acesso ao exame de ressonância nuclear magnética previsto no art. le aquelas do tipo muito densa, tipo c, ae acordo com a classificação do sistema de categorização BiIRads. '' '''
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 24 de fevereiro de 20215
+**Art. 1°** Fica assegurado às mulheres com mama densa que, após avaliação e solicitação médica, poderão se dirigir às unidades públicas de saúde ou conveniadas integrantes do Sistema Único de Saúde - SUS, para realizar o exame de ressonância nuclear magnética e fazer a prevenção recomendada do câncer de mama.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** São consideradas mama densa para o acesso ao exame de ressonância nuclear magnética previsto no art. 1º aquelas do tipo muito densa, tipo C, de acordo com a classificação do sistema de categorização Bi-Rads.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 24/02/2025 as 20:17, conforme Art. 5Q, xlll, ''b'', do Decreto Ne i7.971-E/2i)lg
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-© A autenticidade do documento pode ser conferida no endereço informando o código verificador 16372267 e o código CRC E9EIB347.
+Palácio Senador Hélio Campos/RR, 24 de fevereiro de 2025.
 
-Lei Ordinária CASA Clyll/[)ATL/LE(31SLATiVO 1645935$ SEÍ 13]01.00ÜG327/2G25.05/Pg.l
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.0000327/2025.05 16459355v2
+Governador do Estado de Roraima
 
-Lei Ordinária CASA CIVIL/DATL/LEGl$1.qTlyC) 16459355 SE! 13101.000G327/20;:5.05/ Pg. 2
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/02/2025, às assinatura eletrônica
+
+20:17, conforme Art. 5º, XIII, "b'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16372267 e o código CRC E9E1B347.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459355 SEI 13101.0000327/2025.05 / pg. 1 13101.0000327/2025.05 16459355v2
+
+Lei Ordinária CASA C:V04 LEGIS TIV0 15459355 SEI 13101.0000327/2025.05 / pg. 2

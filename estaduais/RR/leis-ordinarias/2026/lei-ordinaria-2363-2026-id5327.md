@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.363, de 01 de abril de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazâni.a: W Estado de Roraima património dos brasileiros
 
 LEI Ne 2.363, DE le DE ABRIL DE 2026

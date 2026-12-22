@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.294, de 29 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 --- ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA "Amazónia: Patrimõnio dos Brasileiros. P " ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 LEI N° 1.294 DE 29 DE NOVEMBRO DE 2018.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 648, de 08 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 648 DE 8 DE ABRIL DE 2008.
 
 "Altera o padrão de referência inicial dos cargos de Técnico em Agropecuária, Zootecnista e Médico Veterinário, Ü3 integrantes do Quadro Geral de Pessoal do Poder Executivo tx>

@@ -13,85 +13,89 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 88, de 30 de setembro de 2025
 
-@ igX ASSEMBLEIA LEGISLATIVA OO ESTADO DE RORAÍMA lill:l$ =i=wl:nü'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.088/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA FI Roraima
 
-Concedea comenda Orgulho de Roraima aos vereadores do estado d-eRoraima.
+DECRETO LEGISLATIVO N. 088/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o s;eguintedecreto legislativo:
+Concede a comenda Orgulho de Roraima aos vereadores do estado de Roraima.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, aos senhores vereadores e às senhoras vereadoras dos seguintes municípios:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1- Câmara Municipal de Boa Vista
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos senhores vereadores e às senhoras vereadoras dos seguintes municípios:
+
+I - Câmara Municipal de Boa Vista
 
 a) Vereadora Anne Caroliny Dantas Pereira;
 
-b) Vereadora Cada Demétrio Mastins Matos Messias;
+b) Vereadora Carla Demétrio Martins Matos Messias;
 
 c) Vereadora Jeusivania Pereira Nunes;
 
-d) VereadoraMana Inês Maturano Lopes;
+d) Vereadora Maria Inês Maturano Lopes;
 
-e) Vereadora Walkiria Ribeiro dos Reis; í) Vereador Genilson Costa e Salva;
+e) Vereadora Walkiria Ribeiro dos Reis;
 
-g) VereadorAderval da Rocha Ferreira Filho;
+f) Vereador Genilson Costa e Silva;
+
+g) Vereador Aderval da Rocha Ferreira Filho;
 
 h) Vereador Adjalma Gonçalves;
 
-i) Vereador Adnan Wadson de Lama;
+i) Vereador Adnan Wadson de Lima;
 
 j) Vereador Deyvid Everson Silva Carneiro;
 
 k) Vereador Gildevaldo da Luz Rocha;
 
-1)Vereador halo Otávio Teixeira Pinto;
+1) Vereador Ítalo Otávio Teixeira Pinto;
 
-m) Vereador Júlio César Madeiros Lama;
+m) Vereador Júlio César Medeiros Lima;
 
 n) Vereador Manoel Neves de Macedo;
 
 o) Vereador Moacival Daniel Mangabeira;
 
-p) Vereador Roberto Concepçãodos Santos;
+p) Vereador Roberto Conceição dos Santos;
 
-q) Vereador Thiago Casar Reis Pereira;
+9) Vereador Thiago Cesar Reis Pereira;
 
 r) Vereador Thiago Coelho Fogaça;
 
 s) Vereador Thiago Duarte Saraiva.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Pane(95) 4009-5500/5501 ALE-RR na intemet: httost//al:g.jea:br/
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-@ igX ASSEMBLEIA i.EGiSLATlvA DO ESTADO nE RORAiMA IÍlllãl !==wlma
+ASSEMBLEIA LEGISLATIVA ESTADO Roraima Roraima ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
-11 - Câmara Municipal de Caracaraí
+Il - Câmara Municipal de Caracaraí
 
-a) Vereadora Adriana cousa dos Santos;
+a) Vereadora Adriana Sousa dos Santos;
 
-b) Vereadora Deníse Moreira da Salva;
+b) Vereadora Denise Moreira da Silva;
 
-c) Vereadora Keity Márcia Freira Mordes;
+c) Vereadora Keity Márcia Freire Moraes;
 
-d) Vereador Janilson Faustino Bastou;
+d) Vereador Janilson Faustino Bastos;
 
 e) Vereador Francisco Edinardo Teixeira;
 
-f) Vereador Gildeci Barbosa Silvo;
+f) Vereador Gildeci Barbosa Silva;
 
-g) Vereador Jeferson Ferreiro de grau:jo;
+g) Vereador Jeferson Ferreira de Araujo;
 
-h) Vereador Márcio Oliveira da Silvo;
+h) Vereador Márcio Oliveira da Silva;
 
 i) Vereador Rondinele Santos de Santana;
 
 j) Vereador Silvio Manoel de Lima Júnior;
 
-k) Vereador Wendel Cordeiro de Lama.
+k) Vereador Wendel Cordeiro de Lima.
 
-111- Câmara Municipal de Mucajaí
+II - Câmara Municipal de Mucajaí
 
-a) Vereadora Arlene Prado de Arauto Souza;
+a) Vereadora Arlene Prado de Araujo Souza;
 
 b) Vereadora Elielma Costa Cardoso;
 
@@ -101,239 +105,245 @@ d) Vereador José Santos Mota;
 
 e) Vereador Jhon Rayro Fontes Cruz;
 
-f) Vereador Trago Carlos Bruto.
+f) Vereador Tiago Carlos Brito.
 
 IV - Câmara Municipal de Alto Alegre
 
-a) Vereadora Andresa Salvada Silveira;
+a) Vereadora Andresa Silva da Silveira;
 
-b) VereadoraAngela cousaFarias;
+b) Vereadora Ângela Sousa Farias;
 
 c) Vereadora Sandriely Fernandes Cunha;
 
-d) Vereador Fábio da Silvo Costa;
+d) Vereador Fábio da Silva Costa;
 
 e) Vereador Augustinho Pedrosa;
 
 f) Vereador Cândido José de Lira Barbosa;
 
-g) Vereador Derivon da Costa Baços;
+g) Vereador Derivon da Costa Barros;
 
-h) Vereador Kauan Souzade Oliveira;
+h) Vereador Kauan Souza de Oliveira;
 
-i) Vereador Nilson Souzados Santos;
+1) Vereador Nilson Souza dos Santos;
 
-j) Vereador RadamésPereirade Meio;
+j) Vereador Radamés Pereira de Melo;
 
-k) Vereador Valdenir SoaresAlvos.
+k) Vereador Valdenir Soares Alves.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraíma Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-@$ããgXI ASSEMBLEIA LEGiSLAtivA DO ESTADO OE RORAiMA ll:lã Elraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa → O Pato dos to
 
 V - Câmara Municipal de Amajari
 
 a) Vereadora Débora do Nascimento Macedo;
 
-b) Vereadora Vastí Valeria Santos da Sirva;
+b) Vereadora Vastí Valeria Santos da Silva;
 
-c) Vereador David Sobres de Souza;
+c) Vereador David Soares de Souza;
 
-d) Vereador Eito Sonsa da Salva;
+d) Vereador Elio Sousa da Silva;
 
 e) Vereador Francislandio Souza da Silva;
 
-f) Vereador Tvonildo Silvo de Souza;
+f) Vereador Ivonildo Silva de Souza;
 
 g) Vereador Rodrigo Peixoto Lago;
 
-h) Vereador William Felix da Salva
+h) Vereador William Felix da Silva.
 
-VI - Câmara Municipal de Bonüim
+VI - Câmara Municipal de Bonfim
 
-a) Vereadora Cleudimar Brigo dos Santos;
+a) Vereadora Cleudimar Brito dos Santos;
 
 b) Vereador Zacarias Edvino Douglas;
 
-c) Vereador Antânio Giuerlison Rodrigues Santos;
+c) Vereador Antônio Giuerlison Rodrigues Santos;
 
 d) Vereador Charles Wilson Calandriny;
 
-e) Vereador Ellas Limo da Salva;
+e) Vereador Elias Lima da Silva;
 
 f) Vereador Francisco das Chagas Peixoto Neto;
 
-g) Vereador Francisco lvan da Salva Filho;
+g) Vereador Francisco Ivan da Silva Filho;
 
-h) VereadorMuriel Kim EvangelistaBueno;
+h) Vereador Muriel Kim Evangelista Bueno;
 
-i) Vereador OscarJoséDresch.
+i) Vereador Oscar José Dresch.
 
-vll - (câmara Nlunicipal do Canta
+VII - Câmara Municipal do Cantá
 
-a) Vereadora WanessaLobo de Matos
+a) Vereadora Wanessa Lobo de Matos
 
-b) Vereador Alex Limo da Silva
+b) Vereador Alex Lima da Silva
 
-c) Vereador Cláudio Gomes de Limo;
+c) Vereador Cláudio Gomes de Lima;
 
 d) Vereador Esdras dos Santos Guimarães;
 
-e) Vereador Francielio Gonçalo da Salva;
+e) Vereador Francielio Gonçalo da Silva;
 
 f) Vereador Francisco Hélio Feitosa Rodrigues;
 
-g) Vereador Maycon Viana Lama;
+g) Vereador Maycon Viana Lima;
 
-h) Vereador Parima Dias Verás Júnior;
+h) Vereador Parima Dias Veras Júnior;
 
-i) Vereador Pedro Felipe Trajano Santos
+i) Vereador Pedro Felipe Trajano Santos.
 
-Vlll - Câmara Municipal do Caroebe
+VIII - Câmara Municipal do Caroebe
 
-a) Vereadora lvonilde da Sirva Nascimento;
+a) Vereadora Ivonilde da Silva Nascimento;
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-@ gX ASSEMBLEIA LEGisLATivA DO ESTADO OE RORAiMA IÍl:iU Eoraim!,
+ASPARLAZA LEGAL ATIVA DO ESTADO DE RECKANA E Roraima Roraima
 
-b) Vereadora Regiane Aparecida da Silvo Schumar;
+b) Vereadora Regiane Aparecida da Silva Schumar;
 
 c) Vereador Wagner Gonçalves de Souza;
 
-d) Vereador Hilberg Barrou Aroucha;
+d) Vereador Hilberg Barros Aroucha;
 
 e) Vereador Jenario Candido da Silva;
 
 f) Vereador Jhony Tavares dos Santos;
 
-g) Vereador Pedra Arauto Sobrinho;
+g) Vereador Pedro Araujo Sobrinho;
 
 h) Vereador Ronaldo de Jesus Veloso.
 
 IX - Câmara Municipal de Iracema
 
-a) Vereadora Mana Francivalda Lemos Ferreira;
+a) Vereadora Maria Francivalda Lemos Ferreira;
 
 b) Vereadora Mirella Morgana Pereira Soledade Vilhena;
 
-c) Vereador Nilson da Silvo Vieira;
+c) Vereador Nilson da Silva Vieira;
 
-d) Vereador Antânio FranciscoLima;
+d) Vereador Antônio Francisco Lima;
 
-e) Vereador Edmar de Souza Braça;
+e) Vereador Edmar de Souza Braga;
 
 f) Vereador Gabriel de Queiroz Carvalho;
 
-g) Vereador Gidalias da Sirva Assis;
+g) Vereador Gidalias da Silva Assis;
 
-h) Vereador JogoAlvos PereiraFilho
+h) Vereador João Alves Pereira Filho.
 
 X - Câmara Municipal de Normandia
 
 a) Vereadora Geane de Sousa Rocha;
 
-b) VereadoraSirley Fernandesdos Santos;
+b) Vereadora Sirley Fernandes dos Santos;
 
-c) Vereador Fumando Ribeiro da Sirva;
+c) Vereador Fernando Ribeiro da Silva;
 
 d) Vereador Aldenes Pinheiro Martins;
 
-e) Vereador Aníbal Bruno da Silvo Arauto; í) Vereador Eduardo Vector de Lama Rosas;
+e) Vereador Aníbal Bruno da Silva Araujo;
 
-g) Vereador Jadson Wendel Pereira da Salva;
+1) Vereador Eduardo Victor de Lima Rosas;
+
+g) Vereador Jadson Wendel Pereira da Silva;
 
 h) Vereador Nathan Cristian Oliveira Souza.
 
 XI - Câmara Municipal de Pacaraima
 
-a) Vereador Francisco Sousa Meio;
+a) Vereador Francisco Sousa Melo;
 
-b) Vereador Aluizio Sobres Azevedo;
+b) Vereador Aluizio Soares Azevedo;
 
-c) Vereador Eraldo Nunes Mandes;
+c) Vereador Eraldo Nunes Mendes;
 
-d) Vereador Júlio CésarCarvalho de Oliveira Júnior;
+d) Vereador Júlio César Carvalho de Oliveira Júnior;
 
-e) Vereador Leandro Nascimento da Salva;
+e) Vereador Leandro Nascimento da Silva;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraíma Brasíl. Fone(95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.lee.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-@WãggK ASSEMBI.EiA LEGisLATivA DO ESTADO DE RORAiMA ll:@i Eoraim.
+ASSEMBLEMA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima
 
-f) Vereador Leandro Rodrigues Oliveira da Salva;
+f) Vereador Leandro Rodrigues Oliveira da Silva;
 
-g) Vereador Luiz Alvino de SousaNeto;
+g) Vereador Luiz Alvino de Sousa Neto;
 
-h) Vereador Marmelo Benvindo da Fonseca Soares;
+h) Vereador Marcelo Benvindo da Fonseca Soares;
 
-i) Vereador Rodvan Alves da Sirva;
+1) Vereador Rodvan Alves da Silva;
 
-j) Vereador Tertuliano Alvos da Paixão Neto.
+j) Vereador Tertuliano Alves da Paixão Neto.
 
-Xll - Câmara Municipal de Rorainópolis
+XII - Câmara Municipal de Rorainópolis
 
 a) Vereadora Andreia Saldanha Maia;
 
-b) Vereadora Cristiane Ferreiro de Limo;
+b) Vereadora Cristiane Ferreira de Lima;
 
-c) Vereadora Erisneide Salva Pereira Costa;
+c) Vereadora Erisneide Silva Pereira Costa;
 
-d) Vereadora Francisca Andreia Gomes de Frestas;
+d) Vereadora Francisca Andreia Gomes de Freitas;
 
 e) Vereadora Francielle Eusebio Munhoz Dias Novo;
 
-f) Vereadora Raquel Ramos Genelhu;
+1) Vereadora Raquel Ramos Genelhu;
 
-g) VereadorMarcio Alvos de cousa;
+g) Vereador Marcio Alves de Sousa;
 
-h) Vereador Dava lbemon Mandes;
+h) Vereador Davi Ibernon Mendes;
 
-i) Vereador Jogo Damasceno da Salva Filho;
+i) Vereador João Damasceno da Silva Filho;
 
 j) Vereador Paulo Francisco Coelho do Nascimento;
 
-k) Vereador Rildo Ferreira da Costa
+k) Vereador Rildo Ferreira da Costa.
 
-Xlll - Câmara Municipal de São João da Baliza
+XIII - Câmara Municipal de São João da Baliza
 
-a) Vereadora Cláudia Raiana Mendes da Salva;
+a) Vereadora Cláudia Raiana Mendes da Silva;
 
-b) Vereadora Mana Rata dos Santos Salva;
+b) Vereadora Maria Rita dos Santos Silva;
 
-c) Vereadora Wilka Berros Silva;
+c) Vereadora Wilka Barros Silva;
 
-d) Vereador Antõnio dos Santos Salva;
+d) Vereador Antônio dos Santos Silva;
 
-e) Vereador Adriano Costa da Salva;
+e) Vereador Adriano Costa da Silva;
 
-f) Vereador ltancleide Salva e Salva;
+f) Vereador Itancleide Silva e Silva;
 
 g) Vereador Lucas Castro de Oliveira;
 
+h) Vereador Oseias Brandt de Oliveira;
+
+i) Vereador Sérgio Bernardino dos Santos.
+
 XIV - Câmara Municipal de São Luiz do Anauá
 
-a) Vereadora Fátima Salva Scheleder Pinto;
+a) Vereadora Fátima Silva Scheleder Pinto;
 
-b) VereadoraJanielly SalazarPontes;
+b) Vereadora Janielly Salazar Pontes;
 
 c) Vereador Fagner de Matos;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraíma -- Brasil. Fine (95) '+009-5500/5501 ALE-RR na internet: https://al.rr.lee.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/ ..
 
-@ 9X ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA HII:ãI ===PIE=!.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
-d) Vereador Benilson FrestasMoreira;
+d) Vereador Benilson Freitas Moreira;
 
 e) Vereador Gerson Alves Oliveira;
 
-f) Vereador Jogo Carlos Antânio dos Santos;
+f) Vereador João Carlos Antônio dos Santos;
 
-g) Vereador Juvane ]-ima Salazar;
+g) Vereador Juvane Lima Salazar;
 
-h) Vereador Roberto da Rocha Salva;
+h) Vereador Roberto da Rocha Silva;
 
-i) Vereador Ronaldo SouzaSantos.
+i) Vereador Ronaldo Souza Santos.
 
 XV - Câmara Municipal do Uiramutã
 
@@ -341,24 +351,28 @@ a) Vereadora Grace Belle Brasil Dias
 
 b) Vereador Max Ferreira dos Santos;
 
-c) VereadorCizimar Adelino da Salva;
+c) Vereador Cizimar Adelino da Silva;
 
-d) Vereador EsdrasKaian Ribeiro Xavier;
+d) Vereador Esdras Kaian Ribeiro Xavier;
 
 e) Vereador Gedeão André da Silva;
 
-f) Vereador Gilberto Paulo Cordeiro;
+1) Vereador Gilberto Paulo Cordeiro;
 
-g) Vereador Guilherme Oliveira Arauto;
+g) Vereador Guilherme Oliveira Araujo;
 
 h) Vereador Magnun Cunha Nascimento;
 
-i) Vereador Râmulo da SalvaLima.
+i) Vereador Rômulo da Silva Lima.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão especial para entrega da comenda constante do presente instrumento nomlativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçlão.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 30 de setembrode 2025
+Palácio Antônio Augusto Martins, 30 de setembro de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) z}009-5500/5501 ALE-RR na intemet: hths://al.rr.leg.br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

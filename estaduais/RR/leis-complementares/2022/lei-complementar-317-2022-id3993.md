@@ -13,34 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 317, de 21 de junho de 2022
 
-Estado de Ro raima Amazânia: patrimânío dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR Ne 317, DE 21 DE JUNHO DE 2022
+LEI COMPLEMENTAR N° 317, DE 21 DE JUNHO DE 2022.
 
-Altera a forma de fixação do subsídio mensal dos membros do PoderJudiciário do Estadode Roraima, conformea Constituição Federalde 1988 e a Lei Complementar ne 35/79 (LOMAN).
+Altera a forma de fixação do subsídio mensal dos membros do Poder Judiciário do Estado de Roraima, conforme a Constituição Federal de 1988 e a Lei Complementar n° 35/79 (LOMAN).
 
-O GOVERNADOR DO ESTADO DERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le O incisoll do art. le da LeiComplementarne 283 de 17 de dezembro de 2019, passa a vigorar com a seguinte redação:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. ]e [...]
+**Art. 1º** O inciso II do art. 1º da Lei Complementar nº 283, de 17 de dezembro de 2019, passa a vigorar com a seguinte redação:
 
-11- Juiz de Direito: 95% (noventa e cinco inteiros por cento) do subsídio mensal, em espécie, pago aos Desembargadores do tribunalde Justiçado Estado.... de Roraima; (NR)
+Art. 19[..)
 
-Art. 2e Esta entra em vigor na data
+II - Juiz de Direito: 95% (noventa e cinco inteiros por cento) subsídio mensal, em espécie, pago aos Desembargadores do Tribunal de Justiça do Estado, de Roraima; (NR)
 
-lei complementar de Sua publicação
+**Art. 2º** Esta lei complementar entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 21 de junho de 2022
+Palácio Senador Hélio Campos/RR, 21 de junho de 2022.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-)t'N HF% Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 21/06/2022,às 11:58, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Documento assinado eletronicamente por Antonio seil e Denarium, Governador do Estado de Roraima, em 21/06/2022, às assinatura eletrónica 11:58, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-f'"''x:"'\'«,w'.:l;:-hin-'\(\r-:.{''-h ., /'''"' ?\ <1: A: ?""'!\ /$! j:Í'"'\ j\'"r{ /! Kl:ií'=.Êe=.i ./\'Ti\ /{"'} Z;''lf"!fn: 4 ÍR''} Ç' != { 4 wd "g {bi 4 ?"\ÜfXt")Emir:/"){"!"'1''.} f\e / },\?N '}
+C 1310 Anosasemana na ina 1
 
-A autenticidadedo documento pode ser conferida no endereço htlos :.//sei.rr.gov.br/autenticar informando o código verificador 5266130 e o código CRC F0088100.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5266130 e o código CRC F0088100.
 
 13101.0002526/2022.05 5300163v4
 
-f"'-Ê\ / ! :f!""-i jV'rÊ /$ Ê=!"'=1<=} ./\"'rív/""} K''>Í"ifK) $ $e.Q 'Q H:} 'Í "2 «} {''\'} iRaI"'l'')le'')R,f''lQ"'l".} #"'!
+Irammaman PACA BMATACCCIATNVA GRANIER CE 12106 00025000099 AERA

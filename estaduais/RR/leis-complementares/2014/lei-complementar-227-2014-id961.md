@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 227, de 04 de agosto de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^ "lEMEGISUTO / RORflWfl 85-fiS0-2814 11:24 901552 1/3
 
 GOVERNO DE RORAIMA

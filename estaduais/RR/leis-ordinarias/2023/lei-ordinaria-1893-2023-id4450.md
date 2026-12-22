@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.893, de 12 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.893, DE 12 DE DEZEMBRODE 2023
@@ -25,7 +27,7 @@ Art. lg Fica criado o Conselho Estadual de Promoção da Igualdade Racial - CONS
 
 Art. 2e O Conselho Estadualde Promoção da IgualdadeRacialtem por finalidade deliberar sobre as políticas públicas que promovam a igualdade racial para combater a discriminação étnico racial. reduzir as desigualdades sociais, económicas, políticas e culturais, atuando no monitoramento e fiscalização dessas políticas públicas setoriais, em atenção às previsões do Estatuto da Igualdade Racial,Lei ng 12.2gg,.de 20 dejulho de 2010.
 
-**Art. 39** Compete ao Conselho Estadual de Promoção da Igualdade Racial
+**Art. 3º** Compete ao Conselho Estadual de Promoção da Igualdade Racial
 
 1 - formular a PolÉica de Promoção da Igualdade Racial, bem como estabelecer seus princípios e díretrizes;
 
@@ -137,9 +139,9 @@ Art. 6e A estrutura, organização e funcionamento do Conselho Estadual de Promo
 
 Art. 7e O Conselho Estadual de Promoção da Igualdade Racial reunir-se-á ordinariamente a cada bimestre e, extraordinariamente, por convocação de seu presidente ou a requerimento da maioria absoluta de seus membros.
 
-Art. 8Q As deliberações do Conselho Estadual de Promoção da Igualdade Racial serão tomadas por maioria simples, estando presente a maioria absoluta dos seus membros.
+Art. 8º As deliberações do Conselho Estadual de Promoção da Igualdade Racial serão tomadas por maioria simples, estando presente a maioria absoluta dos seus membros.
 
-**Art. 99** 0 Conselho Estadual de Promoção da Igualdade Racial poderá
+**Art. 9º** 0 Conselho Estadual de Promoção da Igualdade Racial poderá
 
 Lal Qrdlnãrla CASA CIVIL/DATL/LEGl$1/\TIVE) ] ] Q8] 887 $EI 23101 .008334/2023.93/ Pg. 5
 

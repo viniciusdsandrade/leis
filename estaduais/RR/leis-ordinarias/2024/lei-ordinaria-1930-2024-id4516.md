@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.930, de 28 de fevereiro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 23/02/2024,10:46 SEI/GRR - 11875245 - Leí Ordinária
 
 Estado de Roraima 'Anlazõnia: patrintânio dos brasileiros"

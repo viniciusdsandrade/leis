@@ -13,48 +13,98 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.898, de 19 de dezembro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros" L EI NQ 1.898, DE 19 DE DEZEMBRO DE 2023.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.898, DE 19 DE DEZEMBRO DE 2023.
 
 Estabelece direitos às mulheres que venham a sofrer perda gestacional e neonatal em estabelecimentos de saúde do Estado de Roraima.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Esta lei fixa direitos às mulheres que sofram perda gestacional e neonatal em estabelecimentos da rede pública do estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2Q Considera-se perda gestacional e neonatal, para efeitos dessa lei, o seguinte:
+**Art. 1º** Esta lei fixa direitos às mulheres que sofram perda gestacional e neonatal em estabelecimentos da rede pública do estado de Roraima.
 
-1- perda gestacional será toda e qualquer situação que leve ao aborto ou óbito fetal;
+**Art. 2º** Considera-se perda gestacional e neonatal, para efeitos dessa lei, o seguinte:
 
-11- perda neonatal será toda e qualquer situação que leve ao óbito de criança de zero a vinte e sete dias de vida completos.
+1 - perda gestacional será toda e qualquer situação que leve ao aborto ou óbito fetal;
 
-Art. 3e E direito das mulheres que sofram perda gestacional ou neonatal
+II - perda neonatal será toda e qualquer situação que leve ao óbito de criança de zero a vinte e sete dias de vida completos.
 
-l-VETADO;
+**Art. 3º** É direito das mulheres que sofram perda gestacional ou neonatal:
 
-11- ser informada sobre procedimento técnico que será adotado;
+1 - VETADO;
 
-111- não ser submetida a procedimento sem que haja necessid ade clínica fu ndamentada em evidência cientÉica;
+Il - ser informada sobre procedimento técnico que será adotado;
+
+III - não ser submetida a procedimento sem que haja necessidade clinica fundamentada em evidência científica;
 
 IV - não ser constrangida a permanecer em silêncio;
 
-V - escolher se quer ou não ter direito de contato pele com pele com o bebê, imediatamenteapós o nascimento,em caso de natimorto, desde que preservada sua saúde;
+V - escolher se quer ou não ter direito de contato pele com pele com o bebê, imediatamente após o nascimento, em caso de natimorto, desde que preservada sua saúde;
 
-Roraima Assembleia Legislativa O çkxlpr do P(wo
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11170612 SEI 13101.0003591/2023.21/pg. 1
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 1.898, de 19 de dezembrode 2023. foi rdeitado na sessão ordinária de 27 de março de 2024, PUBLIQUEM-SE os dispositivos vetados, confomle art. 43, $ 8', da Constituição Estadual de Roraima.
+VI - VETADO;
 
-LEI N. 1.898,DE 19 DE DEZEMBRO DE 2023
+VII - ser respeitado o tempo para o luto da mãe e de seu acompanhante;
 
-Partesvetadasda Lei n. 1.898,de 19 de dezembro de 2023, que estabelecedireitos às mulheres que venham a sofrer perda gestacional e neonatal em estabelecimentos de saúde do Estado de Roraima.
+VIII - ser acompanhada por profissional de psicologia e assistente social em caso de recomendação médica.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA. nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+**Art. 4º** Para fins dispostos nesta lei, deverão ser observadas as normas técnicas emitidas pelo Ministério de Saúde.
 
-Art. I' Os incisos l e VI do artigo 3' da Lei n 1.898, de 19 de dezembro de 2023, passam a vigorar com a seguinteredação:
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
-Art. 3' [...] 1 - ser acompanhada por uma doula ou enfemleira obstétrica do quadro funcional da unidade de saúde, sem prquízo de ser acompanhadapor pessoa de sua livre escolha;
+Palácio Senador Hélio Campos/RR, 19 de dezembro de 2023.
 
-VI - permanecer no pré e pós-parto em enfermaria separadadas demais pacientes, ou seja, das que não tenham soâ'ido perda gestacional;
+(assinatura eletrônica) ANTONIO DENARIUM
 
-PalácioAntânio Augusto Martins, 12de abril de 2024
+Governador do Estado de Roraima
 
-Praça do Centro Cívico, 202 Centro CEP69301-380-- BoaVista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: !Hps://al.rr.lea.br/.
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/12/2023, às eletrônica
+
+20:36, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11053484 e o código CRC 3CC59834.
+
+13101.0003591/2023.21 11170612v2
+
+Lei Ordinária CASA CIVIL/DATULEGISLATIVO 11170612 SEI 13101.0003591/2023.21 / pg. 2
+
+П-Il
+
+Roraima Assembleia Legislativa
+
+- • Foder do Povo
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 1.898, de 19 de dezembro de 2023, foi rejeitado na sessão ordinária de 27 de março de 2024, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
+
+LEI N. 1.898, DE 19 DE DEZEMBRO DE 2023
+
+Partes vetadas da Lei n. 1.898, de 19 de dezembro de 2023, que estabelece direitos às mulheres que venham a sofrer perda gestacional e neonatal em estabelecimentos de saúde do Estado de Roraima.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1º** Os incisos 1 e VI do artigo 3º da Lei n. 1.898, de 19 de dezembro de 2023, passam a vigorar com a seguinte redação:
+
+**Art. 3º** [...]
+
+I - ser acompanhada por uma doula ou enfermeira obstétrica do quadro funcional da unidade de saúde, sem prejuízo de ser acompanhada por pessoa de sua livre escolha;
+
+..]
+
+VI - permanecer no pré e pós-parto em enfermaria separada das demais pacientes, ou seja, das que não tenham sofrido perda gestacional;
+
+[.]
+
+Palácio Antônio Augusto Martins, 12 de abril de 2024.
+
+Deputado Estadua SOLDADO SAMPAIO
+
+Presidente da Assemblei a Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

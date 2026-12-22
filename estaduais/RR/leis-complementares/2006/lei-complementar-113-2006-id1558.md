@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 113, de 15 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l\ —I Irllo- ,.4
 
 LEI COMPLEMENTAR N°113 DE 15 DE DEZEMBRO DE 2006.

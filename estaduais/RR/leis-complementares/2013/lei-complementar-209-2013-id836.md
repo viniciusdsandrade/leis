@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 209, de 05 de abril de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEBISLATIUfl / RDRAIffl 89-fflR-28l3 87:56 800585 1/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

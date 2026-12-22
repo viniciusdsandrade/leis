@@ -13,26 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.109, de 19 de fevereiro de 2025
 
-Estado de Ro raima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 2.109, DE 19 DE FEVEREIRO DE 2025
+Estado de Roraima
 
-Instituí o Dia Estadual do Biomédico no estado de Roraima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei: 'Q
+LEI Nº 2.109, DE 19 DE FEVEREIRO DE 2025.
 
-Art. lg Fica incluído no Calendário Of;icialdo Estado cle Roraima o laia Estadual do Biomédico, a ser comemorado, anualmente, no dia 20 de novembro - 19ia Nacional do Bioméd ico. B
+Institui o Dia Estadual do Biomédico no estado de Roraima e dá outras providências.
 
-**Parágrafo único.** O Dia Estadual do Biomédico tem por objeti'®o reconhecer a importância do profissional da biomedicina para sociedade
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 19 de fevereiro de 2025
+**Art. 1º** Fica incluído no Calendário Oficial do Estado de Roraima o Dia Estadual do Biomédico, a ser comemorado, anualmente, no dia 20 de novembro - Dia Nacional do Biomédico.
 
-(assinatura eletrânica) ã ANTONIO DENARIUM t3. Governador do Estado de Roraima
+**Parágrafo único.** O Dia Estadual do Biomédico tem por objetivo reconhecer a importância do profissional da biomedicina para sociedade
 
-Documento assinado eletronicamente por Antonio eÊeÊf@nã: Denarium, Governador do Estado de Roraima, em lç)/02/2025 as 10:34, conforme Art. 5e. Xlll, ''b'', do Decreto Ne 27.971-E:/201g.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verKicador 16222773 e o código CRC BBIA4cF5.
+Palácio Senador Hélio Campos/RR, 19 de fevereiro de 2.025.
 
-13101.000018 3/2025'.89 ].6383824v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/02/2025, às eletrónica
+
+10:34, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16222773 e o código CRC BB1A4CF5.
+
+13101.0000183/2025.89 16383824V2
+
+1 ai Ordinário ГАС C/DATA CAR ATN01A20909

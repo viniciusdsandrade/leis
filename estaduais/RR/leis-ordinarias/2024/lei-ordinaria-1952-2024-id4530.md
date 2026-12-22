@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.952, de 08 de março de 2024
 
-Estado de Ro raima "Amazõnia: património dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.952, DE 8 DE MARÇO DE 2024
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.952, DE 8 DE MARÇO DE 2024.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, o Dia Estadual Da Mulher Advogada.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. lg Ficainstituído,no Calendário Oficialde Eventosdo Estadode Roraima,o Dia Estadualda MulherAdvogada, a ser comemorado, anualmente,em 15 de dezembro.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica instituído, no Calendário Oficial de Eventos do Estado de Roraima, o Dia Estadual da Mulher Advogada, a ser comemorado, anualmente, em 15 de dezembro.
 
-PalácioSenador HélioCampos/RR,8 de março de 2024
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação. ฿
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 8 de março de 2024.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/03/2024, às 16:48, conforme Art. 5e, Xlll, ''b'', do Decreto NQ27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidadedo documento pode ser conferida no endereço httosy/sei.rr.gov.br/autenticar informando o código verificador 11801102 e o código CRC49BABEOB.
+Governador do Estado de Roraima
 
-13101.000037 4/2024.60 12002177v2
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 08/03/2024, às ' assinatura eletrônica 16:48, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11801102 e o código CRC 49BABEOB.
+
+13101.0000374/2024.60 12002177V2
+
+10N0N0 / 09813 830868 830 1559777 961216100002749721 6 ar1

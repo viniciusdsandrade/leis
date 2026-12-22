@@ -13,40 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.070, de 19 de novembro de 2024
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.070,DE 19 DE NOVEMBRO DE 2024
+19/11/24, 19:21 Secar- 0303053 - 15303050 - Lei Ordinária
 
-Institui o Selo da Produção da Agricultura Familiar no estadode Roraima, e dá outrasprovidências.
+Estado de Roraima
 
-O GOVERNADOR DO EST:ADODE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segu:anteLei
+'Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica instituído o Selo da Produçãoda Agricultura Familiar a ser conferido aos produtos oriundos de agricultores familiares, empreendedoresfamiliares rurais e suasor!!anizações.
+LEI N° 2.070, DE 19 DE NOVEMBRO DE 2024.
 
-**Parágrafo único.** É facultado aos agricultores familiares, empreendedor'esfamiliares rurais e suas organizações que forem agraciadoscom o Selo da Produçãoda Agricultura Familiar utilizar tal certiâlcadono rótulo de seusprodutos e em suaspeçaspublicitárias.
+Institui o Selo da Produção da Agricultura Familiar no estado de Roraima, e dá outras providências.
 
-Art. 2' Para receber o Selo da Produção da Agricultura Fa:minar, os produtos comercializadosdeverãoter sua origem de agricultor familiar, empreendedorfamiliar rural' e suas organizações previstas no art. 3' da Lei Federal n' 11.326/2006, e quando não comercializados por estes, atenderam os seguintes requisitos:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1- quando o produto possuir uma única matéria-prima, comprovar q.uepelo menos 50% (cinquenta por cento) dos gastos com aquisição têm origem na agricultura familiar;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-- - H - quando o produto for composto por mais de uma matéria prima, o produtor ou empreendedordeve comprovar que mais de 50%(cinquenta por cento) da matéria-prima principal íbi adquirida da agricultura familiar. ' ' ' ''--"- ''""''
+**Art. 1°** Fica instituído o Selo da Produção da Agricultura Familiar a ser conferido aos produtos oriundos de agricultores familiares, empreendedores familiares rurais e suas organizações.
 
-Art. 3' O pedido de concessãodo Selo da Produção da Agricultura Familiar deverá ser requerido pelo interessado, Hlcando sua emissão condicionada ao atendimento dos requisitos desta Lei e aqueles deânidos por regulamentação estadual, devendo ser emitido pela Secretaria Estaliual de Agricultura e Abastecimento e órgãos relacionados. ' ' '"'' -' ' ''
+**Parágrafo único.** É facultado aos agricultores familiares, empreendedores familiares rurais e suas organizações que forem agraciados com o Selo da Produção da Agricultura Familiar utilizar tal certificado no rótulo de seus produtos e em suas peças publicitárias.
 
-Art. 4' O Poder Executivo poderá regulamentar por Decreto os disF.ositivos necessários para execução desta Lei. ' ' '
+**Art. 2°** Para receber o Selo da Produção da Agricultura Familiar, os produtos comercializados deverão ter sua origem de agricultor familiar, empreendedor familiar rural e suas organizações previstas no art. 3º da Lei Federal n° 11.326/2006, e quando não comercializados por estes, atenderam os seguintes requisitos:
 
-Art. 5' Esta Lei entra em vigor na data da sua publicação
+1 - quando o produto possuir uma única matéria-prima, comprovar que pelo menos 50% (cinquenta por cento) dos gastos com aquisição têm origem na agricultura familiar;
 
-Palácio Senador Hélio Campos/RR, 19 de novembro de 2024
+II - quando o produto for composto por mais de uma matéria prima, o produtor ou empreendedor deve comprovar que mais de 50% (cinquenta por cento) da matéria-prima principal foi adquirida da agricultura familiar.
 
-(assinatu.a eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** O pedido de concessão do Selo da Produção da Agricultura Familiar deverá ser requerido pelo interessado, ficando sua emissão condicionada ao atendimento dos requisitos desta Lei e aqueles definidos por regulamentação estadual, devendo ser emitido pela Secretaria Estadual de Agricultura e Abastecimento e órgãos relacionados.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.vísualizar&iddocumento=1 6€i29157&infra sistem. 1/2
+**Art. 4º** O Poder Executivo poderá regulamentar por Decreto os dispositivos necessários para execução desta Lei.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/11/2024, às 19:06, consome Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 5°** Esta Lei entra em vigor na data da sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço1l!!i2$;ZZ$Ê!:U:gQ)Ebda!!!Q!!!igz infomlando o código veriâicador 15=153366e o código CRC6F9CFBFD.
+Palácio Senador Hélio Campos/RR, 19 de novembro de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829157&infra\_sistem... 1/2
+
+19/11/24, 19:21 SEI/GRR - 15303050 - Lei Ordinária
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletronica Roraima, em 19/11/2024, às 19:06, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15153366 e o código 2 CRC 6F9CFBFD.
 
 13101.0002763/2024.20 15303050v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documenta.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1 6€}29157&infra sistem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829157&infra\_sistem.. 2/2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 701, de 15 de janeiro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 701 DE 15 DE JANEIRO DE 2009. s
 
 "Estima a receita e fixa a despesa do Estado S para o exercício financeiro de 2009".

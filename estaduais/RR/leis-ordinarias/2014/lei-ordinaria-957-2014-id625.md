@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 957, de 22 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,EGISIRTIUR / Rpã711p 23-0-2814 18:08 088119 1/2
 
 "Amazônia: Patrimônio dos Brasileiros"

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.269, de 22 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M
 
 LEI N. 2.269, DE 22 DE OUTUBRO DE 2025

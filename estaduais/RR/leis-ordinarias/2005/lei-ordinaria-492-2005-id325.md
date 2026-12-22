@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 492, de 30 de março de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 492 DE 30 DE MARÇO DE 2005. | s
 
 "Dispõe sobre a criação do Conselho sj Estadual das Cidades do Estado de Sj Roraima - CONSEC/RR, e dá outras g providências." S •c? s OGOVERNADOR DO ESTADO DE RORAIMA: è Faço saber que aAssembléia Legislativa aprovou eeu sanciono aseguinte Lei: g Art. Io Fica criado, no âmbito do Estado de Roraima, o Conselho Estadual das Cidades do Estado de Roraima - CONSEC/RR, que passa a ser regido pelo disposto nesta Lei.

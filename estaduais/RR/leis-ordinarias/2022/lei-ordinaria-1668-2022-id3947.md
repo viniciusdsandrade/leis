@@ -13,26 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.668, de 25 de abril de 2022
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.668, DE 25 DE ABRIL DE 2022
+Estado de Roraima
 
-Dispõe sobre o parcelamento dos débitos das futuras de energia elétrica, água e esgoto contraídos pelos consumidores durante o período da pandemia do coronavírus (COVID-19).
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODERORAIMA
+LEI Nº 1.668, DE 25 DE ABRIL DE 2022.
 
-seguinte lei: Façosaber que a AssembleiaLegislativaprovoue eu sanciona.. a ::'-.!
+Dispõe sobre o parcelamento dos débitos das faturas de energia elétrica, água e esgoto contraídos pelos consumidores durante o período da pandemia do coronavírus (COVID-19).
 
-Art. le Esta lei dispõe sobre o parcelamento dos débitos das fatufas de energia elétrica, água e esgoto contraídos pelos consumidores durante o períãJo da pandemiado coronavíl'us (COVID-19),no âmbito do estado do Rora n)a. '?
+O GOVERNADOR DO ESTADO DE RORAIMA
 
-.;." ni'.dlliÃH: :w's=F:H,:'l:;: ;: l s:rus';::Ül$1:1 1111il il ãm : m \:$:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono, a seguinte lei:
 
-Art. 4e O parcelamento dos débitos a que se refere esta lei terão parcelas ae igual valor e será vedada a cobrança de entrada. ' ' ' "'' ' ----'
+**Art. 1º** Esta lei dispõe sobre o parcelamento dos débitos das faturas de energia elétrica, água e esgoto contraídos pelos consumidores durante o período da pandemia do coronavírus (COVID-19), no âmbito do estado do Roraima.
 
-se as disposições em Esnareito.ntra em vigor na data de sua publicação, revogando
+**Art. 2º** As concessionárias de energia elétrica deverão parcelar, em até 12 (doze) vezes, os débitos dos consumidores contraídos durante o período da pandemia do coronavírus (COVID-19).
 
-PalácioSenador Hélio Campos/RR, 25 de abril de 2022
+**Art. 3º** As concessionárias de água e esgoto de Roraima deverão parcelar, em até 12 (doze) vezes, os débitos dos consumidores contraídos durante o período da pandemia do coronavírus (COVID-19).
 
-(assinatura eletrõníca) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** O parcelamento dos débitos a que se refere esta lei terão parcelas de igual valor e será vedada a cobrança de entrada.
 
-<aiÍ Íll Documento assinado eletronicamente por Antonio ;ã::]:âC!]l Denarium,Governadordo Estado de Roraima,em25/04/2022,às } dali {'"trp"ê.fs..b}«;.:> {'".i\ Ç=/k ?"\i\./i{ /}"}.fX"'f"i ;i :=/':iÇ=1 A "Í"Êvf") ,q?Kf'}(ll-H'i {l=g='} '{ rQ'lÍ\' r f\f't'i'}/},4/'>Í\''l') g.') / ,.«+fX '}
+**Art. 5º** Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+
+Palácio Senador Hélio Campos/RR, 25 de abril de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinaran | Denarium, Governador do Estado de Roraima, em 25/04/2022, às Eletronica J 18:41, conforme Art. 5º, XIII, "b" ', do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4661653 e o código CRC 9EABDC65.
+
+13101.0001244/2022.82 4750951v2

@@ -13,44 +13,60 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 61, de 29 de outubro de 2024
 
-@ IEÜIhH ASSEMBLEIA LEGISLATIVA DO ESTADO OE RORAI HA H:-III ==!1I.1Ia
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.061/2024
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA Ti Roraima
 
-Concede a Comenda llistória Viva de Roraima, as pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 061/2024
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE ROliAIM.A faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo: Art. I' Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, às pessoasrelacionadasabaixo, que possuem vínculo histórico com a Rodovia BR-174, que liga o estadodo Amazonas a Roraima até a fronteira com a Venezuela, por ocasião do lançamento do prometoBR-174 Caminho de Roraima: ] - Clodoaldo Edino Tomaz de Aquino; 11 - Giselia Coelho Cabras;
+Concede a Comenda História Viva de Roraima, as pessoas que indica e dá outras providências.
 
-111- EdinaldoSonsaXimenes;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1º** Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, às pessoas relacionadas abaixo, que possuem vínculo histórico com a Rodovia BR-174, que liga o estado do Amazonas a Roraima até a fronteira com a Venezuela, por ocasião do lançamento do projeto BR-174 — Caminho de Roraima:
+
+I - Clodoaldo Edmo Tomaz de Aquino;
+
+II - Giselia Coelho Cabral;
+
+III - Edinaldo Sousa Ximenes;
 
 IV - Daniel Joaquim de Souza;
 
-V - Luas Cardos Batista Viana;
+V - Luis Carlos Batista Viana;
 
-VI - Díaldy Alvos Ferreira;
+VI - Dialdy Alves Ferreira;
 
-Vll - Moacir Bento de Oliveira; VllJ - Abdias Peneirada Sirva;
+VII - Moacir Bento de Oliveira;
 
-IX - Marco Aurélio Borgas Ribeiro;
+VIII - Abdias Pereira da Silva;
 
-X - Eliane do Nascimento Oliveira; Xt - Amadeu Laureado da Salva;
+IX - Marco Aurélio Borges Ribeiro;
 
-Xll - Luas Mário Severo Avila;
+X - Eliane do Nascimento Oliveira;
 
-Xlll - Elizeu GuimarãesdeMedeiros;
+XI - Amadeu Laureano da Silva;
+
+XII - Luis Mário Severo Avila;
+
+XIII - Elizeu Guimarães de Medeiros;
 
 XIV - Luiz Aldir Ferreira de Araújo;
 
-XV - Jadir da SirvaRocha;
+XV - Jadir da Silva Rocha;
 
-XVI - Mano Gilson Lama da Salva; XVll - lvan Luiz Calefi.
+XVI - Mario Gilson Lima da Silva;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realizaçãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+XVII - Ivan Luiz Calefi.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 29 de outubro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Deputado ' dual SOLDADO SAMPAIO Presidente da A: jmbleia Legislativa do Estado de Roraim.a
+Palácio Antônio Augusto Martins, 29 de outubro de 2024.
 
-Praça do Centro Cívico, 202 Centro CtP 69301-380 -- Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 AL])RR na intemet: httDs://al.rr.lea.br/.
+Deputado lastádual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Ci CP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

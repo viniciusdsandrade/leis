@@ -13,152 +13,161 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 39, de 15 de maio de 2001
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 039 DE 15 DE maio DE 2001.
 
 Altera os arts. 27, 31, 35, 36, 40, 41, 42 e 257 da Lei Complementar n° 002 de 22 de setembro de 1993 e acrescenta-lhe os artigos 41-A e 42-A.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Os dispositivos, a seguir, da Lei Complementar n° 002 de 22 de setembro de 1993, passam a vigorar com a seguinte redacao:
+**Art. 1°** Os dispositivos, a seguir, da Lei Complementar n° 002 de 22 de setembro de 1993, passam a vigorar com a seguinte redação:
 
-"Art. 27. O Estado de Roraima, para a administracao da Justica, divide-se em Comarcas e Termos Judiciarios, que sao os seguintes:
+"Art. 27. O Estado de Roraima, para a administração da Justiça, divide-se em Comarcas e Termos Judiciários, que são os seguintes:
 
-I - Comarca de Boa Vista, que tem como termo judiciario o municipio de Canta;
+I - Comarca de Boa Vista, que tem como termo judiciário o município de Cantá;
 
-II a V — OMISSIS;
+II a V - OMISSIS;
 
-VI — Comarca de Alto Alegre; e
+VI - Comarca de Alto Alegre; e
 
-VII — Comarca de Pacaraima, que tem como Termos Judiciarios os Municipios de Amajari e Uiramuta."
+VII - Comarca de Pacaraima, que tem como Termos Judiciários os Municípios de Amajari e Uiramutã."
 
-"Art. 31. Na Comarca de Boa Vista funcionarao 17 (dezessete) Juizes de Direito, titulares, com jurisdicao nas seguintes varas:
+"Art. 31. Na Comarca de Boa Vista funcionarão 17 (dezessete) Juizes de Direito, titulares, com jurisdição nas seguintes varas:
 
-I — la e 7a Varas Civeis — Familia, SucessOes, Orraos, Interditos e Ausentes;
+I - 1ª e 7ª Varas Civeis - Família, Sucessões, Órfãos, Interditos e Ausentes;
 
-II — 2a e 8a Vara Civeis- Fazenda PUblica,
+II - 2ª e 8ª Vara Civeis- Fazenda Pública;
 
-III — 3a Vara Civel — Falencias, Concordatas, Registros PUblicos, Precatorias, Feitos Sumarios e Agrarios;
+III - 3ª Vara Civel - Falências, Concordatas, Registros Públicos, Precatórias, Feitos Sumários e Agrários;
 
-IV — OMISSIS;
+IV - OMISSIS;
 
-V — OMISSIS;
+V - OMISSIS;
 
-VI — P Vara Criminal — Tribunal do JUri e Justica Militar;
+VI - 1" Vara Criminal - Tribunal do Júri e Justiça Militar;
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 0 agai fhds
+xii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
-VII — 2a Vara Criminal — Toxicos e Habeas Corpus;
+Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futuro 6 agul
 
-VIII — 3a Vara Criminal — ExecucOes Penais e Precatorias;
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-IX — 4a e 5a Varas Criminais — Competencia generica;
+VII - 2ª Vara Criminal - Tóxicos e Hábeas Corpus;
 
-X — 1° Juizado Especial Civel e Criminal;
+VIII - 3ª Vara Criminal - Execuções Penais e Precatórias;
 
-XI — 2° Juizado Especial Civel e Criminal;
+IX - 4ª e 5ª Varas Criminais - Competência genérica;
 
-XII — 3° Juizado Especial Civel e Criminal;
+X - 1° Juizado Especial Cível e Criminal;
 
-**§ 1°** Cada Vara Civel, Criminal e da Infancia e da juventude funcionara com 1 (um) Juiz de Direito.
+XI - 2° Juizado Especial Civel e Criminal;
 
-**§ 2°** Cada Juizado Especial funcionara com 1 (um) Juiz de Direito, que exercera as jurisdicOes civel e criminal.
+XII - 3º Juizado Especial Civel e Criminal;
 
-**§ 3°** O Tribunal de Justica dispora, em Resolucao, sobre a redistribuicao de processos para as Varas e Comarcas criadas."
+**§ 1°** Cada Vara Civel, Criminal e da Infância e da juventude funcionará com 1 (um) Juiz de Direito.
 
-"Art. 34. Aos Juizes de Direito das la e 8a Varas Civeis compete:" OMISSIS
+**§ 2°** Cada Juizado Especial funcionará com 1 (um) Juiz de Direito, que exercerá as jurisdições cível e criminal.
 
-"Art. 35. OMISSIS.
+**§ 3º** O Tribunal de Justiça disporá, em Resolução, sobre a redistribuição de processos para as Varas e Comarcas criadas."
 
-I a III — OMISSIS.
+"Art. 34. Aos Juizes de Direito das 1ª e 8ª Varas Cíveis compete:" OMISSIS "Art. 35. OMISSIS. I a Ill - OMISSIS
 
-IV — Revogado."
+IV - Revogado."
 
-"Art. 36. Ao Juiz de Direito da 3a Vara Civel compete:
+"Art. 36. Ao Juiz de Direito da 3ª Vara Cível compete: I a III - OMISSIS.
 
-I a III — OMISSIS.
-
-IV — os feitos alusivos as falencias, concordatas e seus incidentes."
+IV - os feitos alusivos às falências, concordatas e seus incidentes."
 
 "Art. 40. OMISSIS
 
-I— processar os feitos de competencia do Tribunal do JUri;
+I - processar os feitos de competência do Tribunal do Júri;
 
-II — presidir o Tribunal do Juri; e
+II - presidir o Tribunal do Júri; e
 
-GOVERNO PaiPcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 0 aqui. fhds
+| XAX* | GABINETE DO GOVERNADOR |
+|---|---|
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 |
+| DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
 
-"AMAZONIA: PATRIMeN10 DOS BRASILEIROS"
+fauto e aqui
 
-III — funcionar como Auditor na Justica Militar."
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-"Art. 41. Ao Juiz de Direito da 2a Vara Criminal compete processar e julgar:
+III - funcionar como Auditor na Justiça Militar."
 
-I — os feitos relativos ao trafico ilicito e ao uso indevido de substancias entorpecentes ou que determinem dependencia fisica ou psiquica,
+"Art. 41. Ao Juiz de Direito da 2ª Vara Criminal compete processar e julgar:
 
-II — os pedidos de habeas corpus."
+1 - os feitos relativos ao tráfico ilícito e ao uso indevido de substâncias entorpecentes ou que determinem dependência fisica ou psíquica;
 
-"Art. 41-A. Ao Juiz de Direito da 3a Vara Criminal compete:
+Il - os pedidos de habeas corpus."
 
-I — executar as sentencas condenatorias de qualquer juizo, quando a pena deva ser cumprida em estabelecimento penal situado na Comarca de Boa Vista;
+"Art. 41-A. Ao Juiz de Direito da 3ª Vara Criminal compete:
 
-II — conhecer os pedidos de livramento condicional e reajustar a pena, no caso de sua comutacao.
+I - executar as sentenças condenatórias de qualquer juízo, quando a pena deva ser cumprida em estabelecimento penal situado na Comarca de Boa Vista;
 
-III — processar e julgar os pedidos de extincao da punibilidade, quando a setenca tiver passado em julgado;
+II - conhecer os pedidos de livramento condicional e reajustar a pena, no caso de sua comutação.
 
-IV — expedir alvara de soltura em favor de reus que tenham cumprido a pena;
+III - processar e julgar os pedidos de extinção da punibilidade, quando a setença tiver passado em julgado;
 
-V — autorizar a expedicao de folha corrida;
+IV - expedir alvará de soltura em favor de réus que tenham cumprido a pena;
 
-VI — inspecionar os Presidios e as Casas de Detencoes, comunicando ao Corregedor-Geral de Justica as irregularidades e deficiencias da respectiva administracao, e
+V - autorizar a expedição de folha corrida;
 
-VII processar as cartas precatorias de natureza criminal."
+VI - inspecionar os Presídios e as Casas de Detenções, comunicando ao Corregedor-Geral de Justiça as irregularidades e deficiências da respectiva administração; e
 
-"Art. 42. Aos Juizes de 4a e 5a Varas Criminais compete processar e julgar todos os demais feitos criminais nao compreendidos na competencia da la, 2a e 3a Varas Criminais."
+VII - processar as cartas precatórias de natureza criminal."
 
-"Art. 42-A. O Juiz residira na sede para a qual for designado e realizara a prestacao jurisdicional:"
+"Art. 42. Aos Juízes de 4ª e 5ª Varas Criminais compete processar e julgar todos os demais feitos criminais não compreendidos na competência da 1", 2ª e 3" Varas Criminais."
 
-I — como substituto dos juizes titulares em suas ferias, ausencias, licencas, afastamentos, impedimentos, ou vacancia;
+"Art. 42-A. O Juiz residirá na sede para a qual for designado e realizará a prestação jurisdicional:"
 
-II — como juiz auxiliar dos titulares;
+I - como substituto dos juizes titulares em suas férias, ausências, licenças, afastamentos, impedimentos, ou vacância;
 
-III — como juiz substituto, na hipotese de instalacao de novas Varas ou Comarcas.
+II - como juiz auxiliar dos titulares;
 
-**§1°** Nos casos previstos no inciso III, o Juiz Substituto fara jus a diferenca de vencimento entre seu cargo e o que ocupar.
+III - como juiz substituto, na hipótese de instalação de novas Varas ou Comarcas.
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 O hcTuta e aqui fhds
+$1° Nos casos previstos no inciso III, o Juiz Substituto fará jus à diferença de vencimento entre seu cargo e o que ocupar.
 
-• •
+xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 DE RORAIMA els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 •
 
-•
+GOVERNO DE RORAIMA
 
-**§2°** O Juiz Substituto, que se deslocar da respectiva sede no desempenho de suas funcoes, tera direito a percepcao de ajuda de custo, correspondente a 1/30 avos de seu vencimento basico, por deslocamento, observado o disposto no paragrafo primeiro, sendo vedada a concessao de diarias."
+"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
+
+**§2°** O Juiz Substituto, que se deslocar da respectiva sede no desempenho de suas funções, terá direito à percepção de ajuda de custo, correspondente a 1/30 avos de seu vencimento básico, por deslocamento, observado o disposto no parágrafo primeiro, sendo vedada a concessão de diárias."
 
 "Art. 257. OMISSIS.
 
-I — 17 (dezessete) cargos de Juiz de Direito na Comarca de Boa Vista, de segunda entrancia;
+I - 17 (dezessete) cargos de Juiz de Direito na Comarca de Boa Vista, de segunda entrância;
 
-II — 07 (sete) cargo de Juiz de Direito nas Comarcas de Alto Alegre, Bonfim, Caracarai, Mucajai, Sao Luiz do Anaua, Pacaraima e Rorainopolis;
+II - 07 (sete) cargo de Juiz de Direito nas Comarcas de Alto Alegre, Bonfim, Caracarai, Mucajaí, São Luiz do Anauá, Pacaraima e Rorainópolis;
 
-III — 07 (sete) cargos de Juiz Substituto.
+III - 07 (sete) cargos de Juiz Substituto.
 
-Paragrafo unico. Ficam mantidos os atuais titulares ate se completar o procedimento de remocao, em virtude das mudancas operadas pela presente lei.
+**Parágrafo único.** Ficam mantidos os atuais titulares até se completar o procedimento de remoção, em virtude das mudanças operadas pela presente lei
 
-**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 3°** Revoga-se as disposicOes em contrario.
+**Art. 3°** Revoga-se as disposições em contrário.
 
-Palacio Senador Helio Campos — RR, 15 de maio de 2001. ti
+Palácio Senador Hélio Campos - RR, 15 de maio de 2001.
 
-O RIBE overna or do E ado de Roraima
+Governador do Estado de Roraima
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 0 e aqui fhds
+iii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
-N03139 RSSENBLEIR LE6151RTIN/R4RPIN
+Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE BORASA
 
-ERRATA @B:49
+"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
-Onde se le: "Art. 34. Aos Juizes de Direito das la e 8a Varas Civeis da Lei Complementar n° 039, de 15 de maio de 2001", publicada no Diario Oficial do Estado, n° 092, de 16 de maio de 2001, Leia-se: Art. 34. Aos Juizes de Direito das P e 7a Varas Civeis ".
+ERRATA
 
-O MARCO HE EDMUNDO ecretario Chefe to do Gabinete Civil
+Onde se lê: "Art. 34. Aos Juizes de Direito das 1ª e 8ª Varas Cíveis da Lei Complementar n° 039, de 15 de maio de 2001", publicada no Diário Oficial do Estado, n° 092, de 16 de maio de 2001, Leia-se: " Art. 34. Aos Juizes de Direito das 1ª e 7ª Varas Cíveis "
 
-GAI3INETE DO GOVERNADOR GOVERNO Palacio Senador Helio Campos - Placa do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
+somendo
+
+JÚLIO MARCOS MOURTHÉ EDMUNDO Secretário Chefe Adjunto do Gabinete Civil
+
+xii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 → Falsero 6 aquel

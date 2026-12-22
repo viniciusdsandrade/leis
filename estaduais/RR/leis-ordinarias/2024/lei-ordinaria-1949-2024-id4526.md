@@ -13,28 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.949, de 08 de março de 2024
 
-Estado de Ro raima "Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.949, DE 8 DE MARÇO DE 2024
+Estado de Roraima
 
-Estabelece a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado de Roraima e instituio dia 12 de maio comoo Dia Estadual de Conscientização da Fibromialgia no Calendário de Eventos do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.949, DE 8 DE MARÇO DE 2024.
 
-Art. le Fica instituída a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado de Roraima.
+Estabelece a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado de Roraima e institui o dia 12 de maio como o Dia Estadual de Conscientização da Fibromialgia no Calendário de Eventos do Estado de Roraima.
 
-**Parágrafo único.** Para os efeitos desta Lei, é considerada pessoa com fibromialgia aquela que, avaliada por médico reumatologista, fisiatra ou com especialização em dor crónica, preencha os requisitos estipulados pela Sociedadle Brasileirade Reumatologiaou órgão que a venha substituir
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O Estado poderá adotar medidas de apoio no atendimento prestado às pessoas com fibromialgia, no âmbito do Sistema Único de Saúde - SUS, observadas as seguintes diretrizes:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-incentivo ao atendimento dos pacientes por equipe multidisciplinar composta por médico, psicólogo, nutricionista, fisioterapeuta e profissional da educação fbica
+**Art. 1º** Fica instituída a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado de Roraima.
 
-11 garantia do acesso a exames complementares
+**Parágrafo único.** Para os efeitos desta Lei, é considerada pessoa com fibromialgia aquela que, avaliada por médico reumatologista, fisiatra ou com especialização em dor crônica, preencha os requisitos estipulados pela Sociedade Brasileira de Reumatologia ou órgão que a venha substituir.
 
-ll l garantia do acesso aos medicamentos prescritos
+**Art. 2º** O Estado poderá adotar medidas de apoio no atendimento prestado às pessoas com fibromialgia, no âmbito do Sistema Único de Saúde - SUS, observadas as seguintes diretrizes:
+
+1 - incentivo ao atendimento dos pacientes por equipe multidisciplinar composta por médico, psicólogo, nutricionista, fisioterapeuta e profissional da educação física;
+
+Il - garantia do acesso a exames complementares;
+
+III - garantia do acesso aos medicamentos prescritos;
 
 IV - incentivo à adoção de práticas integrativas e complementares no atendimento aos pacientes;
 
-V - incentivoà divulgaçãode campanhas de conscientização e sensibilização sobre a Síndrome de Fibromialgia;
+V - incentivo à divulgação de campanhas de conscientização e sensibilização sobre a Síndrome de Fibromialgia;
 
-VI 0 incentivo à formação e à capacitação de profissionais
+VI - o incentivo à formação e à capacitação de profissionais C6 12105 000037302024 74 8a especializados no atendimento à pessoa com fibromialgia e à educação de seus familiares;
+
+VII - estímulo à inserção da pessoa com fibromialgia no mercado de trabalho, com políticas diferenciadas, dada a especificidade de cada caso; e
+
+VIII - participação da comunidade na formulação de políticas públicas voltadas para as pessoas com fibromialgia e o controle social da sua implantação, acompanhamento e avaliações.
+
+**Parágrafo único.** Para o cumprimento das diretrizes de que trata este artigo, o Poder Público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado, com preferência por aquelas sem fins lucrativos.
+
+**Art. 3º** Fica instituído, no Calendário de Eventos do Estado de Roraima, o dia 12 de maio como o Dia Estadual de Conscientização sobre a Fibromialgia.
+
+**Art. 4º** Na referida data, poderão ser realizadas, anualmente, campanhas com o intuito de informar, esclarecer, conscientizar, envolver e mobilizar a sociedade civil sobre a fibromialgia.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 8 de março de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 08/03/2024, às assinatura eletrôniza 16:48, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11802095 e o código CRC 0304FEB5.
+
+13101.0000372/2024.71 12002101V2
+
+loi Prinório MACA CIMATIA AMICI ATIVA 10002101 ac 12101 Annano meno

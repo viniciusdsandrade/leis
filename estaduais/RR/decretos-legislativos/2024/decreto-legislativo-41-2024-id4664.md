@@ -13,22 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 41, de 03 de julho de 2024
 
-t:q;!h ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORA:IMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.41/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 2l Roraima Assembleia Legislativa
+
+DECRETO LEGISLATIVO N. 41/2024
 
 Concede o Título de Cidadão Benemérito do Estado de Roraima a pessoa que indica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedido o título de Cidadão Benemérito do Estado de Roraima, instituído pela
+**Art. 1°** Fica concedido o título de Cidadão Benemérito do Estado de Roraima, instituído pela Lei Estadual n. 061, de 13 de janeiro de 1994, ao Sr. Allen Wylder Holanda Arruda.
 
-Lei Estadual n. 061, de 13 dejaneiro de 1994, ao Sr. Allen Wylder Holanda Arruda.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de sessão especial para entrega da homenagem constante do presente instrumento normativo.
 
-Art. 2' A Mesa Diretora adotaráas providênciasnecessáriaspara a realizaçãode sessão especial para entrega da homenagem constante do presente instnimento nonnativo.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Ar't. 3' Este decreto legislativo entoa ein vigor na data de sua publicação
+Palácio Antônio Augusto Martins, 03 de julho de 2024.
 
-Palácio Antânio Augusto Martins, 03 de julho de 2024
+stadual SOLDADO SAMPAIO embleia Legislativa do Estado de Roraima
 
-Praçadn Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima Brasil. Fone(915) 4009-5500/5501 ALE-RR na internet: httos://al.rr. lea:b!/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

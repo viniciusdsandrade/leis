@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 561, de 10 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \^>l\0 Io b
 
 LEI N° 561 DE 10 DE OUTUBRO DE 2006.
@@ -73,9 +75,9 @@ XII - Outras receitas que lhe forem destinadas por Lei.
 
 § 2o As receitas e créditos assegurados ao FUNPER serão recolhidos em conta especial, mantida em instituição financeira oficial, na cidade de Boa Vista, Estado de Roraima.
 
-**Art. 42** Os bens adquiridos com recursos do FUNPER serão incorporados ao patrimônio do Estado de Roraima.
+**Art. 4º** Os bens adquiridos com recursos do FUNPER serão incorporados ao patrimônio do Estado de Roraima.
 
-Art 52 Aplica-se à administração financeira do fundo, no que couber, o disposto na
+Art 5º Aplica-se à administração financeira do fundo, no que couber, o disposto na
 
 Lei Federal n- 4.320, de 17 de março de 1964, no Código de Contabilidade e na legislação pertinente à contratos e licitações, bem como as normas e instruções baixadas pelo Tribunal de Contas do Estado.
 

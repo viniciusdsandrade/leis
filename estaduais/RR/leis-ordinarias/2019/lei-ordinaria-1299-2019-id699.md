@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.299, de 17 de janeiro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazonia: Patrimonio dos Brasileiros'
 
 LEI N° / 299 DE / -7 DE JANEIRO DE 2019.

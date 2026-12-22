@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 27, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI NO 27 DE 23 DE DEZEMBRO DE 1992.
@@ -21,7 +23,7 @@ LEI NO 27 DE 23 DE DEZEMBRO DE 1992.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-Art. 1Q - As pessoas deficientes, gestantes e os idosos maiores de 60 (sessenta) anos terão, preferencialmente, atendimento nos seguintes estabelecimentos:
+Art. 1º - As pessoas deficientes, gestantes e os idosos maiores de 60 (sessenta) anos terão, preferencialmente, atendimento nos seguintes estabelecimentos:
 
 I - repartições públicas e estaduais;
 
@@ -35,7 +37,7 @@ IV - hospitais, laboratórios de análises clínicas e unidades sanitárias esta
 
 **Art. 3o** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio\_\_Campos, 23 de Dezembro de 1992.
 

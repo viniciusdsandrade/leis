@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 402, de 08 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZÔNIA: PATRIMÔNIO DOSBRASILEIROS"
 
 LEI N° 402 DE 08 DE OUTUBRO DE 2003.

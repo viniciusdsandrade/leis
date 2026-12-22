@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.547, de 22 de novembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ Estado de Roraima Amazõnia: património dos brasileiros
 
 LEI N9 1.547, DE 22 DE NOVEMBRO DE 2021

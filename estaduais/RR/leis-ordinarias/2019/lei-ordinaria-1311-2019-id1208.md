@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.311, de 16 de maio de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSIM:E]L[1IA L[!(:iJSLAT]VA t)(.) ]:STAR)(.) [)E R(:)Rata\,{A
 
 LEI N' 1.311, DE 16 DE MAIO DE 2019

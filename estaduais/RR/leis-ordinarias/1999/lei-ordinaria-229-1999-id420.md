@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 229, de 18 de agosto de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nü 229 DE 18 DE AGOSTO DE 1999
 
 "Disciplina a transferência de recursos financeiros pelo Estado a Associações, Sociedades Civis e Fundações declaradas de Utilidade Pública e dá outras providências.'\*

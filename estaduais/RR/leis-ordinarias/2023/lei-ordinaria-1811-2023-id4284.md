@@ -13,66 +13,67 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.811, de 11 de abril de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.811, DE ll DE ABRIL DE 2023
+00107
 
-Altera a Lei ne 1.612, de 06 de janeiro de 2022, que regulamenta o art. 37, XI, da Constituição da Repúblicae o
+Estado de Roraima
 
-art. 20-D da Constituição do Estado de fk)raima no tocante aos subsídiosdos cargos efetivos da carreira de Procurador da Assembleia Legislativa do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Façosaber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei;
+LEI N° 1.811, DE 11 DE ABRIL DE 2023.
 
-Art. lg O $1Q,do art. l9, da Lei ne 1.612, de 06 de Janeirode 2022, passa a vigorar com a seguinte redação:
+Altera a Lei n° 1.612, de 06 de janeiro de 2022, que
 
-Art. ]P [...]
+**Art. 20-D** da Constituição do Estado de Roraima no tocante aos subsídios dos cargos efetivos da carreira de Procurador da Assembleia Legislativa do Estado de Roraima.
 
-$ 1Q Os subsídios dos cargos efetívos da carreira de Procurador da Assembleia Legislativa do Estado de Fk)raímapassam a ser fixados de acordo com os valores previstos no Anexo único desta Lei, conforme implantação escalonada prevista no mencionado Anexo.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q As disposições desta Lei aplicam-se aos membros inativos e pensionistas da carreira de Procurador da Assembleia Legislativado Estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 39** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias da Assembleia Legislativado Estado de Roraima
+**Art. 1º** O 51º, do art. 1º, da Lei nº 1.612, de 06 de Janeiro de 2022, passa a vigorar com a seguinte redação:
 
-Art. 4g Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de l9 de abril de 2023.
+**Art. 1°** [...] Procurador balAs Os subsídios dos cargos efetivos da carreira de Procurador da Assembleia Legislativa do Estado de Roraima passam a ser fixados de acordo com os valores previstos no Anexo único desta Lei, conforme implantação escalonada prevista no mencionado Anexo.
 
-PalácioSenador HélioCampos/RR, ll de abril de 2023
+**Art. 2º** As disposições desta Lei aplicam-se aos membros inativos e pensionistas da carreira de Procurador da Assembleia Legislativa do Estado de Roraima.
 
-l.assinatura eletrânica} ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias da Assembleia Legislativa do Estado de Roraima.
 
-ANEXO UNICO
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de abril de 2023.
 
-Lel Crdinãrla CASA CllVil/BAqTL/LEGISLA?"lV08333G39 $Ei13101.ÜOOIÜ80/2023.74 / Pg.l
+Palácio Senador Hélio Campos/RR, 11 de abril de 2023.
 
-TABELA DE SUBSÍDIO - A CONTAR DE l9/04/2023
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Cargo Subsídio mensal
+Governador do Estado de Roraima
 
-Procurador ALE/NS - Classe Especial R$ 37.589,95
+ANEXO ÚNICO
 
-Procurador ALE/NS - Classe Intermediária R$ 33.830,96
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333039 SE: 13101.0001080/2023.74/ pg. 1
 
-Procurador ALE/NS - Classe Inicial R$ 30.447,86
+TABELA DE SUBSÍDIO - A CONTAR DE 19/04/2023
 
-TABELA DE SUBSÍDIO - A CONTAR DE le/02/2024
-
-Cargo Subsld io mensal
-
-Procurador ALE/NS - Classe Especial R$ 39.717,69
-
-Procurador ALE/NS - Classe Intermediária R$ 35.745,92
-
-Procurador ALE/NS - Classe Inicial R$ 32.171,33
-
-TABELA DESUBSIDIO A CONTARDEle/02/2025
-
-Cargo Subs ídio mensal
-
-Procurador ALE/NS - Classe Especial R$ 41.845,42
-
-Procurador ALE/NS - Classe Intermediária R$ 37.660,88 Procurador ALE/NS - Classe Inicial R$ 33.894,79
-
-Documento assinado eletronicamente por Antonio iãsl! Denarium, Governador do Estado de Roraima, em 11/04/2023,às 20:19, conforme Art. 5e, Xlll, "b", do Decreto NQ27.971-E/2019.
-
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 8332025 e o código CRC 58F76FCE.
-
-L©l OfdinérlB CASA CIVIL/BÂTL/LEGi$L$;TlvQ $3i3303g SE} 131Q1.0Ü01080/2023.74/ Pg, 2
+| Cargo | Subsídio mensal |
+|---|---|
+| Procurador ALE/NS - Classe Especial | R$ 37.589,95 |
+| Procurador ALE/NS - Classe Intermediária | R$ 33.830,96 |
+| Procurador ALE/NS - Classe Inicial | R$ 30.447,86 |
+|  | TABELA DE SUBSÍDIO - A CONTAR DE 19/02/2024 |
+| Cargo | Subsídio mensal |
+| Procurador ALE/NS - Classe Especial | R$ 39.717,69 |
+| Procurador ALE/NS - Classe Intermediária | R$ 35.745,92 |
+| Procurador ALE/NS - Classe Inicial | R$ 32.171,33 |
+|  | TABELA DE SUBSÍDIO - A CONTAR DE 19/02/2025 |
+| Cargo | Subsídio mensal |
+| Procurador ALE/NS - Classe Especial | R$ 41.845,42 |
+| Procurador ALE/NS - Classe Intermediária | R$ 37.660,88 |
+| Procurador ALE/NS - Classe Inicial | R$ 33.894,79 |
+| sei. 8 Documento assinado eletronicamente por Antonio |  |
+|  | Denarium, Governador do Estado de Roraima, em 11/04/2023, às |
+| assinatura |  |
+| eletrônica | 20:19, conforme Art. 5º, XIII, "'b", do Decreto Nº 27.971-E/2019. |
+|  | A autenticidade do documento pode ser conferida no |
+|  | endereço https://sei.rr.gov.br/autenticar informando o código |
+| verificador 8332025 e o código CRC 58F76FCE. |  |
+| 13101.0001080/2023.74 | 8333039v2 |
+| Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333039 | SE: 13101.0001080/2023.74/ pg.2 |

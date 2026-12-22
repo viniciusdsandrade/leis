@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 361, de 03 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA £ •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" S
 
 LEIN° 361 DE 03 DE janeiro DE 2003. | O"» cc

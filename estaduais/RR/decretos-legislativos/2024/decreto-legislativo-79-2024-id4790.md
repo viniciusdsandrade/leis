@@ -13,28 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 79, de 18 de dezembro de 2024
 
-@ @ gK ASSEMBI.EiA i,xcisi.ATAVA no ESTADO DE nORAIMA ll:iluwllu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjiETOLEGISLATIVON.079/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
-Declara de utilidade pública a Associação dos Conselheiros, Ex-Conselheiros Tutelares e Suplentes do Estado de Roraima -- ACETERR.
+DECRETO LEGISLATIVO N. 079/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se111uinte
+Declara de utilidade pública a Associação Conselheiros Ex-Conselheiros Tutelares e Suplentes do Estado d Roraima - ACETERR.
 
-decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica dec]aradade uti]ídade púb]ica, nos termos da Lei Estadualn. 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Conselheiros, Ex-Conselheiros Tutelares e Suplentesdo Estado de Roraima -- ACETERR, inscrita =no CNPJ n. 17. 167.42 1/000 1-04, associação privada e sem fins lucrativos.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Conselheiros, Ex-Conselheiros Tutelares e Suplentes do Estado de Roraima - ACETERR, inscrita no CNPJ n. 17.167.421/0001-04, associação privada e sem fins lucrativos.
 
-Parágrafoúnico. À entidadea que se refere o caput desteartigo são a:ssegurados os direitos e vantagens da legislação vigente.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 18 de dezembro de 2024
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-FRANCISCO DOS l Assinado deforma SANTOS ;ji:::digital por FRANCISCO SAMPAI0:683717642 DOSSANTOS
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO SAMPAIO:683717642 DOSSANTOS
 
-Depul:ho EstadualSOLD.ADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Depulado Estadual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil.Fine (95)40(19-5500/550
+Presidente da Assembleia Legislativa do Estado de Roraima
 
-ALE-RR na internet: httns://ai.rr.lea.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

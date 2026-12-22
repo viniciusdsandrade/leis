@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 63, de 17 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVKHNO DO ESTADO IIU ÜÜI1AIMA
 
 LEI NQ 063 DE 17 DE JANEIRO DE 1994,
@@ -21,11 +23,11 @@ LEI NQ 063 DE 17 DE JANEIRO DE 1994,
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-Art. 1Q - Esta Lei regula a obrigatoriedade da prévia inspeção e fiscalização dos produtos de origem animal, produzidos no Estado de Roraima e destinados ao consumo, nos limites de sua área geográfica, nos termos das Leis Federais n° 1283, de dezembro de 1950, e 7.889, de novembro de 1989.
+Art. 1º - Esta Lei regula a obrigatoriedade da prévia inspeção e fiscalização dos produtos de origem animal, produzidos no Estado de Roraima e destinados ao consumo, nos limites de sua área geográfica, nos termos das Leis Federais n° 1283, de dezembro de 1950, e 7.889, de novembro de 1989.
 
-**Art. 29** - Cabe à Secretaria de Agricultura e Abasteci mento (SEAAB) dar cumprimento às normas estabelecidas na presen te Lei e impor as penalidades nela previstas.
+**Art. 2º** - Cabe à Secretaria de Agricultura e Abasteci mento (SEAAB) dar cumprimento às normas estabelecidas na presen te Lei e impor as penalidades nela previstas.
 
-**Art. 39** - A atuação da SEAAB é exclusiva nesse setor,im plicando a proibição da duplicidade de fiscalização sanitária de ou tros Órgãos do Governo do Estado de Roraima nos estabelecimentos in dustriais ou entrepostos de produtos de origem animal.
+**Art. 3º** - A atuação da SEAAB é exclusiva nesse setor,im plicando a proibição da duplicidade de fiscalização sanitária de ou tros Órgãos do Governo do Estado de Roraima nos estabelecimentos in dustriais ou entrepostos de produtos de origem animal.
 
 **Art. 49** - Fica ressalvada a competência da União, atra vés do MinibLério da Agricultura e Reforma Agrária na inspeção e fiscalização de que trata esta Lei, quando a produção for destinada ao Comércio Interestadual ou Internacional, sem prejuízo da colabo ração da SEAAB.
 

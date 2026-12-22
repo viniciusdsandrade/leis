@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 58, de 12 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 gêK- ASSEMBLEIA i.EGiSLATivA DO ESTADO DE RORAIMA li:8i ei=il1lína
 
 DECRETOLEGISLATIVON.58/2025

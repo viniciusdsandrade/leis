@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 46, de 15 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~Z?< L\*>\* rV0^ l\* •
 
 JatP Batistá^áVler da Silva GOVERNO DO ESTADO DE RORAIMA L Chof» d« Qoblnat\*
@@ -23,11 +25,11 @@ DISPÕE SOBRE OS CRITÉRIOS DE DISTRIBUIÇÃO DO PRODUTO DA ARRECADAÇÃO DO ICM
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-Art. 1Q - Do produto da arrecadação do Imposto sobre Ope rações Relativas â Circulação de Mercadorias e sobre prestações de Servi ços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS 75% (setenta e cinco por cento) constitui Receita do Estado e 25% (vinte e cinco por cento) será destinado aos Municípios, na forma prevista nes ta lei. í
+Art. 1º - Do produto da arrecadação do Imposto sobre Ope rações Relativas â Circulação de Mercadorias e sobre prestações de Servi ços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS 75% (setenta e cinco por cento) constitui Receita do Estado e 25% (vinte e cinco por cento) será destinado aos Municípios, na forma prevista nes ta lei. í
 
 Parágrafo Único - Para efeito do disposto neste artigo , considera-se produto da arrecadação o resultado da soma dos válòrés cV-do imposto, das multasmoratórias e da correção monetária, quando arrecada dos como acréscimos do ICMS, inclusive dos recebidos por quitação da dí vida ativa com ele relacionada. !
 
-Art. 2Q - Do montante destinado aos Municípios: 1-75% (setenta e cinco por cento) será distribuí do na proporção do valor adicionado nas operações relativas ã circulação de mercadorias e nas prestações de serviços, realizadas em seus territó rios; e i
+Art. 2º - Do montante destinado aos Municípios: 1-75% (setenta e cinco por cento) será distribuí do na proporção do valor adicionado nas operações relativas ã circulação de mercadorias e nas prestações de serviços, realizadas em seus territó rios; e i
 
 II - 25% (vinte e cinco por cento) distribuído equi tativamente entre todos os Municípios.
 
@@ -85,13 +87,13 @@ S 50 - Quando por determinação legal o imposto tiver que ser devolvido no todo
 
 S 60 - o valor adicionado será apurado com base nos li vros e documentos fiscais do contribuinte ainda que estes tenham sido emitidos por repartição fazendária ou terceiros por ela autorizados.
 
-**Art. 40** - Na apuração do valor adicionado não serão considerados os valores relativos ãs:
+**Art. 4º** - Na apuração do valor adicionado não serão considerados os valores relativos ãs:
 
 I - entradas de bens ou mercadorias para integrar o ativo imobilizado do adquirente; e
 
 II.- operação com suspensão da incidência do ICMS.
 
-**Art. 50** - As informações necessárias para apuração do va lor adicionado serão prestadas na forma e prazos previstos em ato do Se cretário da Fazenda.
+**Art. 5º** - As informações necessárias para apuração do va lor adicionado serão prestadas na forma e prazos previstos em ato do Se cretário da Fazenda.
 
 I
 
@@ -105,9 +107,9 @@ S 40 - Caracteriza dolo, a inserção de valores |para a obtenção de vantagens
 
 Ia apuração,.cabendo â Secretaria de Estado da Fazenda iniciar , processo junto ao Órgão competente para apuração da responsabilidade criminal.
 
-**Art. 60** - A Secretaria de Estado da Fazenda, no in teresse do aperfeiçoamento do sistema de arrecadação, fiscalização e apuração do valor adicionado, poderá celebrar convênios situado com os Municípios para a troca de informações de natureza fiscal e permanente atualização do cadastro de contribuintes.
+**Art. 6º** - A Secretaria de Estado da Fazenda, no in teresse do aperfeiçoamento do sistema de arrecadação, fiscalização e apuração do valor adicionado, poderá celebrar convênios situado com os Municípios para a troca de informações de natureza fiscal e permanente atualização do cadastro de contribuintes.
 
-**Art. 70** - Os Municípios, por seus representantes, te rão livre acesso às informações e documentos utilizados para o cálculo do valor adicionado, permitindo-se-lhes o acompanhamento e o conhecimen to dos dados e critérios utilizados.
+**Art. 7º** - Os Municípios, por seus representantes, te rão livre acesso às informações e documentos utilizados para o cálculo do valor adicionado, permitindo-se-lhes o acompanhamento e o conhecimen to dos dados e critérios utilizados.
 
 S 10 - Os agentes municipais poderão verificar os do cumentos que devam acobertar as operações e prestações de que partici pem os contribuintes do ICMS situado em seus territórios.
 
@@ -117,7 +119,7 @@ S 3© - Ê vedado ao Município apreender mercadorias ou documentos, impor penal
 
 S 4o - os produtores, quando solicitados, serão obri gados a informar às autoridades municipais o valor e o destino das merca dorias que tiverem produzido.
 
-**Art. 80** - a Secretaria de Estado da Fazenda fará pu blicar no Diário Oficial do Estado, até o dia 30 de junho do ano da apu ração, ovalor adicionado bem como os índices de participação de cada Mu "cípio. ~
+**Art. 8º** - a Secretaria de Estado da Fazenda fará pu blicar no Diário Oficial do Estado, até o dia 30 de junho do ano da apu ração, ovalor adicionado bem como os índices de participação de cada Mu "cípio. ~
 
 S lo - Os Prefeitos Municipais, as Associações de Muni ios, ou seus representantes, poderão, no prazo de 30(trinta) dias cor ridos, contados da data da publicação a que se refere o caput deste arti go, impugnar os dados e os índices apurados.
 
@@ -131,7 +133,7 @@ S 4Q - Quando decorrer de ordem judicial, as corre ções relativas ao valor adi
 
 **§ 50** - As eventuais alterações dos índices de participa ção dos Municípios decorrerão, necessariamente, de averiguação da proce dência dos fatos alegados pela impetrante, mediante diligência fiscal.
 
-Art. 9Q - Constituem, também receita dos Municípios, 25% (vinte e cinco por cento) dos recursos recebidos da União na forma do in ciso II do artigo 159 da Constituição Federal. |
+Art. 9º - Constituem, também receita dos Municípios, 25% (vinte e cinco por cento) dos recursos recebidos da União na forma do in ciso II do artigo 159 da Constituição Federal. |
 
 Parágrafo Único - Para entrega aos Municípios das parce- Ias dos recursos a que se refere este artigo, serão observados os mesmos
 

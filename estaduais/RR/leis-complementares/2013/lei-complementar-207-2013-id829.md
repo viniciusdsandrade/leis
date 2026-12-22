@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 207, de 01 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IR LEBISUM / RORfllffl 81-FEV-2013 15:46 089132 2/2
 
 LEI COMPLEMENTAR N° 207 DE Io DE FEVEREIRO DE 2013.

@@ -13,42 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.653, de 04 de março de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.653, DE 04 DE MARÇO DE 2022
+Estado de Roraima
 
-Altera a Le] RQ059, de 28 de dezembro de ].993. que dispõe sobre o Sistema tributário Estadual e dá outras providências.
+"'Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+LEI Nº 1.653, DE 04 DE MARÇO DE 2022.
 
-Art. la A alínea''c" do incisol do art. 32 da Lei ne 59. de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual, passa a vigorar com a seguinte redação:
+Altera a Lei n° 059, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
 
-AÜ. 32. [...]
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-[ - [.. .]
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-[. ..]
+**Art. 1º** A alínea "C" do inciso | do art. 32 da Lei nº 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual, passa a vigorar com a seguinte redação:
 
-c) gasolina álcool anidro e hidratado para fins combustíveis
+**Art. 32.** [...]
 
-l 23% jvinte e três por centos para o Exercício de 20221
+1- 1.1
 
-2 - 21,50% (vinte e um inteiros e cinquenta centésimos:.por cento) para o Exercíciode 2023;
+I..]
 
-3 - 20% (vinte por cento) para o Exercíciode 2024
+c) gasolina, álcool anidro e hidratado para fins combustíveis:
 
-4 - ].8,50% (dezoito inteiros e cinquenta centésimos por cento) para o Exercíciode 2025;
+1 - 23% (vinte e três por cento) para o Exercício de 2022;
 
-5 - 17% (dezessete por cento) a partir do Exercício de 2026.(N R)
+2 - 21,50% (vinte e um inteiros e cinquenta centésimos por cento) para o Exercício de 2023;
 
-Art. 2e Esta leí entra em vigor na data de sua publicação
+3 - 20% (vinte por cento) para o Exercício de 2024;
 
-PalácioSenador HélioCampos/RR, 04 de março de 2022
+4 - 18,50% (dezoito inteiros e cinquenta centésimos por cento) para o Exercício de 2025;
 
-tassinatura eletrânica) ANTONiO DENA8iUM Governador do Estado de Roraima
+5 - 17% (dezessete por cento) a partir do Exercício de 2026. (NR)
 
-il::':U:l!' .:=lTI':.S5:ji'l:llk!=:?.te qSI..fato?i. el$.:::\ 3%=". (Ú ilDenarium, Governador do Estado de Roraima. em 04/03/2022 :i!.=1.1:i:........} 17:20, conforme Art. 5Q, Xlll, ''b'', do Decreto Ne 27.g71-E/2019.
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço informando o código veriflcador 4197380 e o código CRC999C3F83.
+Palácio Senador Hélio Campos/RR, 04 de março de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 04/03/2022, às 17:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4197380 e o código CRC 999C3F83.
 
 22101.000564/2022.61 4273836v2

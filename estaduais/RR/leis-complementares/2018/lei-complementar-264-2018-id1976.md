@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 264, de 22 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: PatrimôrWi dos Brasileiros"
 
 LEI COMPLEMENTAR N° 264 DE 22 DE JANEIRO DE 2018.

@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.022, de 24 de julho de 2024
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.022, DE 24 DE JULHO DE 2024
+Estado de Roraima
 
-Dispõe sobre a obrigatoriedade do registro do grupo sanguíneo e do fator RH nos documentos funcionais, admissionais, fardas ou crachás dos trabalhadores do estado de Roraima .
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e! eu sanciono a seguinte Lei:
+LEI Nº 2.022, DE 24 DE JULHO DE 2024.
 
-Art. le As empresas instaladas no estado de Roraimaficam obrigadas a solicitar como exames admissionais a tipagem sanguínea e fator Rl-l para colocação nas documentações funcionais, fardas ou crachás dos funcionários.
+Dispõe sobre a obrigatoriedade do registro do grupo sanguíneo e do fator RH nos documentos funcionais, admissionais, fardas ou crachás dos trabalhadores do estado de Roraima.
 
-Art. 2e A tipagem sanguínea e o fator RH passam a s;er considerados itens indispensáveisno rol de informações cadastrais de todos os empregados do estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art.3QVETADO
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art.4PVETADO
+**Art. 1º** As empresas instaladas no estado de Roraima ficam obrigadas a solicitar como exames admissionais a tipagem sanguínea e fator RH para colocação nas documentações funcionais, fardas ou crachás dos funcionários.
 
-Art. 5e Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** A tipagem sanguínea e o fator RH passam a ser considerados itens indispensáveis no rol de informações cadastrais de todos os empregados do estado de Roraima.
 
-Palácio Senador Hélio Campos/RR. 24 dejulho de 202'1.
+**Art. 3º** VETADO.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima. em 24/07/2024, às 16:33, conforme Art. 5e. Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço httDs:#seLrr.aov. br/autenticar informando o código veríficador 13732114 e o código CRC47398F23.
+Palácio Senador Hélio Campos/RR, 24 de julho de 2024.
 
-13101.0001710/2024.91 13768664v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura eletronica 16:33, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+0C/19401 09017101907405 inad
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13732114 e o código CRC 47398F23.
+
+13101.0001710/2024.91 13768664V2

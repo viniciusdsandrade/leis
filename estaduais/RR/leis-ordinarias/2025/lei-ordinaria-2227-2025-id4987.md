@@ -13,30 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.227, de 02 de julho de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.227, DE 2 DE JULHO DE 2025
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 2.227, DE 2 DE JULHO DE 2025.
 
 Institui o Mês Maio Laranja, dedicado ao enfrentamento à violência sexual contra crianças e adolescentes.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lel:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Fica instkudo, no estado de Roraima, o Mês Maio Laranja dedicado ao enfrentamento à violência sexual contra crianças e adole=scentes.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 2o** Durante o mês de maio, a critério dos ç;estores, serão realizadasatividades para conscientização,prevenção, orientação e combate ao abuso e exploração sexual da criança e do adolescente
+**Art. 1º** Fica instituído, no estado de Roraima, o Mês Maio Laranja, dedicado ao enfrentamento à violência sexual contra crianças e adolescentes.
 
-Art. 3e Poderá o Poder Executivo regulamentar a presente Lei, no que se fizer necessário, para sua fiel execução.
+**Art. 2º** Durante o mês de maio, a critério dos gestores, serão realizadas atividades para conscientização, prevenção, orientação e combate ao abuso e exploração sexual da criança e do adolescente.
 
-Art. 4e A referida data passará a integrar o Calendário oficial do Estado de Roraima
+**Art. 3º** Poderá o Poder Executivo regulamentar a presente Lei, no que se fizer necessário, para sua fiel execução.
 
-Art. 5e Esta Lei entra em vigor na data de sua publicaçéâo
+**Art. 4º** A referida data passará a integrar o Calendário Oficial do Estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2025
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 2 de julho de 2025.
 
-M Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 021/07/2025 as 17;49. conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço tlttosi#sel.rr:gov. br/autelltíçar informando o código verificador 17974793 e o código CRC 71D23DC3.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura eletrónica
+
+17:49, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+entre nonadame 97
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17974793 e o código CRC 71D23DC3.
 
 13101.0001700/2025.37 18194850v2

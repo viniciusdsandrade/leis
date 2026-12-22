@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.801, de 08 de fevereiro de 2023
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraíma &$ pi blâiõ b»gl làtixi
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.801,DE 08 DE FEVEREIRO DE 2023
+LEI N° 1.801, DE 08 DE FEVEREIRO DE 2023
 
-Prorroga o prazo previsto na Lei n' 1.350/2019, que altera a Lei n' 1.038, de I' de abril de 2016, que estabelece parâmetros para remissão, negociação e parcelamento de dívidas resultantes de operações de créditos contratados junto ao extinto Banco do Estado de Roraima S/A -- BANER, e dá outras providências.
+Prorroga o prazo previsto na Lei n° 1.350/2019, que altera a Lei n° 1.038, de 1° de abril de 2016, que estabelece parâmetros para remissão, negociação e parcelamento de dívidas resultantes de operações de créditos contratados junto ao extinto Banco do Estado de Roraima S/A - BANER, e dá outras providências.
 
-Façosaberque a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual, sancionou e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual, sancionou e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8° do mesmo artigo, promulgo a seguinte lei:
 
-Art. I' Prorroga por mais 2 (dois) anos o prazo para negociaçãodos créditos de operações contratadasjunto ao extinto Banco do Estado de Roraima S/A -- BANER, nos termos do parágrafoúnico da Lei n' 1.038,de I' de abril de 2016, e art. I' da Lei n' 1.350, de 8 de novembro de 2019, a partir da publicação desta lei.
+**Art. 1º** Prorroga por mais 2 (dois) anos o prazo para negociação dos créditos de operações contratadas junto ao extinto Banco do Estado de Roraima S/A - BANER, nos termos do parágrafo único da Lei n° 1.038, de 1º de abril de 2016, e art. 1º da Lei n° 1.350, de 8 de novembro de 2019, a partir da publicação desta lei.
 
-AJt. 2' Esta lei entra em vigor na data da sua publicação
+**Art. 2°** Esta lei entra em vigor na data da sua publicação.
 
-Palácio Antânio Augusto Martins, 08 de fevereiro de 2023
+Palácio Antônio Augusto Martins, 08 de fevereiro de 2023.
 
-O SAMPAIO do Estado de Roraima
+Deputado Estadual SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 -- Centro Fone (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima-- Brasil ALE na Intemet: www:êl:u,!6g,br
+Presidente da Assembleia Legistativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 — CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

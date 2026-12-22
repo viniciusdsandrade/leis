@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 476, de 03 de fevereiro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA g "Amazônia: Patrimônio dos Brasileiros" p
 
 LEI N° 476 DE 3 DE FEVEREmO DE 2005.

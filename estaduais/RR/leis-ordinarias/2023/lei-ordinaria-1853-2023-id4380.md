@@ -13,26 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.853, de 21 de agosto de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.853, DE 21 DE AGOSTO DE 2023
+Estado de Roraima
 
-Dá denominação do Ginásio Pollesportivo Estadual da Sede do Município de Pacaraima, para Ginásio Poliesportivo len. PM. José Antânio Moreira Silva Filho.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraimaaprovou e eu sanciono a seguinte Lei;
+LEI Nº 1.853, DE 21 DE AGOSTO DE 2023.
 
-Art. lg O Ginásio Poliesportivo da Sede de Pacaraima passará a denominar-seGinásioPoliesportivoTen. PM.JoséAntânio MoreíraSirvaFilho.
+Dá denominação do Ginásio Poliesportivo Estadual da Sede do Município de Pacaraima, para Ginásio Poliesportivo Ten. PM. José Antônio Moreira Silva Filho.
 
-Art. 2g Esta Lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-PalácioSenador HélioCampos/RR,21 de agosto de 2023
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governadordo Estado de Roraima
+**Art. 1º** O Ginásio Poliesportivo da Sede de Pacaraima passará a denominar-se Ginásio Poliesportivo Ten. PM. José Antônio Moreira Silva Filho.
 
-Documento assinado eletronicamente por Antonio $e Denarium, Governador do Estado de Roraima, em 21/08/2023,às 11:29, conforme Art. 5e, Xlll, ''b", do Decreto Ng 27.971-E/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 9719546 e o código CRCE42C93B5.
+Palácio Senador Hélio Campos/RR, 21 de agosto de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 21/08/2023, as assinatura eletrônica
+
+11:29, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9719546 e o código CRC E42C93B5.
 
 13101.0002389/2023.81 9785619v3
 
-Lel Ordinária CASA C;lVil/nÀTL/LEGISLATIVO 978$61 9 $EÊ13101.0002389/2G23.81/p9.l
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9785619 SEI 13101.0002389/2023.81/ po. 1

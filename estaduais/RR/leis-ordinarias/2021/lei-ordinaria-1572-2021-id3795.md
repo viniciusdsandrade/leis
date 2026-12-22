@@ -13,94 +13,98 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.572, de 30 de novembro de 2021
 
-Estado de Roraima Amazõnia=património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.572. DE 30 DE NOVEMBRO DE 2021
+LEI N° 1.572, DE 30 DE NOVEMBRO DE 2021
 
-Dispõesobre a política de atendimento mulher vítima {je violência no âmbito do Estado de Raraim
+Dispõe sobre a política de atendimento à mulher vítima de violência no âmbito do Estado de Roraima.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaber que a AssembleiaLegislativaprovoue eu sancionaa seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. IP Fica instituía a poltica de atendimento à muilher vÊíma de violência no âmbko do Estado de Roraima
+**Art. 1º** Fica instituída a política de atendimento à mulher vítima de violência no âmbito do Estado de Roraima.
 
-.'..'. . Parágrafo única. Considera-se violência contra a mulher, para filas desta lei, qualquer ação ou omissão baseada no género. na âmblEopúblico e/ou privado. inclusivea decaJ-rentede dbcriminação ou'desigualdade étnica. que canse morte. dano ousofrimentofkico. sexualou psicológico à mulher. ' '
+**Parágrafo único.** Considera-se violência contra a mulher, para fins desta lei, qualquer ação ou omissão baseada no gênero, no âmbito público e/ou privado, inclusive a decorrente de discriminação ou desigualdade étnica, que cause morte, dano ou sofrimento físico, sexual ou psicológico à mulher.
 
-violência Art. 2e São objetivos da palltica de atendimento à mulher vhima:;de
+**Art. 2º** São objetivos da política de atendimento à mulher vítima de violência:
 
-1 - assegurar a atendimento integral à mulher vitima qe vialencla. observando sempre os princípios da dignidade da pessoa humana;
+assegurar o atendimento integral à mulher vítima de violência, observando sempre os princípios da dignidade da pessoa humana;
 
-:à=!;#;';:!='==\i Ül: ;:lÜ H$HH T1;5i:..!=: =T'%::
+Il - aperfeiçoar os serviços especializados voltados ao atendimento à mulher vítima de violência, seja na saúde, seja na assistência social, assim como no âmbito da justiça, utilizando-se de articulação e humanização dos serviços aqui descritos, garantindo o funcionamento em tempo integral, inclusive aos finais de semana;
 
-Art. 3QAs ações de que trata esta Lei ocorrerão de forma íntersetorlal.
+III - a criação de um banco de empregos para a mulher vítima de violência, por meio da formação de parcerias com outras entidades públicas, podendo ser federais ou municipais, e da criação de incentivos fiscais para estimular a formação de parcerias com o setor privado, observando-se a vocação profissional da beneficiária e a busca de padrões remuneratórios que sejam compatíveis com a realidade do mercado.
 
-integrada, sistemática e coordenada. observando-se as seguintes diretrizes
+**Art. 3º** As ações de que trata esta Lei ocorrerão de forma intersetorial, integrada, sistemática e coordenada, observando-se as seguintes diretrizes:
 
-1 - organização, qualmcação e humanização do atendimentoà mulher vítima de violência;
+1 - organização, qualificação e humanização do atendimento a mulher vítima de violência;
 
-11- ampliação da rede de atendimento à mulher vítima de violência. com a efetiva articulação de órgãos públicos, entidades da sociedade cüil e colaboradores;
+Il - ampliação da rede de atendimento à mulher vítima de violência, com a efetiva articulação de órgãos públicos, entidades da sociedade civil e colaboradores;
 
-111- padranizaç.ão da metodologia dos serviços. por meio de elaboração e de divulgação de protocolos de 'atendimento à muliier vtima de violência.com seus fluxogramas e suas normas técnicas;
+III - padronização da metodologia dos serviços, por meio de elaboração e de divulgação de protocolos de atendimento à mulher vítima de violência, com seus fluxogramas e suas normas técnicas;
 
-IV - celeridade e total privacidade em todas as fases do atendimento à mulher vhima de violência, garantindo. assim, Q sigilo em todos os procedimentos;
+IV - celeridade e total privacidade em todas as fases do atendimento à mulher vítima de violência, garantindo, assim, o sigilo em todos os procedimentos;
 
-V - orientação à mulher vÍtIma de violência sobre cada fase de seu atendimento respeitando sempre sua decisão sobre qualcluer procedimento a ser realizado;
+V - orientação à mulher vítima de violência sobre cada fase de seu atendimento, respeitando sempre sua decisão sobre qualquer procedimento a ser realizado;
 
-:'.ÊÃn â:;n;;'::
+VI - implementação de critérios para o preenchimento de registros e boletins policiais, com vistas a identificar e caracterizar a prática do feminicídio e demais formas de violência contra a mulher, aprimorando, assim, o banco de dados e informações correspondentes, garantindo a aplicação da Lei Federal n. 11.340, de 7 de agosto de 2006;
 
-HR;l'!Ü#11:1i113iU$ZEH1 IX .- garantir à mulher vtima de violência sexual um atendímen''n numanizàdo nos órgãos de pera:ia médico-legal; ' ''-- -v" '-b- -'"
+VII - qualificação e ampliação da rede de profissionais e de unidades do Sistema Único de Saúde que realizem atendimentos à mulher vítima de violência sexual, especialmente no interior do Estado de Roraima, de forma a otimizar a realização de exames de corpo de delito, assegurando a integridade de todas as provas coletadas;
 
-àáZÜ gÉF;:z:E; g:i==,Jã.,ã=1=Eã.eBI
+VIII - a estruturação dos serviços de referência para atenção integral à mulher vítima de violência sexual e implementação de protocolos de prevenção e tratamento dos agravos decorrentes desse tipo de violência, garantindo o acolhimento e o apoio psicossocial;
 
-XI - divulgação adequada de Informações acerca do enfrentamento da
+IX - garantir à mulher vítima de violência sexual um atendimento humanizado nos órgãos de perícia médico-legal;
 
-violênciacontra a mulher
+X - capacitação continuada de médicos legistas, profissionais e gestores da saúde, e também de profissionais da segurança pública que estejam envolvidos diretamente no atendimento à mulher vítima de violência sexual;
 
-Xll - implantação de unidadespúblicasdestinadas à prestaçãode atendimento especializadoe multidisciplinar à mulher vitima de violência. incentivando a celebração de parcerias e convénios com entidades da sociedade civil.
+XI - divulgação adequada de informações acerca do enfrentamento da violência contra a mulher;
 
-Art. 4g Para a ímplantaçãa da política de que trata esta lei, poderão ser adotadas as seguintes ações:
+XII - implantação de unidades públicas destinadas à prestação de atendimento especializado e multidisciplinar à mulher vítima de violência, incentivando a celebração de parcerias e convênios com entidades da sociedade civil.
 
-1 - a criaçãode casaspara abrigoprovisórioe imediatode mulheres vlblmas de violência, acompant)idas de seus filhas;
+**Art. 4º** Para a implantação da política de que trata esta lei, poderão ser adotadas as seguintes ações:
 
-11 - a concessão de um auxilio financeiro transitório emergencialdestinado à mulher vtima de violência de modo a garantir o custeio de despesas básicas necessárias;
+1 - a criação de casas para abrigo provisório e imediato de mulheres vítimas de violência, acompanhadas de seus filhos;
 
-111- a instituição de auxülo financeiro transitório destinado à mulher em situaçãode risco social, comprovadaa violênciadoméstka e familiar. coma definido na Lel Federal n. 11.340. de 7 desgosto de 2006; '' ' ''" ''
+- concessão de um auxílio financeiro transitório emergencial destinado à mulher vítima de violência, de modo a garantir o custeio de despesas básicas necessárias;
 
-:: ::.ilãglÊ$ :.11gl;lg$ÃÊ".:üEK=g"'
+III - a instituição de auxílio financeiro transitório destinado à mulher em situação de risco social, comprovada a violência doméstica e familiar, como definido na Lei Federal n. 11.340, de 7 de agosto de 2006;
 
-V - a promoção. na rede estadual de ensino. de ativldades direcionadas d prevenção e ao enfrentamento da violência contra a mulher; ''' ---
+IV - a instalação de centros avançados para o devido acolhimento e orientação à mulher vítima de violência, que atuarão conjuntamente com as delegacias da Polícia Civil em todo o estado de Roraima;
 
-públicos do Estado de Roraima. de s::n a:làUliÍlil:H%:' es pessoais das mulheres que se
+V - a promoção, na rede estadual de ensino, de atividades direcionadas à prevenção e ao enfrentamento da violência contra a mulher;
 
-,:';'"« à . =,:R: #l=H.'!:E'::?T:E?:: .L?:Z=1.F= B:iP:b:':'" 1- número de vítimas dos seguintes delitos. tentados os consumados
+VI - o desenvolvimento, nos órgãos públicos do Estado de Roraima, de protocolos para garantir o sigilo das informações pessoais das mulheres que se declararem vítimas de violência.
 
-a) feminic ódio
+**Art. 5º** Fica o poder público autorizado a manter um banco de dados relativos à violência contra a mulher, com os registros das seguintes informações:
 
-b) estupro
+1 - número de vítimas dos seguintes delitos, tentados os consumados:
 
-c)lesão corporal.
+a) feminicídio;
 
-d) ameaça
+b) estupro;
 
-11- número de medidas judiciais protetlvas de urgência concedidas nos termos da Lei Federaln. 11.340, de 7 de agosto de 2006;
+c) lesão corporal;
 
-lll número de casos de reíncidência de violência doméstica e familiar
+d) ameaça.
 
-Art, 6PA coordenação da política de que trata esta lei caberá ao órgão ou comité competente. garantindo, caso necessário. a participação 'de representantesda sociedadecivil.
+Il - número de medidas judiciais protetivas de urgência concedidas nos termos da Lei Federal n. 11.340, de 7 de agosto de 2006;
 
-Art. 7e Serãorealizadosfóruns estaduais,com a participaçãodos órgãos públicos e de entidades da sociedade civil, para que haja um debate sobre a políticade que trata esta leí. elaborando um conjunto de ações e medidas adequadas para a sua melhor Implementação.
+III - número de casos de reincidência de violência doméstica e familiar.
 
-Art. 8e Esta Lei entra em vigor na data de sua publicação
+**Art. 6º** A coordenação da política de que trata esta lei caberá ao órgão ou comitê competente, garantindo, caso necessário, a participação de representantes da sociedade civil.
 
-PalácioSenador HélioCampos, 30 de novembro de 2021
+**Art. 7º** Serão realizados fóruns estaduais, com a participação dos órgãos públicos e de entidades da sociedade civil, para que haja um debate sobre a política de que trata esta lei, elaborando um conjunto de ações e medidas adequadas para a sua melhor implementação.
 
-(assinaturaeletrõnica) ANTONIO DENARIUM Governadordo Estadode Roraíma
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronícamente por Antonio Ifãõi(.â Denarium. Governador do Estado de Roraima. em 30/11/2021 as 22:19. conforme Art. 5a, XIII. "b". do Decreto NP27.971-E/201g
+Palácio Senador Hélio Campos, 30 de novembro de 2021.
 
-H
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W A autenticidade do documento pode ser conferida no endereç.o informando o código verificador 3464694 e o código CRC4168B8CI.
+Governador do Estado de Roraima
 
-13101.000436 3/2021.14 '
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/11/2021, às eletranica
 
-35Z3269v2
+22:19, conforme Art. 5º, XIiI, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3464694 e o código CRC 4168B8C1.
+
+13101.0004363/2021.14 3523269v2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 733, de 22 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 733 DE 22 DE JULHO DE 2009.
 
 "Dispõe sobre a instituição da Prestação de Serviço Ambiental para o agricultor que utiliza de meios de preservação e recuperação de fontes de água, nascentes, mananciais públicos e assemelhados".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.263, de 05 de abril de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CONSIDERANDO o expediente Oficio n°. 038/2018/S.L/PRES. De 12 de abril de 2018, oriundo da Assembleia Legislativa do Estado de Roraima em que informa existir erro material na Tabela III do Anexo VI da presente lei, REPUBLIQUE-SE por erro material.
 
 LEI N° 1263 DE 05 DE ABRIL DE 2018.

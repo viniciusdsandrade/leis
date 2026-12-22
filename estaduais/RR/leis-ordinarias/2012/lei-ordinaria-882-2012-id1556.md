@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 882, de 28 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fiSSENBLEW LKISLflTWB / RORfilNP 02-JHH-2813 68:36 068002 2/3
 
 LEI N° 882 DE 28 DE DEZEMBRO DE 2012.

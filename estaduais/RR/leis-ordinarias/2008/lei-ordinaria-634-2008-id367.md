@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 634, de 11 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA § "Amazônia: Patrimônio dos Brasileiros" § s
 
 LEIN° 634 DE 11 DE JANEIRO DE 2008. § cx.

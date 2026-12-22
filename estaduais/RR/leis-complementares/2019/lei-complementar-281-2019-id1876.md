@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 281, de 01 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORATMA Amazõn} : Patrimõniados Brasileiras
 
 LEI COMPLEMENTARÁ' Zpgi DE OI DE NOVE)IRRA DU 2019

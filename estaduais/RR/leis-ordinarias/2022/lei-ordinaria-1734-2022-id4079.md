@@ -13,40 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.734, de 04 de novembro de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.734, DE 4 DE NOVEMBRO 2022
+Estado de Roraima
 
-Altera a Lei ne 1.666 de 8 de abril de 2022, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.734, DE 4 DE NOVEMBRO 2022.
 
-Art. IQ O art. 2g da Lei ne 1.666, de 8 de abril de 2022, passa a vigorar com a seguinte redução:
+Altera a Lei n° 1.666, de 8 de abril de 2022, e dá outras providências.
 
-Art. 2e O processo de extinção da Companhia Energética de Roraima - CERR iniciar-se-á com a sua liquidação, éüjo prazo de duração não excederá 575 (quinhentos e setenta e cinco) dias, contados a partir da publicação desta lei.(!NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-. õE
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2QO art. 5g da Lei nQ1.666, de 8 de abril de 2022, passa a vlgoCêr acrescido do $ 2e e incisos, renumerando-se o atual parágrafo único para $ 1e:
+**Art. 1º** O art. 2º da Lei n° 1.666, de 8 de abril de 2022, passa a vigorar com a seguinte redação:
 
-Art. 5Q[...] 5 1e [...] $ 2e Paraenquadramento dos servidores conforme prevlbto no caput deste artigo, deverá ser nomeada uma comissão por ato do chefe do Poder Executivo,a qual terá a següihte composição: 1 - 02 (dois) empregados públicos da Companhiajl:bm extinção, indicados pelo Sindicato que representa a categoria; 11- 02 (dois) representantes da Diretoria da CERR; 111- 01 (um) representante da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD;
+**Art. 2º** O processo de extinção da Companhia Energética de Roraima - CERR iniciar-se-a com a sua liquidação, cujo prazo de duração não excederá 575 (quinhentos e setenta e cinco) dias, contados a partir da publicação desta lei. (NR)
 
-IV - 01(um) representante da Casa civil.(AC)
+**Art. 2º** O art. 5º da Lei n° 1.666, de 8 de abril de 2022, passa a vigorar acrescido do § 2º e incisos, renumerando-se o atual parágrafo único para § 1º;
 
-Art. 3e Esta lei entra em vigor na data de sua publicação
+**Art. 5°** [...]
 
-PalácioSenador HélioCampos/RR,4 de novembro de 2022
+§ 19[…]
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**§ 2º** Para enquadramento dos servidores conforme previsto no caput deste artigo, deverá ser nomeada uma comissão por ato do chefe do Poder Executivo, a qual terá a seguinte composição 1 - 02 (dois) empregados públicos da Companhia gem extinção, indicados pelo Sindicato que representa a categoria; || - 02 (dois) representantes da Diretoria da CERR;
 
-/'\,,.j A i!""k P\ "Y"i Íf Í""/"\ fé:"hê A ''i":\ ?f""\ /)"V"7/\ .l H'/'\ !"" i 4 f"} .4 /1 4 !''\f'\f'3-''yf} $"} "'P/""b/\"'b#''} {l
+III - 01 (um) representante da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD; N - 01 (um) representante da Casa civil. (AC)
 
-Documento assinado eletronicamente por Antonio D)enarium, Governador do Estado de Roraima, em 04/1]./20122, às 16:33 conforme Art. 5Q, Xlll, "b'', do Decreto Ne 27.971-E/2019.
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-A autenticidadedo documento pode ser conferida no endereço
+Palácio Senador Hélio Campos/RR, 4 de novembro de 2022.
 
-W httos ocódigo CRC 8CEB39C5.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.0003837/2022.83 informando o código verificador 6750665 e
+Governador do Estado de Roraima
 
-6772459v2
+Impede me PAGAR DANAPPARRIDAEr
+
+Documento assinado eletronicamente por Antonio Denarium, sei. Governador do Estado de Roraima, em 04/11/2022, às 16:33, assinatura eletrônica conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6750665 e o código CRC 8CEB39C5.
+
+13101.0003837/2022.83 6772459v2
+
+KI0AT8SA793C.

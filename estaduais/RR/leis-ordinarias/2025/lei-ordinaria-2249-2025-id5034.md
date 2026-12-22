@@ -13,60 +13,92 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.249, de 05 de setembro de 2025
 
-Estado de Ro raima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.249, DE 5 DE SETEMBRO DE 2025
+Estado de Roraima
 
-Institui o Programa de Recuperação de Créditos não tributários do tribunal de Contas do Es;tado de Fk)raima (Refis - ICERR) e dispõe sobre as condições para a regularização de débitos decorrentes de sanções aplicadas no âmbito do Tribunal de Contas do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.249, DE 5 DE SETEMBRO DE 2025.
 
-Art. lg Fica instituído, no âmbito do tribunal de Contas do Estado de Roraima (TCERR), o Programa de Recuperação de Crédtos Não ]'ributários do tribunal de Contas do Estado de Roraima - Refis-TCERR,destinado a promover a regularkação de débitos decorrentes de muitas aplicadaspeãoTribunal de Contas até 31 de dezembro de 2024, inscrkos ou não em divida atava,ajuizados ou não, mesmo aqueles com exigibilidade suspensa. na forma desta lei. $ ].e O Refis-TCERR será administrado pelo tribunal cle Contas do Estado de Roraima, por meio de sua Diretoria de Atividades Plenárias e Cartorárias ( L.)lple)
+Institui o Programa de Recuperação de Créditos não Tributários do Tribunal de Contas do Estado de Roraima (Refis TCERR) e dispõe sobre as condições para a regularização de débitos decorrentes de sanções aplicadas no âmbito do Tribunal de Contas do Estado de Roraima.
 
-$ 2e Os recursos decorrentes da adesão ao Programa de Recuperação de Créditos Não tributários do tribunal de Contas do Estado de Roraima -: Refi$1. TCERRserão destinados ao Fundo de Modernizaçãodo Tribunal dle Contas de Roraima - FMTCERR.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2QO Refis-TCERRobservará os seguintes benefícios e condições:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-l - Os descontos de que trata esta lei incidirão sobre os créditos principais oriundos de multa simples ou procedimental e sobre os respectivos juros de mora e multa de mora incidentes, nos seguintes termos:
+**Art. 1º** Fica instituído, no âmbito do Tribunal de Contas do Estado de Roraima (TCERR), o Programa de Recuperação de Créditos Não Tributários do Tribunal de Contas do Estado de Roraima - Refis-TCERR, destinado a promover a regularização de débitos decorrentes de multas aplicadas pelo Tribunal de Contas até 31 de dezembro de 2024, inscritos ou não em dívida ativa, ajuizados ou não, mesmo aqueles com exigibilidade suspensa, na forma desta lei.
+
+**§ 1º** O Refis-TCERR será administrado pelo Tribunal de Contas do Estado de Roraima, por meio de sua Diretoria de Atividades Plenárias e Cartorárias (Diple).
+
+**§ 2º** Os recursos decorrentes da adesão ao Programa de Recuperação de Créditos Não Tributários do Tribunal de Contas do Estado de Roraima - Refis- TCERR serão destinados ao Fundo de Modernização do Tribunal de Contas de Roraima - FMTCERR.
+
+**Art. 2º** O Refis-TCERR observará os seguintes benefícios e condições:
+
+1 - Os descontos de que trata esta lei incidirão sobre os créditos principais oriundos de multa simples ou procedimental e sobre os respectivos juros de mora e multa de mora incidentes, nos seguintes termos:
 
 a) 40% de desconto para pagamento à vista (parcela única);
 
 b) 30% de desconto para pagamento em até 12 parcelas;
 
-c) 20% de desconto para pagamento em até 24 parcelas.;
+c) 20% de desconto para pagamento em até 24 parcelas;
 
-d) 10% de desconto para pagamento em até 36 parcelas
+d) 10% de desconto para pagamento em até 36 parcelas.
 
-ll - Os débitos parcelados serão atualízados monetariamclnte até a data do parcelamento; ll l O valor de cada parcela não poderá ser inferior a R$ 200,00
+I1 - Os débitos parcelados serão atualizados monetariamente até a data do parcelamento;
 
-(duzentos reais)
+III - O valor de cada parcela não poderá ser inferior a R$ 200,00 (duzentos reais);
 
-IV - A adesão ao Refis-lCERRimplica na suspensão '3u extinção de ações de execução judicial e dos respectivosprotestos, condicionadaao parcelamento ou quitação integral do débito. $ 1g No caso de multa fixada em Unidade Fiscaldo Estado de Roraima . Uferr, o hdice de redução incidirá sobre a importância da multa con-/ertida em reais na data da homologação do pedido de adesão ao Refis-TCERR.
+IV - A adesão ao Refis-TCERR implica na suspensão ou extinção de ações de execução judicial e dos respectivos protestos, condicionada ao parcelamento ou quitação integral do débito.
 
-$ 2e Nos casos de débitos protestados ou ajuizados, o devedor responderá pelas custas cartorárias e processuais, bem como pelos honorários advocatkios, salvo se amparado pela assistência judiciária gratuita. $ 3a Estão excluídos do Refis-TCERRos débitos relativos à sanção de ressarcimento ao erário.
+**§ 1º** No caso de multa fixada em Unidade Fiscal do Estado de Roraima - Uferr, o índice de redução incidirá sobre a importância da multa convertida em reais na data da homologação do pedido de adesão ao Refis-TCERR.
 
-Art. 3e A concessãodo parcelamentode que trata esta lei estará sujeita ao atendimento, pelo devedor, dos seguintes requisitos cumulativos: 1- manifeste, formalmente, sua desistência em relação e]ações judiciais e recursos administrativos contra o Tribunal de Contas do Estado de Roraima. visando o afastamento da cobrança do débito objeto do pagamento parcelado, em caráter irretratável; 11- formalize sua opção, mediante requerimento, cujo modelo será disponíbi[izado pe[o Tribunal de Contas do Estado de Roraima, a depender de onde se encontre a cobrança executiva (CBEX);
+**§ 2º** Nos casos de débitos protestados ou ajuizados, o devedor responderá pelas custas cartorárias e processuais, bem como pelos honorários advocatícios, salvo se amparado pela assistência judiciária gratuita.
 
-- cumpra outras condições expressamente previstas na legislação. $ 1e A homologação do presente benefício caberá à presidência do Tribunal de Contas do Estado de Roraima.
+**§ 3º** Estão excluídos do Refis-TCERR os débitos relativos à sanção de ressarcimento ao erário.
 
-$ 2Q Caso a cobrança executiva (CBEX)já se encontre em cobrança pela Procuradoria Geral do Estado - PGE, caberá à Diple informa-la da adesão do devedorao Refis-TCERR solicitandoa suspensãodos processosem curso e a extinção quando do cumprimento integral.
+**Art. 3º** A concessão do parcelamento de que trata esta lei estará sujeita ao atendimento, pelo devedor, dos seguintes requisitos cumulativos:
 
-Art. 4e Haverá o descredenciamento ao Programa de Recuperação de Créditos Não tributários do Tribunal de Contas do Estado de Roraima (Refís-lCERR), em caso de:
+1 - manifeste, formalmente, sua desistência em relação a ações judiciais e recursos administrativos contra o Tribunal de Contas do Estado de Roraima, visando o afastamento da cobrança do débito objeto do pagamento parcelado, em caráter irretratável;
 
-1- descumprimento de qualquer das exigências estabelecidas nesta lei; 11 - inadimplemento, consecutivo superior a 2 (duas;) parcelas ou alternado, superior a 4(quatro) parcelas. $ 1e O descredenciamento previsto neste artigo implicará na perda dos benefkíos e na antecipação do vencimento das parcelas vincendas. $ 2e A perda do benefkio, nos termos desta lei, restringe-se ao crédito remanescente,não alcançandoos benefkios já concedidos em relação às parcelas pagas.
+Il - formalize sua opção, mediante requerimento, cujo modelo será disponibilizado pelo Tribunal de Contas do Estado de Roraima, a depender de onde se encontre a cobrança executiva (CBEX);
 
-Art. 5e O regime jurídico estabelecidonesta lei não confere direito à restituição ou à compensação de importâncias já solvidas, ressalvado a ocorrência de pagamento em duplicidade, devidamente comprovado.
+III - cumpra outras condições expressamente previstas na legislação.
 
-Art. 6e O prazo para o pedido de adesão ao benefícioprevisto nesta lei será do dia le de junho de 2025 até 31 de dezembro de 2025.
+**§ 1º** A homologação do presente benefício caberá à presidência do Tribunal de Contas do Estado de Roraima.
 
-Art. 7QEsta lei entra em vigor na data de sua publicação
+**§ 2º** Caso a cobrança executiva (CBEX) já se encontre em cobrança pela Procuradoria Geral do Estado - PGE, caberá à Diple informá-la da adesão do devedor ao Refis-TCERR solicitando a suspensão dos processos em curso e a extinção quando do cumprimento integral.
 
-Palácio Senador Hélio Campos/RR, 5 de setembro de 2025
+**Art. 4º** Haverá o descredenciamento ao Programa de Recuperação de Créditos Não Tributários do Tribunal de Contas do Estado de Roraima (Refis-TCERR), em caso de:
 
-(assinaturaeletrânlca) ANTONIO DENARIUM Governadordo Estadode Roraima
+1 - descumprimento de qualquer das exigências estabelecidas nesta lei;
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/09/'2025, às 16:42, conforme Art. 5e, X]]], ''b'', do Decreto Ne 27.971-E/20].9.
+Il - inadimplemento, consecutivo superior a 2 (duas) parcelas ou alternado, superior a 4 (quatro) parcelas.
 
-W A autenticidade do documento pode ser conferida no endereço httns://sei:n -gov. br/autenticar informando o código verificador 19059093 e o código CRC0333FAEA.
+**§ 1º** O descredenciamento previsto neste artigo implicará na perda dos benefícios e na antecipação do vencimento das parcelas vincendas.
+
+**§ 2º** A perda do benefício, nos termos desta lei, restringe-se ao crédito remanescente, não alcançando os benefícios já concedidos em relação às parcelas pagas.
+
+**Art. 5°** O regime jurídico estabelecido nesta lei não confere direito à restituição ou à compensação de importâncias já solvidas, ressalvada a ocorrência de pagamento em duplicidade, devidamente comprovado.
+
+**Art. 6º** O prazo para o pedido de adesão ao benefício previsto nesta lei será do dia 1º de junho de 2025 até 31 de dezembro de 2025.
+
+:
+
+**Art. 7º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 5 de setembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 05/09/2025, às : assinatura eletronica
+
+16:42, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19059093 e o código CRC 0333FAEA.
 
 13101.0002313/2025.18 19139792v2

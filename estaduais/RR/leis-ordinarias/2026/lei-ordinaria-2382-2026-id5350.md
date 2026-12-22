@@ -13,32 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.382, de 13 de maio de 2026
 
-Estado de Roraima 'Amazõllia: patrimõtlio dos brctsileitos"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.382,DE 13 DE MAIO DE 2026
+LEI N° 2.382, DE 13 DE MAIO DE 2026.
 
-Instihi o Programa Cidade Amiga do Idoso no Estado de Roraima e dá outras providências.
+Institui o Programa Cidade Amiga do Idoso no Estado de Roraima e dá outras providências.
 
-OGOVERNADORDOESIADODERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído, no âmbito do estado de Roraima, o Programa Cidade Ainigã do Idoso, com o objetivo de promovem'políticas públicas integradas voltadas à melhoria da qualidade de vida da pessoa idosa, por meio de açõesnas áreasde saúdepreventiva, mobilidade urbana, acessibilidade e lazer.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O programa terá como diretrizes:
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Programa Cidade Amiga do Idoso, com o objetivo de promover políticas públicas integradas voltadas à melhoria da qualidade de vida da pessoa idosa, por meio de ações nas áreas de saúde preventiva, mobilidade urbana, acessibilidade e lazer.
 
-1 - incentivar práticas de saúde preventiva voltadas ao envelhecimento s:audável, com ênfase em exames periódicos, atividades físicas orientadas e campanhas educativas;
+**Art. 2°** O programa terá como diretrizes:
 
-ll-VETADO. 111- estimular a criação de centros de convivênciae !azar para idosos, cole atividãdes culturais, artísticas e recreativas;
+1 - incentivar práticas de saúde preventiva voltadas ao envelhecimento saudável, com ênfase em exames periódicos, atividades físicas orientadas e campanhas educativas;
 
-IV-VETADO
+II - VETADO.
 
-V - desenvolver formações específicas para proHlssiollais da saúde, mobilidade urbai-ta e assistênciasocial, visando o atendimento humanizado da população idosa; VI - fomentar a participação atava dos idosos eln conselhos, audiências e ações comunitárias que envolvam políticas públicas.
+III - estimular a criação de centros de convivência e lazer para idosos, com atividades culturais, artísticas e recreativas;
 
-Art. 3' A implementação do Programa poderá ocorrer por meio de convênios e parcerias com municípios, instituições de ensino, organizações da sociedade civil e iniciativa privada.
+IV - VETADO.
 
-Art.4'VETADO
+V - desenvolver formações específicas para profissionais da saúde, mobilidade urbana e assistência social, visando o atendimento humanizado da população idosa;
 
-Art. 5' Esta lei entra em vigor na data de sua publicação
+VI - fomentar a participação ativa dos idosos em conselhos, audiências e ações comunitárias que envolvam políticas públicas.
 
-Palácio Senador Hélio Campos/RR, 13 de i-maiode 2026
+**Art. 3º** A implementação do Programa poderá ocorrer por meio de convênios e parcerias com municípios, instituições de ensino, organizações da sociedade civil e iniciativa privada.
 
-(assinatura eletrõnica) FRANCISCO DOS SANTOS SAM])AIO Governador do Estado de Rorainaa - Interino
+**Art. 4°** VETADO.
+
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
+
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino

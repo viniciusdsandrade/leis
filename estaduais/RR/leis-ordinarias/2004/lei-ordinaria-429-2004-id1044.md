@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 429, de 16 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 429 DE 16 DE Abril DE 2004
 
 Dispõe sobre o Regime de Colaboração Estado e Municípios e dá outras providências.

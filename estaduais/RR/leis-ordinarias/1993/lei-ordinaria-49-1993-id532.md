@@ -13,86 +13,89 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 49, de 18 de outubro de 1993
 
-n GOVERNO DO ESTADO DE RORAIMA cr>
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-1 LIDO NA SESSÃO DO "DISPÕE SOBRE O PLANO PLDRIANUAL DE INVÉS CO TIMENTOS PARA O PERlODO 1992-1995 E DA IO
+-
 
-serablêia Legislativa do Estado aprovou e eu sanciono a seguinte LEIs
+GOVERNO DO ESTADO DE RORAIMA
 
-**Art. 10** - Esta Lei dispõe sobre o Plano Plurianual de Investimentos para o período 1992/1995, estabelecendo, para o período, as diretrizes, objetivos e metas da Administração Pública do Estado de Roraima para as despesas de capital e outras delas decorrentes e para
+• IBI N° 049 DE 18 DE Outubro DE 1993. OLO GERAL
 
-Art. 2Q - As diretrizes, os objetivos, as metas e as' despesas a que se refere este artigo são as especificadas no Anexo desta Lei.
+LIDO NA SESSÃO DO
 
-**Art. 3o** - A lei de diretrizes orçamentárias, em cada exercício, procederá ao detalhamento das metas estabelecidas no Plano Plurianual.
+|  | DIA 21148 1 19.93 | "DISPÕE SOBRE O PLANO PLURIANUAL DE INVES |
+|---|---|---|
+|  |  | TIMENTOS PARA O PERÍODO 1992-1995 E DA |
+| PROTOO | Socrotério 14 | OUTRAS PROVIDENCIAS. |
 
-Art. 4Q - Anualmente, o Poder Executivo poderá submeter ã Assembléia Legislativa, mediante Projeto de Lei, proposta de revisão
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Ag sembléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-imponham essa necessidade.
+**Art. 1º** - Esta Lei dispõe sobre o Plano Plurianual de Investimentos para o período 1992/1995, estabelecendo, para o período, as diretrizes, objetivos e metas da Administração Pública do Estado de Roraima para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
 
-**Art. 5o** - Esta Lei entra em vigor na data de sua publi- caçãoi
+**Art. 2º** - As diretrizes, os objetivos, as metas e as despesas a que se refere este artigo são as especificadas no Anexo desta Lei.
 
-**Art. 60** - Revogam-se as disposições em contrário.
+**Art. 3º** - A lei de diretrizes orçamentárias, em cada exercício, procederá ao detalhamento das metas estabelecidas no Plano Plurianual.
 
-Palácio Senador Hélio Campos-RR, 18 de outubro de 1993,
+**Art. 4º** - Anualmente, o Poder Executivo poderá submeter à Assembléia Legislativa, mediante Projeto de Lei, proposta de revisão do plano Plurianual, a fim de ajustá-lo às circunstâncias emergentes que imponham essa necessidade.
 
-OTTOMAR DE SOUSA PINTO
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-\ •'%
-
-! ''G v \* \*\*• '
-
-»«•» /3.'.= ••:\* '>•'. \* ••• ...í-i^ • u?
-
-',-'•• • '••i . - •. .'»
-
-{•••••.,- •! • .-"•'• • - ' ( ».'• .
-
-.«• owp ttodB\* ovei , v\*ríwoa sa oíí,'.i.=;íí ou .íü«.-v :•:.».a " <J ;IÍ:r»í íh Jn.huos?.; <5 o ; ..i •J'í:í« jjíj g ).'OVO'.uffS oí>'->J:v-.i c;"' «v i::!tf >• -\v\*J. j-:. •í-\*talí?3
-
-•>fo ir.jnjsiiHin onsfi o sócios =>òq:.M.b t.&-~. .•:>.....' Vi «-ivA . ibclraq o k\/>q ^r.ãsfrjmfíí':1j33Bí# ,»'JV$."\.-.&'"í ciwOÍT-kj o riSCj fie ,<l;jia.:.\*£.?vnl a£. obcdp.3 o''> cnildò':! '.:.""v.'0 r:í exninrbA k1> esJnw s w-- xi^ido , uo:-x-i.-is>:£Í6 as jj-rjj o ?.o.-Jn rj^or.:-)J? snlob ci,"uUio í\* iGcJiqK:-! pü air.asvJ-.-yb ?•" g:'í. ' >àf"..h.s:£G>T , t.-f.iji./nx.irfc-r; oso'%"U'b ~'b s)-:•(:(•'.:?t'\*.tq 3-3^ krvj/íp.'^ sb
-
-•hü -9 ssrt^íii aii ,sovi:!si>b so , Z'jvj.y.3?>-i.xi: z<\ - o-".
-
-. X"?il
-
-•jf'.'.ilcí o ri ?,:•:>.-•">;•• I.C' .J is-J s\* r£.1íw Ctíb oJn~TT.ç-fti.r-:;6b ct> .?. :cíib:ir ,.l«;í vyj.3Íoi»xa
-
-'A-
-
-OB?foO
-
-• \ -í J
-
-«o r» GOVERNO DO ESTADO DE RORAIMA Oi AM
-
-o\*
-
-I LIDONASESSAO DO "DISPÕE SOBRE O PLANO PLURIANUAL DE INVÉS dia 01 nê /.-itte-
-
-TINENTOS PARA O PERÍODO 1992-1995 E DÃ
-
-cm
-
-sembleia Legislativa do Estado aprovou e eu sanciono a seguinte^ LEIs i i
-
-]
-
-Art. 1Q - Esta Lei dispõe sobre o Plano Pluriajnual de Investimentos para o período 1992/1995, estabelecendo, para o jperíodo, as diretrizes, objetivos e metas da Administração Pública do Esjtado de Roraima para as despesas de capital e outras delas decorrentes ie para
-
-Art. 2Q - As diretrizes, os objetivos, as metas e as\* despesas a que se refere este artigo são as especificadas no An^xo desta Lei. I
-
-\*\*\*• 30 - a lei de diretrizes orçamentárias, jem cada exercício, procederá ao detalhamento das metas estabelecidas jio Plano Plurianual. j
-
-**Art. 4o** - Anualmente, o Poder Executivo poderá\submeter â Assembléia Legislativa, mediante Projeto de Lei, proposta de !revisão
-
-imponham essa necessidade. j
-
-**Art. 50** - Esta Lei entra em vigor na data de sua publicação,
-
-**Art. 60** - Revogam-se as disposições em contrário.
+**Art. 68** - Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos-RR, 18 de outubro de 1993.
 
-OTTOHAR DE SO0SA PINTO
+OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
 
-SísíMÉisSãÉSte
+AMADEL \*:R00 0!\* 7:
+
+10 idosoo 20 # 0 0 09 LS
+
+de 0fze72 An 00u
+
+7-0, 4- 304." ...
+
+... 7
+
+00 0 00 9000 ш0 З 00
+
+oi obedas oi üntIdüd ores detrimba ao cadom 5 po: icido • 00011i0rio 25
+
+2030190506 emiss cordao e todigs do caso :: or: smisso
+
+FI7 103 9. -d soă. d
+
+90 99 coc
+
+•ildeo sua co siro an Iopiv no sino led wen … se .u%i • S5355
+
+"beire rich!!! ...
+
+missor e obedad on totagseri i
+
+GOVERNO DO ESTADO DE RORAIMA
+
+IBI N° 049 DE 18 DE Outubro DE 1993
+
+LIDO NA SESSÃO DO PROTOCOLO GERAL
+
+DIA 21/68 1,1893 "DISPÕE SOBRE O PLANO PLURIANUAL DE INVES TIMENTOS PARA O PERÍODO 1992-1995 E DA
+
+Secretário OUTRAS PROVIDENCIAS".
+
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte IBI:
+
+**Art. 18** - Esta Lei dispõe sobre o Plano Plurianual de Investimentos para o período 1992/1995, estabelecendo, para o período, as diretrizes, objetivos e metas da Administração Pública do Estado de Roraima para as despesas de capital e outras delas decorrentes para as relativas aos programas de duração continuada.
+
+**Art. 29** - As diretrizes, os objetivos, as metas despesas a que se refere este artigo são as especificadas no Anexo desta Lei.
+
+**Art. 30** - A lei de diretrizes orçamentárias, em cada exercício, procederá ao detalhamento das metas estabelecidas no Plano Plurianual.
+
+**Art. 48** - Anualmente, o Poder Executivo poderá submeter à Assembléia Legislativa, mediante Projeto de Lei, proposta de ! revisão do Plano Plurianual, a fim de ajustá-lo às circunstâncias emergentes que imponham essa necessidade.
+
+**Art. 59** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 6º** - Revogam-se as disposições em contrário.
+
+Palácio Senador Hélio Campos-RR, 18 de outubro de 1993.
+
+OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima

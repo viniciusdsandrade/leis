@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 97, de 14 de outubro de 2025
 
-igK ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA 11118 jloraii'na
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.097/2025
+ASSEMBLEIA LECIATIVA DO ESTADO DE RORAM ET Roaima
 
-Concede a comenda Orgulho de Roraima a Geraldo Mana da Crosta..
+DECRETO LEGISLATIVO N. 097/2025
 
-A ASSEMBLEIALEGISLATIVA ])O ESTADODE RORAIMILfaz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo :
+Concede a comenda Orgulho de Roraima a Geraldo Maria da Costa.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela IR.esoluçãon. lO, de 08 de abril dc 2009, ao senhor Gerando Mana da Costa.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Geraldo Maria da Costa.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Marfins, 14 de outubro de 2025
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intenlet: httos://aí.rr.lea.br/.
+Palácio Antônio Augusto Martins, 14 de outubro de 2025.
+
+dual SOLDADO SAMPAIO bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

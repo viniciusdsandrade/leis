@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.105, de 16 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ @9 ASSEMBLEIA i,EGiSLATiVA DO ESTADO DE RORAiMA IÍI.;il ==ee!:=u
 
 LEI N' 2.105,DE 16 DE JANEIRO DE 2025

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.169, de 23 de março de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , GOVERNO DE RORAIMA
 
 LEI N.° 1169 DE 23 DE MARÇO DE 2017.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 242, de 30 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •\*"» ' '•'. '. - 1 ' ..-' • ;^a -•-.v. : .'VA
 
 í" ..'! • ír-ooUU í.'-. cP .!?• /• -J, -Jf)

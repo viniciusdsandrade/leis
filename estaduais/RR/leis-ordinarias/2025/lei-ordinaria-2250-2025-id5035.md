@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.250, de 09 de setembro de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.250, DE 9 DE SETEMBRODE 2025
+Estado de Roraima
 
-Declara a Escola Bíblica Dominical como Patrímânio Imaterial do estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA:
+LEI Nº 2.250, DE 9 DE SETEMBRO DE 2025.
 
-seguinte Lei: Faço saber que a Assembleia Legislativaaprovou e eu sanciono a
+Declara a Escola Bíblica Dominical como Patrimônio Imaterial do estado de Roraima.
 
-Imaterial do estado de Roraima.larada a Escola Bíblica Dominical corno Património
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 29** Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica declarada a Escola Bíblica Dominical como Patrimônio Imaterial do estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 9 de setembro de 2021;
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 9 de setembro de 2025.
 
-- ":- " :' Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/0ç}/2025 às 19:20, conforme Art. 59, Xlll, "b", do Decreto Ne 27.971-E/20lg.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W A autenticidade do documento pode ser conferida no endereço veriricador informandoo código verFicador 19091180 e o código CRC 2DD1432D. '
+Governador do Estado de Roraima
 
-t3zoi.oo0234s7ãÕãi'll 19182300v2
+sei! Documento assinado eletronicamente por Antonio
 
-Lei Ordinári C/\$A Clyll./DATL/LEGISLATIVO 19182300 SEÍ13101.00Q2345/2025.13/Pg
+Denarium, Governador do Estado de Roraima, em 09/09/2025, às assinatura eletrônica
+
+19:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19091180 e o código CRC 2DD1432D.
+
+13101.0002345/2025.13 19182300V2
+
+Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 19182300 SEI 13101.0002345/2025.13 / pg. 1

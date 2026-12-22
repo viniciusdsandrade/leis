@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.071, de 19 de novembro de 2024
 
-19/11/24,19:22 SEI/GRR - 15303056 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+: 19/11/24, 19:22 SEI/GRR - 15303056 - Lei Ordinária
 
-LEI N' 2.071,DE 19DE NOVEMBRO DE 2024
+Estado de Roraima
 
-Toma obrigatório que as operadorasde telefonia tnóvel e fixa que atuam na âmbito do estadode Roraima disponibilizem em seusaplicativos de internet a oferta da opção de cancelamentode contratos e ü:ocade planos, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEliNADOR DO ESTADO DE ROjiAIMIA:
+LEI N° 2.071, DE 19 DE NOVEMBRO DE 2024.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segu:anteLei
+Torna obrigatório que as operadoras de telefonia móvel e fixa que atuam n âmbito do estado de Roraima disponibilizem em seus aplicativos de internet oferta da opção de cancelamento de contratos e troca de planos, e dá outras providências.
 
-Art. I' As operadorasde telefonia móvel e âlxa que atuam no âmbito do estado de Roraima disponibilizarão aos clientes, que utilizam seus aplicativos de comia online na rede de intemet, a opção de cancelamento de contrato e troca de plano, sem a necessidadede contato com o atendimento telefã;ico ou presencial.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 1' Na opçãoprevistano caputdesteartigo, o consumidordeveráireceber protocolono proprio aplicativo ou sítio elehânico, bem como ser informado dos eventuaiscustosa-dicionaisou redução destesem função da solicitação protocolada, assim como dos serviços que deixarão de ser prestados após o cancelamento ou mudança de plano, garantindo ao çonsumidor, em ambos casos, ressarcimento ou bónus de valores pagos antecipadamente.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2' O cancelamentoou a troca de plano deverá ser efetivado no prazo máximo de 48 (quarenta e oito) horas após a solicitação do usuário pelo aplicativo. ' '' '
+**Art. 1°** As operadoras de telefonia móvel e fixa que atuam no âmbito do estado de Roraima disponibilizarão aos clientes, que utilizam seus aplicativos de forma online na rede de internet, a opção de cancelamento de contrato e troca de plano, sem a necessidade de contato com o atendimento telefônico ou presencial.
 
-]enjsja v=-- - ' O descumprímento desta Lei, sem prquízo de outras penal.idades previstas na Õ-'ayauor." viBui, sqçna os responsáveisao pagamentode multa nos termos do Código de Defesa do
+**§ 1°** Na opção prevista no caput deste artigo, o consumidor deverá receber protocolo no próprio aplicativo ou sítio eletrônico, bem como ser informado dos eventuais custos adicionais ou redução destes em função da solicitação protocolada, assim como dos serviços que deixarão de ser prestados após o cancelamento ou mudança de plano, garantindo ao consumidor, em ambos casos, ressarcimento ou bônus de valores pagos antecipadamente.
 
-Consumidor. Art. 4' A fiscalização do cumprimento desta Lei caberá aos órglãosde Defesa do
+**§ 2º** O cancelamento ou a troca de plano deverá ser efetivado no prazo máximo de 48 (quarenta e oito) horas após a solicitação do usuário pelo aplicativo.
 
-oâícial. Art. 5' Esta Lei entra em vigor após deconidos 180(cento e oitenta) dias da sua publicação
+**Art. 2°** A oferta das opções previstas no caput do art. 1º desta Lei não isenta o consumidor das respectivas multas e demais condições contratuais previamente pactuadas, tratando-se apenas de medida que tem por objetivo facilitar a resilição contratual pelo consumidor e a possibilidade de migração entre os planos ofertados pelos prestadores de serviços de telecomunicações.
 
-Palácio SenadorHélio Campos/RR, 19 de novembro de 2024
+**Art. 3º** O descumprimento desta Lei, sem prejuízo de outras penalidades previstas na legislação em vigor, sujeita os responsáveis ao pagamento de multa nos termos do Código de Defesa do Consumidor.
 
-(assinatura etetrânica) ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 4º** A fiscalização do cumprimento desta Lei caberá aos órgãos de Defesa do Consumidor.
 
-https:/usei.rr. gov. br/sei/co ntrolador. ph p?acao=documento.i mprimi(..web&acao .origem=a rvore.visualizar&iddocumento= 168.29163&infrasistem . 1/2
+**Art. 5º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias da sua publicação oficial.
 
-19/11/24,19:22 SEI/GRR - 15303056 - Leí Ordinária
+Palácio Senador Hélio Campos/RR, 19 de novembro de 2024.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 19/11/2024, às 19:05, confomie Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIÚM
 
-A autenticidade do documento pode ser conferida no endereço1l!!ils;ZZSei:rege)(:blZa111e!!!iÊZ infomiando o código veríülcador 15=245624e o código CRC7B2255DB. '
+Governador do Estado de Roraima
+
+https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829163&infra\_sistem... 1/2
+
+| 19/11/24, 19:22 | SEI/GRR - 15303056 - Lei Ordinária |
+|---|---|
+| sei. | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+| assinatura |  |
+| eletrônica | Roraima, em 19/11/2024, às 19:05, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15245624 e o código 2 CRC 7B2255DB.
 
 13101.0002764/2024.74 15303056v2
 
-https:usei.rr.gov.br/sei/controlador.php?acao=documento.imprimir. web&acao.origem=arvore.visualizar&iddocumento=1 6€)29163&infra distem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829163&infra\_sistem. 2/2

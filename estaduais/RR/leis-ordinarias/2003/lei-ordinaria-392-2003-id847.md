@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 392, de 14 de agosto de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.0 392 DE 14 DE AGOSTO DE 2003.
 
 Dispõe sobre o Plano de Cargos e Salários dos Servidores Públicos Efetivos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima, e dá outras providências.

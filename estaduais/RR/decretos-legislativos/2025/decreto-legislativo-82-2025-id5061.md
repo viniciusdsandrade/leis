@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 82, de 30 de setembro de 2025
 
-@ 188?PEg$BI ASSEMBI.EiA LEGiSLATivA no ESTADO DE RORA]MA l$:1ÊI =!::alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.082/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Declara de utilidade públic:a a Federação Roraimense de Voleibol.
+DECRETO LEGISLATIVO N. 082/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Federação Roraimense de Voleibol.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Federação Roraimense de Voleibol, e:ntidade privada, semülns lucrativos, inscrita no CNPJ n. 14.414.783/0001-64.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Pal'ágrafo único. À Federação Roraimense de Voleibol, a que se rede:reo capa/r deste artigo, são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Federação Roraimense de Voleibol, entidade privada, sem fins lucrativos, inscrita no CNPJ n. 14.414.783/0001-64.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicaç;ão.
+Parágrafo único, A Federação Roraimense de Voleibol, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antõnio Augusto Martins, 30 de setembro de 2025
+**Art. 2º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista Roraima Brasil. Fine(95) 41009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.
+Palácio Antônio Augusto Martins, 30 de setembro de 2025.
+
+Adual SOLDADO SAMPAIO
+
+Deputado Es
+
+Presidente da Assemb ia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

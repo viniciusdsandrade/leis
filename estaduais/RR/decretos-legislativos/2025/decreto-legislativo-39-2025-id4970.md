@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 39, de 17 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 gX ASSEMBLEIA LEGisLAnvA DO ESTADO nE RORAiMA i.ii'iÍI e=!alma
 
 DECRETOLEGISLATIVO N.039/2025

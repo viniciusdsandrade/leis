@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 468, de 25 de novembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 468 DE 25 DE NOVEMBRO DE 2004.
 
 "Abre ao Orçamento Fiscal do Estado, em favor 2 da Secretaria de Estado da Infra-Estrutura, ~ crédito especial no valor global de s R$ 7.193.663,00 (sete milhões, cento e noventa e CO

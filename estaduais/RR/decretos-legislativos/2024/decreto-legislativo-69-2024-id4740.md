@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 69, de 12 de novembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ 9K ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiwA lt:lil ei=:!çEa
 
 DECRETOLEGISLATIVON.069/2024

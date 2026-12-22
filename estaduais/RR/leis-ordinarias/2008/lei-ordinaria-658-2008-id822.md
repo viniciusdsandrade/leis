@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 658, de 11 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°658 DE 11 DE ABRIL DE2008.
 
 à "Corrige em 7,5% (sete e meio por cento) os valores constantes dos anexos I a VII da Lei n° 620, de 29.11.07, os quais dispõem sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima".

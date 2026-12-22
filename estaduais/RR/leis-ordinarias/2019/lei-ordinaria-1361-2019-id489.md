@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.361, de 16 de dezembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO Dt RORAIMA 'Amazõnia. Patrlrnõnio dos Brasa/erros
 
 LE.l N' la$Ü l)E \b DE DEZEMBRO l)E 2019

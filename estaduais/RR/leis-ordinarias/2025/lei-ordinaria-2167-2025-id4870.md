@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.167, de 24 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros
 
 LEI Ne 2.167, DE 24 DE ABRIL DE 2025
@@ -55,7 +57,7 @@ Art.6e VETADO
 
 Art. 7e O PoderLegislativoEstadualincentívará e apoiará,em colaboração com ONGs e especialistas da área de proteção animal, a realização de um Fórum Estadual de Proteção e Bem - Estar Animal, de caráter consultivo, a fim de debater políticas de proteção, divulgar boas práticas e propor melhorias para o fortalecimento das políticas públicas de tutela e bem-estar animal no Estado.
 
-Art.8Q Esta Lei entra em vigor na data de sua publlcaçião
+Art.8º Esta Lei entra em vigor na data de sua publlcaçião
 
 Palácio Senador Hélio Campos/RR, 24 de abril de 2025
 

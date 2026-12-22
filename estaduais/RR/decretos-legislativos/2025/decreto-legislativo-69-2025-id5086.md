@@ -13,40 +13,50 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 69, de 20 de agosto de 2025
 
-9K ASSEMBLEIA LEGisLATIvA DO ESTADO DE RORAiMA IÊglãl j3oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.069/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa
 
-Concedea comendade Orgulho de Roraima aos ConselheirosRegionaisde Medicina Veterinária do estado de Roraima.
+DECRETO LEGISLATIVO N. 069/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o selluinte decreto legislativo:
+Concede a comenda de Orgulho de Roraima aos Conselheiros Regionais de Medicina Veterinária do estado de Roraima.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n 10, de 08 de abril de 2009, aos Senhores: T- Ailton RosaSantana; 11- Airton Guedes da Silveira; 111- Alessandro Henrique Gonçalves Gondim Carvalho;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos Senhores:
+
+I - Ailton Rosa Santana;
+
+II - Airton Guedes da Silveira;
+
+III - Alessandro Henrique Gonçalves Gondim Carvalho;
 
 IV - Diego da Costa Souza;
 
-V - Erika Cada Ribeiro Aragão;
+V - Erika Carla Ribeiro Aragão;
 
-VI - Fábio Sirva de Souza;
+VI - Fábio Silva de Souza;
 
-Vll - Flavia Furtado Alves;
+VII - Flavia Furtado Alves;
 
-Vlll - JoseAntonio Pozzatti;
+VIII - Jose Antonio Pozzatti;
 
-IX - JoseRicardo Soaresda Salva;
+IX - Jose Ricardo Soares da Silva;
 
-X - Leticia Godinho Pezente;
+X - Leticia Godinho Pezente; Al - Maira Barros Escobar;
 
-XI - MagraBarrou Escobar;
+XII - Otoniel dos Santos Gomes;
 
-Xll - Otoniel dos SantosGoines;
-
-Xlll - Raimifrança Mana fales;
+XIII - Raimifrança Maria Sales;
 
 XIV - Jalison Lopes.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 20 de a=gostode 2025
+Palácio Antônio Augusto Martins, 20 de agosto de 2025.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httns://al.rr.leg.br/.
+al SOLDADO SAMPAIO
+
+Presidente da Assem Leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

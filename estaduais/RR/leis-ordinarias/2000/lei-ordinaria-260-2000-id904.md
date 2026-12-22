@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 260, de 30 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembléia Lerlrlativo do Estado da Roraima Protocolado emjâéjJà6j.QS~ As )<h ter3S—""'"
 
 GOVERNO DE RORAIMA "AMAZÔNIA» PATRIMÔNIO DOS BRASILEIROS"

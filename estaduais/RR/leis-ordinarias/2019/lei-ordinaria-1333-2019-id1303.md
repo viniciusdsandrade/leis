@@ -13,28 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.333, de 02 de setembro de 2019
 
-àSSE[,]]iLE']A L] ]ti]S],ATF/A [){]) ESTA])(1) [)E R(1)J{A.]N]/\ Jns l1l';lNllÇiraH'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N 1.333,DF 2 DE SETEMllRO DE 2019
+LEI N° 1.333, DE 2 DE SETEMBRO DE 2019
 
-Dispõe sobre a concessão de incentivos fiscais para realização de projetos csportivos.
+Dispõe sobre a concessão de incentivos fiscais para realização de projetos esportivos.
 
-O PRESIDENTE DA ASSEIWBLE[A LEGISLA']']VA DO ]üSTADO DE ]tORA]htA promulga
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. lq Fica concedido incentivo fiscal à elllprem com estabelecimentosituado no estado de ltoraima que intensillque a produção e o incentivo ao exporte, atei\,és de doação ou patrocínio $ 1qO incentivo fiscal de quc trata o ca7)lírdeste artigo çorKsponde a 4%(quatro por certa) do ICMS a recolher em cada período para doações ou palroçíllia destinados à promoção da exporte $ 2' O descontosó terá início após o segundomês da data da realização da pagamentodos mcursos empregadosno proUcloesportivo pela círipresa incentivada e findara quiuldo o total dos abatimentos corresponder ao total investido
+**Art. 1°** Fica concedido incentivo fiscal à empresa com estabelecimento situado no estado de Roraima que intensifique a produção e o incentivo ao esporte, através de doação ou patrocínio.
 
-Art. 2' São abrangidos por esta [.eí csportes proHssianais e artiadores
+**§ 1°** O incentivo fiscal de que trata o caput deste artigo corresponde a 4% (quatro por cento) do ICMS a recolher em cada periodo para doações ou patrocínio destinados à promoção do esporte.
 
-Art. 3' O pedido de concessão dc crédito presumido será apresentitdopela empnsa patrwinadora na Secretariadc Estado cla fazenda, acampanhitdodo Certificado dc Aprovitçao do PruÜeto $ 1' O pedido será índclbrido de plano se o contribuinte estiver em débito corri o Estado
+$ 2° O desconto só terá início após o segundo mês da data da realização do pagamento dos recursos empregados no projeto esportivo pela empresa incentivada e findará quando o total dos abatimentos corresponder ao total investido.
 
-$ 2' Fica vedada a utilização do incentiva fiscal ern relação a pmUetosde quc seusbeneficiária a própria empresa inccntivad:t
+**Art. 2°** São abrangidos por esta Lei esportes profissionais e amadores.
 
-$ 3' J'ara poder utilizar os benefícios desta Lei, a empresa patrocinadora deverá contribuir coí» parcela equivalentea, no mínimo, 20% (vinte por cento) do desconto que pretende realizar
+**Art. 3º** O pedido de concessão de crédito presumido será apresentado pela empresa patrocinadora na Secretaria de Estado da Fazenda, acompanhado do Certificado de Aprovação do Projeto.
 
-Art 4' Os agentes esportivos de\-farãoencaminhar seus profetas à Seca'etária de Estitdo de Educação c Espoile, paneobtenção do Ccrtilicüdo de Aprovação dc Prdeto g l$ Os pmUctos serão axalíados cln rigarosit ordem cronológica de apresentação, exçctuando-se aqueles que forem encarninhaclos acompanhadosde uma Carta de Intençõesde uin llossívelpatrwinztdor,que manifeste interessee çonlpromisso em paúicipar do projeto $ 2' O Certificado de Aprovação de Prqçto, após concedido, será renovável automaticaíncntepela Secretaria dc Estado de Educação c Espoile, por até 3(tüs) períodos anuais e consecutivos, a partir de sua concessiio.
+$ 1° O pedido será indeferido de plano se o contribuinte estiver em débito com o Estado.
 
-$ 3' Os agentes esportivos de outros municípios poderão encuninhar seus pmHetospor meio das Secrctarim Municipais de Educação e Espoile ou de suas PrefeiturasMunicipais \rt. 5' A cmprem que se aprclvcitar indevidaillente do beneficio de (lue trata esta Lei, por conluio ou dolo: estará sujeita à multit correspondente a 2 (duas) vezes o valor do crédito presumido Art. ú)' Esta Lei entra em vigor' na data dc suispublicação
+$ 2° Fica vedada a utilização do incentivo fiscal em relação a projetos de que seja beneficiária a própria empresa incentivada.
 
-Palácio Antânio Augusto Mastins. 2 de setelTlbrodc 20 19
+**§ 3°** Para poder utilizar os beneficios desta Lei, a empresa patrocinadora deverá contribuir com parcela equivalente a, no minimo, 20% (vinte por cento) do desconto que pretende realizar.
 
-I'raça dn Centro Cívico. 2i)2 Centro - Pane (95) 3623-1395 -- 1clelzx :95} 3623-3623 Cl:llp: 69.}t11-380 - Boü Vista l<Qraimü -- llrasil -- ALE-RR nü internet: l.rr.sov.br
+**Art. 4°** Os agentes esportivos deverão encaminhar seus projetos à Secretaria de Estado de Educação e Esporte, para obtenção do Certificado de Aprovação de Projeto.
+
+**§ 1°** Os projetos serão avaliados em rigorosa ordem cronológica de apresentação, excetuando-se aqueles que forem encaminhados acompanhados de uma Carta de Intenções de um possivel patrocinador, que manifeste interesse e compromisso em participar do projeto.
+
+**§ 2°** O Certificado de Aprovação de Projeto, após concedido, será renovável automaticamente pela Secretaria de Estado de Educação e Esporte, por até 3 (três) periodos anuais e consecutivos, a partir de sua concessão.
+
+$ 3ª Os agentes esportivos de outros municípios poderão encaminhar seus projetos por meio das Secretarias Municipais de Educação e Esporte ou de suas Prefeituras Municipais.
+
+**Art. 5°** A empresa que se aproveitar indevidamente do beneficio de que trata esta Lei, por conluio ou dolo, estará sujeita à multa correspondente a 2 (duas) vezes o valor do crédito presumido.
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 2 de setembro de 2019.
+
+Deputado Estadual FALSER KENIER
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 — Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.m.gov.br

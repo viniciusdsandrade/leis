@@ -13,46 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.345, de 04 de novembro de 2019
 
-r'4'...:n,..'gH
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-G0\FERN0 DE gUItA lNIA Amazõnio: Patrimóniodos Brasileiras
+"Amazônia: Patrimônio dos Brasileiros"
 
-LEI N'.l.bi\b DE aR 0E NOVEMBRO DE 200
+LEIN° 1345 DE 04 DE NOVEMBRO DE 2019.
 
-Obriga as cmprcslts prestadores de scrviçfis a, previamente, inform2tr aos consumidores dados dos funcionários que executarão os serviços demandados em suas residências ou sedes.
+Obriga as empresas prestadoras de serviços a, previamente, informar aos consumidores dados dos funcionários que executarão os serviços demandados em suas residências ou sedes.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, ['aço saber que a Asscmb]eia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinteLei
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. I' As empresas presüdorw de serviços, quando açionadas para realizamqualquer
+**Art. 1°** As empresas prestadoras de serviços, quando acionadas para realizar qualquer reparo ou prestação de serviço nas residências ou sedes de consumidores, ficam obrigadas a, em um prazo de pelo menos 1h (uma hora) antes do horário agendado para a realização do serviço solicitado pelo consumidor, enviar mensagem de celular a este, informando, no mínimo, o(s) nome(s) e o(s) número(s) do Documento de Identidade (RG) da(s) pessoa(s) que realizará(ão) o serviço solicitado, acompanhados de foto, sempre que possível.
 
-reparo ou prestação de soluço nas residênciasou sedes dc consumidores, ficatB obrigadas n. em um prazo de pelo menos Ih(umühora) antes do horário agendado para a realização do sen'iço solicitado pelo çonsuitiidor,enviar mensagemdc celular D este, infomando, no mínimo, o(s) nome(s) e o(s) número(s) do Documento de Identidade(RG) da(s) pessoa(s) que realizará(ão) o serviço solicitado, acompanhados de foto, sempre quc possível. = $ 1' Ao ser contatadopelo consumidor pam solicitar o agendamentodo serviço.8) prestador deverá requerer o número de celular, através do quial a mensagem será enviada e, no caW de o consumidor declarar que não possui celular, deverá o aviso, contendo os dados descritos g) çapu!, scr enviado por e-mail, igualmenteinfonnado pela soliçitante do scwiço. $ g 2' Caso o solicitante igualinentc não fomeçu e-mail para envio dus inhrmaçõcs. tal circunstância deve ser documentada pela empresa prestadora de serviços em seus rcgistros, devendo,
+**§ 1°** Ao ser contatado pelo consumidor para solicitar o agendamento do serviço, l
 
-ainda,informa'"palavra cave" ao solicitante,a qualseráinformadaaomesJnopelo(s)füncionárioi) ciciada(s) pela empresa, a comparecer ao local. g H y
+prestador deverá requerer o número de celular, através do qual a mensagem será enviada c, no cal de o consumidor declarar que não possui celular, deverá o aviso, contendo os dados descritos go caput, ser enviado por e-mail, igualmente informado pelo solicitante do serviço.
 
-Art. 2' Para fins desta Lei, dentre outros, são consideradas prcstadoras de sen içou:Ê
+**§ 2°** Caso o solicitante igualmente não forneça e-mail para envio das informações, tal circunstância deve ser documentada pela empresa prestadora de serviços em seus registros, devendo, ainda, informar "palavra chave" ao solicitante, a qual será informada ao mesmo pelo(s) funcionário(s) enviado(s) pela empresa, a comparecer ao local.
 
-1- empresas de telefonia e internet; H 11- empresas de televisão a cabo, satélite, digital e afins;
+**Art. 2°** Para fins desta Lei, dentre outros, são consideradas prestadoras de serviços
 
-111- empresas especializadas em reptos elétricos e eletrõnicos;
+I - empresas de telefonia e internet;
 
-IV - autorizadas dc empresa de aparelhos de utílidadcs doméstic
+Il - empresas de televisão a cabo, satélite, digital e afins;
+
+III - empresas especializadas em reparos elétricos e eletrônicos;
+
+IV - autorizadas de empresas de aparelhos de utilidades domésticas:
 
 V - concessionárias de energia elétrica; e
 
-Pajiicio Senador' Hélio Campos lJraça do Cçntío Cívico s. n" - CEP: 69.301-380 -lida Vista-RR - BRlsi E-iTinil.:gnlline c gêgübguv.ir.goç'.br Fonc.Tüx:(95) 21217930/2]217932
+Palácio Senador Hélio Campos
 
-GOLE KNO DE RORAINIA Amazõnia: Po&tmõniodos Brasileiros
+Praça do Centro Civico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-VI - seguro ocsidençial, saúde c outros
+E-mail. gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-Art. 3' O dcscumprünentodas disposições desta Lei sqjcitwá o inkator às penalidades pnvistas no Código de Delêsa do Consumidor, devendo a muita ser invertida para o ]''undo Estadual de Proteção e Delêsa do Consumidor.
+"Amazônia: Património dos Brasileiros"
 
-Art. 4' O Poder Executivolrgulamentaráa presenteLei
+VI - seguro residencial, saúde e outros.
 
-Art. 5' Esta Lei entra em vigor na data de suâ publicação
+**Art. 3º** O descumprimento das disposições desta Lei sujeitará o infrator às penalidades
 
-Palácio Senador Hé[io Cajnpas, d\ dc novembro de 20]9
+previstas no Código de Defesa do Consumidor, devendo a multa ser revertida para o l'undo Estadual
 
-ANTONIO DENAlüUM Go\ amadordo EstadodeRoraima
+de Proteção e Defesa do Consumidor.
 
-Palácio Senador llélio Campos Praça do Centro Cí\ ica gn' - CEP: 69.301-380-Boo Vista-Rl{ Brasa E-mttil.:gabinete @gabÊov.rr.gov.br Fora Fax: (9S) 2]217930 / 21217932
+**Art. 4°** O Poder Executivo regulamentará a presente Lei.
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, O de novembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
+
+E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 22, de 17 de março de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLÉIA LtülSLAIiVA
 
 "'Amazônia: Patrimônio Jo> Brasileiro\* A Força do Povo

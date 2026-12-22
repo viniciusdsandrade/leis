@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 478, de 10 de fevereiro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 478 DE 10 DE FEVEREIRO DE 2005.
 
 "Altera dispositivo da Lei n° 023, de 21 de dezembro de 1992, que instituiu o Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER, e dá outras providências."

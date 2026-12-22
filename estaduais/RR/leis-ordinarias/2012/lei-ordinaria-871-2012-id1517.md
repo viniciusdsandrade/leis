@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 871, de 28 de novembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iSLflraifl / mam 28-HW-281211:34 0009351/3
 
 LEI N° 871 DE28 DE NOVEMBRO DE 2012

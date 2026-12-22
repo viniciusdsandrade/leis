@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 883, de 28 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ifl LEBBLffriüfl / RORflIHfl 82-JÍK-2813 88:36 000601 1/3
 
 LEI N° 883 DE 28 DE DEZEMBRO DE 2012.

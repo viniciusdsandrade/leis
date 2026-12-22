@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 215, de 11 de setembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 215 de 11 de setembro de 1998.
 
 "Dispõe sobre incentivo fiscal para os Empreendimentos agropecuários participantes do Projeto Integrado de Exploração Agropecuária e Agroindustríal do Estado de Roraima e dá outras providências."

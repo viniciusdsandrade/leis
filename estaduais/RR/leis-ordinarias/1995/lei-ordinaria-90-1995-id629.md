@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 90, de 05 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 090 DE 05 DE MAIO DE 1995.
 
 "Dispõe sobre o exercido de função militar em órgãos públicos edá outras providên cias".

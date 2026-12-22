@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 55, de 28 de junho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA Amazônia: Património dos Brasileiros I)
 
 LEGISLAIIVA DE ROA"

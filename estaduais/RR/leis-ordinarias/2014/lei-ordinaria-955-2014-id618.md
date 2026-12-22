@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 955, de 22 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 955 DE 22 DE JANEIRO DE 2014.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Projetos Especiais — SEPES."

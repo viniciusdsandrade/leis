@@ -13,16 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 45, de 03 de julho de 2024
 
-ÇFq$h ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.45/2024
+APURA LACIATIVA MAD ESTADO DE RORAIMA DE Roraima
 
-Concede a Comenda Orgulrlo de Roraima à policial militar llngrid Bezerra Camelo de Mlelo.
+DECRETO LEGISLATIVO N. 45/2024
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMIA fàz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga c. seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolt'ção n' lO, de 08 de abril de 2009, à policial militar Ingrid Bezerra Camelo de Meio. Art. 2' A Mesa Diretora adotará as providências necessárias à reztlização de sessão para entrega da cotnenda constante do presente instrumento normativo.
+Concede a Comenda Orgulho de Roraima à policial militar Ingrid Bezerra Camelo de Melo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua public:ação.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Palácio Antõnio Augusto Marfins, 03 de julho de 2024
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n° 10, de 08 de abril de 2009, à policial militar Ingrid Bezerra Camelo de Melo.
 
-Praça do Centro Cívico, 202 Centra CEP 69301-380 3oa Vista -- Roraima-- Brasil. Fome(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr. lez.br/
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 03 de julho de 2024.
+
+Deputado Estival SOLDADO SAMPAIO
+
+Presidente da Assepleia Legislativa do Betado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

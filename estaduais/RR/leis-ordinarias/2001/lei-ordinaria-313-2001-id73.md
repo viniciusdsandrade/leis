@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 313, de 19 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V
 
 GOVERNQ DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ^ REPUBUCAÇAO DA LEI N° 313, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NOf DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR| INCORREÇÕES. §

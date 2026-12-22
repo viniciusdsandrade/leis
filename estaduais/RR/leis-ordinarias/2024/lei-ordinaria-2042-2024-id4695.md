@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.042, de 04 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @9 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA IÍI.=$i !:==:e!!nu
 
 LEI N' 2.042,DE 04 DE SETEMBRO DE 2024

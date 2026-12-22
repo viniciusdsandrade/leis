@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 874, de 12 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iTIUfl / RORflIHfl 13-DEZ-2812 89:56 891828 1/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

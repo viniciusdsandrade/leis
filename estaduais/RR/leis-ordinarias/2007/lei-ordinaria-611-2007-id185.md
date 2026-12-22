@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 611, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 M-
 
 "Cria o Centro Estadual de Formação dos Profissionais da Educação de Roraima - CEFORR, e dá outras providências".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 53, de 31 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 053 de 31 de Dezembro de 2001.
 
 "Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima e dá outras providências."

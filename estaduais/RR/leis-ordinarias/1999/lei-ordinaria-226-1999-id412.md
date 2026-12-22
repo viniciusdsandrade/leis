@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 226, de 28 de julho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'r
 
 :sr
@@ -63,7 +65,7 @@ CAPÍTULO n DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS
 
 Art. 3aPara a elaboração e execução dos orçamentos do Estado, a partir do exercício financeiro do ano 2000, serão observadas as normas estabelecidas no Decreto Presidencial n° 2.829 de 29 de outubro de 1998 e das Portarias Ministeriais n- 42, de 14 de abril de 1999 e n° 5 de 20 de maio de 1999.
 
-Art 42 O Projeto de Lei Orçamentária Anual que o Poder Executivo encaminhará à Assembléia Legislativa, até 30 de setembro de 1999, será constituído de:
+Art 4º O Projeto de Lei Orçamentária Anual que o Poder Executivo encaminhará à Assembléia Legislativa, até 30 de setembro de 1999, será constituído de:
 
 I - texto da lei;
 
@@ -97,7 +99,7 @@ VIII - das despesas dos orçamentos fiscal e da seguridade social, segundo a fun
 
 IX - da programação referente à manutenção e ao desenvolvimento do ensino, nos termos do Art. 212 da Constituição Federal, ao nível de órgão, detalhamento da fonte e valores por categoria de programação.
 
-Art 52 Os orçamentos fiscal e da seguridade social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação em seu menor nível, especificando os grupos de despesa, com suas respectivas dotações, conforme a seguir discriminados, indicando para cada categoria a esfera orçamentária, a modalidade de aplicação e a fonte de recursos:
+Art 5º Os orçamentos fiscal e da seguridade social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação em seu menor nível, especificando os grupos de despesa, com suas respectivas dotações, conforme a seguir discriminados, indicando para cada categoria a esfera orçamentária, a modalidade de aplicação e a fonte de recursos:
 
 I - pessoal e encargos sociais;
 
@@ -121,7 +123,7 @@ CAPITULO ra DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DO ORÇAMENTO DO ESTADO E 
 
 ##### SEÇÃO I Das Diretrizes Gerais
 
-Art 62 No projeto de lei orçamentária para o exercício financeiro do ano 2000, as receitas e despesas serão orçadas na média dos últimos três anos, as mesmas serão orçadas a preços de junho de 1999.
+Art 6º No projeto de lei orçamentária para o exercício financeiro do ano 2000, as receitas e despesas serão orçadas na média dos últimos três anos, as mesmas serão orçadas a preços de junho de 1999.
 
 § l2 Os valores, expressos na forma deste artigo, poderão ser corrigidos, antes do início da execução orçamentária ou no seu decorrer, com base na variação do índice Geral de Preços - Disponibilidade Interna, da Fundação Getúlio Vargas, apurada no período depois de 30 de junho de 1999 e antes de Io de janeiro de 2000.
 
@@ -141,7 +143,7 @@ III - classificadas como atividades dotações que visem ao desenvolvimento de a
 
 IV - incluídas as despesas a título de investimento - Regime de Execução Especial ressalvados os casos de calamidade pública, formalmente reconhecidos, e projetos relevantes, previamente, aprovados pela Comissão de Programação Financeira, não se permitindo, nessa hipótese, despesas com pessoale encargos
 
-Art 82 Na alocação de recursos para obras da administração pública direta e indireta, será observado o seguinte:
+Art 8º Na alocação de recursos para obras da administração pública direta e indireta, será observado o seguinte:
 
 I •projetos em fase de execução terão precedência sobre novos projetos;
 

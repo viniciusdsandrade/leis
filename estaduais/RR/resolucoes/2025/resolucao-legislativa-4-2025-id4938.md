@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 4, de 13 de maio de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
 
 RESOLUÇÃO LEGISLATIVA N. 004/2025

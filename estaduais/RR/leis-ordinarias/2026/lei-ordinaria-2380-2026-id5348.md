@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.380, de 13 de maio de 2026
 
-Estado de Roraima 'Altlazõttia: património dos blasiteiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.380,DE 13DE MAIO DE 2026
+LEI N° 2.380, DE 13 DE MAIO DE 2026.
 
-Dispõe sobre o Programa de Conscientização e En:frentamento da Aliélhaçãa Paienta] a ser desenvolvido nas escolas públicas e privadas e ]néji)s de comunicaçãodo estadode Roraima. lil:;
+Dispõe sobre o Programa de Conscientização e Enfrentamento da Alienação Parental a ser desenvolvido nas escolas públicas e privadas e meios de comunicação do estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE RORAIA'IA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído o Programa de Conscientização e Enfrentanlento da AJieníiÇ:ão Parental a ser desenvolvido nas escolas públicas e privadas e ideias de comunicação do e:soadode Roraiú:á a Hlm dc estimular as discussões e debates sobre os desaHtosque envolvem o enftentamento sobre a alienaçÊío parental entre pais, responsáveis, professores e toda a sociedade.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O Progratna de Conscientização e Enfrentamento da Alienação Parental a ser desenvolvido 110estadode Roraima terá como objetivos: 1 - esclarecer a população sobre a conduta do alienador parental e suas consequências para a vítima;
+**Art. 1º** Fica instituído o Programa de Conscientização e Enfrentamento da Alienação Parental a ser desenvolvido nas escolas públicas e privadas e meios de comunicação do estado de Roraima a fim de estimular as discussões e debates sobre os desafios que envolvem o enfrentamento sobre a alienação parental entre pais, responsáveis, professores e toda a sociedade.
 
-11- difundir orientações e materiais de publicidades educativas sobre o comportamento da família que sofre com a SíndromedeAlienação Parental.
+**Art. 2º** O Programa de Conscientização e Enfrentamento da Alienação Parental a ser desenvolvido no estado de Roraima terá como objetivos:
 
-Art. 3' As ações de conscientização previstas no progranaa incluirão: 1 - palestras educativas para pais, responsáveis e professores, tninistraclas pol profissionais especializados em psicologia, assistência social, direito da família e telhas con'elatos;
+1 - esclarecer a população sobre a conduta do alienador parental e suas consequências para a vítima;
 
-ll-VETADO 111- parceria com os meios de comtmicaçãopara a divulgação do tí:lna e das açõesde conscientização;
+II - difundir orientações e materiais de publicidades educativas sobre o comportamento da família que sofre com a Síndrome de Alienação Parental.
 
-IV-VETADO.
+**Art. 3°** As ações de conscientização previstas no programa incluirão:
 
-V - atividades em escolas públicas e privadas com a participação de paiose professores com o objetivo de refletir e dialogar sobre a temática.
+I - palestras educativas para pais, responsáveis e professores, ministradas por profissionais especializados em psicologia, assistência social, direito da família e temas correlatos;
 
-Art.4'VETADO
+II - VETADO.
 
-.A.rt.5' Esta Lei entra em vigor na data de sua publicação
+III - parceria com os meios de comunicação para a divulgação do tema e das ações de conscientização;
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2026
+IV - VETADO.
 
-(assinatura etetrõ}2ica} FRANCISCO DOSSANTOSSAMPAIO
+V - atividades em escolas públicas e privadas com a participação de pais e professores com o objetivo de refletir e dialogar sobre a temática.
+
+**Art. 4°** VETADO.
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
+
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO

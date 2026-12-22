@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 435, de 21 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 435 DE 21 DE MAIO DE 2004.
 
 Cria o Fundo Estadual de Infra- Estrutura de Transportes - FE1T - e dá outras providências.

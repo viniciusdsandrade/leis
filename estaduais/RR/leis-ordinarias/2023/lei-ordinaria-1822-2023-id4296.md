@@ -13,48 +13,85 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.822, de 28 de abril de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.822, DE 28 DE ABRIL DE 2023
+Estado de Roraima
 
-Altera ajLei ne 499, de 19 de julho dç 20d5, que dispõe sobre a ijeorganizaçãoadministrativa do Estadode Roraima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e éu j;anciono a seguinte Leí:
+LEI Nº 1.822, DE 28 DE ABRIL DE 2023.
 
-Art. la Os incisos 1, VI e Vll dcl Art. 21 da Lei ne 499, de 19 de julho de 2005, passam a vigorar com a seguinte redação:
+Altera a Lei nº 499, de 19 de julho de 2005, que dispõe sobre a reorganização administrativa do Estado de Roraima e dá outras providências.
 
-AR. 21. [,..] 1 - proyér a segurança pessoal do Goyérnador, Vice- Governador e de seus familiares.bem como. as concernentes à segurança do Palácio Senador Hélio Campos, ResidênciaOficial, Hangar do Governo e outras edificações permanentes ou transitórias nej:essárias para prover a segurança das autoridades; (NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-VI - coordenar e executar os serviços de ajudância de ordens para atendimento do Governador, Vice-Governador. e, por dçtermínação do Chefe do Executivo Estadual. a assistência à autoridades em visita oficial ao Estado. provendq quando couber. a segurança, o transporte, honras militares e outras atribuições necessárias para prover a segurança das autoridades; (NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Vll - coordenar e supervisionar em consonância com a Casa Civil da Governadoria,os serviços de transporte terrestre, aéreoe fluvialdo Governador e Vice-Governador e de autoridades visitantes, bem como,l os serviços de segurança dessas últimas;(NR)
+**Art. 1º** Os incisos I, VI e VII do Art. 21 da Lei nº 499, de 19 de julho de 2005, passam a vigorar com a seguinte redação:
 
-Art.2gVETADO
+**Art. 21.** [..] 1 - prover a segurança pessoal do Governador, Vice-Governador e de seus familiares, bem • como, as concernentes à segurança do Palácio Senador Hélio Campos, Residência Oficial, Hangar do Governo e outras edificações permanentes ou transitórias necessárias para prover a segurança das autoridades: (NF
 
-Art. 3e Esta Lei entra em vígoti na data de sua publicação, com efeitos a contar de lejaneiro de 2023.
+[...I
 
-PalácioSenador HélioCampos/BR,28 de abril de 2023
+VI - coordenar e executar os serviços de ajudância de ordens para atendimento do Governador, Vice-Governador,
 
-Ordinária CASA civil/í,)ATL/LEGISLATIVO e47l8alz
+assistência à autoridades em visita oficial ao Estado,
 
-iil?. ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA lillllÜI !::=ee;naa
+honras militares e outras atribuições necessárias para prover a segurança das autoridades; (NR)
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 1.822 de 28 de abril de 2023, foi rejeitado na sessão ordinária de 17 de maio de 2023, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+VIl - coordenar e supervisionar em consonância com a Casa Civil da Governadoria, os serviços de transporte terrestre, aéreo e fluvial do Governador e Vice-Governador e de bem como, os
 
-LEIN.1.822,DE28DEABRIL DE2023
+segurança dessas últimas; (NR)
 
-Partesvetadasda Lei n. 1.822,de 28 de abril de 2023, que altera a Lei n' 499, de 19 de julho de 2005, que dispõe sobre a reorganização administrativa do Estado de Roraima e dá outras providências.
+**Art. 2º** VETADO.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORATMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1º janeiro de 2023.
 
-Art. I' O artigo 2' da Lei n. 1.822, de 28 de abril de 2023, passa a vigorar com a seguinte redação:
+Palácio Senador Hélio Campos/RR, 28 de abril de 2023.
 
-Art. 2' Acrescenta o inciso X, ao art. 21 da Lei n' 499, de 19 de julho de 2005, com a seguinte redação:
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8478612 SEI 13103.000017/2023.55/pg. pg.1
 
-**Art. 21.** [. ..]
+(assinatura eletrônica) ANTONIO DENARIUM
 
-X - prover a segurança pessoal de Secretário de Estado e demais autoridades do poder executivo da administração direta e índireta, autoridades de outros poderes e órgãos autónomos do estado de Roraima quando solicitado, em razão de ameaça ou risco iminente a integridade física, para garantir o livre exercício da função pública, sendo essa atuação conforme o art. I' da Lei n' 671, de 06 dejunho de 2008. (AC)
+Governador do Estado de Roraima
 
-Palácio Antânio Augusto M.artins, 26 de maio de 2023
+| sei. | Documento assinado eletronicamente por Antonio Denarium, Governador |
+|---|---|
+| assinatura | do Estado de Roraima, em 28/04/2023, às 19:47, conforme Art. 59, XIII, "b", |
+| eletrônica | do Decreto N° 27.971-E/2019. |
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httos://al.rr:lee:br/.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8478612 e o código CRC CCF9ED29.
+
+13103.000017/2023.55 8478612v5
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8478612 SEI 13103.000017/2023.55 / pg. 2
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -il Roraima Assembleia Legislativa
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 1.822 de 28 de abril de 2023, foi rejeitado na sessão ordinária de 17 de maio de 2023, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
+
+LEIN. 1.822, DE 28 DE ABRIL DE 2023
+
+Partes vetadas da Lei n. 1.822, de 28 de abril de 2023, que altera a Lei n° 499, de 19 de julho de 2005, que dispõe sobre a reorganização administrativa do Estado de Roraima e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1°** O artigo 2° da Lei n. 1.822, de 28 de abril de 2023, passa a vigorar com a seguinte redação:
+
+**Art. 2º** Acrescenta o inciso X, ao art. 21 da Lei n° 499, de 19 de julho de 2005, com a seguinte redação:
+
+**Art. 21.** [...]
+
+1...I
+
+X - prover a segurança pessoal de Secretário de Estado e demais autoridades do poder executivo da administração direta e indireta, autoridades de outros poderes e órgãos autônomos do estado de Roraima quando solicitado, em razão de ameaça ou risco iminente a integridade física, para garantir o livre exercício da função pública, sendo essa atuação conforme o art. 1º da Lei n° 671, de 06 de junho de 2008. (AC)
+
+Palácio Antônio Augusto Martins, 26 de maio de 2023.
+
+..
+
+Deputado Estadual SOT.DADO SAMPAIO SEDADO SAMPAIO
+
+Presidente da Assembreia degislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro-CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

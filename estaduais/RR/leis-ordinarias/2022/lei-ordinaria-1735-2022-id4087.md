@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.735, de 24 de novembro de 2022
 
-Estado de Roraima Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.735, DE 24 DE NOVEMBRO DE 2022
+Estado de Roraima
 
-Institui, no Calendário Oficial do Estado de Roraima. o Dia do Escrivão de Polícia Civil.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.735, DE 24 DE NOVEMBRO DE 2022.
 
-Art. IQ Fica instituído, no Calendário Oficial do Estado de Roraima, o Dia do Escrivãode PolíciaCivil,a ser comemorado anualmente, no dia 5 de novembro.
+Institui, no Calendário Oficial do Estado de Roraima, o Dia do Escrivão de Polícia Civil.
 
-**Parágrafo único.** A data instituída tem como objetivo a valorização do Escrivão de Polícianas atividades desenvolvidas nas delegadas do nosso estado.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O Poder Executivo poderá regulamentar esta lei no que couber
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Esta leientra em vigor na data de sua publicação
+**Art. 1º** Fica instituído, no Calendário Oficial do Estado de Roraima, o Dia do Escrivão de Polícia Civil, a ser comemorado anualmente, no dia 5 de novembro.
 
-PalácioSenador HélioCampos/RR,24 de novembro de 2022
+**Parágrafo único.** A data instituída tem como objetivo a valorização do Escrivão de Polícia nas atividades desenvolvidas nas delegacias do nosso estado.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** O Poder Executivo poderá regulamentar esta lei no que couber.
 
-€© Documento assinado eletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 24/11/2022, às 12:48 conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-W A autenticidadedo documento pode ser conferida no endereço htlDs:#scLrr-aoy.br/autenticar informando o código verificador 6801185 e o código CRC 309241E4.
+Palácio Senador Hélio Campos/RR, 24 de novembro de 2022.
 
-13101.000397 9/2022.41 6971948v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Í C=; f'''br'/{lf\.,ki";.,:> Í"""j\(=j\ f""-i\.,/!! .ÍÍ"'!.h"l"Ê /ê !=f'l:Ê$ni A "Í"Êvg"'\ K ]ST' {1},4{} (KN.Í='Ê 4 Q-{ 4 f\f'\Í]'ã(}"7(}/')Í)"'1") ,4 4 / },\f-e ,]
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio Denarium,
+
+Governador do Estado de Roraima, em 24/11/2022, às 12:48, assinatura eletronica
+
+conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6801185 e o código CRC 309241E4.
+
+13101.0003979/2022.41 6971948V2
+
+0El 10104 A002070/3009 41 1na 1

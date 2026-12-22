@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.095, de 11 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1.095 DE 11 DE AGOSTO DE 2016.
 
 Dispõe sobre as Diretrizes Orçamentárias para o exercício de 2017 e dá outras providências.

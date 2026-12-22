@@ -13,48 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.319, de 28 de junho de 2019
 
-@
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Amazõnia: Património dos Brasileiros
+2 За
 
-LEI N' 1.319 DEZ8 DE JUNHO DE 2019
+GOVERNO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+LEI N° 1.319 DE 28 DE JUNHO DE 2019.
 
 Dispõe sobre incentivos à implantação de sistemas de produção agroecológica pelos agricultores familiares no Estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinteLei
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Esta lei autorizao PoderExecutivoestadual e municipal a disporde mecanismos próprios que visam incentivar a implantação de sistemas de produção agroecológicas, pelos agricultores familiares do Estado de Roraima.
+**Art. 1º** Esta lei autoriza o Poder Executivo estadual e municipal a dispor de mecanismos próprios que visam incentivar a implantação de sistemas de produção agroecológicas, pelos agricultores familiares do Estado de Roraima.
 
-$l' Considera-se agricultor familiar àquele que pratica atividades no meio rural, atendidos, simultaneamente, os requisitos fixados na Lei Federal n' 11.326, de 24 de julho de 2006. $2' Para atender ao disposto no $ 1', considerar-se-ão todas as fomlas de posse da
+**§1°** Considera-se agricultor familiar àquele que pratica atividades no meio rural, atendidos, simultaneamente, os requisitos fixados na Lei Federal n° 11.326, de 24 de julho de 2006.
 
-propriedade, mesmo as de caráter preçário, inclusive aquelas detidas por arrendatários, posseirQF, meeiros, parceiros e assentados rurais. g P
+**§2°** Para atender ao disposto no § 1°, considerar-se-ão todas as formas de posse da
 
-Art.2' Considera-se sistema de produção agroeco/óglca a proposta de agricultura ç;e seja socialmente justa, economicamente viável, ecologicamente sustentável e que englobe fomíãs de produção orgânica, biodinâmica ou outros estilos de base ecológica
+meeiros, parceiros e assentados rurais.
 
-Art. 3' VETADO. B # B
+**Art. 2°** Considera-se sistema de produção agroecológica a proposta de agricultura que seja socialmente justa, economicamente viável, ecologicamente sustentável e que englobe formas de produção orgânica, biodinâmica ou outros estilos de base ecológica.
 
-Art. 4' VETADO. 8 :ã
+**Art. 3°** VETADO.
 
-Art. 5' os sistemas de produção agroecológicos serão construídos com apoio de UJ8a rede de gestão compartilhada, da qual participem órgãos públicos e entidades que atuem com agroecologia,ou que possam contribuir com pesquisas e outros meios para a consolidação do sistema.
+**Art. 4°** VETADO.
 
-**Parágrafo único** -- Serão criados mecanismos que permitam o concurso integrado dos órgãos e entidadesde que trata o "caput'' deste artigo, em especia!,as:tEi413zefndades, iãàitutos de pesquisae entidadesdo terceirosetor. ':l:l:;-' .,,:=:;;;::====1.
+**Art. 5°** Os sistemas de produção agroecológicos serão construídos com apoio de uma rede de gestão compartilhada, da qual participem órgãos públicos e entidades que atuem com agroecologia, ou que possam contribuir com pesquisas e outros meios para a consolidação do sistema.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932
+**Parágrafo único** - Serão criados mecanismos que permitam o concurso integrado dos órgãos e entidades de que trata o "caput" deste artigo, em especial as universidades, institutos de pesquisa e entidades do terceiro setor.
 
-®
+Palácio Senador Hélio Campos
 
-Amazõnia: Patrimóniodos Brasileiros
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-Art. 6' A adesão das PrefeiturasMunicipais ao sistema de que trata esta Lei, será articuladapelos órgãos competentesdo govemo estadual,a Jlm de que a produção agroecológica dos municípios sda incentivada e aproveitadas.
+nail. gabinete @gabgov.r.gov
 
-Art. 7' A implantação de sistemas de produção agroecológica, nos moldes preconizados nesta Lei, terá prioridade entre as políticas públicas formuladas para a área.
+=
 
-Art. 8' O decreto de regulamentaçãodefinirá diretrizes para o cumprimento desta lei
+GOVERNO DE RORAIMA
 
-Art. 9' Esta Lei entra em vigor na data de sua publicação
+"Amazônia: Patrimônio dos Brasileiros"
 
-Palácio SenadorHélio Campos, Z8 dejunho de 2019
+**Art. 6°** A adesão das Prefeituras Municipais ao sistema de que trata esta Lei, será
 
-ANTONÍ(jbKNAKiUM Govemador do Estado de Roraima
+articulada pelos órgãos competentes do governo estadual, a fim de que a produção agroecológica
 
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380-Boa Vista-RR -- Brasil E-mail.:gabínete@gabgov.n.gov.br cone/Fax:(95)21217930/ 21217932
+dos municípios seja incentivada e aproveitadas.
+
+**Art. 7°** A implantação de sistemas de produção agroecológica, nos moldes preconizados
+
+nesta Lei, terá prioridade entre as políticas públicas formuladas para a área.
+
+**Art. 8°** O decreto de regulamentação definirá diretrizes para o cumprimento desta lei.
+
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 28 de junho de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+-mail.:gabinete @gabgov.rr.gov.br

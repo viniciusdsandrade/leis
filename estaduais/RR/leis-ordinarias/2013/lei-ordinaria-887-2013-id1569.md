@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 887, de 08 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'A LESISLfíTIUfl i RQRflIHR 89-JGN-2913 89:33 088019 1/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

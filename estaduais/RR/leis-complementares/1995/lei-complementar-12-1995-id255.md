@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 12, de 11 de setembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR PP 012 DE 11 DE SETEMBRO DE 1995
 
 Modifica partes do texto da Lei Complementar 006/94 e de outras providências.

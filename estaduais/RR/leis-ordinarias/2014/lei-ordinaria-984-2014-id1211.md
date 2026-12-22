@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 984, de 19 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '";'-S • • Tl^ÍMiiiiiáÍT "'"•" 16:49 082333 lã
 
 LEI N° 984 DE 19 DE DEZEMBRO DE 2014

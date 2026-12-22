@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.871, de 02 de outubro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.871, DE 2 DE OUTUBRO DE 2023
@@ -67,7 +69,7 @@ VI - atividades relativas à sua própria gestão, excetuando-se despesas com os
 
 Art. 5e Os recursos financeiros do Fundo Estadual de Segurança dos Magistrados serão depositados em conta especFica.
 
-**Art. 69** A gestão dos recursos do Fundo Estadual de Segurança dos L©iOrd[ ária CASA CIVIL/{)ÂTL/LEGi$LÃTiVC}] 02934]8 SEl13101.ü002816/2e23.21/ Pg.2
+**Art. 6º** A gestão dos recursos do Fundo Estadual de Segurança dos L©iOrd[ ária CASA CIVIL/{)ÂTL/LEGi$LÃTiVC}] 02934]8 SEl13101.ü002816/2e23.21/ Pg.2
 
 Magistrados será de responsabilidade da Comissão de Segurança do Poder Judiciário que definirá, anualmente, sua destinação.
 

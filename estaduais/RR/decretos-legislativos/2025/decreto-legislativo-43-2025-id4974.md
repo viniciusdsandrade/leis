@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 43, de 17 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ gK ASSEMBI.EiA LEGISLATIVA DO ESTADO DE RORAiMA R:iÍI j31:raíma
 
 DECRETOLEGISLATIVON.043/2025

@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.805, de 10 de abril de 2023
 
-ASSEMBLEIA i.ECiSLATitA DO ESTADO DE RORAiMA ll'i ' }liÍ l AÊhülr }ltilQ ora.im.a ÍÍI''Íil l.$glBlülivi+ @
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.1.805,DElbDEABRILDE2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] Roraima Assemblela Leglilativa
 
-Autoriza o Poder Executivo a garantir às gestantes de alto risco l intérnação em hospital da rede privada, ciisteada pelo Poder Público, em caso de falta de leitos nos hospitais, na forma que mehci(lula.
+LEI N. 1.805, DE 10 DE ABRIL DE 2023
 
-O Presidenteda ASSEMBLEIA LEGISLA'alVA DO ESTADO DE iiOliAIMIA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resbltaHte de prometo vetado pelo Govemador do Estado de Roraimh e rejeitado pelo parlamento ejpta(j+al:
+Autoriza o Poder Executivo a garantir às de alto risco internação en hospitais da rede privada, custeada pelo Poder Público, em caso de falta de leitos nos hospitais, na forma que menciona.
 
-Art. I' Fica o Poder Executivo autorizado a garantir às restantes de alto risco ibtemação em hospital da rede privada, em caso de falta de jeitos nos hospitais da rede pública do Estado de Roraima.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga. nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-$ 1' As despesasgeradas pela intemaçãol procedimentos, exames e 4üins deverão ser custeadaspelo Poder Público Estadual ou Fede)ral,por meio do Sistema Úni io de Saúde. $ 2' Caberá ao médico responsável pelo jencaminhamento para a intimação atestar a gravidade do estado da gestante.
+**Art. 1°** Fica o Poder Executivo autorizado a garantir às gestantes de alto risco internação em hospital da rede privada, em caso de falta de leitos nos hospitais da rede pública do Estado de Roraima.
 
-Art. 2' A Secretaria de Estado da Saúde lde Roraima -- SESAU/RR Inanterá cadastro atualizado dos hospitais da rede pública e privada contendo o monitorame l to do número de
+**§ 1°** As despesas geradas pela internação, procedimentos, exames e afins deverão ser custeadas pelo Poder Público Estadual ou Federal, por meio do Sistema Único de Saúde.
 
-leitos disponíveis para atendimento especializado às gestantesde alto risco.
+**§ 2º** Caberá ao médico responsável pelo encaminhamento para a internação atestar a gravidade do estado da gestante.
 
-Art. 3' O Poder Executivo regulamentará as i+rmas e procedimentos a serei adotados para o devido cumprimento destalei.
+**Art. 2°** A Secretaria de Estado da Saúde de Roraima - SESAU/RR manterá cadastro atualizado dos hospitais da rede pública e privada contendo o monitoramento do número de leitos disponíveis para atendimento especializado às gestantes de alto risco.
 
-Art. 4' Esta lei entrará em vigor na data de su4 publicação
+**Art. 3°** O Poder Executivo regulamentará as normas e procedimentos a serem adotados para o devido cumprimento desta lei.
 
-Palácio Antânio Augusto Mastins, 10 de abril de 2023
+**Art. 4°** Esta lei entrará em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 6930 1-380 -4Boa Vista -- Roraima Brasil. Fone (95) 4009L5500/5501 ALE-RR na intemek: httDs://al.rr.IEg,b!/.
+Palácio Antônio Augusto Martins, 10 de abril de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assemblei /i egislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

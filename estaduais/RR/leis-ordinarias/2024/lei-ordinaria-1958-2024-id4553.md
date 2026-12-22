@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.958, de 09 de abril de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: património dos brasileiros"
 
 LEI N9 1.958, DE 9 DE ABRIL DE 2024.
@@ -61,7 +63,7 @@ Xll - estimular a atualízaçãoperiódica das informações publicadas,em frequ
 
 Xlll - estimular a priorização da transparência ativa e a disponibilização de dados públicos em formato aberto.
 
-Art. 4Q Esta Lei entra em vigor na data de sua publicação
+Art. 4º Esta Lei entra em vigor na data de sua publicação
 
 PalácioSenador Hélio Campos/RR, 9 de abril de 2024
 

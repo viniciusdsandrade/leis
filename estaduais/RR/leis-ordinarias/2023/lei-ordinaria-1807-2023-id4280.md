@@ -13,108 +13,294 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.807, de 11 de abril de 2023
 
-Estado de Roraima "Amazênia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.807, DE ll DE ABRIL DE 2023
+58129
 
-Altera dispositivos da Lei ng 153, de le de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Planode Carreira e de Cargos dos Servidores do Ministério Públicodo Estado de Roraima e dá outras providências.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DERORAIMA; Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. le Acrescer o incisoXXI ao art. 22, da Lei ne 153, de le de outubro de 1996, que passa a vigorar com a seguinte redação:
+LEI Nº 1.807, DE 11 DE ABRIL DE 2023.
 
-An. 22 [...]
+Altera dispositivos da Lei nº 153, de 12 de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Plano de Carreira e de Cargos dos Servidores do Ministério Público do Estado de Roraima e dá outras providências.
 
-XXI - Díretor de Assuntos Jurídicos da Procuradoria-Geral de Justiça.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O cargo de Diretor de Assuntos Jurídicos da Procuradoria-Geral de Justiça passa a integrar o Quadro de Pessoal,do Plano de Carreira e Cargos com Q código MP/DAS-2,com a inclusão no Anexo V, da Lei ng 153, de le de outubro de 1996
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** As atribuições e requisitos de investidura serão dispostos em ato normativo interna corporis a ser editado pelo MinistérioPúblico Estadual de Roraima.
+**Art. 1º** Acrescer o inciso XXI ao art. 22, da Lei nº 153, de 1º de outubro de 1996, que passa a vigorar com a seguinte redação:
 
-Art. 3e Os anexos da Lei ne 153, de IP de outubro de 1996, passam a vigorar com a redação desta lei.
+**Art. 22** [...]
 
-**Art. 49** As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentários consignados ao Ministério Público do Estado de Roraima, nos termos da legislação em vigor.
+XXI - Diretor de Assuntos Jurídicos da Procuradoria-Geral de Justiça.
 
-Art. 5e Esta Leientra em vigor na data de sua publicação
+**Art. 2º** O cargo de Diretor de Assuntos Jurídicos da Procuradoria-Geral de Justiça passa a integrar o Quadro de Pessoal, do Plano de Carreira e Cargos com o código MP/DAS-2, com a inclusão no Anexo V, da Lei nº 153, de 19 de outubro de 1996.
 
-Art. 6g Revogam-se as disposições em contrário
+**Parágrafo único.** As atribuições e requisitos de investidura serão dispostos em ato normativo interna corporis a ser editado pelo Ministério Público Estadual de Roraima.
 
-Palácio Senador Hélio Campos/RR, ll de abril de 2023
+**Art. 3º** Os anexos da Lei nº 153, de 1º de outubro de 1996, passam a vigorar com a redação desta lei.
 
-tassinatura eletrõnica} ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentários consignados ao Ministério Público do Estado de Roraima, nos termos da legislação em vigor.
 
-Anexol CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO VAGASDECARGO EM E)(TINÇA0 OCUPADAS Lal C>rdlnãílüCASA. CIVIL/n]/\TL/LEGISLATIVA $3i$3Qü2 $Eiq3{a].OÕQ]O$3/2G23.]6/ Pg.$
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-VENCIMENTO cóolcoE CARGO QUANT. TOTAL INICIAL M /$$= ]:.11 ADMINISTRADOR 1 1l 9.257,37 9.257.37 ANALISTADEBANCO DE MP/NS-l DADOS 2 ll 9.257,37 18.514,74 MP/NS-l ANALISTADESISTEMAS l 9.257,37 9.257,37 MP/NS-l ANALiSTAJURiDiCO l 9.257,37 9.257,37 .M.el.NX.UL ASSISTENTE SOCAL MP/NS-l CONTADOR
+**Art. 6º** Revogam-se as disposições em contrário.
 
-Anexoll CARGOS DE NÍVEL MÉDIO. TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO - VAGAS DE CARGO EM EXTINÇÃO OCUPADAS
+Palácio Senador Hélio Campos/RR, 11 de abril de 2023.
 
-VENCIMENTO CODIGO CARGO QUANT. INICIAL TOTAL MP/NM-l ASSISTENTE ADMENISTRATVO 46 4.628.76 212.922.96 MP/NM-l OFICAL DE DILIGENCA 7 4.628.76 32.401.32 OFICALDEPROMOTORA DO 13.886,28 MP/NM-l 3 4.628,76 INTERIOR MP/NM-l TECNICOEMINFORMATICA 9 4.628.76 41.658.84 ATENDENTE MP/NM-l (TELEFONISTA/RECEPCIONISTA)- Em 11 4.628.76 50.916.36 extinção TOTAL 76 351.785.76
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Anexo lll CARGOSDE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
+Governador do Estado de Roraima
 
-CODIGO CARGO TOTAL QUANT- VET:jMEj:TO MP/NB-l AUXILIAR DE MANUTENÇÃO - Em 9 2.650.97 23.858,73 extinção MP/NB-l MOTORISTA 20 2.650,97 53.019,40 AUXILIAR DE LIMPEZA E COPA - Em MP/NB-l 25 2.650,97 66.274,25 extinção TOTAL 54 143.152,38
+## Anexo I
 
-AnexolV PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃ0 DADA PELO $29 DO ART 5e
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS DE CARGO EM
 
-Vencimento (R$) CÓd. MP/NS-l Cód. MP/NM-l Cód. MP/NB-l Cargo Carão Cargo Auxiliar de Administrador, Analista Assistente tente Administrativo. Administrativo, Oficia UTiciall de Banco de Dados. Manutenção - Em Nível de Diligência, Oficial de extinção, Analista de Sistemas. Promotoria do Interior.Técnico Motorista. Auxiliar
+EXTINÇÃO OCUPADAS
 
-Lai Qrd ã l Ç#:$A CIVil/0;àTL/LEGi$LÂTiV<) $333ü02 $El]3]0] Güülü83.f2G23.18/Pg,2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333002 SE: 13101.0001083/2023.161 pg. 1
 
-LJCLli i iIIGz-a G Assistente Social, ll (Telefonista/Recepcionista)- Em Copa - Em l Contador, Psicólogo. ll extinção. extinção. 9.257,37 4.628.76 2.650.97 [1 lO.183.11 5.091.63 2.916.07 lll 11.201.42 5.600.80 3.207.67 M 12.321.57 6.160.87 3.528.44 V 13.553.72 6.776.96 3.881.28 VI 14.909.09 7.454,66 4.269.41 vll 16.400.00 8.200,14 4.696.35 Vlll 18.040.01 9.020.16 5.165.99 lx 19.844.01 9.922.17 5.682,59 X 21.828.42 l0.914.39 6.250.84 XI 24.011.27 12.005.83 6.875.93 Xll 26.412.39 13.206.41 7.563,52 Xlll 29.053.63 14.527.05 8.319.86 Xlv 31.958.99 15.979.76 9.151.86 xv 35.154.88 17.577.73 l0.067.04
+| CÓDIGO | CARGO | QUANT. | VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+|  |  |  | INICIAL |  |
+| MP/NS-1 | ADMINISTRADOR | 1 | 9.257,37 | 9.257,37 |
+| MP/NS-1 | ANALISTA DE BANCO DE | 2 | 9.257,37 | 18.514,74 |
+|  | DADOS |  |  |  |
+| MP/NS-1 | ANALISTA DE SISTEMAS | 1 | 9.257,37 | 9.257,37 |
+| MP/NS-1 | ANALISTA JURÍDICO | 1 | 9.257,37 | 9.257.37 |
+| MP/NS-1 | ASSISTENTE SOCIAL |  | 9.257,37 | 9.257,37 |
+| MP/NS-1 | CONTADOR | 5 | 9.257,37 | 46.286,85 |
+| MP/NS-1 | PSICÓLOGO | 1 | 9.257,37 | 9.257,37 |
+| TOTAL |  | 12 |  | 111.088,44 |
 
-AnexoV CARGOS COMISSIONADOS DE DIREÇAO, COORDENAÇÃO, CHEFIA E ASSESSORAMENTO
+## Anexo II
 
-VENCIMENTO TOTAL CODIGOEI CARGO QUANT. INICIAL l 24.118.06 24.118.06 mp/pAS- DIRrrOR GERAL 4 85.753.12 mp/?AS-H DIRrrOR DE DEPARTAMENTO
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO
 
-"''DAS- DIRErOR DEASSUNTOSJUKiDiCOS DA PROCURADORA-GERAL DE l 21.438.28 2 "'" .i;;;:ia MP/DAS- ASSESSOR DESEGURANÇA l 14.503.24 3 INSTnUCIONAL
+EFETIVO - VAGAS DE CARGO EM EXTINÇÃO OCUPADAS
 
-ASSESSOKJUKiDiCO 41 594.632.84
+VENCIMENTO
 
-COORDENADORDO NUCLEO DE MP/DAS- SAUDEOCUPACIONALE l
+| CÓDIGO | CARGO | QUANT. | INICIAL | TOTAL |
+|---|---|---|---|---|
+| MP/NM-1 | ASSISTENTE ADMINISTRATIVO | 46 | 4.628,76 | 212.922,96 |
+| MP/NM-1 | OFICIAL DE DILIGÊNCIA | 7 | 4.628,76 | 32.401,32 |
+| MP/NM-1 | OFICIAL DE PROMOTORIA DO | 3 | 4.628,76 | 13.886,28 |
+|  | INTERIOR |  |  |  |
+| MP/NM-1 | TÉCNICO EM INFORMÁTICA | 9 | 4.628,76 | 41.658,84 |
+|  | ATENDENTE |  |  |  |
+| MP/NM-1 (TELEFONISTA/RECEPCIONISTA) - Em |  | 11 | 4.628,76 | 50.916,36 |
+|  | extinção |  |  |  |
+| TOTAL |  | 76 |  | 351.785,76 |
 
-14.503,24 PREVENÇÃO MP/DAS- COORDENADOR DE ARQUnETU RA E 14.503.24 3 ENGENHARA MP/DAS- COORDENADOR DE ASSESSORA 14.503.24 14.503.24 3 CONTABIL MP/DAS- COORDENADORDECOMUNICAÇAO 14.503.24 14.503.24 3 FOCAL MP/DAS- i COORDENADOR DE CONTROLE 3 i INTERNO l 14.503.24 14.503.24 COORDENADORDEESTATISTICAE 14.503.24 GESTÃO ESTRATEGICA l 14.503.24
+## Anexo III
 
-L"'?«- ~úé12 .. EÚ gEêmm.IÜ..l ;b$15 .. .L :. Jl ::;.;," 12.343.14 r] .]t -:--------j ----- ---------.
+CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
 
-mPTAs- ASSESSORCONTÁBIL 2 12343,14 24.686.28
+| CÓDIGO | CARGO |  | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+|  |  |  | INICIAL |  |
+| MP/NB-1 | AUXILIAR DE MANUTENÇÃO - Em |  | 2.650,97 | 23.858,73 |
+|  | extinção |  |  |  |
+| MP/NB-1 | MOTORISTA | 20 | 2.650,97 | 53.019,40 |
+| MP/NB-1 | AUXILIAR DE LIMPEZA E COPA - Em | 25 | 2.650,97 | 66.274,25 |
+|  | extinção |  |  |  |
+| TOTAL |  | 54 |  | 143.152,38 |
 
-mp/pAS- ASSESSORDECONTROLE INTERNO 1 12.343.14 12.343,14
+## Anexo IV
 
-MP/DAS- ASSESSORDEAF\QUnErURAE i 12.343,14 12.343.14 MP/DAS- l ASSESSOR DE ENGENHARA CMEL
+PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃO DADA PELO $2° DO ART.
 
-l 12.343.14 12.343.14
+Vencimento (R$)
 
-Lal Grdlnérlõ CA$/\ CIVIL/O/\TL/LEGl$1/\TIVE $3i$3{)ü2 $E! 13101.000]033/2C23.15/ Pg.3
+| Cód. MP/NS-1 | Cód. MP/NM-1 | Cód. MP/NB-1 |
+|---|---|---|
+| Cargo | Cargo | Cargo |
+|  |  | Auxiliar de |
+|  | Administrador, Analista Assistente Administrativo, Oficial Manutenção - Em |  |
+| Nível de Banco de Dados, | de Diligência, Oficial de | extinção, |
+| Analista de Sistemas, | Promotoria do Interior, Técnico |  |
+| Analista Jurídico, | em Informática, Atendente | Motorista, Auxiliar |
+|  | Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 8333002 | SEI 13101.0001083/2023.16/ pg. 2 |
 
-ASsessoKJUKiDtco DE 12.343,14 493.725,60 PROMOTORA CHEFEDEGABINETE DO l0.800,31 l0.800,31 PROCURADOR-aErBÇ:pE..p$DÇ4 MP/DAS-
+ue Limpeza e
 
-l0.800,31 ÊI l0.800,31 MP/DAS- CHEFEDEGABINETE DO l 5 SECRETARIO-GERAL l0.800,31 1i l0.800,31 MP/CCA- l CHEFEDE SECRETARA 3 lO.183,12 :í 30.549,36 MP/CCA- CHEFE DE CERIMONIAL l l lo.183,12 i} lo.183,12 MP/CCA- CHEFEDE DMISAO 9 lO.183.12 91.648.08 l CHEFE DE GABINETE DE COORDENADORA 3 9.874.68 29.624.04 MP/CCA- CHEFEDEGABINETEADJUNTODO
+|  | Assistente Social, | / (Telefonista/Recepcionista) - Em |  |
+|---|---|---|---|
+|  |  |  | Copa - Em |
+|  | Contador, Psicólogo. | extinção. |  |
+|  |  |  | extinção. |
+|  | 9.257.37 | 4.628,76 | 2.650,97 |
+|  | 10.183,11 | 5.091,63 | 2.916,07 |
+|  | 11.201,42 | 5.600,80 | 3.207,67 |
+|  | 12.321,57 | 6.160,87 | 3.528,44 |
+|  | 13.553,72 | 6.776,96 | 3.881,28 |
+| VI | 14.909,09 | 7.454,66 | 4.269,41 |
+| VII | 16.400,00 | 8.200,14 | 4.696,35 |
+| VIII | 18.040,01 | 9.020,16 | 5.165,99 |
+| IX | 19.844,01 | 9.922,17 | 5.682,59 |
+| X | 21.828,42 | 10.914,39 | 6.250,84 |
+| XI | 24.011,27 | 12.005,83 | 6.875,93 |
+| XII | 26.412,39 | 13.206,41 | 7.563,52 |
+| XIII | 29.053,63 | 14.527,05 | 8.319,86 |
+| XIV | 31.958,99 | 15.979,76 | 9.151,86 |
+| XV | 35.154,88 | 17.577,73 | 10.067,04 |
 
-l 9.874.68 9.874.68 PROCURADOR-GERALDEJUSTIÇA MP/CCA- 26 8.331.65
+## Anexo V
 
-CHEFEDE SEÇAO 216.622,90 MP/CCA- 22 8.331.65 183.296.30 ASSESSORTECNICO
+CARGOS COMISSIONADOS DE DIREÇÃO, COORDENAÇÃO, CHEFIA E
 
-MP/CCA- ASSESSORADMINISTRATMO 115.717,50 .. 4 l 25 l 4.628,70 MP/CCA-
+ASSESSORAMENTO
 
-TOTAL
+| CÓDIGO | CARGO |  | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+|  |  |  | INICIAL |  |
+| MP/DAS- | DIRETOR GERAL | 1 | 24.118,06 | 24.118,06 |
+| 1 |  |  |  |  |
+| MP/DAS- | DIRETOR DE DEPARTAMENTO | 4 | 21.438,28 | 85.753,12 |
+| 2 |  |  |  |  |
+|  | DIRETOR DE ASSUNTOS JURÍDICOS |  |  |  |
+| MP/DAS- |  |  |  |  |
+|  | DA PROCURADORIA-GERAL DE | 1 | 21.438,28 | 21.438,28 |
+| 2 |  |  |  |  |
+|  | JUSTIÇA |  |  |  |
+| MP/DAS- | ASSESSOR DE SEGURANÇA | 1 | 14.503,24 | 14.503,24 |
+|  | INSTITUCIONAL |  |  |  |
+| MP/DAS- | ASSESSOR JURÍDICO | 41 | 14.503,24 | 594.632,84 |
+| 3 |  |  |  |  |
+|  | COORDENADOR DO NÚCLEO DE |  |  |  |
+| MP/DAS- | SAÚDE OCUPACIONAL E | 1 | 14.503,24 | 14.503,24 |
+| 3 |  |  |  |  |
+|  | PREVENÇAO |  |  |  |
+|  | MP/DAS- COORDENADOR DE ARQUITETURA E | 1 | 14.503,24 | 14.503,24 |
+| 3 | ENGENHARIA |  |  |  |
+| MP/DAS- | COORDENADOR DE ASSESSORIA | 1 | 14.503,24 | 14.503,24 |
+| 3 | CONTABIL |  |  |  |
+|  | MP/DAS- COORDENADOR DE COMUNICAÇÃO | 1 | 14.503,24 | 14.503,24 |
+| 3 | SOCIAL |  |  |  |
+| MP/DAS- | COORDENADOR DE CONTROLE | 1 | 14.503,24 | 14.503,24 |
+| 3 | INTERNO |  |  |  |
+|  | MP/DAS- COORDENADOR DE ESTATISTICA E | 1 | 14.503,24 | 14.503,24 |
+| 3 | GESTÃO ESTRATÉGICA |  |  |  |
+|  | COORDENADOR ADJUNTO DO |  |  |  |
+| MP/DAS- |  |  |  |  |
+|  | NÚCLEO DE SAÚDE OCUPACIONAL E | 1 | 12.343,14 | 12.343,14 |
+| 4 |  |  |  |  |
+|  | PREVENÇÃO |  |  |  |
+| MP/DAS- | ASSESSOR CONTÁBIL | 2 | 12.343,14 | 24.686,28 |
+| 4 |  |  |  |  |
+|  | MP/DAS- ASSESSOR DE CONTROLE INTERNO | 1 | 12.343,14 | 12.343,14 |
+| 4 |  |  |  |  |
+| MP/DAS- | ASSESSOR DE ARQUITETURA E | 1 | 12.343,14 | 12.343,14 |
+| 4 | URBANISMO |  |  |  |
+| MP/DAS- |  |  |  |  |
+|  | ASSESSOR DE ENGENHARIA CIVIL | 1 | 12.343,14 | 12.343,14 |
+| 4 |  |  |  |  |
+|  | Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333002 |  |  | SEI 13101.0001083/2023.16/ po. 3 |
 
-CHEFEDESEGURANÇAE TRANSPORTEDEGABINETE [11rB@
+| MP/DAS- | ASSESSOR JURÍDICO DE | 40 | 12.343,14 | 493.725,60 |
+|---|---|---|---|---|
+| 4 | PROMOTORIA |  |  |  |
+| MP/DAS- | CHEFE DE GABINETE DO | 1 | 10.800,31 | 10.800,31 |
+| 5 | PROCURADOR-GERAL DE JUSTIÇA |  |  |  |
+| MP/DAS- | CHEFE DE GABINETE DO | 1 | 10.800,31 | 10.800,31 |
+| 5 | CORREGEDOR-GERAL |  |  |  |
+| MP/DAS• | CHEFE DE GABINETE DO | 1 | 10.800,31 | 10.800,31 |
+| 5 | SECRETARIO-GERAL |  |  |  |
+| MP/CCA- | CHEFE DE SECRETARIA | 3 | 10.183,12 | 30.549,36 |
+| 1 |  |  |  |  |
+| MP/CCA- |  |  |  |  |
+|  | CHEFE DE CERIMONIAL | 1 | 10.183,12 | 10.183,12 |
+| 1 |  |  |  |  |
+| MP/CCA- | CHEFE DE DIVISÃO | 9 | 10.183,12 | 91.648,08 |
+| 1 |  |  |  |  |
+| MP/CCA- | CHEFE DE GABINETE DE | 3 | 9.874,68 | 29.624,04 |
+| 2 | COORDENADORA |  |  |  |
+| MP/CCA- | CHEFE DE GABINETE ADJUNTO DO | 1 | 9.874,68 | 9.874,68 |
+| 2 | PROCURADOR-GERAL DE JUSTIÇA |  |  |  |
+| MP/CCA- | CHEFE DE SEÇÃO | 26 | 8.331,65 | 216.622,90 |
+|  | ASSESSOR TÉCNICO | 22 | 8.331,65 | 183.296,30 |
+| MP/CCA | ASSESSOR ADMINISTRATIVO | 25 | 4.628,70 | 115.717,50 |
+| PACCA | CHEFE DE SEGURANÇA E | 10 | 4.011,49 | 40.114,90 |
+|  | TRANSPORTE DE GABINETE |  |  |  |
+| TOTAL |  | 203 |  | 2.155.281,23 |
 
-40.114.90 2.155.281.23
+## Anexo VI
 
-Anexo VI TABELA DE VENCIMENTO INICIAL DOS CARGOSDE PROVIMENTO EFETIVO
+TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 
-MP/NS {E 9.812,81 [ MemM]L J9Q$1g
+CÓDIGO VENCIMENTO INICIAL MP/NS 9.812,81 MP/NM 4906,49
 
-Anexo Vll CARGOSDE PROVIMENTO EFETIVODE NÍVEL SUPERIOR E NÍVEL MEDIO
+## Anexo VII
 
-VENCIMENTO CODIGO CARGO QUANT. TOTAL INICIAL ANALISTADO MINISTERIOPUBLICO MP/NS 31 9.257.37 286.978,47 ESTADUALDE RORAIMA TECNICODO MINISTERIOPUBLICO 4.628.76 MP/NM 80 370.300,80 ESTADUALDE RORAIMA TOTAL 111 657.279,27
+CARGOS DE PROVIMENTO EFETIVO DE NÍVEL SUPERIOR E NÍVEL MÉDIO
 
-## Anexo Vlll
+| CÓDIGO | CARGO |  | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+|  |  |  | INICIAL |  |
+| MP/NS | ANALISTA DO MINISTÉRIO PÚBLICO | 31 | 9.257,37 | 286.978,47 |
+|  | ESTADUAL DE RORAIMA |  |  |  |
+| MP/NM | TÉCNICO DO MINISTÉRIO PÚBLICO | 80 | 4.628,76 | 370.300,80 |
+|  | ESTADUAL DE RORAIMA |  |  |  |
+| TOTAL |  | 111 |  | 657.279,27 |
 
-ANEXO REVOGADO POR FORÇA DA LEI 1.609, DE 03 DE JANEIRO DE 2022
+## Anexo VIII
 
-AnexolX
+ANEXO REVOGADO POR FORÇA DA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
-L©l <)ídinãria CA$ê: CIVIL/DÃ L/LEGl$L#:'faVO $333002 SE;]3101.0001083/2Ü23.16 / Pg 4
+## Anexo IX
+
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS EXTINTAS PELA LEI 1.609, DE 03 DE JANEIRO DE 2022.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333002 SEI 13101.0001083/2023.16/ pg. 4
+
+## Anexo X
+
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO - VAGAS
+
+EXTINTAS PELA LEI 1.609, DE 03 DE JANEIRO DE 2022.
+
+## Anexo XI
+
+PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃO DADA PELO ART. 6º
+
+Vencimento (R$)
+
+|  | Cód. MP/NS | Cód. MP/NM |
+|---|---|---|
+|  | Nível Analista do Ministério Púbico Estadual de Técnica do Ministério Cargo Público Estaua: de |  |
+|  | Roraima |  |
+|  | 9.257,37 | 4.628,76 |
+|  | 9.535,10 | 4.767,62 |
+| IH | 9.821,15 | 4.910,64 |
+| N | 10.115,78 | 5.057,96 |
+| V | 10.419,26 | 5.209,70 |
+| VI | 10.731,84 | 5.366,00 |
+| VII | 11.053,80 | 5.526,98 |
+| VIII | 11.385,40 | 5.692,78 |
+|  | 11.726,97 | 5.863,57 |
+| X | 12.078,79 | 6.039,48 |
+| XI | 12.441,15 | 6.220,66 |
+| XIII | 12.814,39 | 6.407,27 |
+| XIII | 13.198,82 | 6.599,49 |
+| XV | 13.594,78 | 6.797,47 |
+| XV | 14.002,63 | 7.001,40 |
+
+## Anexo XII
+
+QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
+
+CODIGO QUANT. VALOR SUBTOTAL MP.FC.II 5 6.675,84 33.379,20 MP.FC.III 5 5.340,64 26.703,20 MP.FC.N 20 4.005,50| 80.110,00 MP.FC.V 20 2.670,36 53.407,20 TOTAL 50 193.599,60
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 11/04/2023, às assinatura
+
+20:19, conforme Art. 58, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código : verificador 8327100 e o código CRC EDFF3644.
+
+13101.0001083/2023.16 8333002V2
+
+Lei Ordinária CASA CIVIL/DATL/LECISLATIVO 8333002 SEI 13101.0001083/2023.16 pg.5

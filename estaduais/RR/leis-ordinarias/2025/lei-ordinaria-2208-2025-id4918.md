@@ -13,54 +13,66 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.208, de 13 de maio de 2025
 
-13/05/25,18:51 SEI/GRR - 17475845 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: patrimõrlio dos brasileiros" LE{ N' 2.208, 1)E 13 1)E MAIO DE 2025
+Estado de Roraima
 
-Institui a implementação de políticas para as pessoascom deãciêncianas modalidades paradesportivas e paralímpicas nos Jogos Escolares no âmbito do estadode Rorauna e dá ouü'asprovidências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTRADO DE RORAll\iIA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segluinte Lei
+LEI N° 2.208, DE 13 DE MAIO DE 2025.
 
-- ,- - . Art. I' Esta Lei dispõe sobre a implantação, no âmbito do estado de Roraima, do exporte na modalidade inclusiva paradesportiva e paralímpica para as pessoas com deficiências.
+Institui a implementação de políticas para as pessoas com deficiência nas modalidades paradesportivas e paralímpicas nos Jogos Escolares no âmbito do estado de Roraima e dá outras providências.
 
-Art. 2' Esta Lei tem a premissa de asseguraràs pessoascom deficiência no estado de Roraima o exportena modalidade inclusiva, paradesportiva e paralímpica, observando-os seguintes objetivos e direüizes:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-l-VETADO
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-. ll - promoção do esporte na modalidadeparaolímpica e inclusive, para as pessoaséom deâciência, levando em consideração as necessidadesdos povos das cidades, dos campos, das águas érdas florestas; Hl-VETADO ]V-VETADO
+**Art. 1°** Esta Lei dispõe sobre a implantação, no âmbito do estado de Roraima, do esporte na modalidade inclusiva paradesportiva e paralímpica para as pessoas com deficiências.
 
-V-VETADO
+**Art. 2º** Esta Lei tem a premissa de assegurar às pessoas com deficiência no estado de Roraima o esporte na modalidade inclusiva, paradesportiva e paralímpica, observando os seguintes objetivos e diretrizes:
 
-Vl-'VET.ADO
+I- VETADO.
 
-Vll - buscar fomentou por meio dos programas do Governo Federal e outros, para a implementação da política de esporte. ' ' ''
+II - promoção do esporte na modalidade paraolímpica e inclusiva para as pessoas com deficiência, levando em consideração as necessidades dos povos das cidades, dos campos, das águas e das florestas;
 
-Vlll - 'VET:ADO.
+III - VETADO.
 
-IX - '\©T:ADO
+IV - VETADO.
+
+V - VETADO.
+
+VI - VETADO.
+
+VII - buscar fomentos por meio dos programas do Governo Federal e outros, para a implementação da política de esporte.
+
+VIII - VETADO.
+
+IX - VETADO.
 
 X - que as escolas promovam competições esportivas inclusivas, paradesportivas e paralímpicas estudantis;
 
-Xl-VET:ADO
+XI - VETADO.
 
-Xll -'\WT:ADO
+XII - VETADO.
 
-Art. 3' Para a execuçãodesta Lei, o Poder Executivo de Roraima poderá celebrar convênios, protocolos, a:justos, tempos ou outros instrumentos congéneres de ])arderia enfie órgãos govemamentaisou entre estese entidadesnão govemamentais,tendo como objetivo propiciar a prática do exportena modalidade inclusiva, paradesportiva e paralímpica para as pessoascom defi.ciência.
+**Art. 3º** Para a execução desta Lei, o Poder Executivo de Roraima poderá celebrar convênios, protocolos, ajustes, termos ou outros instrumentos congêneres de parceria entre órgãos governamentais ou entre estes e entidades não governamentais, tendo como objetivo propiciar a prática do esporte na modalidade inclusiva, paradesportiva e paralímpica para as pessoas com deficiência.
 
-Ad.4'VET:ADO
+**Art. 4°** VETADO.
 
-Art. 5' Esta Lei entra em vigor na data de suapublicação. https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=191 82364&inffa sistem. 1/2
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-13/0s/2s, 18;51 SEI/GRR - 17475845 - Lei Ordinária
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182364&infra\_sistem... 1/2
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2025
+Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 
-(assinar«.a eletrõnica) ANTON{O mENARIUM Governadordo Estadode Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/05/2025, às 1 8:21, confomte Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço.]211i2$;#se!:ugQ)(:brZalllç!!!!çuinfomlando o código veri6cador 117383664e o código CRC86A3C637. '
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sinatur letronle Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no 4 endereço https://sei.rr.gov.br/autenticar informando o código verificador 17383664 e o código CRC 86A3C637.
 
 13101.0001164/2025.70 17475845v2
 
-https://sei.rr.gav.br/sei/controlador.php?acao=documento.imprimiLweb&acaaorigem=a rvore.visualizar&iddocumento=19182364&ínfrasistem. 2/2
+Pucacer cho escadonarente imorm: Nessacao occommanoro vitua documentoz documentos: 825sia sem.

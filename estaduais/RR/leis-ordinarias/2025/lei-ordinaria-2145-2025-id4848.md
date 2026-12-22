@@ -13,70 +13,90 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.145, de 13 de março de 2025
 
-Estado de Roraima Amazõnia: património dos brasileiros«
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.145, DE 13 DE MARÇO DE 2025
+Estado de Roraima
 
-nstitui o Período Cinza para fins de conscientização. controle: prevenção e combate aos inr:êndios e quem;)adas no âmbito do estado de Roraima e dá outras providênc as
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODERORAIMA:
+LEI Nº 2.145, DE 13 DE MARÇO DE 2025.
 
-seguinte Lei: Faço saber que a Assembleia Legislativa aprovou e eu sanciono.\*.a
+Institui o Período Cinza para fins de conscientização, controle, prevenção e combate aos incêndios e queimadas no âmbito do estado de Roraima e dá outras providências.
 
-S.;: %: ã; âl::l;.;:11m: Hi:m=,==nnH=:EI'lU: conscientkação da2e O laeriodo Cinza tem por finalidade reforçar a importância 8a
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art.3Q VETADO
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono seguinte Lei:
 
-IH ll:$1iêH$i llE E;FÜB:âWBÇll
+**Art. 1º** Fica instituído o Período Cinza, referente aos meses de janeiro, fevereiro, março, abril e maio com a finalidade de promover a conscientização, controle, prevenção e combate aos incêndios e queimadas no estado de Roraima, e auxiliar na concretização das ações instituídas no Código Florestal.
 
-Art.5e VETADO
+**Parágrafo único.** O período de conscientização ocorrerá anualmente nos meses mencionados no caput deste artigo e passará a integrar o Calendário Oficial de Eventos do Estado de Roraima.
 
-Art.6eVETADO
+**Art. 2º** O Período Cinza tem por finalidade reforçar a importância da popu reziodo Craza tem nar finaidade iciorçar a importancis da
 
-Art.7e VETADO
+conscientização da população.
 
-Art. 8QEsta Lei entra em vigor na data de sua publicação
+**Art. 3º** VETADO.
 
-Palácio Senador Hélio Campos/RR, 13 de março de 20215
+**Art. 4º** Para os fins previstos nesta Lei o Poder Executivo poderá firmar convênios e parcerias com instituições públicas e privadas, entidades sociais e educacionais, associações e organizações nacionais e internacionais e com órgãos dos Governos Federal e Municipal.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 5º** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em .L3/03/2025,às 20:19, conforme hrt. 5g, Xlll, "b'', do Decreto Ng 27.971--E/2019.
+**Art. 6º** VETADO.
 
-W A autenticidaded# documento pode ser conferida no endereço informando o céidigo verificador 1662q-853 e o código CRC ].46768CC.
+**Art. 7º** VETADO.
 
-13101.0000457/2025.30 16670974v2
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-gX.ASSEMBI,EiA i.EGisi,ATAVA DO ESTAOO DE RORAilaA lilllil Roraima
+Palácio Senador Hélio Campos/RR, 13 de março de 2025.
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.145, de 13 de ntarço de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os di!;positivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-LEI N. 2.145,DE 13 DE MARÇO DE 2025
+Governador do Estado de Roraima
 
-Partes vetadas da Lei n. 2.145, de 13 de março de 2025, que institui o Período Cinza para fins de conscientllzação, controle, prevenção e combate aos incêndios e queimadas no âmbito do estado de Roraima e dá outras providências.
+sei! Documento assinado eletronicamente por Antonio
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTAI)ODE ROjiAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrónica
 
-Art. I' Os artigos 3', 5'. 6' e 7' da Lei n. 2.145, de 13 de março de 2025, passam a vigorar com a seguinte redação:
+20:19, conforme Art. 5º, XIII, "b", ", do Decreto Nº 27.971-E/2019.
 
-Art. 3' Durante o referido período, o Poder Executivo, por meio de seus órgãos e secretarias, poderá: 1 - promover palestras, seminários, campanhas e-=iucativas,e outras atividades ligadas ao tema a fim de conscientizar a população sobre como proceder em caso de incêndio e como evita-los; 11- elaborar e distribuir cartilhas, panfletos e outros impressos, com o objetivo de disponibilizar informaçõessobre prevençãode incêndios e queimadas, com explicações sobre as.consequênciasdo lançamento de bitucas de cigarros mal apagadasem terrenos ou rodovias, queima de lixo e entulhos em terrenc.sbaldios, manejo incorreto do so]o em áreasrurais, fogueiras ma] apagadas,soltura de balõese aülns;
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16624853 e o código CRC 146768CC.
 
-111 - promover campanha visual com a instala(?ão de iluminação cinza na parte extema dos prédios públicos, ou outras projeções ou sinalizaçõesque reforcem a importância da prevençãoe combate aosincêndios.
+13101.0000457/2025.30 16670974V2
 
-[...]
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |-] Roraima
 
-Art. 5' As despesas decorrentes da execução desta Lei correrão por conta das verbas orçamentáriaspróprias, suplc:montadas quando necessário.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.145, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Art. 6' Durante o período estabelecidonesta Lei, a Defesa Civil e a Fundação Estadual do Meio Ambiente e ILecursos Hídricos (FEMARH) deverão em conjunto com as coordenadorias municipais de Proteção e Defesa Civil, promover campanhasde conscientização nos municípios. Praça do Centro Cívico, 202 Centro-- CEP 69301-380-- Boa Vista -- Roraima-- Brasil. Fine (ç)5)4009-5500/550
+LEI N. 2.145, DE 13 DE MARÇO DE 2025
 
-ALE-RR na internet: l11112$1//aj:!!:jea.br/.
+Partes vetadas da Lei n. 2.145, de 13 de março de 2025, que institui o Período Cinza para fins de conscientização, controle, prevenção e combate aos incêndios e queimadas no âmbito do estado de Roraima e dá outras providências.
 
-@B$igx ASSEMBI.EIA i,EGiSI.ATAVA DO ESTADO DE ROR.AilaA IÍlllãl Roraima
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Art. 7' O Poder Executivo deverá manter duram:eo Período Cinza os contratos dos brigadistas a íim de atender as demandasda população.
+**Art. 1º** Os artigos 3°, 5º. 6º e 7° da Lei n. 2.145, de 13 de março de 2025, passam a vigorar com a seguinte redação:
 
-Palácio Antânio Augusto Marfins, 0(5de maio de 2025
+**Art. 3º** Durante o referido período, o Poder Executivo, por meio de seus órgãos e secretarias, poderá:
 
-FRANCiSCO :$n.WEE::''':l.l.=': OOS SANTOS: 1=%:lill:B : :: SAMPA10:68371 iHSgããllã:E l:: 764200 EHI';2%;ãE.T:?:,Z'!:;T;.. Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+1 - promover palestras, seminários, campanhas educativas, e outras atividades ligadas ao tema a fim de conscientizar a população sobre como proceder em caso de incêndio e como evitá-los;
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (1)5)4009-5500/5501 ALE-RR na internet: bHl2$i//êl:Er:lçg: bri
+II - elaborar e distribuir cartilhas, panfletos e outros impressos, com o objetivo de disponibilizar informações sobre prevenção de incêndios e queimadas, com explicações sobre as consequências do lançamento de bitucas de cigarros mal apagadas em terrenos ou rodovias, queima de lixo e entulhos em terrenos baldios, manejo incorreto do solo em áreas rurais, fogueiras mal apagadas, soltura de balões e afins;
+
+III - promover campanha visual com a instalação de iluminação cinza na parte externa dos prédios públicos, ou cutras projeções ou sinalizações que reforcem a importância da prevenção e combate aos incêndios.
+
+L.]
+
+**Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta das verbas orçamentárias próprias, suplementadas quando necessário.
+
+**Art. 6°** Durante o período estabelecido nesta Lei, a Defesa Civil e a Fundação Estadual do Meio Ambiente e Recursos Hídricos (FEMARH) deverão em conjunto com as coordenadorias municipais de Proteção e Defesa Civil, promover campanhas de conscientização nos municípios.
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+
+LERLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima
+
+**Art. 7°** O Poder Executivo deverá manter durante o Período Cinza os contratos dos brigadistas a fim de atender as demandas da população.
+
+Palácio Antônio Augusto Martins, 06 de maio de 2025. FRANCISCO DOS SANTOS
+
+764200 ata: 2025.05.16 09:32:53-04'00 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 282, de 26 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE ltORA[N[A Ammõnia; Patrintõniodt>sBrasileiras
 
 LEI COMPLENIENTAR NO 2, 8Z, DE 2,b nE NOVEMBRO nE 200.

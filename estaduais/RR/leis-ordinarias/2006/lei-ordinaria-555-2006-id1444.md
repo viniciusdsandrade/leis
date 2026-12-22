@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 555, de 14 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^T)\cvn'o 3 -?f - í tf .07 c\*
 
 "Amazônia: Patrimônio dos Brasileiros "

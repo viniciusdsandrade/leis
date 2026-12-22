@@ -13,84 +13,103 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 48, de 22 de novembro de 2001
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 048 de 22 de novembro de 2001.
 
-"Da nova redacAo ao artigo 13 da Lei Complementar n° 007, de 26 de agosto de 1994, que institui o Codigo de ProtecAo ao Meio Ambiente para a administracao da qualidade ambiental, ProtecAo, Controle e Desenvolvimento do Meio Ambiente e uso adequado dos Recursos Naturais do Estado de Roraima."
+"Dá nova redação ao artigo 13 da Lei Complementar n° 007, de 26 de agosto de 1994, que institui o Código de Proteção ao Meio Ambiente para a administração da qualidade ambiental, Proteção, Controle e Desenvolvimento do Meio Ambiente e uso adequado dos Recursos Naturais do Estado de Roraima."
 
-O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuicOes legais, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** O artigo 13 da Lei Complementar n° 007, de 26 de agosto de 1994, passa a ter a seguinte redacao:
+**Art. 1°** O artigo 13 da Lei Complementar n° 007, de 26 de agosto de 1994, passa a ter a seguinte redação:
 
-**Art. 13.** O Conselho Estadual de Meio Ambiente, Ciencia e Tecnologia — CEMAT, tera a seguinte composicao:
+**Art. 13.** O Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CEMAT, terá a seguinte composição:
 
-a) o Secretario de Estado do Planejamento, Indiistria e Comercio;
+a) o Secretário de Estado do Planejamento, Indústria e Comércio;
 
 b) o Procurador Geral do Estado;
 
-c) o Comandante Geral da Policia Militar do Estado de Roraima;
+c) o Comandante Geral da Polícia Militar do Estado de Roraima;
 
 d) o Comandante do Corpo de Bombeiro Militar do Estado de Roraima;
 
-e) o Secretario de Estado da Educacao, Cultura e Desporto,
+e) o Secretário de Estado da Educação, Cultura e Desporto;
 
-t) o Secretario de Estado da Sade;
+f) o Secretário de Estado da Saúde;
 
-g) o Secretario de Estado da Agricultura e do Abastecimento;
+g) o Secretário de Estado da Agricultura e do Abastecimento;
 
-h) o Secretario de Estado de Seguranca Kiblica;
+h) o Secretário de Estado de Segurança Pública;
 
-i) 01 (um) representante da Assembleia Legislativa do Estado de Roraima,
+i) 01 (um) representante da Assembléia Legislativa do Estado de Roraima;
 
-GOVERNO Palacio Senador Helio Campos - Rraca do Centro Clvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
+;
 
-O 6 aqui. I,drv - 22/11/01 - 11:45
+| XAX* | GABINETE DO GOVERNADOR |
+|---|---|
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 |
+| DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
+| O fictira 6 aguet | Ldrv - 22/11/01 - 11:45 |
 
-j) 01 (um) representante do Ministerio PUblico Estadual;
+"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
-1) 01 (um) representante da Federacao das IndUstrias do Estado de Roraima — FIER;
+j) 01 (um) representante do Ministério Público Estadual;
 
-m) 01 (um) representante da Federacao da Agricultura do Estado de Roraima FAER;
+1) 01 (um) representante da Federação das Indústrias do Estado de Roraima - FIER;
 
-n) 01 (um) representante da Universidade Federal de Roraima UFRR;
+m) 01 (um) representante da Federação da Agricultura do Estado de Roraima - FAER;
 
-o) 01 (um) representante do Instituto Nacional de Colonizacao e Reforma Agraria INCRA/RR;
+n) 01 (um) representante da Universidade Federal de Roraima - UFRR;
 
-p) 01 (um) representante do Instituto Brasileiro do Meio Ambiente — IBAMA/RR;
+0) 01 (um) representante do Instituto Nacional de Colonização e Reforma Agrária -
 
-q) VETADO;
+INCRA/RR;
 
-r) VETADO;
+p) 01 (um) representante do Instituto Brasileiro do Meio Ambiente - IBAMA/RR;
+
+9) VETADO;
+
+[) VETADO;
 
 s) VETADO;
 
-t) 01 (um) representante da Associacao dos Prefeitos do Estado de Roraima;
+t) 01 (um) representante da Associação dos Prefeitos do Estado de Roraima;
 
-u) 01 (um) representante da Empresa Brasileira de Pesquisa Agropecuaria EMBRAPA/RR;
+4) 01 (um) representante da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA/RR;
 
-v) 01 (um) representante do Instituto Nacional de Pesquisa da Amazonia — TNPAJRR; e
+v) 01 (um) representante do Instituto Nacional de Pesquisa da Amazônia - INPA/RR; e
 
-w) 01 (um) representante da Federacao do Comercio — FECOMERCIO/RR.
+w) 01 (um) representante da Federação do Comércio - FECOMÉRCIO/RR
 
-**§ 1°** O Conselho Estadual de Meio Ambiente, Ciencia & Tecnologia sera presidido pelo titular da Secretaria de Estado do Planejamento, IndUstria e Comercio.
+**§ 1°** O Conselho Estadual de Meio Ambiente, Ciência & Tecnologia será presidido pelo titular da Secretaria de Estado do Planejamento, Indústria e Comércio.
 
-**§ 2°** Os representantes de que tratam as alineas "i" a "p" e "t" a "x" serao indicados pelos dirigentes maximos dos Orgaos, atraves de oficio ao CEMAT, e nomeados pelo Governador do Estado de Roraima.
+**§ 2°** Os representantes de que tratam as alíneas "" a "p" e "'" a"x" serão indicados pelos dirigentes máximos dos órgãos, através de oficio ao CEMAT, e nomeados pelo Governador do Estado de Roraima.
 
-**§ 3°** Os representantes, de que se tratam as alineas "i" a "p" e "t" a "x" poderao ter suplentes, que tambem serao indicados pelos dirigentes maximos dos Orgaos, atraves de oficio ao CEMAT, e nomeados pelo Governador do Estado de Roraima.
+**§ 3°** Os representantes, de que se tratam as alíneas "i" a "p" e "4" a "x" poderão ter suplentes, que também serão indicados pelos dirigentes máximos dos órgãos, através de oficio ao CEMAT, e nomeados pelo Governador do Estado de Roraima.
 
-**§ 4°** Os Conselheiros Titulares de que tratam as alineas "a" a "h" , nas suas faltas e impedimentos, poderao indicar, atraves de oficio encaminhado ao Presidente do CEMAT, seu substituto para participar das reunioes com direito a voto.
+**§ 4º** Os Conselheiros Titulares de que tratam as alíneas "a" a , nas suas faltas e impedimentos, poderão indicar, através de oficio encaminhado ao Presidente do CEMAT, seu substituto para participar das reuniões com direito a voto.
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fox: (095) 623-2410 O e aqui. Ldrv - 22/11/01 - 11:45
+XAxi
 
-•
+GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
-**Art. 2°** Esta Lei entrara em vigor na data de sua publicacao.
+Ldrv - 22/11/01 - 11:45
 
-**Art. 3°** Revogam-se as disposicOes em contrario.
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-Palacio Senador Helio Campos — RR, 22 de novembro de 2001.
+**Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 
-Governador do E
+**Art. 3°** Revogam-se as disposições em contrário.
 
-GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380
+Palácio Senador Hélio Campos - RR, , 22 de novembro de 2001.
 
-O aqat I,drv — 22/11/01 — 11:45
+Governador do Fipado de Roraima
+
+Xixi
+
+GABINETE DO GOVERNADOR
+
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301.380 |
+|---|---|
+| DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
+| O fitura 6 aqui | Ldrv - 22/11/01 - 11:45 |

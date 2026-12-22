@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 419, de 15 de janeiro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 419 DE 15 DE JANEIRO DE 2004.
 
 Dispõe sobre a divulgação aos passageiros í§ rodoviários do seguro por acidente de trânsito s? por parte das Empresas de Transporte ^ Coletivo e dá outras providências. 2,

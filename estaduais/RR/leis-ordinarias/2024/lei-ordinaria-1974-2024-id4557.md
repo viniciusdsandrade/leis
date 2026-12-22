@@ -13,32 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.974, de 17 de abril de 2024
 
-Estado de Roraima Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.974, DE 17 DE ABRIL DE 2024
+Estado de Roraima
 
-Altera a Lei ng 1.186, de 30 de maio de 2017, para que as instituiçõesde ensino criem meios para o registro de descumprimento da Política Estadual de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.974, DE 17 DE ABRIL DE 2024.
 
-Art. le O Art. 7e da Lei ne 1.186, de 30 de maio de 2017 passa a vigorar acrescido do $ 1e e $ 2e:
+Altera a Lei nº 1.186, de 30 de maio de 2017, para que as instituições de ensino criem meios para o registro de descumprimento da Política Estadual de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista.
 
-Art. 7P [...] $ 1g As instituições de ensino deverão disponibilizar meios, físicos ou virtuais, para o registro de reclamações de descumprimento desta Lei pelos alunos ou seus responsáveis legais. (AC) $ 2e O Poder Executivo poderá criar mecanismos, inclusive por meios eletrõnicos,para receberdenunciasde descumprimento do dispositivo nesta Leí. (AC)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Esta Lei poderá ser regulamentada para sua fiel execução
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3QEsta Lei entra em vigor na data de sua publicação
+**Art. 1º** O Art. 7º da Lei nº 1.186, de 30 de maio de 2017, passa a vigorar acrescido do § 1º e $ 2°:
 
-Palácio Senador Hélio Campos/RR, 17 de abril de 2024
+**Art. 7°** |...]
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**§ 1º** As instituições de ensino deverão disponibilizar meios, físicos ou virtuais, para o registro de reclamações le descumprimento desta Lei pelos alunos ou seus responsáveis legais. (AC
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/04/2024,às 18:19, conforme Art. 5Q,Xlll, ''b'', do Decreto NP27.971-E/2019.
+**§ 2º** 0 Poder Executivo poderá criar mecanismos, inclusive por meios eletrônicos, para receber denuncias de descumprimento do dispositivo nesta Lei. (AC)
 
-Lei C[rd[ni%r[a CASA CIVIL/BATI./LEGISLATIVO ] 25] $348 SE1 13101.0000733.'2024.89.f Pq
+**Art. 2º** Esta Lei poderá ser regulamentada para sua fiel execução.
 
-W A autenticidadedo documentopode ser conferidano endereço informando o código verificador 12312634 e o código CRC84AAAEEI.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-13101.000073 3/2024.89 12515348v2
+Palácio Senador Hélio Campos/RR, 17 de abril de 2024.
 
-Le[ Cr({]üáf] CASA C]Vi]/CÂTL/L[G[$LÂT[V(3 12S] 3i34$ SE1 13101.0000733/21)24..89 / ng. 2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 17/04/2024, às assinatura eletrônica 18:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12515348 SE 13101.0000733/2024.891 pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 12312634 e o código CRC 84AAAEE1.
+
+13101.0000733/2024.89 12515348v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12515348 SEI 13101.0000733/2024.89/ pg.2

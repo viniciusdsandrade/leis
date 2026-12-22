@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.395, de 07 de maio de 2020
 
-Estado de Roraima Àil,taz6nia:património dos blasiteiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1395 DE 07 DE MAIO DE 2020
+LEI N° 1395 DE 07 DE MAIO DE 2020.
 
-Autoriza o Poder Executivoa fornecerEquipamentode Proteção Individual (EPI) para todos os profissionais da Saúde e da Segurança Pública que estiverem trabalhando diretamente com o atendimento de pessoasem decorrênciada pandemiade COVID-19, que atingeo estado de Roraima.
+Autoriza o Poder Executivo a fornecer Equipamento de Proteção Individual (EPI) para todos os profissionais da Saúde e da Segurança Pública que estiverem trabalhando diretamente com o atendimento de pessoas em decorrência da pandemia de COVID-19, que atinge o estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Fica o Poder Executivo autorizado a fomecer Equipamento de Proteção Individual (EPI), de acordo com as necessidades específicas, para todos os profissionais da Saúde e da Segurança Pública, inclusive aos Agentes Penitenciários que estiverem trabalhandodiretamentecom o atendimento de pessoas em decorrênçia da pandemia de COVID- 19, que atinge o Estado de Roraima.
+**Art. 1°** Fica o Poder Executivo autorizado a fornecer Equipamento de Proteção Individual (EPI), de acordo com as necessidades específicas, para todos os profissionais da Saúde e da Segurança Pública, inclusive aos Agentes Penitenciários que estiverem trabalhando diretamente com o atendimento de pessoas em decorrência da pandemia de COVID-19, que atinge o Estado de Roraima.
 
-Art. 2' Esta lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 7 de maio de 2020
+Palácio Senador Hélio Campos/RR, 7 de maio de 2020.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Govemador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamente por Antonio l)enarium, Governador do Estado de Roraima em 07/05/2020, às 18:41, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço !!!!i2$;Z/lsc!:rLSQx:leda!!!g!)!!ÊU informando o código veriâicador 0160905 e o código CRC F4EB066F.
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/05/2020, às 18:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-.:=;!:1 ?-;p E l..:l !A !..!;G+S!..AT !VA-0&-RORAIM4--- ERiNTENDÊNCIA LEGISLATIVA
+eletrónica
 
-13 101.002259/2020.5
+¿ A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0160905 e o código CRC F4EB066F.
 
-eçebido em .©.Zl12é:iéB2o tió090S"Ó às ..ilg=.:.Éa(2. hrs
+AESEMELEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO
+
+13101.002259/2020.51 Recebido em: 07105 12020- 0160905v6 às 48:00 hrs

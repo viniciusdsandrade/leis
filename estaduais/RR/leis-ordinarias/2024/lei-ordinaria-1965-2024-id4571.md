@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.965, de 15 de abril de 2024
 
-@ igK ASSEMBI.XIALEGisi.ATIÇA no ESTADOOERORAIMA IÍliãl Eoraima g g.gipipiliiiilib., : :: Q pad«h n'''-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.1.965,DE15DE ABRIL DE2024
+LEI N. 1.965, DE 15 DE ABRIL DE 2024
 
-Dá nova redação ao $ 4' do art. 96 da Lei n. 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
+Dá nova redação ao § 4° do art. 96 da Lei n. 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA promulga, nos termos do $8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometo vetado pelo Govemador do Estado de Roraima e rejeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do §8° do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-Art. I' O $ 4' do artigo 96 da Lei Estadual n. 59, de 28 de dezembro de 1993, passa a vigorar com a seguinte redução: AH.96. ] $ 4' O imposto previsto no caput deste artigo, quando relativo a veículo usado, poderá ser pago em até lO (dez) parcelas mensais e consecutivas, nos termos previstos no Regulamento. (NR)
+**Art. 1°** O § 4° do artigo 96 da Lei Estadual n. 59, de 28 de dezembro de 1993, passa a vigorar com a seguinte redação:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de I' dejaneiro de 2024.
+Art. 96.
 
-Palácio Antânio Augusto Martins, 15 de abril de 2024
+**§ 4°** O imposto previsto no caput deste artigo, quando relativo a veículo usado, poderá ser pago em até 10 (dez) parcelas mensais e consecutivas, nos termos previstos no Regulamento. (NR)
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fonc (95) 4009-5500/5501 ALE-RR na intcmet: httDs://al.rr.leg.br/.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2024.
+
+Palácio Antônio Augusto Martins, 15 de abril de 2024.
+
+ATADO SAMPAIO
+
+Deputado Estadual S Presidente da Assembleiat gislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

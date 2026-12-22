@@ -13,52 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.124, de 07 de março de 2025
 
-Estado de Roraima "Amazõnia: patrímânio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.124, DE 7 DE MARÇO DE 2025
+Estado de Roraima
 
-Dispõesobre a inclusão no CalendárioOficial de Eventos do Estado de Roraima da Semana Estadual de Enfrentamento às Apostas e Jogosde Azar e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.124, DE 7 DE MARÇO DE 2025.
 
-Art. le Fica incluído no Calendário Oficial de Eventos do Estado dec. Roraimaa SemanaEstadualde Enfrentamentoàs Apostas e Jogos de Azar. a sef: realizadana semana do dia 04 de abril de cada ano. ' ' B:
+Dispõe sobre a inclusão no Calendário Oficial de Eventos do Estado de Roraima da Semana Estadual de Enfrentamento às Apostas e jogos de Azar e dá outras providências.
 
-Art. 2e É objetivo da Semana de Enfrentamento às Apo=stase Jogos dé Azar, conscientizara populaçãosobre a alta carga viciante das apor;tase jogos dê azar, principalmente as modalidades online, que estão destruindo inúrrteras famílias.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-**Art. 3o** As escolas públicas, particulares, o Procon, a!; Organizações Públicas, Fundações e demais instituições, poderão desenvolver atividades, como palestras, ações de orientação em locais de grande circulação de pessoas, entrl$ outras atividades voltadas para desestimular as pessoas a apostaremi e participarer'h de jogos de azar, como forma de prevenção e combate ao veio.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art.4e VETADO
+**Art. 1º** Fica incluído no Calendário Oficial de Eventos do Estado de Roraima a Semana Estadual de Enfrentamento às Apostas e Jogos de Azar, a seri realizada na semana do dia 04 de abril de cada ano.
 
-Art. 5e A presente Lei entrará em vigor na data de sua publicação
+**Art. 2º** E objetivo da Semana de Enfrentamento às Apostas e Jogos del Azar, conscientizar a população sobre a alta carga viciante das apostas e jogos de azar, principalmente as modalidades online, que estão destruindo inúmeras famílias.
 
-PalácioSenador HélioCampos/RR, 7 de março de 2025
+**Art. 3º** As escolas públicas, particulares, o Procon, as Organizações Públicas, Fundações e demais instituições, poderão desenvolver atividades, como palestras, ações de orientação em locais de grande circulação de pessoas, entre outras atividades voltadas para desestimular as pessoas a apostarem e participarem. de jogos de azar, como forma de prevenção e combate ao vício.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** VETADO.
 
-Documento assinado eletronicamente por Antonio $e iggl! Denarium, Governador do Estado de Roraima, em 07/C)3/2025,às 16:48, conforme Art. 59. Xlll, "b'', do Decreto Ne 27.971-E/:2019.
+**Art. 5º** A presente Lei entrará em vigor na data de sua publicação.
 
-Lel Crdinària CASA C:]V]i../DATE../LEG]$1.qT]yO ] 5$8380g $EÊ13101.0000363/20:2$,61 / Py
+Palácio Senador Hélio Campos/RR, 7 de março de 2025.
 
-A autenticidade do documento pode ser conferida no endereç.o informando o cód go verificador 16423495 e o código CRC F2Bc1980. '
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletronica
+
+16:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583309 SEI 13101.0000363/2025.61/pg. 1
+
+: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16423495 e o código CRC F2BC1980.
 
 13101.0000363/2025.61 16583809v2
 
-Lei Ordinária CASA CIVIL/D/qTL/:LEGJISLATlyC)18533809 $gÊ]31ÜI.GÜ00363/20;!$,61
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583809 SEI 13101.0000363/2025.61/ pq. 2
 
-@ yK ASSEMBI.EIA i,EGisi.ATAVA DO EST4no DU aORAn\4A lili:'lil Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 17 Roraima ssembleia Legislativ
 
-CONSIDERANDO que o veto pacial apostoà Lei n. 2.124, de 07 de março de 2025, foi rdeitado na sessãoordinária de 15 de abril de 2025, PUBLIQUEM-SE os dis.positivos vetados, confomle art. 43, $ 8', da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.124, de 07 de março de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-LEI N. 2.124,DE 07 DE MARÇO DE 2025
+LEI N. 2.124, DE 07 DE MARÇO DE 2025
 
-Partes vetadas da Lei n. 2.124, de 07 de março de 2025, que dispõe sobre a inclusão no Calendário Oficial de Eventos do Estado de Roraima da SemanaEstadual de Enfrentamento às Apostas e Jogos de Azar e dá outras providências.
+Partes vetadas da Lei n. 2.124, de 07 de março de 2025, que dispõe sobre a inclusão no Calendário Oficial de Eventos do Estado de Roraima da Semana Estadual de Enfrentamento às Apostas e Jogos de Azar e dá outras providências.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo 4', da Lei n. 2.124, de 07 de março de 2025, passa a vigorar com a seguinte redação:
+**Art. 1°** O artigo 4°, da Lei n. 2.124, de 07 de março de 2025, passa a vigorar com a seguinte redação:
 
-Art. 4' Caberá ainda ao Poder Executivo do estadode Roraima promover a referida data comemorativa, através de publicidade, por meio de seus canaisoâlciais,rádio e TV, infomiando aos habitantes em geral.
+**Art. 4º** Caberá ainda ao Poder Executivo do estado de Roraima promover a referida data comemorativa, através de publicidade, por meio de seus canais oficiais, rádio e TV, informando aos habitantes em geral.
 
-Palácio Antânio Augusto Martins, 2íl de abril de 2025
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fine(9:;) 4009-5500/550t ALE-RR na íntemet: httDs://al.rr.leg.blÍ.
+Deputado Esta MAI SOLDADO SAMPAIO
+
+Presidente da Asser pleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

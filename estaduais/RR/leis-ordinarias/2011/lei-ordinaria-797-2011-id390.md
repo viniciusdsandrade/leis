@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 797, de 06 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA S "Amazônia: Patrimônio dos Brasileiros" §f LEIN° 797 DE 6 DE JANEIRO DE 2011 | cri
 
 "Altera e acresce dispositivos normativos à Lei ii§ 664 de 17 de abril de 2008, que dispõe sobre 3 Sistema de Transporte Coletivo Rodoviártg Intermunicipal de Passageiros do Estado (f| Roraima e dá outras providências." ^

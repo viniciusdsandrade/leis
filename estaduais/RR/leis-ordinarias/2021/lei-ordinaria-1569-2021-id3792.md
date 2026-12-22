@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.569, de 30 de novembro de 2021
 
-Estado de Roraima Amazõnia: patrimânia dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ1.569, DE 30 DE NOVEMBRODE 2021
+LEI N° 1.569, DE 30 DE NOVEMBRO DE 2021
 
-Dispõe sobre a limitação máxima do valor de inscrição cobrado em concursos públicos no Estado de Roraima e'dá outras f)rovidências.
+Dispõe sobre a limitação máxima do valor de inscrição cobrado em concursos públicos no Estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA: . Faço saber que a AssembleiaLegislatüada Estado de Roraíma aprovou e eu sanciona a seguinte Lei; ' ""'- -'
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-ã!::::$1i:ll:il lgl111U :u %nw / ! l:
+Faço saber que a 1 Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2g Esta Leientra em vigor na data de sua publicação
+**Art. 1º** O valor cobrado a título de inscrição em concurso público no Estado de Roraima será de, no máximo, 2,5% do valor da remuneração inicial do cargo ou emprego público prevista no edital.
 
-PalácioSenador HélioCampos, 30 de novembro de 2021
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-íassinaturaeletrânica) ANTONIO DENARIUM Governadordo Estadode Roraíma
+Palácio Senador Hélio Campos, 30 de novembro de 2021.
 
-Documento assinado eletronlcamente por Antonio
+(assinatura eletrônica) ANTONIO DENARIUM
 
-g:;'n}.:l:H:l'g:l'Jli.E:'T'Él='Ê?z.;'n?BJÍ:":, à;
+Governador do Estado de Roraima
 
-©
+Documento assinado eletronicamente por Antonio sel
 
-W A autenticidadedo documento pode ser conferida no endereço ar informando o código verificador 3460636 e o código CRC 8758381B. 13101.0004360/2021.72 -='
+Denarium, Governador do Estado de Roraima, em 30/11/2021, às i255tatopa G elrdinica
 
-3522649v2
+22:22, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3460636 e o código CRC 8758381B.
+
+13101.0004360/2021.72 3522649v2

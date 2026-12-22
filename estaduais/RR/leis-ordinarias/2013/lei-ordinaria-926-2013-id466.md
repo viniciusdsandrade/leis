@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 926, de 17 de setembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 yffi RSSBSLEIfl LEGISLATIVA / RÜRAIM 17-SET-2813 12:29 882421 lã
 
 LEIN° 926 DE 17 DE SETEMBRO DE 2013.

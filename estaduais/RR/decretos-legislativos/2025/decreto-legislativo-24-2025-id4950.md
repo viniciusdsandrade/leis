@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 24, de 14 de maio de 2025
 
-@ 9K ASSEMBI,EiA i,ZGiSI.Alva DO ESTADO nE RORAiaIA lil:ÍI:1lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.024/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
-Declara de utilidade pública a Associação Atlética AcadêmicaMercê:nária-- A.A.A.M -- UFRR.
+DECRETO LEGISLATIVO N. 024/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM[Afaz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Associação Atlética Acadêmica Mercenária - A.A.A.M - UFRR.
 
-Art. I' Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Associação Atlética Acadêmica Mercenária -- A.A.A.M -- UFRR, associação privada, sem fins lucrativos, inscrita no CNPJ n. 34.306.594/0001-85.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o art. I' deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Associação Atlética Acadêmica Mercenária - A.A.A.M - UFRR, associação privada, sem fins lucrativos, inscrita no CNPJ n. 34.306.594/0001-85.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o art. 1° deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 14 de maio de 2025
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (')5) 4009-5500/5501 ALE-RR na intemet: https://al.rr.}ea.br/.
+Palácio Antônio Augusto Martins, 14 de maio de 2025.
+
+Na SOLDADO SAMPAIO
+
+Presidente da Assericia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

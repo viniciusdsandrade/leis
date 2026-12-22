@@ -13,24 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 132, de 18 de dezembro de 2025
 
-@ @XI ASSar\enLEiA LEGISLATIVA no ESTADO nE RonAiNÍA lilii"ãl !'"",liu'=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa
 
 DECRETO LEGISLATIVO N. 132/2025
 
-Concede a comenda Orgulho de IRoraima ao senhor l)iogenio Mayer, ;n llze/7zol«íam.
+Concede a comenda Orgulho de Roraima ao senhor Diogenio Mayer, in memoriam.
 
-A ASSEMBLEIA LEGISLATIVA X)a ESTAI)O DE RORAIMIA fazesaberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. ]" Fica concedida a comendaOrgulho de Roraima, criadapela Resoluçãon. lO, de 08 dc abril de 2009, ao senhor Diogenio Mayer, ín /?lema/íam.
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Diogenio Mayer, in memoriam.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizaçÊíode sessão para entrega da comenda constante do presenteinstrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Auonisto Martins, 18 de dezembro de 2025 FRANCISCO DOS Ass:Ho de formadigital por SANTOS SAMPAE0:68371764200
+Palácio Antônio Augusto Martins, 18 de dezembro de 2025. Assinado de forma digital po
 
-SAMPA10:68371 764200 :::l=: 202ó.02.0s l ó:14:42
+FRANCISCO DOS RANCISCO DOS SANTO
 
-Deputado Estadual POLI)ADO SA]VIPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+SANTOS SAMPAI0-58371764200 5-0: 2620181-42
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: htbs://al.rr.leg:br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

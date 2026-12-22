@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 84, de 30 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 [ADO .DE RORA&1A 5EMBLÊA L^ÍSLATWV
 
 0 G0 7 1 2 DEZ 94 O? 1 g -51
@@ -25,17 +27,17 @@ LEI N8 084 DE 30 DE NOVEMBRO DE 1994
 
 O Governador do Estado de Roraima, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir créditos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei nQ 060 de 29.12.93), até o limite de R$ 29.060.000,00 (Vinte e Nove Milhões e Sessenta Mil Reais), à conta do FPE (Fundo de Participação dos Estados e Distrito Federal) no valor de R$ 21.000.000,00 (Vinte e Hum Milhões de Reais), à conta dos Recursos Ordinários do Tesouro Estadual, no valor de R$ 8.000.000,00 (Oito Milhões de Reais) e à conta do Salário Educação no valor de R$ 60.000,00 (Sessenta Mil Reais), para atender a Programação Constante do Anexo I, nos valores indicados.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir créditos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei nQ 060 de 29.12.93), até o limite de R$ 29.060.000,00 (Vinte e Nove Milhões e Sessenta Mil Reais), à conta do FPE (Fundo de Participação dos Estados e Distrito Federal) no valor de R$ 21.000.000,00 (Vinte e Hum Milhões de Reais), à conta dos Recursos Ordinários do Tesouro Estadual, no valor de R$ 8.000.000,00 (Oito Milhões de Reais) e à conta do Salário Educação no valor de R$ 60.000,00 (Sessenta Mil Reais), para atender a Programação Constante do Anexo I, nos valores indicados.
 
-Art. 2Q - Os recursos necessários ao atendimento dos créditos autorizados no artigo anterior correrão á conta do previsto no art. 43, II, da Lei nQ 4.320 de 17.03.64.
+Art. 2º - Os recursos necessários ao atendimento dos créditos autorizados no artigo anterior correrão á conta do previsto no art. 43, II, da Lei nQ 4.320 de 17.03.64.
 
-**Art. 38** - Fica o Poder Executivo autorizado a abrir crédito até o limite de 40% (quarenta por cento) da despesa fixada nesta Lei de conformidade com o art. 7Q , inciso I e art. 43, § 19, incisos I, II e III, da
+**Art. 3º** - Fica o Poder Executivo autorizado a abrir crédito até o limite de 40% (quarenta por cento) da despesa fixada nesta Lei de conformidade com o art. 7Q , inciso I e art. 43, § 19, incisos I, II e III, da
 
 Lei Federal nQ 4.320 de 17.03.64.
 
-Art. 4Q - Destina-se ao Ministério Público Estadual a importância de R$ 500.000,00 (Quinhentos Mil Reais), de acordo com o art. 3Q desta lei.
+Art. 4º - Destina-se ao Ministério Público Estadual a importância de R$ 500.000,00 (Quinhentos Mil Reais), de acordo com o art. 3Q desta lei.
 
-Art. 5Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 5º - Esta Lei entrará em vigor na data de sua publicação.
 
 Palácio Senador
 

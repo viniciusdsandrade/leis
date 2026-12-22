@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.290, de 01 de dezembro de 2025
 
-@ {.@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA m@" M
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2290,DE I' DE DEZEMBRO DE 2025
+LEI N. 2290, DE 1° DE DEZEMBRO DE 2025
 
-Dispõe sobre a pi'ioridade na marcação de con!;ultas para acompanhamento psicollógico.
+Dispõe sobre a prioridade na marcação de consultas para acompanhamento psicológico.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I' Possuem prioridade na marcação de consultas para acompanhamento psicológico, nos termos destalei: 1 - professores; 11- demais proÊlssionais da educação; 111- policiais militares, penais e civis;
+**Art. 1º** Possuem prioridade na marcação de consultas para acompanhamento psicológico, nos termos desta lei:
 
-IV - demais proHlssionais da segurança pública;
+1 - professores;
 
-V - profissionais da saúde. Parágrafoúnico. A prioridade prevista no caput deve ser pompa.tibilizada,em igualdade de condições, com as demais preferências legais, em especial corri a de idosos, gestantes e pessoas com de6lciência, respeitado o Protocolo de Classinlcação de Risco.
+II - demais profissionais da educação;
 
-Art. 2' No momento do agendamentoda consulta para acompanhamentopsicológico, deverá ser comprovada uma das condições previstas nos incisos do art. I' dessalei
+III - policiais militares, penais e civis;
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+IV - demais profissionais da segurança pública;
 
-Palácio Antõnio Augusto Martins, I' de dezembro de 2025
+V - profissionais da saúde.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fonc(95) 4C109-5500/5501 ALE-RR na internet: htlDs://al.n.leg.br/.
+**Parágrafo único.** A prioridade prevista no caput deve ser compatibilizada, em igualdade de condições, com as demais preferências legais, em especial com a de idosos, gestantes e pessoas com deficiência, respeitado o Protocolo de Classificação de Risco.
+
+**Art. 2°** No momento do agendamento da consulta para acompanhamento psicológico, deverá ser comprovada uma das condições previstas nos incisos do art. 1° dessa lei.
+
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 1° de dezembro de 2025.
+
+EVEl SOLDADO SAMPAIO
+
+Presidente da Asse •leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/

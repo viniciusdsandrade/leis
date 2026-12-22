@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.197, de 12 de julho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N°I / 9} DE/4 DE JULHO DE 2017
 
 Altera e acresce dispositivos normativos à Lei Estadual n° 5 9, de 29 de dezembro de 2006, que instituiu o rupo Técnico Especializado em Construção recuperação de estradas - GTECRE/RR, transformando-o em Grupo Técnico Especializado em Gestão Estratégica do Estado de Rotaima - GTEGE/RR, vinculado à Secretaria d 1; Estado da Infraestrutura - SEINF/RR, e á outras providências.

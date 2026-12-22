@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.397, de 07 de maio de 2020
 
-Estado de Roraima 'Ámazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.397 DE 7 DE l\TALO DE 2020
+LEI N° 1.397 DE 7 DE MAIO DE 2020.
 
-como Autoriza o Poder Executivo a adotar medidas especínlcas: conceder bolsa-auxílio, e dá outras providências.
+Autoriza o Poder Executivo a adotar medidas específicas, como conceder bolsa-auxilio, e dá outras providências.
 
-0 GOVERNADOR DO ESTADO DE RORAIMA9 Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-contenção de epidemias virais,
+**Art. 1º** Fica o Poder Executivo autorizado a conceder bolsa-auxílio para as famílias responsáveis por estudantes da rede pública de ensino de baixa renda que tenham as aulas suspensas, por antecipação ou ampliação do recesso escolar, decorrentes de medida de contenção de epidemias virais, inclusive do coronavírus - COVID-19.
 
-inclusive do coronavírus -- COVID-19 'Parágrafo único. As bolsas de auxílio terão o valor mínimo de uma cesta básica por esüjdante, atualizado conforme o piso do salário mínimo nacional.
+**Parágrafo único.** As bolsas de auxílio terão o valor mínimo de uma cesta básica por estudante, atualizado conforme o piso do salário mínimo nacional.
 
-Art. 2' A bolsa-auxílio deverá sel concedida enquanto doar as medidas de contenção ae
+**Art. 2°** A bolsa-auxílio deverá ser concedida enquanto durar as medidas de contenção de que trata o caput do artigo 1°.
 
-11:111 J créditos suplementares i J :=i:uEJn\ :=n.àH:j=
+**Art. 3°** As despesas resultantes da aplicação da presente Lei correrão à conta dos recursos dos Fundo Estadual de Assistência Social - FEAS, ficando o Poder Executivo autorizado a abrir créditos suplementares.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação.
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 7 de maio de 2020 (assinatura eletrõnica) ANTONIO DENARIUM Govemador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 7 de maio de 2020.
 
-lisil í elelrõnica Dociimentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de IRoraima, em 07/05/2020, às 18:43, conforme Art. 5', Xlll, "b", do Decreto N' 27.9/ 1-E/zu iv
+(assinatura eletrônica) ANTONIO DENARIUM
 
-â=H::'=i=H==:.:'h=Ü'T:113,Z:H:gnümg::nlM-«« -'":r'
+Governador do Estado de Roraima
 
-9A0880910 E8 '0ZOZ/eÇZZ00' 101 € 1
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/05/2020, às 18:43, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0160880 e o código CRC E95B2DID. ASSEMBLEIA LEGISLATIVA DE RORAIM! SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 0710512020 às 18 00hrs 13101.002253/2020.83 0160880v6

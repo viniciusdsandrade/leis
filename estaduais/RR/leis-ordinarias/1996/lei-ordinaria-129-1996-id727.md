@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 129, de 31 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSSUBL. LEGISLATIVA GOVERNO DO ESTADO DE RORAIMA 5^J mi % 31 g4 03 PrtOTÔCOLO GERAL
 
 LEI N° 129 de 31 de maio de 1996.

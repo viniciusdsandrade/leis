@@ -13,24 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 84, de 18 de dezembro de 2024
 
-© @ 1I ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 11:11 EOraI!..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.084/2024
+ASEMBIERA ECISLATIVA DO RSTADO DE RORAIMA FI Roraima
 
-Concede a Comenda Orgulho de Roraima ao senhor Rubens Peneira e Salva.
+DECRETO LEGISLATIVO N. 084/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.al faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o s;eguinteDecreto Legislativo :
+Concede a Comenda Orgulho de Roraima ao senhor Rubens Pereira e Silva.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Rubens Pereira e Silvo, pelos relevantes se;rviços prestados, bem como atuação política e administrativa no período em que residiu no estado de Roraima.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizaçãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Rubens Pereira e Silva, pelos relevantes serviços prestados, bem como atuação política e administrativa no período em que residiu no estado de Roraima.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 18 de dezembro de 2024
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCISCO DOS {: Assinado de forma SANTOS .;Â:;digitalpor FRANCISCO SAMPAI0:68371 764 .,DOS,SANTOS
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-DeputaH8Estadual SÕTÊ5oKBÕ'gX.MPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO SAMPAIO:68371764 DOS SANTOS
 
-Praçado Centro Cívico, 202 Centro - CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fine (95i) 4009-5500/5501 ALE-RR na intemet: httns://a].rt.]eg.bd.
+Deputado Estadual SOL DADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

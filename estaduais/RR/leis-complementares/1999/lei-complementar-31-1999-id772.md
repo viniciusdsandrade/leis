@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 31, de 28 de julho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nr 031 de 28 de julho de 1999.
 
 "Altera a Lei Complementar n' 006/94, de 24 de junho de 1994 - Lei Orgânica do Tribunal de Contas do Estado de Roraima - e dá outras providências."

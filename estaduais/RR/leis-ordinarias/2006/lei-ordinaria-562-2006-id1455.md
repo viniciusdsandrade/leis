@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 562, de 10 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ai GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros1
 
 LEIN° 562 DE 10 DE OUTUBRO DE 2006. g r— cs c» CS»

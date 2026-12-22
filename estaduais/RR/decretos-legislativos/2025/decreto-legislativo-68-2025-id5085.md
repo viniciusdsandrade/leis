@@ -13,36 +13,48 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 68, de 20 de agosto de 2025
 
-@ ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA RJlgl Eoraim.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRLTOLEGISLATIVON.068/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA ME Roraima
+
+DECRETO LEGISLATIVO N. 068/2025
 
 Concede a Comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seg;uinteDecreto Legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. I' Fica concedida a comenda Orgulho de Roraimaaos morador:s e pioneiros abaixoindicados, em reconhecimento aos relevantes serviços e contribuições prestados em prol do desenvolvimento político e social do municípiode Rorainópolise do estadode Roraima, destinada especialmente aos homens e mulheres do campo, moradora.s da área rural do município, que, com seu trabalho e dedicação, têm contribuído signiíicativ;amente para o crescimento e fortalecimento da comunidade:
+**Art. 1º** Fica concedida a comenda Orgulho de Roraimaaos moradores e pioneiros abaixoindicados, em reconhecimento aos relevantes serviços e contribuições prestados em prol do desenvolvimento político e social do município de Rorainópolis e do estado de Roraima, destinada especialmente aos homens e mulheres do campo, moradores da área rural do município, que, com seu trabalho e dedicação, têm contribuído significativamente para o crescimento e fortalecimento da comunidade:
 
-1 - Francisco Ferreiro de Sousa (Conota);
+I - Francisco Ferreira de Sousa (Cocota);
 
-11- Lulas Vieira da Salva(Vicinal 12); 111- Felipe de Oliveira (Vic. 02);
+II - Lucas Vieira da Silva (Vicinal 12);
 
-IV - FranciscoMonteiro Cunha;
+II - Felipe de Oliveira (Vic. 02);
 
-V - JoarismarFemandesPessoa;
+IV - Francisco Monteiro Cunha;
+
+V - Joarismar Fernandes Pessoa;
 
 VI - Gilberto Almeida Antiago;
 
-Vll - Iraide Pereira dos Reis;
+VII - Iraide Pereira dos Reis;
 
-Vlll - José Femandes de Sousa;
+VIII - José Fernandes de Sousa;
 
-IX - Mana Clelia Pereira da Costa
+IX - Maria Clelia Pereira da Costa.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realizaução de sessão para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 20 de aÍlosto de 2025
+Palácio Antônio Augusto Martins, 20 de agosto de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leg.br/.
+-
+
+Pal SOLDADO SAMPAIO
+
+Deputado Esta
+
+Presidente da Assei leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

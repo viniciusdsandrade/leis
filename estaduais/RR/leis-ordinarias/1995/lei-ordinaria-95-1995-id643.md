@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 95, de 16 de outubro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 095 DE 16 DE OUTUBRO DE 1995.
 
 "Dispõe sobre o pagamento de 50% (cinqüenta por cento) no valor do ingresso para estudantes, em estabelecimentos de diversão, lazer e cultura no Estado e dá outras providências".

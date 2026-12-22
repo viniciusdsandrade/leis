@@ -13,126 +13,192 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.577, de 13 de dezembro de 2021
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.577, DE 13 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Dispõe sobre a alteração da Lei 1.450, de 18 de janeiro de 2021. sobre o Plano Plurianual- PPA,para o quadriênio 2020-2023.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADODERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte lei:
+LEI Nº 1.577, DE 13 DE DEZEMBRO DE 2021
 
-Art. le Altera a Lei 1.450. nos Anexos ll e IV, da seguinte forma E
+Dispõe sobre a alteração da Lei 1.450, de 18 de janeiro de 2021, sobre o Plano Plurianual - PPA, para o quadriênio 2020-2023.
 
-1- ficam incluídas as Ações, conforme Anexo l.
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte lei:
 
-Art. 2e Esta lei entra em vigor na data de sua publicaçã0
+**Art. 1º** Altera a Lei 1.450, nos Anexos II e IV, da seguinte forma:
 
-Art. 3e Revogam-seas disposições em contrário.
+1 - ficam incluídas as Ações, conforme Anexo I.
 
-PalácioSenador Hélio Campos, 13 de dezembro de 202
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Revogam-se as disposições em contrário.
 
-ANEXOI INCLUSOES DE AÇOES DE PROGRAMA
+Palácio Senador Hélio Campos, 13 de dezembro de 2021.
 
-AÇão: 4460 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO FUNDAMENTAL l NDIGENA - 60%
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Le[ (.)íi]: árí (]Â$Â CivIL/DATL/L[Gl$LÂ"í]V . : 8ié!$}25 $E1 16}{)}.{} )í)7 1:}/2í}21.?'2 / }jí], ]
+Governador do Estado de Roraima
 
-Cód/Função: 12 - Educação cód/Subfunção: 361 - Ensino Fundamental Tipo: Atividade Unid.Executou:17.101 SEED Mod. Implementação: Direta
+## ANEXO
 
-Metas fíb ocas 2021 2022 2023 TOTAL
+INCLUSÕES DE AÇÕES DE PROGRAMA
 
-Quantidade 668 668 668 2.004
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4460 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO FUNDAMENTAL INDÍGENA - 60%
 
-Fonte: 145 - TRANSFERENCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3618925 SEI 16101.000703/2021 72 pg 1
 
-2021 2022 2023 TOTAL Natureza da Despesa lo.ooo.oo lO.ooo.oo lO.ooo.oo 30.000.00 Despesa Corrente
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 361 - Ensino |
+|---|---|---|---|---|
+| Fundamental |  |  |  |  |
+| Tipo: Atividade |  |  |  | Unid. Executora:17.101 SEED Mod. Implementação: Direta |
+| Produto: Profissional |  |  | remunerado | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas |  |  |  | 2021 2022 2023 TOTAL |
+| Quantidade | 668 | 668 | 668 | 2.004 |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa 2021 |  |  |  | 2022 2023 TOTAL |
+| Despesa Corrente |  |  |  | 10.000,00 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital |  | 0,00 | 0,00 | 0,00 0,00 |
+| Subtotal: |  | 10.000,00 |  | 10.000,00 10.000,00 30.000,00 |
 
-Despesa de Capital 0.00 0,00 0.00 0,00
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4461 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO FUNDAMENTAL INDÍGENA - 40%
 
-Subtotal: lO.ooo.oo lO.ooo,oo 10.000.00 â 30.000,00
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 361 - Ensino |
+|---|---|---|---|---|
+| Fundamental |  |  |  |  |
+| Tipo: Atividade |  |  |  | Unid.Executora:17.101 SEED Mod. Implementação: Direta |
+| Produto: | Profissional |  | remunerado | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas |  |  |  | 2021 2022 2023 TOTAL |
+| Quantidade | 55 | 55 | 55 | 165 |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa |  | 2021 |  | 2022 2023 TOTAL |
+| Despesa Corrente |  |  |  | 10.000,00 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital |  | 0,00 | 0,00 | 0,00 0,00 |
+| Subtotal: |  | 10.000,00 |  | 10.000,00 10.000,00 30.000,00 |
+| Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA |  |  |  |  |
+| Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 3618925 |  |  |  | SE/ 16101.000703/2021.72/ pg.2 |
 
-Ação: 4461 - REMU.NERAÇÃ0 DO PESSOAL TÉCNICO ADMINISTRAT'lVO DO ENSINO FUNDAMENTAL INDÍGENA - 40% Cód/Função: 12 - Educação Cód/Subfunçáo: 361 - Ensino Fundamental Tipo: Atividade Unid.Executou:17.101 SEED Mod. Implementação: Direta
+Ação: 4462 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO FUNDAMENTAL - 60%
 
-Metas fís icas 2021 2022 2023 TOTAL
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 361 - Ensino |
+|---|---|---|---|---|
+| Fundamental |  |  |  |  |
+| Tipo: Atividade |  |  |  | Unid.Executora:17.101 SEED Mod. Implementação: Direta |
+| Produto: | Profissional |  | remunerado | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas | 2021 | 2022 | 2023 | TOTAL |
+| Quantidade | 2.785 |  | 2.785 2.785 | 8.355 |
 
-Quantidade 55 55 55 165
+Dados Financeiros Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO Natureza da Despesa 2021 2022 2023 TOTAL
 
-Fonte: 145 - TRANSFERENCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
+| Despesa Corrente | 100.000,00 |  |  | 100.000,00 100.000,00 300.000,00 |
+|---|---|---|---|---|
+| Despesa de Capital | 0,00 | 0,00 | 0,00 | 0,00 |
+| Subtotal: | 100.000,00 |  |  | 100.000,00 100.000,00 300.000,00 |
 
-Natu reza da Despesa 2021 2022 2023 TOTAL
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4463 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO FUNDAMENTAL - 40%
 
-Despesa Corrente lO.ooo,oo lO.ooo.oo lO.ooo.oo 30.000.00
+|  | Cód/Função: 12 - Educação |  | Cód/Subfunção: 361/ _ - Ensino |
+|---|---|---|---|
+| Fundamental |  |  |  |
+| Tipo: Atividade |  | Unid.Executora:17.101 | SEED Mod. |
+| Implementação: Direta |  |  |  |
+| Produto: | Profissional | remunerado | Unid. Medida: Pessoa |
 
-Despesa de Capital 0,00 0.00 0.00 0,00
+Região: Estado Metas físicas 2021 2022 2023 TOTAL Quantidade 649 649 649 1.947 Dados Financeiros Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
 
-Programa: 80 DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA
+| Natureza da Despesa | 2021 | 2022 | 2023 | TOTAL |
+|---|---|---|---|---|
+| Despesa Corrente |  |  |  | 10.000,00 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital | 0,00 | 0,00 | 0,00 | 0,00 |
+| Subtotal: |  |  |  | 10.000,00 10.000,00 10.000,00 30.000,00 |
+| Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 3618925 |  |  |  | SEI 16101.000703 2021.72 / p9. 3 |
 
-Lel Ordlilérla CASA (:lVIL/BÀ} L/LE( l$LÂ"Í"iv(1} :3Í%gê$)25 $kl 'i81 .(}{)i y2 f }lÍ), 2
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4464 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO MÉDIO INDIGENA - 60%
 
-AÇão: 4462 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO FUNDAMENTAL - 60% Cód/Função: 12 Educação Cód/Subfunção: 361 Ensino Fundamental Tipo: Atividade Unid.Executou:17.101 SEED Mod. Implementação: Direta Produto: Profissional remunerado remunerado Unid. Unid. Medida: Pessoa
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 362 - Ensino |
+|---|---|---|---|---|
+| Médio |  |  |  |  |
+| Tipo: Atividade |  | Unid.Executora: 17.101 |  | SEED Mod. |
+| Implementação: Direta |  |  |  |  |
+| Produto: Profissional |  | remunerado |  | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas | 2021 2022 | 2023 | TOTAL |  |
+| Quantidade |  | 2.219 2.219 2.219 6.657 |  |  |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa | 2021 | 2022 | 2023 | TOTAL |
+| Despesa Corrente | 10.000,00 |  |  | 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital | 0,00 | 0,00 | 0,00 | 0,00 |
+| Subtotal: | 10.000,00 |  |  | 10.000,00 10.000,00 30.000,00 |
 
-Metas fíê ocas 2021 2022 2023 TOTAL
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4465 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO MÉDIO - 60%
 
-Quantidade 2.785 2.785 2.785 8.355
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 362 - Ensino |
+|---|---|---|---|---|
+| Médio |  |  |  |  |
+| Tipo: Atividade |  | Unid.Executora:17.101 |  | SEED Mod. |
+| Implementação: Direta |  |  |  |  |
+| Produto: |  | Profissional |  | remunerado Unid. |
+| Medida: Pessoa | Região: Estado |  |  |  |
+| Metas físicas 2021 | 2022 | 2023 TOTAL |  |  |
+| Quantidade |  | 1.150 1.150 1.150 3.450 |  |  |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa | 2021 | 2022 | 2023 | TOTAL |
+| Despesa Corrente | 10.000,00 |  |  | 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital | 0,00 | 0,00 | 0,00 | 0,00 |
+| Subtotal: |  |  |  | 10.000,00 / 10.000,00 / 10.000,00 30.000,00 |
+| Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3618925 |  |  |  | SEI 16101.000703:2021.72 pg.4 |
 
-Despesa Corrente 100.000.00 100.000.00 100.000.00 300.000.00
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4466 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO MÉDIO INDIGENA - 40%
 
-Subtotal: 100.000.00 100.000,00 100.000.00 300.000.00
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 362 - Ensino |
+|---|---|---|---|---|
+| Médio |  |  |  |  |
+| Tipo: Atividade |  |  |  | Unid. Executora:17.101 SEED Mod. |
+| Implementação: Direta |  |  |  |  |
+| Produto: Profissional |  |  | remunerado | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas |  |  | 2021 2022 2023 TOTAL |  |
+| Quantidade | 15 | 15 | 15 | 45 |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa 2021 |  |  |  | 2022 2023 TOTAL |
+| Despesa Corrente |  |  |  | 10.000,00 10.000,00 10.000,00 30.000,00 |
+| Despesa de Capital |  | 0,00 | 0,00 | 0,00 0,00 |
+| Subtotal: |  | 10.000,00 |  | 10.000,00 10.000,00 30.000,00 |
 
-AÇão: 4463 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO FUNDAMENTAL- 40% Cód/Função: 12 - Educação Cód/Subfunção: 361 Ensino Fundamental
+Programa: 80 - DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA Ação: 4467 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO MÉDIO - 40%.
 
-P roduto: Proflss tonal remunerado Unid. Medida: Pessoa
+| Cód/Função: 12 - Educação |  |  |  | Cód/Subfunção: 362 - Ensino |
+|---|---|---|---|---|
+| Médio |  |  |  |  |
+| Tipo: Atividade |  |  |  | Unid.Executora:17.101 SEED Mod. |
+| Implementação: Direta |  |  |  |  |
+| Produto: | Profissional |  | remunerado | Unid. Medida: Pessoa |
+| Região: Estado |  |  |  |  |
+| Metas físicas | 2021 |  |  | 2022 2023 TOTAL |
+| Quantidade | 345 | 345 | 345 | 1.035 |
+| Dados Financeiros |  |  |  |  |
+| Fonte: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO |  |  |  |  |
+| Natureza da Despesa |  | 2021 | 2022 | 2023 TOTAL |
+| Despesa Corrente |  |  |  | 10.000,00 / 10.000,00 / 10.000,00 / 30.000,00 / |
+|  |  |  |  | Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3618925 SEI 16101.000703/2021.721 pg. 5 |
 
-Metas fíé icas 2021 2022 2023 TOTAL
+| Despesa de Capital | 0,00 | 0,00 | 0,00 | 0,00 |
+|---|---|---|---|---|
+| Subtotal: | 10.000,00 |  | 10.000,00 10.000,00 30.000,00 |  |
+| Documento |  | assinado | eletronicamente | por Antonio |
+| sei! 8 |  |  | Denarium, Governador do Estado de Roraima, em 13/12/2021, |  |
+| assinatura |  |  |  |  |
+| eletrônica às 09:53, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. |  |  |  |  |
+|  |  | autenticidade do documento pode ser |  | conferida no |
+| endereço https://sei.rr.gov.br/autenticar informando |  |  |  | código |
+| verificador 3539469 e o código CRC BBOFIA1A. |  |  |  |  |
+| 16101.000703/2021.72 |  |  |  | 3618925v3 |
 
-Quantidade 649 649 649 1.947
-
-Despesa Corrente lO.ooo.oo lO.ooo,oo lO.ooo,oo 30.000.00
-
-Lu1 0Í'(ji!-]á3}']a CAS.q G ]V] L/UÃ"i" L/L íi(; ] $L;q'Í' iv0 :$í] j {i$}2 $L[ if '10].0(í1'{)1}.;.:(}2{.72 ;}
-
-AÇáo: 4464 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO MÉDIO INDÍGENA - 60% Cód/Função: 12 - Educação Cód/Subfunção: 362 - Ensino Médio
-
-Metas fíÉicas 2021 2022 2023 TOTAL
-
-Quantidade 2.219 2.219 2.219 6.657
-
-Despesa Corrente lO.ooo.oo lO.ooo.oo lO.ooo,oo 30.000,00
-
-Subtotal: lO.ooo.oo lO.ooo,oo lO.ooo,oo 30.000,00
-
-AÇáo: 4465 - REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DO ENSINO MEDIO - 60% Cód/Função: 12 - Educação Cód/Subfunção: 362 - Ensino Médio
-
-Produto: Profissional remunerado Unid. Medida: Pessoa Região: Estado
-
-Metas fíÉ icas 2021 2022 2023 TOTAL
-
-Quantidade 1.150 1.150 1.150 3.450
-
-Despesa Corrente lO.ooo,oo lO.ooo,oo lO.ooo.oo 30.000.00
-
-ell Clíejli'lérl (:A$Â CIVIL/DÃ'Í'L/LEGIGL,q"Í'lV< Ei '181{) } {)<1{)7{1'}/2(}2{ .72 :; }>Í:), 4
-
-Ação: 4466 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO MEDIO l NDIGENA - 40% Cód/Função: 12 - Educação Cód/Subfunção: 362 - Ensino Médio Tipo: Atividade Unid.Executou:17.101 SEED Mod
-
-Metas fíê icas 2021 2022 2023 TOTAL
-
-Quantidade 15 15 15 45
-
-Fonte: 145 - TRANSFERENCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
-
-Despesa Corrente lO.ooo.oo lO.ooo.oo lO.ooo.oo 30.000.00
-
-Subtotal: lO.ooo.oo lO.ooo.oo lO.ooo.oo 30.000,00
-
-AÇão: 4467 - REMUNERAÇÃO DO PESSOAL TÉCNICO ADMINISTRATIVO DO ENSINO MEDIO - 40%. Cód/Função: 12 - Educação Cód/Subfunção: 362 - Ensino Méd to
-
-Produto: Proflss ional remunerado Unid. Medida: Pessoa
-
-Metas fíé icas 2021 2022 2023 TOTAL
-
-Quantidade 345 345 345 1.035
-
-Le[ Gí€3111ér]a CÃS#: CIVIL/OÃTL/LEGISLA"ÍiV(.} 3( ] {$$)2 IE[ 'i8' ( ' (}<)07{1:3/2{>2].72 / })Ê:}, 5
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3618925 SEI 16101.000703/2021.72 / p9.6

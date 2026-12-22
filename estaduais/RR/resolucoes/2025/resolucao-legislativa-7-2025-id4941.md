@@ -13,38 +13,54 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 7, de 14 de maio de 2025
 
-@ @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. 007/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativ
 
-Autoriza a Escola do Legislativo Escolegis a realizar pai'cenas com empresas privadas para a oferta de cursos profissionalizantes e dá outras providências.
+RESOLUÇÃO LEGISLATIVA N. 007/2025.
 
-A ASSEMBLEIA LEGISLATIVA DE ROjiAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa: Art. I' Autorizar a Escola do Legislativo -- Escolegis, a celebra convénios, acordos de cooperaçãotécnica e parcerias com empresasprivadas, visando desenvolver programas de capacitação,treinamento e qualificação profissional, confomte as demandas técnicas identiâlcadas pelas partes envolvidas.
+Autoriza a Escola do Legislativo -
 
-**Parágrafo único.** Os convênios, acordos de cooperação técnica e parcerias deverão observar os princípios constitucionais da administração pública, assegurandolegalidade, impessoalidade,moralidade, publicidade e eficiência em todas as etapas.
+empresas privadas para a oferta de profissionalizantes e dá outras providências.
 
-Art. 2' Os termos de parceria, e demais instrumentos jurídicos previstos no art. I' desta resolução, deverão ser normalizados por meio de tempo próprio, contendo: 1 - objetivos e metas a serem alcançados;
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-11- prazos de execução e os responsáveis pelas ações;
+**Art. 1°** Autorizar a Escola do Legislativo - Escolegis, a celebrar convênios, acordos de cooperação técnica e parcerias com empresas privadas, visando desenvolver programas de capacitação, treinamento e qualificação profissional, conforme as demandas técnicas identificadas pelas partes envolvidas.
 
-\ 111- obrigações e responsabilidades das partes envolvidas;
+**Parágrafo único.** Os convênios, acordos de cooperação técnica e parcerias deverão observar os princípios constitucionais da administração pública, assegurando legalidade, impessoalidade, moralidade, publicidade e eficiência em todas as etapas.
 
-IV - critérios para avaliação dos resultados obtidos
+**Art. 2°** Os termos de parceria, e demais instrumentos jurídicos previstos no art. 1° desta resolução, deverão ser formalizados por meio de termo próprio, contendo:
 
-Art. 3' Na oferta de cursos proÊlssionalizantes deverão ser observados os seguintes critérios:
+1 - objetivos e metas a serem alcançados;
 
-1 - as vagas serão destinadaspara atender às demandasdas empre:;asprivadas solicitantes;
+II - prazos de execução e os responsáveis pelas ações;
 
-11 - as vagas remanescentespoderão ser abertas ao público, com seleção mediante critérios objetivos e divulgação ampla.
+III - obrigações e responsabilidades das partes envolvidas;
 
-**Parágrafo único.** A quantidade de vagas por curso será fixada por ato e}(pedido pela presidência da Escolegis.
+IV - critérios para avaliação dos resultados obtidos.
 
-Art. 4' A elaboração da programação dos cursos profissionalizantes será de competência da Escola do Legislativo.
+**Art. 3°** Na oferta de cursos profissionalizantes deverão ser observados os seguintes critérios:
 
-Art. 5' As despesasdecorrentes da execução desta resolução serão custeadascom recursos orçamentários próprios, podendo ser complementados conforme a necessidade.
+1 - as vagas serão destinadas para atender às demandas das empresas privadas solicitantes;
 
-Art. 6' Esta resolução legislativa entra em vigor na data de sua publicação.
+Il - as vagas remanescentes poderão ser abertas ao público, com seleção mediante critérios objetivos e divulgação ampla.
 
-Palácio Antânio Martins. 14 de maio de 2025 FRANCISCO ::E} !EHi:l=.=: DOSSANTOSHF:g%:I$ :!; SAMPA10:683:1F:Sãm"""'": Deputa8oiÊligLti1411iU g:($tPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
+**Parágrafo único.** A quantidade de vagas por curso será fixada por ato expedido pela presidência da Escolegis.
 
-Praça do Centro Cívico N9 202 Bairro - Centro - Fine l95) 3623 -- 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- Boa Vista - Roraima - Brasil - ALE-RRna internet: www:a!:rr:Êiav:br
+**Art. 4°** A elaboração da programação dos cursos profissionalizantes será de competência da Escola do Legislativo.
+
+**Art. 5º** As despesas decorrentes da execução desta resolução serão custeadas com recursos orçamentários próprios, podendo ser complementados conforme a necessidade.
+
+**Art. 6°** Esta resolução legislativa entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 14 de maio de 2025.
+
+FRANCISCO SATO PAO AZEISCO DOS DOS SANTOS Brasil - RF8, OU=Presencial, OU = 11825602000157, CN-FRANCISCO DOS
+
+SAMPAIO:683 Deputado 38DA SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima.
+
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+CEP: 69.300-000 - Boa Vista - Roraima - Brasil-ALE-RR na internet: www.al.rr.gov.br

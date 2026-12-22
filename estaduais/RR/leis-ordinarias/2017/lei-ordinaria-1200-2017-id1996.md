@@ -13,38 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.200, de 31 de julho de 2017
 
-AS8EM:Bl: ,lli:lA l..E(:ilSLA'!'aVAl:)(:) EST/\Do [)J: ltOliAI NdA .\itlazõitla: l)at.iititüiiio dus 13i':lsilcirtts' \f3SFNIB!..[H LEGISLIWf\@ DeROR#úl'!A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.200,DE 31 1)E JULHO DE 2017
+LEI N° 1.200, DE 31 DE JULHO DE 2017
 
-Cria o "l'rograma de Diagnóstico de TDAH" na itede de Escolas Públicas do
+Cria o "Programa de Diagnóstico de TDAH" na Rede de Escolas Públicas do Estado de Roraima e dá outras providências.
 
-Estado de Roraima e dá outras
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
-providências.
+**Art. 1°** Fica instituído o Programa de Diagnóstico de TDAH - Transtorno do Déficit de Atenção e Hiperatividade nas Escolas Pública de Roraima.
 
-O I'RESlIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suasatribuições legais, faz sabei' que o Plenário aprovou e ele, Deputado Jalser Renier Partilha, nos termos do $8' do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+**Art. 2º** A Secretaria Estadual de Educação e Desposto, treinará diretores, professores da rede pública, que atuam com as crianças cuja idade escolar, esteja dentro do parâmetro de Hiperatividade, através de parceria com a Secretaria Estadual de Saúde, que fornecerá profissionais especializados na área, tais como psicólogos, fonoaudiólogos e psiquiatra, para junto ao Setor Psicossocial da Secretaria de Educação e Desposto possam capacitar os professores da rede pública.
 
-Art. I' Fica instituído o Proglalna de Diagnóstico de TDAH - Transtorno do Déficit de Atenção e l-liperatividade nas Escolas Pública de Rorainla.
+**Art. 3°** Cada escola deverá oferecer pelo menos, um espaço, onde o profissional tenha condições de acompanhar a criança diagnosticada com TDAH.
 
-Art. 2' A Secretaria Estadual de Educação e Disposto, treinará diretores, prof'estores da rede
+**Art. 4º** No início do ano letivo, os professores, deverão observar os alunos, e encaminhá-los ao Setor de Orientação Educacional da escola ou Setor Psicossocial da SEED para início do acompanhamento.
 
-pública, que atuam com as crianças cuja idade escolar, estqa dentro do parâmetro de Hiperatividade, através de parceria com a Secretaria Estadua] de Saú(]e, que fornecerá profissionais especializados na área, tais como psicólogos, fonoaudiólogos e psiquiatra, parajunto ao Setor Psicossocial da Secretaria
+**Art. 5°** No ato da matrícula, os pais deverão avisar a escola, no caso do aluno já ter o diagnóstico de TDAH
 
-de Educação e Disposto possam capacitar os professores da rede pública.
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA
 
-Art. 3' Cada escola deverá oferecer pelo menos, uin espaço, onde o profissional tenha condições de acompanhar a criança diagnosticada com TDAH.
+"Amazónia: Patrimônio dos Brasileiros\*\* ASSEMBLELA LEGISLATIVA DE RORAIMA
 
-Art. 4' No início do ano letivo, os profcssorcs, deverão observar os alunos, ç encaminha-los ao Setorde Orientação Educacional da escolaou SetorPsicossocial da SEEDpara início do acompanhamento.
+**Art. 6** As despesas orçamentárias correrão por dotação própria.
 
-Art. 5' No ato da matrícula, os pais deverão avisar a escola, no caso do aluno.já ter o diagnóstico deTDAH.
+**Art. 7º** Esta Lei entra em vigor na data de sua Publicação.
 
-\ ,:. J A$SEME}LE]A ]l.EI(ltllS.LA'l'lVA1)(1)ESTAI)cl) l)E l<OliA[NtA .\itt;tzóiti:i: .f):ttiinlõniü (lc,s 1: ritsileiros' /:\:3SFMRI .Fh LEGISLAR'lVA DeRORAIMA
+Palácio Antônio Augusto Marins, O1 de agosto de 2017.
 
-**Art. 6** As despesasorçamentáriascorrerão por (dataçãoprópria.
+Deputado Estadual JALSER RENIER
 
-Art. 7" Esta Lei entra em vigor na data de sua Publicação.
-
-Palácio de agosto de 2017
-
-Deputado Presidenteda Assembleia
+Presidente da Assembleia Legislativa dó Estado de Roraima

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 868, de 16 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 868, DE 16 DE OUTUBRO DE 2012.
 
 Assegura ao consumidor o direito de saber, antes, durante a negociação e depois da compra, o valor dos impostos embutidos no preço do produto ou do serviço, e dá outras providências.

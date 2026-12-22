@@ -13,30 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.201, de 07 de maio de 2025
 
-07/05/25,15:01 SEI/GRR - 17386052 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Antazõilia: patrüllânio dos brasileiros"
+07/05/25, 15:01 SEI/GRR - 17386052 - Lei Ordinária
 
-LEI N' 2.201,DE 7 DE MAIO DE 2025
+Estado de Roraima
 
-Dispõe sobre a Revisão Geral Anual da remuneram;ãodos servidores públicos ativos do Tribunal de Contas do Estadode Roraima, e dá outrasprovidências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 2.201, DE 7 DE MAIO DE 2025.
 
-Art. I' Fica estabelecida, a partir de 01 de janeiro de 2025,a RevisãoGeralAnual dos servidorespúblicos ativos do Tribunal de Contas do Estado de Roraima, nos tenhas do art. 37, inciso X, da Constituição Federal, do art. 20-C, da Constituição do Estado de Roraima e da Lei Estadual 1.297, de 17 de janeiro de 2019, no importe de 4,83% (quatro vírgula oitenta e três por cento), referente ao exercício de 2024.
+Dispõe sobre a Revisão Geral Anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima, e dá outras providências.
 
-Art. 2' As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária do Tribunal de Contas do Estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio SenadorHélio Campos/RR, 7 de maio de 2025
+**Art. 1º** Fica estabelecida, a partir de 01 de janeiro de 2025, a Revisão Geral Anual dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima, nos termos do art. 37, inciso X, da Constituição Federal, do art. 20-C, da Constituição do Estado de Roraima e da Lei Estadual 1.297, de 17 de janeiro de 2019, no importe de 4,83% (quatro vírgula oitenta e três por cento), referente ao exercício de 2024.
 
-(assinatura elegi'õtltca) ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 2°** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária do Tribunal de Contas do Estado de Roraima.
 
-Documento assinadocletronicamcnte por Antonio Denarium, Governador do Estado de Roraima, em 07/05/2025, às 14:26, confomle Art. 5', Xlll, ''b", do Decret-oN' 27.971-E/2019
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do docul-nentopode ser conferida no endereço !!L111S;ZZ$Ê!:g:gQ]Ej21l/autenticar infomaando o código veriHicador 17367394 e o código CRC48817FIB.
+Palácio Senador Hélio Campos/RR, 7 de maio de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de i assinatura Roraima, em 07/05/2025, às 14:26, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367394 e o código CRC 48817F1B.
 
 13101.0001325/2025.25 17386052v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimiLweb&acao.origem=a rvore.visualiza r&id.documento=1 13085601&infra.sistem 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085601&infra\_sistem... 1/1

@@ -13,62 +13,102 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 350, de 26 de dezembro de 2024
 
-26/12/24,17:50 SEI/GRR - 15762749 - Lei Complementar
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõllia: património dos brasileiros"
+26/12/24, 17:50 SEI/GRR - 15762749 - Lei Complementar
 
-LEI COMPLEMENTAR N' 350,DE 26 DE DEZEMBRO DIE2024
+Estado de Roraima
 
-Dispõe sobre a alteração da Lei Complementar Estadual n' 205, de 13 de janeiro de 2013 e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
+
+LEI COMPLEMENTAR N° 350, DE 26 DE DEZEMBRO DE 2024.
+
+Dispõe sobre a alteração da Lei Complementar Estadual n° 205, de 13 de janeiro de 2013 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Façosaberque a Assembleia Legislativaaprovoue eu sancionoa seguinteLei Complementar
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-janeiro de 2013, confomie segue:alteradasas disposições da Lei Complementar EstzLdualn' 205, de 13 de
+**Art. 1º** Ficam alteradas as disposições da Lei Complementar Estadual n° 205, de 13 de janeiro de 2013, conforme segue:
 
-"Art. 14' [...]
+"Art. 14° [...] 1.]
 
-$ 4' São Orgãos Auxiliares do Ministério Públlico de Contas do Estado de Roraima: 1- DiretoriaGeral 11- Centro de Apoio Operacional
+**§ 4º** São Órgãos Auxiliares do Ministério Público de Contas do Estado de Roraima:
 
-a) Laboratório dc Engenharia -- LABEN; e
+I - Diretoria Geral;
 
-b) Laboratório de Saúde-- LABS.
+II - Centro de Apoio Operacional:
 
-lll - (1)rgãosde Apoio Administrativo
+a) Laboratório de Engenharia - LABEN; e
 
-a) Diretor de PlanejamentoInstitucional
+b) Laboratório de Saúde - LABS.
 
-b) Diretor de Depai'lamento;
+IIII - Órgãos de Apoio Administrativo:
 
-c) Diretor de DepartamentoProcessual;
+a) Diretor de Planejamento Institucional;
 
-d) Controladoria Intema; e
+b) Diretor de Departamento;
 
-e) Consultoria Jurídica
+c) Diretor de Departamento Processual;
 
-IV - Estagiários
+d) Controladoria Interna; e
 
-$ 5' O Centro de Apoio Operacional,juntamente com o Laboratório de Engenharia (LABEN). e o Laboratório de Saúde (LABS) gema
+e) Consultoria Jurídica.
 
-regulamentadosporsmeio CS resolução do Cona-falhoSuperior do Ministério Administrativo"(NR) \.,, assim colho os Orgãos de Apoio
+IV - Estagiários.
 
-na fomla da tabela em anexo. o C da Lei estadual n' 925, de 13 de setembro de 2012, passarser estruturado
+**§ 5°** O Centro de Apoio Operacional, juntamente com o Laboratório de Engenharia (LABEN) e o Laboratório de Saúde (LABS) serão regulamentados por meio de resolução do Conselho Superior do Ministério Público de Contas - CSMPC, assim como os Orgãos de Apoio Administrativo." (NR)
 
-sentido contrário. 3' Esta Lei entra em vigor na data de sua publicação, revogandc--seas disposições em
+**Art. 2°** O anexo C da Lei estadual n° 925, de 13 de setembro de 2012, passar ser estruturado na forma da tabela em anexo.
 
-Palácio Senador Hélio Campos/RR, 26 de dezembro de 2024
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em sentido contrário.
 
-jassincttura eletrõnica) ANTONIODENARIUNI Governador do Estado de Rolaiina
+Palácio Senador Hélio Campos/RR, 26 de dezembro de 2024.
 
-26/12/24. 17:50 SEI/GRR 15762749 - Lei Complementar
+(assinatura eletrônica) ANTONIO DENARIUM
 
-ANEXOI
+Governador do Estado de Roraima
 
-CODIGO CARGO nlIANT. ENCIMENTO MPC/DAS-5 DIRETORGERAL l R$ 26.693.23 MPC/DAS-4 CHEFE DE GABnqETE DO PROCURADOR-GERAL l R$ 16.051.42 MPC/DAS-4 DIRETOR DE PLANEJAMENTO INSTITUCIONAL l R$ 16.051.42 MPC/DAS-3 DIRETOR DE DEPARTAMENTO 6 R$ 13.661.01 MPC/DAS-3 DlliETOR DE DEPARTAMENTO PROCESSUAL l R$ 13.661.0] MPC/DAS-3 DIRETORDELABOliATORIODESAUDE l R$ 13.661.01 MPC/DAS-3 DlliETOR DE LABORATÓRIO DE ENGENHA]UA R$ 13.661.0] MPCn)AS-2 ASSESSORTECNICO DE PROCUliADOR 15 R$ 12.907.64 MPC/DAS-2 CONSULTOR.mRIDICO R$ 12.907.64 MPCH)AS-2 CONTROLADORINTERNO l R$ 12.907.64 MPC/DAS-2 ASSESSOR])ARLAMENTAR 2 R$ 12.907.64 MPCn)AS-2 ASSESSOR DE SEGURANÇA nqsTiTUcioNAL l R$ 12.907,64 qqHqqr)D T)F rí)\ATTlqTTATÁ n qr)rTAT MPC/DAS-2 4 UU bJh/ IL 1= URrAVa\RVaLql/4LVUvvXZLU A R$ 12.907.64 MPC/DAS-2 ASSESSORESPECIAL 19 R$ 12.907.64 MPC/DAS-2 CHEFEDEGABINETEDOPROCURADOR 4 R$ 12.907.64 MPC/DAS-2 ASSESSORESPECIAL DE ENGENHARIA 3 R$ 12.907.64 MPCn)AS-2 ASSESSORESPECIALDAAREADASAÜDE 3 R$ 12.907.64 MPC/DAS-2 CHEFEDEGABINETEDECORREGEDORIA R$ 12.907.64 MPC/DAS-2 CHEFEDEGABINETEDEOUVIDORIA R$ 12.907.64 MPC/DAS - l GERENTEDECONTABILIDADE R$ 6.075.50 MPC/DAS-l CHEFE DE CERIMONIAL 2 R$ 6.075.50 MPC/DAS-l ASSESSOR DE ACOMPANHAMENTO DE DECISÃO 3 R$ 6.075.50 MPCn)AS-l PREGOEIRO R$ 6.075.50 MPC/CCA-4 ASSESSOR ADMnvisTRATivoiv 17 R$ 4.964.48 MPC/CCA-4 ASSESSORDE TECNOLOGIA DA INFORMAÇÃO 3 R$ 4.964.48 MPC/CCA-3 ASSESSORADMINISTRATIVO lll 17 R$ 2.978.69 MPC/CCA-2 ASSESSORADMINISTRATIVO ll 11 R$ 1.932.46 MPC/CCA-] ASSESSORADMINISTjiATIVO l 1] R$ 1.588.64
+https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimi\_web&acao\_origem=arvore visualizarit dnrimantn=179727710id
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em26/12/2024,às 11:36, conformeArt. 5', Xlll, "b", do Decr-etoN' 27.971-E/2019.
+| 26/12/24, 17:50 | SEI/GRR - 15762749 - Lei Complementar |  |
+|---|---|---|
+|  | ANEXO I |  |
+| CODIGO | CARGO | QUANT. VENCIMENTO |
+| MPC/DAS-5 DIRETOR GERAL |  | 1 R$ 26.693,23 |
+| MPC/DAS-4 CHEFE DE GABINETE DO PROCURADOR-GERAL |  | 1 R$ 16.051,42 |
+| MPC/DAS-4 DIRETOR DE PLANEJAMENTO INSTITUCIONAL |  | 1 R$ 16.051,42 |
+| MPC/DAS-3 DIRETOR DE DEPARTAMENTO |  | 6 R$ 13.661,01 |
+| MPC/DAS-3 DIRETOR DE DEPARTAMENTO PROCESSUAL |  | 1 R$ 13.661,01 |
+| MPC/DAS-3 DIRETOR DE LABORATÓRIO DE SAUDE |  | 1 R$ 13.661,01 |
+| MPC/DAS-3 DIRETOR DE LABORATORIO DE ENGENHARIA |  | 1 R$ 13.661,01 |
+| MPC/DAS-2 ASSESSOR TÉCNICO DE PROCURADOR |  | 15 R$ 12.907,64 |
+| MPC/DAS-2 CONSULTOR JURIDICO |  | R$ 12.907,64 |
+| MPC/DAS-2 CONTROLADOR INTERNO |  | R$ 12.907,64 |
+| MPC/DAS-2 ASSESSOR PARLAMENTAR |  | R$ 12.907,64 |
+| MPC/DAS-2 ASSESSOR DE SEGURANÇA INSTITUCIONAL |  | R$ 12.907,64 |
+| MPC/DAS-2 ASSESSOR DE COMUNICAÇÃO SOCIAL |  | R$ 12.907,64 |
+| MPC/DAS-2 ASSESSOR ESPECIAL |  | 19 R$ 12.907,04 |
+| MPC/DAS-2 CHEFE DE GABINETE DO PROCURADOR |  | 4 R$ 12.907,64 |
+| MPC/DAS-2 ASSESSOR ESPECIAL DE ENGENHARIA |  | R$ 12.907,04 |
+| MPC/DAS-2 ASSESSOR ESPECIAL DA AREA DA SAUDE |  | R$ 12.907,04 |
+| MPC/DAS-2 CHEFE DE GABINETE DE CORREGEDORIA |  | 1 R$ 12.907,64 |
+| MPC/DAS-2 CHEFE DE GABINETE DE OUVIDORIA |  | R$ 12.907,64 |
+| MPC/DAS-1 GERENTE DE CONTABILIDADE |  | R$ 6.075,50 |
+| MPC/DAS-1 CHEFE DE CERIMONIAL |  | R$ 6.075,50 |
+| MPC/DAS-1 ASSESSOR DE ACOMPANHAMENTO DE DECISÃO |  | R$ 6.075,50 |
+| MPC/DAS-1 PREGOEIRO |  | R$ 6.075,50 |
+| MPC/CCA-4 ASSESSOR ADMINISTRATIVO IV |  | 17 R$ 4.964,48 |
+| MPC/CCA-4 ASSESSOR DE TECNOLOGIA DA INFORMAÇÃO |  | R$ 4.964,48 |
+| MPC/CCA-3 ASSESSOR ADMINISTRATIVO III |  | 17 R$ 2.978,69 |
+| MPC/CCA-2 ASSESSOR ADMINISTRATIVO II |  | 11 R$ 1.932,46 |
+| MPC/CCA-1 ASSESSOR ADMINISTRATIVO I |  | 11 R$ 1.588,64 |
+| sei |  | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+| assinatura |  |  |
+| eletranica |  | Roraima, em 26/12/2024, às 11:36, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. |
 
-A autenticidade do documento pode ser conferida no endereço!iU128;ZZsÊ!:u:ga3::brlja111el31ilçar informando o código veriHtcador.15734606e o código CRC79B02BCA. '
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15734606 e o código CRC 79B02BCA.
 
 13101.0003188/2024.82 15762749v5
+
+https://sei.rr.qov.br/sei/controlador.oho?acao=documento imnrimir wehlaran nrinomsaminto tenligardid

@@ -13,26 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.065, de 29 de outubro de 2024
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 2.065, DE 29 DE OUTUBRO DE 2024
+Estado de Roraima
 
-Institui a campanha permanentede combate à ímportunação sexual no transporte rodoviário intermunicipal comercial de passageiros no estado de Rora ima .
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou ct eu sanciono a seguinte Lei:
+LEI Nº 2.065, DE 29 DE OUTUBRO DE 2024.
 
-Art. le Institui, no âmbito do estado de Roraima, a campanha permanente contra a importunação sexual no transporte rodoviário intermunicipal comercial de passageiros.
+Institui a campanha permanente de combate importunação sexual transporte rodoviário intermunicipal comercial de passageiros no estado de Roraima.
 
-$ 1e Para efeitos desta Lei, entende-se como transporte rodoviário intermunicipal comercial aquele que atende ao deslocamento de passageiros entre os municípios roraimenses, com exceção ao serviço de transporte coletivo m etropo litano .
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 29 Será considerada importunação sexual todas as condutas tipí1940 s no 'título VI da parte especialdo Decreto-Lei nQ2.848, de 7 de dezembro
+**Art. 1º** Institui, no âmbito do estado de Roraima, a campanha permanente contra a importunação sexual no transporte rodoviário intermunicipal comercial de passageiros.
 
-Art. 2e Esta campanha, por meio de ações afirmativiis, educativas e preventivas, terá como objetivo:
+**§ 1º** Para efeitos desta Lei, entende-se como transporte rodoviário intermunicipal comercial aquele que atende ao deslocamento de passageiros entre os municípios roraimenses, com exceção ao serviço de transporte coletivo metropolitano.
 
-1 - combater qualquer tipo de violência realizada tanto no interior quanto no embarque e desembarque dos vetulos de transporte coletivo intermunicipal, protegendo a vida e a integridade de todos os passagcliros;
+**§ 2º** Será considerada importunação sexual todas as condutas tipificadas no Título VI da parte especial do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
 
-desestimular a violência contra a mulher
+**Art. 2º** Esta campanha, por meio de ações afirmativas, educativas e preventivas, terá como objetivo:
 
-lll garantir a segurança do serviço prestado em todo território estadual; e
+1 - combater qualquer tipo de violência realizada tanto no interior quanto no embarque e desembarque dos veículos de transporte coletivo intermunicipal, protegendo a vida e a integridade de todos os passageiros;
 
-H:::::..r;:l(El: =HB.=ãllH'.El::i :;~:
+II - desestimular a violência contra a mulher;
+
+IIi - garantir a segurança do serviço prestado em todo território estadual; e
+
+IV - promover campanhas educativas para estimular denúncias de assédio sexual por parte da vítima e conscientizar a população, passageiros e tripulantes dos veículos do transporte coletivo sobre a importância do tema.
+
+**Art. 3º** As empresas atuantes no transporte rodoviário intermunicipal comercial de passageiros deverão afixar adesivos dentro de suas dependências, bem como no interior dos veículos que circulam entre os municípios, contendo informações sobre o crime de importunação sexual e os números dos órgãos para denúncia, esclarecendo para todos os passageiros que os casos de assédio ou importunação sexual poderão ser imediatamente relatados aos motoristas.
+
+**Parágrafo único.** As empresas descritas no art. 1º desta Lei poderão adotar medidas, em parceria com o setor público ou privado e/ou organizações da sociedade civil que atuam na defesa dos direitos da mulher, para ofertar cursos de capacitação e treinamento para seus empregados a fim de orientar sobre como agir nos casos de importunação sexual.
+
+**Art. 4º** Em momento algum a vítima pode ser obrigada a efetivar notícia criminal, sendo informada de seus direitos da forma mais discreta possível e sem causar exposição desnecessária frente aos demais passageiros.
+
+**Art. 5º** A requerimento das autoridades competentes, caso existam, as imagens de câmeras de monitoramento, informações do GPS ou qualquer outra tecnologia, serão disponibilizadas para os órgãos competentes a fim de que possam colaborar com a elucidação do crime.
+
+**Art. 6º** O Poder Executivo poderá regulamentar esta Lei.
+
+**Art. 7º** Esta Lei entra em vigor após a data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 29 de outubro de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 29/10/2024, às assinatura eletrónica
+
+21:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14930638 e o código CRC 84731F95.
+
+13101.0002577/2024.91 15041100v2

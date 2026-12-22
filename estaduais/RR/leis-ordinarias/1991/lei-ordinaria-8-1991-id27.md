@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8, de 26 de agosto de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V
 
 / GOVERNO DO ESTADO DE RORAIMA
@@ -25,13 +27,13 @@ créditos Adicionais até o limite de Cr$ 47.950.328.000,00 (Quarenta e se te bi
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a Assembléia Legislativa do Estado aprovou, e eu sanciono a seguinte LEI:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir
 
 créditos suplementares a Lei Orçamentária Anual do Estado de Rorai ma, (Lei n2 005, de 28.12.90), até o limite de Cr$ 47.291.428.000,00 (Quarenta e sete bilhões, duzentos e noventa e um milhões, quatro centos e e vinte e oito mil cruzeiros) para atender a programação constante do Anexo I, nos valores ali indicados.
 
-**Art. 22** - Fica o Poder Executivo autorizado a abrir créditos especiais a Lei Orçamentária Anual do Estado de Roraima (Lei na 005, de 28.12.90), até o limite de Cr$ 658.900.000,00(Seis centos e cinqüenta e oito milhões e novecentos mil cruzeiros) para ^atender a programação constante no Anexo II, nos valores alíi indi içados.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir créditos especiais a Lei Orçamentária Anual do Estado de Roraima (Lei na 005, de 28.12.90), até o limite de Cr$ 658.900.000,00(Seis centos e cinqüenta e oito milhões e novecentos mil cruzeiros) para ^atender a programação constante no Anexo II, nos valores alíi indi içados.
 
-**Art. 32** - Os recursos necessários ao atendimento dos
+**Art. 3º** - Os recursos necessários ao atendimento dos
 
 créditos autorizados nos artigos anteriores correrão a conta pre
 
@@ -41,9 +43,9 @@ visto no art. 43, II e III da Lei n2 4.320, de 17.03.64.
 
 GOVERNO DO ESTADO DE RORAIMA
 
-**Art. 42** - Fica o Poder Executivo autorizado a abrir crédito suplementar, no decorrer do exercício financeiro de 1991, ate o limite de 50% (cinqüenta por cento) do total da despesja fixada nesta Lei, e vincular o valor de Cr$ 600.000.000,00 (Seiscentos milhões de cruzeiros) para abertura de crédito suplementar em favor da Assembléia Legislativa, fazendo uso dos recursos previs tos no art. 43, parágrafo 12, da Lei n2 4.320, de 17 de março de 1964.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir crédito suplementar, no decorrer do exercício financeiro de 1991, ate o limite de 50% (cinqüenta por cento) do total da despesja fixada nesta Lei, e vincular o valor de Cr$ 600.000.000,00 (Seiscentos milhões de cruzeiros) para abertura de crédito suplementar em favor da Assembléia Legislativa, fazendo uso dos recursos previs tos no art. 43, parágrafo 12, da Lei n2 4.320, de 17 de março de 1964.
 
-**Art. 52** - Esta LEI entrará em vigor na data de sua
+**Art. 5º** - Esta LEI entrará em vigor na data de sua
 
 publicação revogadas as disposições em contrário.
 

@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.851, de 27 de julho de 2023
 
-q8HãÊiilg ASSEMBLEIA LEGísi.Aviva DO ESTADO nE RORAiMA HliiRoraima LEIN'1.851,DE27DEJULHO DE2023
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Institui a Po]ítica Estadual de fornecimento gratuito de medicamentos formuladosde derivado vegetal à base de Canabidiol, em associação com outras substâncias Canabinóides, incluindo o Tetrahidrocanabidiol, em caráter de excepcionalidadepelo Poder Executivo nas unidades de saúde pública estadual e privada conveniada ao Sistema (Jnico de Saúde -- Sllx
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1\*1l Roraima sembleia Legislat • Poder do l
 
-Faço saber que a ASSEMBLEIA LEGISLATlyA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguintelei: Art. I' Fica instituída a Política Estadual de fomecimento gratuito de medicamentos de derivado vegetal à base de canabidiol, em associaçãocom outras substânciascanabinóides. incluindo o tetrahidrocanabidiol, em caráter de excepcionalidadepelo Poder Executivo nas unidades de saúde pública estadual e privada conveniada ao Sistema Único de Saúde -- SUS.
+LEI N° 1.851, DE 27 DE JULHO DE 2023
 
-Art. 2' A Política instituída tem como objetivo adequara temática do uso da cannabis medicinal aos padrões de saúdepública estadual, mediante a realização de estudos e referências intemacionais visando o fomecimento e acesso aos medicamentos de derivado vegetal à base de canabidiol,em associaçãocom outras substânciascanabinóides, incluindo o tetrahidrocanabidiol aos pacientesportadoresde doençasque comprovadamente o medicamento diminua as consequênciasclínicas e sociais dessaspatologias.
+Institui a Política Estadual de fornecimento gratuito de medicamentos formulados de derivado vegetal à base de Canabidiol, em associação com outras substâncias Canabinóides, incluindo Tetrahidrocanabidiol, em caráter de excepcionalidade pelo Poder Executivo nas unidades de saúde pública estadual e privada conveniada ao Sistema Único de Saúde - SUS.
 
-**Parágrafo único.** São objetivos específicos desta política
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-1 - diagnosticare tratar pacientesGuio tratamentocom a cannabismedicinal possua eficácia ou produção científica que incentive o tratamento;
+**Art. 1º** Fica instituída a Política Estadual de fornecimento gratuito de medicamentos de derivado vegetal à base de canabidiol, em associação com outras substâncias canabinóides, incluindo o tetrahidrocanabidiol, em caráter de excepcionalidade pelo Poder Executivo nas unidades de saúde pública estadual e privada conveniada ao Sistema Unico de Saúde - SUS.
 
-11 - promover políticas públicas de debate e fomecimento de informação a respeito do uso da medicina canábica através de palestras, audiências públicas, fóruns, simpósios, cursos de capacitaçãode gestorese demais atos necessáriospara o conhecimentogeral da população acerca da cannabis medicinal, realizando parcerias público - privadas com entidades, de preferência sem ülns lucrativos.
+**Art. 2º** A Política instituída tem como objetivo adequar a temática do uso da cannabis medicinal aos padrões de saúde pública estadual, mediante a realização de estudos e referências internacionais visando o fornecimento e acesso aos medicamentos de derivado vegetal à base de canabidiol, em associação com outras substâncias canabinóides, incluindo o tetrahidrocanabidiol aos pacientes portadores de doenças que comprovadamente o medicamento diminua as consequências clínicas e sociais dessas patologias.
 
-Art. 3' Somente será realizado o fomecimento de medicamentos à base de canabidiol com concentraçãomáxima de tetrahidrocanabidiolautorizado pela Agência Nacional de VigilânciaSanitária-- ANVISA.
+**Parágrafo único.** São objetivos específicos desta política:
 
-Art. 4' O Poder Executivo regulamentará a presente lei no que for necessário, implantando suasdiretrizes, podendo contar com a participação de técnicos e representantesde associaçõessem fins lucrativos de apoio e pesquisa à cannabis e de associaçõesrepresentativas de pacientes.
+1 - diagnosticar e tratar pacientes cujo tratamento com a cannabis medicinal possua eficácia ou produção científica que incentive o tratamento;
 
-@ $!! ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAiMA llliit!: =eelrna
+II - promover políticas públicas de debate e fornecimento de informação a respeito do uso da medicina canábica através de palestras, audiências públicas, fóruns, simpósios, cursos de capacitação de gestores e demais atos necessários para o conhecimento geral da população acerca da cannabis medicinal, realizando parcerias público - privadas com entidades, de preferência sem fins lucrativos.
 
-Art 5' Esta lei entrará em vigor na data de sua publicação.
+**Art. 3°** Somente será realizado o fornecimento de medicamentos à base de canabidiol com concentração máxima de tetrahidrocanabidiol autorizado pela Agência Nacional de Vigilância Sanitária - ANVISA.
 
-Palácio Antânio Martins, 27 de julho de 2023
+**Art. 4°** O Poder Executivo regulamentará a presente lei no que for necessário, implantando suas diretrizes, podendo contar com a participação de técnicos e representantes de associações sem fins lucrativos de apoio e pesquisa à cannabis e de associações representativas de pacientes.
 
-SAMPAIO Estado de Roraima
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 69.201-380 - Boa 5CA Vista Visa - Roraima - Brasil - Site: https://al.rr.leg.br
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa — O foder do povo
+
+**Art. 5°** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 27 de julho de 2023.
+
+residente da AssembleiA Legislativa do Estado de Rorain
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

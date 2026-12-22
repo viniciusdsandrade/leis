@@ -13,28 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.951, de 08 de março de 2024
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.951, DE 8 DE MARÇO DE 2024
+-
 
-Obriga o aeroporto do Estado a fixar placas contendo nformação a respeito dos direitos do usuário em caso de atraso e cancelamento de voos.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. le Ficao aeroporto do Estado de Roraimaobrigado a fixar placas contendo informação a respeito dos direitos do usuário em caso de atraso e cancelamento de voos.
+LEI Nº 1.951, DE 8 DE MARÇO DE 2024.
 
-**Parágrafo único.** A placa de que trata o caput deste artigo deverá sêf legívele colocada em locais de fácil visualização.
+Obriga o aeroporto do Estado a fixar placas contendo informação a respeito dos direitos do usuário em caso de atraso e cancelamento de voos.
 
-Art. 2e O descumprimento do disposto nesta Lei sujeitará o infrator a multa de 300 UFERRs(trezentas Unidades Fiscais do Estado de Roraima), cobrada em dobro a cada período de sessenta dias, se mantida a irregularidade
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3QEsta Lei entra em vigor na data de sua publicação produzindo seus efeitos no prazo de sessenta dias.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-PalácioSenador Hélio Campos/RR, 8 de março de 2024
+**Art. 1º** Fica o aeroporto do Estado de Roraima obrigado a fixar placas contendo informação a respeito dos direitos do usuário em caso de atraso e cancelamento de voos.
 
-(assinatura eletrânlca) ANTONIO DENARIUM Governador do Estado de Roraima
+**Parágrafo único.** A placa de que trata o caput deste artigo deverá ser legível e colocada em locais de fácil visualização.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/03/2024,às 16:48, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+**Art. 2º** O descumprimento do disposto nesta Lei sujeitará o infrator a multa de 300 UFERRs (trezentas Unidades Fiscais do Estado de Roraima), cobrada em dobro a cada período de sessenta dias, se mantida a irregularidade.
 
-A autenticidadedo documento pode ser conferida no endereço httDsl#se!.n.:ciov.br/autenticar informando o código verificador 11936172 e o código CRC0370B622.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos no prazo de sessenta dias.
+
+Palácio Senador Hélio Campos/RR, 8 de março de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 08/03/2024, às ass natura eletrónica 16:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+0E 13101 A0002720004 15/na 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11936172 e o código CRC 0370B622.
 
 13101.0000373/2024.15 12002143v2
+
+6612401 0000272302416{Aæ

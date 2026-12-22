@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.170, de 04 de abril de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ":Amazônia: PatomônI0 dos Brasileiros.' ASSEMBI FIA
 
 LEI N° 1.170 DE 04 DE ABRIL DE 2017.

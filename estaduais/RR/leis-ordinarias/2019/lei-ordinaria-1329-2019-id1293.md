@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.329, de 31 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLELA LE(:+lS. TIVE 1)(:) ESTAI)(:) 1)E R(:):ltAIMA \ itt-iiltõHio dos [ ntsi]eii'oH'
 
 LEI N' 1.329, DE 31 DE JULHO DE 2019

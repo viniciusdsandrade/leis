@@ -13,24 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.843, de 12 de julho de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.843, DE 12 DE JULHO DE 2023
+Estado de Roraima
 
-Dispõe sobre a Revisão Geral Anual, no Exercício de 2023. para as remunerações, salários, subsídios, proventos e pensões dos servidores, civis e militares, ativos, inativos e pensionistas da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.843, DE 12 DE JULHO DE 2023.
 
-Art. le Em cumprimento ao art. 37, incisoX, da Constituição da República,e do art. 20-C da Constituiçãodo Estado,fica concedidaa revisãogeral anual, para o Exercíciode 2023, no percentual de 5,79% (cinco inteiros e setenta e nove centésimos por cento), aplicável às remunerações, salários, subsídios, proventos e pensões dos servidores civis e militares, ativos e inativos e pensionistas, no âmbito da administração direta, autárquica e fundacional do Poder Executivo do Estado de Roraima.
+Dispõe sobre a Revisão Geral Anual, no Exercício de 2023, para as remunerações, salários, subsídios, proventos e pensões dos servidores, civis e militares, ativos, inativos e pensionistas Administração Autárquica Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
 
-**Parágrafo único.** O disposto no capot deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionadose de função de confiança.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2g As despesas resultantes da aplicaçãodesta Lei correrão à conta das dotações próprias das Unidades Orçamentárias, consignadas no Orçamento do Poder Executivo, da Administração Pública Estadual Direta e Indireta.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3P Esta Lei entra em vigor na data de sua publicação, com efeitos a partir de IQ dejulho de 2023.
+**Art. 1º** Em cumprimento ao art. 37, inciso X, da Constituição da República, e do art. 20-C da Constituição do Estado, fica concedida a revisão geral anual, para o Exercício de 2023, no percentual de 5,79% (cinco inteiros e setenta e nove centésimos por cento), aplicável às remunerações, salários, subsídios, proventos e pensões dos servidores civis e militares, ativos e inativos e pensionistas, no âmbito da administração direta, autárquica e fundacional do Poder Executivo do Estado de Roraima.
 
-PalácioSenador Hélio Campos/RR, 12 de julho de 2023
+**Parágrafo único.** O disposto no caput deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança.
 
-l.assinatura eletrõnica\ ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** As despesas resultantes da aplicação desta Lei correrão à conta das dotações próprias das Unidades Orçamentárias, consignadas no Orçamento do Poder Executivo, da Administração Pública Estadual Direta e Indireta.
 
-Lel Ordirlárl (;Â$A CIVIL./DÀTL/LEGISLA'í]vO $jí326105 $E! ]310q .OOü126$/2<)23.89/ Pg. l
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, com efeitos a partir de 1º de julho de 2023.
+
+Palácio Senador Hélio Campos/RR, 12 de julho de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9326105 SEI 13101.0001265/2023.89/ pg. 1 sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 12/07/2023, às assinatura eletrónica
+
+10:02, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9275653 e o código CRC 74CBE7D7.
+
+13101.0001265/2023.89 9326105v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9326105 SEI 13101.0001265/2023.89 / pg. 2

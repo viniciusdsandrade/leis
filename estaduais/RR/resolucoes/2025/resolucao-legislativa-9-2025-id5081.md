@@ -13,24 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 9, de 30 de setembro de 2025
 
-@ ASSEMBI.EiA LEGiSI,ATavA DO ESTADO DE RORAIMA M:ãl j:oraim.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. 009/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA il Roraima Assembleia Legislativa
 
-Estabelece a filiação da Assiembleia Legislativa do Estado de Roiaima - ALE/RR à União Nacional dos Legisladores de Legislativos Estaduais - Unale, bem como prevê o repassede contribuições a esta entidade de representação de classe.
+RESOLUÇÃO LEGISLATIVA N. 009/2025.
 
-A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte R.:solução Legislativa:
+Estabelece a filiação da Assembleia Legislativa do Estado de Roraima - ALE/RR à União Nacional dos Legisladores de Legislativos Estaduais - Unale, bem como prevê o repasse de contribuições esta entidade de representação de classe.
 
-Art. I' A Assembleia Legislativa do Estado de Roraima - ALE/RR, por esta Resolução, passaa integrar, na condição de associada,o quadro da União Nacional dos Legisladores e Legislativos Estaduais -- Unale, entidade privada sem Hlnalidade llucrativa de representação das Assembleias Legislativas Estaduais, portadora do (:NPJ n. 00.627.992/0001-81.
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução
 
-Art 2' Enquanto perdurar a filiação a que se refere o art. I', a As:;emblema Legislativa do Estado de Roraima, contribuirá mensalmentecom a Unale, com o montante referente a 1,5% (um e meio por cento) sobre o valor alcançado pela soma dos subsídios de todos os parlamentares do Poder Legislativo Estadual, repasseeste que se fará a título de contribuição ordinária destinadaao custeio e manutençãoda entidade representativa. $ 1' A Assembleia Legislativa do Estado de Roraima também repassará:.quando necessário,contribuições extraordinárias para custear projetos, programas, cona:ressoae conferências geridos pela Unale, aos quais venha a aderir por instrumento próprio. 9 2' O valor das contribuições extraordinárias citadas no $1' será fixado pela Unale conforme seu estatuto e definido nos projetos, programas, congressos ou conferências que submeter à faculdade de adesão dos seus filiados. $ 3' A contribuição inencíonadano caput não fica vinculada a uln valor específico, sendo que, em caso de atualizações futuras do subsídio dos parlarnlentares, basta apenas que os valores soam .atualizados.
+**Art. 1º** A Assembleia Legislativa do Estado de Roraima - ALE/RR, por esta Resolução, passa a integrar, na condição de associada, o quadro da União Nacional dos Legisladores e Legislativos Estaduais - Unale, entidade privada sem finalidade lucrativa de representação das Assembleias Legislativas Estaduais, portadora do CNPJ n. 00.627.992/0001-81.
 
-Art. 3' As despesas decorrentes da execução desta resolução correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.
+**Art. 2°** Enquanto perdurar a filiação a que se refere o art. 1°, a Assembleia Legislativa do Estado de Roraima, contribuirá mensalmente com a Unale, com o montante referente a 1,5% (um e meio por cento) sobre o valor alcançado pela soma dos subsídios de todos os parlamentares do Poder Legislativo Estadual, repasse este que se fará a título de contribuição ordinária destinada ao custeio e manutenção da entidade representativa.
 
-Art. 4' Esta resolução entra em vigor na data da sua publicação, com efeitos a partir de ] 8 de setembro de 2025.
+**§ 1º** A Assembleia Legislativa do Estado de Roraima também repassará, quando necessário, contribuições extraordinárias para custear projetos, programas, congressos e conferências geridos pela Unale, aos quais venha a aderir por instrumento próprio.
 
-Pa[ácio Ant6nio Martins, 30 de setembro (]e 2025
+**§ 2º** O valor das contribuições extraordinárias citadas no §1° será fixado pela Unale conforme seu estatuto e definido nos projetos, programas, congressos ou conferências que submeter à faculdade de adesão dos seus filiados.
 
-! / /
+8 3º A contribuição mencionada no caput não fica vinculada a um valor específico, sendo que, em caso de atualizações futuras do subsídio dos parlamentares, basta apenas que os valores sejam atualizados.
 
-Presidente dlll:ll;;ll{ SOLnmO SAMPAIOde Roraima. Praça do Centro Cívico N9 202 - BaírroÇ Centro - Fone (95) 3623 -- 1395 - Telefax: (95) 3623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasil- ALE-RRna internet: www.al.rr.gov.br
+**Art. 3°** As despesas decorrentes da execução desta resolução correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.
+
+**Art. 4°** Esta resolução entra em vigor na data da sua publicação, com efeitos a partir de 18 de setembro de 2025.
+
+Palácio Antônio Martins, 30 de setembro de 2025.
+
+Deputad • SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima.
+
+Praça do Centro Cívico N° 202 - Bairro Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 36, de 12 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazónia: Património dos Brasilriros ASSEMELHA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 036, DE 12 DE NOVEMBRO DE 2014.

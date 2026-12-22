@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 10, de 30 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE
 
 14) / i
@@ -33,9 +35,9 @@ DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 14** L, itui o Regime Juridico dos PI Civis do Estado excetuadas as. oategor. cional, eNem reger-se por estatuto
 
-Art. 2Q Para os efeitos desta Lei, servidor é legalmente invostida em cargo público.
+Art. 2º Para os efeitos desta Lei, servidor é legalmente invostida em cargo público.
 
-Art. 3Q - Cargo público e criado por Lei, em número certo, com denominaçe , consistindo em conjunto de atribui çdes e responsabilidades cometidas a um servidor, mediante retr buição pecuniária paga pelos cofres públicos. § IQ - Os cargos públicos. estaduais c todos os brasileiros que preencham os requisitos legais investidura, são de provimento efetivo e em comissão.
+Art. 3º - Cargo público e criado por Lei, em número certo, com denominaçe , consistindo em conjunto de atribui çdes e responsabilidades cometidas a um servidor, mediante retr buição pecuniária paga pelos cofres públicos. § IQ - Os cargos públicos. estaduais c todos os brasileiros que preencham os requisitos legais investidura, são de provimento efetivo e em comissão.
 
 § 2Q - On cargos em comissão, de livre nomeação e exoneração, não seráo organizados oro carre:
 

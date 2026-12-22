@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 376, de 26 de junho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA 1 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" gj «O
 
 LEI N.a 376 DE 26 DE JUNHO DE 2003. |

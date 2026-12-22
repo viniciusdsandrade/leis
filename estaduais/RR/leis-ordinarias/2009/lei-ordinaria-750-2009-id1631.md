@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 750, de 20 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
 
 LEIN°750 DE 20 DE NOVEMBRO DE 2009. "Inclui testes para detecção do HTV e da sífilis g nos exames pré-natais edá outras providências." j

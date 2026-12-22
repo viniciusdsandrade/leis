@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.364, de 18 de dezembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGTSLATTVA D(:) ESTAR)o r)E RoRA:rMA '\iniizõnia : Patrhnânio (los Brasileiros'
 
 LEGISLATIVA

@@ -13,30 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.693, de 23 de junho de 2022
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N'l.Lq3,nE z3 DEJUNHODE2022.
+Estado de Roraima
 
-Denomina o Centro de Especialidades Médicas de Rorainópolis e dá Dumas providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+LEI Nº1.693, DE 35 DE JUNHO DE 2022.
 
-Art. I' O Centro de EspecialidadesMédicas, situadono município de Rorainópolis, passa a ser Centro de EspecialidadesMédicas Dr. Alceste Madeira de Almeida.
+Denomina o Centro de Especialidades Médicas de Rorainópolis e dá outras providências.
 
-Art. 2' A Secretariade Estado da Saúdedeverá promover a sua identificação, mediante aüxaeãa deplaca na q ual conste a denominaçãoatribuída ao prédio público e a identificação destalei. lã
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta lei entrará em vigor na data de sua publicação. =
+**Art. 1°** O Centro de Especialidades Médicas, situado no município de Rorainópolis, passa a ser denominado Centro de Especialidades Médicas Dr. Alceste Madeira de Almeida.
 
-PalácioSenador HéliocamnosilRtk==;:ç=#g=.1:ã;l:l11ãlii'ã;202&. = ?
+**Art. 2º** A Secretaria de Estado da Saúde deverá promover a sua identificação, mediante afixação de placa na qual conste a denominação atribuída ao prédio público e a identificação desta lei.
 
-{h illn urn e! l 6nim) ., /
+**Art. 3°** Esta lei entrará em vigor na data de sua publicação.
 
-etN]'QN10»BM$,RlilgW \
+Palácio Senador Hélio Campos/RR 23- de junho de 2023.
 
-Govemador do Estado de Roraima 528ãÊ$7v5
+(assinatura eletrônica) ANTONIO DENARIUM
 
-i:4 l.LJ ..J
+Governador do Estado de Roraima
 
-=1
-
-B
+13101.0002327/2022.99 5282897v5

@@ -13,42 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 2, de 10 de junho de 1994
 
-EMENDA CONSTITUCIONAl 002/94
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Dá Nova Redação a Artigos, Iricj&os e Parágrafos da COnstituição Estadual"
+BABAS
 
-A MESA DA ASSEMBL'IA LEGISLATI\TA DO ESTADO DE RORAIMA, nos termos do § 32 do Art. 39 da Constjtujç
+Assembeia Legislativa NIZAÇÃO EO ESTADO
 
-Emenda ao texto constjiucjoiial. Estadual, promulga a seguj
+EMENDA CONSTITUCIONAL 002/94
 
-Art. iç O dispositivo da COnstituição Estadual abaixo enum(;t(Jo passa a vigorar com a seguinte alteração.
+"Dá Nova Redação a Artigos, Incisos e Parágrafos da Constituição Estadual"
 
-Art. 33
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 30 do Art. 39 da Constituição Estadual, promulga a seguinte
 
-III - julgar as contas do Tribunal de Contas do Estado, (lo Tribunal de Justiça e do Ministério Público". cki
+Emenda ao texto constitucional:
 
-**Art. 22** - São acrescentados ao art. 33 incisos, IV e V, da Constjtujç0 os euit; renumerando\_se os demais. Art. 33 -.........................................
+**Art. 1º** dispositivo da Constituição Estadual abaixo enumerado passa a vigorar com a seguinte alteração.
 
-IV - julgar as contas do Poder Legislativo apresçntatkts ohrigatoriameute pela Mesa".
+"Art.33-........
 
-V - julgar anualmente as contas prestadas pelo Goverr,:1(Jr do Estado e apreciar os relatórios sobre a execução (los i)lanos de governo". Art. 32 - O dispositivo da Constituição Estadual abaixo enumerado a VigOra com a seguinte alteração. prss
+julgar contas Tribunal de Contas do Estado, Tribunal de Justiça e do Ministério Público". Qu
 
-Art. 49
+**Art. 2º** - São acrescentados ao art. 33 da Constituição os seguintes incisos, IV e V, renumerando-se os demais.
 
-**Parágrafo único** - Compete ao Tribunal de Contas do Estad): 1 - apreciar as contas prestadas anualflienj(e pelo (overnador de - Estado e pelo Presjdef(e da Assembléia Legislativa mtJi: parecer prévio que deverá ser elaborado em sessenta dLis a contar de seu recebjnento" 11 - 75, art. as demais competênicias, no que couber, na conforrnítJ,je do da Constitujço Federal".
+"Art. 33 - do Poder Legislativo apresentadas
 
-hIL
+obrigatoriamente pela Mesa".
 
-mim,Eu ".H,.85.aoP~ -m,
+V - julgar anualmente as contas prestadas pelo Governador do
 
-**Art. 49** - Esta Emenda Constitucional entra em vigor na data de sua publicação.
+e apreciar os relatórios sobre a execução dos planos de governo".
 
-Palácio Antônio Martins, em 10 de junho de 199l
+**Art. 3º** - O dispositivo da Constituição Estadual abaixo enumerado passa a vigorar com a seguinte alteração.
 
-à
+"Art. 49 -
 
-7 4jJ Deputado A1rtnht8nj zoligo 1/à Presjdentd
+Parágrafo Único Compete ao Tribunal de Contas do Estado:
 
-Deputado Herbson Jairo 1 iro Bantim 1Q Secr'etário/\
+I - apreciar as contas prestadas anualmente pelo Governador de Estado e pelo Presidente da Assembléia Legislativa mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento".
 
-Deputado Ramiro J Txer 29 Secr- tário
+II - as demais competências, no que couber, na conformidade do Art. 75, da Constituição Federal".
+
+Assembleia Legislativa A DEUS O UNVERSE A NEM 10 HOMEM A O CAMIRACIO E O ESTA
+
+**Art. 4º** - Esta Emenda Constitucional entra em vigor na data de publicação.
+
+Palácio Antônio Martins, em 10 de junho de 1994
+
+Deputado Airton Antônio Soligo
+
+Presidente
+
+Deputado Herbson Jairo Ribeiro Bantim
+
+1º Secretário/|
+
+Deputado Ramiro Jose Teixeira e si
+
+29 Secretário

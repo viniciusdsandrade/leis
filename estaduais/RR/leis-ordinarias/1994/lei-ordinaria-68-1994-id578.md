@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 68, de 18 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^liijfír^!• Vfí•li;' /'f^™?!1;^^^ \*ií-: •';^';'Sí-^••"-•-~t^"' ••.-"\*' ' •'• -^ ;-rrV
 
 >•\* - ,; u y 94 ^ f p o- hx , GOVERNO DO ESTADO DE RORAIMA. .:.:r^; ^bal

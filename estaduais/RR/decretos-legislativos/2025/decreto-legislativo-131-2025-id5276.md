@@ -13,28 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 131, de 18 de dezembro de 2025
 
-@ @gl ASSEMBLEIA LEGisLATIvA oo ESTADO OE RORAiMA ll.:ãi ===ielm=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEG{SLATiVON.131/2025
+ARIA REATORA DO ASTADO OKHUKAM (E) Roma
 
-Concede a comenda Orgulho de Roraima às pessoasque i!!dica e dá outras providências.
+DECRETO LEGISLATIVO N. 131/2025
 
-A ASSEl\IBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fa2:saberquco Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, às pessoasindicadas:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Sgt. Ana Pauta Mendonça Sirva;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas indicadas:
 
-11- Sr. Renal Greski;
+I - Sgt. Ana Paula Mendonça Silva;
 
-ITT- Ten. Abel do Espírito Santo Dias
+II - Sr. Renan Greski;
 
-Art. 2' A Mesa Diretora tomará as providências necessáriaspara a naalizaçãode SessãoEspecial para entrega da comenda constante do presente instnimento nonnativo.
+II1 - Ten. Abel do Espírito Santo Dias.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora tomará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 18 de dezembro de 2025
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCISCO[)OS Assinado de forma digital por SANTOS FRANCISCOOOS SANTOS SAhaPAI0:68371764200 SAM PAIO:68371 7642 D.das: 2026.02.05 16:14:06 00-04'00' Deputado Estadual SOLDADO SAMIPAIO Presidente da Assctnbleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 18 de dezembro de 2025.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Baa Vista Roraima -- Brasi]. Fone (95) 4009-5500/550] ALE-RR na intemet: https://al.rr.lee.br/
+FRANCISCO DOS Assinado de forma digital p SANTOS •RANCISCO DOS SANTO SAMPAIO:68371764200
+
+SAMPAIO:683717642 Dados: 2026.02.05 16:14:06
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

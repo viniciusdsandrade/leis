@@ -13,44 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 101, de 26 de outubro de 1995
 
-Esr;. ;.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-oo<i L/'—~ D > "\*•' 95 £9 £ 5 03 GOVERNO DO ESTADO DE RORAIMA j »•> >> - — •-• - -\_<~-: LEIN0 101/95 DE 26 DE OUTUBRO DE 1995.
+ESTAR E RORAIMA
+
+001052 = 95 29 = 5 03
+
+GOVERNO DO ESTADO DE RORAIMA LEIN° 101/95 DE 26 DE OUTUBRO DE 1995. PROTOCOLO GERAL
 
 "Dispõe sobre reajuste aos servidores públicos estaduais".
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a AssembléiaLegislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. Io - Os reajustes concedidos aos servidores públicos estaduais efetivos ou comissionados, de todos os poderes, serão remetidos à Assembléia Legislativa para apreciação, obedecida a disponibilidade de recursos financeiros e orçamentários do Estado.
+**Art. 1°** - Os reajustes concedidos aos servidores públicos estaduais efetivos ou comissionados, de todos os poderes, serão remetidos à Assembléia Legislativa para apreciação, obedecida a disponibilidade de recursos financeiros e orçamentários do Estado.
 
-**Art. 2o** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3o- Revogam-se a disposiçõesem contrário.
+**Art. 3°** - Revogam-se a disposições em contrário.
 
 Palácio Senador Hélio Campos - RR, 26 de outubro de 1995.
 
-Governador doEstado de Roraima
+NEUDO RIBEIRO CAMPOS Governador d6 Estado de Roraima
 
-•\_ i V v,
+ANTE CAR 00 C:107C0
 
-•'' ' \ ! I /'•
+i.5 "ondeses
 
-:..í',t'::.' iíj^S il'„'^'.;
+2c: 20200g 200812m cos oMopo cagcni0 ..":
 
-. '^.litiíl^i, f-
-
-r..\_) Oi:'V.M.'-vt;
-
-JiJíi .!••?:í."v"Vii..-.j .•iUi'->:;.'M.-.;)
-
-í:v;íi.í<'Íí;-j..' i;ií.;o:riW?.Á 5 .::>;: ff; :..fí Lt- :• >•••>!•.).••. ' t ,.l.\*-Aí • -y :.;»" ;-!< .;-.i ;,;.i:ljí;.
-
-:.•!: í:Oh;';jfi':;ii.:.:i'iO i í!0:!.."!r;!.H .:'02-Iü:r:!'l Ò 0bãhll'ínhr(j.--\b ü i^v/t.-ijvío
-
->fi;M.'Cíi?q ;:;(;• :vrt í,;.»h jiíí a^tv tm siísíü -oJ íiu::>- "!,:
-
-.0 :":'•'.•.'•\0'' .';"!':.' #V.!:.'''; •'•:;•.:.: ú '„?•-.''i"í.-.?{-' >•
-
-r—-
-
-\ ^ X .^
+1000C00 A 00016088100093 obdco

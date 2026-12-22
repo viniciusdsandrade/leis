@@ -13,66 +13,80 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.128, de 07 de março de 2025
 
-Estado de Roraima ''Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-REPUBLiQUE-SE, por erro material, a Lei n9 2.128, de 7 de fevereiro de 2025
+Estado de Roraima
 
-LEI Ne 2.128, DE 7 DE MARÇO DE 2025
+"'Amazônia: patrimônio dos brasileiros"
 
-Institui Diretrízes de Fomento às Feira.s;l iterárias e Fee+ivai' deLivros noestadodeRoraima. '' '' ---'' -'--''--a-=
+REPUBLIQUE-SE, por erro material, a Lei n° 2.128, de 7 de fevereiro de 2025.
 
-O GOVERNADOR DO ESTADO DE RORAIMA: :;:
+LEI Nº 2.128, DE 7 DE MARÇO DE 2025.
 
-seguinte Lei: Faço saber que a Assembleia Legislativa aprovou e! eu sancionou:a
+Institui Diretrizes de Fomento às Feiras Literárias e Festivais de Livros no estado de Roraima.
 
-Fes.tivais do Livro 2e São objetivos das Diretrizes de Fomento às Fcliras Lkerárias e
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono seguinte Lei:
 
-1- promover o acesso do público ao livro, à lehura e à lit:eratura.
+**Art. 1º** Ficam instituídas as Diretrizes de Fomento às Feiras Literárias e Festivais do Livro no estado de Roraima, com a finalidade de coordenar e desenvolver atividades que valorizem a continuidade da cultura literária, elevando e aprofundando o seu nível profissional, social e econômico.
 
-11- aumentar a circulação de autores e ampliar a bibliodiversidade;
+**Parágrafo único.** Esta Lei tem por objetivo apoiar e impulsionar as atividades artísticas e culturais relacionadas às Feiras e Festivais Literários nos Municípios do Estado, visando a garantir o enfrentamento das dificuldades de manutenção e as estruturas necessárias para o seu funcionamento.
 
-livros e outroslslup gera de las pessoas com deficiência oportunidades de acessar
+EE
 
-IV - estimular o hábito da lekura entre os munc-;--- -.:... - ~ uiversiaaaecultural, degênero edeetnia; ' ''' -- -'-' -u --'-'iblç=, vlsdrlao a
+**Art. 2º** São objetivos das Diretrizes de Fomento às Feiras Literárias e Festivais do Livro:
 
-VI fortalecer e promover a sustentabilidade ecoinâmica da cadeia produtiva;
+1 - promover o acesso do público ao livro, à leitura e à literatura; :
 
-Vll estimular bs empreendimentos do setor do livro
+Il - aumentar a circulação de autores e ampliar a bibliodiversidade;
 
-Vlll - realizar feiras e exposições que visem a produção reprodução, e exibição de projetos reallzadqsem prol das Feirase Festivaisdo Livro;
+III - garantir às pessoas com deficiência oportunidades de acessar
 
-IX - realizar palestras, oficinas, leituras compartilhados, bate-papos com autores, saraus, e espetáculos teatrais;
+livros e outros suportes de leitura;
 
-X - promover t:oncursos literários de contos, romance, teatro e poesia para os estudantes da Rege de Ensino Público e Privado, corri premiação para estimular a produção literária, podendo para tanto firmar convênios com entidades interessadas;
+IV - estimular o hábito da leitura entre os munícipes, visando à diversidade cultural, de gênero e de etnia;
 
-XI estímulo á realização de visitas junto à Rede de Ensino Público e bibliotecas
+V - formar e difundir o conhecimento entre os diversos profissionais do setor do livro;
 
-Xll - estímuloà realizaçãode palestrase debatescom escritorese demais pessoas ou entidades ligadas à produção literária;
+Vl - fortalecer e promover a sustentabilidade econômica da cadeia produtiva;
 
-Xlll - elaboração de cursos e oficinas de criação literária
+VII - estimular os empreendimentos do setor do livro;
 
-Xlv programas e ações de incentivo à leitura
+VIII - realizar feiras e exposições que visem a produção, reprodução, e exibição de projetos realizados em prol das Feiras e Festivais do Livro;
 
-l XV - mapear ds projetos e iniciativas relacionados às Feiras Literárias e Festivaisdo Livro estado de koraima, por meio de estudos técnicos e do cadastro de escritores e escrkoras, produtores dos eventos, visando a elaboração de políticas públicas para o setor; ' ' ''' '' '
+Ix - realizar palestras, oficinas, leituras compartilhadas, bate-papos com autores, saraus, e espetáculos teatrais;
 
-,.- .':..:,.-..... -:' xvl - a propor;ição de e.ditais e projetos que financiervl o ato de criação da atividadeliterária exercido por escritores e escritoras. ' ""--'''
+X - promover concursos literários de contos, romance, teatro e poesia para os estudantes da Rede de Ensino Público e Privado, com premiação para estimular a produção literária, podendo para tanto firmar convênios com entidades interessadas;
 
-uni\rersidã'n--''" 3e O Poder Executivopoderá fazer convêniocom as objetivos estabeec dos nesllgaaais'pessoas jurídicas de direito privado, para atingir os
+XI - estímulo à realização de visitas junto à Rede de Ensino Público e bibliotecas;
 
-âmbito do estado de Rorailna " erá regulamentar, no que couber, no presente legis ação.'' \'' a"--a, b'ela pi uviuerlcias necessárias ao cumprimento da
+XII - estímulo à realização de palestras e debates com escritores e demais pessoas ou entidades ligadas à produção literária;
 
-**Art. 59** Esta L+i entra em vigor na data da sua publicam:ão
+XIII - elaboração de cursos e oficinas de criação literária;
 
-Palácio Senador Hélio Campos/RR, 7 de março de 202iS
+XIV - programas e ações de incentivo à leitura;
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraíma
+XV - mapear os projetos e iniciativas relacionados às Feiras Literárias e Festivais do Livro estado de Roraima, por meio de estudos técnicos e do cadastro de escritores e escritoras, produtores • dos eventos, visando a elaboração de políticas públicas para o setor;
 
-l
+XVI - a proposição de editais e projetos que financiem o ato de criação da atividade literária exercido por escritores e escritoras.
 
-EHU FN :::=''f;;11;H,':';81?;?:=:H::'á9:'!rsl
+**Art. 3º** O Poder Executivo poderá fazer convênio com as universidades públicas e privadas, pessoas jurídicas de direito privado, para atingir os objetivos estabelecidos nesta Lei.
 
-M A autenticidade do documento pode ser conferida no endereço informando o código verificador 16660786 e o
+**Art. 4º** O Poder Executivo poderá regulamentar, no que couber, no âmbito do estado de Roraima, pelas providências necessárias ao cumprimento da presente legislação.
 
-13101.0000371/2025.15 16660786v6
+**Art. 5º** Esta Lei entra em vigor na data da sua publicação.
 
-0#4"!"!'TQi=
+Palácio Senador Hélio Campos/RR, 7 de março de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denariurn, Governador
+
+do Estado de Roraima, em 13/03/2025, às 20:19, conforme Art. 5º, XIII, "b", assinatura eletrônica do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16660786 e o código CRC D72D69AA
+
+13101.0000371/2025.15 16660786V6
+
+Cm!

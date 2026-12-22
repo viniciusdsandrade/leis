@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.176, de 27 de abril de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.° 1176 DE 27 DE ABRIL DE 2017.
 
 Estabelece condições e requisitos para a classificação de estâncias turísticas e dá outras providências.

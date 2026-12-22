@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 489, de 28 de março de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 LEI N° 489, DE 28 DE MARÇO DE 2005

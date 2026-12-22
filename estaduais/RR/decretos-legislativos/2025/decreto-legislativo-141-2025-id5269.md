@@ -13,24 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 141, de 22 de dezembro de 2025
 
-© ASSEb'iBLEIA LEGiSI.Aviva DO ESTADOnE ROR.4iM.A. ll:BI !"ü-llE-=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.141/2025
+-il Roraima
 
-Declara de utilidade pública a Associação Beneficente .&nunciand a$ Boas Novas ABABN.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assemtima ingsiliva
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTAI)ODE RORATMAfãz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 141/2025
 
-Art. I' Fica declarada de Utilidade Pública, nos tempos da Lei estadual n. 50, de 12 de novembro de 1993, e sua alteração, a Associação BeneãlcenteAnunciando as Boas Novas - ABABN, inscrita no CNPJ n. 50.115.693/0001-36.
+Declara de utilidade pública a Associação Beneficente Anunciando as Boas Novas - ABABN.
 
-**Parágrafo único.** A Associação Beneülcente Anunciando as Boas N-ovas, a que se refere o caput desteartigo, são asseguradosos direitos e vantagens da legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Aft. 2' Este decreto legislativo entra em vigor na data de sua publicaçÊío
+**Art. 1°** Fica declarada de Utilidade Pública, nos termos da Lei estadual n. 50, de 12 de novembro de 1993, e sua alteração, a Associação Beneficente Anunciando as Boas Novas - ABABN, inscrita no CNPJ n. 50.115.693/0001-36.
 
-Palácio Antõnio Augusto Mastins, 22 de dezembro dc 2025
+**Parágrafo único.** À Associação Beneficente Anunciando as Boas Novas, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Assinado de forma digital por FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAI0:68371764200 SAMPAI0:68371 764200 Dados: 2026.02.06 17:21 :42 04'00
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-DeputadoEstadualPOLI)ADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 de dezembro de 2025.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista - Roraima Brasil. Fone (95) '+009-5500/5501 ALE-RR na intemet: !!!Qsl//al.rr.IGg:bd
+Assinado de forma digital por
+
+FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO:68371764200 Dados: 2026.02.06 17:21:42
+
+SAMPAIO:68371764200
+
+-04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

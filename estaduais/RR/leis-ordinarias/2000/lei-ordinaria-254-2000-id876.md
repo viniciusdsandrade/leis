@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 254, de 23 de março de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 per» • > r.ir RORAIMA ^«.,..-..-r A^- : -ir/iSL.AtlVA — -• •—
 
 GOVERNO DE ROMMMfe 3.35. TTr ©0 U E9 45- "AMAZÔNIA: PATRIMÔNIO DOS BRASItÊlROS''

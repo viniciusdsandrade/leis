@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.388, de 26 de junho de 2026
 
-@ igK. ASSEMBLEIA LEGiSLATivA no ESTADO DERORAiMA iililBI Roraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.388, DE 26 DE JUNHO DE 2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [f=1] Roraima Assembleia Legislativi
 
-Dispõe sobre a proibição da instalação e operação de máquinas elletrânicasde jogos no interior de bares, restaurantes, supermercados e estatbelecimentos similares.
+LEI N° 2.388, DE 26 DE JUNHO DE 2026
 
-O Presidente da ASSEMIBLEIALEGISLATIVA DO ESTADODEIRORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rdeitado pelo parlamento estadual:
+Dispõe sobre a proibição da instalação e operação de máquinas jogos no interior de bares, restaurantes,
 
-Art. I' Fica proibida, no âmbito do estado de Roraima, a instalação e operação de qualquer tipo de máquina eletrõnica de jogos no interior de bares, restaurantes, supermercadose comérciossimilares.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei,, resultante de veto rejeitado pelo parlamento estadual:
 
-**Parágrafo único.** Consideram-semáquinas eletrânicas de jogos todos c,s dispositivos que permitem a participação em jogos de azar ou entretenimentomediant-einserção de moeda, bichas, cartões ou outros meios de pagamento.
+**Art. 1º** Fica proibida, no âmbito do estado de Roraima, a instalação e operação de qualquer tipo de máquina eletrônica de jogos no interior de bares, restaurantes, supermercados e comércios similares.
 
-Art. 2' Os proprietários dos estabelecimentoscomerciais têm o prazo dc360 (sessenta) dias a partir da publicação desta lei para remover todas as máquinas eletrânicas de jogos existentes.
+**Parágrafo único.** Consideram-se máquinas eletrônicas de jogos todos os dispositivos que permitem a participação em jogos de azar ou entretenimento mediante inserção de moeda, fichas, cartões ou outros meios de pagamento.
 
-Art. 3' O descumprimento das disposições desta lei sujeitará o estabelecimento a penalidades, incluindo multas e medidas administrativas, podendo levar ao fechamento temporário ou deHlnitivo do estabelecimento em caso de reincidência.
+**Art. 2°** Os proprietários dos estabelecimentos comerciais têm o prazo de 60 (sessenta) dias a partir da publicação desta lei para remover todas as máquinas eletrônicas de jogos existentes.
 
-Art. 4' Esta !ei entra em vigor na data de sua publicação.
+**Art. 3°** O descumprimento das disposições desta lei sujeitará o estabelecimento a penalidades, incluindo multas e medidas administrativas, podendo levar ao fechamento temporário ou definitivo do estabelecimento em caso de reincidência.
 
-Palácio Antõnio Martins, 26 de j ranhode 2026
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Martins - Praça do Centro Cívico. 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: littps://al. rr. leg . br
+Palácio Antônio Martins, 26 de junho de 2026.
+
+Desta Dradua JORGE EVERTON
+
+Presidente em e dia Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

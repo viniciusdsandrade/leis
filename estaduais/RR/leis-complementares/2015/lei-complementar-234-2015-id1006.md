@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 234, de 28 de janeiro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 234 DE 28 DE JANEIRO DF, 2015
 
 "Altera o subsídio dos Membros do Ministério Público do Estado de Roraima, conforme a Constituição Federal e dispositivos da Lei Complementar Estadual n° 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima."

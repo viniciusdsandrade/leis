@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 18, de 05 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO Cf RORAIMA I '. zr.r3f Ativa
 
 GOVERNO DO ESTADO DE R0121214A7 6 G 96 ti t aQ 12

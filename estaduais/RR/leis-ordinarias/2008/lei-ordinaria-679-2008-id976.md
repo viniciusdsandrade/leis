@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 679, de 19 de agosto de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 67 9 DE 19 DEAGOSTO DE 2008. / "Dispõe sobre a constituição dos Escritórios de Representação do Estado de Roraima nas cidadesg quemenciona e dá outras providências." §

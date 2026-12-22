@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.812, de 12 de abril de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânía: património dos brasileiros"
 
 LEI Ne 1.812, DE 12 DE ABRIL DE 2023

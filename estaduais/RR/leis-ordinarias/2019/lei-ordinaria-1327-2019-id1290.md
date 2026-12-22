@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.327, de 31 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazõnia: Patrimóniodos Brasileiros
 
 LEI N' /. 3Z7- DE S l DE ,7uU+o DE 2019

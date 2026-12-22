@@ -35,7 +35,7 @@ IV - R$ 34.774,64 (trinta e quatro mil, setecentos e setenta e quatro reais e se
 
 **Art. 3º** O subsídio mensal do Vice-Governador do Estado é fixado em R$ 30.748,00 (trinta mil, setecentos e quarenta e oito reais), a partir de 1° de janeiro de 2023.
 
-**Art. 49** O subsídio mensal de Secretário de Estado e equivalentes é fixado em R$ 29.211,00 (vinte e nove mil, duzentos e onze reais), a partir de 1º de janeiro de 2023.
+**Art. 4º** O subsídio mensal de Secretário de Estado e equivalentes é fixado em R$ 29.211,00 (vinte e nove mil, duzentos e onze reais), a partir de 1º de janeiro de 2023.
 
 Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438777 SEI 13101 0004450/2022.44 / pg 1
 

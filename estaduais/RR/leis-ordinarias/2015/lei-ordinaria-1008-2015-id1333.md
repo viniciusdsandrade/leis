@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.008, de 03 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :3£Safcw ">-~---3!5 17:32 882344 1/2 " -v\*—\*--•
 
 LEI N° 1.008 DE 03 DE SETEMBRO DE2015.

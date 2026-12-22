@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 87, de 03 de maio de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBI,EiA i.EGiSI.ATAVA DO ESTADODE RORAiMA li''iii nora rna
 
 EMENDA À CONSTITUIÇÃO N' 087,DE 03 DE MAIO DE 2023

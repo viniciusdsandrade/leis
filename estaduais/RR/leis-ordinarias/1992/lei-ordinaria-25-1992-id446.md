@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 25, de 21 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NO 25 DE 21 DE DEZEMBRO DE 1992.
 
 "DISPÕE SOBRE A CONCESSÃO DE INCEN TIVOS FISCAIS NAS OPERAÇÕES DE IN TERNAÇÃO DE MERCADORIAS INDUSTRIA LIZADAS, NAS ÁREAS DE LIVRE CO MÉRCIO DE BONFIM E PACARAIMA E DÂ OUTRAS PROVIDÊNCIAS".

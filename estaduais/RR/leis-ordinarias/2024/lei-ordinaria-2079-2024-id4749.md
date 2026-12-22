@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.079, de 16 de dezembro de 2024
 
-16/12/24,19:10 SEI/GRR - 15659786 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: patrit tânio dos brasileiros"
+16/12/24, 19:10 SEI/GRR - 15659786 - Lei Ordinária
 
-LEI N' 2.079,DE 16 DE DEZEMBRO DE 2024
+Estado de Roraima
 
-Prioriza a aquisiçãode mel e seus(derivadosproduzidos por apicultores,pela agricultura familiar, economia popular solidária e por empreendimentos hlniliares rurais para a merenda escolar na rede estadual de ensino.
+L.BINº2022, DE 1 DE DEZEMBRO DE. 2024.
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+Prioriza a aquisição de mel e seus derivados produzidos por apicultores, pela agricultura familiar, economia popular solidária e por empreendimentos familiares rurais para a merenda escolar na rede estadual de ensino.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a :;eguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-âaricultllra famiji 'economia -- aquisição de mel e seus derivados produz:idos por apicultores, pela escolar da rede estadual de ensino pu'ai souaaria e por empreendimentos familiares virais para a merenda
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta Lei entra eln vigor na data de sua publicação
+**Art. 1º** Fica priorizada a aquisição de mel e seus derivados produzidos por apicultores, pela agricultura familiar, economia popular solidária e por empreendimentos familiares rurais para a merenda escolar da rede estadual de ensino.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatut'a eletrõnica) ANTONIO DENARIUM Govemadordo Estadode Roraima
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-Documento assinado eletronicalnente por Antonio Denarium, Governador do Estado de Roraima, em 16/12/2024, às 10:19, confomte Art. 5', Xlll, "b", do Decreto N' 27.971.E/201g.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no
+Governador do Estado de Roraima
 
-endereço CCEOF ge)(:bCZa1119n1lca infomlando o código veriHicador 15565234 e o código
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-15659786v2
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15565234 e o código CRC F24CCEOF.
 
-hups://sei. rr.gov. br/sei/controlador. php?aca o=documentQ.imprimir.web&a cao.origem=arvore.visualiza r&iddocu men tci=172 13202&infrasistem . 1/1
+13101.0002989/2024.21 1565978622
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17213202&infra\_sistem.. 1/1

@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.266, de 22 de outubro de 2025
 
-9K ASSEMBLEIA i.EGiSI.ATAVA DO ESTADO mE RORAiMA lll:llil nora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.266, DE 22 DE OUTUBRO DE 2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembieia Legislativa - a pardar capo
 
-Dispõe sobre a autorização de lpermanência de até dois acompanhantes às pessoas portadoras de Transtorno iio Espectro Autista (TEA), nas unidades de saúde das redes pública e privada no âmbito do estado de Roraima.
+LEIN. 2.266, DE 22 DE OUTUBRO DE 2025
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAINIA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultarlte de prometo vetado pelo Govemador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
+Dispõe sobre a autorização de permanência de até dois acompanhantes as pessoas portadoras de Transtorno do Espectro Autista (TEA), nas unidades de saúde das redes pública e privada no âmbito do estado de Roraima.
 
-Art. I' Fica asseguradaa autorização da pemaanênciade até dois acompanhantesàs pessoasportadoras de Transtomo do Espectro Autista (TEA) nas unidades de saúde das redes pública e privada, no âmbito do estado de Roraima, tanto na observaçãoquanto Hlâconsulta ou intemação, inclusive em unidades neonatais, de terapia intensiva e/ou de cuidados intennediários.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-**Parágrafo único.** O(s) acompanhante(s) deverá(ão) apresentar na unidade de saúde laudo ou atestado que comprove que o paciente é portador de Transtorno do Esf)entro Autista ('rEA)
+**Art. 1º** Fica assegurada a autorização da permanência de até dois acompanhantes às pessoas portadoras de Transtorno do Espectro Autista (TEA) nas unidades de saúde das redes pública e privada, no âmbito do estado de Roraima, tanto na observação quanto na consulta ou internação, inclusive em unidades neonatais, de terapia intensiva e/ou de cuidados intermediários.
 
-Art. 2' Os estabelecimentos de saúdedas redespública e privada ficam obrigadosa aHlxarcartazes,de forma visível e de fácil acesso,com a informaçãodo direito do paciente portador de TEA, assegurado pela presente lei.
+**Parágrafo único.** O(s) acompanhante(s) deverá(ão) apresentar na unidade de saúde laudo ou atestado que comprove que o paciente é portador de Transtorno do Espectro Autista (TEA).
 
-Art. 3' Esta lei entra em vigor na data de sua publicação.
+**Art. 2°** Os estabelecimentos de saúde das redes pública e privada ficam obrigados a afixar cartazes, de forma visível e de fácil acesso, com a informação do direito do paciente portador de TEA, assegurado pela presente lei.
 
-Palácio Antânio Augusto Mastins, 22 de ouüibro de 2025 FRANCISCO DOS Assinadodeforma diginl por SANTOS SAMPAi0:õ83717ó4200
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-SAMPA10:68371 764200 l::iH: 2025.11.1109;32;52 Deputado Estadual SÓE$ADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 de outubro de 2025. Assinado de forma digital por
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: 1lEi2s:Z/a!:n.:lee:bd
+FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO:68371764200 SAMPAIO:68371764200 Dados: 2025.11.11 09:32:52 Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

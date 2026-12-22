@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 451, de 13 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA " A m a z ô n i a : P a t r i m ô n i o dos B r a s i l e i r o s "
 
 LEI N° 451 DE 13 DE JULHO DE 2004.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 27, de 15 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LAj \ [)( ) I , l I :AL E O DL R O I: \ 1\ 1 .k
 
 EMENDA CONSTITUCIONAL N" 027, DE 15 DE SETEMBRO DE 2011.

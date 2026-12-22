@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 35, de 25 de junho de 2026
 
-@ yK- ASSEMBI.EiALEGisLATIvA oo ESTADOnE RORAiMA li=iÍI Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.035/2026
+ASSEMBLEA LECISLATIVA DO ESTADO DE RORAIMA II Roraima
 
-Declara de utilidade pública, mostermos da
+DECRETO LEGISLATIVO N. 035/2026
 
-Lei Estadual n.' 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Produtores Agrícolas da Viciirial 12 do PA União.
+Declara de utilidade pública, nos termos da Lei Estadual n.° 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Produtores Agrícolas da Vicinal 12 do PA União.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadu.aln.' 50, de 12 de novembro de 1993, e sua alteração, a Associação dos Produtores Agrícola:; da Vacinal 12 do PA União, inscrita no CNPJ sob o n.' 58.190.572/0001-60
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o caput deste artigo são asseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n.° 50, de 12 de novembro de 1993, e sua alteração, a Associação dos Produtores Agrícolas da Vicinal 12 do PA União, inscrita no CNPJ sob o n.° 58.190.572/0001-60.
 
-Art. 2' Revogam-se as disposições em contrário.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** Revogam-se as disposições em contrário.
 
-PalácioAntânio Augusto Martins, 25 dejunho de 2026
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraima Brasil. Fine(95) '+009-5500/5501 ALE-RR na íntemet: !!Üos://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 25 de junho de 2026.
+
+Deputado Estadual JORGE EVERTON
+
+Presidente em exercício da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

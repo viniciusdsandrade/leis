@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 14, de 31 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N2 014 DE 31 DE DEZEMBRO DE 1991
 
 ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 1992.

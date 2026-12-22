@@ -13,27 +13,33 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 12, de 19 de maio de 2026
 
-(qE8BqK ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA Hiiii E:calma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.012/2026
+ASSEMBLEIA LECIL ATIVA DO ESTADO DE RORAIMA E Roraima
 
-Concede a Comenda Orgulho de Roraima aos médicosoftalmologistas que indica, em homenagem ao Dia do Oftalimologista, e dá outras providências.
+DECRETO LEGISLATIVO N. 012/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMÁ.faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede a Comenda Orgulho de Roraima aos médicos oftalmologistas que indica, em homenagem ao Dia do Oftalmologista, e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima aos médicos oftalmologistas abaixo indicados, em reconhecimento aos relevantes serviços prestados à promoção da saúde ocular da população roraimense, contribuindo diretamente para a prevenção, diagnóstico e tratamento de doenças oculares e para melhoria da qualidade de vida da popu.loção do Estado de Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Ana Letícia CardosoAlvos; 11- Antonio Amarildo Rodrigues Meio; 111- Bruna de Morais Camisa;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima aos médicos oftalmologistas abaixo indicados, em reconhecimento aos relevantes serviços prestados à promoção da saúde ocular da população roraimense, contribuindo diretamente para a prevenção, diagnóstico e tratamento de doenças oculares e para melhoria da qualidade de vida da população do Estado de Roraima:
 
-IV - Daniela Lemos Marquês;
+1 - Ana Letícia Cardoso Alves;
+
+II - Antonio Amarildo Rodrigues Melo;
+
+III - Bruna de Moraes Camisa;
+
+IV - Daniela Lemos Marques;
 
 V - Douglas Raposo Vieira de Oliveira;
 
 VI - Eduardo Von Weidebach;
 
-Vll - Edward do Nascimento;
+VII - Edward do Nascimento;
 
-Vlll - Eloisa Klein Lopes;
+VIII - Eloisa Klein Lopes;
 
 IX - Felipe Picanço Muralha;
 
@@ -41,52 +47,66 @@ X - Filipe Mota Gonçalo;
 
 XI - Gabriela Cáceres Sureda;
 
-Xll - Gustavo Henrique Ramos Bruno;
+XII - Gustavo Henrique Ramos Bruno;
 
-Xlll - Henrique Camada da Salva Nossa;
+XIII - Henrique Camara da Silva Nossa;
 
-XIV - Hirlana Gomos Almeida;
+XIV - Hirlana Gomes Almeida;
 
 XV - Jéssica Araújo de Sousa;
 
-XVI - Joselito Santos Barbosa; XVll - Leopardo Dastos Bivar;
+XVI - Joselito Santos Barbosa;
 
-XVlll - Louise Christina Gonçalves Vasconcelos;
+XVII - Leonardo Dastos Bivar;
 
-XIX - Lulas Vieira de Oliveira;
+XVIII - Louise Christina Gonçalves Vasconcelos;
 
-XX - Marmelo Moreira de Oliveira: Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasi[. Fine(95) '4009-5500/550] ALE-RR na internet: htltls://ai.n'.leg.br/
+XIX - Lucas Vieira de Oliveira;
 
-15HIPiyK ASSCMBLEÜ LEGISLATIVA no ESTADO DE RORAiMA ll:iii==1l==
+XX - Marcelo Moreira de Oliveira;
 
-XXI - MarmeloVasconcelos Siqueira;
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.n.leg.br/
 
-XXll - Marcio Freira de Meio Lima;
+LRGSLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (E Roraima Assembleia Legislativa
 
-XXlll - Mana Christina ChagasFerteira;
+XXI - Marcelo Vasconcelos Siqueira;
 
-XXIV - Mana Eleva Vareta Caballero;
+XXII - Marcio Freire de Melo Lima;
 
-XXV - Mouro Guimarães Brandão Filho;
+XXIII - Maria Christina Chagas Ferreira;
 
-XXVI - Messias Nonato Pereira de Souza; XXVIT - Naiane RamosVidal; XXVlll - Nazareno Bertino Vasconcelos Barreto;
+XXIV - Maria Elena Varela Caballero;
 
-XXIX - Pedro Henrique de Lama Abriu;
+XXV - Mauro Guimarães Brandão Filho;
+
+XXVI - Messias Nonato Pereira de Souza;
+
+XXVII - Naiane Ramos Vidal;
+
+XXVIII - Nazareno Bertino Vasconcelos Barreto;
+
+XXIX - Pedro Henrique de Lima Abreu;
 
 XXX - Robin Rivero Villanueva;
 
-XXXI - Tariana Bandeira de Meio Wanderley;
+XXXI - Tariana Bandeira de Melo Wanderley;
 
-XXXll - Thiago de Souza Perussolo; XXXlll - Thompson Faria Cordeiro;
+XXXII - Thiago de Souza Perussolo;
 
-XXXIV - Trago Guimarães Grana; e
+XXXIII - Thompson Faria Cordeiro;
+
+XXXIV - Tiago Guimarães Grana; e
 
 XXXV - Waltênio Vieira Diniz Filho.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da contenda constante do presente instrumento normativo, a ser realizada no dia 07 de maio de 2026, às 9h30, no Plenário Noêmia Bustos Atnazonas.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo, a ser realizada no dia 07 de maio de 2026, às 9h30, no Plenário Noêmia Bastos Amazonas.
 
-Art. 3' Este Decreto Legislativo entra ein vigor na data de sua publicação
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 19 (ílemaio de 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro-- CEP 69301-380 Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: llttps://ai.11'.leg.br/.
+Estadual JORGE EVERTON
+
+Presidente em exereici Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.mr.leg.br/.

@@ -13,46 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.322, de 31 de julho de 2019
 
-@
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Amazõnia: Patrimóniodos Brasileiros
-
-LEI N' '322 DE 3& DE JULHO DE 2019
+LEI N° 1.322 DE 3/ DE JULHO DE 2019.
 
 Dispõe sobre a valorização das mulheres e o combate ao machismo na rede pública estadual de ensino de Roraima.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinteLei
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art.I' Fica instituída a Campanha Permanentede Combate ao Machismo e Valorização das Mulheres no âmbito da rede pública estadualde ensino de Roraima.
+**Art. 1°** Fica instituída a Campanha Permanente de Combate ao Machismo e Valorização das Mulheres no âmbito da rede pública estadual de ensino de Roraima.
 
-**Parágrafo único.** Para a implementação desta Campanha, cada unidade escolar criará uma equipe naultidisciplinar, a qual contará com a participação dos docentes, alunos, pais e voluntários, no propósito de prover atividades didáticas, informativas, de orientação.ie conscientização sobre os direitos das mulheres, bem como estimular o combate ao machismo.
+**Parágrafo único.** Para a implementação desta Campanha, cada unidade escolar criará uma equipe multidisciplinar, a qual contará com a participação dos docentes, alunos, pais e voluntários, no propósito de prover atividades didáticas, informativas, de orientação e conscientização sobre os direitos das mulheres, bem como estimular o combate ao machismo.
 
-Art. 2' São objetivos da Campanha Permanente de Combateao Machismo ?e Valorização das Mulheres: 1 - prevenir e combater a reprodução do machismo nas escolas da rede pública estadual de ensino; 11 - capacitar docentes e equipe pedagógica para realização das ações de discussãol:!e
+**Art. 2°** São objetivos da Campanha Permanente de Combate ao Machismo e Valorização das Mulheres:
 
-combate ao machismo; ITI - incluir, no Regimento Escolar, regras normativas que coíbam a prática dó machismo
+I - prevenir e combater a reprodução do machismo nas escolas da rede pública estadual de ensino;
+
+II - capacitar docentes e equipe pedagógica para realização das ações de discussão e combate ao machismo;
+
+III - incluir, no Regimento Escolar, regras normativas que coíbam a prática do machismo;
 
 IV - desenvolver campanhas educativas, informativas e de conscientização ao longo do ano letivo, as quais envolvam a valorização das mulheres e o combate à opressão sofrida por elas;
 
-V - integrara comunidade, as organizações da sociedadecivil e os meiosde comunicação nas ações multidisciplinares de combate ao machismo, à desigualdade de gênero e à opressão sofrida pelas mulheres;
+V - integrar a comunidade, as organizações da sociedade civil e os meios de comunicação nas ações multidisciplinares de combate ao machismo, à desigualdade de gênero e à opressão sofrida pelas mulheres;
 
-VI - reprimir atos de agressão, discriminação, humilhação, diferenciação, a partir da perspectivade gênero, e qualquer outro comportamentod ento ou violência contra as mulheres
+VI - reprimir atos de agressão, discriminação, humilhação, diferenciação, a partir da perspectiva de gênero, e qualquer outro comportamento de intimidação, constrangimento ou violência contra as mulheres;
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinctc@gabgov.rr.gov.br Pane/Fax:(95) 21217930/ 21217932
+Palácio Senador Hélio Campos
 
-Amazõnia: Património dos Brasileiros
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-Vll - realizar debates e reflexões a respeito do tema, com ensinamentos que busquem a compreensão acerca dos problemas gerados pelas práticas machistas; e
+E-mail.:gabinete @gabgov.r.gov.br
 
-Vlll - promover reflexões que revisem o papel historicamentedestinado à mulher, estimulando a expansão de sua liberdade e a igualdade de direitos entre os gêneros.
+GOVERNO DE RORAIMA
 
-Art. 3' Compete à unidade escolar da rede pública estadual de ensino a aprovação de um plano de ações, incluindo a semana de combate à opressão de gênero e valorização das mulheres, no âmbito de seu calendário de atividades escolares, com o ol:Üetivode efetivas medidas previstas na Campanha Permanente de Combate ao Machismo e Valorização das Mulheres.
+"Amazônia: Patrimônio dos Brasileiros"
 
-**Parágrafo único.** A semana de combate à opressão de gênero e valorização das mulherescoincidirá, na medida do possível, com o Dia Mundial de Combate à Violência Contra a Mulher, celebrado no dia 25 de novembro de cada ano.
+VII - realizar debates e reflexões a respeito do tema, com ensinamentos que busquem a compreensão acerca dos problemas gerados pelas práticas machistas; e
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+VIII - promover reflexões que revisem o papel historicamente destinado à mulher, estimulando a expansão de sua liberdade e a igualdade de direitos entre os gêneros.
 
-Palácio Senador Hélio Campos, 3' 1 dejulho de 2019
+**Art. 3°** Compete à unidade escolar da rede pública estadual de ensino a aprovação de um plano de ações, incluindo a semana de combate à opressão de gênero e valorização das mulheres, no âmbito de seu calendário de atividades escolares, com o objetivo de efetivas medidas previstas na Campanha Permanente de Combate ao Machismo e Valorização das Mulheres.
 
-ANTONIO DENARIUM Governador do Estado de Roraima
+**Parágrafo único.** A semana de combate à opressão de gênero e valorização das mulheres coincidirá, na medida do possível, com o Dia Mundial de Combate à Violência Contra a Mulher, celebrado no dia 25 de novembro de cada ano.
 
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR -- Brasíl E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 3 l de julho de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete@gabgov.rr.gov.br

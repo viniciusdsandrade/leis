@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.286, de 22 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 hJ ASSEMBLEIA LEGISLATIVA DO ESTADO D RORAIMA "Amazónia: Patrimônio dos Brasileiros- V ASSFMN LEGISLATIVA DC RORAIMA \_ .
 
 LEI N° 1.286 DE 22 DE NOVEMB O DE 2018.

@@ -13,56 +13,66 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 73, de 22 de janeiro de 2004
 
-"AMAZONIA: PATRIMONIO DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-REPUBLICACA« 0 DA LEI N° 417 DE 15 DE JANEIRO DE 2004, PUBLICADA NO DIARIO OFICIAL DO ESTADO N° 010 DE 16 DE JANEIRO DE 2004, POR INCORREcA0 NA EPiGRAFE.
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+
+REPUBLICAÇÃO DA LEI N° 417 DE 15 DE JANEIRO DE 2004, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 010 DE 16 DE JANEIRO DE 2004, POR INCORREÇÃO NA EPÍGRAFE.
 
 LEI COMPLEMENTAR N° 73 DE 22 DE JANEIRO DE 2004.
 
-da outras providencias.
+Regulamenta o Constituição 33 e inciso XIV do art. Estado
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar.
+o art. art. 57 57 da Constituição do Estado e E dá outras providências.
 
-**Art. 1°** O Governador e o Vice-Governador do Estado, quando necessitarem ausentar-se do Estado ou do Pais, por periodo superior a 15 (quinze) dias, solicitarAo autorizacAo ao Poder Legislativo.
+O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar.
 
-**Art. 2°** Nas ausencias inferiores a 15 (quinze) dias, o Governador e o Vice- Governador dark ciencia aos Poderes Legislativo e Judiciario, para os fins de transmissAo do
+**Art. 1°** O Governador e o Vice-Governador do Estado, quando necessitarem ausentar-se do Estado ou do Pais, por período superior a 15 (quinze) dias, solicitarão autorização ao Poder Legislativo.
 
-**Art. 3°** Quando da comunicacao de suas ausencias do Estado ou Pais, o
+**Art. 2°** Nas ausências inferiores a 15 (quinze) dias, o Governador e o Vice-Governador darão ciência aos Poderes Legislativo e Judiciário, para os fins de transmissão do Cargo, nos termos do art. 57 da Constituição do Estado.
 
-Assembleia Legislativa, farAo exposicao sucinta sobre os motivos da viagem.
+**Art. 3°** Quando da comunicação de suas ausências do Estado ou País, o Governador e o Vice-Governador, ao comunicarem aos Poderes ou pedirem autorização à Assembléia Legislativa, farão exposição sucinta sobre os motivos da viagem.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicacao.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 5°** Revogam-se as disposicoes em contrario.
+**Art. 5°** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos-RR, 22 de janeiro de 2003.
+Palácio Senador Hélio Campos-RR, 22 de janeiro de 2003.
 
-FRANCISCO F A RI PORTELA Governador ado de Roraima
+FRANCISCO FLAMARION PORTELA
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVIRINO DI ROIUUMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 Ldrv -2 - 22/1/2004 11:31:57 Coragem de mudar
+Governador do Estado de Roraima
 
-"Aiv1AZONIA: PATRIMONIO DOS BRASILEIROS"
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
+
+Ldrv -2 - 22/1/2004 11:31:57 Coragem de mudar -
+
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 417 DE 15 DE JANEIRO DE 2004.
 
-di outras providencias.
+Regulamenta o inciso XIV do art. 33 e o art. 57 da Constituição do Estado e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Ei9:41 19/@1 /2ffil4 Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei.
+O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei.
 
-**Art. 1°** O Governador e o Vice-Governador do Estado, quando necessitarem ausentar-se do Estado ou do Pais, por periodo superior a 15 (quinze) dias, solicitarao autorizacao ao Poder Legislativo.
+**Art. 1°** O Governador e o Vice-Governador do Estado, quando necessitarem ausentar-se do Estado ou do País, por período superior a 15 (quinze) dias, solicitarão autorização ao Poder Legislativo.
 
-**Art. 2°** Nas ausencias inferiores a 15 (quinze) dias, o Governador e o Vice- Governador darao ciencia aos Poderes Legislativo e Judiciario, para os fins de transmissao do
+**Art. 2°** Nas ausências inferiores a 15 (quinze) dias, o Governador e o Vice-Governador darão ciência aos Poderes Legislativo e Judiciário, para os fins de transmissão do Cargo, nos termos do art. 57 da Constituição do Estado.
 
-**Art. 3°** Quando da comunicacao de suas ausencias do Estado ou Pais, o
+**Art. 3°** Quando da comunicação de suas ausências do Estado ou País, c Governador e o Vice-Governador, ao comunicarem aos Poderes ou pedirem autorização à Assembléia Legislativa, farão exposição sucinta sobre os motivos da viagem.
 
-Assembleia Legislativa, farao exposicao sucinta sobre os motivos da viagem.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicacao.
+**Art. 5°** Revogam-se as disposições em contrário.
 
-**Art. 5°** Revogam-se as disposicoes em contrario.
+Palácio Senador Hélio Campos-RR, 15 de janeiro de 2003.
 
-Palacio Senador Helio Campos-RR, 15 de janeiro de 2003.
+FRANCISCO FLAMARION PORTELA
 
-FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-Palacio Senador Helio Campos - Prac. do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 Mcp II - 15/1/2004 14:47:37
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA Мер II - 15/1/2004 14:47:37 Cuidando de cocê

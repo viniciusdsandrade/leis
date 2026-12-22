@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 61, de 29 de outubro de 2002
 
-GOVERNO DE RORAIMA "AMAZONIA: PATRIMONIO DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 061 DE 29 DE OTTTUBRO DE 2002.
+LEI COMPLEMENTAR N° 061 DE 29 DE OUTUBRO DE 2002.
 
 Altera dispositivos da Lei Complementar n° 003, de 07 de janeiro de 1994.
 
-OGOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+OGOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-• Art. 1° O inciso V do art. 65 da Lei Complementar n° 003, de 07 de janeiro de 1994, passa a vigorar com a seguinte redacao:
+**Art. 1º** O inciso V do art. 65 da Lei Complementar n° 003, de 07 de janeiro de 1994, passa a vigorar com a seguinte redação:
 
-Art. 65.
+Art. 65
 
-V— verba de representacao no valor de 260% (duzentos e sessenta por cento), incidente sobre o vencimento basico".
+V - verba de representação no valor de 260% (duzentos e sessenta por cento), incidente sobre o vencimento básico"
 
-**Art. 2°** O art. 215 da Lei Complementar n° 003, de 07 de janeiro de 1994, passa a vigorar com a seguinte redacao:
+**Art. 2°** O art. 215 da Lei Complementar n° 003, de 07 de janeiro de 1994, passa a vigorar com a seguinte redação:
 
-**Art. 215.** Sao afetados as atividades do Ministerio Publico do Estado de Roraima os predios situados em Boa Vista a Av. Ville Roy, n° 557, e a Av. Santos Dumont, s/n, onde funcionarao suas instalacoes, e os bens moveis cedidos a Procuradoria Geral de Justica".
+**Art. 215.** São afetados às atividades do Ministério Público do Estado de Roraima os prédios situados em Boa Vista à Av. Ville Roy, n° 557, e à Av. Santos Dumont, s/n, onde funcionarão suas instalações, e os bens móveis cedidos à Procuradoria Geral de Justiça\*
 
-**Art. 3°** As despesas decorrentes da aplicacao desta Lei Complementar correrao a conta das dotacOes orcamentarias do Ministerio Publico do Estado de Roraima. 4110
+**Art. 3°** As despesas decorrentes da aplicação desta Lei Complementar correrão à conta das dotações orçamentárias do Ministério Público do Estado de Roraima.
 
-**Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicacao, retroagindo os efeitos financeiros da representacao, inciso V do art. 65, a partir de 1° de julho de 2002.
+**Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo os efeitos financeiros da representação, inciso V do art. 65, a partir de 1º de julho de 2002.
 
-**Art. 5°** Revogam-se as disposicOes em contrario.
+**Art. 5°** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos - RR, 29 d Outubro de 2002.
+Palácio Senador Hélio Campos - RR, Outubro de 2002.
 
-FRANCISCO FL PORTELA Governa or do E Roraima
+FRANCISCO FLAMARION PORTELA
 
-GABINETE DO GOVERNADO Palacio Senador Helio Campos - Praca do Centro avico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ptd, 04/10/2002 - 11:16
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Apara nós casses cuidar de saos 04/10/2002 - 11:16

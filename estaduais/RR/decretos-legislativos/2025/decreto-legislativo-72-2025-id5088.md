@@ -13,72 +13,80 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 72, de 26 de agosto de 2025
 
-{8 BLEIA LEGISLATIVA DO ESTADODE RORAIMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.072/2025
+ASSEMBL STA LEGISLATIVA DO ESTADO DE RORAIMA I Roraina
 
-Concede a comenda Orgulho de Roraima às pessoasque indica e dá OUtFglS providências.
+DECRETO LEGISLATIVO N. 072/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o selguintedecreto legislativo:
+Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. ]' Fica concedidaa comendaOrgulho de Roraima, criada pela Resoluçãon. 10, de 08 de abril de 2009, aos vaqueiros e pessoas do agronegócio abaixo relacionados em reconhecimento aos relevantes serviços prestados em prol do desenvolvimento de R.oraima: 1- Nivaldo Coelho; 11- Jânio Cândido de Oliveira;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-111- Raimundo da Concepção;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos vaqueiros e pessoas do agronegócio abaixo relacionados em reconhecimento aos relevantes serviços prestados em prol do desenvolvimento de Roraima:
+
+1 - Nivaldo Coelho;
+
+II - Jânio Cândido de Oliveira;
+
+III - Raimundo da Conceição;
 
 IV - Divaldo Albuquerque dos Santos;
 
-V - Julio Sergio da Concepção;
+V - Julio Sergio da Conceição;
 
-VI - José Reinando Vieira da Sirva;
+VI - José Reinaldo Vieira da Silva;
 
-Vll - Adulto de cousa Salva;
+VII - Adalto de Sousa Silva;
 
-Vlll - Wanderley Dallabona;
+VIII - Wanderley Dallabona;
 
-IX - Bruto Loiola Peles;
+IX - Bruno Loiola Peres;
 
-X - Caio Casar Vasconcelos Femandes Neves;
+X - Caio Cesar Vasconcelos Fernandes Neves;
 
 XI - Abdala Habib Fraxe Neto;
 
-Xll - Francisco Mandes Cabral Neto;
+XII - Francisco Mendes Cabral Neto;
 
-Xlll - lzete M.esquinada SalvaSantíago;
+XIII - Izete Mesquita da Silva Santiago;
 
-XIV - Rodolfo Peneira;
+XIV - Rodolfo Pereira;
 
-XV - Renato da Salva Mota;
+XV - Renato da Silva Mota;
 
-XVI - Villnar Vieira de Matos;
+XVI - Vilmar Vieira de Matos;
 
-XVll - Manoel Leva Rodrigues de Pinho;
+XVII - Manoel Levi Rodrigues de Pinho;
 
-XVlll - Dali Augusto Queiroz de Lama;
+XVIII - Davi Augusto Queiroz de Lima;
 
-XIX - José Antonio Vigente Júnior;
+XIX - José Antonio Vicente Júnior;
 
-XX - Leandro Carvalho Parva;
+- XX - Leandro Carvalho Paiva;
 
-XXI - Gabriel Salvados Santos;
+XXI - Gabriel Silva dos Santos;
 
-XXll - José Joaquim Vasconcclos da Salva;
+XXII - José Joaquim Vasconcelos da Silva;
 
-XXlll - José Aldenilson Bonfim da Salva;
+XXIII - José Aldenilson Bonfim da Silva;
 
-XXIV - Marmelo da Salva Nascimento;
+XXIV - Marcelo da Silva Nascimento;
 
-XXV - Tarcíso Oliveira RebouçasNeto;
+XXV - Tarcíso Oliveira Rebouças Neto; Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: https://a .rT.leg:br/.
+ASSEMBIEIA LEGISLATIVA DO ESTADO DE RORAIMA |/] Roraima
 
-@ #l$igx ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA lill.ii !==1118E!.
+XXVI - Aline Gabrielle Felix de Albuquerque.
 
-XXVI - Alíne Gabrielle Felix de Albuquerque
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessãopara entrega da comenda constante do presente instrumento norTnativo.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Palácio Antônio Augusto Martins, 26 de agosto de 2025.
 
-Palácio Antânio Augusto Martins, 26 de a:gostode 2025
+Deputado Estadual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: https;//al:rr.jez.br/.
+Presidente da Assemoleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

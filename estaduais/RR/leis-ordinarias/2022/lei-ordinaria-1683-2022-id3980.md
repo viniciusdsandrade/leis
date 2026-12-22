@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.683, de 03 de junho de 2022
 
-Roraima Assembleia Legislativa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.683,DE 03 DE JUNHO DE 2022
+LEI N. 1.683, DE 03 DE JUNHO DE 2022
 
 Dispõe sobre a disponibilização, por locadoras de veículos, de cadeirinha auxiliar e assento elevado e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA ])O ESTADO DE RORAIMA promulga:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' As empresas locadoras de veículos que prestarem serviços no estado de Roraima deverão disponibilizar aos locatários cadeirinha auxiliar e assentoelevado para transporte de crianças.
+**Art. 1°** As empresas locadoras de veículos que prestarem serviços no estado de Roraima deverão disponibilizar aos locatários cadeirinha auxiliar e assento elevado para transporte de crianças.
 
-**Parágrafo único.** O número correspondente de cadeirinhas e assentoselevados não deve ser menor que 10% da frota das empresas.
+**Parágrafo único.** O número correspondente de cadeirinhas e assentos elevados não deve ser menor que 10% da frota das empresas.
 
-.'''''x Art. 2' As empresasque descumprirema presentelei ficarão sqeitas às seguintespenalidades:
+**Art. 2°** As empresas que descumprirem a presente lei ficarão sujeitas às seguintes penalidades:
 
-1--advertência;
+1- advertência;
 
-11-- multa de 10 (dez) UPF-RR (Unidade Padrão Fiscal do Estado de Roraima), por infração;
+II - multa de 10 (dez) UPF-RR (Unidade Padrão Fiscal do Estado de Roraima), por infração;
 
-111-- em caso de reincidência, será duplicado o valor da multa;
+III - em caso de reincidência, será duplicado o valor da multa;
 
-IV -- cassação de inscrição estadual.
+IV - cassação de inscrição estadual.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação.
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Marfins, 03 de junho de 2022
+Palácio Antônio Augusto Martins, 03 de junho de 2022.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: hüps://al.rr.lea.br/.
+ILDADO SAMPAIO
+
+Preside dado sem cidaDo SANado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

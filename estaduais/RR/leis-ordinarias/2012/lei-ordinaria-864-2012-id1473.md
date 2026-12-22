@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 864, de 02 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 864 DE 2 DE AGOSTO DE 2012.
 
 "Dispõe sobre o Programa Estadual de Incentivo à Produção em Comunidades Indígenas, e dá outras providências.

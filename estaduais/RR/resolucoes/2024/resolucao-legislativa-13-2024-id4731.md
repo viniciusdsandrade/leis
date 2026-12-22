@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 13, de 14 de novembro de 2024
 
-yXI ASSEMai,UiA LEGiSLATivA oo ESTADODE RORAihIA R;N E:lralma Êã3......+ '-«"'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N' O1 3/ 2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ¡Roraima Assembleia Legistativa
 
-Revoga o Ato da Mesa Diretora n' 007/2024, que dispõe sobre a composiçãoda Mesa Diretora da AssembleiaLegislativado Estado de Roraima para o lliênio 2025-2026, e torna sem efeito a respectiva eleição ocorrida no dia 21 de fevereiro de 2024.
+RESOLUÇÃO LEGISLATIVA N° 013/ 2024
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE ROjiAIM.4.,faz saberqueo Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
+Revoga o Ato da Mesa Diretora n° 007/2024, que dispõe sobre a composição da Mesa Diretora da Assembleia Legislativa do Estado de Roraima para o biênio 2025-2026, e torna sem efeito a respectiva eleição ocorrida no dia 21 de fevereiro de 2024.
 
-Art. I' Fica revogado o Ato da Mesa Diretora n' 007/2024,que dispõe sobre a composição da Mesa Diretora da Assembleia Legislativa do Estado de Roraima para o biénio 2025-2026, e toma sem efeito a respectiva eleição ocorrida no dia 21 de fevereiro de 2024.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-Art. 2' Esta Resolução entra em vigor na data de suapublicação
+**Art. 1º** Fica revogado o Ato da Mesa Diretora n° 007/2024, que dispõe sobre a composição da Mesa Diretora da Assembleia Legislativa do Estado de Roraima para o biênio 2025-2026, e torna sem efeito a respectiva eleição ocorrida no dia 21 de fevereiro de 2024.
 
-Palácio Antõnio Martins, 14 de novembro de 2024
+**Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico ng 202 -- Centro --CEP69.309-380 BoaVista -- Roraima-- Brasil-- ALEna Internet: www.al.rr.leg.br
+Palácio Antônio Martins, 14 de novembro de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Asse bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico nº 202 - Centro -CEP 69.309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

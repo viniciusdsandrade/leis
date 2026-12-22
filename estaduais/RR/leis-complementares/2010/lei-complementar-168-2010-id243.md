@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 168, de 13 de outubro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO RE 120RAIMA
 
 LEI COMPLEMENTAR N° 168 DE 13 DE OUTUBRO DE 2010.

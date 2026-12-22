@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 832, de 26 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 832 DE 26 DE EEZEMBRO DE 2011.
 
 "Dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos Servidores Púbfeos do Quadro de Pessoal do Instituto §de Previdência do Estado de Roraima - IPER, gdá outras providências." s s cs» có

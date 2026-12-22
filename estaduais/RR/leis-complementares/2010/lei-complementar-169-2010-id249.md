@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 169, de 14 de outubro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 169 DE 14 DE OUTUBRO DE 2010.
 
 "Dispõe sobre critérios pormenorizados e peculiaridades regionais para a criação e ampliação de unidades de conservação, nos limites do território do Estado de Roraima, e dá outras providências."

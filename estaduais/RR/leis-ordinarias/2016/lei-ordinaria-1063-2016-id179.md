@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.063, de 16 de junho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 °Áttrateriia: Patrimônio dos Brasileiros»
 
 LEI N° 1063 DE 16 DE JUNeho DE 2016.

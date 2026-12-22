@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.106, de 22 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ $laig ASSEMBLEIA i.EGiSLATivA no ESTADO DERORAiMAÍÍl© iil nora rna
 
 LEI N' 2.106,DE 22 DE JANEIRO DE 2025

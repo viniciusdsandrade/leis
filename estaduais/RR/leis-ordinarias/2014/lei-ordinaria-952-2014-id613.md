@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 952, de 22 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEGISLATIVA / Rau 23-31b2814 18:07 000114 1/2
 
 LEI N° 952 DE 22 DE JANEIRO DE 2014

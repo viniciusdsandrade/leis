@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 256, de 16 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembléia Legislativo do Estado da Roraima Protocolado em OA I/Q£ /OQ1 As\_\_Vá hs. mfàf min.
 
 LEIN0 256 de 16 de maio de 2000.

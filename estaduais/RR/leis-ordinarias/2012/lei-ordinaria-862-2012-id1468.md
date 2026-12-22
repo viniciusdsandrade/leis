@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 862, de 18 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 862 DE 18 DE JULHO DE 2012.
 
 "Dispõe sobre os procedimentos a serem adotados, no âmbito da Procuradoria Geral do Estado, em relação a acordo e transação judicial; fixa o valor para efeito da Requisição de Pequeno Valor - RPV, na forma prevista nos §§ 3o e 4" do artigo 100 da Constituição Federal de 1988 e no § 12 do artigo 97 do Ato das Disposições Constitucionais Transitórias - ADCT; e dá s outras providências.

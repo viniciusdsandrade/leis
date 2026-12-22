@@ -13,20 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 109, de 04 de novembro de 2025
 
-9K ASSEMBLEIA LEGISLATIVA DO ESTADO on RORAiMA IÍl:BI !i:i=elma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.109/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1- Roraima
+
+DECRETO LEGISLATIVO N. 109/2025
 
 Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela ll.esolução n. lO, de 08 de abril de 2009, pelos relevantes serviços prestados à segurançapública do estado de Roraima, aos seguintes policiais militares:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-l - lgor Ricardo Severo- 2' Ten PM; 11- Edinaldo Cruz Deeke - 2' Ten M; 11- Rudhe de JesusLima - ST PM.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, pelos relevantes serviços prestados à segurança pública do estado de Roraima, aos seguintes policiais militares:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà reali2=ação de sessão especial para entrega da comenda constante do presente instrumento normativa.
+1 - Igor Ricardo Severo - 2° Ten PM;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+II - Edinaldo Cruz Deeke - 2° Ten M;
 
-Palácio Antânio Augusto Martins, 04 de novembro de 2025
+II - Rudhe de Jesus Lima - ST PM.
 
-Praça do Centro Cívico, 202 - Centro -- CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4i)09-5500/5501 ALE-RR na intemet: !!Up$1//al.n'.leg.br/. '
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativa.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 04 de novembro de 2025.
+
+/
+
+Deputado Es dual SOLDADO SAMPAIO
+
+Presidente da Asser! ableia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.m.leg.br/

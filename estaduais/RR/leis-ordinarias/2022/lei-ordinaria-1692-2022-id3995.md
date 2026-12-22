@@ -13,32 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.692, de 23 de junho de 2022
 
-ustaa© de l(oraima Amazâttia: patrimõttio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N'À,LqZ , DE a3 DE JUNHO DE 2022
+LEI N° 1.692 , DE 23 DE JUNHO DE 2022
 
-institui o dia 19 dejulho como o Dia do Policial Civil do Estado de Roraima
+Institui o dia 19 de julho como o Dia do Policial Civil do Estado de Roraima.
 
-O GOVERNADOR DO ESTAI)O DE RORAIMA: Faço saberque a Assembleia Legislativa aprovou e eu sanciona a seguinteLei:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Fica instituído o dia 19 dejulho como o Dia do Policial Civil do Estado de Roraima.
+**Art. 1º** Fica instituído o dia 19 de julho como o Dia do Policial Civil do Estado de Roraima.
 
-Art. 2' A data citada no antigo anterior fica incluída no Calendário de Eventos do Estado de o Dia da Policial Civil do Estado
+**Art. 2º** A data citada no artigo anterior fica incluída no Calendário de Eventos do Estado de Roraima como o Dia do Policial Civil do Estado.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação. f''..l
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-:..1
+Palácio Senador Hélio Campos/RR,23 de junho de 262
 
-lq ANTONIODENARIUB{ q / /
+fessinatra eletrónica ANTONIO DENARIUM
 
-$ Governador do Estado de Roraima $
+Governador do Estado de Roraima
 
-Q
-
-cR
-
-.J
-
-=f
-
-g
+13101. 0002323/2022.19 5277350v4

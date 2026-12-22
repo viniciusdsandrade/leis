@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 251, de 14 de março de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /
 
 1^11J|\*|/f £STA "'• O ; • l ROHAIMA ^SM^ar a5 i •-. -.: .!... o;v:.•> 'f-rvfêi

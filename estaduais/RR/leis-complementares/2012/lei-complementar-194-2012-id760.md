@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 194, de 13 de fevereiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RO IMA "Amazônia: Património dos 8 sileiros"
 
 LEI COMPLEMENTAR N° 194 DE 13 D FEVEREIRO DE 2012

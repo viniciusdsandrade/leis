@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 298, de 25 de setembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amay.ônia: Patrimônio tios BrasiBeiros"
 
 LEI N° 298 DE 25 DE SETEMBRO DE 2001

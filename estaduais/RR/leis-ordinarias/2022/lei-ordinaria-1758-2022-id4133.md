@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.758, de 27 de dezembro de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.758, DE 27 DE DEZEMBRO DE 2022
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.758, DE 27 DE DEZEMBRO DE 2022.
 
 Institui o Dia Estadual da Perícia Oficial de Natureza Criminal no âmbito do Estado de Roraima.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le Ficainstituído no CalendárioOficial do Estado de Roraimao "Dia Estadual da Períciade Natureza Criminal", a ser comemorado. anualmente, no dia 17 de setembro.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica instituído no Calendário Oficial do Estado de Roraima o "Dia Estadual da Perícia de Natureza Criminal", a ser comemorado, anualmente, no dia 17 de setembro.
 
-PalácioSenador Hélio Campos/RR, 27 de dezembro de 2022
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-l.assinatura eletrânica\ ANTONIO DENARI UM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/12/2022, às 12:35 conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-H
+Governador do Estado de Roraima
 
-M A autenticidadedo documento pode ser conferida no endereço E https://sei.rr.gov.br/autenticar informando o código verificador 7185163 e g o código CRCE5EB9001.
+sei. Documento assinado eletronicamente por Antonio Denarium,
 
-13101.0004304/2022.19 7278581v2
+Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletrónica
 
-/ê! ;Í'QÂ"!"! ;ê {==f~.{Q! A''i"'Êvr'\ 7')yaKH'i qu: '} cl-lí'll í\f\f'\4'àrlH
+conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7185163 e o código CRC E5EB9001.
+
+13101.0004304/2022.19 7278581V2
+
+C5/ 42104 nnmaanam0so 10ina 1

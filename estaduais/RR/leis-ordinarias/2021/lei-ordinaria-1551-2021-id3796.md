@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.551, de 23 de novembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa -- 0 P(Her do Pwo
 
 LEI N' 1.551,DE 23 DE NOVEMBRO DE 2021

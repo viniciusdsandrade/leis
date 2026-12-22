@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.371, de 15 de janeiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l:STAND l)E ROltAl$1A !it{ '.ilyili: i)(l€1't.It 3 io tii)s B}'{siieil'os
 
 LEf N' 1.371 1)JC 15 D!{ .JANEIRO DE 2020

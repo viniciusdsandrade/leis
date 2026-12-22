@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.363, de 18 de dezembro de 2019
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RoRmA ?bnazõnia : Patiintânio dos Brasileiros' ASSEMBLEIA LEGISLAR\pA DE RORAllipIA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.363, DE 18 DE DEZEMBRO DE 2019
+LEI N° 1.363, DE 18 DE DEZEMBRO DE 2019
 
 Dispõe sobre a utilização de Musicoterapia como tratamento terapêutico complementar de pessoas com deficiência, síndromes e/ou Transtorno do Espectro Autista (TEA).
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVADO ESTADODE RORAIMA promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Torna obrigatórioo uso da Musicoterapiacomo procedimentoterapêutico,em equipe multidisciplinar, no tratamentode pessoas com deficiência, síndrome e/ou Transtorno do Espectro Autista (TEA), a ser realizado por clínicas de reabilitação e outras instituições públicas e privadas, conveniadas ou não, que ofereçam tratamentono âmbito do estado de Roraima.
+**Art. 1º** Torna obrigatório o uso da Musicoterapia como procedimento terapêutico, em equipe multidisciplinar, no tratamento de pessoas com deficiência, síndrome e/ou Transtorno do Espectro Autista (TEA), a ser realizado por clínicas de reabilitação e outras instituições públicas e privadas, conveniadas ou não, que ofereçam tratamento no âmbito do estado de Roraima.
 
-$ 1' O tratamentocomplementara que se refere este artigo poderá ser realizado nas dependências das instituições ou em outro espaço, sob responsabilidade de um profissional habilitado, em sessões que poderão ser individuais ou em grupo. $ 2' As sessões de Musicoterapia serão realizadas por profissionais habilitados para realizar o tratamento.
+**§ 1°** O tratamento complementar a que se refere este artigo poderá ser realizado nas dependências das instituições ou em outro espaço, sob responsabilidade de um profissional habilitado, em sessões que poderão ser individuais ou em grupo.
 
-Art. 2' O tratamento por meio da Musicoterapia poderá passar por avaliações qualitativas periódicas, a Humde aferir o acompanhamento do paciente, com objetivos terapêuticos individualizados, que serão traçados por um terapeuta durante a avaliação inicial e/ou atendimento musicoterapêutico.
+**§ 2°** As sessões de Musicoterapia serão realizadas por profissionais habilitados para realizar o tratamento.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** O tratamento por meio da Musicoterapia poderá passar por avaliações qualitativas periódicas, a fim de aferir o acompanhamento do paciente, com objetivos terapêuticos individualizados, que serão traçados por um terapeuta durante a avaliação inicial e/ou atendimento musicoterapêutico.
 
-.-'"' "'\ Palácio Antânio Augusto Marfins, 19 de dezembro de 2019
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro Fine (95) 3623-1395 Teieíàx: (95) 3623-3623 CEP: 69.301 -380 Boa Vista -- Roraima -- Brasil -- AI,E-RR na intemet: www:aL:!r:gex:br
+Palácio Antônio Augusto Martins, 19 de dezembro de 2019.
+
+Presidente da Assembleia Legislativa dag Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

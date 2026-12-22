@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 234, de 31 de agosto de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 234 Boa Vista - RR, 31 de agosto de 1999.
 
 'Altera dispositivos da Lei de n° 095 de 16/10/95 e dá outras providências."

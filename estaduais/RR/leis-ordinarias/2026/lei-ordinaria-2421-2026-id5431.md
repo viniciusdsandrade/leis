@@ -13,40 +13,56 @@ baixado_em: 2026-10-15
 ---
 # Lei Ordinária nº 2.421, de 14 de outubro de 2026
 
-14/10/202q,18:42 SEI/GRR 24641352 Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazõtlia: patrilnõnio dos bt'asileiros"
+Estado de Roraima
 
-LEI N' 2.421,DE 14DE OUTUBRO DE 2026.
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre a suspensãodo prazo de validade dos concursospúblicos estaduais durante o período eleitoral no âmbito do e:;tado de Roraima
+Dispõe sobre a suspensão do prazo de validade dos concursos públicos estaduais durante o período eleitoral no âmbito do estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE RORAllWA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguilnteLei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica suspensoo prazo de validade dos concursospúblicos para provimento de cargos e empregosno âmbito da Administração Pública direta e indireta do estado de:Roraima durante o período eleitoral.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art 2' Para os Hlns desta lei ) considera-se S l ] período a eleitoral o intervalo l compreendido entre os 3 (três)mesesque antecedem o pleito eleitoral e a data da posse dos candidatos eleitos S
+**Art. 1º** Fica suspenso o prazo de validade dos concursos públicos para provimento de cargos e empregos no âmbito da Administração Pública direta e indireta do estado de Roraima durante o período eleitoral.
 
-Art. 3' Durante o período de suspensão: 1 - fica interrompida a contagem do prazo de validade dos concursos públicos; 11- o prazo remanescenteserá retomado a partir do primeiro dia útil subsequenteao término do período eleitoral; ITI - ficam preservados todos os direitos dos candidatos aprovados e classiHtcados.
+**Art. 2º** Para os fins desta lei, considera-se período eleitoral o intervalo compreendido entre os 3 (três) meses que antecedem o pleito eleitoral e a data da posse dos candidatos eleitos.
 
-Art. 4' A suspensão prevista nesta lei aplica-se: 1 - aos concursos homologados antes do início do período eleitoral; 11- aos concursos cuja homologação ocorra durante o período eleitoral
+**Art. 3º** Durante o período de suspensão:
 
-Art. 5' O disposto nesta lei não autoriza nomeaçõesem desacordo com as restrições e
+1 - fica interrompida a contagem do prazo de validade dos concursos públicos;
 
-impostas pela legislação eleitoral vigente. S
+Il - o prazo remanescente será retomado a partir do primeiro dia útil subsequente ao término do período eleitoral;
 
-Art. 6' O Poder Executivo poderá regulamentar esta lei no que cotlber iDe
+Ill - ficam preservados todos os direitos dos candidatos aprovados e classificados.
 
-Art. 7' Esta lei entra em vigor na data de sua publicação
+**Art. 4°** A suspensão prevista nesta lei aplica-se:
+
+I - aos concursos homologados antes do início do período eleitoral;
+
+II - aos concursos cuja homologação ocorra durante o período eleitoral.
+
+**Art. 5°** O disposto nesta lei não autoriza nomeações em desacordo com as restrições impostas pela legislação eleitoral vigente.
+
+**Art. 6°** O Poder Executivo poderá regulamentar esta lei no que couber.
+
+**Art. 7°** Esta lei entra em vigor na data de sua publicação
 
 Palácio Senador Hélio Campos/RR, 14 de outubro de 2026.
 
-(assinaturaeletrânica) FjtANCISCO DOS SANTOS SAMPAIO nia Govemadol' do sta Estado de Roraima Interino
+(assinatura eletrônica)
 
-14r10/2026, 18:42 SEI/GRR - 24641 352 - Lei Ordinária
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
-Documento assinado eletronicamente por Francisco dos Santos Sampaío}, Governador do Estado de Roraima, em 14/10/2026, às 12:56, conforme Art. 5', Xlll, ''b", do Decreto N' 27.971-E/201 9. '
+https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=26893443&infra\_sistem.. 1/2
 
-A autenticidade do documento pode ser conferida no endereço ]lÜtla;Zzjsgj:n:ga)c:1llZa!!!eli!!çaJ: informando o código veriüicador 24550545 e o código CRC EECA458C
+sei! Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
+
+Estado de Roraima, em 14/10/2026, às 12:56, conforme Art. 5° °, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificador 24550545 e o código CRC EECA458C.
 
 13101.0002826/2026.18 24641352v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento imnrimir wahlaran ninamsanaro nio

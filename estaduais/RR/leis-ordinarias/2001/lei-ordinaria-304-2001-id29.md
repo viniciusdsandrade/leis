@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 304, de 09 de novembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 304 de 09 de novembro 2001.
 
 "Institui mecanismos de prevenção, punição e erradicação da violência contra a mulher no Estado de Roraima e dá outras providências." S3

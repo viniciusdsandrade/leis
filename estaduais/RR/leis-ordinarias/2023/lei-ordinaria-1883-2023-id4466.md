@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.883, de 09 de novembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @g ASSEMBLEIA LEGISLATIVA no ESTADO DZ RORAiMA ÍÍl;il::==i:eln'ia
 
 LEI N' 1.883,DE 9 DE NOVEMBRO DE 2023

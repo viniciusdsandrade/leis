@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.319, de 31 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 3(3/12/292$,19:23 $E:/GRR . 20688464 - L©iOrdinária
 
 Estado de Roraima .14lltaónra;' /?f©'ín:ónü doi &/üsf/efms" i.zi n'á31q , bz'3.L bx OEZm RO nE 2025 Altera dispositivos dü Leí n' 338, de 2S de julga de 2002, e da Lei n' 828, de 24 de novembro de 2Gtl, e {lá outras providência!}.

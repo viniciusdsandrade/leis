@@ -13,26 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 93, de 07 de outubro de 2025
 
-yK ASSEMBLEIA LEGiSLATivA oo ESTADO nE RORAimA lil:lM jloraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.093/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA II] Roraima
+
+DECRETO LEGISLATIVO N. 093/2025
 
 Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIM.A. faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o :;eguintedecreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. ]' Fica concedida a comenda Orgu]ho de Roraima, criada pe]a ]q.esoluçãon. lO, de 08 de abril de 2009, aos delegados da Polícia Civil, em reconhecimento É}excelência dos serviçosprestadosà comunidadee ao compromissocom a segurançapública no estadode Roraima. Essesprofissionais se destacam,não apenaspor suas habilidades investigativas e operacionais,mas também pela implementaçãode iniciativas inovadoras que promovem a prevenção do crime e fortalecimem a confiança da população nas instituições de segurança. 1- Jose Lurene Nunes Avelino Junior; 11- Paulo Henrique Tomaz Moreira; 111- Elivania Roberta de Aguçar;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos delegados da Polícia Civil, em reconhecimento à excelência dos serviços prestados à comunidade e ao compromisso com a segurança pública no estado de Roraima. Esses profissionais se destacam, não apenas por suas habilidades investigativas e operacionais, mas também pela implementação de iniciativas inovadoras que promovem a prevenção do crime e fortalecimem a confiança da população nas instituições de segurança.
 
-IV - Fumando Alves da Cruz;
+I - Jose Lurene Nunes Avelino Junior;
 
-V - Franco Abruzzi Ghiggí;
+II - Paulo Henrique Tomaz Moreira;
+
+III - Elivania Roberta de Aguiar;
+
+IV - Fernando Alves da Cruz;,
+
+V - Franco Abruzzi Ghiggi;
 
 VI - Leonardo da Cruz Barroncas;
 
-Vll - Jorge Wilton Nepomuceno de Carvalho. Art. 2' A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+VII - Jorge Wilton Nepomuceno de Carvalho.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçÉío.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 07 de outubro de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: bUosl//aj:rr.lea,br/.
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
+
+Deputado Est Deputado Estatal SOLDADO SAMPAIO Presidente da Asser Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

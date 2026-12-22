@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 83, de 30 de setembro de 2025
 
-q igK ASSEMBI.EiALEGisLATivA no ESTADOnE RORAiMA Hli:lli Eoraíma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.083/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-i Roraima Assembleia Legislativa → O Patento a
 
-Concede a comenda Orgulho de Roraima /n memorfam ao senhor Manoel Rodrigues Bezerra.
+DECRETO LEGISLATIVO N. 083/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima in memoriam ao senhor Manoel Rodrigues Bezerra.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela F:esoluçãon. lO, de 08 de abril de 2009, ao senhor Manoel Rodrigues Bezerra, ín mamar/am. Art. 2' A Mesa Diretora adotará as providências necessárias à realii=ação de Sessão Especial para entrega da comenda constante do presente instrumento normativ.o .
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaç:ão.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Manoel Rodrigues Bezerra, in memoriam.
 
-Palácio Antânio Augusto Martins, 30 de sel:ombro de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Pane(95) 4 009-5500/5501 ALE-RR na internet: hUDs://al.rr.leg.br/.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 30 de setembro de 2025.
+
+adual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

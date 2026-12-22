@@ -13,20 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.371, de 01 de abril de 2026
 
-Estado de Roraima "Amazõnia: património dos brasileiros" LE[ Ne 2.371, DE ].9 DE ABRIL DE 2026.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Altera o art. 19 da Lei ne 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Cerrei.ras e Remunerações (PCCR) dos servi.dores, profissi.onai.s e trabalhadores de saúde do Estado de Roraima e dá outras pr-evidências.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a AssembleiaLegislati.va aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. ]e 0 artigo ].9 da Lei ng 1.475, de 18 de maio de 2021, passa a vigorar com a seguinte redução: "Art.19 l 11 - obter médiaaritméti.ca igual ou superior a 70% (setenta por cento) dos pontos possível.s;;
+LEI Nº 2.371, DE 1º DE ABRIL DE 2026.
 
-$ 1Q Somente fará jus à progressão vertical o servidor que cumpri.r todos os requisitos previ.stop nos inca.sosl a V $ 2P Para a concessãode progrclssõesverti..cais anteri.ores a esta Lei, aplicar-se-á a média ari.tméti.ca das avali.ações periódi.cas do interstício temporal pertinente e os critéri.os em vigência." (NR)
+Altera o art. 19 da Lei n° 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos servidores, profissionais trabalhadores Estado de Roraima e dá outras providências.
 
-Art 2e Esta lei entra em vigor na data de sua publ.icação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Pal.ácio Senador Hélio Campos/RR, le de abri.l. de 2026
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(asse.natura etetrõni.ca) EDILSON DAMIAO LAMA Governador do Estado de Roraima
+**Art. 1º** 0 artigo 19 da Lei nº 1.475, de 18 de maio de 2021, passa a vigorar com a seguinte redação:
 
--"'IDocumento assinado eLetronicamente por Edilson Damião
+"Art.19. [..]
+
+I - [...]
+
+II - obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis. [..] servi Somente facas progresso vertical o servidor que cumprir todos os requisitos previstos nos incisos I a V.
+
+**§ 2º** Para a concessão de progressões verticais anteriores a esta Lei, aplicar-se-á a média aritmética das avaliações periódicas interstício temporal pertinente e os critérios em vigência." (NR)
+
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+\*Documento assinado eletronicamente por Edilson Damião Sel! a Lima, Governador do Estado de Roraima, em 01/04/2026, as eletrônica 22:53, conforme Art. 5°, XIII, "b" , do Decreto Nº 27.971-
+
+E/2019.
+
+autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863430 e o código CRC 8484AE59.
+
+20101.020634/2026.03 21864186v2
+
+11 meses sugar sr mareado

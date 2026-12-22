@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 278, de 29 de maio de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA 1)(:)ESTAI)C) l)E RORAIMA .An){izõiiia : llatrinlõnin (lc,s 13rasi
 
 LEI COMPLEMENTAR N 278, DE 29 DE MAIO DE 2019

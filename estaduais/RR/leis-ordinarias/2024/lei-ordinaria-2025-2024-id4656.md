@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.025, de 01 de agosto de 2024
 
-01/08/2024,lg:38 SEI/GRR- 13879088- Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atltazõttia: patritnõllio dos brasileiros"
+01/08/2024, 19:38 SEI/GRR - 13879088 - Lei Ordinária
 
-LEI N' 2.025,DE I' DE AGOSTO DE 2024
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI N° 2.025, DE 1° DE AGOSTO DE 2024.
 
 Institui o Dia da Mulher Empresária no estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seglilinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído o Dia da Mulher Empresária, a ser comemorado, anualmente, em 21 de maio
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta lei entra em vigor na data de sua publicação
+**Art. 1°** Fica instituído o Dia da Mulher Empresária, a ser comemorado, anualmente, em 21 de maio.
 
-Palácio Senador Hélio Campos/RR, l de agosto de 2024
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõ«.ica) ANTONIO DENARIUM Govemador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 1 de agosto de 2024.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estadode Roraima, em 01/08/2024, às 12:37, conforme Art. 5', Xlll, ''b", do Dccrel:o N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço !!Ui2s;ZZss!:nga)::beBI.!!e!)!!çarinformando o código veriHlcador 11=}696858e o código CRC72AFOIC2.
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13696858 e o código CRC 72AF01C2.
 
 13101.0001803/2024.16 13879088v3
 
-https://sei.rr.gov.br/seí/controlador.php?acao=documento.imprimir.web&acao.origem=a rvore.visualiza r&iddocumento=1 5288853&infrasistem 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288853&infra\_sistem... 1/1

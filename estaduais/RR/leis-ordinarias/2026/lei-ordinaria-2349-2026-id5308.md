@@ -13,68 +13,86 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.349, de 05 de março de 2026
 
-Estado de Roraima 'Álnazârtia: patritltõnio dos brasileiros''
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.349,DE 5 DE MARÇO DE 2026
+LEI N° 2.349, DE 5 DE MARÇO DE 2026.
 
-Fica instituído o ProgramaEstadualde Fomentoao Turismo Rural na Agricultura Familiar, no estado de Roraima, e dá outras providências.
+Fica instituído o Programa Estadual de Fomento ao Turismo Rural na Agricultura Familiar, no estado de Roraima, e dá outras providências
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído o Programa Estadual de Fomento ao Turismo IRural na Agricultura Familiar (TRAI), com o objetivo promover açõese projetos relativas ao fomento atividztdeturístic;'do setor. desenvolver e impulsionar para o crescimento económico do turismo rural com a gleraçãode rencks e minimização das desigualdades.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-... - ' Art. 2' Fica definido como atividades de Turismo Rural na Agricultuura Familiar (TRiAF) todas as atividades turísticas que ocorrem na unidade e produção dos agricultores familiares que mantêÚI as atividades económicastípicas.da agricultura familiar, dispostos a valorizar, respeitar e compartilhar seu inódo de vida, o património cultural e natural, ofertando produtos e serviços de qualidade e pr( porcionando liém- estar aos envolvidos.
+**Art. 1º** Fica instituído o Programa Estadual de Fomento ao Turismo Rural na Agricultura Familiar (TRAF), com o objetivo promover ações e projetos relativas ao fomento atividade turística do setor, desenvolver e impulsionar para o crescimento econômico do turismo rural com a geração de rendas e minimização das desigualdades.
 
-seguintesfomaasde ocorrência=dera-se como atividadesde turismo rural na agricultura familiar (TRAF) as
+**Art. 2º** Fica definido como atividades de Turismo Rural na Agricultura Familiar (TRAF) todas as atividades turísticas que ocorrem na unidade e produção dos agricultores familiares que mantêm as atividades econômicas típicas da agricultura familiar, dispostos a valorizar, respeitar e compartilhar seu modo de vida, o patrimônio cultural e natural, ofertando produtos e serviços de qualidade e proporcionando bem-estar aos envolvidos.
 
-1 - comercialização de produtos alimentícios in natura de origem local; 11 - comercialização de produtos de origem animal transformados, (ex.: queijo, leite, embutidos etc.) e os produtos de origem vegetal transformados (ex. : doces, conservas, pães); .:li .., . . . 111- comercialização. de .artesanato, práticas de produção com aproveitamento de produtos, resíduosounão,deorigemvegetal,animaloumineral; ' ' ''' '''''''''''- --l"---v-,
+**Art. 3º** Considera-se como atividades de turismo rural na agricultura familiar (TRAF) as seguintes formas de ocorrência:
 
-IV - produção rural, onde as atividades produtivas da propriedade s;ãoutilizadas como atrativos, por meio de demonstrações sobre as técnicas de produção, onde o turista também pode interagir fazendo pane do processo, como exemplo em atividades de campo em pomares, laticínios, apianos, pesque pague, criações de animais em geral, áreasde agricultura orgânica, alambiques, entre outrasl ' ''' r ''':
+1 - comercialização de produtos alimentícios in natura de origem local;
 
-u,iu:áÚ=lG=Í.li$ :E Eldlm'::::==p'n. :,"Hlã;$1$#:ã.:;T:EE
+II - comercialização de produtos de origem animal transformados, (ex.: queijo, leite, embutidos etc.) e os produtos de origem vegetal transformados (ex.: doces, conservas, pães);
 
-resgate da culinária local, resgatando e utilizando-se de receitas e de preparos dos alimentos que estão em desuso pela sociedade urbana;
+III - comercialização de artesanato, práticas de produção com aproveitamento de produtos, resíduos ou não, de origem vegetal, animal ou mineral;
 
-Vlll - serviços de hospedagem: oconem em pousadas, hospedarias, entre outros estabelecimentosque estejam envolvidos com a produção rural. Oferecem atendimento personalizado ao hóspede;
+IV - produção rural, onde as atividades produtivas da propriedade são utilizadas como atrativos, por meio de demonstrações sobre as técnicas de produção, onde o turista também pode interagir fazendo parte do processo, como exemplo em atividades de campo em pomares, laticínios, apiários, pesquepague, criações de animais em geral, áreas de agricultura orgânica, alambiques, entre outras;
 
-TX - arredores da unidade familiar: os produtores familiares se beneficiam de sua localização próxima a um atrativo natural, para se integrarem ao processo económico do turismo regional;
+V - educação Ambiental, as atividades executadas em propriedades especializadas em receber grupos (normalmente de crianças, adolescentes e jovens), que encontram atividades educativas ligadas ao meio ambiente e/ou atividades agrícolas, ambas de cunho educativo;
 
-X - Centros de PesquisaTecnológica: proporcionam a difusão de tecnclogias ao meio rural, realização de pesquisas e promoção de eventos, contribui para a ampliação da proposta do turismo, uma vez que atraem público, em suamaioria de técnicos.
+VI - serviços de lazer: atividades que proporcionam entretenimento aos visitantes, comumente relacionadas a práticas físicas e passeios a locais de interesse natural ou cultural. Ex: cavalgadas e caminhadas às instalações de fazendas (de interesse histórico ou tecnológico), cachoeiras, bosques, caminhos históricos, pesca em tanques e rios, entre outras;
 
-XI - eventos diversos promovidos em comunidades e/ou propriedades familiares, por meio de festas regionais - de cunho religioso e/ou cultural - eventos técnicos científicos, feiras de produtos e exposições agropecuárias. Ocorrem em situações diversas, promovendo a cultura local, e ao mesmo tempo, integrando-se à proposta de desenvolvimento económico da região.
+VII - serviços de alimentação que ocorram em estabelecimentos como restaurantes e cafés coloniais, oferecendo alimentação típica ou de preparo especial, normalmente situados em locais estratégicos, próximo a outros atrativos. Este segmento utiliza-se e valoriza as características locais, visando a originalidade do atrativo gastronômico. Os alimentos oferecidos pelas unidades procuram estabelecer um resgate da culinária local, resgatando e utilizando-se de receitas e de preparos dos alimentos que estão em desuso pela sociedade urbana;
 
-Art. 4' A$ atividades do Turismo Rural na Agricultura Familiar estão alicerçadas e comprometidas com os seguintes princípios:
+VIII - serviços de hospedagem: ocorrem em pousadas, hospedarias, entre outros estabelecimentos que estejam envolvidos com a produção rural. Oferecem atendimento personalizado ao hospede;
 
-1 - ser um turismo ambientalmente corneto e socialmente justo; 11 - incentivar a diversificação da produção e propiciar a comercializaçãodireta dos produtos locais, ofertados pelo agricultor;
+IX - arredores da unidade familiar: os produtores familiares se beneficiam de sua localização próxima a um atrativo natural, para se integrarem ao processo econômico do turismo regional;
 
-111- valorizar e resgataro artesanatoregional,a cultura da família do campoe os eventos típicos do meio rural;
+X - Centros de Pesquisa Tecnológica: proporcionam a difusão de tecnologias ao meio rural, realização de pesquisas e promoção de eventos, contribui para a ampliação da proposta do turismo, uma vez que atraem público, em sua maioria de técnicos.
 
-IV - contribuir para a revitalização do território rural e para o res;gatoe melhoria da autoestima dos agricultores familiares;
+XI - eventos diversos promovidos em comunidades e/ou propriedades familiares, por meio de festas regionais - de cunho religioso e/ou cultural - eventos técnicos científicos, feiras de produtos e exposições agropecuárias. Ocorrem em situações diversas, promovendo a cultura local, e ao mesmo tempo, integrando-se à proposta de desenvolvimento econômico da região.
 
-V - ser desenvolvido preferencialmente de comia associativa e organizada no território;
+**Art. 4º** As atividades do Turismo Rural na Agricultura Familiar estão alicerçadas e comprometidas com os seguintes princípios:
+
+I - ser um turismo ambientalmente correto e socialmente justo;
+
+II - incentivar a diversificação da produção e propiciar a comercialização direta dos produtos locais, ofertados pelo agricultor;
+
+III - valorizar e resgatar o artesanato regional, a cultura da família do campo e os eventos típicos do meio rural;
+
+IV - contribuir para a revitalização do território rural e para o resgate e melhoria da autoestima dos agricultores familiares;
+
+V - ser desenvolvido preferencialmente de forma associativa e organizada no território;
 
 VI - ser complementar às demais atividades da unidade de produção familiar;
 
-Vll - proporcionar a convivência entre os visitantes e a família rural; Volt - estimular as atividades produtivas com enfoque no sistema agroecológico.
+VII - proporcionar a convivência entre os visitantes e a família rural;
 
-Art. 5' Consideram-se Agricultura Familiar as unidades produtivas ru)rais que possuam as seguintes características: ' '
+VIII - estimular as atividades produtivas com enfoque no sistema agroecológico.
 
-1 - possuatn até 50 (cinquenta) hectares de área; 11- desenvolvam atividades agropecuáriasde subsistência; 111- os produtores sejam os administradores diretos da propriedade.
+**Art. 5º** Consideram-se Agricultura Familiar as unidades produtivas rurais que possuam as seguintes características:
 
-' Parágrafo único. Para o enquadramento, considera-se todas as fclrmas de posse da propriedade, mesmo sendo de caráter provisório, como exemplo, arrendatários, posseiroE;,meeiros, parceiros e assentados rurais. ' ' ' ' ''' '
+I - possuam até 50 (cinquenta) hectares de área;
 
-Art. 6' Considera-se as Unidades de Produção Familiar, as unidades produtivas rurais utilizadas como cenário das atividades de turismo rural, onde o' turista interage com o frígio. Por meio delas são utilizadosuma série de produtosturísticos,em geral, baseadosna oferta de atividadesde lazer. demonstração tecnológica, comercialização de produtos e serviços, sendo encontrados isoladamente ou em conjunto, por meio de diversos segmentos.
+I - desenvolvam atividades agropecuárias de subsistência;
 
-Art. 7' Consideram-secomo Unidades de Planeamento de Turismo R.ural,o conjunto de unidadesprodutivas rurais localizadas em uma área geográfica homogêneaem valores sociais, culturais e atrativos turísticos originados a partir de valores agrícolas, ambientais, culturais e sociais.
+III - os produtores sejam os administradores diretos da propriedade.
 
-Art. 8' Estalei entraem vigor a partir da datade suapublicação
+**Parágrafo único.** Para o enquadramento, considera-se todas as formas de posse da propriedade, mesmo sendo de caráter provisório, como exemplo, arrendatários, posseiros, meeiros, parceiros e assentados rurais.
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+**Art. 6º** Considera-se as Unidades de Produção Familiar, as unidades produtivas rurais utilizadas como cenário das atividades de turismo rural, onde o turista interage com o meio. Por meio delas são utilizados uma série de produtos turísticos, em geral, baseados na oferta de atividades de lazer, demonstração tecnológica, comercialização de produtos e serviços, sendo encontrados isoladamente ou em conjunto, por meio de diversos segmentos.
 
-(assinatura elet\*ânica) ANTONIODENARIUM. Governador do Estado de Roraima
+**Art. 7º** Consideram-se como Unidades de Planejamento de Turismo Rural, o conjunto de unidades produtivas rurais localizadas em uma área geográfica homogênea em valores sociais, culturais e atrativos turísticos originados a partir de valores agrícolas, ambientais, culturais e sociais.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/03/2026, às 16:41, confomie Art. 5', Xlll, "b'', do Decreta N' 27.971-E/2019
+**Art. 8°** Esta lei entra em vigor a partir da data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço1lg12s:ZZss!:uge)í:bli1lal41e111;!çar infomlando o código veriHtcador21't24603 e o código CRC F4106A26.
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21424603 e o código CRC F4106A26.
 
 13101.0000375/2026.76 21426973v2

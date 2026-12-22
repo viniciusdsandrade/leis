@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.389, de 26 de junho de 2026
 
-@W$ã@l. ASSEMBLEIA LEGiSI.ATavA DO ESTADO nE RORAiMA Íll.;il!'-..raim.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.389,DE 26 DE JUNHO DE 2026
+LEI N° 2.389, DE 26 DE JUNHO DE 2026
 
-Dispõe sobre a dislponibilização gratuita do exame Preciv:ityAD2, para a detecçãoprecoceda doença de Alzheimer, na rede pública de saúde do estadode Roraima,e dá outras providências.
+Dispõe sobre a disponibilização gratuita do exame PrecivityAD2, para a detecção precoce da doença d Alzheimer, na rede pública de saúde do estado de Roraima, e dá outra providências.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAlí\,IA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rdeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica asseguradoaos usuários dos hospitais da rede pública estaduale das unidades conveniadasao Sistema tónico de Saúde(SUS) no estado de Roraima o direito de realizar, de fomla gratuita, o exame denominadoPrecivityAD2, destinado à detecçãoda doença de Alzheimer.
+**Art. 1º** Fica assegurado aos usuários dos hospitais da rede pública estadual e das unidades conveniadas ao Sistema Único de Saúde (SUS) no estado de Roraima o direito de realizar, de forma gratuita, o exame denominado Precivity AD2, destinado à detecção da doença de Alzheimer.
 
-**Parágrafo único.** O exame será realizado por proÊlssional devidamente qualiÊlcado e, caso sda detectada a presença da doença ou qualquer indício de sua existência, o paciente deverá ser encaminhado para acompanhamento e tratamento adequado na rede pública estadual de saúde ou em estabelecimento conveniado ao SUS.
+**Parágrafo único.** O exame será realizado por profissional devidamente qualificado e, caso seja detectada a presença da doença ou qualquer indício de sua existência, o paciente deverá ser encaminhado para acompanhamento e tratamento adequado na rede pública estadual de saúde ou em estabelecimento conveniado ao SUS.
 
-Art. 2' O Poder Executivo poderá promover campanhasde conscientizaçãoe divulgação sobre a importância da prevenção e do diagnóstico precoce cla doença de Alzheimer, bem como sobre a disponibilidade do exame PrecivityAD2 na rede pública de saüde
+**Art. 2°** O Poder Executivo poderá promover campanhas de conscientização e divulgação sobre a importância da prevenção e do diagnóstico precoce da doença de Alzheimer, bem como sobre a disponibilidade do exame PrecivityAD2 na rede pública de saúde.
 
-Art. 3' As despesasdecorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 3°** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Art. 4' O Poder Executivo regulamentaráesta lei, no que couber, para sua plena aplicação.
+**Art. 4º** O Poder Executivo regulamentará esta lei, no que couber, para sua plena aplicação.
 
-Art. 5' Esta lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Mastins, 26 de junho de 2026
+Palácio Antônio Martins, 26 de junho de 2026.
 
-Palácio Antõnio Marfins Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasa Site: hltps://al.rr.leg.br
+stado Estadual JORGE EVERTON
+
+Presidente em cio da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

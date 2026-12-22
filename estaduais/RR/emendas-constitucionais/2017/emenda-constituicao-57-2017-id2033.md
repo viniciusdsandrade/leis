@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 57, de 14 de novembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLA I IVA D() ESTAI)() DE R( )RALMA Amazônia PahM:MIO dos Brasi len os' ASSEMBLEIA LEGISLAI NA DE RORMMA
 
 EMENDA À CONSTITUIÇÃO N° 057/2017.

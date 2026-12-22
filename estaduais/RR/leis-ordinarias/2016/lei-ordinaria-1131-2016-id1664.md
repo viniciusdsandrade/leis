@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.131, de 30 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EZ-2;:5 ‘‘:,; fl.’’SE4 22
 
 LEI N° 1131 DE 30 DE NOVEMBRO DE 2016.

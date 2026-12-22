@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 467, de 10 de novembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 467 DE 10 DE NOVEMBRO DE 2004.
 
 "Dispõe sobre alteração na Lei n° 362, de 9 de janeiro de 2003, que alterou a Lei n° 217/98, que dispõe sobre a Estrutura Organizacional, o Quadro de Pessoal e o Plano de Cargos e Salários do Tribunal de Contas do Estado de Roraima, e dá outras providências.\*\*

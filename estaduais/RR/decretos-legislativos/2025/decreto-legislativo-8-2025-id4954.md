@@ -13,46 +13,54 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 8, de 08 de abril de 2025
 
-@ 91 ASSEMBLEIA I,EGISI.AVIVA DO ESTADO DE RORAIMA H;III f==!cima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.008/2025
+ASSEMBLRIA LEGISLATIVA DO ESTADO DE RORAIMA /Fil Roraima
 
-Concede a Comenda Orgulho de Roraima as pessoasque indica e dá outrgts providências.
+DECRETO LEGISLATIVO N. 008/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima as pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela,Resolução n. lO, de 08 de abril de 2009, às pessoasabaixo relacionadas, pelos relevantes serviços prestadosem favor das comunidades dos povos originários roraimenses, bem como ao estadode Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Valério Eurico da Silva; 11- Veralice de Lama de Oliveira; 111- Angela Xiriana;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados em favor das comunidades dos povos originários roraimenses, bem como ao estado de Roraima:
+
+I - Valério Eurico da Silva;
+
+II - Veralice de Lima de Oliveira;
+
+III - Ângela Xiriana;
 
 IV - Avelino Duarte;
 
-V - Gleyce Mordes Bezerra Mota;
+V - Gleyce Moraes Bezerra Mota;
 
-VI - Corina da Silva Gomos Ribeiro;
+VI - Corina da Silva Gomes Ribeiro;
 
-Vll - Juscelino Joaquim Macuxi;
+VII - Juscelino Joaquim Macuxi;
 
-Vlll - Romário da SalvaDuarte;
+VIII - Romário da Silva Duarte;
 
-IX - Taísis da Silvo Duarte;
+IX - Taísis da Silva Duarte;
 
 X - Bruna da Silva Pinheiro;
 
 XI - Marizete de Souza;
 
-Xll - Elizeu Oliveira de Souza;
+XII - Elizeu Oliveira de Souza;
 
-Xlll - Gleide de Almeida Ribeiro;
+XIII - Gleide de Almeida Ribeiro;
 
-XIV - Marcos Vinicius Mesquita da Salva;
+XIV - Marcos Vinicius Mesquita da Silva;
 
-XV - Clóvis Ambrósio
+XV - Clóvis Ambrósio.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à real.ização de Sessão Especial para entrega da comenda constante do presente instrumento normatilvo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 08. de abril de 2025
+Palácio Antônio Augusto Martins, 08 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301 -380 -- Boa Vista Roraíma Brasil. Fine(95;) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.
+Gual SOLDADO SAMPAIO Preside da aso foreia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

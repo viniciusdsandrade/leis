@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 144, de 26 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA
 
 íDl>- 7o , o& GOVERNO DO ESTADO DE RORAIMA QQQ869 ASSCT/ií:!. LEGÍSLativa Br,p or, 14 ? o 2^

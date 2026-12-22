@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 196, de 01 de abril de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 196 de 01 de Abril de 1998.
 
 'Dispõe sobre a instituição do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério do Estado de Roraima - FUNDEF/RR e dá outras providências".

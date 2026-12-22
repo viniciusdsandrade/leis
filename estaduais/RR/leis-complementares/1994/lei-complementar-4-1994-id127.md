@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 4, de 22 de março de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO BE EDEAIMA
 
 LEI COMPLEMENTAR N9 004 DE 22 DE março DE 1994.
@@ -23,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do 
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 12** - Fica instituído o Plano de Carreira da Adminis - tração Pública Direta, das Autarquias e Fundações Públicas do Estado destinado a organizar os Cargos Públicos de provimento efetivo, fundamentado nos princípios de qualificação profissional e - de desempenho, com a finalidade de assegurar a continuidade da ação administrativa e o nível de qualidade dos serviços públicos.
+**Art. 1º** - Fica instituído o Plano de Carreira da Adminis - tração Pública Direta, das Autarquias e Fundações Públicas do Estado destinado a organizar os Cargos Públicos de provimento efetivo, fundamentado nos princípios de qualificação profissional e - de desempenho, com a finalidade de assegurar a continuidade da ação administrativa e o nível de qualidade dos serviços públicos.
 
 **Art. 22** - Os Cargos dos Poderes: Executivo, Legislativo e Judiciário, do Ministério Público Estadual, Tribunal de Contas do Estado, Autarquias e Fundações Públicas serão organizados e providos em carreiras, observadas as diretrizes estabelecidas nesta Lei.
 
@@ -47,7 +49,7 @@ Parágrafo único-- Os quadros de pessoal especificarão as atribuições dos ca
 
 • lização;
 
-**Art. 42** - São criadas as seguintes carreiras:
+**Art. 4º** - São criadas as seguintes carreiras:
 
 - Fisco Estadual - Tributação, Arrecadação e Fisca
 
@@ -61,7 +63,7 @@ V - Outras de Nível Intermediário; e
 
 VI - Serviços Gerais;
 
-Art. 5Q - As carreiras serão constituídas distintamente pelos cargos cujas atividades:
+Art. 5º - As carreiras serão constituídas distintamente pelos cargos cujas atividades:
 
 • - sejam típicas, exclusivas e permanentes do Estado e exijam qualificação profissional específica; e
 

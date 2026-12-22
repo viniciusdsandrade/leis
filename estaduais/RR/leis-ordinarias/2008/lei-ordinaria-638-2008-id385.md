@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 638, de 20 de fevereiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 rV--^l \_ v\*
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ^^^'^wm^^m ASSEMBLÉIA LEGISLATIVA 00

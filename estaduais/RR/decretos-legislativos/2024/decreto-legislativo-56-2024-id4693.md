@@ -13,18 +13,22 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 56, de 27 de agosto de 2024
 
-igK ASSEMBLEIA LEGISLAnvAno ESTADO nE RORAimA 11ii:lil e=!alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.56/2024
+DECRETO LEGISLATIVO N. 56/2024
 
-Concede a comenda Orgulho de Roraima ao Sr. Marcos André Fernandesl Spósito.
+Concede a comenda Orgulho de Roraima ao Sr. Marcos André Fernandes Spósito.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, ao SenhorMarcosAndré FemandesSpósito,professordoutor no Instituto Federal de Educação, Ciência e Tecnologia de Roraima IFRR.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao Senhor Marcos André Fernandes Spósito, professor doutor no Instituto Federal de Educação, Ciência e Tecnologia de Roraima - IFRR.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 27 (11e agosto de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httos://a!.rr.leg.br/.
+Palácio Antônio Augusto Martins, 27 de agosto de 2024.
+
+Deputado Esta a SOLDADO SAMPAIO ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/

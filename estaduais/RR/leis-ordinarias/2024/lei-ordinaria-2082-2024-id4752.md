@@ -13,62 +13,74 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.082, de 16 de dezembro de 2024
 
-16/12/24.19:12 SEI/GRR - 15661132 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+16/12/24. 19:12 SEI/GRR - 15661132 - Lei Ordinária
 
-LEI N' 2.082, DE 16 DE DEZEMBRO DE 2024
+Estado de Roraima
 
-Institui a campanha de conscientização contra a automedicação animal ilo estado de Roraima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segu:anteLei
+LEI N° 2.082, DE 16 DE DEZEMBRO DE 2024.
 
-»«"n:n::Gil;:lERJI.H l;llSEB \;==.:
+Institui a campanha de conscientização contra a automedicação animal no estado de Roraima e dá outras providências.
 
-dosAnimais, celeArtd2no campanhadrçorá ser realizada na semanaem que se coinernorao Dia Nacional
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' São diretrizes da campanha a que se refere o artigo I':
+**Art. 1º** Fica instituída, no estado de Roraima, a Campanha de Conscientização contra a Automedicação Animal, com o objetivo de alertar sobre os perigos dessa prática, estimular que os tutores levem os animais ao veterinário regularmente e combater a propagação de informações falsas.
 
-. - 1- divulgação sobre os perigos da automedicação, sendo esta uma nrál-ica -.,.. . prooiemas Ce saüdepermanentes e até a morte de animais; ' ' "' --'- -"'' l""'-'" 'iuç puuç çausai
+**Art. 2º** A campanha deverá ser realizada na semana em que se comemora o Dia Nacional dos Animais, celebrado no dia 14 de março.
 
-11- incentivo aos tutores para que levem os animais ao veterinário regue:aumente;
+**Art. 3°** São diretrizes da campanha a que se refere o artigo 1°:
 
-111 - combate à propagação de infomlações falsas, como recomendações de supostos tratamentos e medicamentos sem a devida orientação de proâssional capacitado.
+I - divulgação sobre os perigos da automedicação, sendo esta uma prática que pode causar problemas de saúde permanentes e até a morte de animais;
 
-orçanlentárias próprias. o As despesas decorrentes da execução desta lei, comerão por conta das dotações
+II - incentivo aos tutores para que levem os animais ao veterinário regularmente;
 
-AH.5'VET.ADO
+III - combate à propagação de informações falsas, como recomendações de suposto tratamentos e medicamentos sem a devida orientação de profissional capacitado.
 
-Art. 6' Esta lei entra em vigor na data de sua publicação.
+**Art. 4º** As despesas decorrentes da execução desta lei, correrão por conta das dotações orçamentárias próprias.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 5°** VETADO.
 
-jassinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 6°** Esta lei entra em vigor na data de sua publicação.
 
-1:::=='::=iHlg;li=THr:=L=!'!:::Zl:li.T 1 ! W:l;?.:,:':,.
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-httPs://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1 7214624&ínfra.sístem... 1/2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-SEI/GRR- 15661132- Lei Ordinária 16/12/24,19:12
+Governador do Estado de Roraima
 
-endereço 1lüt)slZljsS!:n:gQX:blZalllSn!!gatinformando o código veriücador 154-86760 e o código CRCADFFF81D. ]5661132v2 13101.0002992/2024.44
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
-2/2 https://sei. rr.gov.b r/sei/controlador.php?acao:documento.imprimi r.web&acao.origem=a rvo re.visualiza r&id.documentc-=1 721 4624&infrasistem .
+Roraima, em 16/12/2024, às 10:21, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-gK ASSEMBI,EiA i.EGlsi,ATavA DO ESTADO DE RORAlb4A IÍlii''il Roraima
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17214624&infra\_sistem.. 1/2 16/12/24, 19:12 SEI/GRR - 15661132 - Lei Ordinária
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.082, de 16 de doze:abro de 2024, foi rejeitado na sessãoordinária de I' de abril de 2025, PUBLIQUEM-SE os dislpositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 15486760 e o código CRC ADFFF81D.
+
+13101.0002992/2024.44 15661132v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17214624&infra\_sistem.. 212
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [1=l Roraima Assembleia Legislativa → o rodardo au..
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.082, de 16 de dezembro de 2024, foi rejeitado na sessão ordinária de 1° de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
 
 LEI N. 2.082, DE 16 DE DEZEMBRO DE 2024
 
-Partesvetadasda Lei n. 2.082,de 16 de dezembro de 2024,que institui a campanha de conscientização contra a automedicação animal no Estado de Rorgtima e dá outras providências.
+Partes vetadas da Lei n. 2.082, de 16 de dezembro de 2024, que institui a campanh de conscientização contra a automedicaçã animal no Estado de Roraima e dá outras providências.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos temposdo $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo5' daLei n 2.082, de 16 de dezembrode 2024, passa.a vigorar com a seguinte redação:
+**Art. 1°** O artigo 5º da Lei n. 2.082, de 16 de dezembro de 2024, passa a vigorar com a seguinte redação:
 
-Art. 5' O Poder Executivo expedirá os regulamento:;necessáriospara a fiel execução desta lei.
+**Art. 5°** O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta lei.
 
-Palácio Antânio Augusto Mastins, 11[de abri] de 2025
+Palácio Antônio Augusto Martins, 11 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. Fine(9:5) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+CASOLDADO SAMPAIO
+
+Presidente da Assem leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

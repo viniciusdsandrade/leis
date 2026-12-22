@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 105, de 14 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'D'0- P" -35 3 ck ZO.OG.Oé
 
 LEI COMPLEMENTAR N" 105 DE 14 DE JUNHO DE 2006 g os «kC

@@ -13,56 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.594, de 23 de dezembro de 2021
 
-23/12/202],22:46 SET/GRR - 37 187 14 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'ATnazâtlia: patritnânio dos btastleiros"
+23/12/2021, 22:46 SEI/GRR - 3718714 - Lei Ordinária
 
-LE[ N' ].594, DE 23 DE DEZEMBRO DE 202]
+Estado de Roraima
 
-ns Dispõe sobre a instituição llITIC de programa de certificação l do artesanatoindígena no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-OGOVERNADORDOESTADODERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+LEI N° 1.594, DE 23 DE DEZEMBRO DE 2021
 
-Art. I' Fica estabelecidonesta lei orientações para instituição de programa de certificação do artesanatoindígenano estadode Roraima, de modo a valorizar e qualificar o setor para desenvolverseu potencial económico e sociocultural.
+Dispõe sobre a instituição de programa de certificação do artesanato indígena no estado de Roraima.
 
-**Parágrafo único.** São objJ Etiv L/ l c>n=wnAAW»Av4vAXHVAxvwbLf/Popa
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1 - valorizar o artesanato indígena, para assim amoli ar sua presença i'es i'ca no mercado nacional e internacional l r l
+**Art. 1°** Fica estabelecido nesta lei orientações para instituição de programa de certificação do artesanato indígena no estado de Roraima, de modo a valorizar e qualificar o setor para desenvolver seu potencial econômico e sociocultural.
 
-11 assegurar S l tnaior um l l reconhecimento renda ] e qualidade de vida l aos artesãos i ]díg8pas; T'
+**Parágrafo único.** São objetivos gerais do programa referido no caput:
 
-111- estimular a competência técnica e empresarial dos al'tesàosindígenas;
+I - valorizar o artesanato indígena, para assim ampliar sua presença no mercado nacional e internacional;
 
-IV - desenvolver a consciência dos artesãosindípennq çnhrf n. «,Inrp. r..l turais relacionados àsua (atividade a
+1 - assegurar um maior reconhecimento, renda o qualidade de vida nos antesăns indiginas:
 
-AÜ sua ''-'"'s pe regulamentação, os seguintes aspectos dos produtos artesanais indígenas: l iuçi aia, nos g
+III - estimular a competência técnica e empresarial dos artesãos indígenas;
 
-1 -- a autenticidade e a qualidade técnica; ê
+IV - desenvolver a consciência dos artesãos indígenas sobre os valores culturais relacionados à sua atividade.
 
-11-- a qualidade formal e estética;
+**Art. 2º** A concessão dos certificados do programa considerará, nos termos de sua regulamentação, os seguintes aspectos dos produtos artesanais indígenas:
 
-111 a representatividadeda cultura indígena,assim como o caráter criativo e inovador. considerando e mantendo as tradições indígenas; l
+I - a autenticidade e a qualidade técnica;
 
-T\r . .H......x r o seu e r o para processo S de produção
+II - a qualidade formal e estética;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.impri mir.web&.acao.origem=arvore.visualizar&iddocumeilto=4 1713] 5&infrasistema= ]00000100&.infr. 1/
+III — a representatividade da cultura indígena, assim como o caráter criativo e inovador, considerando e mantendo as tradições indígenas;
 
-23/12/2021,22:46 SET/GRR - 37 18714 - Lei Ordinária
+IV - a adequação para o seu processo de produção.
 
-An. 3' As despesas decorrentes da execução desta lei ocorrerão por conta das dotações orçamentadas próprias, suplementadas caso necessário.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171315&infra\_sistema= 100000100&infr... 1/:
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+23/12/2021,22:46 SEI/GRR - 3718714 - Lei Ordinária
 
-Palácio Senador Hélio Campos, 23 de dezembro de 202 1
+**Art. 3º** As despesas decorrentes da execução desta lei ocorrerão por conta das dotações orçamentarias próprias, suplementadas caso necessário.
 
-Çassittattu'a elegi'âtlica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 23/12/2021, às 22:20, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Palácio Senador Hélio Campos, 23 de dezembro de 2021.
 
-A autenticidade do documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-CRC OF4122F9. '
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5° XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3710606 e o código CRC 0F4122F9.
 
 13101.0004846/2021.19 3718714v2
 
-https://sei .rr.gov.br/sei/controlador.php?acao=documento.i mprimir.web&acao.origem=aivore.visualizar&id.documeiito=4 17 1315&in-fiasistema= 100000 100&in fr 2/:
+https:/iseias.gov.br/seircontrclacorphp?scsosdocemen40\_imprimir\_ne02xc20\_origene2/80re\_visualizardaid\_dozumentowd171315Stinfra\_sicema=|00000100&infr... 25

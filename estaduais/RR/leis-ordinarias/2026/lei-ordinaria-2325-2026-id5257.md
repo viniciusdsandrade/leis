@@ -13,28 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.325, de 14 de janeiro de 2026
 
-14/01/2026,21:01 SEI/GRR - 208t 5105 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Alnazõtlicl: património dos brasileiros"
+14/01/2026, 21:01 SEI/GRR - 20815105 - Lei Ordinária
 
-LEI N' 2.325,DE 14 DE JANEIRO DE 2026 Altera o art. I' da Lei Estadual n' 765, de 28 de janeiro de 2010, que institui o auxílio transporte aos Membros do Tribunal de Contas do Estado de Roraima.
+:
 
-O GOVERNADOR DO EST)\DO DE RORAIN'IA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segui:nteLei
+Estado de Roraima
 
-Art. I' Esta lei promove alterações na Lei Estadual n' 765, de 28 de janeiro de 2010, que institui o auxílio transporte aos Membros do Tribunal de Contas do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-Art. 2' O art. I' da Lei Estadual n' 765, de 2010 passa a vigorar com a s;eguinteredação
+LEI N° 2.325, DE 14 DE JANEIRO DE 2026.
 
-"Art. I' O Tribunal de Contas do Estado de Roraima poderá conceder auxilia transporte aos seus Membros, na ronda a ser regulajnentada por Resolução da próprio Tribunal, ein percentualnão superior a 35%)(trinta e cinco por cento) do valor do subsídio de Conselheiro, para custear despesas com locoinoçãa decorrentes das atividades exercidas ein razão do cargo." (NR)
+Altera o art. 1° da Lei Estadual n° 765, de 28 de janeiro de 2010, que institui o auxílio transporte aos Membros do Tribunal de Contas do Estado de Roraima.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, 14 de janeiro de 2026
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrâllica) ED]LSON DAMIAO Governador do Estado de Roraima - eln exercício
+**Art. 1°** Esta lei promove alterações na Lei Estadual n° 765, de 28 de janeiro de 2010, que institui o auxílio transporte aos Membros do Tribunal de Contas do Estado de Roraima.
 
-Documento assinadoeletronicamente por Edilson Damião Lama, Governador do Estado de Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 2°** O art. 1° da Lei Estadual n° 765, de 2010 passa a vigorar com a seguinte redação:
 
-A autenticidade do documento pode ser conferida no endereçol31ili2s;Z/SÊ!:u:Kaz:bl2l3141g111;!cw infon-nando o código veriÊlcador 20i353109e o código CRC 3721126A.
+"Art. 1º O Tribunal de Contas do Estado de Roraima poderá conceder auxílio transporte aos seus Membros, na forma a ser regulamentada por Resolução do próprio Tribunal, em percentual não superior a 35% (trinta e cinco por cento) do valor do subsídio de Conselheiro, para custear despesas com locomoção decorrentes das atividades exercidas em razão do cargo." (NR)
+
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 14 de janeiro de 2026.
+
+(assinatura eletrônica) EDILSON DAMIÃO
+
+Governador do Estado de Roraima - em exercício
+
+sei. Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
+
+Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 20653109 e o código CRC 3721126A.
 
 13101.0003492/2025.19 20815105v2
+
+https://sei.rr.aov.br/sei/controlador.php?acao=documento imprimir web&acao oridem=arvore visualizar&id documento=22775067&infra sistem 1/1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.087, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1-087 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Empresa Rádio e Televisão Difusora de Roraima - RADIORORAIMA, Crédito Suplementar no valor global de RS 13.764,17 (treze mil, setecentos e sessenta e quatro reais e dezessete centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

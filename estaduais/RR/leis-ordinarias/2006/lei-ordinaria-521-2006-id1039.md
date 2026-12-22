@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 521, de 17 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 521 DE 17 DE JANEIRO DE 2006.
 
 "Dispõe sobre parcelamento de débitos junto ao Instituto de t-r> CSIi Previdência do Estado de Roraima - Oi»

@@ -13,62 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.080, de 16 de dezembro de 2024
 
-Estado de Roraima 'Amclzõnia: patrilnõrtio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.080,DE 16DE DEZEMBRO DE 2024
+Estado de Roraima
 
-Dispõe sobre a criação do selo Escola Amiga clo Autismo no âmbito do estado de Roraima, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEliNADORDO ESTADODE RORAIMA: Faço sabei que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.080, DE 16 DE DEZEMBRO DE 2024.
 
-Art. 2' A certificaçãoEscolaAmiga do Autismo possuicomo objetivo
+Dispõe sobre a criação do selo Escola Amiga do Autismo, no âmbito do estado de Roraima, e dá outras providências.
 
-1 - o acesso à educação e inclusão da pessoa com Transtomo Espectro JLutista - TEA;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-11- a conscientização da comunidade escolar, da família e da sociedade:sobre a imnoltâDcia aa mclusão social do aluno com Transtomo EspectroAutista - TEA; e '' '- - ""i.' "'uv'u
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-111- a realização de campanhas,debatese outras medidas que visem dar visibilidade à parucipaçao e Inclusão social dapessoa com Transtomo do EspectroAutista. "' " --' '- -uuu'" "
+**Art. 1º** Fica criado o selo Escola Amiga do Autismo, no âmbito do estado de Roraima, que será conferido às escolas públicas e privadas que, comprovadamente, contribuem para o acesso à educação e a inclusão social da pessoa diagnosticada com o Transtorno do Espectro Autista - TEA.
 
-AR.3'VETADO
+**Art. 2º** A certificação Escola Amiga do Autismo possui como objetivo:
 
-certificado Escola Amiga do Autismo, bem como seu tem dede valida el.aborare regulamentar a obtenção do
+I - o acesso à educação e inclusão da pessoa com Transtorno Espectro Autista - TEA;
 
-logomarcae materialpublicitário.a poderá usar o selo Escola Amiga do Autismo em suas redes sociais,
+II - a conscientização da comunidade escolar, da família e da sociedade sobre a importância da inclusão social do aluno com Transtorno Espectro Autista - TEA; e
 
-Art. 6' Esta Lei entra em vigor na data de suapublicação
+III - a realização de campanhas, debates e outras medidas que visem dar visibilidade à participação e inclusão social da pessoa com Transtorno do Espectro Autista.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 3°** VETADO.
 
-jassitiatura eletrõnica) ANTONIO DENARIUM Governadordo Estadode Roraima
+**Art. 4º** Compete ao governo do estado de Roraima elaborar e regulamentar a obtenção do certificado Escola Amiga do Autismo, bem como seu tempo de validade.
 
-:=:=H'::;iãU;Hm:T:K2:U ,. ::Wi:X:,TmHW:;?U..
+**Art. 5º** A escola poderá usar o selo Escola Amiga do Autismo em suas redes sociais, logomarca e material publicitário.
 
-https ://sei. rr.gov. br/sei/controlador. php?acao=d ocumento.imprimir:.web&a cao .orígem=arvore.visualiza r&iddocu men to=172 13776&infrasistem .
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documentopode ser conferida no
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-endereço httC9F ga)('!11Zalllg111icai infomiando o código veriHicador 1:;626038 e o código
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.0002990/2024.55 i5660333v2
+Governador do Estado de Roraima
 
-httPs://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1 7213776&infrasistem. . . 2/2
+| sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+|---|---|
+| assinatura | Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
+| eletrónica |  |
+|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=17213776&infra_sistem... 1/2 |
 
-@ @ gX ASSEMBI,EiA i,EGISI,ATAVA DO ESTADO DE RORmFaA lil-ii"ii Roraima
+-
 
-CONSIDERANDOque o veto parcial apostoà Lei n. 2.080, de 16 de dezembrode 2024. foi rejeitado na sessãoordinária de I' de abril de 2025, PUBLIQUEM-SE os dis;positivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15626038 e o código CRC 77B18C9F
 
-LEI N. 2.080,DE 16 DE DEZEMBRO DE 2024
+13101.0002990/2024.55 15660333v2
 
-Partesvetadasda Lei n. 2.080,de 16 de dezembro de 2024, que dispõe sobre a criação do selo Escola Amiga do Autismo, no âmbito do estadode Roraima,e dá outras providências.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17213776&infra\_sistem... 2/2
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-Il Roraima
 
-Art. I' O artigo 3' da Lei n. 2.080, de 16 de dezembrode 2024, passa.a vigorar com a seguinte redação:
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.080, de 16 de dezembro de 2024, foi rejeitado na sessão ordinária de 1° de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Art. 3' Para obtenção da certificação, a escola deverá co:mprovar a adoção, cumulativamente, das seguintes ações: 1 - suporte e apoio na aprendizagem educacional do aluno .aomTranstorno do Espectro Autista - TEA, bem como a sua inserção social junto à comunidade escolar; 11- aperfeiçoamento, valorização e incentivo à informação e à capacitação dos professores; e 111- suporte aos pais e responsáveis por alunos com Tran:átomo do Espectro Autista- TEA.
+LEI N. 2.080, DE 16 DE DEZEMBRO DE 2024
 
-**Parágrafo único.** O Poder Executivo estadualdeve, na reg=ulamentação desta lei, definir oUetivamente as formas de comprovação do culmprimento de cada uma dessas ações.
+Partes vetadas da Lei n. 2.080, de 16 de dezembro de 2024, que dispõe sobre a criação do selo Escola Amiga do Autismo, no âmbito do estado de Roraima, e dá outras providências.
 
-Pa[ácio Antânio Augusto Martins, ] ] de abri] de 2025
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraíma Brasil. Fine(9:i) 4009-5500/5501 ALE-RR na intemet: httt)s://al.rr.leg.br/.
+**Art. 1º** O artigo 3º da Lei n. 2.080, de 16 de dezembro de 2024, passa a vigorar com a seguinte redação:
+
+**Art. 3º** Para obtenção da certificação, a escola deverá comprovar a adoção, cumulativamente, das seguintes ações:
+
+1 - suporte e apoio na aprendizagem educacional do aluno com Transtorno do Espectro Autista - TEA, bem como a sua inserção social junto à comunidade escolar;
+
+II - aperfeiçoamento, valorização e incentivo à informação e à capacitação dos professores; e
+
+Ill - suporte aos pais e responsáveis por alunos com Transtorno do Espectro Autista - TEA.
+
+**Parágrafo único.** O Poder Executivo estadual deve, na regulamentação desta lei, definir objetivamente as formas de comprovação do cumprimento de cada uma dessas ações.
+
+Palácio Antônio Augusto Martins, 11 de abril de 2025.
+
+MAiSOLDADO SAMPAIO
+
+Presidente de A pageia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

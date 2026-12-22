@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 938, de 18 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 938 DE 18 DE DEZEMBRO DE 2013
 
 "Altera a Lei n° 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual - PPA, para quadriênio 2012-2015."

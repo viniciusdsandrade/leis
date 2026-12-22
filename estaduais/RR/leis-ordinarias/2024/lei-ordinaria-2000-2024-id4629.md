@@ -13,46 +13,59 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.000, de 02 de julho de 2024
 
-02/07/2024,23:08 SEI/GRR - 13496855 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+02/07/2024, 23:08 SEI/GRR - 13496855 - Lei Ordinária
 
-LEI N' 2.000, DE 2 DE JULllO DE 2024
+Estado de Roraima
 
-Institui a "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma" no Calendário OÊlcial de Eventc.sdo Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE ROltAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.000, DE 2 DE JULHO DE 2024.
 
-Art. I' Fica instituídaa "SemanaEstadualde Prevenção,Orientaçãoe Combateao Retinoblastoma"no Calendário Oficial de Eventos do Estado de Roraima. a ser celebradana semanado dia 18 de setembrode cadaano.
+Institui a "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma" no Calendário Oficial de Eventos do Estado de Roraima.
 
-Art. 2' São objetivos da "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma":
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - prestar informações e esclarecimentos acerca do Retinoblastoma;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- estimular a realização de pesquisas, palestras e ações educativas, a íim de prevenir os casos de retinoblastoma;
+**Art. 1º** Fica instituída a "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma" no Calendário Oficial de Eventos do Estado de Roraima, a ser celebrada na semana do dia 18 de setembro de cada ano.
 
-111- incentivar a sociedade a adotar as medidas para o diagnóstico precoce da doença;
+**Art. 2º** São objetivos da "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma":
 
-IV - promover debates e outras atividades que divulguem as políticas: públicas e ações de cuidado integral às pessoasacometidaspelo retinoblastoma;
+I - prestar informações e esclarecimentos acerca do Retinoblastoma;
 
-V - desenvolver campanhas para esclarecimento da população soblre o retinoblastoma, especialmente quanto a seus sintomas, tratamentos e locais de atendimento;
+II - estimular a realização de pesquisas, palestras e ações educativas, a fim de prevenir os casos de retinoblastoma;
 
-VI - promovera conscientização precocedos sinaisde alerta, bi3mcomo de outras informações sobre o retinoblastoma, a partir de variadas modalidades de difusão de conhecimento à população.
+III - incentivar a sociedade a adotar as medidas para o diagnóstico precoce da doença;
 
-Art. 3' As despesasdecorrentes da execução dessa lei correrão ÊLconta de dotações orçamentárias próprias, suplementadas se necessário.
+IV - promover debates e outras atividades que divulguem as políticas públicas e ações de cuidado integral às pessoas acometidas pelo retinoblastoma;
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+V - desenvolver campanhas para esclarecimento da população sobre o retinoblastoma, especialmente quanto a seus sintomas, tratamentos e locais de atendimento;
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2024
+Formações sobre o reinoblastoma, a partir de variadas modalidades de dieta ben como de conhecimento a
 
-(assinatura eletrõnica) https://sei. rr.gov.br/sei/controlador.php?acao=documenta.imprimir: web&acao.origem=a rvore.visualizar&iddocumento=148751 25&infrasistem . 1/2
+**Art. 3º** As despesas decorrentes da execução dessa lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-02/07/2024.23:08 SEI/GRR- 13496855- Lei Ordinária ANTONIO DENA]UUM Governadordo Estadode Roraima
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/07/2024, às 22:08, confomie Art. 5', Xlll, "b", do Decre:toN' 27.971- E/2019
+Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
-A autenticidade do documento pode ser conferida no endereço !!giZg:Zlj$91:n::gox:!zdalllÊ!!!içar informando o código veriüicador 13453794 e o código CRC A37859E4.
+(assinatura eletrônica)
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875125&infra\_sistem... 1/2
+
+| 021072024, 23:08 | SEI/GRR - 13496855 - Lei Ordinária |
+|---|---|
+|  | ANTONIO DENARIUM |
+|  | Governador do Estado de Roraima |
+| sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+|  | Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- |
+| assinatura |  |
+| eletronica E/2019. |  |
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13453794 e o código CRC A37859E4.
 
 13101.0001487/2024.82 13496855v2
 
-https://sei. rr.gov.br/sei/controlador.php?acao=documento.imp rimar.web&acao.origem=a rvore.visualizar&iddocumento=1 48751 25&i nfrasis tem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875125&infra\_sistem... 2/2

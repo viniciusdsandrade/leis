@@ -13,28 +13,53 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 358, de 22 de maio de 2025
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR NQ 358, DE 22 DE MAIO DE 2025
+Estado de Roraima
 
-Dispõe sobre a alteração do Anexo C da Lei Complementar ne 227, de 4 de agosto de 20].4.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Façosaberque a Assembleia Legislativa aprovoue eu sancionoa seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 358, DE 22 DE MAIO DE 2025.
 
-Art. le O Anexo C da Lei Complementarne 227, de 4 de agosto de 2014, passa a vigorar, respectivamente, com os quantitativos e valores que Integram o Anexo A desta Lei Complementar
+Dispõe sobre a alteração do Anexo C da Lei Complementar nº 227, de 4 de agosto de 2014.
 
-Art. 2e As despesasdecorrentes da execução desta Lei Complementar correrão à conta dos recursos orçamentários consignados ao PoderJudiciáriodo estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e Esta Lei Complementarentra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Palácio Senador Hélio Campos/RR, 22 de maio de 2025
+**Art. 1º** O Anexo C da Lei Complementar nº 227, de 4 de agosto de 2014, passa a vigorar, respectivamente, com os quantitativos e valores que integram o Anexo A desta Lei Complementar.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** As despesas decorrentes da execução desta Lei Complementar correrão à conta dos recursos orçamentários consignados ao Poder Judiciário do estado de Roraima.
 
-ANEXOA
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 22 de maio de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+ANEXO A
 
 CARGOS EM COMISSÃO
 
-Código Quantidade Vencimento (R$) Subtotal(R$) [ . . .] D/DCA-9 23 l0.918.19 251.118.37 [ . . .] TOTAL 486
+"L.1
 
-r':l:l::Í'll:''l Documento assinado eletronicamente por Antonio
+| Código |  |  | Quantidade Vencimento (R$) Subtotal (R$) |
+|---|---|---|---|
+| [...] |  |  |  |
+| TJ/DCA-9 | 23 | 10.918,19 | 251.118,37 |
+| L...] |  |  |  |
+|  | TOTAL |  | 486 |
+
+[...]" (NR).
+
+Fenil ..] ]Documento assinado eletronicamente por Antonio
+
+I ai Pamniamantor PARA [2Cua @ | Denarium, Governador do Estado de Roraima, em 22/05/2025, às eletrönica
+
+09:53, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367010 e o código CRC 02585910.
+
+13101.0001321/2025.47 17606264v4

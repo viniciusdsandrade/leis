@@ -13,96 +13,102 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.669, de 25 de abril de 2022
 
-Estado de Roraima Amazânia: patrimânío dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 1.669, DE 25 DE ABRIL DE 2022
+LEI N° 1.669, DE 25 DE ABRIL DE 2022.
 
-Estabelece princípios, diretrizes e objetivos para ações do Estado voltadas para os cuidados paliativos no âmbito da saúde pública do Estado de Roraima - LeiJeová Meio.
+Estabelece princípios, diretrizes e objetivos para ações do Estado voltadas para os cuidados paliativos no âmbito da saúde pública do Estado de Roraima - Lei Jeová Melo.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaberque a Assembleia Legislativa aprovoue eu sancionoa seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. lg As ações do Estado voltadas para os cuidados paliativos âmbito da saúde pública do Estado de Roraima atenderão ao disposto nesta Lei.
+S
 
-Art. 2Q Para os fins do disposto nesta Lei, entende-se por cuida(j@s paliativos a assistência promo:vda por uma equipe multidisciplinar, que visa à melh(ãia da qualidadede vida do paciente e de seus familiares,diante de uma doença che ameace a vida, por meio da prevenção e do alívio do sofrimento, da identificação precoce, da avaliaçãoe do tratamento de dor e demais sintomas fbicos. sociais e psicológicos.
+**Art. 1º** As ações do Estado voltadas para os cuidados paliativos AO âmbito da saúde pública do Estado de Roraima atenderão ao disposto nesta Lei.
 
-Art. 3Q Nas ações do Estado voltadas para os cuidados palii serão adotados os seguintes princbíos:
+**Art. 2º** Para os fins do disposto nesta Lei, entende-se por cuidados paliativos a assistência promovida por uma equipe multidisciplinar, que visa à melhoria da qualidade de vida do paciente e de seus familiares, diante de uma doença que ameace a vida, por meio da prevenção e do alívio do sofrimento, da identificação precoce, da avaliação e do tratamento de dor e demais sintomas • físicos, sociais e psicológicos.
 
-respeito à dignidade da pessoa em seu processo de grade enfermidade;
+**Art. 3º** Nas ações do Estado voltadas para os cuidados paliativos serão adotados os seguintes princípios:
 
-11- garantia da autonomia e da intimidade do paciente.
+1 - respeito à dignidade da pesana em seu processo de grave
 
-ll l confidencialidade dos dados de saúde.
+enfermidade;
 
-IV - liberdadena expressão da vontade do paciente, de acordo com seus valores, suas crenças e seus desejos.
+Il - garantia da autonomia e da intimidade do paciente;
 
-Art. 4e Na implementaçãodas ações a que se refere o art. IQ. serão observadas as seguintes diretrizes:
+III - confidencialidade dos dados de saúde;
 
-1- defesa do direito natural à dignidade no viver
+IV - liberdade na expressão da vontade do paciente, de acordo com seus valores, suas crenças e seus desejos.
 
-4;1; /""\i-f+ f\ (=.i\ ./"'i\..Íii ;Í"'léh"l"} ÍÍ =:Í''l=Í$ /: 'í"íl.rf""} ,Item'} l)$ <) (:;='} '1 Q "t Í'\'} r\f=,Í't'! ')/}R/'>Í'':'1'') '7'} 4
+**Art. 4º** Na implementação das ações a que se refere o art. 1º, serão observadas as seguintes diretrizes:
 
-11 promoção do al©íoda dor e de outros sintomas estressantes
+1 - defesa do direito natural à dignidade no viver;
 
-l ll reafirmaçãoda vida e da morte como um processo natural;
+Il - promoção do alívio da dor e de outros sintomas estressantes;
+
+III - reafirmação da vida e da morte como um processo natural;
 
 IV - integração dos aspectos psicológicos e sociais ao cuidado, quando solicitado pelo paciente ou pela família;
 
 V - oferecimento de um sistema de suporte que auxilie o paciente a viver tão ativamente quanto possível durante sua doença;
 
-VI - o auxílio à família do paciente para que se sinta amparada durante todos os processosda doençae no luto;
+VI - o auxílio à família do paciente para que se sinta amparada durante todos os processos da doença e no luto;
 
-Vll - consideração das necessidades individuais do paciente
+VII - consideração das necessidades individuais do paciente;
 
-Vlll - garantia ao paciente em fase terminal do direito à informação sobre seu estado de saúde e sobre os objetivos dos cuidados paliativosque receber de acordo com suas necessidadese preferências, de modo prévio ou concomitante a esses cuidados;
+VIII - garantia ao paciente em fase terminal do direito à informação sobre seu estado de saúde e sobre os objetivos dos cuidados paliativos que receber de acordo com suas necessidades e preferências, de modo prévio ou concomitante a esses cuidados;
 
-IX - preservação do direito do paciente à expressão de sua vontade previamente ou durante o processo de enfermidade terminal, tanto para aceitar como para.recuar tratamentos, assim como interrompê-los, mediante informação adequada dos profissionais de saúde;
+IX - preservação do direito do paciente à expressão de sua vontade previamente ou durante o processo de enfermidade terminal, tanto para aceitar como para recuar tratamentos, assim como interrompê-los, mediante informação adequada dos profissionais de saúde;
 
-X - interdisciplinaridade na formaçãode equipeprofissional de cuidados paliativos, que deverá ser formada de médicos, enfermeiros, f:isioterapeutas ocupacionais, com a cooperação de psicólogos e assistentes sociais, conforme cada caso
+X - interdisciplinaridade na formação de equipe profissional de cuidados paliativos, que deverá ser formada de médicos, enfermeiros, fisioterapeutas ocupacionais, com a cooperação de psicólogos e assistentes sociais, conforme cada caso;
 
 XI - adoção de plano de cuidados com medidas de conforto e controle de sintomas;
 
-Xll - comunicação compassiva, com respeito à verdade em todas as questões que envolvam pacientes, familiares e profissionais;
+XII - comunicação compassiva, com respeito à verdade em todas as questões que envolvam pacientes, familiares e profissionais;
 
-Xlll - promoção da melhoria da qualidade de vida dos pacientes
+XIII - promoção da melhoria da qualidade de vida dos pacientes.
 
-Art. 5e Na implementação das açõesa quese refereo art. le em relação a crianças e adolescentes no seu processo de enfermidade terminal. serão observadas as seguintes diretrizes:
+**Art. 5º** Na implementação das ações a que se refere o art. 1º em relação a crianças e adolescentes no seu processo de enfermidade terminal, serão observadas as seguintes diretrizes:
 
-atendimento individual e, sempre que poss&el, pela mesma equipe de saúde.
+I - atendimento individual e, sempre que possível, pela mesma equipe de saúde;
 
-11- presença do pai e da mãe ou dos responsáveis legais o máximo de cx; ?"\f,g;n.â)-;.:> {"'.f\ <=Ã /'"":\./'ÍI/i"''tÂ"i"} f: !=r:Íe=} Â "Í"ev'!""'} ,1 '7qf'Ç€1iS}(lã {=i= } 4 r2 "ÍÍ't4 f\f"bf't'! ''},.4R;'lÍ\'>'') ?'} / n,..e /}
+"- presença do pai e da mãe ou dos responsáveis legais o máximo de
 
-tempo poss©el durante sua internação hospitalar, inclusiveem momentos de tensão e dificuldades, salvo quando isso causar prejuko ao seu tratamento;
+0El2M A09102020)29/9 tempo possível durante sua internação hospitalar, inclusive em momentos de tensão e dificuldades, salvo quando isso causar prejuízo ao seu tratamento;
 
-111- hospitalização em área destinada a crianças e adolescentes evitando-se o compartilhamento com habitação de adultos
+III - hospitalização em área destinada a crianças e adolescentes, evitando-se o compartilhamento com habitação de adultos;
 
-lv adequação dos cuidados à criança e ao adolescente e à sua família;
+IV - adequação dos cuidados à criança e ao adolescente e à sua família;
 
-V - respeitoàs crençase valoresda criançae do adolescente de seus familiares.
+V - respeito às crenças e valores da criança e do adolescente e de seus familiares.
 
-Art. 6e Nas ações do Estado voltadas para os cuidados paliativos serão observados os seguintes objetivos:
+**Art. 6º** Nas ações do Estado voltadas para os cuidados paliativos, serão observados os seguintes objetivos:
 
-1- apoiar e incentivar uma filosofia de cuidados para as pessoas que enfrentam sofrimentos com o avanço e o agravamento de suas doenças crónicas;'
+1 - apoiar e incentivar uma filosofia de cuidados para as pessoas que enfrentam sofrimentos com o avanço e o agravamento de suas doenças crônicas;
 
-11- incentivar a oferta de cuidados paliativos o mais precocemente pos.sável, junto a outras medidasde prolongamentode vida como a quimioterapia,a radioterapia, a cirurgia, o tratamento antirretroviral e o uso de' drogas liêitas modificadas no percurso da doença, incluindo-se todas as investigações necessárias para melhor compreensão dos sintomas;
+Il - incentivar a oferta de cuidados paliativos o mais precocemente possível, junto a outras medidas de prolongamento de vida como a quimioterapia, a radioterapia, a cirurgia, o tratamento antirretroviral e o uso de drogas lícitas modificadas no percurso da doença, incluindo-se todas as investigações necessárias para melhor compreensão dos sintomas;
 
-lll integrar os cuidados paliativos à rede de atenção à saúde.
+III - integrar os cuidados paliativos à rede de atenção à saúde;
 
-IV - contribuir para a disseminaçãode informação sobre os cuidados paliativos na sociedade;
+IV.- contribuir para a disseminação de informação sobre os cuidados paliativos na sociedade;
 
-V - incentivar o trabalho em equipe multidisciplinar
+V - incentivar o trabalho em equipe multidisciplinar;
 
-VI - garantir uma atenção à saúde humanizada, baseada em evidências, abrangendo toda a linha de cuidado em todos os n&eis de atenção, com ênfase na atenção básica, domiciliar e em integração com os serviços especiaHzados.
+VI - garantir uma atenção à saúde humanizada, baseada em evidências, abrangendo toda a linha de cuidado em todos os níveis de atenção, com ênfase na atenção básica, domiciliar e em integração com os serviços especializados.
 
-**Art. 7o** Esta Lei entrará em vigor na data de sua publicação
+**Art. 7º** Esta Lei entrará em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 25 de abril de 2022
+Palácio Senador Hélio Campos/RR, 25 de abril de 2022.
 
-l.assinatura eletrõnica'l ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-d Documento assinado eletronicamentepor Antonio Denarium, Governador do Estado de Roraima em 25/04/2022 as i cn; e/')rf{ (=Ã Í"'\!\:/'$: /}")6."1"i /: {=#"':ie=} Â "i"!vÉ""'$ .1 "7 r\e:)Q(li {=i='i ''i rQ 4Í't4 r\Í'\f'\l'),,!n/'lÍ'\')9 ?4 / r\:-x '}
+Governador do Estado de Roraima
 
-18:58, conforme Art. 5e, Xlll, ''b do Decreto Ne 27.971-E/2019
+sei! Documento assinado eletronicamente por Antonio
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 4675406 e o código CRC5823CCCD. H 13101.000124 6/2022.71 4750989v2
+6 | Denarium, Governador do Estado de Roraima, em 25/04/2022, às assinatista (eletrónica J 18:58, conforme Art. 5º , XIII, "b", do Decreto Nº 27.971-E/2019.
 
-/\.<=l\ r'~iv';{ /Í"'!â."l"Í /Í !=r':;:=i A 'Í"ivÍ"'\ ,'l?'=Í\0Q( (=E:'} ''l 'Q l Í14 f\Í\Í't'} '),'} n;'>Íy)".) '7'3
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 3 verificador 4675406 e o código CRC 5823CCCD.
+
+13101.0001246/2022.71 4750989V2
+
+CEI 12104 ANABARINO A ina A

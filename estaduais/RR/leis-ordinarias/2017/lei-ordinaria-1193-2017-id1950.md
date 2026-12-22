@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.193, de 10 de julho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1.193 DE 10 DE JULHO DE 2017
 
 Institui o Fundo Estadual de Defesa do Consumidor e dá outras providências.

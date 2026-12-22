@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 329, de 02 de fevereiro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 üi''+'''alü ASSEMBLEIA LEGISLATIVA DO ESTADO DE RoRAIMA
 
 © 'Amazõnia: Patriinõnio dos Bmsileiros"

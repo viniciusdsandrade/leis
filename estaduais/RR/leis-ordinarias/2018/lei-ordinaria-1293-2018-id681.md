@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.293, de 29 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RQRAIMA r" ) "Amazónia Património dos Brasileiros" ASSEMBLEIA I Fr`•R1 ATTVA OS IIORNMA
 
 LEI N° 1.293 DE 29 DE NOVEMBRO DE 2018.

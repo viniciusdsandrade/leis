@@ -13,56 +13,62 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 34, de 10 de junho de 2025
 
-@ 9K ASSEMBLEIA LEGisLATIvA DO ESTADO DE RORAiMA @!il !==!alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGTSLATIVON.034/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA ] Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 034/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A.faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida,na forma da ResoluçãoLegislativa n. 010, de 08 de abril de 2009, a Comenda Orgulho de Roraima aos socorristas do Samu e do Corpo de Bombeiros fdilitar do estado de Roraima abaixo indicados que, pela sua dedicação ao próximo, à profissão e aa serviço público e atuação no estado de Roraima, se tomaram símbolo e referencial para a população:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-1- Erickson Alves da Salva;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- ManDeI Geordane Bandeira Chaves;
+**Art. 1°** Fica concedida, na forma da Resolução Legislativa n. 010, de 08 de abril de 2009, a Comenda Orgulho de Roraima aos socorristas do Samu e do Corpo de Bombeiros Militar do estado de Roraima abaixo indicados que, pela sua dedicação ao próximo, à profissão e ao serviço público e atuação no estado de Roraima, se tornaram símbolo e referencial para a população:
 
-111- Magno Cley da Silvo Costa (í?zmenor/am);
+1 - Erickson Alves da Silva;
 
-IV - Cada Danielle Duarte Sevalho - 3' SGT QPCBM;
+II - Manoel Geordane Bandeira Chaves;
+
+III - Magno Cley da Silva Costa (in memoriam);
+
+IV - Carla Danielle Duarte Sevalho - 3° SGT QPCBM;
 
 V - Cristoves Maia - SUB TEN BMRR;
 
-VI - Flávio Cordeiro de Araújo - l ' TEN BMRR
+VI - Flávio Cordeiro de Araújo - 1° TEN BMRR;
 
-Vll - GilbertoNevesCosta- 2' TEN BMRR;
+VII - Gilberto Neves Costa - 2° TEN BMRR;
 
-Vlll - Iran GonçalvesdeAzevedo- 2' TEN BMRR;
+VIII - Iran Gonçalves de Azevedo - 2° TEN BMRR;
 
-IX - lury Carvalho Pinheiro - 2' SGT QPCBM;
+Ix - lury Carvalho Pinheiro - 2° SGT QPCBM;
 
-X - lvanildo SoaresValente- 2' TEN QCOBM;
+X - Ivanildo Soares Valente - 2° TEN QCOBM;
 
-XI - James Lama do Nascimento - I' TEN QCOBM;
+XI - James Lima do Nascimento - 1° TEN QCOBM;
 
-Xll - João Manuel da Salva Filho - MAJ BMRR;
+XII - João Manuel da Silva Filho - MAJ BMRR;
 
-Xlll - José Raimundo Souza Salva - I' SGT QPCBM;
+XIII - José Raimundo Souza Silva - 1° SGT QPCBM;
 
 XIV - Juscelino dos Santos Padilha - ST BMRR;
 
-XV - Márcio Eduardo Pereira da Salva - CB QEPBM;
+XV - Márcio Eduardo Pereira da Silva - CB QEPBM;
 
 XVI - Michael Cardoso de Araújo - AL SGT;
 
-XVll - TragoProchnow- 3' SGTQPCBM;
+XVII - Tiago Prochnow - 3° SGT QPCBM;
 
-XVlll - Tyane Priscilla Mota de Araújo - ST QPCBM
+XVIII - Tyane Priscilla Mota de Araújo - ST QPCBM.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de SessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Mastins, 10 de junho de 2025
+Palácio Antônio Augusto Martins, 10 de junho de 2025.
 
-Deputado SAMPAIO Presidente da Legislativa do Estado de Roraima
+Deputado Estada SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 Centro-- CEP69301-380-- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: htlps://al.rr.lea.br/.
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

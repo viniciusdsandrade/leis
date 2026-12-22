@@ -13,42 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.377, de 25 de abril de 2026
 
-27/04/2026.20:16 SEI/GRR - 22t 74662 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos btaslleiros" LEIN'2.377,DE25DEABRIL DE2026
+Estado de Roraima
 
-Instituio Abril Verdecomoo Mlêsde Combate ao Sedentarismo. e de Prevençãoda Obesidade cm todas as idades, no âmbito do estado de Rólainla.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguijnteLei
+LEI N° 2.377, DE 25 DE ABRIL DE 2026.
 
-Art. I' Fica instituído, i.io estadode Rolaiina, o mês de abril, denominadoAbril Verde. como o Mês de Combate ao Sedentarismo e de Prevenção da Obesidade em todas as idades.
+Institui o Abril Verde como o Mês de Combate ao Sedentarismo e de Prevenção da Obesidade em todas as idades, no âmbito do estado de Roraima.
 
-Art. 2' Durante o mês de abril, o Poder Público poderá promoveir campanhas,àções educativas e atividades que teJlhamcomo objetivos:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - estimular e promover a prática regular de atividades físicas, orientadas por proHissibjlais habilitados, em todas as faixas etárias, colmo forma de prevenção e tratamento de comorblldades; 11- conscientizar a população sobre os riscos do sedelltarismo e da obesidade,com ênfase ein doenças associadas, como hipertensão, diabetes, doenças cardiovasculares e problemas osteoarticulareq 111- fomentar hábitos alimentares saudáveis aliados ao bem-estar físico e mental;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-IV - integrar escolas, unidades de saúde, acadetnias, empresas, entidades esportivas e organizações da sociedade civil em iniciativas conjuntas de conscielltização e Imobilização social;
+**Art. 1º** Fica instituído, no estado de Roraima, o mês de abril, denominado Abril Verde, como o Mês de Combate ao Sedentarismo e de Prevenção da Obesidade em todas as idades.
 
-V - realizar campanhas educativas sobre os impactos do sedentaris.mona saúde e na qualidade de vida, inclusive por meio de campanllaspublicitárias instiüicionais;
+**Art. 2º** Durante o mês de abril, o Poder Público poderá promover campanhas, ações educativas e atividades que tenham como objetivos:
 
-VI - estabelecer parcerias caiu os conselllos regionais e estadual cle educação física, incentivando a realização de atividades físicas super'/isionadas em praças, parques, e:scolas,unidades de saúde e demais espaços públicos.
+I - estimular e promover a prática regular de atividades físicas, orientadas por profissionais habilitados, em todas as faixas etárias, como forma de prevenção e tratamento de comorbidades;
 
-Art. 3' As campanhas e ações poderão ser desenvolvidas em cooperação com órgãos publicos, entidades civis, instituições de ensino, clubes, associaçõesde saúde, federaçõesesportivas e demais organizações interessadas. '
+II - conscientizar a população sobre os riscos do sedentarismo e da obesidade, com ênfase ein doenças associadas, como hipertensão, diabetes, doenças cardiovasculares e problemas osteoarticulares;
 
-Art. 4' VETADO
+III - fomentar hábitos alimentares saudáveis aliados ao bem-estar físico e mental;
 
-Art.5'VETADO
+IV - integrar escolas, unidades de saúde, academias, empresas, entidades esportivas e organizações da sociedade civil em iniciativas conjuntas de conscientização e mobilização social;
 
-Art. 6' Esta Lei entra em vigor na data de sua publicação
+V. - realizar campanhas educativas sobre os impactos do sedentarismo na saúde e na qualidade de vida, inclusive por meio de campanhas publicitárias institucionais;
 
-Palácio SelaadorHélio Campos/RR, 25 de abril de 2026
+VI - estabelecer parcerias com os conselhos regionais e estadual de educação física, incentivando a realização de atividades físicas supervisionadas em praças, parques, escolas, unidades de saúde e demais espaços públicos.
 
-27/04/2026,20:16 SEI/GRR - 221 74662 - Lei Ordinária
+**Art. 3º** As campanhas e ações poderão ser desenvolvidas em cooperação com órgãos públicos, entidades civis, instituições de ensino, clubes, associações de saúde, federações esportivas e demais organizações interessadas.
 
-(assirtcLtut'a eletrõtlica) EDILSON DAMIÃO LIMO Governador do Estado de Roraima
+**Art. 4°** VETADO.
 
-Documentoassinadoeletronicamente por Edilson Damião Lama, Govern:mor do Estado de Roraima, em 25/04/2026, às 18:45, conforme Art. 5', Xlll, ''b'', do Decreto N' 27.971-E/20 19
+**Art. 5°** VETADO.
 
-A autenticidade do documento pode ser conferida no endereço !!u12S;ZZ$g!:n:gQSc:llEzlÍ!!!!e1111çW infomaando o código verificados 22020638 e o código CRC AB4F236E
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 25 de abril de 2026.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id documento=24245982&infra sistem 1/7
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+sei! ED Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de assinatura Roraima, em 25/04/2026, às 18:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 22020638 e o código CRC AB4F236E.
 
 13101.0000994/2026.61 22174662v3
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acan origem=arinra vicializarl id

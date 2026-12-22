@@ -13,38 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.360, de 29 de novembro de 2019
 
-GOVERNO DE RORAIMA “Amazõnia: Patrimônio dos Brasileiros”
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\ DJo DE ZR DE \N\\’€. DE 2019
+GOVERNO DE RORAIMA
 
-LEI N°
+"Amazônia: Patrimônio dos Brasileiros"
 
-Dispõe sobre a doação de imóvel de propriedade do Estado de Roraima utilizado pelo Instituto de Pesos e Medidas do Estado de Roraima ao Instituto Nacional de Metrologia, Qualidade e Tecnologia INMETRO.—
+LEIN° 1 360 DE 29 DE NOVEMBRO DE 2019
 
-O GOVERNADOR DO ESTADO DE RORAIMA, sanciono a seguinte Lei: Faço saber que a Assembleia Legislativa aprovou e eu
+Dispõe sobre a doação de imóvel de propriedade do Estado de Roraima utilizado pelo Instituto de Pesos e Medidas do Estado de Roraima ao Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO.
 
-imóvel de sua propriedade ao
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-**Art. 1°** Fica o Estado de Roraima autorizado a doar o ologia INMETRO, situado na Avenida Instituto Nacional de Metrologia, Qualidade e Tecn —
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-n°412), da mesma quadra n° 83 (antiga quadras Surumú. lote de terra urbano n°272 (parte do lote intes confrontantes: frente, com a Av. Surumú.; 145), Zona 03, no bairro São Vicente com as segu lote n°412. medindo 70 metros: lado direito. medindo 65 metros mais 5 metros; fundos, com o os; e lado esquerdo. com a rua Monte Rorairna. com o lote n° 238, medindo 65 metros mais 5 metr medindo 70 metros, ou seja. área total de 4.887,50 m2. di
+**Art. 1°** Fica o Estado de Roraima autorizado a doar o imóvel de sua propriedade ao Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO, situado na Avenida Surumú, lote de terra urbano n° 272 (parte do lote n° 412), da mesma quadra n° 83 (antiga quadraS: n° 145), Zona 03, no bairro São Vicente com as seguintes confrontantes: frente, com a Av. Surumú, medindo 65 metros mais 5 metros; fundos, com o lote n° 412, medindo 70 metros; lado direito.§ com o lote n° 238, medindo 65 metros mais 5 metros; e lado esquerdo, com a rua Monte Roraima E medindo 70 metros, ou seja, área total de 4.887,50 m'.
 
-umento formal celebradd
+**Art. 2°** A efetivação da doação darsei mediante instrumento formal cclebrado
 
-**Art. 2°** A efetivação da doação dar-se-á mediante instr de Metrologia, Qualidade e Tecnologia entre o Estado de Roraima e o Instituto Nacional (JNMETROjI.
+entre o Estado de Roraima e o Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO).
 
-sede do Instituto de Pesos ç
+**Art. 3º** A doação tem por finalidade a construção da sede do Instituto de Pesos Medidas do Estado de Roraima (IPEM) pelo INMETRO, devendo retornar ao patrimônio estatae, caso não seja realizada a obra para a qual imóvel foi destinado.
 
-**Art. 3°** A doação tem por finalidade a construção da O, devendo retornar ao patrimônio estaLa Medidas do Estado de Roraima (IPEM) pelo INMETR nado. caso não sela realizada a obra para a qual imóvel foi desti
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação..
 
-Ad. 4° Esta Lei entra em vigor na data de sua publ icação..
+Palácio Senador Hélio Campos/RR, 2,9 de novembro de 2019.
 
-Q-çç\\’çr de 2019. Palácio Senador Hélio Campos/RR. ide
+ANTONIO DENARIUM
 
-ANTONIO DENARIUM Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos R Brasil Praça do Ceniro Cívico s/n° CEP: 69.301-380 -Boa Vista-R —
+Palácio Senador Hélio Campos
 
-—
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-E-mail.:gabinete Fone/Fax: (95)21217930/21217932
+E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

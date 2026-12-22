@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.676, de 28 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa Ci l)l=©ç-r do pflvç}
 
 LEI N' 1.676, DE 28 DE ABRIL DE 2022

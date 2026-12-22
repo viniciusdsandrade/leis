@@ -13,78 +13,94 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.210, de 13 de maio de 2025
 
-13/05/25, 18:52 SEI/GRR - 1 7475858 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros" LE! N' 2.210, DE 13 DE lbTAiO DE 2025
+Estado de Roraima
 
-Institui Direüizes para a Política Estadual de Saúde Mental no âmbito do SistemaÚnico de Saúde,no estadode Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTAI)Q DE Rali.ALMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.210, DE 13 DE MAIO DE 2025.
 
-iR HEIKSUm.;=m:l1
+Institui Diretrizes para a Política Estadual de Saúde Mental no âmbito do Sistema Único de Saúde, no estado de Roraima.
 
-Art. 2' A Política Estadualde SaúdeMental reger-se-ápelos seguintesprincípios:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-.;"'==;=,:=b=W:'.Un'=E= ==m.=::u==:: : ã:::iPE si contemple a "rcvcD"8- to vaidade do cuidado: Assegurar que os pacientes recebam atendimento integral, qüe de atenção à saúde; "a"'iiiçuLU ç a reaolntaçao, em todas as etapas de sua vida e nas diferentes esferas
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-mental garantindo nue â--.x-- idade: Promover a descentralizaçãoe a regionalização das serviços de saúde das diferentes regiões do estado e aptactasas especificidades culturais, geográficas e socioeconómicas
+**Art. 1°** Esta lei institui diretrizes para a formulação e implementação da Política Estadual de Saúde Mental no âmbito do Sistema Único de Saúde (SUS) do estado de Roraima, com o objetivo de promover, prevenir, tratar e reabilitar pessoas com transtornos mentais, visando à integração social e à melhoria da qualidade de vida dos pacientes.
 
-=:=.;=:,ÜÜgLEb: Bi, : $.:=.f\='=;:Ji :s.
+**Art. 2°** A Política Estadual de Saúde Mental reger-se-á pelos seguintes princípios:
 
-Art. 3' A Política Estadual de SaúdeMental tem como objetivos específicos:
+1 - Respeito à dignidade da pessoa humana: Garantir que todas as ações e políticas de saúde mental sejam pautadas pelo respeito aos direitos fundamentais dos pacientes, evitando qualquer forma de discriminação, estigmatização ou violação de seus direitos;
 
-estar atilddadesculhrais e e'' ---- úde mental através de campanhasde conscientizaçãc.,oficinas de bem- ambiente social saudável; ç uvas, com loco na prevenção de transtomos mentais e Elüpromoção de um
+II - Integralidade do cuidado: Assegurar que os pacientes recebam atendimento integral, que contemple a prevenção, o tratamento e a reabilitação, em todas as etapas de sua vida e nas diferentes esferas de atenção à saúde;
 
-=g:ãcomú','à:m=:,===1=.:=='i,E:='::=U: \!::lr:::==' ;'=::1=g=: ousas estruturasnl ' estimular a criação e:o fortalecimento de Centros de Atenção Psicossocial(CAPA) e cientescom transtornosmentais; auzacio, que possam olérecer suporte contínuo e integrado aos
+III - Territorialidade: Promover a descentralização e a regionalização dos serviços de saúde mental, garantindo que as ações sejam adaptadas às especificidades culturais, geográficas e socioeconômicas das diferentes regiões do estado; e
 
-estejam antas a lidar com --r e.atualizar continuamenteos proâssionais de saúdemental, garantindo que ualidade e humanizado e pççniciaacles aos transtomos mentais e a oferecer uln atendimento de
+IV - Participação social: Incentivar a participação ativa dos pacientes, familiares e da sociedade civil na formulação, monitoramento e avaliação das políticas de saúde mental, garantindo a transparência e a corresponsabilidade na gestão pública.
 
-mái;lgRRHH HH31H;E.:=«'. ..=;;:::: : 1/2
+**Art. 3°** A Política Estadual de Saúde Mental tem como objetivos específicos:
 
-13/05/25,18:52 SEI/GRR - 17475858 - Lei Ordinária
+I - promover a saúde mental através de campanhas de conscientização, oficinas de bem-estar, atividades culturais e educativas, com foco na prevenção de transtornos mentais e na promoção de um ambiente social saudável;
 
-AH.4'VETADO
+II - expandir o acesso aos serviços de saúde mental em áreas de difícil acesso, como regiões rurais e comunidades indígenas, assegurando que todos os cidadãos tenham acesso equitativo a tratamentos especializados;
 
-AH.5'VETADO
+III - estimular a criação e o fortalecimento de Centros de Atenção Psicossocial (CAPS) e outras estruturas de atendimento especializado, que possam oferecer suporte contínuo e integrado aos pacientes com transtornos mentais;
 
-Art. 7' Esta lei entra em vigor na data de sua publicação
+IV - capacitar e atualizar continuamente os profissionais de saúde mental, garantindo que estejam aptos a lidar com as especificidades dos transtornos mentais e a oferecer um atendimento de qualidade e humanizado; e
 
-Palácio SenadorHélio Campos/RR, 13 de maio de 2025
+V - promover a reintegração social e a reabilitação psicossocial dos pacientes, incentivando a criação de programas de inclusão no mercado de trabalho, educação e outras áreas de convívio social https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182377&infra\_sistem... 1/2
 
-(msinatura etetrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4°** VETADO.
 
-Documento assinado eleüonicamente por Antonio Denarium, Governador do E.stado de Roraima, em 13/05/2025, às 18:21, confomie Art. 5', Xlll, «b", do Decreto N' 27.971.E/201g.
+**Art. 5°** VETADO.
 
-A autenticidade do documento pode ser conferida no
+**Art. 6º** Para a execução da Política Estadual de Saúde Mental, o Poder Executivo poderá firmar convênios e parcerias com e instituições do públicas, terceiro privadas setor, incluindo universidades, das ações propostas.
 
-endereço 5EF76 ge)1:12{Za11191111çz infomlando o código verííícador 174-52294e o código
+**Art. 7°** Esta lei entra em vigor na data de sua publicação.
 
-17475858v2
+Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 
-https:/usei.rr.gov.br/sei/controlador.php?acao=documenta.imprimir:web&acao.orígem=arvore.visualizar&iddocumento=1 91 (i2377&infra sistem. 2/2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-@ gK ASSEMBI,EiA LEGiSI.ATAVA DO ESTADO DE ROliAiM.A. Hl;'il Eoraim.a
+Governador do Estado de Roraima
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.210, de 13 de maio de 2025, foi rdeitado na sessãoordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos votados, conforme
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17452294 e o código 2 CRC F945EF76.
 
-LEI N. 2.210,DE 13 DE MAIO DE 2025
+13101.0001171/2025.71 17475858v2
 
-Partes vetadas da Lei n. 21.210, de 13 de maio de 2025, que institui Dliretrizes para a Política Estadual de Saúde Mental no âmbito do SistemaUniãode Saúde,no estado de Roraima.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182377&infra\_sistem... 212
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fell Roraima Assembieia Legislativa
 
-Art. I' Os artigos 4' e 5' da Lei n. 2.210, de 13 de maio de 2025, passam a vigorar com a seguinte redação:
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.210, de 13 de maio de 2025, foi rejeitado na sessão ordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme
 
-Art. 4' O Poder Executivo, em conformidade com as diretrizes desta lei, regulamentaráa Política Estadual de SaúdeMental, definindo os procedimentos para sua implementação, os critérios para a seleçãode beneficiáriose as responsabilidades dos órgãos competentes. Art. 5' O estado deverá assegurar, no âmbito da Política Estadual de Saúde Mental:
+Art. 43, § 8°, da Constituição Estadual de Roraima.
 
-1 - o acompanhamentomédico contínuo e írrestrito aos pacientes psiquiátricos, garantindo o monitoramento constante de suas condições de saúde; 11- a regularidade e a suHlciência no fornecimento de medicamc:ntos essenciais ao tratamento de transtomos mentais, de forma a evitar qualquer interrupção nos tratamentos;
+LEI N. 2.210, DE 13 DE MAIO DE 2025
 
-111- a implementação de programas e atividades que promovam o bem-estar social e emocional dos pacientes,incluindo iniciativas de lazer, entretenimentoe cultura, com o objetivo de estimular a reintegraçãosocial e a melhoria da qualidade de vida.
+Partes vetadas da Lei n. 2.210, de 13 de maio de 2025, que institui Diretrizes para a Política Estadual de Saúde Mental no âmbito do Sistema Único de Saúde, no estado de Roraima.
 
-Palácio Antânio Augusto Martins, 30 dejunho de 2025
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Deputado Es] dualSOLDADO SAMPAIO Presidente da As: bleia Legislativa do Estado de Roraima
+**Art. 1°** Os artigos 4° e 5º da Lei n. 2.210, de 13 de maio de 2025, passam a vigorar com a seguinte redação:
 
-80 -- Boa Vista -- Roraima -- Brasil. Fone (9'5) 4009-5500/5501 ALE-KR na internet: !!gpg;#a!:!!:,!99:bd.
+**Art. 4º** O Poder Executivo, em conformidade com as diretrizes desta lei, regulamentará a Política Estadual de Saúde Mental, definindo os procedimentos para sua implementação, os critérios para a seleção de beneficiários e as responsabilidades dos órgãos competentes.
+
+**Art. 5º** O estado deverá assegurar, no âmbito da Política Estadual de Saúde Mental:
+
+1 - o acompanhamento médico contínuo e irrestrito aos pacientes psiquiátricos, garantindo o monitoramento constante de suas condições de saúde;
+
+Il - a regularidade e a suficiência no fornecimento de medicamentos essenciais ao tratamento de transtornos mentais, de forma a evitar qualquer interrupção nos tratamentos;
+
+III - a implementação de programas e atividades que promovam o bem-estar social e emocional dos pacientes, incluindo iniciativas de lazer, entretenimento e cultura, com o objetivo de estimular a reintegração social e a melhoria da qualidade de vida.
+
+Palácio Antônio Augusto Martins, 30 de junho de 2025.
+
+Deputado Est dual SOLDADO SAMPAIO
+
+Presidente da Asserobleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEF69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

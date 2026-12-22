@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.460, de 31 de março de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima 'Arttazõnia: patrimõtlio dos brasileiros"
 
 LE[ N" 1.460, DE 31 DE MARÇO DE 202]

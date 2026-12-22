@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 443, de 07 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 443 DE 07 DE JUNHO DE 2004
 
 Autoriza o Poder Executivo a criar o Banco de Dados Ambientais - BDA.

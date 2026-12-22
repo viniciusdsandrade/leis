@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 856, de 18 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 85 6 DE 18 DE JULHO DE 2012.
 
 institui o Programa Estadual de Educação Fiscal - PEEF/RR, nos termos da Portaria Interministerial n° 413, de 31 de dezembro de 2002"

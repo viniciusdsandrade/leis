@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 8, de 03 de julho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lllã#$SgK AsszmBI,EIALEGisi.Alva uo ESTADOnx ROR.ua'iA lãiBI R l:''.!
 
 RESOLUÇÃO l.EGISLATIVA N. 008/2024

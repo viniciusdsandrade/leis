@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.043, de 13 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 j-V-- -...A--
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

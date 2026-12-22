@@ -13,127 +13,141 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 57, de 05 de agosto de 2025
 
-@X ASSEMBLEIALEGisLATivA no ESTADOnE RORAiMA lil«:iii Eorajln.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.057/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA II Roraima
 
-Concedea Comenda Orgulho Roraima às pessoas que indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 057/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA. faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o :;eguinte decreto legislativo:
+Concede a Comenda Orgulho Roraima às pessoas que indica, dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pe]a ]tesolução n. 10, de 08 de abril de 2009, às pessoasabaixo indicadas, pelos relevantes serviços e contribuições em prol do desenvolvimento económico, social e cultural do municít)io dle Normandia e também do estadode Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Marilete Faria Pores (in memoriam);
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo indicadas, pelos relevantes serviços e contribuições em prol do desenvolvimento econômico, social e cultural do município de Normandia e também do estado de Roraima:
 
-11- Zeneide Sarmento Pereira Rodrigues; 111- Manoel Ventura Macêdo;
+I - Marilete Faria Peres (in memoriam);
 
-IV- Jose Reis Comes;
+II - Zeneide Sarmento Pereira Rodrigues;
+
+III - Manoel Ventura Macêdo;
+
+IV - Jose Reis Gomes;
 
 V - Tenorio Ribeiro Esbell;
 
-VI - Neliza de Lama;
+VI - Neliza de Lima;
 
-Vll - Péricles Dias de Araújo (Coronel PM);
+VII - Péricles Dias de Araújo (Coronel PM);
 
-Vlll - Mana Angela Viana de Araújo;
+VIII - Maria Ângela Viana de Araújo;
 
-IX - Maristela Farias Pores (in memoriam);
+IX - Maristela Farias Peres (in memoriam);
 
-X - Elizete de Lama Richil;
+X - Elizete de Lima Richil;
 
 XI - Pedro Luzia de Carvalho;
 
-Xll - Jose Macedo Rodrigues;
+XII - Jose Macedo Rodrigues;
 
-Xlll - Azenilda Garcia;
+XIII - Azenilda Garcia;
 
-XIV - Zerbine de Arauto Vieira;
+XIV - Zerbine de Araujo Vieira;
 
 XV - Areonilma Ribeiro Lins;
 
-XVI - Marlon Sirva de Oliveira;
+XVI - Marlon Silva de Oliveira;
 
-XVll - Dorval Salazar Pereira;
+XVII - Dorval Salazar Pereira;
 
-XVlll - Sílvio da Costa Meio;
+\* XVIII - Sílvio da Costa Melo;
 
-XIX - Jarro Amilcar da Silvo Araújo;
+XIX - Jairo Amilcar da Silva Araújo;
 
-XX - Raimunda Meio Peras;
+XX - Raimunda Melo Peres;
 
-XXI - Neudes Carvalho de Oliveira -- Major PM;
+XXI - Neudes Carvalho de Oliveira - Major PM;
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista--Roraima Brasil. Fine (95) '+009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-®$$igx ASSEMBLEIA LEGiSLATivA DO ESTADO DE nORAiMA lilii8i !==wl!«a
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legislativ
 
-XXll - Jogo Borco de Oliveira;
+XXIII - João Bosco de Oliveira;
 
-XXlll - Rosalia Leite;
+XXIII - Rosalia Leite;
 
 XXIV - Miramar da Silva (in memoriam);
 
 XXV - Nadia Carvalho de Oliveira;
 
-XXVI - Mana Valmira de Oliveira;
+XXVI - Maria Valmira de Oliveira;
 
-XXVll - Eduardo Meio de Oliveira;
+XXVII - Eduardo Melo de Oliveira;
 
-XXVlll - Jogo Carlos Salvade Oliveira;
+XXVIII - João Carlos Silva de Oliveira;
 
-XXIX - RoseaneRoque dos Anjos -- Tenente-Coronel BM;
+XXIX - Roseane Roque dos Anjos - Tenente-Coronel BM;
 
-XXX - Valdirene de Araújo Vieira -- Major PM;
+XXX - Valdirene de Araújo Vieira - Major PM;
 
-XXXI - Rozinete Roque dos Anjos Marquês -- I' Sargento PM;
+XXXI - Rozinete Roque dos Anjos Marques - 1° Sargento PM;
 
-XXXll - Mana Iriane Roque dos Anjos;
+XXXII - Maria Iriane Roque dos Anjos;
 
-XXXlll - Ironi Realino Berto;
+XXXIII - Ironi Realino Berto;
 
-XXXIV - FranciscoVieira;
+XXXIV - Francisco Vieira;
 
-XXXV - Mana das ChagasRichil Rosas;
+XXXV - Maria das Chagas Richil Rosas;
 
-XXXVI - Francisco das ChagasSirva Cameiro; XXXVll - Eládio Matos Martins; XXXVITI - Raimundo dos Santos Bacural;
+XXXVI - Francisco das Chagas Silva Carneiro;
 
-XXXIX - João Ribeiro Pores;
+XXXVII - Eládio Matos Martins;
 
-XL - JoséTeixeira;
+XXXVIII - Raimundo dos Santos Bacural;
 
-XLI - Deuzete de Souza Borgas Moreira;
+XXXIX - João Ribeiro Peres;
 
-XLll - Glaucia Simone de Meio Oliveira; XLlll - Elias da Silvo Femandes;
+XL - José Teixeira;
 
-XLIV - Luizmar Santanada Salva;
+XLI - Deuzete de Souza Borges Moreira;
+
+XLII - Glaucia Simone de Melo Oliveira;
+
+XLIII - Elias da Silva Fernandes;
+
+XLIV - Luizmar Santana da Silva;
 
 XLV - Valdiza Oliveira;
 
-XLVI - Vanilda Lama de Oliveira;
+XLVI - Vanilda Lima de Oliveira;
 
-XLVll - Neuza SalazarPereira; XLVlll - Olga Carvalho Oliveira;
+XLVII - Neuza Salazar Pereira;
+
+XLVIII - Olga Carvalho Oliveira;
 
 XLIX - Telza Carvalho Lira;
 
-L - Pédira Mana de Araújo;
+L - Pédira Maria de Araújo;
 
-LI - Sebastiãoda Silvo Carneiro;
+LI - Sebastião da Silva Carneiro;
 
-Lll - Braulino Lucena;
+LII - Braulino Lucena;
 
-Llll - Abadiasde Oliveira Lira;
+LIII - Abidias de Oliveira Lira;
 
-LIV - Mana do Perpetuo Socorro Leal;
+LIV - Maria do Perpetuo Socorro Leal;
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima Brasil. Fone(95) z}009-5500/5501 ALE-RR na intemet: https://al.rr.leg.br/.
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-@ 9K ASSEMBLEIA i.EGiSLATivA no ESTADO DE RORAiMA lilliãl!==wli!«a
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLEIA LECISLATIVA DO ESTADO DE Roraima Roraima Assembleia Legislativ
 
-LV - Leonidas Alvos de Souza;
+LV - Leonidas Alves de Souza;
 
-LVI - Mana Valdete (in memoriam);
+LVI - Maria Valdete (in memoriam);
 
-LVll - Vigente Farias (in memoriam); LVlll - Orlando José Viriato Raposo (in memoriam);
+LVII - Vicente Farias (in memoriam);
+
+LVIII - Orlando José Viriato Raposo (in memoriam);
 
 LIX - Ademar Araújo (in memoriam);
 
@@ -141,18 +155,22 @@ LX - James Enri Gaskin (in memoriam;
 
 LXI - Delta Mangabeira (in memoriam);
 
-LXll - lsa Cavalcante Lama (in memoriam);
+LXII - Isa Cavalcante Lima (in memoriam);
 
-LXlll - Sebastião Mariscado de Lima (in memoriam)
+LXIII - Sebastião Mariscado de Lima (in memoriam);
 
 LXIV - Francisco dos Anjos (in memoriam);
 
 LXV - Laly de Oliveira Lira (in memoriam).
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali2=açãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicas;ão
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 05 de agosto de 2025
+Palácio Antônio Augusto Martins, 05 de agosto de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) z1009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.
+Deputado Es lual SOLDADO SAMPAIO
+
+Presidente da Ass bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

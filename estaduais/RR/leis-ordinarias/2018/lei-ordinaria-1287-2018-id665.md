@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.287, de 22 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 te ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA "Amazônia: Patrinuituo dos Brasileiros" A.SSFMR1 FIA LEGISLATIVA DE RORAIMA
 
 LEI N° 1.287 DE 22 DE NOVEMBRO DE 2018.

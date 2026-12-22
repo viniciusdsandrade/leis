@@ -13,52 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.289, de 01 de dezembro de 2025
 
-.é
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-M X g: X ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
+LEI N. 2289, DE 1° DE DEZEMBRO DE 2025
 
-LEI N. 2289,DE I' DE DEZEMBRO DE 2025
+Dispõe sobre a criação da política pública de incentivo à leitura por meio da criação de bibliotecas itinerantes em regiões com baixa oferta de livros no estado de Roraima.
 
-Dispõe sobre a criação da política pública de incentivo à leitura por meio da criação de bibliotecas itinerantes em regiõescom baixa oferta de livros no estado de Roraima.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAll\'IA promulga, nos termos do $ 8' do art. 43 da ConstituiçãoEstaduala seguinteLei, restlltantede veto rejeitado pelo parlamento estadual:
+**Art. 1º** Fica instituída a Política Pública de Incentivo à Leitura, com a criação de bibliotecas itinerantes, no estado de Roraima, visando facilitar o acesso a livros e incentivar a leitura em regiões com baixa oferta de acervos literários.
 
-Art. I' Fica instituída a Política Pública de Incentivo à Leitura, com a criação de bibliotecas itinerantes, no estado de Roraima, visando facilitar o acessoa livros; e incentivar a leitura em regiões com baixa oferta de acervos literários.
+**Art. 2º** A Política Pública de Incentivo à Leitura por meio de bibliotecas itinerantes tem como objetivos principais:
 
-Art. 2' A Política Pública de Incentivo à Leitura por meio de bibliotecas itinerantes tem como objetivos principais:
+I - ampliar o acesso à leitura para a população de localidades com pouca ou nenhuma oferta de bibliotecas e acervos literários;
 
-1 - ampliar o acessoà leitura para a população de localidades com pouc:aou nenhuma oferta de bibliotecas e acervos literários;
+II - incentivar a formação de hábitos de leitura e promover o desenvolvimento cultural e educacional da população;
 
-11- incentivar a formação de hábitos de leitura e promover o desenvolvimento cultural e educacionaldapopulação;
+Il - reduzir as desigualdades no acesso à educação e cultura, promovendo oportunidades de aprendizado para todos os roraimenses;
 
-111 - reduzir as desigualdades no acesso à educação e cultura, promovendo oportunidades de aprendizado para todos os roraimenses;
+IV - valorizar a literatura brasileira, promovendo, sobretudo, o acesso a obras literárias regionais e nacionais.
 
-IV - valorizar a literatura brasileira, promovendo, sobretudo, o acessoa obras literárias regionaise nacionais.
+**Art. 3º** Para a implementação desta política, as entidades e órgãos competentes, deverão:
 
-Art. 3' Para a implementação desta política, as entidades e órgãos. competentes, deverão:
+I - identificar as áreas e regiões prioritárias para a atuação das bibliotecas itinerantes, com base em estudos sobre a distribuição de bibliotecas e acervos literários no estado;
 
-1 - identificar as áreas e regiões prioritárias para a atuação das bibliotei;as itinerantes, com baseem estudos sobre a distribuição de bibliotecas e acervos literários no elstado;
+II - desenvolver e estruturar unidades móveis de bibliotecas itinerantes, dotadas de um acervo diversificado de livros, incluindo obras de literatura, ciência, história, geografia, entre outros temas;
 
-11- desenvolver e estruturar unidades móveis de bibliotecas itinerantes, dotadas de um acervo diversificado de livros, incluindo obras de literatura, ciência, história, geograÊla,entre outros temas;
+III - estabelecer parcerias com municípios, empresas, e organizações sociais para a - expansão e manutenção do programa de bibliotecas itinerantes;
 
-111- estabelecer parcerias com municípios, empresas, e organizações sociais para a expansãoe manutenção do programa de bibliotecas itinerantes;
+IV - realizar campanhas de incentivo à leitura e atividades educativas como rodas de leitura, contação de histórias, oficinas culturais e palestras sobre literatura;
 
-IV - realizar campanhas de incentivo à leitura e atividades educativas -comorodas de leitura, contação de histórias, oficinas culturais e palestras sobre literatura;
+V - capacitação de profissionais e voluntários para atuarem na gestão e operação das bibliotecas itinerantes, bem como no atendimento ao público-alvo.
 
-V - capacitação de profissionais e voluntários para atuarem na gestão ç: operação das ibliotecas itinerantes, bem como no atendimento ao público-alvo.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: htlDs://al.rr.leg.br/.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 
-@ l$i@bih ASSXMBLEn LEGiSI.inVADO ESTADO DE RORAIMA H:jlnanl==a
+**Art. 4º** As bibliotecas itinerantes deverão ter um calendário de visitas regular, com horários e locais previamente definidos e divulgados para as comunidades atendidas.
 
-Art. 4' As bibliotecas itinerantes deverão ter um calendário de visitas regular, com horários e locais previamente definidos e divulgados para as comunidades atendidas.
+**Art. 5°** Fica facultado ao Poder Executivo conceder incentivos fiscais a empresas que participem do financiamento ou doação de livros para o programa de bibliotecas itinerantes, bem como para empresas que promovam a formação cultural e o incentivo à leitura.
 
-Art. 5' Fica facultado ao Poder Executivo concederincentivos fiscais a empresasque participem do financiamento ou doação de livros para o programa de bibliotecas itinerantes, bem como para empresasque promovam a formação cultural e o incentivo à leitura.
+**Art. 6º** As despesas decorrentes da execução desta lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Art. 6' As despesasdecorrentes da execução desta lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 7°** Esta lei entra em vigor na data de sua publicação.
 
-Art. 7' Esta lei entra em vigor na data de sua publicação.
+Palácio Antônio Augusto Martins, 1° de dezembro de 2025.
 
-Palácio Antânio Augusto Martins, I' de dezembro de 2025
+Deputado Esta nal SOLDADO SAMPAIO Presidente da Assem pleia Legislativa do Estado de Roraima
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 -- BoaVista Roraima Brasil. Fone(95) 41)09-5500/5501 ALE-RR na intemet: httDs://al.n'.leg.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.334, de 13 de setembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 q.SSEM13LEIA ] E(ilSLATIVA 11)(. ) ESTAR)(') 1)E l<.( )RAMA .\iiiitzl'iliia : l }al /\SSEMBLEIA =GiSLa' DE RORAJ MA
 
 LEI N' 1.334,DE 13DE SETEMBRO DE 2019

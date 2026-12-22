@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 903, de 21 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 903 DE 21 DE MAIO DE 2013.
 
 "Abre ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Cultura - SECULT, crédito especial no valor global de R$ 3.243.676,00 (três milhões, duzentos e quarenta e três mil, seiscentos e setenta e seis • ' reais), para os fins que especifica."

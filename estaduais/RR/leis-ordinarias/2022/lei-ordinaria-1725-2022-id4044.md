@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.725, de 17 de agosto de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 18/08/202217:30 SEI/GRR - 5948889 - Leí Ordinária
 
 Estado de Roraima Amazõltia: patrimõltio dos brasileiros LEIN'1.725,DE17DE AGOSTO DE2022

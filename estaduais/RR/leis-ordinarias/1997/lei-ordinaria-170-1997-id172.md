@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 170, de 14 de maio de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LIDO NA DIA \*» / °4' GABINETE DO GOVERNADOR
 
 LEIN0 170 de 14 de Maio de 1997.
