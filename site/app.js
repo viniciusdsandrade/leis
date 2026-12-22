@@ -25,6 +25,7 @@
   var MAX_RECENTES = 8;           // normas e buscas lembradas no navegador
   var SUMARIO_ABERTO = 60;        // entradas do sumário visíveis antes de recolher os níveis de baixo
   var MIN_ARTIGOS = 8;            // a partir daí a norma ganha o campo "Ir para o art."
+  var LONGO = 4000;               // caracteres a partir dos quais a norma ganha o "Procurar no texto" (TEXTO_LONGO, em paginas_site.py)
   var MIN_EXTENSO = 400;          // parágrafos a partir dos quais o texto é tratado como extenso
   var MAX_MEMORIA = 120;          // respostas JSON guardadas; passando disso, sai a usada há mais tempo
   // Num texto extenso o navegador pode calcular o leiaute só dos parágrafos perto da janela
@@ -86,6 +87,8 @@
     'seta-dir': '<path d="M5 12h14M13 6l6 6-6 6"/>',
     'seta-esq': '<path d="M19 12H5M11 6l-6 6 6 6"/>',
     filtros: '<path d="M4 7.5h9M18 7.5h2M4 16.5h2M11 16.5h9"/><circle cx="15.5" cy="7.5" r="2.5"/><circle cx="8.5" cy="16.5" r="2.5"/>',
+    compartilhar: '<path d="M12 15V4M8 7.5 12 3.5l4 4"/><path d="M8 11H6.5A1.5 1.5 0 0 0 5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5H16"/>',
+    mais: '<circle cx="5.5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18.5" cy="12" r="1"/>',
     externo: '<path d="M14 5h5v5M19 5l-8 8"/><path d="M11 7H6.5A1.5 1.5 0 0 0 5 8.5v9A1.5 1.5 0 0 0 6.5 19h9a1.5 1.5 0 0 0 1.5-1.5V13"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     citar: '<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 2.6-1.2 4.2-3.5 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 2.6-1.2 4.2-3.5 5"/>',
@@ -129,19 +132,19 @@
       var bytes = new Uint8Array(b);
       if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return b;
       if ('DecompressionStream' in window) return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-      return carregarInflar().then(function () { return window.inflar(bytes); });
+      return carregarScript('inflar.js').then(function () { return window.inflar(bytes); });
     }).then(function (b) { return JSON.parse(new TextDecoder().decode(b)); });
   }
 
-  var pInflar = null;
+  var scripts = {};               // arquivo -> Promise: o que só é carregado quando alguém precisa
 
-  function carregarInflar() {
-    if (!pInflar) {
-      pInflar = new Promise(function (pronto, falhou) {
-        document.head.appendChild(el('script', { src: 'inflar.js', onload: pronto, onerror: function () { pInflar = null; falhou(new Error('inflar.js não carregou')); } }));
+  function carregarScript(arquivo) {
+    if (!scripts[arquivo]) {
+      scripts[arquivo] = new Promise(function (pronto, falhou) {
+        document.head.appendChild(el('script', { src: arquivo, onload: pronto, onerror: function () { delete scripts[arquivo]; falhou(new Error(arquivo + ' não carregou')); } }));
       });
     }
-    return pInflar;
+    return scripts[arquivo];
   }
 
   function obterJSON(url, semCache) {
@@ -553,6 +556,7 @@
   var chaveAtual = null;
   var nav = { restaurar: null, focado: false, inicial: true };
   var proximoFoco = null;         // seletor a focar na próxima tela, no lugar do título
+  var manterFoco = false;         // a próxima ida a um artigo não tira o foco de onde está: é quem procura no texto que a pede
   var focoSilencioso = false;     // foco posto pela página, não pela pessoa: o campo de busca não abre as sugestões
   var ultimoLink = null;          // href do último link usado na tela (o Safari não põe o foco no link clicado)
 
@@ -1552,6 +1556,7 @@
     return -1;
   }
 
+  // a página própria da norma também registra: ver registrarRecente() em pagina.js
   function registrarRecente(caminho, titulo, ementa, marcas) {
     var lista = recentesGuardados().filter(function (r) { return r.c !== caminho; });
     lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '', p: marcas & TEM_PAGINA ? 1 : 0 });
@@ -1621,7 +1626,7 @@
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : endereco;
     return [autor, epigrafe, ementa, c.publicacao, 'Disponível em: ' + fonte,
       'Acesso em: ' + hoje.getDate() + ' ' + MESES_ABREVIADOS[hoje.getMonth()] + ' ' + hoje.getFullYear()]
-      .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
+      .filter(Boolean).map(function (x) { return String(x).replace(/\s+/g, ' ').trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
   }
 
   // a mesma regra de sem_vigor() em scripts/catalogo_site.py; `revogada: false` com a base do Senado dizendo "NotInForce" é a
@@ -1652,6 +1657,19 @@
   // "adct-107-a" -> "107-A do ADCT"
   function nomeDoArtigo(id) {
     return String(id).replace(/^adct-/i, '').toUpperCase() + (/^adct-/i.test(id) ? ' do ADCT' : '');
+  }
+
+  // o nome da norma, e a procura, à mão quando o título sai da tela
+  function ligarFaixa(h1, titulo, ementa, procurar) {
+    if (!window.IntersectionObserver) return;
+    var faixa = el('div', { class: 'norma-atual' }, el('div', { class: 'env' },
+      el('p', { 'aria-hidden': 'true' }, titulo, ementa ? el('span', null, ' · ' + (ementa.length > 90 ? ementa.slice(0, 89).trim() + '…' : ementa)) : null),
+      procurar ? el('button', { type: 'button', 'aria-label': 'Procurar no texto', onclick: procurar }, 'Procurar') : null));
+    var vigia = new IntersectionObserver(function (v) { faixa.classList.toggle('visivel', !v[0].isIntersecting && v[0].boundingClientRect.top < 0); });
+    app.prepend(faixa);
+    vigia.observe(h1);
+    document.documentElement.classList.add('com-barra');
+    limpezas.push(function () { vigia.disconnect(); document.documentElement.classList.remove('com-barra'); });
   }
 
   function montarDocumento(ctx, texto, dados, relacoes) {
@@ -1707,17 +1725,44 @@
     if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
 
+    // a Constituição não tem cabeçalho: a fonte dela é o link da primeira nota
+    if (!c.fonte) c.fonte = (/^> Fonte: \[[^\]]*\]\((https?:\/\/[^)\s]+)\)/m.exec(corpoMd) || [])[1];
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : null;
     var citacoes = buscaDeCitacoes(c, ctx.pasta);
+    var longo = corpoMd.length >= LONGO, procura = null;
+    function procurar(ev) {
+      var gatilho = ev.currentTarget;
+      carregarScript('procurar.js').then(function () {
+        if (ctx.minha !== rota) return;
+        procura = procura || window.procurarNoTexto({
+          texto: textoEl,
+          escondidos: function () { return [textoEl.classList.contains('sem-riscos') && '.trocado', textoEl.classList.contains('sem-notas') && '.nota:not(.situacao), .mudanca'].filter(Boolean).join(', '); },
+          irAoArtigo: function (id) {
+            var destino = '#/d/' + codificar(ctx.caminho) + '?art=' + id;
+            if (location.hash === destino) irPara(new URLSearchParams('art=' + id)); else { manterFoco = true; location.hash = destino; }
+          }
+        });
+        procura.abrir(gatilho);
+      }).catch(function () { recado('A procura não carregou. Tente de novo.', true); });
+    }
+    limpezas.push(function () { if (procura) procura.encerrar(); });
+    // em tela estreita ficam os quatro mais usados; os outros abrem por "Mais opções"
     var acoes = el('div', { class: 'acoes' },
       fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaNorma(ctx.caminho, marcas), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) {
+      longo ? el('button', { class: 'botao', type: 'button', onclick: procurar }, icone('lupa'), 'Procurar no texto') : null,
+      navigator.share ? el('button', { class: 'botao', type: 'button', onclick: function () {
+        navigator.share({ title: document.title, url: enderecoDaNorma(ctx.caminho, marcas) }).catch(function () { /* a pessoa desistiu */ });
+      } }, icone('compartilhar'), 'Compartilhar') : null,
+      el('button', { class: 'botao' + (navigator.share ? ' menos-usado' : ''), type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaNorma(ctx.caminho, marcas), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
+      el('button', { class: 'botao menos-usado', type: 'button', onclick: function (ev) {
         copiarComAviso(referencia(c, ctx.caminho, titulo, ementa, enderecoDaNorma(ctx.caminho, marcas, true)), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
       } }, icone('citar'), 'Copiar referência'),
-      citacoes ? el('a', { class: 'botao', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
-        title: 'Busca o número desta norma no título e na ementa das outras' }, icone('lupa'), 'Buscar quem cita') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'));
+      citacoes ? el('a', { class: 'botao menos-usado', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
+        title: 'Busca o número desta norma no título e na ementa das outras' }, icone('ramo'), 'Buscar quem cita') : null,
+      el('button', { class: 'botao menos-usado', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'),
+      el('button', { class: 'botao mais-opcoes', type: 'button', onclick: function (ev) {
+        ev.currentTarget.lastChild.textContent = acoes.classList.toggle('todas') ? 'Menos opções' : 'Mais opções';
+      } }, icone('mais'), 'Mais opções'));
 
     var principais = [], tecnicos = [];
     lido.ordem.forEach(function (k) {
@@ -1758,6 +1803,7 @@
       el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
         '. Impresso de ' + enderecoDaNorma(ctx.caminho, marcas, true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
     registrarRecente(ctx.caminho, titulo, ementa, marcas);
+    ligarFaixa(ctx.titulo, titulo, ementa, longo ? procurar : null);
     cabecaPronta(ctx.minha);
 
     function abrirRelacoes() {
@@ -3829,7 +3875,8 @@
     var p = pasta.split('/'), numero = String(c.numero || '').replace(/\./g, ''), ano = (/^\d{4}/.exec(c.data || '') || [''])[0];
     var niveis = { federal: 0, estaduais: 2, municipais: 3, reguladores: 2 }[p[0]];
     if (niveis === undefined || !/^\d+$/.test(numero) || !Number(numero) || !ano) return null;
-    var ato = semAcento(String(c.tipo || p[p.length - 2] || '').toLowerCase()).split(/[^a-z]+/)[0].replace(/^(lei|decreto)s$/, '$1');
+    if (p.indexOf('lei-organica') > 0) return null;  // ninguém a cita pelo número
+    var ato = String(c.tipo || p[p.length - 2] || '').toLowerCase().split(/[^a-zà-ú]+/)[0].replace(/^(lei|decreto)s$/, '$1');
     numero = numeroBR(Number(numero));
     if (!niveis) return { q: numero + '/' + ano, em: '' };
     return { q: (ato + ' ' + numero).trim() + (numero.length < 4 ? '/' + ano : ''), em: p.slice(0, niveis).join('/') };
@@ -4265,10 +4312,12 @@
     var q = '', i = h.indexOf('?');
     if (i >= 0) { q = h.slice(i + 1); h = h.slice(0, i); }
     var params = new URLSearchParams(q);
+    var focar = !manterFoco;
+    manterFoco = false;
     // outro artigo ou outra seção da norma que já está na tela: só rola até lá
     if (h.indexOf('/d/') === 0 && docAberto && docAberto.pronto && docAberto.caminho === decodificar(h.slice(3))) {
       fecharFolhas();  // o sumário aberto em tela estreita ficaria por cima do trecho
-      if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, true);
+      if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, focar);
       return;
     }
     var minha = ++rota;
