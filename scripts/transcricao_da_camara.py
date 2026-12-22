@@ -55,7 +55,7 @@ ANEXO_DE_OUTRA = re.compile(r"(?i)[^;]{0,60}?\banex[oa]s?\b(?:(?!\bdest[ea]\b)[^
 ALTERA_OUTRA = re.compile(r"(?i)\b(?:alter|modific|acresc|inclu[ií]|revog|nova redação|retific|ratific|prorrog)\w*\b.{0,160}?\b(?:lei|decreto)\b")
 # as notas da Câmara saem num parágrafo só, depois do fecho: "Este texto não substitui o publicado no DOM de 30.04.2008 – Edição
 # n. 1951, Ano IX. Revogada pela Lei n. 2.313 de 03.05.2018. Publicada no DOM de 03.05.2018."
-REVOGADA = re.compile(r"(?im)(?:^\W*|[.;:)]\s+|(?<=\w)\s(?=(?-i:Revogada)))(?:a partir de [\d./º]+,? (?:fica )?|(?:esta )?lei (?:foi )?)?(revogada (?:integralmente |totalmente )?"
+REVOGADA = re.compile(r"(?im)(?:^\W*|[.;:)]\s+|(?<=[\w,])\s(?=(?-i:Revogada)))(?:a partir de [\d./º]+,? (?:fica )?|(?:esta )?lei (?:foi )?)?(revogada (?:integralmente |totalmente )?"
                       r"pel[ao]s? (?:lei|decreto|emenda|loman)[^\n]*?)(?=\W*\bpublicad[ao]\b|\.\s+[A-ZÀ-Ü]|\.?\W*$)")
 
 

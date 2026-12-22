@@ -98,6 +98,10 @@ class Riscar(unittest.TestCase):
     def test_sem_risco_o_corpo_fica_igual(self):
         self.assertEqual(riscos_pdf.riscar("**Art. 1.º** Fica criada.\n", []), "**Art. 1.º** Fica criada.\n")
 
+    def test_norma_riscada_por_inteiro_fica_sem_as_marcas(self):
+        texto = " ".join(f"palavra{i}" for i in range(120))
+        self.assertEqual(riscos_pdf.riscar(texto + "\n", self.palavras((texto, True), ("Declarada inconstitucional.", False))), texto + "\n")
+
     def test_risco_que_nao_se_acha_no_texto(self):
         with self.assertRaisesRegex(RuntimeError, "só 0 das 5 palavras riscadas"):
             riscos_pdf.riscar("**Art. 1.º** Fica criada.\n", self.palavras(("Outro texto que não está", True)))

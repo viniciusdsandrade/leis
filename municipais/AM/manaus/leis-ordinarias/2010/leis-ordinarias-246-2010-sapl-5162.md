@@ -1,0 +1,66 @@
+---
+titulo: "Lei Ordinária (Promulgada) nº 246, de 24 de agosto de 2010"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária (Promulgada)"
+numero: "246"
+data: "2010-08-24"
+ementa: "DISPÕE sobre a obrigatoriedade de guia de turismo credenciado em excursões de turismo no município de Manaus e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, do Diário Oficial em que o ato saiu, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/5162"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2010/5162/lei_n_246_de_24_ago_2010.pdf"
+sha256_fonte: "1e69cdbebdd8cdf00ddf8dd24c8c5f4b53ae1528f072d5d1487636d7a3117791"
+sha256_texto: "20fa90cb7b4653e4bb469890956939ea987eafed20875a4af3919f82e0d653fb"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária (Promulgada) nº 246, de 24 de agosto de 2010
+
+FAÇO saber que a Câmara Municipal de Manaus aprovou, e eu PROMULGO, nos termos dos artigos 45, inciso II; 65, § 7.º e § 8.º, da Lei Orgânica do Município de Manaus, e artigo 213 do Regimento Interno:
+
+LEI N. 246, DE 24 DE AGOSTO DE 2010. (D.O.M. 01.09.2010 – N. 2519 Ano XI).
+
+DISPÕE sobre a obrigatoriedade de guia de turismo credenciado em excursões de turismo no município de Manaus e dá outras providências.
+
+**Art. 1.º** Toda e qualquer excursão de turismo realizada no município de Manaus deverá contar com a presença de um Guia de Turismo, devidamente credenciado pelo Ministério do Turismo ou órgão delegado.
+
+**§1.º** Para efeitos desta Lei, é considerado Guia de Turismo o profissional devidamente cadastrado no Ministério do Turismo ou em órgão delegado, que exerça atividades de acompanhar, orientar e transmitir informações a pessoas ou grupos, em traslados, visitas, excursões urbanas, municipais, estaduais, interestaduais, internacionais ou especializadas, no município de Manaus.
+
+**Art. 2.º** As empresas, agências, organizações e afins que infringirem esta Lei ficarão sujeitas às seguintes penalidades:
+
+I – Multa de R$ 1.000,00 (um mil reais) a R$ 5.000,00 (cinco mil reais);
+
+II – Multa de R$ 5.000,00 (cinco mil reais) a R$ 10.000,00 (dez mil reais) na reincidência;
+
+III – cassação do alvará de funcionamento, em caso de nova autuação.
+
+**Art. 3.º** O Poder Executivo Municipal deverá definir o órgão que efetuará a fiscalização do cumprimento desta Lei.
+
+**Art. 4.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Manaus, 24 de agosto de 2010.
+
+Ver. LUIZ ALBERTO CARIJÓ DE GOSZTONYI Presidente
+
+Ver. PAULO NASSER 1.º Vice-Presidente
+
+Ver. MARCELO RAMOS RODRIGUES
+
+2.º Vice-Presidente
+
+Ver. ROBERTO SABINO RODRIGUES 3.º Vice-Presidente
+
+Ver. MASSAMI MIKI Secretário-Geral Ver. VITOR GOMES MONTEIRO 1.º Secretário
+
+Ver.ª CARMEM GLÓRIA DE ALMEIDA CARRATTE 2.ª Secretária
+
+Ver. REIZO FELÍCIO DA SILVA CASTELO BRANCO 3.º Secretário
+
+Ver. GILMAR DE OLIVEIRA NASCIMENTO Corregedor-Geral
+
+Ver. HISSA NAGIB ABRAHÃO FILHO Ouvidor-Geral
+
+Este texto não substitui o publicado no D. O. M. de 01.09.2010 edição n. 2519, Ano XI
+

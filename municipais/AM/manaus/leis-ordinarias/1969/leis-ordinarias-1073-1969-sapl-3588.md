@@ -1,0 +1,49 @@
+---
+titulo: "Lei Ordinária nº 1.073, de 02 de dezembro de 1969"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "1073"
+data: "1969-12-02"
+ementa: "DISPÕE sobre o Plano Plurianual de Investimentos, relativo ao triênio de 1970 a 1972, nos termos da Lei Complementar n. 3, de 07 de Dezembro de 1967."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.cmm.am.gov.br/norma/3588"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1969/3588/lei_n_1073_de_02_dez_1969.pdf"
+sha256_fonte: "16cadaae798bea670b2b29bc7c4b9c86a95b5dc580cd28c77ee41e3d46fbc15a"
+sha256_texto: "111a1ed06c36d6dbb7d8dd686811842c015b15a3a9f9b091ad335924bf1b1d09"
+baixado_em: "2026-12-22"
+observacao_data: "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1967."
+---
+
+# Lei Ordinária nº 1.073, de 02 de dezembro de 1969
+
+LEI N. 1073 DE 2 DEZEMBRO DE 1969.
+
+DISPÕE sobre o Plano Plurianual de Investimentos, relativo ao triênio de 1970 a 1972, nos têrmos da Lei Complementar n. 3, de 7 de dezembro de 1967.
+
+O DOUTOR PAULO PINTO NERY, Prefeito Municipal de Manaus, usando de atribuições que lhe são conferidas em lei, etc.;
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica o Executivo Municipal, autorizado a dispender até a importância de NCR$ 57.627.300,00 (Cinquenta e sete milhões, seiscentos e vinte e sete mil e trezentos cruzeiros novos), correspondente às despesas de Capital, discriminanadas no Plano Plurianual de Investimentos, para o período de 1970 a 1972, conforme segue: ORGÃOS 1970 1971 1972 TOTAL Câmara Municipal 39.700,00 48.000,00 58.000,00 145.700,00 Gabinete do Prefeito 522.700,00 627.000,00 752.000,00 1.901.700,00 Sec. Adm. Cultura e Assist. Social 108.000,00 138.000,00 166.000,00 412.000,00 Sec. Finanças 3.519.700,00 4.600.000,00 5.720.000,00 13.839.700,00 Sec. Obras e Urbanizaçã o 9.165.200,00 12.300.000,00 15.084.000,00 36.549.200,00 Sec. do Patrimônio 36.500,00 43.000,00 51.000,00 130.500,00 Sec. Educação 1.159.000,00 1.316.000,00 1.579.000,00 4.054.000,00 Sec. de Higiene 163.500,00 196.000,00 235.000,00 594.500,00 TOTAL 14.714.300,00 19.268.000,00 23.645.000,00 57.627.300,00
+
+**Art. 2.º** No cumprimento do disposto no art. 1.º, serão observados, em cada exercício, os limites parciais das Despesas de Capital, fixadas no Plano Plurianual de Investimentos.
+
+**Art. 3.º** As receitas de Capital para execução de programa constante do mencionado Plano Plurianual de Investimentos, serão formadas pelo superávit dos respectivos orçamentos correntes pela obtenção de empréstimos e financiamentos internos ou externos (§ 1.º e 2.º dos art. 1º, da Resolução n. 58, de 23 de outubro de 1968, do Senado Federal) e demais fontes enumeradas no parágrafo 2.º, do art. 11 da Lei Federal n. 4.320, de 17 de março de 1964.
+
+**Art. 4.º** Esta Lei entrará em vigor a 1.º de janeiro de 1970, revogadas as disposições em contrário.
+
+Paço da liberdade, Manaus, 2 de dezembro de 1969
+
+DR. PAULO PINTO NERY Prefeito Municipal
+
+Prof. Paulo Afonso de Lima Santos Secretário de Administração,Cultura e Assistência Social
+
+Eng. Rui Fernando Ribeiro da Fonsêca Secretário de Obras e Urbanização.
+
+Prof. Antônio Ayrton Secretário de Finanças
+

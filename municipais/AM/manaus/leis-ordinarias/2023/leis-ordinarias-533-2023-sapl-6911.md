@@ -1,0 +1,68 @@
+---
+titulo: "Lei Ordinária (Promulgada) nº 533, de 31 de março de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária (Promulgada)"
+numero: "533"
+data: "2023-03-31"
+ementa: "ALTERA o art. 11 da Lei n. 1.242, de 8 de maio de 2008, que dispõe sobre a Política Municipal de Atendimento aos Direitos da Criança e do Adolescente, e insere a exigência de comprovação de experiência no processo de seleção do Conselho Tutelar."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; ALTERA o art. 11 da Lei n. 1.242, de 8 de maio de 2008; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, do Diário Oficial em que o ato saiu, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/6911"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2023/6911/lei_n_533_de_31_mar_2023_.pdf"
+sha256_fonte: "6c0774a9da8b9ed24a07a10d8cce27e4f887636fedc83b797a7b1501201ca8f3"
+sha256_texto: "c04da8bee4bc6ea8461fb6a11ccb3db06119bb1d97aeda9956649b7bf949bea6"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária (Promulgada) nº 533, de 31 de março de 2023
+
+FAÇO SABER que a Câmara Municipal de Manaus aprovou, e eu PROMULGO, nos termos dos artigos 45, inciso II; 65, § 8.º, da Lei Orgânica do Município de Manaus; e artigo 228, §§ 1.º e 2°, do Regimento Interno:
+
+LEI N. 533, DE 31 DE MARÇO DE 2023 (e-DOLM 31.03.2023 – N. 1787, ANO X)
+
+ALTERA o art. 11 da Lei n. 1.242, de 8 de maio de 2008, que dispõe sobre a Política Municipal de Atendimento aos Direitos da Criança e do Adolescente, e insere a exigência de comprovação de experiência no processo de seleção do Conselho Tutelar.
+
+**Art. 1.º** O art. 11 da Lei n. 1.242, de 8 de maio de 2008, que dispõe sobre a Política Municipal de Atendimento aos Direitos da Criança e do Adolescente, estabelece normas para a sua adequada aplicação, passa a vigorar com a seguinte redação:
+
+“Art. 11. Para a candidatura a membros dos Conselhos Tutelares, será exigida a comprovação dos seguintes requisitos: ..................................................................................................
+
+VIII – ter reconhecida experiência em atividade de defesa, atendimento ou promoção dos direitos da criança e do adolescente, com, no mínimo, dois anos de trabalho, comprovados mediante declaração:
+
+a) expedida por entidade governamental de qualquer município da República Federativa do Brasil, emitida pelo gestor ou diretor da unidade, com indicação do cargo e número de matrícula;
+
+b) expedida por entidade não governamental de qualquer município da República Federativa do Brasil, registrada no Conselho de Direitos da Criança e do Adolescente do respectivo município, com registro válido há, no mínimo, um ano, com firma reconhecida em Cartório Oficial do Município, devendo conter indicação do CNPJ da entidade;
+
+c) contendo os dados pessoais do candidato, período de atuação na entidade, cargo ou função exercida e especificações das atividades desenvolvidas.
+
+**§ 1.º** Os dirigentes de entidade que fornecerem declarações falsas serão multados no valor de cinquenta Unidades Fiscais do Município (UFMs), além das sanções penais e administrativas cabíveis.
+
+**§ 2.º** Os conselheiros tutelares candidatos à reeleição ficam excluídos da obrigatoriedade da apresentação dos documentos citados nos incisos I, II, III, IV, V e VIII deste artigo.” (NR)
+
+**Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
+
+Manaus, 31 de março de 2023.
+
+Ver. CAIO ANDRÉ PINHEIRO DE OLIVEIRA Presidente
+
+Ver.ª YOMARA JESUÍNA LINS RODRIGUES 1.ª Vice-Presidente
+
+Ver. EVERTON ASSIS DOS SANTOS 2.º Vice-Presidente
+
+Ver. LISSANDRO BREVAL SANTIAGO 3.º Vice-Presidente
+
+Ver. JOÃO CARLOS DOS SANTOS MELLO Secretário-Geral
+
+Ver.ª CARMEM GLÓRIA ALMEIDA CARRATTE 1.ª Secretária
+
+Ver. JAILDO DE OLIVEIRA SILVA 2.º Secretário
+
+Ver. IVO SANTOS DA SILVA NETO 3.º Secretário
+
+Ver. ROSIVALDO OLIVEIRA CORDOVIL Corregedor
+
+Ver. FRANCISCO CARPEGIANE VERAS DE ANDRADE Ouvidor
+
+Este texto não substitui o publicado no e-DOLM de 31.03.2023 – Edição n. 1787, Ano X.
+

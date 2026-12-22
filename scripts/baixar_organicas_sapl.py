@@ -104,6 +104,9 @@ HOSTS_EPIGRAFE_PROPRIA = {"sapl.jarinu.sp.leg.br"}
 # saiu, com os atos vizinhos nas colunas, ou a digitalização do original (Manaus: o PDF da Lei 3.728/2026 traz, nas páginas do
 # Diário, também a Lei 3.727). Só a transcrição vira texto (transcricao_da_camara.py).
 HOSTS_TRANSCRICAO_E_DIARIO = {"sapl.cmm.am.gov.br"}
+# SAPLs cujo PDF risca o trecho vetado, revogado ou declarado inconstitucional ("VII – Um representante do Legislativo Municipal
+# (Declarado inconstitucional…)", Lei 6.182/2010 de Natal): o risco vira "~~" (riscos_pdf.riscar). O de Manaus já passa por aí.
+HOSTS_COM_RISCO = {"sapl.natal.rn.leg.br"}
 
 
 def ficha_importada_com_data_provisoria(norma):
@@ -225,7 +228,9 @@ def ficha_conferida(host, identificador):
 
     `retida` deixa a norma fora; `numero`, `data` e `ementa` trocam o que a ficha traz, com o motivo em
     `observacao_numero` e `observacao_data`; `recorte` ({"de", "ate"}) tira o ato de um anexo com outros atos;
-    `epigrafes_conferidas` são os números de outras normas que o anexo traz sem ser outro ato."""
+    `epigrafes_conferidas` são os números de outras normas que o anexo traz sem ser outro ato;
+    `artigo_inicial_conferido` aceita o ato que não abre com o art. 1º (a promulgação só dos artigos vetados);
+    `situacao` é a da norma inteira, quando a nota do anexo a diz."""
     if not FICHAS_CONFERIDAS.exists():
         return {}
     return json.loads(FICHAS_CONFERIDAS.read_text(encoding="utf-8")).get(host, {}).get(str(identificador)) or {}
@@ -900,8 +905,12 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                                           transcricao_da_camara.CABECALHO_SEM_ESPACOS)
                                 notas_texto += [recorte.falta[1]] if recorte.falta else []
                                 situacao = transcricao_da_camara.situacao(corpo)
+                            elif host in HOSTS_COM_RISCO and b[:4] == b"%PDF" and not corpo.startswith(AVISO_OCR_INICIO):
+                                palavras = riscos_pdf.palavras_do_pdf(b)
+                                corpo = riscos_pdf.riscar(corpo, palavras) if palavras else corpo
                             if conferida.get("recorte"):
                                 corpo = recortar_entre(corpo, **conferida["recorte"])
+                            situacao = conferida.get("situacao", situacao)
                             if conferida.get("nota_do_texto"):
                                 notas_texto.append(conferida["nota_do_texto"])
                             if host == "sapl.campinas.sp.leg.br":
@@ -942,7 +951,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             if granularidade:
                                 raise RuntimeError("anexo contém epígrafe de outra norma; revisar granularidade: " +
                                                    json.dumps(granularidade, ensure_ascii=False))
-                            if not corpo_integral_reconhecivel(corpo, emenda):
+                            if not conferida.get("artigo_inicial_conferido") and not corpo_integral_reconhecivel(corpo, emenda):
                                 raise RuntimeError("texto sem artigo inicial reconhecível; revisar integralidade")
                             # Guarda versões iguais uma vez por município, preservando o índice original.
                             digest = hashlib.sha256(corpo.encode()).hexdigest()
@@ -997,7 +1006,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 lugar = list(meta).index("municipio")
                                 meta = dict(itens[:lugar] + [("ementa", ementa)] + itens[lugar:])
                             if situacao:
-                                meta |= {"situacao": situacao, "revogada": True}
+                                meta |= {"situacao": situacao, **({"revogada": True} if situacao.startswith("Revogad") else {})}
                             if conferida.get("observacao_numero"):
                                 if numero != sem_ponto_de_milhar(ficha["numero"]):
                                     meta["numero_no_cadastro"] = str(ficha["numero"])
@@ -1016,7 +1025,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                     titulo = titulo_com_data(titulo, data)
                                 meta["titulo"] = titulo
                             cab = ["---"] + [f"{k}: {yaml_str(v)}" for k, v in meta.items()] + ["---", "", f"# {titulo}", "", corpo, ""]
-                            arq = pasta_municipio / categoria / ano / f"{categoria}-{normalizar_chave(numero)}-{ano}-sapl-{n['id']}.md"
+                            arq = pasta_municipio / categoria / ano / f"{categoria}-{normalizar_chave(numero).replace(' ', '-')}-{ano}-sapl-{n['id']}.md"
                             escrever(arq, "\n".join(cab).encode())
                             fontes_md.add(identity)
                             hashes_md.setdefault(digest, []).append(arq)

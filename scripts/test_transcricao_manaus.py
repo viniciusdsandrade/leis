@@ -320,6 +320,10 @@ class TextoDaLei(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "mensagem de veto"):
             casa.so_a_lei(lei, "MENSAGEM N. 18/2022")
 
+    def test_situacao_depois_de_virgula(self):
+        notas = "Alterada pela Lei n. 347, de 19 de junho de 1951, Ver Lei n. 547, de 19 de outubro de 1955, Revogada pela Lei n. 2416, de 29.01.2019. Publicada no DOM"
+        self.assertEqual(casa.situacao(f"**Art. 1.º** Fica criada.\n\nManaus, 2 de dezembro de 1949.\n\n{notas}\n"), "Revogada pela Lei n. 2416, de 29.01.2019")
+
     def test_situacao(self):
         nota = "Este texto não substitui o publicado no DOM de 02.07.2019 – Edição n. 4629, Ano XX."
         for depois, situacao in (

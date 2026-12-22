@@ -14,6 +14,7 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/
 sha256_fonte: "ca9fb9f5ee38dc653d4f4546dafbc061c989c2e1b9c5d1c4108b564a480a7dd9"
 sha256_texto: "24a4461d1c8b13ec45f81dcb6ec3c0944bbfeb800a8ebc01438ae74873ee9ddc"
 baixado_em: "2026-12-22"
+situacao: "Declarada inconstitucional na ADI nº 0803621-42.2020.8.20.0000"
 ---
 
 # LEI ORDINÁRIA nº 6.531, de 10 de junho de 2015

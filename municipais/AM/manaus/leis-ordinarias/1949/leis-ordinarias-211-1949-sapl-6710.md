@@ -1,0 +1,46 @@
+---
+titulo: "Lei Ordinária nº 211, de 16 de dezembro de 1949"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "211"
+data: "1949-12-16"
+ementa: "ESTABELECE multas aos infratores dos dispositivos do art. 1º § único da lei n. 206, de 07 de dezembro de 1949 e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; Revogada pela Lei n. 2416, de 29.01.2019. Publicada no DOM de 29.01.2019, Edição n. 4527, Ano XX"
+fonte: "https://sapl.cmm.am.gov.br/norma/6710"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1949/6710/lei_n_211_de_16_dez_1949.pdf"
+sha256_fonte: "c3ff12be8d931337e6a0f035f15929fefc787a5513ea80fddb125a32c7c68b7d"
+sha256_texto: "fc7503c84232bab54b1fe409349f6fd90251cfde73b7435f8a6741b4ada29e03"
+baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei n. 2416, de 29.01.2019"
+revogada: true
+---
+
+# Lei Ordinária nº 211, de 16 de dezembro de 1949
+
+LEI N. 211 DE 16 DE DEZEMBRO DE 1949
+
+ESTABELECE multas aos infratores dos dispositivos do art. 1º § único da lei n. 206, de 07 de dezembro de 1949 e dá outras providências.
+
+O PREFEITO MUNICIPAL DE MANAUS, usando de atribuições que lhe são conferidas pelo artigo 22, item II, da Lei Municipal n.° 1073, de 16/11/73 (Lei Orgânica do Município de Manaus),
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Aos infratores dos dispositivos do art. 1º e § único da lei n. 206, de 07 de dezembro de 1949, será aplicada a multa de CR$ 1.000,00 (mil cruzeiros) na primeira infração e de CR$ 5.000,00 (cinco mil cruzeiros) na reincidência, cabendo ao funcionário municipal que autuar, 50% do valor da multa recolhida.
+
+**Art. 2.º** Fica o prefeito municipal autorizado a permitir a prorrogação do horário de fechamento dos estabelecimentos comerciais, na parte referente ao segundo turno nos dias 24 e 31 de dezembro corrente, mediante requerimento da parte interessada e o pagamento do alvará especial no valor de CR$ 100,00 (cem cruzeiros), respeitados os dispositivos da legislação do trabalho.
+
+**Art. 3.º** Esta lei entra em vigôr na data da sua publicação, revogadas as disposições em contrário.
+
+Manaus, 16 de dezembro de 1949.
+
+RAIMUNDO CHAVES RIBEIRO Prefeito Municipal de Manaus
+
+Jessé de Moura Pinto Secretário Geral
+
+Revogada pela Lei n. 2416, de 29.01.2019. Publicada no DOM de 29.01.2019, Edição n. 4527, Ano XX
+

@@ -11,13 +11,11 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cmm.am.gov.br/norma/6560"
 fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2002/6560/emenda_a_loman_n_026_de_28_mai_2002.pdf"
 sha256_fonte: "73fd00b0a60529499b178368ca92a4c8fd84eca9f3679d10ac27e2e724c0c142"
-sha256_texto: "35c1a77da48d408ddea432cf426090b49ad37f04eb169ed7623b64babbaa16f1"
+sha256_texto: "dfbdbf1b318851868a1bc2d2e80d380b7e935b0c3859ed4a68ffd42575230d8d"
 baixado_em: "2026-10-20"
 ---
 
 # Emenda à Loman nº 26, de 28 de maio de 2002
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 FAÇO SABER que a Câmara Municipal de Manaus aprovou e eu PROMULGO, nos termos dos artigos 131, do Regimento Interno, e 57, parágrafo 2.°, da Lei Orgânica do Município de Manaus.
 

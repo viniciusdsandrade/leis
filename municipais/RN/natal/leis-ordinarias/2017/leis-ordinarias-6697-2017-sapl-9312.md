@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9312"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/9312/lei_6.697.2017.pdf"
 sha256_fonte: "30285d4704bb7b4ee306425b74d79e00603ae978d5785f0cab77d0298e429524"
-sha256_texto: "aa0fb0fb0d22ff1e4e5fb61a41893d33085c05a8d5be1e36a445e9257e95e731"
+sha256_texto: "81ea1ffab4924dfb37d29a27ddb376d76cfcd7b7cb0c51cd89294a7e79866edf"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,9 +30,9 @@ O PREFEITO MUNICIPAL DE NATAL, faço saber que a Câmara Municipal aprovou e eu 
 
 "Este estabelecimento se responsabiliza por qualquer dano ocorrido em seu veículo aqui estacionado, dentro dos limites legais, conforme determina a Lei Federal nº 8.078/90, Código de Defesa do Consumidor e a súmula 130 do STJ".
 
-**Art. 2º** Ficam, ainda, os estabelecimentos referidos no artigo anterior, obrigados a afixar placas com os seguintes dizeres:
+**Art. 2º** ~~Ficam, ainda, os estabelecimentos referidos no artigo anterior, obrigados a afixar placas com os seguintes dizeres:~~
 
-"É proibida a cobrança de multa por parte de qualquer estacionamento de veículos, perante seus respectivos clientes, pela eventual perda do ticket do estacionamento, consoante artigo 39, V, do Código de Defesa do Consumidor". (Declarado inconstitucional pelo acórdão proferido na ADI n° 0800688-91.2023.8.20.0000)
+~~"É proibida a cobrança de multa por parte de qualquer estacionamento de veículos, perante seus respectivos clientes, pela eventual perda do ticket do estacionamento, consoante artigo 39, V, do Código de Defesa do Consumidor".~~ (Declarado inconstitucional pelo acórdão proferido na ADI n° 0800688-91.2023.8.20.0000)
 
 **Art. 3º** As placas a que se referem esta Lei deverão ser fixadas nas entradas de cada estacionamento, em suas respectivas cancelas e nos guichês de pagamento em locais visíveis para os consumidores.
 

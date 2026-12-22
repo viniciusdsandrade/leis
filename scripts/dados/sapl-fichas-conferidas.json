@@ -1233,6 +1233,10 @@
    "data": "2016-06-02",
    "observacao_data": "Data da ficha e do anexo, confirmada pelo fecho (11/05/2016) e pela publicação (03/06/2016) no texto integral; a ficha traz o ano 2015 e a publicação em 03/06/2015."
   },
+  "8580": {
+   "sha256_fonte": "ca9fb9f5ee38dc653d4f4546dafbc061c989c2e1b9c5d1c4108b564a480a7dd9",
+   "situacao": "Declarada inconstitucional na ADI nº 0803621-42.2020.8.20.0000"
+  },
   "8649": {
    "sha256_fonte": "599b712c704e9a4709bc9ca9e7ed4b5103ea4a85606ca24848137d86012a1790",
    "numero": "6601",
@@ -1325,11 +1329,1125 @@
   }
  },
  "sapl.cmm.am.gov.br": {
+  "3": {
+   "sha256_fonte": "9684eda26a05f5b973940f14049f3d3fb531b5fa6b836c431ba80c0baea901fc",
+   "epigrafes_conferidas": [
+    "116-A"
+   ]
+  },
+  "203": {
+   "sha256_fonte": "3ceaaaa26126a6702a8dd6af0a27c339e9373803a62fb016d72e38db7d6c917d",
+   "data": "2019-06-06",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 05/06/2019."
+  },
+  "362": {
+   "sha256_fonte": "75709a4c403939138c88d43ddc77b1a6168a5dc17b8356cfadbfa5442a87c4f3",
+   "data": "1950-09-09",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/09/1950."
+  },
+  "372": {
+   "sha256_fonte": "4d94b60a51dac208f78527f0cabf1de3ee394f1d473bf24b8e99deb491460b3b",
+   "data": "1950-10-17",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 11/10/1950."
+  },
+  "421": {
+   "sha256_fonte": "c9c050df044d61a3959601f3076f413af5de3ba0db9d54dc334f1720e502107e",
+   "epigrafes_conferidas": [
+    "495-A"
+   ]
+  },
+  "539": {
+   "sha256_fonte": "9767d86c386782580947c1513819e63e97f0eef974307878daf544a39895de09",
+   "data": "1964-08-31",
+   "observacao_data": "Data da epígrafe, que cabe na sequência das leis; a ficha do SAPL traz 31/07/1964."
+  },
+  "578": {
+   "sha256_fonte": "e2449e32c67cbad9806f84b78b584a177bb7002db4a45432084ed5127965e374",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 27/10/1962."
+  },
+  "604": {
+   "sha256_fonte": "aef23852c43e30099bb3ac62123462099d384a33fe221cd7ec02719c644574dc",
+   "epigrafes_conferidas": [
+    "800-A"
+   ],
+   "observacao_numero": "A epígrafe da republicação traz Lei n. 800-A; a ficha do SAPL, 800."
+  },
+  "634": {
+   "sha256_fonte": "4e14c956651b2f9a47e3a57e5d42972c7d2d0497a745efdb6c8dd55d37452126",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 02/10/1965."
+  },
+  "671": {
+   "sha256_fonte": "67acf93c38b2d3f179a3dd43230dd813209f25b57afc3d6f65bfc21486dc6468",
+   "data": "1971-05-20",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 12/04/1971."
+  },
+  "695": {
+   "sha256_fonte": "ce82486632b84b1a41cb247ee0007d96fa338c3b16a734a47c5a0286d54d355a",
+   "data": "1965-11-16",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 16/10/1965."
+  },
+  "700": {
+   "sha256_fonte": "44ec96f7638d1424b5090a7f76038a09f961192d4c321807aa37a72412110480",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 14/09/1971."
+  },
+  "707": {
+   "sha256_fonte": "cca0990fd58e5ef3c426c14856b319797135bda31349f3a5708ed2f004a8418e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/11/1971."
+  },
+  "757": {
+   "sha256_fonte": "bb86ac9407a1bc3b6c3f7b1ec65cc16c812c4d6d70bdad02dff8bbfab4712674",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 18/07/1973."
+  },
+  "758": {
+   "sha256_fonte": "5370dc5241fc6b792ab8e3af60a13824e30b50f14b9c94cc01b7365656f96677",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/07/1973."
+  },
+  "759": {
+   "sha256_fonte": "5e054c51c30677de31643c1d0a7dee705d08a75178c659b57fcbb319e15afa17",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 25/07/1973."
+  },
+  "760": {
+   "sha256_fonte": "7b7f2fdc088fb9e2c500f0e7a6540ac942bcbf87e07c7d5ff690a7560a111d69",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 19/07/1973."
+  },
+  "761": {
+   "sha256_fonte": "426e82a5b846db64617c2c2e2f8513530188fc5aeb5d45589cc1c3bdbb6dc7f5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 19/07/1973."
+  },
+  "762": {
+   "sha256_fonte": "d6e4ff4d221a03c2ac67100a1c66addb5d873757ece603d3ed003993951ae741",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/12/1973."
+  },
+  "763": {
+   "sha256_fonte": "8b3043159b2adeee768cf9c82d1f599977b337db99de4ad616078f47282687cb",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/12/1973."
+  },
+  "764": {
+   "sha256_fonte": "282111849050b48859776befd2f191a7489caed1d732c203baa60657069b5025",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/01/1974."
+  },
+  "765": {
+   "sha256_fonte": "19fdbabc8e9ddb03dbd91c1c592b1e14749b874044bb1479010e4de37f5159f0",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 24/12/1973, e o fecho, outra data."
+  },
+  "813": {
+   "sha256_fonte": "a83394fcbee039f1de8c6c194db83616686300e5bcab0420eb7f00c806ea4f6a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 14/04/1980."
+  },
+  "821": {
+   "sha256_fonte": "325ff1ed176374363a8eba480bc668fbcfeb3fd1dad465ca114ee7c8431da54b",
+   "epigrafes_conferidas": [
+    "1486"
+   ],
+   "observacao_numero": "A epígrafe traz \"Lei n. 1486 - A (1485)\"; a ficha do SAPL e o nome do anexo, 1485."
+  },
+  "882": {
+   "sha256_fonte": "c0bcc549c364803f003a6d99779e41d77b9814c7cedf44f2903ae6d65b042fa1",
+   "data": "1975-11-10",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 10/10/1975."
+  },
+  "883": {
+   "sha256_fonte": "2bf1feff89b1e1fcc648aeb5ba6f4c4752ea6c83955801df42b11e061e371b26",
+   "data": "1975-11-10",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 10/10/1975."
+  },
+  "896": {
+   "sha256_fonte": "2c75a9062997b6994cd43b70abc0c710a2330bf7ad92cff5c1b36b07d6ca25c3",
+   "data": "1975-11-17",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 17/10/1975."
+  },
+  "897": {
+   "sha256_fonte": "abfbd34a39649fbedbb66ccad2aa3ba6498e8d98aa16a082c0451e5f2ed2d750",
+   "data": "1975-11-17",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 17/10/1975."
+  },
+  "900": {
+   "sha256_fonte": "5dd9a7648a6861b2ad6600131460babca4626e0354b541d0a480f016440f09ca",
+   "data": "1975-11-21",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 21/10/1975."
+  },
+  "922": {
+   "sha256_fonte": "f5d26fb77290db62ff5c8d9fe7d1feef74e89e09c48a24e947cf03b5b7daaa0d",
+   "epigrafes_conferidas": [
+    "1526-A"
+   ]
+  },
+  "937": {
+   "sha256_fonte": "2e0f32e4c0de98ebb19ee693b78cfa67acf73bc25704a5b80d0179de793c9f4d",
+   "artigo_inicial_conferido": true
+  },
+  "953": {
+   "sha256_fonte": "3ae8cbce30a33bb8376cd731070b135b272ec52bfba03535258ba136f04b91e4",
+   "data": "1976-06-03",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 06/06/1976."
+  },
+  "955": {
+   "sha256_fonte": "fb1d5c2f5d3e82d27dbc1b4d6b7474d66f99d23378d6ef4c88ddcb559a43228d",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 28/06/1976, e o fecho, outra data."
+  },
+  "959": {
+   "sha256_fonte": "8eeccb15c5f6c57d58fff8d6a641871721aa134559d481d7660ff22517fdb337",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 02/07/1976."
+  },
+  "972": {
+   "sha256_fonte": "72ef7404dc9199dc638865fd35d1410011e2ed53a7fea9d7941ef64293d6d494",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/12/1976."
+  },
+  "973": {
+   "sha256_fonte": "d62030682e7039f102fc21bd60baef70da3d7678fd7ab2f2e91ab64c90b693e3",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/12/1976."
+  },
+  "999": {
+   "sha256_fonte": "b959ede6d61cff2005ee7933935345c861ac373d9d9d90aa231d39fbd786d499",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 13/07/1977."
+  },
+  "1000": {
+   "sha256_fonte": "e492d270506e82b5f8b28f5fdecdb2bfad77790326dbedbf757214a8451bf0b8",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/07/1977."
+  },
+  "1001": {
+   "sha256_fonte": "2d374a78f575394c3dc53976428748ad8054611b07498a73d146c6a9df0698db",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 18/07/1977, e o fecho, outra data."
+  },
+  "1003": {
+   "sha256_fonte": "cde19adf87ef1e820950deb6f92bfa90a9f43aeca76310686a1c46bb0048e92f",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 18/07/1977."
+  },
+  "1004": {
+   "sha256_fonte": "98ec0349fc977bee07cb0d8a129fac969305ddfb99328cb0c18b8b6fbd4e057c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 12/08/2017."
+  },
+  "1005": {
+   "sha256_fonte": "16441cdfcadc7afc970e7d91b9d1f840797ccb329a966da36b4d49f3e1ac8aa7",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 18/07/1977."
+  },
+  "1006": {
+   "sha256_fonte": "b3b9dc17ba01421a2c05f810223b1f94778d1d927f82f465573b78d3d9d3889a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/08/1977."
+  },
+  "1007": {
+   "sha256_fonte": "07b9c3963b0b2948257ac3fbf84f8f541e47e4aceea2d2232ea8775aec3c6cfa",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/08/1977."
+  },
+  "1008": {
+   "sha256_fonte": "bfd08a0278f799e48cbaabc2c95da703a6d68d45dee6f7d02dd149c8ad306c51",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 20/09/1977."
+  },
+  "1009": {
+   "sha256_fonte": "2329414bafc80029097550e8de423f692df57621fcf6c3821882c42d03c15b14",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 20/09/1977."
+  },
+  "1010": {
+   "sha256_fonte": "52fe7011f45eb843ea522eba7757e5c3f05d57f512651c9dc57cabda0705864d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 10/10/1977."
+  },
+  "1011": {
+   "sha256_fonte": "0436f0ee7234a39baadcf9a657edf92ff93ee22a5f7d079406a2e970be951a8c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/10/1977."
+  },
+  "1012": {
+   "sha256_fonte": "ff3b02c990a1e82da6c7e0811bb79b91c92a94b33530da090eb47c4763874b6d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/10/1977."
+  },
+  "1013": {
+   "sha256_fonte": "a3a94f3e40c0f01f4ccf632a0226c71194b1fdbf1507e49499d8c9191d4b9d4c",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 27/12/1977, e o fecho, outra data."
+  },
+  "1014": {
+   "sha256_fonte": "69ebb2660613f70f13de2fb4634fb35be524fea755bd2914bc0e25474ab1d7c2",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/12/1977."
+  },
+  "1015": {
+   "sha256_fonte": "6c62f2c0b5640461b6cd77465e4d12e5f80d6e2c3144c3f29d62f6fd02b77e7c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/12/1977."
+  },
+  "1016": {
+   "sha256_fonte": "f2f79de2a6ef78ac052b9c5f44a86feb68fd7d8f1d0d680caf2e060ed92dbdde",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 27/12/1977."
+  },
+  "1017": {
+   "sha256_fonte": "6ca5b3f46b4d842dbe9c4e3b68e288e80d1e4198ab028b97200d77c3ac916f4c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1018": {
+   "sha256_fonte": "6a695e84e06b7182f569d9f3da66cefdb629c8d31f44594c4e241ae55cd1deb4",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1977."
+  },
+  "1019": {
+   "sha256_fonte": "61856017795303ad285addcab73efc174222b05206178d7ac40f224184593a8e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1977."
+  },
+  "1021": {
+   "sha256_fonte": "8f008c85143e74c7742b8623e93da0779a90217efa64e0d11481a5b3a4c9289a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1977."
+  },
+  "1025": {
+   "sha256_fonte": "f6081b6ac673eaa23ae8ac5c64e0fb7d36aa1195fadb8727f075d9d5694f7068",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1026": {
+   "sha256_fonte": "848885c8645f25f6b5a7435d10fd2352d469213d9ef61bbe9c817f01a035016b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1027": {
+   "sha256_fonte": "c0e64fa97e666e576e26909f215b668ea78864b2a9ca5966315140e32f882c72",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1028": {
+   "sha256_fonte": "3ee8ecf6c2028727f673e341cce53456a2e3278683e600bf886c82928b4b5e73",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1029": {
+   "sha256_fonte": "0b78ddc74c94cf958e79520fa26545020246f7818e44b7eea54eb1b39e042342",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 20/12/1977."
+  },
+  "1030": {
+   "sha256_fonte": "c5fcf76f10bc2fae9ae17405b4060c0d87218aa61f4cc903a0f5f4558a4d77f1",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1031": {
+   "sha256_fonte": "7cd08c1437031192d380b18f4110e7055f0608e71501b5713bac3767aedb0af4",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1032": {
+   "sha256_fonte": "6a47ecd94b82bc42a500f6dd502406e530f7cab476e04a90b60f85bc1c7d9f52",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/12/1977."
+  },
+  "1034": {
+   "sha256_fonte": "2c93468209eafb019462b12a3b828b8d0787811702430d13e8da1d4a06c2bcd5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 22/12/1977."
+  },
+  "1038": {
+   "sha256_fonte": "353d8b0f56b2f711f66416e946336e2175fb1352f31f98876800d6fcba119ca3",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 29/12/1977."
+  },
+  "1048": {
+   "sha256_fonte": "ebcc83a8496cb5136d56a64e9ca1befaaa6dadc0a9cc1e8dfbccbf1491b775f9",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 07/07/1981."
+  },
+  "1063": {
+   "sha256_fonte": "9cb9dca5c750e7583d9aeb0f0e9a6896517c1ab2b72319e5fd200643af673b0a",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 04/05/1979, e o fecho, outra data."
+  },
+  "1064": {
+   "sha256_fonte": "526b37b97af63c3a4bb4fe30add7b545eec10f01d160660b7a29cf40d48fde40",
+   "data": "1979-05-04",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 04/04/1979."
+  },
+  "1083": {
+   "sha256_fonte": "e15efe44db6f3a3c4d8e11218892527489e3d8991404dd10941e5711e84240ad",
+   "epigrafes_conferidas": [
+    "1"
+   ]
+  },
+  "1092": {
+   "sha256_fonte": "afae020a7ec6c71fa229beb407a4915a2e3690684f907257f2d1bba7d970bab3",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 13/09/1979."
+  },
+  "1094": {
+   "sha256_fonte": "bc3b530ecbe3762d836a6e0b4957c4ae786ba875cee2e374b653e9bff328995b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/10/1979."
+  },
+  "1095": {
+   "sha256_fonte": "a4e9c3b8494243aeab62a192e5e7b045a65bf332d91c6b59cdcd9adbcaf8e45b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 28/09/1979."
+  },
+  "1096": {
+   "sha256_fonte": "e8de2f7ae70b218ecd438de950b99a9f8613dd8494f6f301fe2cc90652305174",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 28/09/1979."
+  },
+  "1097": {
+   "sha256_fonte": "311d787338e782be7f22362907c4cd74dc390f013f559e708c3c82f1529a53ae",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 28/09/1979."
+  },
+  "1098": {
+   "sha256_fonte": "e400487af00732a002ca8a757d2ff1023c95741432a2891665b314f885140652",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 12/10/1979, e o fecho, outra data."
+  },
+  "1099": {
+   "sha256_fonte": "8bda86d1db1d443f2fe2e408059613a7dd32cf5e15ba9672d4a3ebbd0492a379",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 26/10/1979."
+  },
+  "1100": {
+   "sha256_fonte": "17fe1b630a6a4a15c777bc7d8c7d1a92d65e908383eb8ab7b31df8ba5caec1d8",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/01/1980."
+  },
+  "1101": {
+   "sha256_fonte": "461d59872a334e323cc8a9642f9a2b5d834543b0b450fce410e05f9fee5a96fe",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 29/10/1979."
+  },
+  "1104": {
+   "sha256_fonte": "b0ee6bfef8c8dfd0c37eb163cee08c03465063e24d153df35bddff90d1ea7050",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/11/1979."
+  },
+  "1105": {
+   "sha256_fonte": "38c4093cd3a21bb6d1bc2c2e81a7cbc6ccce136a51a8285abe6f254e1fe12d61",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 19/11/1979."
+  },
+  "1107": {
+   "sha256_fonte": "18eb6f8deb69f72248c4bb8300393e156932f07f1cf294dbddb1e64cb3aa18c5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 14/12/1980."
+  },
+  "1108": {
+   "sha256_fonte": "a286f78b481adec011a85a2d992aacee4818a80a2afa28b6281e08073c12b695",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 19/11/1979, e o fecho, outra data."
+  },
+  "1109": {
+   "sha256_fonte": "652530c9ab4563198d541f195827313a5119360d4a172d087e8d3f9097fce49a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 28/11/1979."
+  },
+  "1110": {
+   "sha256_fonte": "86812a7e90baafd3af98f28143e051d04a30e5dff21df60286e10f90199f25d6",
+   "epigrafes_conferidas": [
+    "1456-A"
+   ]
+  },
+  "1124": {
+   "sha256_fonte": "3df294e7f5d09ac613ee88b9a00b570d71bb718b26c3596a8064408417ccef4f",
+   "data": "1979-12-07",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 04/12/1979."
+  },
+  "1192": {
+   "sha256_fonte": "28cbc1684abab2ae3fcbb876e8e2c94d19c677293574a847343c587f6499141d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 22/08/1983."
+  },
+  "1193": {
+   "sha256_fonte": "68784950db187708546b13ccfb128430b3f9c69567483937aa298e278f42d3de",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 24/06/1983."
+  },
+  "1194": {
+   "sha256_fonte": "9f75d224f6492d4bba557f7313bd7721a78061aab2b7298edb7ca0989870b412",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/07/1983."
+  },
+  "1195": {
+   "sha256_fonte": "6204d15e43353edca8942f67b0263491d42b607b0d87dea9dabd84b7d5c9dc07",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/07/1983."
+  },
+  "1196": {
+   "sha256_fonte": "a552caab7391239b0d4793c3051d7a33d663f774b77ecbf2fe80a09208f25f51",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/07/1983."
+  },
+  "1197": {
+   "sha256_fonte": "a74d9a9da5027a04d5654bfe2eb54a3cec4117c9f0c7d54d563e1dddcf7945ad",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/07/1983."
+  },
+  "1198": {
+   "sha256_fonte": "e5889e4b28948638a2c330ded60543d122a193b6fbc32a12c5db27c27b7432ea",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 25/07/1983."
+  },
+  "1199": {
+   "sha256_fonte": "042b60c293f8f586a7412f4ed75a6ee678503cb49acb5ffd8287db06a9c2e2b8",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 25/07/1983."
+  },
+  "1246": {
+   "sha256_fonte": "55312c730fdb9cb82c72c08e2ce2938127ceaba2a389c7f618f8de50e5d73e4b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/11/1984."
+  },
+  "1247": {
+   "sha256_fonte": "9b0e77ea61136c20fda778d0659341bfa8c4c0da14be6572964148730342e1ae",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/11/1984."
+  },
+  "1248": {
+   "sha256_fonte": "b29a3e9481f503a197bfb04cb595c7fac6ca256d1e5936647d9312925d49b7dd",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/11/1984."
+  },
+  "1258": {
+   "sha256_fonte": "94d1d07be450f34a2c11f728f25aa1f76e3bbc63749636a0768a38d57ce4afa8",
+   "data": "1984-12-11",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 07/12/1984."
+  },
+  "1331": {
+   "sha256_fonte": "e9288c515daa2af739670d1e1a30f9705a07837f305e40981851661c970cb177",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 23/12/1985."
+  },
+  "1332": {
+   "sha256_fonte": "844eadf821e1d0ccf8352e74d0664b4af9b6bbeb399bf09edc76a4e05cfed4ed",
+   "data": "1985-12-23",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 18/12/1985."
+  },
+  "1336": {
+   "sha256_fonte": "f872db92032c9e82989dcaa496dee0c1ed7c04b9645bb0f60dc2ab4293491dee",
+   "data": "1986-06-12",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/03/1986."
+  },
+  "1343": {
+   "sha256_fonte": "89374abff0dc042de8ecf9d9f9a1cddf9054eb21a62bc5519f3bd6b1f5340348",
+   "data": "1986-07-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/04/1986."
+  },
+  "1360": {
+   "sha256_fonte": "62707b99d9a405de9a8161e5ee860509e6dbaef93768aeb8e89d4c5c50eea6d7",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 12/09/1994, e o fecho, outra data."
+  },
+  "1362": {
+   "sha256_fonte": "ece389457fbf10260b1b2d8b31a04f838d8082861615da965a25210f64112fc7",
+   "data": "1986-10-07",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 07/09/1986."
+  },
+  "1363": {
+   "sha256_fonte": "d4e5301caf0a097eb49cf906e49bf8d6fb28f2aafda3d67523a12534951d7ce5",
+   "data": "1986-10-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/12/1986."
+  },
+  "1364": {
+   "sha256_fonte": "c3390dca040022c87e9d8385b67ae0006255494a66f955015ce73900ca8febf5",
+   "data": "1986-10-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/12/1986."
+  },
+  "1438": {
+   "sha256_fonte": "130793f0b0fbd3364886d375e6f2dbbf6a8382d5233bdd9e38ae680720ba35f9",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/01/1988."
+  },
+  "1440": {
+   "sha256_fonte": "2df39c52ad547407e9f25dbc682767c03f0b3b8368bda70603775e9bcf8d1c07",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/01/1988."
+  },
+  "1441": {
+   "sha256_fonte": "0fbd0b44fd097fb2806fa4ac5ed3f4ce8de23899163ee6e86b79f0512ec1649b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/01/1988."
+  },
+  "1445": {
+   "sha256_fonte": "4f8458c1d25cd29cad748452dae7b4e9f9faa0d2ea1aa3f60d322489d6113d31",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 09/02/1988."
+  },
+  "1450": {
+   "sha256_fonte": "e9c08ccfbf56b455de8f417ad53fede0cb34f08ece5606197a1bdc1f1fbc6d6d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/04/1988."
+  },
+  "1451": {
+   "sha256_fonte": "4a2b5f24333338b9591c427467d0ce91995d01deb9969e3e3ecde84d5f34b2a6",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/04/1988."
+  },
+  "1452": {
+   "sha256_fonte": "00a9ab5ed43b20bb0d6f855b46790b55da3392132f9ac00e9b1454e6391eec1f",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/04/1988."
+  },
+  "1468": {
+   "sha256_fonte": "3880cce4b8d42c34ecfb3a57cfb78fea7b4b66a40ca432971da991bd1762cc26",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1469": {
+   "sha256_fonte": "6cd924bbc2dca534e9fe3c01c7fcdb0b33af2609ab75ee0d130ba7b6531de481",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1470": {
+   "sha256_fonte": "ec8935e748d40b19ed1c210aa467c35eebb62f574d07f8c81f3506aedc5ce935",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1471": {
+   "sha256_fonte": "784eca22544cafa5e735450dee33219a4e791b52308041dbba257ab85a1cee56",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1472": {
+   "sha256_fonte": "44900ee5fa9bfe223f0582e03f3b2e56d099dd5a3a9837b9e4ec73e88ae7177e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1473": {
+   "sha256_fonte": "8da271628c4d97aabfa933dc0d84b72d3da594bc64b9a456bf0ffe4a084c7b7a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1474": {
+   "sha256_fonte": "5f016117a138404c2b3b62f1b1dcc5bc3408ddbd4d41269a64ed665a973e7c86",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1475": {
+   "sha256_fonte": "6571fb6bc33369a2610ff76f6e760096562e96a850e47f48026eacbe9dbf36a2",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1476": {
+   "sha256_fonte": "c587a7ebcb0cc0a41de13a65fc9aed0a6f21832b9092b4efe6038abe540a777a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 05/10/1988."
+  },
+  "1477": {
+   "sha256_fonte": "65ed5ae93bb376a5518a7552c74df409cad31797a7768cec1e317f2b448f2dbc",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/10/1988."
+  },
+  "1478": {
+   "sha256_fonte": "b6af2b42c08469e70a4afa1d5b7bf68fb7723b4ef3a578b50355041dc139c8e7",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/10/1988."
+  },
+  "1479": {
+   "sha256_fonte": "b13e4289203e612b4e58e65f96c1e031ace9a78918fee1eda556d4ae3ad83b63",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/10/1988."
+  },
+  "1564": {
+   "sha256_fonte": "b1f5146b104335c6826649c8b0aa804c0c2e5a5c16553622ff437aaf117ec50f",
+   "retida": "mesmo texto da ficha 5509, que traz também o Diário em que saiu"
+  },
+  "1590": {
+   "sha256_fonte": "b94efa4dc9d11956b952a0a944e0ff99f002b924e74287c3a5be9815f97a7cee",
+   "data": "1991-09-03",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 03/08/1991."
+  },
+  "1593": {
+   "sha256_fonte": "d1b8abe76783244e53ea8e59d7d1bcb7ec632d4327142044b0ae393faf5af8b1",
+   "data": "1991-09-11",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 11/03/1991."
+  },
+  "1595": {
+   "sha256_fonte": "f04c80209ac966abbc8e4f018b7c7b66f6fd163b6b7308cf32e5525aaec9c59d",
+   "data": "1991-09-17",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 12/09/1991."
+  },
+  "1663": {
+   "sha256_fonte": "70b2f7dc5528d1bb072c3f57fc227a859461ea231493a3347a31a7ca900c856d",
+   "data": "1992-12-02",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/12/1992."
+  },
+  "1746": {
+   "sha256_fonte": "f62de935000ac7cd8800ba445b3a8817b2454a6030afc690be48a6ef124d41b5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 20/06/1994."
+  },
+  "1750": {
+   "sha256_fonte": "c2fa6c13260da6967df25dc170abe0066c7d5f20845f6b7196cbdf4d67055383",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 08/07/1994."
+  },
+  "1758": {
+   "sha256_fonte": "b9a948b96af1d310dcea0321169fdb1103e825f9dc44dc39efd8f50cf68e6842",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/09/1994."
+  },
+  "1789": {
+   "sha256_fonte": "58a4bc4fe1e221b0dc3c7666d2abf0b1f62f9cc94e38bdab6dbc462373e6e856",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 09/06/1995."
+  },
+  "1827": {
+   "sha256_fonte": "68600641fe583905819b960c926dd1db496570f155dd0ec4fd14789761782b23",
+   "data": "1995-12-28",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 29/12/1995."
+  },
+  "1849": {
+   "sha256_fonte": "8885eb35d1f7aa740f5f5e56ec95f89248bdfd9a8886d5f87a7252a899715704",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/07/1996."
+  },
+  "1850": {
+   "sha256_fonte": "76f44f3719f9903935108499dc3602d8607d50a497498b5e6a642dfbda5a38b2",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/07/1996."
+  },
+  "1859": {
+   "sha256_fonte": "b33bd788a42a0e669da6afeda72a9c87a63a54d5e8b50f663b8dc71f95c2773c",
+   "data": "1996-09-30",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 30/10/1996."
+  },
+  "1891": {
+   "sha256_fonte": "dfe311700ce99e7051ae8275a423f3059b9357e81bb5ed25abb971b05656e40c",
+   "data": "2020-01-20",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 17/01/2020."
+  },
+  "2103": {
+   "sha256_fonte": "a6608184b7923194b436853ab38904c971a037acbe04e9d9c6fb067870ddb65a",
+   "data": "2020-10-20",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/10/2020."
+  },
+  "2104": {
+   "sha256_fonte": "9c91b316b98d3bfe8622a1353bdcc8e3b5644ab83750fc9be6931d115334d8d2",
+   "data": "2020-10-21",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/10/2020."
+  },
+  "2598": {
+   "sha256_fonte": "6f483ca46c08366c345dd15a8c3149528eaf3f5d7380e77a8098bed517a3eca6",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 22/01/2008."
+  },
+  "2759": {
+   "sha256_fonte": "06d93252c4f5ef4e479f5396c0f570026d02557fa364683303f8de3d05399337",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 22/01/2007."
+  },
+  "2859": {
+   "sha256_fonte": "fa428237cd0f0e808bb88e7d4596bb45a89b9363ad4d57b446be1956eb754f1c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 15/05/2007."
+  },
+  "2863": {
+   "sha256_fonte": "7caf4c6ce56c485a478666cd3b94a32c0fe57f0cd40f7173ee48e12f936d0225",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 18/05/2007."
+  },
+  "2865": {
+   "sha256_fonte": "39eecbb03f233c5c43eba9a5ffc78cf4858387e66cc54e5b9c9d69dd6c38d19e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 24/05/2007."
+  },
+  "2866": {
+   "sha256_fonte": "cf03cad93e96040236970c92f5402a04ee0db40809a03ff5a074a92ed3902bfa",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/05/2007."
+  },
+  "2878": {
+   "sha256_fonte": "b5bb59426224a832a5fe74c63f81d0986adf63e7ad5f6fa19b65f44adb2c2be9",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 27/06/2007."
+  },
+  "2879": {
+   "sha256_fonte": "62fbb5188d1c51359c5d8359ad4a036449ac59e298578187b3aea4c840aa9c75",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 22/01/2008."
+  },
+  "2887": {
+   "sha256_fonte": "8db279bf572c69008a8d3833bad582ebdc410ddbe7e830a41048a04cb2a3c168",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 03/08/2007."
+  },
+  "2888": {
+   "sha256_fonte": "a628d8cf7f735cc355ed27317754ec1f8489ecb429666df7a764708c59537e35",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 10/08/2007."
+  },
+  "2898": {
+   "sha256_fonte": "e63bd37c2f98eaf02a4c6b20327421fd16c085eb66155b8c9be0ed79243efbb1",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 17/08/2007."
+  },
+  "2899": {
+   "sha256_fonte": "42dd197ba22bbd70eea26ab85e3820f2ee38194c04da6810ec08d56294371475",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/08/2007."
+  },
+  "2900": {
+   "sha256_fonte": "1994230c248b1bb935711d2d79b92f988af1b52844ba9e3edb2c613df125eb98",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 21/08/2007."
+  },
+  "3009": {
+   "sha256_fonte": "ed657f4a98da1b08e7b2c95db12902ad8d65c356419c84be0a63866216cc386a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/04/2010."
+  },
+  "3035": {
+   "sha256_fonte": "f16eb0e55278aef2abfa8aebce98fdb841b3782de3727099783992210704f787",
+   "situacao": "Declarada inconstitucional na ADI nº 2012.000671-7"
+  },
+  "3165": {
+   "sha256_fonte": "cd7dfc78488ba76a8d19a197b81f5d38fdcd201cc7edde3e97dbb64a1b529641",
+   "data": "1948-03-16",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 18/03/1948."
+  },
+  "3178": {
+   "sha256_fonte": "8a58f875cd4ef0516118c40fbe2da4c37e22244b98b1aa4f2bc88e6668cf01a2",
+   "data": "1950-01-13",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 07/01/1950."
+  },
+  "3248": {
+   "sha256_fonte": "c6cc570fb2638eede129ca777f8a232806b0d3377cf3930d6b52bac5610a4745",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 31/07/1948."
+  },
+  "3253": {
+   "sha256_fonte": "5adf217432b7e9e41d6f6068c76421a5de151fcb628a0828642711c4eea58d2d",
+   "data": "1950-06-26",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 26/05/1950."
+  },
+  "3262": {
+   "sha256_fonte": "9cf24f21a8ae0b5745e5d6d3d6047f3efb20b2858f91f3826af739eff04d481f",
+   "data": "1948-08-05",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 03/08/1948."
+  },
+  "3332": {
+   "sha256_fonte": "ca7b8099fed735f574fc4159b928be528a64724ed6eeee9e70471b221f1aa5fa",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 16/12/1948."
+  },
+  "3363": {
+   "sha256_fonte": "b45d69a3d6570c7ac86310e503419b68db4f80fc59f2c7fc50582f5350041777",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1956."
+  },
+  "3365": {
+   "sha256_fonte": "823e6ec7f9b21329f2ffbb23bb5fdbd10dd69e0a5ce1637956aa2abd3f553b87",
+   "data": "1953-11-13",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 15/11/1953."
+  },
+  "3378": {
+   "sha256_fonte": "b2ac235c613ce76cb3504b7cf4d4421abaa7ffc3ceca4996a848b330bca9c852",
+   "data": "1958-06-30",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 30/08/1958."
+  },
+  "3401": {
+   "sha256_fonte": "1f98c003bc6a3c208c5dfc4dff5859bafcbac46b1947d2e3f14de7fd2a627a44",
+   "data": "1953-12-05",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 25/12/1953."
+  },
+  "3437": {
+   "sha256_fonte": "dcdcbb744984c0263d97fc552596da846fa1a3500f9b568114617468909676e0",
+   "data": "1958-08-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 09/08/1958."
+  },
+  "3445": {
+   "sha256_fonte": "4e7133c9358586587bdf41d65d68502caec87c886d5d4612320353b775611a5a",
+   "data": "1959-09-25",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 01/09/1959."
+  },
+  "3456": {
+   "sha256_fonte": "1948a94813721357f1b411777df02d03c8992f946a28aee0ccb5f81641cbb872",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 22/09/1959."
+  },
+  "3480": {
+   "sha256_fonte": "b8a77c54c22ffc6ab07ae49ed2ae6a9dfeb3d6f4fd412714986e9014d97105d5",
+   "data": "1957-11-13",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 13/12/1957."
+  },
+  "3482": {
+   "sha256_fonte": "cadd846f3dd75b95bc9676c02c3fbc65678f7cd8ed7f406f327cab1f76fcdd49",
+   "data": "1957-11-16",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 16/12/1957."
+  },
+  "3503": {
+   "sha256_fonte": "b024bbce4a0337a19155d3e89d9aaf03d122bda49860a6c3b5b39e16efa6b8d0",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 24/11/1956."
+  },
+  "3552": {
+   "sha256_fonte": "3d114e28d5f932e388f1106de2d85b6645bd3c6428f53731e14ac7681dbbaee7",
+   "observacao_data": "Data da ficha do SAPL; a epígrafe traz 01/09/1969, e o fecho, outra data."
+  },
+  "3574": {
+   "sha256_fonte": "e7887ccd9a6f0060853f7767907862bd7e816154c430d9ca5aeab523a434d414",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 26/12/1968."
+  },
+  "3588": {
+   "sha256_fonte": "16cadaae798bea670b2b29bc7c4b9c86a95b5dc580cd28c77ee41e3d46fbc15a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 07/12/1967."
+  },
+  "3596": {
+   "sha256_fonte": "a4360a8f4eef4f7d9889762e9ca593c4a4f7289f7633e8cfdea35379f3634d39",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 28/09/1965."
+  },
+  "3626": {
+   "sha256_fonte": "980dd39fa30d8def2ace0114fcbaea427313c5f1394f4b6ea92c74ddacea2d97",
+   "epigrafes_conferidas": [
+    "1043"
+   ]
+  },
+  "3630": {
+   "sha256_fonte": "0b17cc18ca9280c8895ba2be3395e548c0cd1a274f14da23ec9c3440f5100ed7",
+   "data": "1968-12-18",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 04/09/1968."
+  },
+  "3653": {
+   "sha256_fonte": "acbdabeb1c2fdd75238ede6d5f3db7beb95b2334afbe57d06eac47f5ad0568e6",
+   "data": "1981-10-26",
+   "observacao_data": "Data da epígrafe, que cabe na sequência das leis; a ficha do SAPL traz 03/01/1981."
+  },
+  "3657": {
+   "sha256_fonte": "a6ffd02ef8535e53d22f644526e2c3569b0f8b8ba4e225fb91682a8cb5b4bad5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 13/05/1978."
+  },
+  "3707": {
+   "sha256_fonte": "d14def121514c3235f37b203ec41b32de890cba7309ed4f262050b906dba0713",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 02/11/1981."
+  },
+  "3714": {
+   "sha256_fonte": "695533690f952693217c3db9ac79ee6ffeb3b5052e03724db082bacd23e0a99b",
+   "data": "1978-08-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 28/07/1978."
+  },
+  "3727": {
+   "sha256_fonte": "6735122d49451f34e255ab69b918978334f66f33f3f4a86dc0bef8840527d0f1",
+   "data": "1978-10-16",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 10/10/1978."
+  },
+  "3781": {
+   "sha256_fonte": "50dee9444719d7ea8717ef0a2f2eff2c18e75b346e2dcbdca92b5b3309fc8954",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 02/04/1989."
+  },
+  "3836": {
+   "sha256_fonte": "8a2ff43b2fd5f0b239ed071aa8d458e09b7c28ec46c0ebcd9baa46c765921d02",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 12/01/1998."
+  },
+  "3840": {
+   "sha256_fonte": "864a7df389b508eec83a5aed7ebef0d57cfb658363edb6c37c8934f16cdded73",
+   "data": "1999-01-11",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 13/01/1999."
+  },
+  "3870": {
+   "sha256_fonte": "5d93066a524812343a786c7a0a4487d935a98cad905bb30de66f94c8f08e5535",
+   "data": "2007-05-08",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 18/05/2007."
+  },
+  "3921": {
+   "sha256_fonte": "2ff194d1b334a7de83070d74224b6cd1b369a0257376dc96ee7ae0db3b99577e",
+   "data": "2009-12-04",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 01/12/2009."
+  },
+  "3982": {
+   "sha256_fonte": "12c6f7aa7ac5f2c456d7065f5fab7a88ec4d1250d27f508b000350f047a1ed9a",
+   "data": "2001-09-25",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 25/03/2001."
+  },
+  "4043": {
+   "sha256_fonte": "d9fbeb23713fb8ba52cd485f9480fd360f426d42450d01752b2d719f71b0403e",
+   "situacao": "Declarada inconstitucional na ADI nº 2010.002535-7"
+  },
+  "4048": {
+   "sha256_fonte": "64bbe148df577de075c60fb3cb11a796fcd58acdedae7b7eef4253f3b2205de0",
+   "data": "2001-12-14",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 14/11/2001."
+  },
+  "4069": {
+   "sha256_fonte": "d443a46e6b0a3f20bbae4243bf4e1f2bc1f0f027342d5b20bb7c287300813e5f",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/12/2002."
+  },
+  "4070": {
+   "sha256_fonte": "c106b4c042a166efda8ac434dc08886c2bcb41cb9379745211184544e7970ea4",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4071": {
+   "sha256_fonte": "6d46fe15c49d1d43dabc9ae5d86919b1fb40203bf872ce351e781a79ba3b7d27",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4073": {
+   "sha256_fonte": "cbab562a7f1b10f8a6947f94815393371f499a3e7843c8ffa59035fd1bcb2663",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4074": {
+   "sha256_fonte": "ac7073b1d03b849c472e7035dab597d0af8f31122e97ad5ee065d8540703582e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4076": {
+   "sha256_fonte": "6c036250a56783c5a2b0e64d2c039d0cefcfaf07b0c167deef53539f0dd0e4fb",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4077": {
+   "sha256_fonte": "9d7afe6cc674250ab66a458b81d9d4a2a7f24f93b1e8a5a0e8f78a108181f35e",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4078": {
+   "sha256_fonte": "79ec88455ee13a7767f755677a2c772880b254a58207c7d738c0f5745479022a",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4080": {
+   "sha256_fonte": "b9fa885b639f3175d660e3944585d2cd4125ad2a4ccbe8f3a0276ad4a176b5fd",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/12/2002."
+  },
+  "4081": {
+   "sha256_fonte": "df91be135354419b1c723ded3cfbb39024320385d1ec253d1683e009f4f44653",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/12/2002."
+  },
+  "4153": {
+   "sha256_fonte": "e81583996dbf97fcabdf63f3e5fb34514f5b03301261ffc8a45dae6a7567f388",
+   "data": "2004-03-17",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 07/03/2004."
+  },
+  "4214": {
+   "sha256_fonte": "18557751a156fe92dfa584f93dff258f380662cb17cc93b74f874bf6ab0eda8b",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 02/09/2005."
+  },
+  "4222": {
+   "sha256_fonte": "1ff940810f9162c7b604ccd619fe838b59e303819c7e60e02b326ef5ce849836",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 01/05/2004."
+  },
+  "4322": {
+   "sha256_fonte": "75c75a095fa97b39ffa2b6d40f531d2621dc8b7b7f85981f3737802a2bb55200",
+   "data": "2006-06-07",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 12/06/2006."
+  },
+  "4509": {
+   "sha256_fonte": "44313a4e81c0b67aebbeb2272a630d7267686aeb35fca8ef4e2e7a8002dc803c",
+   "situacao": "Declarada inconstitucional na ADI nº 4001705-89.2014.8.04.0000"
+  },
+  "4590": {
+   "sha256_fonte": "2d6e1c19ee4c2ff830c6c554601b8afc7642ca490c4a4ba30a0a340a5eebf2dc",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 13/07/2004."
+  },
+  "4742": {
+   "sha256_fonte": "d037cd8a75499a899b626ead23dc5211c89fa76779f6d28a3dfbb31ad265f57d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 11/06/2008."
+  },
+  "4745": {
+   "sha256_fonte": "ea23fd4cd445ed14e28b1b524a375a05cd8edfbf41aaa4cd1bead09766f05198",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/06/2008."
+  },
+  "4746": {
+   "sha256_fonte": "42f897920791eea3a4a2642d1c08f0b3609537f8ad6ccb13f2f34f6bb6d7a905",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/06/2008."
+  },
+  "4747": {
+   "sha256_fonte": "dd1f34c452199c93abaf9a21d1b7035ebf97bdcd1c324b58a6a642b724e58e45",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 16/06/2008."
+  },
+  "4748": {
+   "sha256_fonte": "d8d4a0f2e72bcbb86bdd75d5789caf6172a6d956b169e68b1bcee282c68db4d0",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 25/06/2008."
+  },
+  "4764": {
+   "sha256_fonte": "afc18c22b3a956e48cb55e52ad4c171bcba85384ba35024659160e0caf308689",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 04/07/2008."
+  },
+  "4772": {
+   "sha256_fonte": "873624d73ec725a0ecba0091ec888ac579f10f4eb0114c54352782867d723f87",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 23/07/2008."
+  },
+  "4787": {
+   "sha256_fonte": "ad78d352f167fd31b81d09df3a9d7ddacdfcd3c3172488c26c45a88866092a42",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 03/09/2008."
+  },
   "4812": {
    "sha256_fonte": "b327625fc0bb03151749f16887aa91a3da882dae2d35e91d4ea975d42d45d5bd",
    "epigrafes_conferidas": [
     "101"
    ]
+  },
+  "4857": {
+   "sha256_fonte": "d1849390aa9132fd42dba71d45216f94eeba10bb110212dded37514381d80e82",
+   "situacao": "Declarada inconstitucional na ADI nº 4001027-45.2012.8.04.0000"
+  },
+  "4870": {
+   "sha256_fonte": "17056124f3285afd04b564d4d68bf77d6e6cc446a2f2b0e9745357e3514de008",
+   "data": "2011-07-04",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 04/04/2011."
+  },
+  "4946": {
+   "sha256_fonte": "9d770ae83f0fb731678975fba27c146993aa58595508f5f83bb087d14efdc724",
+   "data": "2011-11-01",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 09/11/2011."
+  },
+  "5166": {
+   "sha256_fonte": "31c959503678652354b299d390f8135052f93c0442ed8e7756c3a4ae3a9f8fbb",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 17/11/2010."
+  },
+  "5171": {
+   "sha256_fonte": "60e266a2a6522784ee96ef21b5e26d506e25387aec36ae8c5f3d5d969b6abb19",
+   "situacao": "Declarada inconstitucional na ADI nº 2011.003144-9"
+  },
+  "5177": {
+   "sha256_fonte": "6406ce2ffa0fcc00331ab3cee7fb5e1f2edb4fe20b8add26a4ef8430252d3186",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 18/02/2009."
+  },
+  "5233": {
+   "sha256_fonte": "d3a45e77e96e932ac679195075d70b7be87c5600ab6ef66d6343fab98643174c",
+   "situacao": "Declarada inconstitucional na ADI nº 2011.002641-7"
+  },
+  "5240": {
+   "sha256_fonte": "670ef389f672b6788ca87bcc4ef6f85dc41aa78e8ed4555ba01891369e3eb173",
+   "situacao": "Declarada inconstitucional na ADI nº 2011.002341-1"
+  },
+  "5295": {
+   "sha256_fonte": "637989490b89ce160269a66e7ab0013071ad02e4b43ee170bddc46d0703db75f",
+   "situacao": "Declarada inconstitucional na ADI nº 4001704-07.2014.8.04.0000"
+  },
+  "5310": {
+   "sha256_fonte": "fdefbd8ee45823de092299ba12d70e13acdebaa6d32fd6b25a66efb1df59067d",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 06/05/2011."
+  },
+  "5318": {
+   "sha256_fonte": "b239f89b032f86dfc809150eb9286add8817dcd52827d78a6179951604ba1351",
+   "situacao": "Declarada inconstitucional na ADI nº 0007921-42.2011.8.04.0000"
+  },
+  "5320": {
+   "sha256_fonte": "69bdd96f8f144373575245e5dc23f4c51238035dcc3ca4ec7b2b13a64fcbe9bc",
+   "situacao": "Declarada inconstitucional na ADI nº 2011.006749-9"
+  },
+  "5372": {
+   "sha256_fonte": "f7e1e6f38fc343904320b04781c01ef6def4f21a595ec32b17a7e20bbfdc21d5",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 09/01/2013."
+  },
+  "5398": {
+   "sha256_fonte": "226a55521ad542293ccbc61dd6e9a9944a8097591f0b4e325a47ff17ee4d1ffa",
+   "situacao": "Declarada inconstitucional na ADI nº 4001704-07.2014.8.04.0000"
+  },
+  "5406": {
+   "sha256_fonte": "55c5065c2c8f47557659058d8e7e3a7d56f3a1507ad560456b0c7a95a5771b9f",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 08/05/2014."
+  },
+  "5407": {
+   "sha256_fonte": "67c75c62553668b30108d1f356e70e2a1c26d84068df5bca1f4250816fc78844",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 08/05/2014."
+  },
+  "5509": {
+   "sha256_fonte": "7ce4dc0083a2a74e91965f31164ce2c80cce1c7829a34af94374f9353ab237f2",
+   "artigo_inicial_conferido": true
+  },
+  "5545": {
+   "sha256_fonte": "aadc08c57f7c31226a545e605a704cdb9557f1f99cdf884f2e29c9d9e2b45b4c",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 29/05/2008."
+  },
+  "5546": {
+   "sha256_fonte": "e1cb75510a560ecd4cb70d3c6859df8506b3ae404191ed7bfab49c3f0737efb6",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 29/05/2008."
+  },
+  "5548": {
+   "sha256_fonte": "8b1cb33547f06a2c8f8fef29cbc34eef26006bfe119af938d3077bbb67e97785",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 09/09/2008."
+  },
+  "5555": {
+   "sha256_fonte": "395b9755a50adbea6afc841334623695bdabc29cf322025669bdbd40050996b2",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 30/12/2008."
+  },
+  "5625": {
+   "sha256_fonte": "cdb12e09b196f15820d9572a549cdc3b103a906574a67f9222755f6d1e189568",
+   "data": "2002-05-28",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 08/05/2002."
+  },
+  "5636": {
+   "sha256_fonte": "1b21e864c22c66a1968e3f26a2e6ab4fccd66883270b7c86e315441ac0791cfc",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 11/11/2002."
+  },
+  "5718": {
+   "sha256_fonte": "0bd8abc1873ef59c6b920076ab25df7bf4b7be8e74c46ede304bc5d3a7cf7902",
+   "observacao_data": "Data da ficha do SAPL e do fecho; a epígrafe traz 01/12/2004."
+  },
+  "6593": {
+   "sha256_fonte": "8c2ad976d6e8efd78366db6978fea7696f740f1cd846c40c3294efe74e830daf",
+   "epigrafes_conferidas": [
+    "115"
+   ]
+  },
+  "6807": {
+   "sha256_fonte": "8b73f87df2b90814d4bb6f0d95fb3f8673316eae37efd3c6e0cb806ea92b3590",
+   "epigrafes_conferidas": [
+    "70"
+   ]
+  },
+  "6859": {
+   "sha256_fonte": "81504f83094200aafdcf78cc283ba9d6c3d969cfd785bdd8a5daac2d6a19c021",
+   "data": "2022-12-22",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 23/12/2022."
+  },
+  "6861": {
+   "sha256_fonte": "8e15c7f94752c7a054a0b778ff766ab7db7b0b3ea9692bfc1ebf4da567633e72",
+   "data": "2022-12-12",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 02/12/2022."
+  },
+  "7204": {
+   "sha256_fonte": "410aa94da72f7b48e17a3bc4f70a612adbb6a3915bde00699ca28ece0ca8f621",
+   "data": "2023-12-19",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 18/12/2023."
+  },
+  "7205": {
+   "sha256_fonte": "b897c4859270140aec06b358725f972df5ed7b117529fd34385d5ac9c2bbfaaa",
+   "data": "2023-12-19",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 18/12/2023."
+  },
+  "7417": {
+   "sha256_fonte": "cc32327fba77323e1a80d98e3ff2f40b4e4bd1b42a9208748aee3e9884e5073e",
+   "data": "2024-04-23",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/04/2024."
+  },
+  "7498": {
+   "sha256_fonte": "4118aab5216de8e9b2644874ddc77cc9f6057867c80b0a60e416f5fd3e68b0d9",
+   "data": "2024-07-23",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 16/07/2024."
+  },
+  "7499": {
+   "sha256_fonte": "2b8a31a45c4738ec7009eee9ddaceb7517cb98be28c3be9f2a11ecc4e650548e",
+   "data": "2024-07-23",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 16/07/2024."
+  },
+  "7515": {
+   "sha256_fonte": "59b9de44c60a5366fde5352f8dcedde9b2cc38deaf5acc72b7839a829968176d",
+   "artigo_inicial_conferido": true
+  },
+  "7990": {
+   "sha256_fonte": "ac2ac352cd01a3fd4b168906c5709ce2db6e7b13297346c57877c3141f2070ce",
+   "data": "2025-05-28",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 28/03/2025."
+  },
+  "7991": {
+   "sha256_fonte": "3c9bc6c354f7014b0a527eabaa4f487a251487580d3be87b01820858127a3aee",
+   "data": "2025-06-02",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 26/05/2025."
+  },
+  "8037": {
+   "sha256_fonte": "b521fe8cfa1c411e6f751592bbd73874bd83eaf6a7d29b523fd1f1d25e19e3c3",
+   "data": "2025-08-25",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 17/07/2025."
+  },
+  "8038": {
+   "sha256_fonte": "f70d7857b4dae984871cc9080bb7e07c6329bfadc3da190e1ebf66d5e96c543f",
+   "data": "2025-08-25",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 17/07/2025."
+  },
+  "8039": {
+   "sha256_fonte": "6d5f1dfd62a6417e3c2bcc2d2dd4621762a8803734904c24051b88ac3a068836",
+   "data": "2025-08-29",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 29/07/2025."
+  },
+  "9451": {
+   "sha256_fonte": "efa7262866bb4a2b5877bfc6cfb7cc1d9e62f2a0599ec1f8dfbe014dd448a318",
+   "data": "2026-06-23",
+   "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/06/2026."
   }
  }
 }

@@ -1,0 +1,42 @@
+---
+titulo: "Lei Ordinária nº 494, de 16 de setembro de 1999"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "494"
+data: "1999-09-16"
+ementa: "DÁ o nome de JOÃO ANTÔNIO DA SILVA ao Centro de Saúde da Comunidade Cidade de Deus, Rua São Bernardo, s/nº, Cidade Nova, Zona Norte de Manaus."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara na primeira página do PDF anexado no SAPL; a página seguinte, digitalização do original ou do Diário Oficial, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/3930"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1999/3930/lei_n_494_de_16_set_1999.pdf"
+sha256_fonte: "8508b130d60c861b6077374eb7677e9f88d44a87b5cf9cb78ab9e8c5ab69c7cc"
+sha256_texto: "d4de96e6645967959fce7f33a5b592f06c0484d663cf43cb92efbe326634877a"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 494, de 16 de setembro de 1999
+
+LEI N. 494, DE 16 DE SETEMBRO DE 1999. (DOE 20.09.1999 – N. 29.253, ANO CV)
+
+DÁ o nome de JOÃO ANTÔNIO DA SILVA ao Centro de Saúde da Comunidade Cidade de Deus, Rua São Bernardo, s/nº, Cidade Nova, Zona Norte de Manaus.
+
+O PREFEITO MUNICIPAL DE MANAUS no uso das atribuições que lhe são conferidas pelo artigo 80, inciso IV, da Lei Orgânica do Município.
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a presente
+
+LEI:
+
+**Art. 1.º** O Prédio do Centro de Saúde da Comunidade Cidade de Deus, Rua São Bernardo, s/nº, Cidade Nova, Zona Norte de Manaus, vinculado à Secretaria Municipal de Saúde, será denominado Centro de Saúde João Antônio da Silva.
+
+**Art. 2.º** A Prefeitura Municipal de Manaus adotará todas as providências necessárias para a execução desta legislação, sobre tudo no tocante a sinalização.
+
+**Art. 3.º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Manaus, 16 de setembro de 1999.
+
+ALFREDO PEREIRA DO NASCIMENTO Prefeito Municipal de Manaus
+
+Este texto não substitui o publicado no DOE de 20.09.1999 – Edição n. 29.253, Ano CV.
+

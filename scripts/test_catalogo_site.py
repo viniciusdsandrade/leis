@@ -396,6 +396,8 @@ class Geracao(unittest.TestCase):
         self.assertFalse(marca(revogada=None, forca_legal_fonte="[]"))
         self.assertFalse(marca(revogada=False, forca_legal_fonte='["NotInForce"]'))  # exceção conferida à mão
         self.assertTrue(marca(revogada=True))
+        self.assertTrue(marca(situacao="Declarada inconstitucional na ADI nº 0803621-42.2020.8.20.0000"))
+        self.assertFalse(marca(situacao="Declarada parcialmente inconstitucional na ADI nº 1"))
 
     def test_escopo_e_saida_ocupada(self):
         estado = gerar(self.repo, os.path.join(self.tmp, "escopo"), "--escopo", "federal/leis-ordinarias/")

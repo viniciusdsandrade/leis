@@ -153,11 +153,14 @@ def riscar(corpo, palavras, cabecalho=""):
 
     `palavras`: as de palavras_do_pdf, dos mesmos PDF e texto; `cabecalho`: o da página, que o Markdown não tem, em minúsculas
     e sem espaços. RuntimeError quando mais de 2% dos pedaços riscados (e mais de
-    dois) não são achados no corpo: o risco no lugar errado esconderia o texto vigente."""
+    dois) não são achados no corpo: o risco no lugar errado esconderia o texto vigente. A norma riscada por inteiro (a Lei 6.531/2015 de
+    Natal, declarada inconstitucional) fica sem as marcas: nela o risco não distingue mais nada, e a situação vai no cabeçalho."""
     if not palavras:
         return corpo
     do_pdf = [(pedaco.lower(), risco) for texto, risco in palavras for pedaco in PEDACO.findall(texto)]
     do_pdf = _sem_cabecalho(do_pdf, cabecalho)
+    if len(do_pdf) > 100 and sum(risco for _, risco in do_pdf) > 0.85 * len(do_pdf):
+        return corpo
     no_corpo = list(PEDACO.finditer(corpo))
     listas = [p for p, _ in do_pdf], [m.group().lower() for m in no_corpo]
     pares = _juntar_soltos(_alinhar(*listas), *listas)

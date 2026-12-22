@@ -1,0 +1,48 @@
+---
+titulo: "Lei Ordinária nº 979, de 04 de julho de 1967"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "979"
+data: "1967-07-04"
+ementa: "REGULAMENTA o pagamento de Auxílio-Natalidade e dá outras providências."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.cmm.am.gov.br/norma/3532"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1967/3532/lei_n_979_de_04_jul_1967.pdf"
+sha256_fonte: "32c74963d2b9eb21bd883a88a14349079ad39187819feab4391d02214f92e0ba"
+sha256_texto: "892eb4060a4e312644453307859034959d053efd6911d31032f0587436d3d95a"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 979, de 04 de julho de 1967
+
+LEI N. 979 DE 4 DE JULHO DE 1967. (D.O.M.)
+
+REGULAMENTA o pagamento de Auxílio-Natalidade e dá outras providências.
+
+O Doutor PAULO PINTO NERY, PREFEITO MUNICIPAL DE MANAUS, usando de atribuições que lhe são conferidas em lei, etc.,
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** O Auxílio-natalidade garante à segurada gestante, ou ao segurado, pelo parto de sua esposa ou companheira, após a realização de 12 contribuições mensais, uma quantia, paga de uma só vez, igual a um salário-mínino regional, quando a gestante usar do direito de hospitalização por conta do MONTEPIO DOS SERVIDORES PÚBLICOS e dois salários quando não gozar desse benefícios.
+
+**§ 1.º** Considera-se parto, para efeito deste artigo, o evento ocorrido a partir do sétimo mês, inclusive, de gestação.
+
+**§ 2.º** Em caso de parte com nascimento de mais de um filho, serão devidos tantos auxílios-natalidade quantos forem os mesmos.
+
+**§ 3.º** Considera-se companheira aquela que conviva com o seguro pelo prazo de 4 anos.
+
+**§ 4.º** Comprovar-se-á o estado de vida de segurado com a companheira, mediante atestado firmado por dois funcionários municipais, com firmas devidamente reconhecidas.
+
+**Art. 2.º** Quando marido e mulher ou companheira forem segurados do Montepio, o auxílio-natalidade será somente pago a um deles.
+
+**Art. 3.º** Revogam-se as disposições em contrário.
+
+**Art. 4.º** Esta Lei entrará em vigor na data de sua promulgação. ‘ Paço da Liberdade, Manaus, 4 de Julho de 1967.
+
+Dr. PAULO PINTO NERY Prefeito Municipal
+

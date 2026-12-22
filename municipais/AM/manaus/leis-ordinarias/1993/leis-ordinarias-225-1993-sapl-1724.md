@@ -1,0 +1,68 @@
+---
+titulo: "Lei Ordinária nº 225, de 07 de dezembro de 1993"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "225"
+data: "1993-12-07"
+ementa: "CONFERE denominação à praça que especifica."
+municipio: "Manaus"
+uf: "AM"
+codigo_ibge: "1302603"
+versao_texto: "texto integral anexado no SAPL municipal; transcrição da Câmara nas 2 primeiras páginas do PDF anexado no SAPL; a página seguinte, digitalização do original ou do Diário Oficial, ficou fora do texto; o PDF inteiro está em fonte_texto"
+fonte: "https://sapl.cmm.am.gov.br/norma/1724"
+fonte_texto: "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1993/1724/lei_n_225_de_07_dez_1993_lei_diario.pdf"
+sha256_fonte: "94226c8e991689983b4800ba41fcb805b63e2421bf40f4fbedced81debb3d665"
+sha256_texto: "74cdbf9d391fdb8b46761386a859a0d00c44ac8627ec3806e4835d55a950fc9a"
+baixado_em: "2026-12-22"
+---
+
+# Lei Ordinária nº 225, de 07 de dezembro de 1993
+
+LEI N. 225, DE 7 DE DEZEMBRO DE 1993
+
+CONFERE denominação à praça que especifica.
+
+O PREFEITO MUNICIPAL DE MANAUS, no uso das atribuições que lhe são conferidas pelo artigo 80, inciso IV, da Lei Orgânica do Município,
+
+FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte
+
+LEI:
+
+**Art. 1.º** Fica denominada de “BADEN POWELL” a praça localizada na Rua Itacoatiara, entre a Avenida Castelo Branco e Rua General Glicério, Bairro da Cachoeirinha, neste Município.
+
+**Art. 2.º** Esta Lei entrará em vigor na data de sua publicação.
+
+Manaus, 07 de dezembro de 1993.
+
+AMAZONINO ARMANDO MENDES Prefeito Municipal de Manaus
+
+KLINGER COSTA Procurador-Geral do Município
+
+JOSÉ ALVES PACÍFICO Secretário-Chefe do Gabinete Civil
+
+ODACI DE LIMA OKADA Secretário-Chefe do Gabinete Militar
+
+ALFREDO PEREIRA DO NASCIMENTO Secretário Municipal de Economia e Finanças
+
+SÍLVIO ROMANO BENJAMIN JÚNIOR Secretário Municipal de Administração
+
+MÁRIO ADOLFO ARYCE DE CASTRO Secretário Municipal de Comunicação Social
+
+CARLOS EDUARDO DE SOUZA BRAGA Secretário Municipal de Obras, Saneamento Básico e Serviços Públicos
+
+JOSÉ MELO DE OLIVEIRA Secretário Municipal de Educação
+
+ILÍDIO ALMEIDA LIMA
+
+Secretário Municipal de Saúde
+
+AFONSO LUIZ COSTA LINS Secretário Municipal de Desenvolvimento e Meio Ambiente
+
+SANDRA BACKSMANN BRAGA Secretária Municipal de Humanização e Integração Urbana
+
+CLEBER CID GAMA SANCHES Secretário Municipal de Cultura, Desporto e Lazer
+
+FRANCISCO DE ASSIS FARIAS RODRIGUES Secretário Municipal de Organização Social-Fundiária
+
+PAULO DA CUNHA FREIRE Secretário Municipal de Agricultura, Abastecimento e Fomento à Micro e à Pequena Empresa
+
